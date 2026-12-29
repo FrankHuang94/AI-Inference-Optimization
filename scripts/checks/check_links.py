@@ -1,0 +1,92 @@
+"""Links. Default: internal files and anchors, old-repo link style, pinned source links have valid form.
+--external also opens every outside URL (slow; blocked sites are listed, not failed) and checks pinned source lines."""
+import re
+import sys
+from concurrent.futures import ThreadPoolExecutor
+import urllib.request
+from common import FENCE, ROOT, Report, rows, slug
+
+r = Report("links")
+EXT = "--external" in sys.argv
+LINK = re.compile(r"\[(?:[^\[\]]|\[[^\]]*\])*\]\(([^)\s]+)\)|<(https?://[^>\s]+)>")
+pins = {f["repo_url"].rstrip("/").lower(): f["pinned_commit"] for f in rows("frameworks.csv") if f["pinned_commit"]}
+OLD = ["ai_inference_claude", "vllm_sglang_claude", "model_quantization_claude", "ML_AI_Algorithm_Calude_Sonet_5",
+       "datacenter_networking_claude", "nvidia_deep_dive_claude", "custom_asic_claude_opus"]
+files = [p for p in ROOT.rglob("*.md") if ".git" not in p.parts and p.name != "BUILD_SPEC_inference.md" and "node_modules" not in p.parts]
+urls, anchors = {}, {}
+
+
+def anchor_set(p):
+    if p not in anchors:
+        seen, out = {}, set()
+        t = p.read_text(encoding="utf-8")
+        for h in re.findall(r"^#{1,6} (.+)$", FENCE.sub("", t), flags=re.M):
+            a = slug(h)
+            out.add(a if a not in seen else f"{a}-{seen[a]}")
+            seen[a] = seen.get(a, 0) + 1
+        out |= set(re.findall(r'<a (?:id|name)="([^"]+)"', t))
+        anchors[p] = out
+    return anchors[p]
+
+
+for f in files:
+    rel = f.relative_to(ROOT)
+    s = FENCE.sub("", f.read_text(encoding="utf-8"))
+    s = re.sub(r"`[^`\n]*`", "", s)
+    for m in LINK.finditer(s):
+        u = m.group(1) or m.group(2)
+        if u.startswith(("http://", "https://")):
+            urls.setdefault(u, set()).add(str(rel))
+            g = re.match(r"https://github\.com/FrankHuang94/([^/]+)/(?:blob|tree)/([^/]+)/", u)
+            if g and g.group(1) in OLD and g.group(2) != "HEAD":
+                r.err(f"{rel}: link earlier repos with /blob/HEAD/: {u}")
+            g = re.match(r"(https://github\.com/[^/]+/[^/]+)/(?:blob|tree)/([^/]+)/", u)
+            if g and g.group(1).lower() in pins and g.group(2) != pins[g.group(1).lower()]:
+                r.err(f"{rel}: source link is not at the pinned commit: {u}")
+        elif u.startswith("mailto:"):
+            r.err(f"{rel}: mailto link")
+        else:
+            path, _, frag = u.partition("#")
+            tgt = (f.parent / path).resolve() if path else f
+            if not tgt.exists():
+                r.err(f"{rel}: broken link {u}")
+            elif frag and tgt.suffix == ".md" and frag not in anchor_set(tgt):
+                r.err(f"{rel}: no heading '#{frag}' in {tgt.relative_to(ROOT)}")
+r.note(f"{len(files)} files, {len(urls)} different outside links")
+
+
+def fetch(u):
+    q = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (link check)"})
+    try:
+        with urllib.request.urlopen(q, timeout=25) as h:
+            return h.status, h.read(4_000_000) if "raw.githubusercontent" in u else b""
+    except urllib.error.HTTPError as e:
+        return e.code, b""
+    except Exception as e:  # noqa: BLE001
+        return type(e).__name__, b""
+
+
+if EXT:
+    for d in ("companies", "funding", "revenue", "deals", "benchmarks", "milestones", "frameworks", "framework_features",
+              "case_studies", "prices", "gpu_prices", "techniques", "hardware_generations"):
+        for q in rows(d + ".csv"):
+            urls.setdefault(q["source_url"].split("#")[0], set()).add(f"data/{d}.csv")
+    jobs = {}
+    for u in urls:
+        g = re.match(r"https://github\.com/([^/]+/[^/]+)/blob/([^/]+)/([^#]+)(?:#L(\d+)(?:-L(\d+))?)?", u)
+        jobs[u] = f"https://raw.githubusercontent.com/{g[1]}/{g[2]}/{g[3]}" if g else u.split("#")[0]
+    with ThreadPoolExecutor(12) as ex:
+        res = dict(zip(jobs, ex.map(fetch, jobs.values())))
+    blocked = []
+    for u, (code, body) in res.items():
+        if code == 200:
+            g = re.search(r"#L(\d+)(?:-L(\d+))?$", u)
+            if g and "github.com" in u and body and int(g[2] or g[1]) > body.count(b"\n") + 1:
+                r.err(f"line range beyond end of file: {u}")
+        elif code in (404, 410):
+            r.err(f"{code} {u}  <- {', '.join(sorted(urls[u]))}")
+        else:
+            blocked.append(f"{code} {u}")
+    for b in sorted(blocked):
+        r.warn("could not open: " + b)
+r.finish()

@@ -1,0 +1,9 @@
+{
+  "name": "ai-inference-optimization-checks",
+  "private": true,
+  "description": "Only used to check diagrams and offline pages",
+  "devDependencies": {
+    "mermaid": "^11.0.0",
+    "playwright": "^1.55.0"
+  }
+}

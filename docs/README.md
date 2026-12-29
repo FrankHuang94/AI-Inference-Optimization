@@ -1,0 +1,190 @@
+# Contents
+
+All planned pages, with status. Built from `data/outline.yml` by `make nav`.
+
+**Interactive pages** (download, then open in a browser): [speculative decoding simulator](interactive/speculative-decoding-simulator.html).
+
+**Working references:** [evidence rules](reference/evidence-rules.md) · [visual style](reference/visual-style.md) · [data guide](reference/data-schema.md) · [audit of the earlier repositories](reference/audit-of-earlier-repos.md) · [verification log](reference/verify-log.md)
+
+<!-- nav:start -->
+### Part 0. Start here
+
+0 of 3 pages written.
+
+| Page | Title | Status | Session |
+|---|---|---|---|
+| 0.1 | The one-page map | planned | 2 |
+| 0.2 | The life of one request | planned | 2 |
+| 0.3 | How to read a performance claim | planned | 2 |
+
+### Part 1. Foundations
+
+0 of 5 pages written.
+
+| Page | Title | Status | Session |
+|---|---|---|---|
+| 1.1 | Prefill and decode | planned | 2 |
+| 1.2 | Memory, bandwidth and the roofline | planned | 2 |
+| 1.3 | The KV cache | planned | 2 |
+| 1.4 | Batching and the speed-against-cost curve | planned | 2 |
+| 1.5 | Workloads | planned | 2 |
+
+### Part 2. Optimization techniques
+
+2 of 40 pages written.
+
+| Page | Title | Status | Session |
+|---|---|---|---|
+| 2.0 | How inference got fast: a history | planned | 2 |
+| 2.1 | Kernels, compilers and graph optimization | planned | 3 |
+| 2.2 | Efficient attention designs | planned | 3 |
+| 2.3 | Prefix caching and cache reuse | planned | 3 |
+| 2.4 | KV cache compression | planned | 3 |
+| 2.5 | KV cache offloading and storage tiers | planned | 3 |
+| 2.6 | Quantization and number formats | planned | 3 |
+| 2.7 | [Speculative decoding and multi-token prediction](../docs/part-2-techniques/cards/2.07-speculative-decoding.md) | sample, ready for review | 1 |
+| 2.8 | Splitting prefill from decode | planned | 3 |
+| 2.9 | Serving mixture-of-experts models | planned | 4 |
+| 2.10 | Parallelism and rack-scale serving | planned | 4 |
+| 2.11 | Scheduling and cache-aware routing | planned | 4 |
+| 2.12 | Model routing, cascades and smaller models | planned | 4 |
+| 2.13 | Pruning, sparsity and distillation | planned | 4 |
+| 2.14 | Multimodal and media generation | planned | 4 |
+| 2.15 | Structured output, tool calls and agent-specific optimization | planned | 4 |
+| 2.16 | AI-written inference software | planned | 4 |
+| 2.17 | How techniques combine | planned | 4 |
+| 2.18.1 | Shrinking attention memory | planned | 5 |
+| 2.18.2 | Continuous batching (Orca) | planned | 5 |
+| 2.18.3 | FlashAttention | planned | 5 |
+| 2.18.4 | PagedAttention and the birth of vLLM | planned | 5 |
+| 2.18.5 | Speculative decoding, from first papers to multi-token prediction | planned | 5 |
+| 2.18.6 | Low-precision inference, from 8-bit to 4-bit | planned | 5 |
+| 2.18.7 | RadixAttention and the price of a cached token | planned | 5 |
+| 2.18.8 | Splitting prefill from decode (Splitwise, DistServe) | planned | 5 |
+| 2.18.9 | The cache as the center of the system (Mooncake) | planned | 5 |
+| 2.18.10 | Serving giant mixture-of-experts models | planned | 5 |
+| 2.18.11 | Reasoning models and agents | planned | 5 |
+| 2.18.12 | AI systems that write inference code | planned | 5 |
+| 2.19.1 | Character.AI: redesigning the model and cache | planned | 5 |
+| 2.19.2 | [DeepSeek: the V3/R1 inference system](../docs/part-2-techniques/case-studies/02-deepseek-inference-system.md) | sample, ready for review | 1 |
+| 2.19.3 | Moonshot (Kimi): Mooncake | planned | 5 |
+| 2.19.4 | Cursor and Fireworks: speculative edits | planned | 5 |
+| 2.19.5 | Prompt caching at API providers | planned | 5 |
+| 2.19.6 | Coding-agent traffic | planned | 5 |
+| 2.19.7 | vLLM and SGLang on rack-scale systems | planned | 5 |
+| 2.19.8 | A production engine migration | planned | 5 |
+| 2.19.9 | When optimization goes wrong: three infrastructure bugs | planned | 5 |
+| 2.19.10 | Same model, different answers | planned | 5 |
+
+### Part 3. Frameworks and software systems
+
+1 of 25 pages written.
+
+| Page | Title | Status | Session |
+|---|---|---|---|
+| 3.0 | How inference software developed | planned | 6 |
+| 3.1 | [vLLM](../docs/part-3-frameworks/deep-dives/3.01-vllm.md) | sample, ready for review | 1 |
+| 3.2 | SGLang | planned | 6 |
+| 3.3 | TensorRT-LLM | planned | 6 |
+| 3.4 | NVIDIA Dynamo | planned | 6 |
+| 3.5 | llm-d and Kubernetes-based serving | planned | 6 |
+| 3.6 | The cache layer: LMCache, Mooncake and others | planned | 6 |
+| 3.7 | llama.cpp, ggml and the local stack | planned | 6 |
+| 3.8 | Compilers and graph optimization | planned | 7 |
+| 3.9 | Kernels and kernel languages | planned | 7 |
+| 3.10 | Optimization toolkits | planned | 7 |
+| 3.11 | Orchestration and routing | planned | 7 |
+| 3.12 | Structured output and agent runtimes | planned | 7 |
+| 3.13 | Media and multimodal frameworks | planned | 7 |
+| 3.14 | One framework, many chips | planned | 7 |
+| 3.15 | Framework comparison and selection guide | planned | 7 |
+| 3.16 | Measuring and debugging performance | planned | 7 |
+| 3.17 | Build a tiny inference engine | planned | 6 |
+| 3.18 | Hardware in one short chapter | planned | 7 |
+| 3.19.1 | vLLM: from university project to serving engine | planned | 7 |
+| 3.19.2 | SGLang: from prompt language to serving engine | planned | 7 |
+| 3.19.3 | Hugging Face TGI: from leader to maintenance mode | planned | 7 |
+| 3.19.4 | TensorRT-LLM and Dynamo: why NVIDIA opened up | planned | 7 |
+| 3.19.5 | Supporting a new model on release day | planned | 7 |
+| 3.19.6 | ROCm and AMD: closing the software gap | planned | 7 |
+
+### Part 4. Company landscape
+
+1 of 35 pages written.
+
+| Page | Title | Status | Session |
+|---|---|---|---|
+| 4.0 | How the industry formed | planned | 8 |
+| 4.1 | Market map and 12 category briefs | planned | 8 |
+| 4.2 | The company database | planned | 8 |
+| 4.3.1 | [Baseten](../docs/part-4-companies/deep-dives/baseten.md) | sample, ready for review | 1 |
+| 4.3.2 | Fireworks AI | planned | 8 |
+| 4.3.3 | Together AI | planned | 8 |
+| 4.3.4 | Modal | planned | 8 |
+| 4.3.5 | fal | planned | 8 |
+| 4.3.6 | DeepInfra | planned | 8 |
+| 4.3.7 | Inferact (vLLM) | planned | 8 |
+| 4.3.8 | RadixArk (SGLang) | planned | 8 |
+| 4.3.9 | Tensormesh (LMCache) | planned | 8 |
+| 4.3.10 | Modular | planned | 9 |
+| 4.3.11 | Gimlet Labs | planned | 9 |
+| 4.3.12 | Anyscale (Ray) | planned | 9 |
+| 4.3.13 | Red Hat inference (Neural Magic, llm-d) | planned | 9 |
+| 4.3.14 | NVIDIA's inference software business | planned | 9 |
+| 4.3.15 | A Chinese provider, chosen on evidence | planned | 9 |
+| 4.3.16 | Wild card | planned | 9 |
+| 4.4 | Thirty-five short profiles | planned | 9 |
+| 4.5.1 | Baseten, Fireworks and Together | planned | 9 |
+| 4.5.2 | Modal and other serverless platforms | planned | 9 |
+| 4.5.3 | vLLM with Inferact, and SGLang with RadixArk | planned | 9 |
+| 4.5.4 | Private engines against open-source engines | planned | 9 |
+| 4.5.5 | fal and other media-inference providers | planned | 9 |
+| 4.6.1 | How inference clouds reached very high valuations | planned | 9 |
+| 4.6.2 | Turning an open-source engine into a company | planned | 9 |
+| 4.6.3 | The compiler startups | planned | 9 |
+| 4.6.4 | Why chip makers buy inference software companies | planned | 9 |
+| 4.6.5 | A price war | planned | 9 |
+| 4.6.6 | One customer moved in-house, one moved out | planned | 9 |
+| 4.6.7 | A lost lead | planned | 9 |
+| 4.7 | In-house teams | planned | 9 |
+| 4.8 | Deals | planned | 9 |
+| 4.9 | People and origins | planned | 9 |
+
+### Part 5. Economics
+
+0 of 6 pages written.
+
+| Page | Title | Status | Session |
+|---|---|---|---|
+| 5.1 | Cost per token from first principles | planned | 10 |
+| 5.2 | Prices over time | planned | 10 |
+| 5.3 | Where the margin goes | planned | 10 |
+| 5.4 | Business models | planned | 10 |
+| 5.5 | Demand | planned | 10 |
+| 5.6 | Build, rent or buy an API | planned | 10 |
+
+### Part 6. Synthesis
+
+0 of 5 pages written.
+
+| Page | Title | Status | Session |
+|---|---|---|---|
+| 6.1 | Which layer captures value? | planned | 10 |
+| 6.2 | What AI-written optimization changes | planned | 10 |
+| 6.3 | Scenarios to 2030 | planned | 10 |
+| 6.4 | One hundred diligence questions | planned | 10 |
+| 6.5 | The nine answers on one page | planned | 10 |
+
+### Reference
+
+0 of 6 pages written.
+
+| Page | Title | Status | Session |
+|---|---|---|---|
+| R.1 | Glossary | planned | 10 |
+| R.2 | Sixty key papers | planned | 10 |
+| R.3 | Master timeline | planned | 10 |
+| R.4 | Conversation guide | planned | 10 |
+| R.5 | Fast path | planned | 10 |
+| R.6 | Flashcards | planned | 10 |
+<!-- nav:end -->

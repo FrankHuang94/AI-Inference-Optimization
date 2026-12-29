@@ -1,0 +1,40 @@
+# What each page type must contain. Checked by scripts/checks/check_pages.py.
+# headings: required H2 text (prefix match, in this order). visuals: minimum pictures. words: allowed range of prose words.
+technique_card:
+  visuals: 8
+  words: [2300, 3500]
+  needs: [animation, timeline, evidence_table, pseudocode, interactive]
+  headings: ["1. The idea in 30 seconds", "2. Before and after", "3. Development history", "4. The breakthrough",
+             "5. How it works", "6. Main variants compared", "7. Which bottleneck it removes", "8. Worked example",
+             "9. Evidence", "10. Mini case study", "11. When it helps, when it fails", "12. Framework support",
+             "13. Commodity test", "14. What changed in the last six months", "Related pages", "Sources"]
+framework_deep_dive:
+  visuals: 8
+  words: [2500, 3800]
+  needs: [animation, timeline, evidence_table, code_links, pinned_version]
+  headings: ["1. What it is", "2. Development history", "3. Architecture", "4. Follow one request", "5. The core idea",
+             "6. Scheduler, memory manager, model runner and kernels", "7. Several machines", "8. Support table", "9. Chips supported",
+             "10. Setup guide", "11. Independent performance evidence", "12. Community health",
+             "13. Strengths, weaknesses", "14. Companies", "Related pages", "Sources"]
+case_study:
+  visuals: 5
+  words: [1200, 1900]
+  needs: [evidence_table, timeline_optional]
+  headings: ["The short version", "The organization and its workload", "The constraint", "What they changed",
+             "Techniques used", "Results", "Checking the arithmetic", "What was not disclosed",
+             "What others could and could not copy", "The lesson", "Related pages", "Sources"]
+breakthrough:
+  visuals: 5
+  words: [950, 1500]
+  needs: [timeline_optional]
+  headings: ["The problem before", "Who solved it", "The insight", "Why others had missed it", "The original result",
+             "How it spread", "What it made obsolete", "Who made money", "What replaced or improved it",
+             "The semiconductor comparison", "Related pages", "Sources"]
+company_deep_dive:
+  visuals: 5
+  words: [1500, 2300]
+  needs: [timeline]
+  headings: ["Snapshot", "Founding story", "Timeline", "What customers buy", "Software stack", "Technical approach",
+             "The insight behind the company", "Contributions to open source", "Independent performance evidence",
+             "Customer case study", "Customers", "Pricing", "Revenue", "Compute", "Competitors", "Advantage test",
+             "Bull case, bear case", "Related pages", "Sources"]

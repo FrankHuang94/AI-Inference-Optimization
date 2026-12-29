@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Plain decoding compared with speculative decoding</title>
+<desc id="d">Before: four passes of the large model give four tokens. After: a small model guesses four tokens, one large-model pass checks them, keeps three and corrects the fourth.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="380" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >One expensive pass can yield four tokens instead of one</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Same large model, same four words of output</text>
+<text x="28.0" y="96.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Before: one pass, one token</text>
+<rect x="28.0" y="106.0" width="126.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="91.0" y="123.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Large model</text>
+<text x="91.0" y="141.9" font-size="11.5" fill="#555555" text-anchor="middle" >reads all its</text>
+<text x="91.0" y="157.0" font-size="11.5" fill="#555555" text-anchor="middle" >weights</text>
+<path d="M156.0,136.0 L174.0,136.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="176.0" y="118.0" width="60.0" height="36.0" rx="6" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="206.0" y="141.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >jumps</text>
+<rect x="254.0" y="106.0" width="126.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="317.0" y="123.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Large model</text>
+<text x="317.0" y="141.9" font-size="11.5" fill="#555555" text-anchor="middle" >reads all its</text>
+<text x="317.0" y="157.0" font-size="11.5" fill="#555555" text-anchor="middle" >weights</text>
+<path d="M382.0,136.0 L400.0,136.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="402.0" y="118.0" width="60.0" height="36.0" rx="6" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="432.0" y="141.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >over</text>
+<rect x="480.0" y="106.0" width="126.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="543.0" y="123.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Large model</text>
+<text x="543.0" y="141.9" font-size="11.5" fill="#555555" text-anchor="middle" >reads all its</text>
+<text x="543.0" y="157.0" font-size="11.5" fill="#555555" text-anchor="middle" >weights</text>
+<path d="M608.0,136.0 L626.0,136.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="628.0" y="118.0" width="60.0" height="36.0" rx="6" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="658.0" y="141.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >the</text>
+<rect x="706.0" y="106.0" width="126.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="769.0" y="123.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Large model</text>
+<text x="769.0" y="141.9" font-size="11.5" fill="#555555" text-anchor="middle" >reads all its</text>
+<text x="769.0" y="157.0" font-size="11.5" fill="#555555" text-anchor="middle" >weights</text>
+<path d="M834.0,136.0 L852.0,136.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="854.0" y="118.0" width="60.0" height="36.0" rx="6" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="884.0" y="141.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >lazy</text>
+<text x="28.0" y="208.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >After: guess, check together, keep what matches</text>
+<rect x="28.0" y="224.0" width="150.0" height="60.0" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
+<text x="103.0" y="248.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Small draft model</text>
+<text x="103.0" y="267.6" font-size="12" fill="#555555" text-anchor="middle" >guesses 4 tokens</text>
+<path d="M180.0,254.0 L198.0,254.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="200.0" y="236.0" width="62.0" height="36.0" rx="6" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.5" ></rect>
+<text x="231.0" y="259.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >jumps</text>
+<rect x="266.0" y="236.0" width="62.0" height="36.0" rx="6" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.5" ></rect>
+<text x="297.0" y="259.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >over</text>
+<rect x="332.0" y="236.0" width="62.0" height="36.0" rx="6" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.5" ></rect>
+<text x="363.0" y="259.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the</text>
+<rect x="398.0" y="236.0" width="62.0" height="36.0" rx="6" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.5" ></rect>
+<text x="429.0" y="259.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >quick</text>
+<path d="M466.0,254.0 L484.0,254.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="486.0" y="224.0" width="160.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="566.0" y="248.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Large model</text>
+<text x="566.0" y="267.6" font-size="12" fill="#555555" text-anchor="middle" >one pass checks all 4</text>
+<path d="M648.0,254.0 L666.0,254.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="668.0" y="236.0" width="62.0" height="36.0" rx="6" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="699.0" y="259.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >jumps</text>
+<text x="699.0" y="290.0" font-size="12" fill="#555555" text-anchor="middle" >✓</text>
+<rect x="734.0" y="236.0" width="62.0" height="36.0" rx="6" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="765.0" y="259.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >over</text>
+<text x="765.0" y="290.0" font-size="12" fill="#555555" text-anchor="middle" >✓</text>
+<rect x="800.0" y="236.0" width="62.0" height="36.0" rx="6" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="831.0" y="259.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >the</text>
+<text x="831.0" y="290.0" font-size="12" fill="#555555" text-anchor="middle" >✓</text>
+<rect x="866.0" y="236.0" width="62.0" height="36.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="897.0" y="259.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >lazy</text>
+<text x="897.0" y="290.0" font-size="12" fill="#555555" text-anchor="middle" >✕ quick</text>
+<text x="28.0" y="326.0" font-size="13.5" fill="#555555" text-anchor="start" >The first miss is replaced by the large model&#x27;s own choice, so the text is what the large model would have written.</text>
+<text x="28.0" y="368.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic of the method in Leviathan et al. (arXiv 2211.17192, 30 November 2022). Words are illustrative.</text>
+</svg>

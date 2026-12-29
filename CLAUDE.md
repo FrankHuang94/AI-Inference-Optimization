@@ -1,0 +1,88 @@
+# CLAUDE.md: working rules
+
+Read this first, then `PROGRESS.md`. `BUILD_SPEC_inference.md` is the source of truth for scope. Unless the owner says otherwise, build **one row of its session table per session**, then stop and report.
+
+## What this is
+
+A visual, sourced knowledge base on how AI inference is made faster and cheaper, who does it, and who keeps the profit. **Software first:** at least 90% of Parts 2 to 4. Mention a chip only when it changes the software or which framework wins.
+
+**Reader:** understands business and chips, does not write software. Explain code in plain English first, then a short annotated excerpt. Never write anything about the reader in this repo. Public sources only. No advice written for a particular buyer.
+
+## Before writing any page
+
+1. Load the matching skill in `.claude/skills/`: `write-technique-card`, `write-framework-deep-dive`, `write-breakthrough-story`, `write-case-study`, `write-company-profile`.
+2. Read one finished page of the same type (list below) to match quality and voice.
+3. Search live. Open primary sources. Read the framework's docs **and code at the pinned commit**.
+4. Put the numbers in `data/` first, then write from the data.
+
+| Type | Finished sample |
+|---|---|
+| Technique card | `docs/part-2-techniques/cards/2.07-speculative-decoding.md` |
+| Case study | `docs/part-2-techniques/case-studies/02-deepseek-inference-system.md` |
+| Framework deep dive | `docs/part-3-frameworks/deep-dives/3.01-vllm.md` |
+| Company deep dive | `docs/part-4-companies/deep-dives/baseten.md` |
+
+## Voice
+
+- Plain English. Short sentences. Active verbs. Define a term the first time, in the sentence where it appears.
+- Lead with the answer. Then the evidence. Then the doubt.
+- Concrete numbers with units. Name the baseline. Say "company claim" when it is one.
+- No hype, no filler, no em dashes. US spelling.
+- Use a semiconductor comparison where it helps, and say where it breaks.
+- Address no one by name or job. Do not write "as you know from chips".
+
+## Accuracy (details in `docs/reference/evidence-rules.md`)
+
+- Grade every performance claim A to E. State all conditions; write "not stated" for gaps.
+- Never multiply separate gains. Never fill a gap. Mark `[VERIFY]` and add it to `docs/reference/verify-log.md`.
+- Revenue: type, date, speaker. Deals: reported is not closed; a license is not an acquisition.
+- History: first publication, proven by a dated primary source.
+- Recalculate every case study. Put the arithmetic in `scripts/calc/`.
+- Quotes under 15 words with a link. Code excerpts under 25 lines with link, license and notes.
+- A snippet from a search page is not an opened source.
+
+## Visuals (details in `docs/reference/visual-style.md`)
+
+- Minimums: technique card and framework 8, breakthrough, case study and company 5, other pages 4, short profile 1. A timeline or family tree on every card, framework and company page. One animation per technique card.
+- One color, one meaning. Use `scripts/viz/svgkit.py` and `chartkit.py`; never hand-write an SVG file.
+- Render it, **look at it**, fix it, then register it in `data/visuals.csv`.
+- Captions: `**Figure N. Takeaway.** … Source: …, date.`
+
+## Files
+
+- `data/outline.yml`: page list and status (`planned`, `draft`, `sample`, `final`). `make nav` rebuilds the contents tables.
+- `data/templates.yml`: required headings, pictures and word range per page type.
+- `data/*.csv`: facts. Schema in `data/schema.yml`, guide in `docs/reference/data-schema.md`.
+- `scripts/viz/<page>.py`: one script per page draws all its pictures. `make visuals` runs them all.
+- `docs/interactive/*.html`: offline pages. `labs/`: CPU labs. `tests/`: tests for labs, simulators and calculations.
+- Links to the earlier repos: `https://github.com/FrankHuang94/<repo>/blob/HEAD/<path>`. **Audit a page before linking it** and log errors in `docs/reference/audit-of-earlier-repos.md`. Never modify those repos.
+
+## Commands
+
+```bash
+make setup            # Python and Node packages for the checks
+make check            # everything that must pass before a push
+make visuals          # redraw every picture
+make nav              # rebuild contents tables from data/outline.yml
+make check-external   # open every outside link (slow, needs the network)
+```
+
+Shell tip: github.com HTML and several news sites refuse automated fetches. Use `git ls-remote`, `raw.githubusercontent.com`, PyPI JSON and arXiv directly.
+
+## After each page
+
+`make check` → look at every picture → update `PROGRESS.md` with the exact next step → commit → push. Fix findings before moving on. After each part, a fresh reviewer who has not seen the drafting notes checks explanations, grades, arithmetic, sources and pictures.
+
+Subagents are for parallel fact-finding and independent review only. One author writes the prose.
+
+## Pull requests and branches
+
+Finished work belongs on `main`. If a session can push only to another branch, open **one pull request per session** (build spec, section 8) and tell the owner to merge it before the next session.
+
+## Conflict note
+
+This repo was written by Claude, made by Anthropic, a large inference user that appears in it. Treat Anthropic like any other company, and keep the note in the README.
+
+## Lessons from the owner's reviews
+
+None yet. Add lasting feedback here after each review.

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Three ways to buy from Baseten</title>
+<desc id="d">Model APIs: pay per token on shared GPUs. Dedicated inference: pay per GPU minute for your own model. Self-hosted or hybrid: run it in your own cloud.</desc>
+<defs></defs>
+<rect width="960" height="300" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Three doors into the same software</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Control rises from left to right, and so does the customer&#x27;s own work</text>
+<rect x="28.0" y="80.0" width="292.0" height="168.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<text x="46.0" y="108.0" font-size="16" fill="#191919" text-anchor="start" font-weight="700" >Model APIs</text>
+<text x="46.0" y="132.0" font-size="13" fill="#555555" text-anchor="start" >Popular open models on shared GPUs</text>
+<rect x="46.0" y="176.0" width="256.0" height="56.0" rx="6" fill="#ffffff" stroke="#f47230" stroke-width="1.4" ></rect>
+<text x="58.0" y="199.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Pay per million tokens</text>
+<text x="58.0" y="218.0" font-size="11.5" fill="#555555" text-anchor="start" >gpt-oss-120b: $0.10 in, $0.50 out</text>
+<rect x="334.0" y="80.0" width="292.0" height="168.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<text x="352.0" y="108.0" font-size="16" fill="#191919" text-anchor="start" font-weight="700" >Dedicated inference</text>
+<text x="352.0" y="132.0" font-size="13" fill="#555555" text-anchor="start" >Your own or fine-tuned model on GPUs</text>
+<text x="352.0" y="149.2" font-size="13" fill="#555555" text-anchor="start" >reserved for you</text>
+<rect x="352.0" y="176.0" width="256.0" height="56.0" rx="6" fill="#ffffff" stroke="#f47230" stroke-width="1.4" ></rect>
+<text x="364.0" y="199.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Pay per GPU-minute</text>
+<text x="364.0" y="218.0" font-size="11.5" fill="#555555" text-anchor="start" >H100 at $6.50 an hour, B300 at $15.00</text>
+<rect x="640.0" y="80.0" width="292.0" height="168.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.5" ></rect>
+<text x="658.0" y="108.0" font-size="16" fill="#191919" text-anchor="start" font-weight="700" >Self-hosted and hybrid</text>
+<text x="658.0" y="132.0" font-size="13" fill="#555555" text-anchor="start" >Baseten&#x27;s software in the customer&#x27;s</text>
+<text x="658.0" y="149.2" font-size="13" fill="#555555" text-anchor="start" >cloud, with overflow into Baseten&#x27;s</text>
+<rect x="658.0" y="176.0" width="256.0" height="56.0" rx="6" fill="#ffffff" stroke="#f47230" stroke-width="1.4" ></rect>
+<text x="670.0" y="199.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Contract price</text>
+<text x="670.0" y="218.0" font-size="11.5" fill="#555555" text-anchor="start" >Price not published</text>
+<text x="28.0" y="288.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Baseten pricing page and documentation, opened 29 December 2026.</text>
+</svg>

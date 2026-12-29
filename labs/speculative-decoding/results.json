@@ -1,0 +1,127 @@
+{
+ "tokens": 200000,
+ "seed": 7,
+ "exactness": [
+  {
+   "similarity": 0.9,
+   "gap_plain": 0.006834190136951959,
+   "gap_speculative": 0.0075263453552338174,
+   "gap_draft_alone": 0.0728609145255663,
+   "tokens_per_round": 4.318693183045065
+  },
+  {
+   "similarity": 0.5,
+   "gap_plain": 0.0075133366074611775,
+   "gap_speculative": 0.007012301708728465,
+   "gap_draft_alone": 0.3505759065170022,
+   "tokens_per_round": 2.488348367029549
+  },
+  {
+   "similarity": 0.1,
+   "gap_plain": 0.006923532088346396,
+   "gap_speculative": 0.006295241621780116,
+   "gap_draft_alone": 0.6444263637183407,
+   "tokens_per_round": 1.5272807801272212
+  }
+ ],
+ "formula": [
+  {
+   "acceptance": 0.5,
+   "k": 2,
+   "measured": 1.756948592712323,
+   "formula": 1.75
+  },
+  {
+   "acceptance": 0.5,
+   "k": 4,
+   "measured": 1.95000195000195,
+   "formula": 1.9375
+  },
+  {
+   "acceptance": 0.5,
+   "k": 8,
+   "measured": 2.003606491685033,
+   "formula": 1.99609375
+  },
+  {
+   "acceptance": 0.7,
+   "k": 2,
+   "measured": 2.2012855507616447,
+   "formula": 2.19
+  },
+  {
+   "acceptance": 0.7,
+   "k": 4,
+   "measured": 2.7609055770292654,
+   "formula": 2.7731
+  },
+  {
+   "acceptance": 0.7,
+   "k": 8,
+   "measured": 3.201844262295082,
+   "formula": 3.1988213099999996
+  },
+  {
+   "acceptance": 0.9,
+   "k": 2,
+   "measured": 2.7069460234962914,
+   "formula": 2.7099999999999995
+  },
+  {
+   "acceptance": 0.9,
+   "k": 4,
+   "measured": 4.108372360529127,
+   "formula": 4.0951
+  },
+  {
+   "acceptance": 0.9,
+   "k": 8,
+   "measured": 6.150430504305043,
+   "formula": 6.12579511
+  }
+ ],
+ "load": [
+  {
+   "load": 0,
+   "speedup_fixed_k5": 2.6737909090909087,
+   "best_k": 8,
+   "speedup_best_k": 2.7576045775862066
+  },
+  {
+   "load": 0.05,
+   "speedup_fixed_k5": 2.178644444444444,
+   "best_k": 5,
+   "speedup_best_k": 2.178644444444444
+  },
+  {
+   "load": 0.1,
+   "speedup_fixed_k5": 1.8382312499999998,
+   "best_k": 4,
+   "speedup_best_k": 1.8737162162162162
+  },
+  {
+   "load": 0.25,
+   "speedup_fixed_k5": 1.2515617021276593,
+   "best_k": 2,
+   "speedup_best_k": 1.422077922077922
+  },
+  {
+   "load": 0.5,
+   "speedup_fixed_k5": 0.8169916666666666,
+   "best_k": 1,
+   "speedup_best_k": 1.1184210526315788
+  },
+  {
+   "load": 0.8,
+   "speedup_fixed_k5": 0.5767,
+   "best_k": 0,
+   "speedup_best_k": 1.0
+  },
+  {
+   "load": 1,
+   "speedup_fixed_k5": 0.4821590163934426,
+   "best_k": 0,
+   "speedup_best_k": 1.0
+  }
+ ]
+}

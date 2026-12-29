@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Inside one worker step</title>
+<desc id="d">The model runner updates request rows on the GPU, picks a recorded graph, runs layers through interchangeable attention and matrix kernels, then samples and copies tokens out.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Inside a worker: keep the data on the GPU and record the path once</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >One step of the model runner, left to right</text>
+<rect x="28.0" y="84.0" width="138.0" height="112.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="97.0" y="118.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >1 Update rows</text>
+<text x="97.0" y="138.1" font-size="12" fill="#555555" text-anchor="middle" >each request keeps</text>
+<text x="97.0" y="153.9" font-size="12" fill="#555555" text-anchor="middle" >one fixed row; only</text>
+<text x="97.0" y="169.8" font-size="12" fill="#555555" text-anchor="middle" >changes are sent</text>
+<rect x="181.0" y="84.0" width="138.0" height="112.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="250.0" y="118.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >2 Build inputs</text>
+<text x="250.0" y="138.1" font-size="12" fill="#555555" text-anchor="middle" >small GPU programs</text>
+<text x="250.0" y="153.9" font-size="12" fill="#555555" text-anchor="middle" >gather tokens and</text>
+<text x="250.0" y="169.8" font-size="12" fill="#555555" text-anchor="middle" >positions</text>
+<path d="M167.0,140.0 L180.0,140.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="334.0" y="84.0" width="138.0" height="112.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="403.0" y="110.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >3 Pick a graph</text>
+<text x="403.0" y="130.2" font-size="12" fill="#555555" text-anchor="middle" >a recorded</text>
+<text x="403.0" y="146.0" font-size="12" fill="#555555" text-anchor="middle" >sequence of GPU</text>
+<text x="403.0" y="161.8" font-size="12" fill="#555555" text-anchor="middle" >commands for this</text>
+<text x="403.0" y="177.7" font-size="12" fill="#555555" text-anchor="middle" >batch size</text>
+<path d="M320.0,140.0 L333.0,140.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="487.0" y="84.0" width="138.0" height="112.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="556.0" y="118.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >4 Run the layers</text>
+<text x="556.0" y="138.1" font-size="12" fill="#555555" text-anchor="middle" >attention, then</text>
+<text x="556.0" y="153.9" font-size="12" fill="#555555" text-anchor="middle" >feed-forward or</text>
+<text x="556.0" y="169.8" font-size="12" fill="#555555" text-anchor="middle" >experts</text>
+<path d="M473.0,140.0 L486.0,140.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="640.0" y="84.0" width="138.0" height="112.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="709.0" y="126.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >5 Sample</text>
+<text x="709.0" y="146.0" font-size="12" fill="#555555" text-anchor="middle" >choose the next</text>
+<text x="709.0" y="161.8" font-size="12" fill="#555555" text-anchor="middle" >token, check drafts</text>
+<path d="M626.0,140.0 L639.0,140.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="793.0" y="84.0" width="138.0" height="112.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="862.0" y="118.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >6 Copy out</text>
+<text x="862.0" y="138.1" font-size="12" fill="#555555" text-anchor="middle" >in the background,</text>
+<text x="862.0" y="153.9" font-size="12" fill="#555555" text-anchor="middle" >while the next step</text>
+<text x="862.0" y="169.8" font-size="12" fill="#555555" text-anchor="middle" >starts</text>
+<path d="M779.0,140.0 L792.0,140.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<path d="M556,198 L556,232" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="28.0" y="234.0" width="904.0" height="142.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="44.0" y="258.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Step 4 calls a kernel chosen for the chip and the model</text>
+<rect x="44.0" y="272.0" width="280.0" height="90.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="184.0" y="294.8" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Attention kernels</text>
+<text x="184.0" y="314.9" font-size="12.5" fill="#555555" text-anchor="middle" >FlashAttention, FlashInfer, Triton and</text>
+<text x="184.0" y="331.4" font-size="12.5" fill="#555555" text-anchor="middle" >TRTLLM-GEN; separate ones for latent and</text>
+<text x="184.0" y="347.9" font-size="12.5" fill="#555555" text-anchor="middle" >sparse attention</text>
+<rect x="340.0" y="272.0" width="280.0" height="90.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="480.0" y="303.1" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Matrix and expert kernels</text>
+<text x="480.0" y="323.1" font-size="12.5" fill="#555555" text-anchor="middle" >CUTLASS, TRTLLM-GEN and CuTeDSL, by</text>
+<text x="480.0" y="339.6" font-size="12.5" fill="#555555" text-anchor="middle" >number format</text>
+<rect x="636.0" y="272.0" width="280.0" height="90.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="776.0" y="303.1" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Compiler</text>
+<text x="776.0" y="323.1" font-size="12.5" fill="#555555" text-anchor="middle" >torch.compile fuses small operations; on</text>
+<text x="776.0" y="339.6" font-size="12.5" fill="#555555" text-anchor="middle" >by default at level O2</text>
+<text x="28.0" y="394.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: vLLM v0.36.0, commit 770a0d5 (25 December 2026): docs/design/model_runner_v2.md, docs/design/optimization_levels.md, README.md,</text>
+<text x="28.0" y="408.0" font-size="11" fill="#8a8a8a" text-anchor="start" >v1/attention/backends/registry.py.</text>
+</svg>
