@@ -59,7 +59,7 @@ def releases():
     fig, ax = K.figure("Releases now arrive every two weeks", "Versions uploaded to the Python package index each year. A feature release ends in .0; the rest are patches.", h=3.9, bottom=.17, left=.08)
     for i, y in enumerate(yrs):
         big = sum(q["date"][:4] == y and q["minor_release"] == "yes" for q in r); small = sum(q["date"][:4] == y for q in r) - big
-        ax.bar(i, big - .15, width=.42, color=C.COMPUTE); ax.bar(i, small, bottom=big, width=.42, color=C.TINT[C.COMPUTE], edgecolor=C.COMPUTE, lw=.8)
+        ax.bar(i, big - .15, width=.42, color=C.INK2); ax.bar(i, small, bottom=big, width=.42, color=C.PANEL, edgecolor=C.INK3, lw=.8)
         ax.text(i, big + small + .7, str(big + small), ha="center", fontweight="bold")
         ax.text(i + .25, max(big / 2, .9), f"{big} feature", va="center", fontsize=10, color=C.INK2); ax.text(i + .25, big + small / 2 + (.8 if big < 5 else 0), f"{small} other", va="center", fontsize=10, color=C.INK2)
     ax.set_xticks(range(4), yrs); ax.set_ylim(0, 38); ax.set_xlim(-.4, 3.85); ax.grid(axis="x", visible=False)
@@ -70,7 +70,7 @@ def community():
     a = [q for q in calc("vllm_community.csv") if q["organization"] != "Employer not known"]
     fig, ax = K.figure("Chip makers write more of the identified code than the founders' company", "Share of commits in the last six months, by employer, where it can be identified", h=4.5, left=.15, bottom=.16, right=.95)
     for i, q in enumerate(a[::-1]):
-        v = float(q["share_pct"]); ax.barh(i, v, height=.5, color=C.COMPUTE); ax.text(v + .2, i, f"{v:g}%  ({q['names']} people)", va="center", fontsize=10.5)
+        v = float(q["share_pct"]); ax.barh(i, v, height=.5, color=C.INK2); ax.text(v + .2, i, f"{v:g}%  ({q['names']} people)", va="center", fontsize=10.5)
     ax.set_yticks(range(len(a)), [q["organization"] for q in a[::-1]]); ax.set_xlim(0, 18.5); ax.set_xticks([0, 5, 10, 15]); ax.grid(axis="y", visible=False); ax.xaxis.set_major_formatter(lambda v, _: f"{v:.0f}%")
     K.save(fig, "charts/vllm-community.svg", "Source: git history to 29 December 2026: 10,500 commits by about 2,008 people. Employers come from email domains and sign-off lines. 59% of commits have no known employer, so each bar is a minimum.",
            "Commits by employer", "AMD 14.2 percent, Inferact 6.4, Intel 5.5, NVIDIA 4.3, Red Hat 3.8, IBM 1.4, Mistral 1.2, Meta 0.5.")

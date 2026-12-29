@@ -61,7 +61,7 @@ def stack():
 def doors():
     s = SVG(960, 300, "Three ways to buy from Baseten", "Model APIs: pay per token on shared GPUs. Dedicated inference: pay per GPU minute for your own model. Self-hosted or hybrid: run it in your own cloud.")
     s.heading("Three doors into the same software", "Control rises from left to right, and so does the customer's own work")
-    for i, (t, a, b, e) in enumerate([("Model APIs", "Popular open models on shared GPUs", "Pay per token", "gpt-oss-120b: $0.10 in, $0.50 out per million"),
+    for i, (t, a, b, e) in enumerate([("Model APIs", "Popular open models on shared GPUs", "Pay per million tokens", "gpt-oss-120b: $0.10 in, $0.50 out"),
                                       ("Dedicated inference", "Your own or fine-tuned model on GPUs reserved for you", "Pay per GPU-minute", "H100 at $6.50 an hour, B300 at $15.00"),
                                       ("Self-hosted and hybrid", "Baseten's software in the customer's cloud, with overflow into Baseten's", "Contract price", "Price not published")]):
         x = 28 + i * 306
@@ -78,7 +78,7 @@ def gpu_prices():
         for r in p:
             if r["provider"].startswith(prov) and key in r["gpu"] and "spot" not in r["gpu"] and "Cluster" not in r["gpu"] and "MIG" not in r["gpu"] and "GB300" not in r["gpu"]:
                 return float(r["usd_per_gpu_hour"])
-    fig, ax = K.figure("Baseten's list price sits between raw rental and Fireworks", "US dollars per GPU-hour, on demand, list price on 29 December 2026", h=4.8, left=.09, right=.96, bottom=.2, top=.75)
+    fig, ax = K.figure("Baseten lists above most rivals and at or below Fireworks", "US dollars per GPU-hour, on demand, list price on 29 December 2026", h=4.8, left=.09, right=.96, bottom=.2, top=.75)
     provs = [("Baseten", "D", C.MONEY, 130), ("Fireworks", "o", C.INK2, 60), ("Together", "s", C.INK2, 55), ("Modal", "^", C.INK2, 65), ("Lambda", "P", C.INK3, 60), ("Nebius", "X", C.INK3, 60), ("CoreWeave", "v", C.INK3, 65)]
     for yi, g in enumerate(["B300", "B200", "H100"]):
         vals = [get(n, g) for n, *_ in provs]
@@ -113,8 +113,8 @@ def zed():
     fig, axs = K.plt.subplots(1, 3, figsize=(9.6, 3.7)); fig.subplots_adjust(top=.68, bottom=.2, left=.05, right=.97, wspace=.3)
     fig.text(.03, 1 - .32 / 3.7, "Zed moved provider: a faster answer and more work per machine", fontsize=14.5, fontweight="bold", va="center")
     fig.text(.03, 1 - .62 / 3.7, "Edit Prediction launch, February 2025. Previous provider = 100. Absolute figures were not published.", fontsize=10.5, color=C.INK2, va="center")
-    for ax, (t, a, b, c, lab) in zip(axs, [("Slowest-tenth latency", 100, 55, C.WAIT, "45% lower"), ("Throughput", 100, 360, C.COMPUTE, "3.6 times"), ("GPUs for the same traffic", 100, 100 / 3.6, C.MONEY, "28% (derived)")]):
-        ax.bar([0, 1], [a, b], width=.5, color=[C.INK3, c]); ax.set_title(t, loc="left", fontsize=11.5, fontweight="bold")
+    for ax, (t, a, b, c, lab) in zip(axs, [("Slowest-tenth latency", 100, 55, C.WAIT, "45% lower"), ("Throughput", 100, 360, C.COMPUTE, "3.6 times"), ("GPUs for the same traffic", 100, 100 / 3.6, C.MONEY, "(derived)")]):
+        ax.bar([0], [a], width=.5, color=C.PANEL, edgecolor=C.INK3, lw=1.2); ax.bar([1], [b], width=.5, color=c); ax.set_title(t, loc="left", fontsize=11.5, fontweight="bold")
         ax.text(0, a + 8, "100", ha="center", fontweight="bold"); ax.text(1, b + 8, f"{b:.0f}\n{lab}", ha="center", fontweight="bold", fontsize=10.5, va="bottom")
         ax.set_xticks([0, 1], ["Before", "Baseten"]); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False); ax.set_ylim(0, 470 if b > 200 else 150); ax.set_xlim(-.5, 1.6)
     K.save(fig, "charts/baseten-zed.svg", "Source: Baseten customer story, 25 July 2025 (company claim); Zed blog, 13 February 2025, confirms targets were met. GPU figure is our arithmetic, assuming steady load.",
@@ -124,10 +124,10 @@ def zed():
 def advantage():
     with (K.ROOT / "data/calc/baseten_advantage.csv").open() as f:
         a = list(csv.DictReader(f))
-    fig, ax = K.figure("Strong on money and customers, weak on things nobody else can have", "Advantage test, 0 to 5. Scores are this repo's judgment from public evidence.", h=4.9, left=.33, bottom=.12, right=.95)
+    fig, ax = K.figure("Strong on money and customers, weaker on what a rival could not copy", "Advantage test, 0 to 5. Scores are this repo's judgment from public evidence.", h=4.9, left=.33, bottom=.12, right=.95)
     a.sort(key=lambda r: float(r["score"]))
     for i, r in enumerate(a):
-        v = float(r["score"]); ax.barh(i, v, height=.5, color=C.COMPUTE if v >= 3 else C.WAIT); ax.text(v + .07, i, f"{v:g}", va="center", fontweight="bold")
+        v = float(r["score"]); ax.barh(i, v, height=.5, color=C.INK2 if v >= 3 else C.WAIT); ax.text(v + .07, i, f"{v:g}", va="center", fontweight="bold")
     ax.axvline(3, color=C.INK2, lw=1.5, ls=(0, (6, 4))); ax.text(3.06, -.72, "3 = clear, but copyable", fontsize=9.5, color=C.INK2, va="center")
     ax.set_yticks(range(len(a)), [r["factor"] for r in a]); ax.set_xlim(0, 5); ax.set_ylim(-1, len(a) - .4); ax.grid(axis="y", visible=False)
     K.save(fig, "charts/baseten-advantage.svg", "Source: data/calc/baseten_advantage.csv, 29 December 2026.", "Advantage scores for Baseten",

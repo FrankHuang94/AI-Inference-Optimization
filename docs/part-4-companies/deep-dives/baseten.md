@@ -164,7 +164,7 @@ Long orders cut both ways. They secure supply while GPU rents rise. They become 
 
 ![Bar chart of nine advantage scores from 0 to 5. Customer relationships and cost of capital score 4; GPU access, talent and neutrality 3; the other four score 2.](../../assets/charts/baseten-advantage.svg)
 
-**Figure 8. The strengths are money, people and relationships, not something unique in the software.** Source: this repo's judgment, December 2026; evidence for and against each score is in `data/calc/baseten_advantage.csv`.
+**Figure 8. The strengths are money and relationships, not something unique in the software.** Source: this repo's judgment, December 2026; evidence for and against each score is in `data/calc/baseten_advantage.csv`.
 
 | Factor | Score | What set the score |
 |---|---|---|

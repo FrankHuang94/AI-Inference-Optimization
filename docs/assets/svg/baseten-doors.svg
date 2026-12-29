@@ -9,9 +9,8 @@
 <text x="46.0" y="108.0" font-size="16" fill="#191919" text-anchor="start" font-weight="700" >Model APIs</text>
 <text x="46.0" y="132.0" font-size="13" fill="#555555" text-anchor="start" >Popular open models on shared GPUs</text>
 <rect x="46.0" y="176.0" width="256.0" height="56.0" rx="6" fill="#ffffff" stroke="#f47230" stroke-width="1.4" ></rect>
-<text x="58.0" y="199.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Pay per token</text>
-<text x="58.0" y="218.0" font-size="11.5" fill="#555555" text-anchor="start" >gpt-oss-120b: $0.10 in, $0.50 out per</text>
-<text x="58.0" y="233.2" font-size="11.5" fill="#555555" text-anchor="start" >million</text>
+<text x="58.0" y="199.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Pay per million tokens</text>
+<text x="58.0" y="218.0" font-size="11.5" fill="#555555" text-anchor="start" >gpt-oss-120b: $0.10 in, $0.50 out</text>
 <rect x="334.0" y="80.0" width="292.0" height="168.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
 <text x="352.0" y="108.0" font-size="16" fill="#191919" text-anchor="start" font-weight="700" >Dedicated inference</text>
 <text x="352.0" y="132.0" font-size="13" fill="#555555" text-anchor="start" >Your own or fine-tuned model on GPUs</text>

@@ -6,7 +6,7 @@ A reader should be able to follow a page from its pictures alone.
 
 | Color | Meaning | Hex |
 |---|---|---|
-| Blue | Compute: arithmetic on the chip, prefill | `#257de0` |
+| Blue | Compute: arithmetic on the chip, prefill, and the speed it produces | `#257de0` |
 | Aqua | Memory: size, bandwidth, KV cache, decode | `#00b894` |
 | Violet | Network and storage links | `#6a4ce2` |
 | Gray | Waiting or idle time | `#a9a9a9` |
@@ -15,6 +15,8 @@ A reader should be able to follow a page from its pictures alone.
 | Green, with a ✓ or a word | Kept, finished, useful | `#008a17` |
 | Red, with a ✕ or a word | Rejected, failed, wasted | `#ec4647` |
 | Dark or mid gray fill | Neutral: model weights, structure, anything without one of the meanings above | `#555555`, `#8a8a8a` |
+
+**Timelines** use the same five dots everywhere, named in the subtitle: blue for a technical step, green for adoption, red for something dropped or a problem admitted, orange for money, violet for a deal between companies.
 
 The hues come from a palette checked for color-blind separation. Green and orange are too close for some readers, so never place them side by side without labels. Color never carries meaning alone: add a word or a mark.
 
