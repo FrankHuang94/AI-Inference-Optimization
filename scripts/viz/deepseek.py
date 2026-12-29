@@ -165,7 +165,7 @@ def margin():
     import numpy as np
     g = np.linspace(.5, 14, 100)
     fig, ax = K.figure("The famous margin depends on two assumptions: GPU rent and who pays",
-                       "Gross margin on GPU rent alone, if every token of the day had been billed", h=4.6, bottom=.18, right=.8)
+                       "Gross margin on GPU rent alone, if every token of the day had been billed", h=4.8, bottom=.21, right=.8)
     for rev, lab, ls in [(d["revenue_r1"], "all at R1 prices", "-"), (d["revenue_v3"], "all at V3 prices", (0, (5, 2)))]:
         y = 100 * (1 - d["gpu_hours"] * g / rev)
         ax.plot(g, y, color=C.MONEY, ls=ls); ax.text(*((14.2, y[-1]) if ls == "-" else (8.7, -27)), lab, va="center", fontsize=10.5, color=C.INK)
