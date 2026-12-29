@@ -1,6 +1,7 @@
 """Matplotlib defaults and helpers so every chart looks like it belongs to one book. Output: deterministic SVG."""
 from __future__ import annotations
 import csv
+import io
 import re
 import sys
 import os
@@ -10,6 +11,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.font_manager as fm
 import matplotlib.pyplot as plt
+from matplotlib.backends.backend_svg import RendererSVG
 from matplotlib.textpath import text_to_path
 
 fm.fontManager.ttflist = [f for f in fm.fontManager.ttflist if f.name != "DejaVu Sans" or "mpl-data" in f.fname]   # only the copy shipped with matplotlib
@@ -58,18 +60,19 @@ def figure(title, sub="", w=9.6, h=5.0, top=.80, bottom=.17, left=.09, right=.96
 
 def save(fig, rel, source, title, desc):
     """Save as SVG with a source line, a <title> and a <desc> for screen readers. Fails if text is clipped or overlaps."""
-    fig.canvas.draw()
-    rd = fig.canvas.get_renderer()
-    W, H = fig.canvas.get_width_height()
+    fig.set_dpi(72)                          # one pixel is one point, as in the saved file
+    W, H = fig.get_size_inches() * 72
     src = fig.text(.03, .02, "", fontsize=8, color=C.INK3, va="bottom", linespacing=1.35)
     lines, line = [], ""
     for w in source.split():                 # wrap the source line to the figure width
-        if text_to_path.get_text_width_height_descent(f"{line} {w}".strip(), src.get_fontproperties(), False)[0] * fig.dpi / 72 > .945 * W:   # width without hinting: same on every machine
+        if text_to_path.get_text_width_height_descent(f"{line} {w}".strip(), src.get_fontproperties(), False)[0] > .945 * W:
             lines.append(line)
             line = w
         else:
             line = f"{line} {w}".strip()
     src.set_text("\n".join(lines + [line]))
+    rd = RendererSVG(W, H, io.StringIO())    # measure the shapes that are saved. Screen text is a few percent wider on some machines
+    fig.draw(rd)
     fig_level = {id(t) for t in fig.texts}
     boxes, hidden, ticks = [], set(), set()
     for ax in fig.axes:                      # ticks beyond the axis limits exist as objects but are not drawn
@@ -89,7 +92,7 @@ def save(fig, rel, source, title, desc):
     for i, (a, s) in enumerate(boxes):
         for b, u in boxes[i + 1:]:
             ox, oy = min(a.x1, b.x1) - max(a.x0, b.x0), min(a.y1, b.y1) - max(a.y0, b.y0)
-            if ox > 2 and oy > 3:
+            if ox > 1 and oy > 1:
                 raise SystemExit(f"{rel}: labels overlap: {s!r} and {u!r}")
     p = Path(os.environ.get("VIZ_OUT", ROOT / "docs" / "assets")) / rel
     p.parent.mkdir(parents=True, exist_ok=True)

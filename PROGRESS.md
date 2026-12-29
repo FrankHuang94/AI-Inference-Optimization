@@ -120,6 +120,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 
 - Evidence grades were extended to facts that are not measurements ([evidence rules](docs/reference/evidence-rules.md)).
 - A picture must be viewed again after any change, or `make check` fails.
+- The overlap and clipping checks measure the saved shapes, not screen text, because screen text is wider on some machines. `tests/test_chart_checks.py` proves that they catch both faults.
 - One script per page draws all its pictures. Pages and calculations are tied together by tests.
 - Grade rule made mechanical: one or more missing test conditions drops a performance claim one grade, once.
 - The Baseten rank chart uses one measure (minutes per task) and every endpoint that had it. Company pages should pick comparisons by a stated rule.
