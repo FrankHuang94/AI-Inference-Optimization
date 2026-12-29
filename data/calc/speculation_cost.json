@@ -1,21 +1,64 @@
 {
- "gpu_hour_usd": 9.98,
- "slow": {
-  "user_tps": 33.0,
-  "tokens_per_chip_off": 7345.0,
-  "tokens_per_chip_on": 8006.05,
-  "gain": 1.09,
-  "usd_per_mtok_off": 0.37742984645639516,
-  "usd_per_mtok_on": 0.346265914180179
+ "Qwen3.5 397B": {
+  "points": [
+   {
+    "user_tps": 74,
+    "out_off": 508,
+    "out_on": 905,
+    "usd_off": 0.946,
+    "usd_on": 0.531,
+    "gain": 1.781496062992126
+   },
+   {
+    "user_tps": 124,
+    "out_off": 294,
+    "out_on": 655,
+    "usd_off": 1.635,
+    "usd_on": 0.734,
+    "gain": 2.227891156462585
+   },
+   {
+    "user_tps": 175,
+    "out_off": 149,
+    "out_on": 482,
+    "usd_off": 3.232,
+    "usd_on": 0.997,
+    "gain": 3.2348993288590604
+   }
+  ],
+  "fast_penalty_off": 3.4164904862579286,
+  "fast_penalty_on": 1.8775894538606401,
+  "fast_on_vs_slow_off": 1.0539112050739958
  },
- "fast": {
-  "user_tps": 80.0,
-  "tokens_per_chip_off": 965.0,
-  "tokens_per_chip_on": 4004.7500000000005,
-  "gain": 4.15,
-  "usd_per_mtok_off": 2.872769142199194,
-  "usd_per_mtok_on": 0.6922335282407696
- },
- "fast_premium_off": 7.6113989637305695,
- "fast_premium_on": 1.9991385230039327
+ "GLM-5": {
+  "points": [
+   {
+    "user_tps": 40,
+    "out_off": 545,
+    "out_on": 634,
+    "usd_off": 0.882,
+    "usd_on": 0.758,
+    "gain": 1.163302752293578
+   },
+   {
+    "user_tps": 57,
+    "out_off": 288,
+    "out_on": 468,
+    "usd_off": 1.67,
+    "usd_on": 1.027,
+    "gain": 1.625
+   },
+   {
+    "user_tps": 75,
+    "out_off": 141,
+    "out_on": 342,
+    "usd_off": 3.411,
+    "usd_on": 1.404,
+    "gain": 2.425531914893617
+   }
+  ],
+  "fast_penalty_off": 3.86734693877551,
+  "fast_penalty_on": 1.8522427440633245,
+  "fast_on_vs_slow_off": 1.5918367346938775
+ }
 }

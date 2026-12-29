@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
 <title id="t">Worked example</title>
-<desc id="d">At 75 percent acceptance and seven guesses, one pass yields 3.6 tokens and costs 1.105 passes, so the speedup is 3.3 times. The paper measured 3.4.</desc>
+<desc id="d">At 75 percent acceptance and seven guesses, one pass yields 3.6 tokens and costs 1.14 passes, so the predicted speedup is 3.2 times. The paper measured 3.4.</desc>
 <defs></defs>
 <rect width="960" height="300" fill="#ffffff"/>
-<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Worked example: the formula lands within 4% of the measured result</text>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Worked example: the formula predicts 3.2 times, the paper measured 3.4</text>
 <text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >T5-XXL translating English to German, one user, one TPU v4</text>
 <rect x="28.0" y="86.0" width="211.0" height="148.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.5" ></rect>
 <text x="133.0" y="114.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Tokens per pass</text>
@@ -11,20 +11,19 @@
 <text x="133.0" y="206.0" font-size="12" fill="#555555" text-anchor="middle" >(1 − 0.75⁸) ÷ (1 − 0.75)</text>
 <rect x="259.0" y="86.0" width="211.0" height="148.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
 <text x="364.0" y="114.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Cost of a round</text>
-<text x="364.0" y="168.0" font-size="34" fill="#191919" text-anchor="middle" font-weight="700" >1.105</text>
-<text x="364.0" y="206.0" font-size="12" fill="#555555" text-anchor="middle" >1 large pass + 7 guesses at 1.5%</text>
+<text x="364.0" y="168.0" font-size="34" fill="#191919" text-anchor="middle" font-weight="700" >1.14</text>
+<text x="364.0" y="206.0" font-size="12" fill="#555555" text-anchor="middle" >1 large pass + 7 guesses at 2%</text>
 <text x="364.0" y="221.8" font-size="12" fill="#555555" text-anchor="middle" >each</text>
 <text x="249.0" y="166.0" font-size="18" fill="#555555" text-anchor="middle" font-weight="700" >÷</text>
 <rect x="490.0" y="86.0" width="211.0" height="148.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.5" ></rect>
 <text x="595.0" y="114.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Predicted speed</text>
-<text x="595.0" y="168.0" font-size="34" fill="#191919" text-anchor="middle" font-weight="700" >3.3×</text>
-<text x="595.0" y="206.0" font-size="12" fill="#555555" text-anchor="middle" >3.60 ÷ 1.105</text>
+<text x="595.0" y="168.0" font-size="34" fill="#191919" text-anchor="middle" font-weight="700" >3.2×</text>
+<text x="595.0" y="206.0" font-size="12" fill="#555555" text-anchor="middle" >3.6 ÷ 1.14</text>
 <text x="480.0" y="166.0" font-size="18" fill="#555555" text-anchor="middle" font-weight="700" >=</text>
 <rect x="721.0" y="86.0" width="211.0" height="148.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.5" ></rect>
 <text x="826.0" y="114.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Measured speed</text>
 <text x="826.0" y="168.0" font-size="34" fill="#191919" text-anchor="middle" font-weight="700" >3.4×</text>
-<text x="826.0" y="206.0" font-size="12" fill="#555555" text-anchor="middle" >table 2 of the paper</text>
+<text x="826.0" y="206.0" font-size="12" fill="#555555" text-anchor="middle" >tables 2 and 4 of the paper</text>
 <text x="711.0" y="166.0" font-size="18" fill="#555555" text-anchor="middle" font-weight="700" >≈</text>
-<text x="28.0" y="274.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: acceptance 0.75, 7 guesses and 3.4× from table 2 of Leviathan et al. (2022). The 1.5% draft cost is our estimate; the paper says only that c was below 5% in its</text>
-<text x="28.0" y="288.0" font-size="11" fill="#8a8a8a" text-anchor="start" >tests.</text>
+<text x="28.0" y="288.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: acceptance, number of guesses, draft cost and both speeds from tables 2 and 4 of Leviathan et al. (arXiv 2211.17192, 2022).</text>
 </svg>

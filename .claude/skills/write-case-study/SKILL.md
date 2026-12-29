@@ -15,7 +15,7 @@ A case needs the organization's own post, paper, filing or talk. If there is non
 
 1. List every stated input. Write `scripts/calc/<name>.py` and save `data/calc/<name>.json`.
 2. Recompute each headline result. Report the gap, even when it is zero.
-3. **Look for a second route to the same number.** In the DeepSeek case, tokens divided by speed gave the machine count, which DeepSeek had stated separately.
+3. **Look for a second route to the same number, and ask whether it is truly separate.** In the DeepSeek case, tokens divided by average speed returned the machine count. That is a consistency check, not proof, because the average was built from the same totals. Say which kind of check it is.
 4. Read values off charts when needed and say "read by eye".
 5. Test the assumption that carries the result, such as GPU price or who pays. Draw that sensitivity.
 6. If something does not reconcile, or an input is missing, say so plainly.

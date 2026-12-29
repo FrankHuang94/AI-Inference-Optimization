@@ -4,7 +4,7 @@ Every performance claim in this repo carries its conditions and a grade. Every o
 
 ## Grades
 
-| Grade | For a performance claim | For any other fact (date, funding, licence, feature) |
+| Grade | For a performance claim | For any other fact (date, funding, license, feature) |
 |---|---|---|
 | **A** | Independent benchmark, or a result someone else has replicated | Public record that anyone can check: filing, price list, package index, tagged source code |
 | **B** | Paper with code or a detailed method | Paper, official documentation or release notes |
@@ -12,7 +12,9 @@ Every performance claim in this repo carries its conditions and a grade. Every o
 | **D** | Company claim without enough detail | Short company statement or press release |
 | **E** | Press report or estimate | Press report or estimate |
 
-**Missing conditions cost one grade.** The left column comes from the build spec. The right column extends the same ladder to facts that are not measurements.
+**Missing conditions cost one grade.** A full set is: model, chip and chip count, software version, precision, prompt set or lengths, load, baseline and date. If one or more is missing, the grade drops one step, once. So a paper that leaves out precision is a C, and an independent test that leaves out the software version is a B.
+
+The left column comes from the build spec. The right column extends the same ladder to facts that are not measurements.
 
 ## Conditions every performance claim needs
 

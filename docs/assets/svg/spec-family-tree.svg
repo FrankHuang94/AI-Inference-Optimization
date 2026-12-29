@@ -63,18 +63,18 @@
 <text x="664.0" y="343.5" font-size="11.5" fill="#555555" text-anchor="middle" >2024</text>
 <path d="M664.0,282.0 L664.0,297.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
 <rect x="580.0" y="380.0" width="168.0" height="64.0" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
-<text x="664.0" y="406.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >DSpark</text>
-<text x="664.0" y="425.5" font-size="11.5" fill="#555555" text-anchor="middle" >2026, replaces MTP</text>
+<text x="664.0" y="406.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >30 model types</text>
+<text x="664.0" y="425.5" font-size="11.5" fill="#555555" text-anchor="middle" >supported in vLLM today</text>
 <path d="M664.0,364.0 L664.0,379.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
 <path d="M480,122 C480,150 848,140 848,164" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
 <rect x="764.0" y="166.0" width="168.0" height="34.0" rx="8" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
 <text x="848.0" y="188.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Whole block at once</text>
 <rect x="764.0" y="216.0" width="168.0" height="64.0" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
 <text x="848.0" y="242.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >DFlash</text>
-<text x="848.0" y="261.5" font-size="11.5" fill="#555555" text-anchor="middle" >2026</text>
+<text x="848.0" y="261.5" font-size="11.5" fill="#555555" text-anchor="middle" >Feb 2026</text>
 <rect x="764.0" y="298.0" width="168.0" height="64.0" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
-<text x="848.0" y="324.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >DFly, DFlash 2</text>
-<text x="848.0" y="343.5" font-size="11.5" fill="#555555" text-anchor="middle" >2026</text>
+<text x="848.0" y="324.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >DSpark, DFlash 2</text>
+<text x="848.0" y="343.5" font-size="11.5" fill="#555555" text-anchor="middle" >mid-2026</text>
 <path d="M848.0,282.0 L848.0,297.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
 <rect x="764.0" y="380.0" width="168.0" height="64.0" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
 <text x="848.0" y="406.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >DSpine2</text>

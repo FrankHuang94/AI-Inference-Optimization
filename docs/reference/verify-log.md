@@ -9,7 +9,10 @@ What we could not confirm, what conflicts, and what could not be opened. Newest 
 | Page | Claim | Problem | How the page handles it |
 |---|---|---|---|
 | Baseten | $200M then $600M run rate in Q1 2026 | One unnamed source; the original article was blocked, so it was read through PYMNTS | Grade E, stated as relayed |
-| Baseten | Plans to buy its own data-center capacity | Bloomberg blocked; read through another site | Grade E, stated |
+| Baseten | Exploring buying its own GPUs and data-center capacity | Bloomberg blocked; read through another site | Grade E, stated |
+| Baseten | $1.5B Series F and $3B Series G | A filing shows $1.096B of the F sold by 29 June 2026; no filing found for the G | "Announced", with the filing figure |
+| Baseten | 1st of 27 on GLM-5.3 Fast | Measured in seconds to the first answer token, not minutes per task, and with 4.8% errors | Left off the page; kept in `benchmarks.csv` (row `bt-bm-06`) |
+| Baseten | 99.99% uptime | Company claim; the status page does not weight incidents by customer | Both shown, no verdict |
 | Baseten | $200M, $825M and $2.15B valuations | Press reports, not company statements | Grade E in the figure |
 | Baseten | $4.52 per GPU-hour | Our division of a filing's total; assumes every hour is billed | Labeled as derived |
 | vLLM | Five of eleven core seats at Inferact, four at Red Hat | Employers come from project posts; one maintainer's employer is unconfirmed | "We count" |
@@ -17,6 +20,7 @@ What we could not confirm, what conflicts, and what could not be opened. Newest 
 | vLLM | GPT-Ada results on GB300 | Preview; no logs or code; SemiAnalysis's ratios (2.9 to 4.64) and our reading of its curves (2.6 at one point) differ | Both shown, grade B |
 | 2.7 | Xia et al. renamed their method in September 2022 | Rests on the authors' note; OpenReview blocked the check | "They say" |
 | 2.7 | Xiaomi UltraSpeed uses DFlash | Stated for version 2.5; the page for version 2.6 does not say | "Described an earlier version" |
+| 2.7 | InferenceX gains and costs with the predictor on and off | Points are interpolated by the site; engine version not shown | Grade B |
 | DeepSeek | Hourly machine counts | Read by eye from a chart; their average matches the stated 226.75 | "Read by eye" |
 
 ### Conflicts between sources

@@ -5,7 +5,7 @@
 ## The short version
 
 - On 1 March 2025 DeepSeek published one full day of serving figures: tokens, machines, cost and what the tokens would have earned at list price. Few AI companies have shown this much.
-- **The numbers hold together.** We rebuilt them three ways, and each check agrees with the published figure to within 0.1%.
+- **The numbers hold together.** Cost and revenue rebuild exactly from their stated inputs. The published speeds and machine count also fit each other, within rounding.
 - **The famous 545% is profit divided by cost.** As a normal gross margin it is 85%, and it covers GPU rent only. DeepSeek itself said real revenue was much lower.
 - The lasting lesson is about software. The gain came from running the model, the cache and the network as one system.
 
@@ -25,7 +25,7 @@ DeepSeek is a Chinese AI lab that trains open-weight models and serves them thro
 
 DeepSeek-V3 has 671 billion parameters. Each token uses only 8 of the 256 specialist sub-networks, called *experts*, in each layer. That saves arithmetic but creates two problems. The experts fill GPU memory even when they sit idle, and each expert sees too few tokens at a time to run efficiently.
 
-Export rules added a third. The H800 is the version of NVIDIA's H100 made for China, with [slower links between GPUs](https://lenovopress.lenovo.com/lp1814). A design that spreads one model over many GPUs leans on exactly what was cut.
+Export rules added a third. The H800 is the version of NVIDIA's H100 made for China. Its [links between GPUs inside a machine](https://arxiv.org/abs/2505.09343) run at 400 GB a second instead of 900. DeepSeek compensated with eight fast network cards per machine. That pushed the design toward spreading work across machines, where the cut did not apply.
 
 ## What they changed
 
@@ -37,9 +37,9 @@ Export rules added a third. The H800 is the version of NVIDIA's H100 made for Ch
 
 **Step 2. Spread the experts very thinly.** A decode unit shares one set of experts across 144 GPUs. Each GPU holds two routed experts and one shared expert per layer. The memory this frees goes to user requests, and each expert now collects tokens from many more users at once.
 
-![Bar chart of memory per GPU. Experts take 43 GB when 16 GPUs share them, 26 GB with 32 GPUs and 8 GB with 144 GPUs, which leaves 22, 40 and 58 GB for requests.](../../assets/charts/deepseek-memory.svg)
+![Bar chart of memory per GPU. Experts take 49 GB when 16 GPUs share them, 26 GB with 32 GPUs and 8 GB with 144 GPUs, which leaves 17, 40 and 58 GB for requests.](../../assets/charts/deepseek-memory.svg)
 
-**Figure 2. Going from 16 GPUs to 144 raises the memory left for requests from 22 GB to 58 GB.** Source: our calculation from the [published model dimensions](https://huggingface.co/deepseek-ai/DeepSeek-V3/blob/main/config.json) and the Day 6 post, February 2025 setup.
+**Figure 2. Going from 16 GPUs to 144 raises the memory left for requests from 17 GB to 58 GB.** Source: our calculation from the [published model dimensions](https://huggingface.co/deepseek-ai/DeepSeek-V3/blob/main/config.json) and the Day 6 post, February 2025 setup.
 
 **Step 3. Hide the network.** Tokens must now travel to the GPU that holds their expert. DeepSeek splits each batch in two, so one half computes while the other half is in transit.
 
@@ -55,7 +55,9 @@ Export rules added a third. The H800 is the version of NVIDIA's H100 made for Ch
 
 ![Step chart of machines in use. It holds at 278 from noon to midnight, falls to about 68 between 3:30 and 6:30, and returns to 278 by 8:30.](../../assets/charts/deepseek-nodes.svg)
 
-**Figure 4. The cost figure works only because idle machines had other work to do.** Source: steps read by eye from the chart in the Day 6 post, 1 March 2025.
+**Figure 4. Handing machines back at night cut the bill by 18%.** Source: steps read by eye from the chart in the Day 6 post, 1 March 2025.
+
+Had all 278 machines run all day, the cost would have been $106,752 and the margin 81% instead of 84.5%. The saving is real but modest. It also needs other work for the idle machines, which most providers do not have.
 
 ## Techniques used
 
@@ -81,7 +83,7 @@ Export rules added a third. The H800 is the version of NVIDIA's H100 made for Ch
 
 **Figure 5. An outside team with open code got close, which makes the claimed level believable.** Source: LMSYS Org, 5 May 2025. Hardware and load differ, so only the general level is comparable.
 
-The live prefill rate is half of DeepSeek's own lab rate. That gap is the normal price of real traffic: uneven prompts, spare capacity and imperfect balance.
+The live reading speed in Figure 5 is about 32,200 tokens a second, because it leaves out tokens served from cache. That is half of DeepSeek's own lab rate. Our reading is that real traffic explains much of the gap: uneven prompts, spare capacity and imperfect balance. DeepSeek does not say.
 
 ## Checking the arithmetic
 
@@ -89,15 +91,15 @@ The live prefill rate is half of DeepSeek's own lab rate. That gap is the normal
 
 **Revenue.** 342 billion × $0.14 + 266 billion × $0.55 + 168 billion × $2.19, all per million = **$562,100**. That is $73 above the stated figure, which is rounding.
 
-**Machines.** This check uses numbers DeepSeek never tied together. Daily tokens divided by stated speeds give 95.5 prefill machines and 131.4 decode machines. The total is 226.9, against 226.75 stated. So the published speeds are all-day averages, not peaks.
+**Machines.** Daily tokens divided by stated speeds give 95.5 prefill machines and 131.4 decode machines. The total is 226.9, against 226.75 stated. This is a consistency check, not independent proof, because an average speed is itself tokens divided by machine time. It does tell us two things DeepSeek did not say. The published speeds are all-day averages, not peaks. And about 42% of the machines were reading while 58% were writing.
 
 ![Two bars. Tokens divided by stated speed gives 95.5 prefill plus 131.4 decode machines, 226.9 in total. The stated average is 226.75.](../../assets/charts/deepseek-reconcile.svg)
 
-**Figure 6. Two separate routes lead to the same machine count.** Source: our calculation from the Day 6 post, 1 March 2025; script in `scripts/calc/deepseek_day.py`.
+**Figure 6. The published numbers fit each other, and imply a 42 to 58 split between reading and writing.** Source: our calculation from the Day 6 post, 1 March 2025; script in `scripts/calc/deepseek_day.py`.
 
-**Memory.** At 20 to 22 tokens a second, each decode GPU serves 84 to 93 users at once. Their caches need 29 to 32 GB, and the model needs about 22 GB. That fits in 80 GB with room to spare.
+**Memory.** This is a plausibility test, since DeepSeek published no figure to match. At 20 to 22 tokens a second, each decode GPU serves 84 to 93 users at once. Their caches need 29 to 32 GB, and the model needs about 22 GB. That fits in 80 GB with room to spare.
 
-**The margin.** Profit over cost is 5.45, hence "545%". Profit over revenue is 84.5%. Two assumptions carry it.
+**The margin.** Profit over cost is 5.45, hence "545%". Profit over revenue is 84.5%. Two assumptions carry it: GPUs at $2 an hour, and every token billed at R1 prices.
 
 ![Line chart of margin against GPU rent. At $2 an hour margin is 85% at R1 prices and 69% at V3 prices. It reaches zero at $12.91 and $6.44.](../../assets/charts/deepseek-margin.svg)
 
@@ -119,11 +121,11 @@ The unit costs are more useful than the margin. At $2 per GPU-hour, writing a mi
 
 ## What others could and could not copy
 
-**Could copy.** DeepSeek released the [kernels, network library and balancer](https://github.com/deepseek-ai/open-infra-index) that week. SGLang matched the general level within ten weeks. By December 2025 vLLM's team reported [2,200 tokens a second per H200 GPU](https://vllm.ai/blog/2025-12-17-large-scale-serving) with the same pattern (company post, grade C).
+**Could copy.** DeepSeek released the [kernels, network library and balancer](https://github.com/deepseek-ai/open-infra-index) that week. SGLang matched the general level within ten weeks. By December 2025 vLLM's team reported [2,200 tokens a second per H200 GPU](https://vllm.ai/blog/2025-12-17-large-scale-serving), or about 17,600 per machine, with the same pattern on a newer chip (project post, grade C).
 
 **Could not copy.** DeepSeek chose the model's shape and the serving system together. It has enough traffic to keep 144-GPU units full, and research work to absorb idle nights. A provider with ten customers and ten models has neither. The engine itself also stayed private. DeepSeek said it was a [heavily changed early fork of vLLM](https://github.com/deepseek-ai/open-infra-index/blob/56d86855fcf6e08fdfd45ce6280bd24322c93351/OpenSourcing_DeepSeek_Inference_Engine/README.md), too tied to its own systems to release.
 
-**What came next.** DeepSeek kept shrinking the cache. Its September 2026 paper on V4.1-Flash, a smaller model, reports [890 bytes per token](https://arxiv.org/abs/2609.19969) for the part of the cache that must stay in GPU memory. V3 needed 70 KB, about 79 times as much. Its [current price list](https://api-docs.deepseek.com/quick_start/pricing/) charges 97% less for a cached token than for a new one on V4-Pro. In the R1 price list the discount was 75%.
+**What came next.** DeepSeek kept shrinking the cache. Its September 2026 paper on V4.1-Flash, a smaller model, reports [890 bytes per token](https://arxiv.org/abs/2609.19969) for the part of the cache that must stay in GPU memory. V3 needed 70 KB, about 79 times as much. The two are not quite like for like, because V4.1 also packs the cache into smaller numbers. Its [current price list](https://api-docs.deepseek.com/quick_start/pricing/) charges 97% less for a cached token than for a new one on V4-Pro. In the R1 price list the discount was 75%.
 
 ## The lesson
 

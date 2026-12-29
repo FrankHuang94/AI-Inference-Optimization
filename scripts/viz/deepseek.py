@@ -42,16 +42,16 @@ def architecture():
     s.line(178, 259, 212, 259, arrow=True)
     s.line(454, 259, 476, 259, C.NETWORK, 2.2, arrow=True)
     s.line(628, 259, 662, 259, C.NETWORK, 2.2, arrow=True)
-    s.path("M791,106 L791,84 L640,84 Q628,84 616,84 L180,108", C.GOOD, 2, arrow=True)
-    s.text(500, 78, "answer, word by word", 12.5, C.INK2, anchor="middle")
+    s.path("M791,106 L791,96 L182,96", C.GOOD, 2, arrow=True)
+    s.text(480, 90, "answer, word by word", 12.5, C.INK2, anchor="middle")
     s.text(327, 377, f"about {d['prefill_nodes']:.0f} machines on average", 13, bold=True, anchor="middle")
-    s.text(791, 431, f"about {d['decode_nodes']:.0f} machines on average", 13, bold=True, anchor="middle")
+    s.text(664, 431, f"about {d['decode_nodes']:.0f} machines on average", 13, bold=True)
     s.rect(28, 452, 890, 66, C.TINT[C.NETWORK], C.NETWORK, dash="6 4")
     s.text(473, 480, "Disk cache of earlier prompts (key-value cache)", 15, bold=True, anchor="middle")
     s.text(473, 501, "342 billion of 608 billion input tokens were read from here instead of being computed again", 13, C.INK2, anchor="middle")
     s.line(300, 450, 300, 388, C.NETWORK, 2.2, arrow=True)
     s.line(354, 388, 354, 450, C.NETWORK, 2.2, arrow=True)
-    s.line(700, 440, 700, 450, C.NETWORK, 2.2, arrow=True)
+    s.line(880, 412, 880, 450, C.NETWORK, 2.2, arrow=True)
     s.source(SRC + "; redrawn. Averages: scripts/calc/deepseek_day.py.")
     s.save("svg/deepseek-architecture.svg")
 
@@ -94,22 +94,22 @@ def overlap():
 def memory():
     exp_layer = 3 * D.H * D.MOE_FF / 1e9 * (D.LAYERS - D.DENSE)
     other = d["weights_gb_per_decode_gpu"]["attention"] + d["weights_gb_per_decode_gpu"]["other"]
-    setups = [("16 GPUs\n(2 machines)", 17), ("32 GPUs\n(prefill unit)", 10), ("144 GPUs\n(decode unit)", 3)]
+    setups = [("16 GPUs\n(2 machines)", 19), ("32 GPUs\n(prefill unit)", 10), ("144 GPUs\n(decode unit)", 3)]
     fig, ax = K.figure("Spreading experts thinly frees memory for requests",
                        "Memory per 80 GB H800 GPU, by how many GPUs share one set of experts. Calculated from published model dimensions.", h=4.6, left=.15, bottom=.2, right=.97)
     for i, (n, e) in enumerate(setups[::-1]):
         a = e * exp_layer
         rest = 80 - a - other
-        for x, w, c, t in [(0, a, C.INK2, f"experts {a:.0f}"), (a, other, C.INK3, f"other {other:.0f}"), (a + other, rest, C.MEMORY, f"left for requests {rest:.0f}")]:
+        for x, w, c, t in [(0, a, C.INK2, f"experts {a:.0f}"), (a, other, C.INK3, f"other {other:.0f}"), (a + other, rest, C.MEMORY, f"left for requests {rest:.0f}" if rest > 20 else f"left {rest:.0f}")]:
             ax.barh(i, w - .35, left=x, height=.46, color=c)
             if w > 11:
                 ax.text(x + w / 2, i, t, ha="center", va="center", color="white", fontsize=10.5, fontweight="bold")
             else:
                 ax.text(x + .2, i + .33, t, ha="left", va="center", color=C.INK2, fontsize=10)
     ax.set_yticks(range(3), [q[0] for q in setups[::-1]]); ax.grid(axis="y", visible=False); ax.set_xlim(0, 80); ax.set_xlabel("GB per GPU"); ax.set_ylim(-.5, 2.6)
-    K.save(fig, "charts/deepseek-memory.svg", "Source: this repo's calculation from DeepSeek-V3 config.json and the Day 6 post. One byte per weight. The 16-GPU case has no spare expert copies.",
+    K.save(fig, "charts/deepseek-memory.svg", "Source: this repo's calculation from DeepSeek-V3 config.json and the Day 6 post. One byte per weight. All three cases include DeepSeek's 32 spare expert copies per layer.",
            "GPU memory left for requests at three sharing widths",
-           "Experts take 43 GB per GPU when 16 GPUs share them, 25 GB at 32 GPUs and 8 GB at 144 GPUs, leaving 22, 40 and 58 GB for requests.")
+           "Experts take 49 GB per GPU when 16 GPUs share them, 26 GB at 32 GPUs and 8 GB at 144 GPUs, leaving 17, 40 and 58 GB for requests.")
 
 
 def tokens_money():
@@ -149,30 +149,31 @@ def nodes():
 
 
 def reconcile():
-    fig, ax = K.figure("The published speeds and the published machine count agree",
-                       "Machines needed on average, worked out two independent ways", h=3.4, left=.26, bottom=.24, top=.73, right=.9)
+    fig, ax = K.figure("The published speeds, tokens and machine count fit together",
+                       "Average machines: tokens divided by stated speed, against the stated count", h=3.4, left=.26, bottom=.24, top=.73, right=.9)
     ax.barh(1, d["prefill_nodes"] - .6, height=.5, color=C.COMPUTE); ax.barh(1, d["decode_nodes"], left=d["prefill_nodes"], height=.5, color=C.MEMORY)
     ax.text(d["prefill_nodes"] / 2, 1, f"prefill {d['prefill_nodes']:.1f}", color="white", ha="center", va="center", fontweight="bold")
     ax.text(d["prefill_nodes"] + d["decode_nodes"] / 2, 1, f"decode {d['decode_nodes']:.1f}", color="white", ha="center", va="center", fontweight="bold")
     ax.barh(0, D.AVG_NODES, height=.5, color=C.INK2)
     ax.text(d["implied_nodes"] + 3, 1, f"{d['implied_nodes']:.1f}", va="center", fontweight="bold"); ax.text(D.AVG_NODES + 3, 0, "226.75", va="center", fontweight="bold")
     ax.set_yticks([1, 0], ["Tokens ÷ stated speed\nper machine", "Stated average\nmachine count"]); ax.grid(axis="y", visible=False); ax.set_xlim(0, 250); ax.set_ylim(-.45, 1.45)
-    K.save(fig, "charts/deepseek-reconcile.svg", SRC + ". Calculation: scripts/calc/deepseek_day.py.", "Two estimates of the average machine count",
+    K.save(fig, "charts/deepseek-reconcile.svg", SRC + ". Calculation: scripts/calc/deepseek_day.py.", "Consistency check on the average machine count",
            "Dividing daily tokens by stated speed gives 95.5 prefill plus 131.4 decode machines, 226.9 in total, against a stated average of 226.75.")
 
 
 def margin():
     import numpy as np
-    g = np.linspace(.5, 8, 100)
+    g = np.linspace(.5, 14, 100)
     fig, ax = K.figure("The famous margin depends on two assumptions: GPU rent and who pays",
                        "Gross margin on GPU rent alone, if every token of the day had been billed", h=4.6, bottom=.18, right=.8)
     for rev, lab, ls in [(d["revenue_r1"], "all at R1 prices", "-"), (d["revenue_v3"], "all at V3 prices", (0, (5, 2)))]:
         y = 100 * (1 - d["gpu_hours"] * g / rev)
-        ax.plot(g, y, color=C.MONEY, ls=ls); ax.text(8.1, y[-1], lab, va="center", fontsize=10.5, color=C.INK)
+        ax.plot(g, y, color=C.MONEY, ls=ls); ax.text(*((14.2, y[-1]) if ls == "-" else (8.7, -27)), lab, va="center", fontsize=10.5, color=C.INK)
+        be = rev / d["gpu_hours"]; ax.plot([be], [0], "s", ms=6, color=C.INK, zorder=4); ax.text(be + .15, 5, f"\\${be:.2f}", fontsize=10.5, fontweight="bold")
         v = 100 * (1 - d["gpu_hours"] * 2 / rev)
         ax.plot([2], [v], "o", ms=8, color=C.MONEY, mec="white", mew=1.6, clip_on=False); ax.text(2.12, v + 4, f"{v:.0f}%", fontweight="bold")
-    ax.axhline(0, color=C.INK2, lw=1); ax.axvline(2, color=C.INK2, lw=1.5, ls=(0, (6, 4)), ymax=.93); ax.text(2.08, -27, "DeepSeek's $2 assumption", fontsize=10, color=C.INK2)
-    ax.set_xlim(.5, 8); ax.set_ylim(-32, 104); ax.set_yticks(range(-20, 101, 20), [f"{v}%" for v in range(-20, 101, 20)]); ax.set_xlabel("Cost of one H800 for one hour (US dollars)")
+    ax.axhline(0, color=C.INK2, lw=1); ax.axvline(2, color=C.INK2, lw=1.5, ls=(0, (6, 4)), ymax=.93); ax.text(2.15, -27, "DeepSeek's $2 assumption", fontsize=10, color=C.INK2)
+    ax.set_xlim(.5, 14); ax.set_xticks(range(2, 15, 2), [f"\\${v}" for v in range(2, 15, 2)]); ax.set_ylim(-32, 104); ax.set_yticks(range(-20, 101, 20), [f"{v}%" for v in range(-20, 101, 20)]); ax.set_xlabel("Cost of one H800 for one hour (US dollars)")
     K.save(fig, "charts/deepseek-margin.svg", SRC + " and price notes of 26 December 2024 and 20 January 2025. This is a model, not DeepSeek's accounts.",
            "Margin against GPU cost at two price lists", "At 2 dollars per GPU hour margin is 85 percent at R1 prices and 69 percent at V3 prices. It falls to zero at 12.91 and 6.44 dollars.")
 

@@ -25,7 +25,8 @@ class TestDeepSeek(unittest.TestCase):
         self.assertAlmostEqual(d["chart_average_nodes"], D.AVG_NODES, places=6)
 
     def test_page_shows_the_calculated_numbers(self):
-        for s in [f"${d['cost']:,.0f}", f"${d['revenue_r1']:,.0f}", f"${d['revenue_gap']:.0f} above", f"{d['prefill_nodes']:.1f} prefill", f"{d['decode_nodes']:.1f} decode",
+        for s in [f"${d['cost_without_handback']:,.0f}", f"margin {d['margin_without_handback']:.0%}", f"about {d['prefill_share']:.0%} of the machines", f"by {1 - d['cost'] / d['cost_without_handback']:.0%}.",
+                  f"${d['cost']:,.0f}", f"${d['revenue_r1']:,.0f}", f"${d['revenue_gap']:.0f} above", f"{d['prefill_nodes']:.1f} prefill", f"{d['decode_nodes']:.1f} decode",
                   f"{d['implied_nodes']:.1f}", f"{d['margin_r1']:.1%}", f"{d['margin_v3']:.0%}", f"${d['usd_per_m_output']:.2f}", f"${d['usd_per_m_uncached']:.2f}",
                   f"${d['breakeven_gpu_hour_r1']:.2f}", f"${d['breakeven_gpu_hour_v3']:.2f}", f"{up(min(d['requests_per_decode_gpu']))} to {up(max(d['requests_per_decode_gpu']))} users",
                   f"{min(d['kv_gb_per_decode_gpu']):.0f} to {max(d['kv_gb_per_decode_gpu']):.0f} GB", f"about {sum(d['weights_gb_per_decode_gpu'].values()):.0f} GB"]:

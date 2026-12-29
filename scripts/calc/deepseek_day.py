@@ -55,7 +55,8 @@ def run():
         usd_per_m_input=GPUS * USD_GPU_H / 3600 / PREFILL_TPS * 1e6,
         usd_per_m_uncached=GPUS * USD_GPU_H / 3600 / (PREFILL_TPS * (1 - HIT / IN)) * 1e6,
         uncached_tps_per_prefill_node=PREFILL_TPS * (1 - HIT / IN),
-        breakeven_gpu_hour_r1=r1 / gpu_h, breakeven_gpu_hour_v3=v3 / gpu_h,
+        cost_without_handback=PEAK_NODES * GPUS * 24 * USD_GPU_H, margin_without_handback=1 - PEAK_NODES * GPUS * 24 * USD_GPU_H / r1,
+        prefill_share=pre / (pre + dec), breakeven_gpu_hour_r1=r1 / gpu_h, breakeven_gpu_hour_v3=v3 / gpu_h,
         requests_per_decode_gpu=per_gpu, kv_gb_per_decode_gpu=kv_gb, weights_gb_per_decode_gpu=w,
         used_gb=[sum(w.values()) + k for k in kv_gb],
         margin_by_gpu_price={str(g): dict(r1=1 - gpu_h * g / r1, v3=1 - gpu_h * g / v3) for g in (1, 2, 3, 4, 6, 8)})

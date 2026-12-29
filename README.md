@@ -13,7 +13,7 @@ A visual, sourced knowledge base. Software comes first: techniques, engines, fra
 | [Speculative decoding](docs/part-2-techniques/cards/2.07-speculative-decoding.md) | How can a model write several words in the time of one, and when does that backfire? |
 | [DeepSeek's inference system](docs/part-2-techniques/case-studies/02-deepseek-inference-system.md) | Does the famous 545% margin hold up when you redo the arithmetic? |
 | [vLLM](docs/part-3-frameworks/deep-dives/3.01-vllm.md) | How is the most widely used open engine built, and who really controls it? |
-| [Baseten](docs/part-4-companies/deep-dives/baseten.md) | What does a $30B inference company own that a rival could not copy? |
+| [Baseten](docs/part-4-companies/deep-dives/baseten.md) | What does an inference company priced at $26B to $30B own that a rival could not copy? |
 
 ![Animation of speculative decoding: a small model guesses four tokens at a time and a large model checks them in one pass, producing seven tokens in two passes.](docs/assets/anim/speculative-decoding.svg)
 

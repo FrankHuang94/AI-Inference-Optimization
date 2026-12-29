@@ -112,8 +112,8 @@ def family():
     cols = [("Copy from the text", [("Copy the input", "2021"), ("Prompt lookup", "2023"), ("Suffix matching", "in vLLM today")], C.DRAFT),
             ("Separate small model", [("Aggressive decoding", "2022, Peking, Microsoft"), ("Exact rule", "2022 Google, 2023 DeepMind"), ("Paused, then back", "vLLM 0.10 to 0.15")], C.DRAFT),
             ("Heads on the big model", [("Medusa", "2023; dropped by vLLM in Oct 2026"), ("EAGLE 1 and 2", "2023, 2024"), ("EAGLE-3", "2025")], C.DRAFT),
-            ("Trained in from the start", [("Meta MTP", "2024"), ("DeepSeek-V3 MTP", "2024"), ("DSpark", "2026, replaces MTP")], C.DRAFT),
-            ("Whole block at once", [("DFlash", "2026"), ("DFly, DFlash 2", "2026"), ("DSpine2", "Dec 2026")], C.DRAFT)]
+            ("Trained in from the start", [("Meta MTP", "2024"), ("DeepSeek-V3 MTP", "2024"), ("30 model types", "supported in vLLM today")], C.DRAFT),
+            ("Whole block at once", [("DFlash", "Feb 2026"), ("DSpark, DFlash 2", "mid-2026"), ("DSpine2", "Dec 2026")], C.DRAFT)]
     for i, (t, items, c) in enumerate(cols):
         x = 28 + i * 184
         s.path(f"M480,122 C480,150 {x + 84},140 {x + 84},164", C.INK2, 1.5, arrow=True)
@@ -164,13 +164,13 @@ def tokens_per_round():
 
 
 def load_chart():
-    fig, ax = K.figure("The gain shrinks as the server fills, and some designs turn into a loss", "Speed against the same engine without speculation. Each line joins two load levels from one published test.", h=5.2, right=.68, bottom=.2)
+    fig, ax = K.figure("In these four tests the gain shrinks as the server fills", "Speed against the same engine without speculation. Each line joins two load levels from one published test.", h=5.2, right=.68, bottom=.2)
     series = [("EAGLE, 3 guesses\nLlama 3.1 8B, H100, vLLM", ["sd-illusion-gsm8k-bs1", "sd-illusion-gsm8k-bs128"], [1, 128], "-", "o"),
               ("DFlash\nQwen3 8B, B200, SGLang", ["sd-dflash-sglang-c1", "sd-dflash-sglang-c32"], [1, 32], (0, (5, 2)), "s"),
-              ("EAGLE-3, 60-token tree\nQwen3 8B, H800, SGLang", [None, "sd-bdu-eagle3tree-c64"], [1, 64], (0, (1, 1.5)), "^"),
+              ("EAGLE-3, 60-token tree\nQwen3 8B, H800, SGLang", ["sd-bdu-eagle3tree-c1", "sd-bdu-eagle3tree-c64"], [1, 64], (0, (1, 1.5)), "^"),
               ("DFlash2, 7 guesses\nKimi K3, 8 × GB300", ["sd-torchspec-k3-c1", "sd-torchspec-k3-c32"], [1, 32], (0, (3, 1, 1, 1)), "D")]
     for i, (n, ids, xs, ls, mk) in enumerate(series):
-        y = [2.49 if j is None else float(B[j]["gain_x"]) for j in ids]
+        y = [float(B[j]["gain_x"]) for j in ids]
         ax.plot(xs, y, color=C.COMPUTE, ls=ls, marker=mk, ms=8, mec="white", mew=1.4)
         yy = {0: 2.3, 1: 3.4, 2: .2, 3: 1.25}[i]
         ax.annotate(f"{n}\n{y[0]:g}× to {y[1]:g}×", (xs[1], y[1]), xytext=(165, yy), fontsize=9.5, va="center", color=C.INK, arrowprops=dict(arrowstyle="-", color=C.WAIT, lw=1, relpos=(0, .5)), annotation_clip=False)
@@ -183,7 +183,7 @@ def load_chart():
 def evidence():
     ids = [("sd-lev22-ende-t0", "T5 11B, translation, 2022"), ("sd-chen23-humaneval", "Chinchilla 70B, code, 2023"), ("sd-specbench-eagle-3090", "EAGLE, Spec-Bench, 2024"), ("sd-bdu-dflash-remeasured", "DFlash, independent re-test, 2026"),
            ("sd-dsv3-mtp", "DeepSeek-V3 predictor, load not stated"), ("sd-speedbench-mtp-r1", "DeepSeek-R1 predictor, 32 users"), ("sd-illusion-gsm8k-bs128", "EAGLE, 128 users"), ("sd-speedbench-ngram-llama", "Copying, Llama 3.3 70B, 32 users"), ("sd-speedbench-ngram-gptoss", "Copying, GPT-OSS 120B, 32 users")]
-    fig, ax = K.figure("Claims run high at one user; careful tests under load run lower", "Speed against the same system without speculation. Letter is the evidence grade.", h=5.0, left=.36, bottom=.12, right=.95)
+    fig, ax = K.figure("Published gains run from a two-thirds loss to almost four times", "Speed against the same system without speculation. Methods, models and prompts differ. Letter is the evidence grade.", h=5.0, left=.36, bottom=.12, right=.95)
     for i, (k, n) in enumerate(ids[::-1]):
         r = B[k]; v = float(r["gain_x"])
         ax.plot([1, v], [i, i], color=C.GRID, lw=3, zorder=1, solid_capstyle="butt"); ax.scatter([v], [i], s=230, color=C.COMPUTE if v >= 1 else C.BAD, zorder=3, edgecolors="white", linewidths=1.5)
@@ -191,34 +191,41 @@ def evidence():
         ax.text(max(v, 1) + (.13 if v >= 1 else .06), i, f"{v:.2f}×", va="center", fontsize=10.5, fontweight="bold")
     ax.axhline(4.5, color=C.GRID, lw=1); ax.text(.45, 6.5, "One\nuser", ha="center", va="center", fontsize=11, color=C.INK2); ax.text(.45, 3, "Under load,\nor not stated", ha="center", va="center", fontsize=11, color=C.INK2)
     ax.axvline(1, color=C.INK2, lw=1.5); ax.set_yticks(range(len(ids)), [q[1] for q in ids[::-1]]); ax.set_xlim(-.15, 4.5); ax.set_xticks([0, 1, 2, 3, 4], ["0", "1×", "2×", "3×", "4×"]); ax.grid(axis="y", visible=False)
-    K.save(fig, "charts/spec-evidence.svg", "Source: data/benchmarks.csv, papers dated 2022 to 2026. Conditions are in the evidence table below.", "Nine measured speedups with evidence grades",
+    K.save(fig, "charts/spec-evidence.svg", "Source: data/benchmarks.csv, papers dated 2022 to 2026. Conditions for each dot are in the table on the page.", "Nine measured speedups with evidence grades",
            "Speedups range from 3.4 times for T5 translation at one user to 0.29 times for n-gram copying on GPT-OSS at 32 users.")
 
 
+def _spec_cost():
+    sys.path.insert(0, str(K.ROOT / "scripts/calc"))
+    import speculation_cost
+    return speculation_cost.run()
+
+
 def speed_tiers():
-    pairs = [("GLM-5, B200\nSGLang, FP4", "sdp-003", "sdp-004"), ("Qwen3.5 397B, B200\nSGLang, FP8", "sdp-001", "sdp-002"), ("DeepSeek-V4-Pro, B200\nDynamo + SGLang, FP4", "sdp-005", "sdp-006"), ("DeepSeek-V4-Pro, H200\nvLLM, FP8", "sdp-008", "sdp-009")]
-    fig, ax = K.figure("Built-in predictors pay most where each user is served fast", "Tokens per chip with the predictor on, divided by the same with it off, at one speed per user", h=4.8, left=.24, bottom=.14, right=.95)
-    for i, (n, a, b) in enumerate(pairs[::-1]):
-        for dy, k, c in [(.19, a, C.TINT[C.COMPUTE]), (-.19, b, C.COMPUTE)]:
-            v, u = float(B[k]["gain_x"]), B[k]["speed_per_user_tps"]
-            ax.barh(i + dy, v, height=.34, color=c, edgecolor=C.COMPUTE, lw=1); ax.text(v + .06, i + dy, f"{v:.2f}×  at {u} tokens/s per user", va="center", fontsize=10.5, fontweight="bold" if dy < 0 else "normal")
-    ax.axvline(1, color=C.INK2, lw=1.5, ls=(0, (6, 4))); ax.text(1.04, 3.62, "1× = no gain", fontsize=10, color=C.INK2); ax.set_yticks(range(4), [q[0] for q in pairs[::-1]]); ax.set_xlim(0, 6.6); ax.set_ylim(-.5, 3.85); ax.set_xticks(range(5), ["0", "1×", "2×", "3×", "4×"]); ax.grid(axis="y", visible=False)
-    K.save(fig, "charts/spec-speed-tiers.svg", "Source: InferenceX on-and-off comparison pages (SemiAnalysis), June to September 2026, in data/benchmarks.csv. Curves are interpolated by the site. In the H200 low-speed point the two sides use different engines.",
-           "Gain from built-in predictors at low and high speed per user", "GLM-5 gains 1.17 then 2.44 times; Qwen3.5 1.79 then 3.25; DeepSeek-V4-Pro on B200 1.09 then 4.15; on H200 0.96 then 1.96.")
+    d = _spec_cost()
+    fig, ax = K.figure("The faster each user is served, the more a built-in predictor helps", "Output per chip with the predictor on, divided by output with it off, at equal speed per user", h=4.6, bottom=.2, right=.8)
+    for (n, v), ls, mk, sub in zip(d.items(), ["-", (0, (5, 2))], ["o", "s"], ["8K in, 1K out, FP8", "1K in, 1K out, FP4"]):
+        x, y = [p["user_tps"] for p in v["points"]], [p["gain"] for p in v["points"]]
+        ax.plot(x, y, color=C.COMPUTE, ls=ls, marker=mk, ms=9, mec="white", mew=1.5)
+        for a, b in zip(x, y):
+            low = n != "GLM-5" and a < 80; ax.text(a if low else a - 2, b - .36 if low else b + .14, f"{b:.2f}×", ha="right" if n == "GLM-5" else "center", fontweight="bold", fontsize=10.5)
+        ax.text(x[-1] + 9, y[-1], f"{n}\n{sub}", va="center", fontsize=10)
+    ax.axhline(1, color=C.INK2, lw=1.5, ls=(0, (6, 4))); ax.text(178, .8, "1× = no gain", ha="right", fontsize=10, color=C.INK2)
+    ax.set_xlim(25, 182); ax.set_ylim(0, 4); ax.set_yticks(range(5)); ax.set_xlabel("Tokens per second for each user"); ax.yaxis.set_major_formatter(lambda v, _: f"{v:.0f}×")
+    K.save(fig, "charts/spec-speed-tiers.svg", "Source: InferenceX on-and-off comparison pages, runs of June and October 2026, opened 29 December 2026. NVIDIA B200, SGLang, same layout on both sides. Points are interpolated by the site; engine version not shown.",
+           "Gain from built-in predictors against speed per user", "Qwen3.5 gains 1.78, 2.23 and 3.23 times at 74, 124 and 175 tokens per second. GLM-5 gains 1.16, 1.62 and 2.43 times at 40, 57 and 75.")
 
 
 def tier_cost():
-    sys.path.insert(0, str(K.ROOT / "scripts/calc"))
-    import speculation_cost
-    d = speculation_cost.run()
-    fig, ax = K.figure("Speculation cuts the cost penalty of a fast tier from 7.6 times to 2.0 times", "GPU rent per million tokens, DeepSeek-V4-Pro on NVIDIA B200 at $9.98 per GPU-hour, chip always full".replace("$", "\\$"), h=4.3, left=.24, bottom=.16, right=.95, top=.77)
-    for i, (k, n) in enumerate([("fast", "Fast tier\n80 tokens/s per user"), ("slow", "Slow tier\n33 tokens/s per user")]):
-        a, b = d[k]["usd_per_mtok_off"], d[k]["usd_per_mtok_on"]
+    v = _spec_cost()["Qwen3.5 397B"]
+    fig, ax = K.figure("With speculation, a fast token costs about what a slow one used to", "Cost of a million output tokens, Qwen3.5 397B on NVIDIA B200, US dollars", h=4.6, left=.22, bottom=.17, right=.95, top=.78)
+    for i, p in enumerate(v["points"][::-1]):
+        a, b = p["usd_off"], p["usd_on"]
         ax.barh(i + .19, a, height=.34, color=C.TINT[C.MONEY], edgecolor=C.MONEY, lw=1); ax.barh(i - .19, b, height=.34, color=C.MONEY)
         ax.text(a + .04, i + .19, f"\\${a:.2f} without", va="center", fontsize=10.5); ax.text(b + .04, i - .19, f"\\${b:.2f} with speculation", va="center", fontsize=10.5, fontweight="bold")
-    ax.set_yticks([0, 1], ["Fast tier\n80 tokens/s per user", "Slow tier\n33 tokens/s per user"]); ax.set_xlim(0, 3.6); ax.xaxis.set_major_formatter(lambda v, _: f"\\${v:.0f}"); ax.set_xticks([0, 1, 2, 3]); ax.grid(axis="y", visible=False)
-    K.save(fig, "charts/spec-tier-cost.svg", "Source: our model in scripts/calc/speculation_cost.py, from InferenceX runs (September 2026, 8K tokens in, 1K out) and a public list price (29 December 2026). Input and output tokens counted together.",
-           "Cost per million tokens for slow and fast tiers", "Slow tier 0.38 dollars without and 0.35 with speculation. Fast tier 2.87 without and 0.69 with.")
+    ax.set_yticks(range(3), [f"{n}\n{p['user_tps']} tokens/s per user" for n, p in zip(["Fast", "Middle", "Slow"], v["points"][::-1])]); ax.set_xlim(0, 4.1); ax.xaxis.set_major_formatter(lambda x, _: f"\\${x:.0f}"); ax.set_xticks([0, 1, 2, 3, 4]); ax.grid(axis="y", visible=False)
+    K.save(fig, "charts/spec-tier-cost.svg", "Source: InferenceX, October 2026 run, opened 29 December 2026: SGLang, FP8, 8K tokens in, 1K out, same layout on both sides. Cost is the site's estimate of owning and running the chip, not a market price.",
+           "Cost per million output tokens at three speeds", "Slow: 0.95 without and 0.53 with speculation. Middle: 1.64 and 0.73. Fast: 3.23 and 1.00.")
 
 
 def bottleneck():
@@ -234,16 +241,16 @@ def bottleneck():
 
 
 def worked():
-    s = SVG(960, 300, "Worked example", "At 75 percent acceptance and seven guesses, one pass yields 3.6 tokens and costs 1.105 passes, so the speedup is 3.3 times. The paper measured 3.4.")
-    s.heading("Worked example: the formula lands within 4% of the measured result", "T5-XXL translating English to German, one user, one TPU v4")
-    a, k, c = .75, 7, .015
+    a, k, c = .75, 7, .02
     e, cost = lab.expected_tokens(a, k), 1 + k * c
-    for i, (t, v, b, col) in enumerate([("Tokens per pass", f"{e:.1f}", "(1 − 0.75⁸) ÷ (1 − 0.75)", C.GOOD), ("Cost of a round", f"{cost:.3f}", "1 large pass + 7 guesses at 1.5% each", C.COMPUTE), ("Predicted speed", f"{e / cost:.1f}×", f"{e:.2f} ÷ {cost:.3f}", C.INK), ("Measured speed", "3.4×", "table 2 of the paper", C.INK)]):
+    s = SVG(960, 300, "Worked example", "At 75 percent acceptance and seven guesses, one pass yields 3.6 tokens and costs 1.14 passes, so the predicted speedup is 3.2 times. The paper measured 3.4.")
+    s.heading("Worked example: the formula predicts 3.2 times, the paper measured 3.4", "T5-XXL translating English to German, one user, one TPU v4")
+    for i, (t, v, b, col) in enumerate([("Tokens per pass", f"{e:.1f}", "(1 − 0.75⁸) ÷ (1 − 0.75)", C.GOOD), ("Cost of a round", f"{cost:.2f}", "1 large pass + 7 guesses at 2% each", C.COMPUTE), ("Predicted speed", f"{e / cost:.1f}×", f"{e:.1f} ÷ {cost:.2f}", C.INK), ("Measured speed", "3.4×", "tables 2 and 4 of the paper", C.INK)]):
         x = 28 + i * 231
         s.rect(x, 86, 211, 148, C.TINT[col], col); s.text(x + 105, 114, t, 14, bold=True, anchor="middle"); s.text(x + 105, 168, v, 34, bold=True, anchor="middle"); s.text(x + 105, 206, b, 12, C.INK2, anchor="middle", maxw=195)
         if i:
             s.text(x - 10, 166, ["÷", "=", "≈"][i - 1], 18, C.INK2, True, "middle")
-    s.source("Source: acceptance 0.75, 7 guesses and 3.4× from table 2 of Leviathan et al. (2022). The 1.5% draft cost is our estimate; the paper says only that c was below 5% in its tests.")
+    s.source("Source: acceptance, number of guesses, draft cost and both speeds from tables 2 and 4 of Leviathan et al. (arXiv 2211.17192, 2022).")
     s.save("svg/spec-worked-example.svg")
 
 

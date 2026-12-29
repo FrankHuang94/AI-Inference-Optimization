@@ -6,7 +6,7 @@ Read this first, then `PROGRESS.md`. `BUILD_SPEC_inference.md` is the source of 
 
 A visual, sourced knowledge base on how AI inference is made faster and cheaper, who does it, and who keeps the profit. **Software first:** at least 90% of Parts 2 to 4. Mention a chip only when it changes the software or which framework wins.
 
-**Reader:** finance and strategy professional, expert in semiconductors, not a software engineer. Explain code in plain English first, then a short annotated excerpt. Never write anything about the reader in this repo. Public sources only. No advice written for a particular buyer.
+**Reader:** understands business and chips, does not write software. Explain code in plain English first, then a short annotated excerpt. Never write anything about the reader in this repo. Public sources only. No advice written for a particular buyer.
 
 ## Before writing any page
 
@@ -38,7 +38,7 @@ A visual, sourced knowledge base on how AI inference is made faster and cheaper,
 - Revenue: type, date, speaker. Deals: reported is not closed; a license is not an acquisition.
 - History: first publication, proven by a dated primary source.
 - Recalculate every case study. Put the arithmetic in `scripts/calc/`.
-- Quotes under 15 words with a link. Code excerpts under 25 lines with link, licence and notes.
+- Quotes under 15 words with a link. Code excerpts under 25 lines with link, license and notes.
 - A snippet from a search page is not an opened source.
 
 ## Visuals (details in `docs/reference/visual-style.md`)

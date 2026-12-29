@@ -48,80 +48,97 @@ BUDGET, BLOCK, POOL = 8, 4, 8
 
 
 def simulate():
-    """Running requests first, then waiting ones; one token budget; blocks on demand; prefix reuse; evict the last admitted."""
+    """The scheduler and block-pool rules of vLLM v0.36.0, on toy sizes.
+
+    Running requests first, then waiting ones, inside one token budget. Blocks are taken from the front of a free queue. When a
+    request ends or is evicted, blocks without a fingerprint go to the front of that queue and full, fingerprinted blocks to the
+    back, last block of the request first (block_pool.py: get_new_blocks, touch, free_blocks). A fingerprint survives until its
+    block is taken again. A lookup always leaves at least one token to compute.
+    """
     reqs = {"A": dict(prompt=6, out=6), "B": dict(prompt=10, out=7), "C": dict(prompt=7, out=5)}
     for r in reqs.values():
         r.update(done=0, made=0, blocks=[])
+    label = lambda k, i: "opening" if i == 0 and k in "AC" else f"{k}{i}"      # A and C share their first block of text
     waiting, running, frames = ["A", "B"], [], []
-    owner = [set() for _ in range(POOL)]
-    cached = None                      # block holding A's first four tokens, which C shares
-    for step in range(1, 13):
+    owner, mark, queue = [set() for _ in range(POOL)], [None] * POOL, list(range(POOL))
+
+    def grow(k, n):
+        r = reqs[k]
+        need = -(-(r["done"] + n) // BLOCK) - len(r["blocks"])
+        if need > len(queue):
+            return False
+        for _ in range(max(need, 0)):
+            i = queue.pop(0); mark[i] = None; owner[i].add(k); r["blocks"].append(i)
+        r["done"] += n
+        for j in range(r["done"] // BLOCK):                 # full blocks get a fingerprint
+            mark[r["blocks"][j]] = label(k, j)
+        return True
+
+    def free(k):
+        front, back = [], []
+        for i in reversed(reqs[k]["blocks"]):
+            owner[i].discard(k)
+            if not owner[i]:
+                (back if mark[i] else front).append(i)
+        queue[:0] = front; queue.extend(back)
+        reqs[k]["blocks"] = []
+
+    for step in range(1, 14):
         if step == 3:
             waiting.append("C")
-        left, plan, note = BUDGET, [], ""
-
-        def grow(n, r):
-            need = -(-(r["done"] + n) // BLOCK) - len(r["blocks"])
-            free = [i for i, o in enumerate(owner) if not o]
-            if need > len(free):
-                return False
-            for i in free[:max(need, 0)]:
-                r["blocks"].append(i); owner[i].add(next(k for k, v in reqs.items() if v is r))
-            return True
-        i, evicted = 0, False
+        left, plan, notes, evicted, i = BUDGET, [], [], False, 0
         while i < len(running) and left:
             k = running[i]; r = reqs[k]
             n = min(r["prompt"] + r["made"] - r["done"], left)
-            while not grow(n, r):
-                v = running.pop(); w = reqs[v]; evicted = True
-                for b in w["blocks"]:
-                    owner[b].discard(v)
-                w.update(done=0, blocks=[]); waiting.insert(0, v)
-                note = f"No free block. {v}, admitted last, gives up its memory and goes back to the queue."
+            kind = "prompt" if r["done"] < r["prompt"] else "output"
+            while not grow(k, n):
+                v = running.pop(); free(v); reqs[v]["done"] = 0; waiting.insert(0, v); evicted = True
+                notes.append(f"No free block. {v}, admitted last, gives up its memory and goes back to the queue.")
                 if v == k:
                     break
             if k not in running:
                 break
-            plan.append((k, n, "prompt" if r["done"] < r["prompt"] else "output", 0)); r["done"] += n; left -= n; i += 1
+            plan.append((k, n, kind)); left -= n; i += 1
         while waiting and left and not evicted:
-            k = waiting[0]; r = reqs[k]; hit = 0
-            if k == "C" and cached is not None and (owner[cached] or True):
-                hit = BLOCK; r["blocks"] = [cached]; owner[cached].add("C"); r["done"] = BLOCK
-            n = min(r["prompt"] + r["made"] - r["done"], left)
-            if not grow(n, r):
-                if hit:
-                    owner[cached].discard("C"); r.update(blocks=[], done=0)
+            k = waiting[0]; r = reqs[k]; total = r["prompt"] + r["made"]
+            hits = []
+            while (len(hits) + 1) * BLOCK < total and label(k, len(hits)) in mark:
+                hits.append(mark.index(label(k, len(hits))))
+            for h in hits:
+                if h in queue:
+                    queue.remove(h)
+                owner[h].add(k)
+            r["blocks"], r["done"] = list(hits), len(hits) * BLOCK
+            n = min(total - r["done"], left)
+            if not grow(k, n):
+                free(k); r["done"] = 0
                 break
-            waiting.pop(0); running.append(k); plan.append((k, n, "prompt", hit)); r["done"] += n; left -= n
-            if hit:
-                note = ("C starts with the same 4 tokens as A, so it reuses A's block instead of computing it." if step < 5 else
-                        "C returns. Its first block is still in memory, so only the other 6 tokens are computed again.")
-        if cached is None and reqs["A"]["done"] >= BLOCK:
-            cached = reqs["A"]["blocks"][0]
+            waiting.pop(0); running.append(k); plan.append((k, n, "prompt")); left -= n
+            if hits:
+                notes.append(f"{k} starts with the same {BLOCK} tokens as A, so it reuses A's block instead of computing it." if not r["made"] else
+                             f"{k} returns. {len(hits) * BLOCK} of its {total} tokens are still in memory, so only {n} are computed again.")
         gone = []
-        for k, n, kind, hit in plan:
+        for k, n, kind in plan:
             r = reqs[k]
             if r["done"] == r["prompt"] + r["made"]:
                 r["made"] += 1
                 if r["made"] == r["out"]:
                     gone.append(k)
-        if not note:
+        if not notes:
             names = lambda ks: ks[0] if len(ks) == 1 else ", ".join(ks[:-1]) + " and " + ks[-1]
             pr, ou = [p[0] for p in plan if p[2] == "prompt"], [p[0] for p in plan if p[2] == "output"]
             if ou:
-                note = f"{names(ou)} {'is' if len(ou) == 1 else 'are'} writing, so {'it gets' if len(ou) == 1 else 'each gets'} one token first."
+                notes.append(f"{names(ou)} {'is' if len(ou) == 1 else 'are'} writing, so {'it gets' if len(ou) == 1 else 'each gets'} one token first.")
             if pr:
-                note += (f" {names(pr)} fill{'s' if len(pr) == 1 else ''} the rest of the budget with prompt tokens." if ou
-                         else f"{names(pr)} fill the budget with prompt tokens. B's prompt is cut into pieces to fit.")
+                notes.append(f"{names(pr)} fill{'s' if len(pr) == 1 else ''} the rest of the budget with prompt tokens." if ou
+                             else f"{names(pr)} fill the budget with prompt tokens. B's prompt is cut into pieces to fit.")
             elif left:
-                note += f" {left} token slots stay empty."
-        snap = dict(step=step, waiting=list(waiting), plan=plan, note=note, pool=[sorted(o) for o in owner], made={k: r["made"] for k, r in reqs.items()}, gone=gone)
-        frames.append(snap)
+                notes.append(f"{left} token slots stay empty.")
+        frames.append(dict(step=step, waiting=list(waiting), plan=plan, pool=[sorted(o) for o in owner], made={k: r["made"] for k, r in reqs.items()}))
         for k in gone:
-            running.remove(k)
-            for b in reqs[k]["blocks"]:
-                owner[b].discard(k)
-            snap["note"] = snap["note"].rstrip() + f" {k} is finished and frees its memory."
+            running.remove(k); free(k)
+            notes.append(f"{k} is finished and frees its memory.")
+        frames[-1]["note"] = " ".join(notes)
         if not running and not waiting:
             break
     return frames
@@ -134,7 +151,7 @@ def scheduler_animation():
     s.heading("Every step, the scheduler fills one budget: writers first, then readers", "Toy model with the real rules: 8 tokens per step, 4 per memory block. On an H100 server the defaults are 8,192 and 64.")
     s.text(28, 100, "Waiting", 14, bold=True); s.text(200, 100, "This step's token budget", 14, bold=True); s.text(610, 100, "KV cache blocks on the GPU", 14, bold=True)
     s.legend([(C.COMPUTE, "prompt token"), (C.MEMORY, "output token")], 200, 212)
-    s.legend([(C.MEMORY, "in use"), (C.NETWORK, "shared")], 610, 268)
+    s.legend([(C.MEMORY, "in use"), (C.GOOD, "shared")], 610, 268)
     for i in range(BUDGET):
         s.rect(200 + i * 46, 116, 42, 62, C.SURFACE, C.WAIT, 1.2, 6, "4 3")
     for i in range(POOL):
@@ -149,14 +166,14 @@ def scheduler_animation():
         if not f["waiting"]:
             s.text(28, 138, "empty", 13.5, C.INK3)
         x = 0
-        for k, n, kind, hit in f["plan"]:
+        for k, n, kind in f["plan"]:
             for _ in range(n):
                 s.rect(200 + x * 46, 116, 42, 62, C.COMPUTE if kind == "prompt" else C.MEMORY, r=6)
                 s.text(221 + x * 46, 153, k, 17, "#ffffff", True, "middle"); x += 1
         for b, own in enumerate(f["pool"]):
             if own:
                 xx, yy = 610 + (b % 4) * 80, 116 + (b // 4) * 66
-                s.rect(xx, yy, 74, 58, C.NETWORK if len(own) > 1 else C.MEMORY, r=6)
+                s.rect(xx, yy, 74, 58, C.GOOD if len(own) > 1 else C.MEMORY, r=6)
                 s.text(xx + 37, yy + 35, " + ".join(own), 15, "#ffffff", True, "middle")
         for j, k in enumerate("ABC"):
             y = 292 + j * 26
@@ -164,8 +181,8 @@ def scheduler_animation():
             for t in range(f["made"][k]):
                 s.rect(112 + t * 20, y - 13, 17, 17, C.GOOD, r=4)
         s.rect(28, 366, 904, 40, C.PANEL, r=8); s.text(44, 391, f["note"], 14.5, C.INK, maxw=880)
-    s.frames(draw, len(fr), 2.2)
-    s.source(f"Source: simulation in scripts/viz/vllm_code.py, following v1/core/sched/scheduler.py in {V}.")
+    s.frames(draw, len(fr), 1.5)
+    s.source(f"Source: simulation in scripts/viz/vllm_code.py, following scheduler.py and block_pool.py in {V}.")
     s.save("anim/vllm-scheduler.svg")
 
 
@@ -213,7 +230,7 @@ def hash_chain():
         s.text(28, y + 30, name, 14, bold=True)
         for i, (t, h, st) in enumerate(cells):
             x = 170 + i * 196
-            c = {"done": C.MEMORY, "hit": C.NETWORK, "new": C.COMPUTE}[st]
+            c = {"done": C.MEMORY, "hit": C.GOOD, "new": C.COMPUTE}[st]
             s.rect(x, y, 176, 52, C.TINT[c], c, r=8); s.text(x + 88, y + 21, t, 12.5, C.INK, anchor="middle")
             s.text(x + 88, y + 41, h, 12.5, C.INK2, anchor="middle", mono=True)
             if i:
@@ -221,10 +238,10 @@ def hash_chain():
     row(88, "Request 1", [("system prompt, part 1", "hash 7f3a", "done"), ("system prompt, part 2", "hash c81e", "done"), ("question 1", "hash 02bd", "done")])
     row(190, "Request 2", [("system prompt, part 1", "hash 7f3a", "hit"), ("system prompt, part 2", "hash c81e", "hit"), ("question 2", "hash e94c", "new")])
     for i in range(2):
-        s.line(258 + i * 196, 188, 258 + i * 196, 142, C.NETWORK, 2, "5 4", arrow=True)
+        s.line(258 + i * 196, 188, 258 + i * 196, 142, C.GOOD, 2, "5 4", arrow=True)
     s.text(356, 170, "same fingerprint, so reuse", 12.5, C.INK2, anchor="middle")
     s.text(762, 214, "different text:", 13, C.INK2); s.text(762, 232, "compute only this", 13, C.INK2)
-    s.legend([(C.MEMORY, "already in memory"), (C.NETWORK, "reused"), (C.COMPUTE, "computed now")], 170, 274)
+    s.legend([(C.MEMORY, "already in memory"), (C.GOOD, "reused"), (C.COMPUTE, "computed now")], 170, 274)
     s.text(28, 308, "Freed blocks keep their fingerprint and wait in a queue. The one unused for longest is overwritten first. Only full blocks are shared by default.", 13, C.INK2, maxw=900)
     s.source(f"Source: {V}: docs/design/prefix_caching.md, v1/core/kv_cache_utils.py and block_pool.py. Fingerprints shown are invented; the real ones are SHA-256.")
     s.save("svg/vllm-hash-chain.svg")

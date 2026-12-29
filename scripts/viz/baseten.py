@@ -1,5 +1,6 @@
 """Pictures for the Baseten deep dive. Data: funding, milestones, benchmarks, gpu_prices; scores in data/calc/baseten_advantage.csv."""
 import csv
+import re
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
@@ -13,13 +14,13 @@ def timeline():
     N, M, X = C.COMPUTE, C.MONEY, C.NETWORK
     column_timeline("svg/baseten-timeline.svg", "Seven years: a slow start, one pivot, then a race", "Blue: product. Orange: funding. Violet: acquisition.",
                     "Timeline from the founding in 2019 to the Series G in December 2026.",
-                    [("bt-ms-02", "Founded in San Francisco by people who had met at Gumroad", X), ("bt-ms-03", "Closed beta of a tool for building machine-learning apps, with a drag-and-drop screen builder", N),
+                    [("bt-ms-02", "Founded in San Francisco by people who had met at Gumroad", C.INK2), ("bt-ms-03", "Closed beta of a tool for building machine-learning apps, with a drag-and-drop screen builder", N),
                      ("bt-ms-04", "Public beta and Series A", M), ("bt-ms-05", "Truss, its open-source packaging tool, appears", N), ("bt-ms-06", "Series B, $40M. The pitch is now inference", M),
-                     ("bt-ms-08", "Self-hosted and, soon after, hybrid deployment", N), ("bt-ms-11", "Model APIs and training", N), ("bt-ms-13", "Cache-aware routing with NVIDIA Dynamo", N),
+                     ("bt-ms-08", "Self-hosted and, soon after, hybrid deployment", N), ("bt-ms-28", "Series C, $75M", M), ("bt-ms-11", "Model APIs and training", N), ("bt-ms-29", "Series D, $150M", M), ("bt-ms-13", "Cache-aware routing with NVIDIA Dynamo", N),
                      ("bt-ms-14", "Buys Parsed, for model training after release", X), ("bt-ms-15", "Series E, $300M at $5B, with NVIDIA", M), ("bt-ms-17", "Hires the Inferless team", X),
                      ("bt-ms-20", "Series F, $1.5B at $11B and $13B", M), ("bt-ms-22", "GPU code written by AI agents goes into production", N), ("bt-ms-23", "Buys Blaxel, for agent sandboxes", X),
                      ("bt-ms-27", "Series G, $3B at $26B and $30B", M)],
-                    "Source: data/milestones.csv; company posts, SEC Form D and press releases, 2019 to December 2026.")
+                    "Source: data/milestones.csv; company posts and press releases, 2019 to December 2026.")
 
 
 def valuation():
@@ -36,7 +37,8 @@ def valuation():
             ax.plot([i - .25, i + .25], [low[r["funding_id"]]] * 2, color="white", lw=2)
             t = f"\\${low[r['funding_id']]}B and \\${v:g}B"
         ax.text(i, v + .7, t.replace("$", "\\$").replace("\\\\", "\\"), ha="center", fontweight="bold", fontsize=11)
-    ax.set_xticks(range(len(f)), [f"{r['round']}\n{K.MONTH(r['date'])}\n\\${float(r['amount_usd_m']):,.0f}M raised" for r in f], fontsize=9.5)
+    amt = lambda r: f"{float(r['amount_usd_m']) / 1000:g}B" if float(r["amount_usd_m"]) >= 1000 else f"{float(r['amount_usd_m']):.0f}M"
+    ax.set_xticks(range(len(f)), [f"{r['round']}\n{K.MONTH(r['date'])}\n\\${amt(r)} announced" for r in f], fontsize=9.5)
     ax.set_ylim(0, 34); ax.set_yticks(range(0, 31, 10), [f"\\${v}B" if v else "0" for v in range(0, 31, 10)]); ax.grid(axis="x", visible=False)
     K.save(fig, "charts/baseten-valuation.svg", "Source: data/funding.csv. Series B to D values are press reports (grade E); E is a company post (C); F and G are company releases (D). White line: lower-priced tranche.",
            "Baseten valuation by funding round", "Valuation: about 200 million dollars in March 2024, 825 million, 2.15 billion, 5 billion, 11 and 13 billion, then 26 and 30 billion in December 2026.")
@@ -47,8 +49,8 @@ def stack():
     s.heading("Baseten owns the middle: the engines are shared and the chips are rented", "Only parts that Baseten or a supplier has documented")
     s.box(28, 80, 904, 44, "Customers: apps, coding tools, health-care software, model labs", "", C.INK)
     zones = [(140, C.COMPUTE, "Private", "Baseten's own code", [("Capacity manager", "one pool across many clouds"), ("Tuned engine", "custom kernels and patches; some written by AI agents"), ("Speculation engine", "draft models trained on live traffic"), ("Router, Loops, Sandboxes", "model choice, training, agents")]),
-             (258, C.INK2, "Open source", "anyone can use it", [("vLLM, SGLang, TensorRT-LLM", "the base engines, picked per model"), ("NVIDIA Dynamo", "cache-aware routing, prefill and decode split"), ("ModelOpt, Outlines", "4-bit formats, structured output"), ("Truss", "Baseten's own packaging tool, MIT licence")]),
-             (376, C.MONEY, "Rented", "paid to others", [("20+ clouds, 100+ clusters", "company figure, December 2026"), ("AWS, Google, Nebius, Vultr", "named suppliers"), ("WhiteFiber", "1,392 B300 GPUs for 36 months"), ("ChronoScale", "about 4 MW for three years")])]
+             (258, C.INK2, "Open source", "anyone can use it", [("vLLM, SGLang, TensorRT-LLM", "the base engines, picked per model"), ("NVIDIA Dynamo", "cache-aware routing, prefill and decode split"), ("ModelOpt, Outlines", "4-bit formats, structured output"), ("Truss", "Baseten's own packaging tool, MIT license")]),
+             (376, C.MONEY, "Rented", "paid to others", [("20+ clouds, 100+ clusters", "company figure, December 2026"), ("AWS, Google, Nebius, Vultr", "named suppliers"), ("WhiteFiber", "1,392 B300 GPUs for 36 months"), ("ChronoScale", "about 4 MW for three years, if financing is found")])]
     for y, c, t, u, parts in zones:
         s.rect(28, y, 904, 106, C.TINT.get(c, C.PANEL), c)
         s.text(44, y + 46, t, 16, bold=True); s.text(44, y + 66, u, 12.5, C.INK2)
@@ -88,7 +90,7 @@ def gpu_prices():
             ax.scatter([v], [yi + dy], marker=m, s=z, color=c, edgecolors="white", linewidths=1.2, zorder=4 if n == "Baseten" else 3)
             if n == "Baseten":
                 ax.text(v, yi - .34, f"\\${v:.2f}", ha="center", fontweight="bold", fontsize=11)
-    ax.scatter([4.52], [0], marker="|", s=420, color=C.MONEY, linewidths=3); ax.text(4.52, -.34, "\\$4.52, WhiteFiber to Baseten,\n3-year order (derived)", ha="center", va="center", fontsize=9.5, color=C.INK2)
+    ax.scatter([4.52], [0], marker="|", s=260, color=C.MONEY, linewidths=3); ax.text(4.52, -.38, "\\$4.52, WhiteFiber to Baseten,\n3-year order (derived)", ha="center", va="center", fontsize=9.5, color=C.INK2)
     ax.set_yticks(range(3), ["B300", "B200", "H100"], fontweight="bold"); ax.set_ylim(-.62, 2.45); ax.set_xlim(2.4, 20); ax.xaxis.set_major_formatter(lambda v, _: f"\\${v:.0f}"); ax.grid(axis="y", visible=False)
     h = [K.plt.Line2D([], [], marker=m, color=c, ls="", ms=8, label=n) for n, m, c, _ in provs]
     fig.legend(handles=h, loc="upper left", bbox_to_anchor=(.02, .845), ncols=7, fontsize=9.5, handletextpad=.2, columnspacing=1.2)
@@ -98,15 +100,26 @@ def gpu_prices():
 
 def ranks():
     r = {q["benchmark_id"]: q for q in K.rows("benchmarks.csv")}
-    items = [("GLM-5.3, Fast tier", 1, 27, "bt-bm-06"), ("DeepSeek V4.1 Flash 1214, Fast tier", 4, 28, "bt-bm-01"), ("GLM-5.4", 14, 18, "bt-bm-04"), ("Kimi K3.1 Pro", 15, 23, "bt-bm-05"), ("DeepSeek V4.1 Flash 1214, standard", 18, 28, "bt-bm-02")]
-    assert all(i[3] in r for i in items)
-    fig, ax = K.figure("Baseten leads on some models and trails on others", "Rank among measured providers on 29 December 2026. Left is fastest.", h=4.4, left=.34, bottom=.2, right=.93)
-    for i, (n, k, tot, _) in enumerate(items[::-1]):
-        ax.scatter(range(1, tot + 1), [i] * tot, s=26, color=C.GRID, zorder=2); ax.scatter([k], [i], s=150, color=C.COMPUTE, edgecolors="white", linewidths=1.5, zorder=3)
-        ax.text(k, i + .27, f"{k} of {tot}", ha="center", fontweight="bold", fontsize=10.5)
-    ax.set_yticks(range(5), [q[0] for q in items[::-1]]); ax.set_xticks([1, 10, 20, 28], ["1st", "10th", "20th", "28th"]); ax.grid(False); ax.set_ylim(-.5, 4.6); ax.set_xlim(-.4, 29); ax.spines["left"].set_visible(False)
-    K.save(fig, "charts/baseten-ranks.svg", "Source: Artificial Analysis provider pages, methodology 3.0; ranks are our count. GLM-5.3 is ranked on seconds to the first answer token, the others on minutes per benchmark task. Chips and precision mostly not disclosed.",
-           "Baseten rank by model on an independent benchmark", "Baseten ranks 1 of 27 on GLM-5.3 Fast, 4 of 28 on DeepSeek V4.1 Flash Fast, 14 of 18 on GLM-5.4, 15 of 23 on Kimi K3.1 Pro and 18 of 28 on DeepSeek standard.")
+    ids = [("bt-bm-03", "DeepSeek V4.1 Flash 1017, Fast"), ("bt-bm-01", "DeepSeek V4.1 Flash 1214, Fast"), None, ("bt-bm-07", "Beam 1.0"), ("bt-bm-19", "GLM-5.3-Flash"),
+           ("bt-bm-18", "DeepSeek V4.1 Flash 1017"), ("bt-bm-02", "DeepSeek V4.1 Flash 1214"), ("bt-bm-05", "Kimi K3.1 Pro"), ("bt-bm-04", "GLM-5.4")]
+    fig, ax = K.figure("Fast tiers rank near the front; most standard tiers do not", "Baseten's place among all measured endpoints for each model, 29 December 2026. Left is best.", h=6.4, left=.31, bottom=.12, right=.95, top=.8)
+    n = len(ids); alts = []
+    for i, item in enumerate(ids):
+        y = n - 1 - i
+        if item is None:
+            continue
+        k, tot = map(int, re.search(r"Rank (\d+) of (\d+)", r[item[0]]["baseline"]).groups()); c, tot2 = map(int, re.search(r"(\d+)\w\w lowest of (\d+)", r[item[0]]["notes"]).groups())
+        assert tot == tot2, item
+        ax.scatter(range(1, tot + 1), [y] * tot, s=20, color=C.GRID, zorder=2)
+        up = .13 if abs(k - c) < 1 else 0
+        ax.scatter([k], [y + up], s=120, color=C.COMPUTE, edgecolors="white", linewidths=1.4, zorder=4); ax.scatter([c], [y - up], s=95, marker="D", color=C.MONEY, edgecolors="white", linewidths=1.4, zorder=3)
+        ax.text(k, y + .22 + up, f"{k}", ha="center", va="bottom", fontweight="bold", fontsize=10); ax.text(c, y - .22 - up, f"{c}", ha="center", va="top", fontsize=10)
+        ax.text(tot + .7, y, f"of {tot}", va="center", fontsize=9.5, color=C.INK2); alts.append(f"{item[1]}: speed {k}, cost {c}, of {tot}")
+    ax.axhline(n - 3, color=C.INK2, lw=1, ls=(0, (6, 4))); ax.text(29.9, n - 3 + .1, "Fast tiers above", ha="right", va="bottom", fontsize=9.5, color=C.INK2); ax.text(29.9, n - 3 - .1, "standard tiers below", ha="right", va="top", fontsize=9.5, color=C.INK2)
+    ax.set_yticks([n - 1 - i for i, q in enumerate(ids) if q], [q[1] for q in ids if q]); ax.set_xticks([1, 10, 20, 28], ["1st", "10th", "20th", "28th"]); ax.grid(False); ax.set_ylim(-.65, n - .35); ax.set_xlim(-.2, 30.4); ax.spines["left"].set_visible(False)
+    fig.legend(handles=[K.plt.Line2D([], [], marker="o", color=C.COMPUTE, ls="", ms=9, label="Speed rank (minutes per task)"), K.plt.Line2D([], [], marker="D", color=C.MONEY, ls="", ms=8, label="Cost rank (dollars per task)")], loc="upper left", bbox_to_anchor=(.02, .872), ncols=2, fontsize=10)
+    K.save(fig, "charts/baseten-ranks.svg", "Source: Artificial Analysis provider pages, methodology 3.0; ranks are our count. Shown: all eight Baseten endpoints with minutes per task on the pages we opened. Chips mostly not disclosed.",
+           "Baseten speed and cost rank by model on an independent benchmark", "; ".join(alts))
 
 
 def zed():
@@ -124,13 +137,13 @@ def zed():
 def advantage():
     with (K.ROOT / "data/calc/baseten_advantage.csv").open() as f:
         a = list(csv.DictReader(f))
-    fig, ax = K.figure("Strong on money and customers, weaker on what a rival could not copy", "Advantage test, 0 to 5. Scores are this repo's judgment from public evidence.", h=4.9, left=.33, bottom=.12, right=.95)
+    fig, ax = K.figure("Customer ties are the clearest strength; little is hard to copy", "Advantage test, 0 to 5. 0 none, 1 weak, 2 some, 3 clear but copyable, 4 strong, 5 hard to copy with proof.", h=4.9, left=.33, bottom=.12, right=.95)
     a.sort(key=lambda r: float(r["score"]))
     for i, r in enumerate(a):
         v = float(r["score"]); ax.barh(i, v, height=.5, color=C.INK2 if v >= 3 else C.WAIT); ax.text(v + .07, i, f"{v:g}", va="center", fontweight="bold")
     ax.axvline(3, color=C.INK2, lw=1.5, ls=(0, (6, 4))); ax.text(3.06, -.72, "3 = clear, but copyable", fontsize=9.5, color=C.INK2, va="center")
     ax.set_yticks(range(len(a)), [r["factor"] for r in a]); ax.set_xlim(0, 5); ax.set_ylim(-1, len(a) - .4); ax.grid(axis="y", visible=False)
-    K.save(fig, "charts/baseten-advantage.svg", "Source: data/calc/baseten_advantage.csv, 29 December 2026.", "Advantage scores for Baseten",
+    K.save(fig, "charts/baseten-advantage.svg", "Source: this repo's judgment from public evidence, data/calc/baseten_advantage.csv, 29 December 2026.", "Advantage scores for Baseten",
            "; ".join(f"{r['factor']} {r['score']}" for r in reversed(a)))
 
 

@@ -22,7 +22,7 @@ Follow one request: API route → tokenizer → engine queue → scheduler → m
 Use the headings in `data/templates.yml`. Notes:
 
 - **History:** founders, first release, turning points, rewrites, and mistakes the team admitted. Prove dates with tags, uploads or posts.
-- **Core idea:** one annotated excerpt under 25 lines, with link and licence. Explain it in plain English above the code.
+- **Core idea:** one annotated excerpt under 25 lines, with link and license. Explain it in plain English above the code.
 - **Support table:** all 16 techniques. "Since" only when a release note or the history proves it; otherwise write "not checked".
 - **Setup guide:** one sensible starting command and the ten settings that matter, each with its default **at this version** and what it trades.
 - **Performance evidence:** independent first. Give conditions. Include a result where it loses.

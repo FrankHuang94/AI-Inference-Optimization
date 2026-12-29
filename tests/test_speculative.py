@@ -51,14 +51,17 @@ class TestSpeculative(unittest.TestCase):
         import speculation_cost
         d = speculation_cost.run()
         page = (ROOT / "docs/part-2-techniques/cards/2.07-speculative-decoding.md").read_text()
-        for t in ("slow", "fast"):
-            self.assertIn(f"${d[t]['usd_per_mtok_off']:.2f} → ${d[t]['usd_per_mtok_on']:.2f}", page)
-            self.assertIn(f"{d[t]['tokens_per_chip_off']:,.0f} → {d[t]['tokens_per_chip_on']:,.0f}", page)
-        self.assertIn(f"costs {d['fast_premium_off']:.1f} times a slow one; with it, {d['fast_premium_on']:.1f} times", page)
-        e = lab.expected_tokens(.75, 7)
-        for v in (e, e / 1.105):
-            self.assertIn(f"**{v:.1f}", page)
-        self.assertIn(f"**{e / (1.105 + 7 * .5):.2f} times**", page)
+        q = d["Qwen3.5 397B"]
+        for i in (0, -1):
+            x = q["points"][i]
+            self.assertIn(f"| {x['out_off']} → {x['out_on']} | ${x['usd_off']:.2f} → ${x['usd_on']:.2f} |", page)
+        self.assertIn(f"costs {q['fast_penalty_off']:.1f} times a slow one. With it, {q['fast_penalty_on']:.1f} times", page)
+        g = d["GLM-5"]
+        self.assertIn(f"{g['fast_penalty_off']:.1f} times falls to {g['fast_penalty_on']:.1f}", page)
+        self.assertAlmostEqual(q["fast_on_vs_slow_off"], 1, delta=.1)
+        e, cost = lab.expected_tokens(.75, 7), 1 + 7 * .02
+        for v in (f"**{e:.1f}**", f"**{cost:.2f}**", f"**{e / cost:.1f} times**", f"**{e / (cost + 7 * .5):.2f} times**"):
+            self.assertIn(v, page)
 
 
 if __name__ == "__main__":
