@@ -22,7 +22,7 @@ def anatomy():
         s.text((x0 + x1) / 2, yy - 10 if up else yy + 20, label, 14, bold=True, anchor="middle")
         if note:
             s.text((x0 + x1) / 2, yy + 37 if not up else yy - 28, note, 12.5, C.INK2, anchor="middle")
-    span(60, 389, 128, "Time to first token", "")
+    span(60, 343, 128, "Time to first token", "")
     span(576, 619, 128, "Time per output token", "")
     span(60, 896, 230, "Total time", "", up=False)
     s.box(60, 276, 196, 62, "Speed for each user", "1 ÷ time per output token", C.MEMORY, size=13.5, fill="#ffffff"); s.box(273, 276, 196, 62, "Throughput", "all users' tokens each second", C.COMPUTE, size=13.5, fill="#ffffff")
@@ -32,18 +32,21 @@ def anatomy():
 
 
 def one_pair():
-    items = [(n, round(K.bench(b, "gain_x"), 1 if n[0] != "3" or n == "330" else 0)) for n, b in (("200 tokens a second for each user", "w-bm-11"), ("330", "w-bm-12"), ("387, the point in the headline", "w-bm-13"), ("500", "w-bm-13b"))]
-    fig, ax = K.figure("One pair of chips, one day, four honest answers: 3 times or 81 times", "Vera Rubin against GB300, tokens per chip with cached input counted, at four speeds for the user", h=4.3, left=.33, bottom=.17, right=.93)
-    for i, (n, v) in enumerate(items[::-1]):
-        ax.barh(i, v, height=.55, color=C.COMPUTE if v != 59 else C.BAD); ax.text(v + 1.2, i, f"{v:g}×", va="center", fontweight="bold")
-    ax.set_yticks(range(4), [q[0] for q in items[::-1]]); ax.set_xlim(0, 92); ax.xaxis.set_major_formatter(lambda v, _: f"{v:.0f}×" if v else "0"); ax.grid(axis="y", visible=False)
-    K.save(fig, "charts/claim-one-pair.svg", "Source: this repo's calculation from the public InferenceX interface, runs of November 2026, preview hardware; the claim is from the vLLM blog, 12 November 2026. Rows w-bm-11 to w-bm-13 in data/benchmarks.csv.",
-           "Ratio of two systems at four speeds per user", "; ".join(f"{n}: {v} times" for n, v in items))
+    sp = [("200", "w-bm-11", "w-bm-11c"), ("330", "w-bm-12", "w-bm-12c"), ("387", "w-bm-13", "w-bm-13c"), ("500", "w-bm-13b", "w-bm-13d")]
+    v = [(s, K.bench(a, "gain_x"), K.bench(b, "gain_x")) for s, a, b in sp]
+    fig, ax = K.figure("One pair of racks, one day: 3 times or 81, depending on speed and software", "How many times more tokens a chip in the new rack handled, at four speeds for the user", h=5.0, left=.2, bottom=.17, right=.95, top=.76)
+    for i, (s, a, b) in enumerate(v[::-1]):
+        ax.barh(i + .19, a, height=.34, color=C.TINT[C.COMPUTE], edgecolor=C.COMPUTE, lw=1); ax.barh(i - .19, b, height=.34, color=C.COMPUTE)
+        ax.text(a + 1, i + .19, f"{a:g}×" + ("  the headline" if s == "387" else ""), va="center", fontsize=10.5, fontweight="bold"); ax.text(b + 1, i - .19, f"{b:g}×", va="center", fontsize=10.5, fontweight="bold")
+    ax.set_yticks(range(4), [f"{s} tokens/s" for s, *_ in v[::-1]]); ax.set_xlim(0, 96); ax.xaxis.set_major_formatter(lambda x, _: f"{x:.0f}×" if x else "0"); ax.grid(axis="y", visible=False)
+    fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, facecolor=f, edgecolor=C.COMPUTE, label=l) for f, l in ((C.TINT[C.COMPUTE], "Old rack with the software used in the headline"), (C.COMPUTE, "Old rack with its best public software"))], loc="upper left", bbox_to_anchor=(.02, .85), ncols=2, fontsize=10)
+    K.save(fig, "charts/claim-one-pair.svg", "Source: this repo's calculation from the public InferenceX interface: Vera Rubin run of 13 November 2026 (preview hardware), GB300 runs of 20 October. DeepSeek V4.1 Flash, agent traffic, cached input counted, 90th-percentile speeds. Rows w-bm-11 to 13d.",
+           "Ratio of two racks at four speeds, against two software setups", "; ".join(f"at {s} tokens a second: {a:g} times against the headline's setup, {b:g} against the best" for s, a, b in v))
 
 
 def dumbbell():
     # headline, fuller picture, note. Every pair is sourced in the table on the page.
-    items = [("Rack against H100 (2024)", 30, 18, "same number format on both sides"), ("Continuous batching (2023)", 23, 5.5, "against the best older engine"), ("Rack against one server, video (2026)", 9, 1.17, "divided by the number of chips"),
+    items = [("Rack against older chips (2024)", 30, 18, "same number format, simulated"), ("Continuous batching (2023)", 23, 5.5, "against the best older engine"), ("Rack against one server, video (2026)", 9, 1.17, "divided by the number of chips"),
              ("New rack, image questions (2026)", 3.7, 1.8, "with no speed limit"), ("Rack against H100 (2026)", 98, 9.7, "per dollar, at 40 tokens a second")]
     fig, ax = K.figure("The headline and the fuller picture are often several times apart", "Claimed gain (red) and what a second look shows (blue). Each mark is ten times the last.", h=5.0, left=.32, bottom=.15, right=.95)
     for i, (n, a, b, w) in enumerate(items[::-1]):
@@ -71,7 +74,7 @@ def goodput():
 
 def checklist():
     s = SVG(960, 352, "Eight questions to ask of any speed claim", "Which point on the curve, which tokens, same number format, who tuned the baseline, per user or per chip or per dollar, which prompts, measured or projected, and are the answers still right.")
-    s.heading("Eight questions that settle most speed claims", "If a claim cannot answer the first four, give it no weight")
+    s.heading("Eight questions that settle most speed claims", "If a claim cannot answer the first four, give it little weight")
     q = [("1  Which point?", "Show the ratio at two other speeds"), ("2  Which tokens?", "Output only, or cached input too"), ("3  Same number format?", "4-bit against 8-bit is not one change"), ("4  Who tuned the baseline?", "Version, date and settings"),
          ("5  Per what?", "User, chip, watt or dollar"), ("6  Which prompts?", "Length, reuse, and arrival pattern"), ("7  Measured, and for sale?", "Or projected, or a preview"), ("8  Still right?", "Was answer quality checked?")]
     for i, (a, b) in enumerate(q):

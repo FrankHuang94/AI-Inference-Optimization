@@ -22,8 +22,8 @@
 <rect x="806.0" y="150.0" width="43.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
 <rect x="852.0" y="150.0" width="43.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
 <text x="621.0" y="212.0" font-size="12.5" fill="#555555" text-anchor="middle" >write the answer, one token at each step</text>
-<path d="M60,123 L60,133 M60,128 L389,128 M389,123 L389,133" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" />
-<text x="224.5" y="118.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Time to first token</text>
+<path d="M60,123 L60,133 M60,128 L343,128 M343,123 L343,133" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" />
+<text x="201.5" y="118.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Time to first token</text>
 <path d="M576,123 L576,133 M576,128 L619,128 M619,123 L619,133" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" />
 <text x="597.5" y="118.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Time per output token</text>
 <path d="M60,225 L60,235 M60,230 L896,230 M896,225 L896,235" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" />

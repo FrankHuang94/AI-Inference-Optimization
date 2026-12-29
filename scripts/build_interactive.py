@@ -22,7 +22,7 @@ num = lambda v: float(v) if v not in ("", None) else None
 
 def models():
     """Models with a published configuration. Cache size per token follows the attention type."""
-    return [dict(id=r["model_id"], name=r["name"], params=num(r["total_params_b"]), active=num(r["active_params_b"]), kv=num(r["kv_bytes_per_token"]), width=num(r["attn_width"]),
+    return [dict(id=r["model_id"], name=r["name"], params=num(r["total_params_b"]), active=num(r["active_params_b"]), kv=num(r["kv_bytes_per_token"]), fixed=num(r["kv_fixed_bytes"]) or 0, width=num(r["attn_width"]),
                  bytes=num(r["bytes_per_weight"]), context=num(r["context_tokens"]), kind=r["attention"], simple=r["simple_formula"], url=r["source_url"]) for r in rows("models.csv")]
 
 
@@ -35,8 +35,11 @@ def chips():
 
 
 def events():
-    return [dict(id=r["milestone_id"], d=r["date"], e=r["event"], t=r["type"], o=r["organization"], s=r["significance"], b=r["built_on"], q=r["technique_id"], u=r["source_url"], g=r["evidence"])
-            for r in sorted(rows("milestones.csv"), key=lambda r: r["date"])]
+    rs = [r for r in rows("milestones.csv") if r["technique_id"] or not r["milestone_id"].startswith("bt-ms-")]      # Baseten's corporate events belong to its own page
+    name = {r["milestone_id"]: r["event"].split(":")[0] for r in rows("milestones.csv")}
+    built = lambda s: "; ".join(name.get(x.strip(), x.strip()) for x in s.split(";") if x.strip())
+    return [dict(id=r["milestone_id"], d=r["date"], e=r["event"], t=r["type"], o=r["organization"], s=r["significance"], b=built(r["built_on"]), q=r["technique_id"], u=r["source_url"], g=r["evidence"])
+            for r in sorted(rs, key=lambda r: r["date"])]
 
 
 def curve():
@@ -45,7 +48,14 @@ def curve():
     return sorted((dict(n=int(q["concurrency"]), u=num(q["speed_per_user_tps"]), first=num(q["ttft_median_s"]), cost=num(q["cost_usd_per_mtok_total"])) for q in r), key=lambda q: q["n"])
 
 
-DATA = {"CURVE": curve, "MODELS": models, "CHIPS": chips, "EVENTS": events}
+def read_time():
+    """A fixed start and a cost for each prompt token, from two measured prompt lengths on the same idle machine (seconds)."""
+    t8, t1 = (num([q for q in rows("curves.csv") if q["curve_id"] == c and q["concurrency"] == "1"][0]["ttft_median_s"]) for c in ("f-cv-m25-h200", "f-cv-m25-h200-short"))
+    per = (t8 - t1) / (.9 * (8192 - 1024))
+    return dict(start=round(t1 - .9 * 1024 * per, 4), per=round(per, 9))
+
+
+DATA = {"READ": read_time, "CURVE": curve, "MODELS": models, "CHIPS": chips, "EVENTS": events}
 
 
 def build(p):

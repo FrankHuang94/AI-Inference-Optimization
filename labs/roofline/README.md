@@ -27,7 +27,7 @@ On a four-processor cloud server the shared read did about 12 times more arithme
 
 | Here | In a real server |
 |---|---|
-| Peak speeds from data sheets | 20% to 81% of memory speed in published measurements |
+| Peak speeds from data sheets | 27% to 81% of memory speed in published measurements |
 | Reading and writing never overlap | Engines mix chunks of prompts with writing |
 | One chip | Many chips that wait for each other |
 | No launching, sampling or scheduling time | On fast chips these can take over half of a small step |

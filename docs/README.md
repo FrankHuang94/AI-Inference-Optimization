@@ -13,9 +13,9 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
-| 0.1 | [The one-page map](../docs/part-0-start-here/0.1-one-page-map.md) | draft | 2 |
-| 0.2 | [The life of one request](../docs/part-0-start-here/0.2-life-of-one-request.md) | draft | 2 |
-| 0.3 | [How to read a performance claim](../docs/part-0-start-here/0.3-reading-performance-claims.md) | draft | 2 |
+| 0.1 | [The one-page map](../docs/part-0-start-here/0.1-one-page-map.md) | finished | 2 |
+| 0.2 | [The life of one request](../docs/part-0-start-here/0.2-life-of-one-request.md) | finished | 2 |
+| 0.3 | [How to read a performance claim](../docs/part-0-start-here/0.3-reading-performance-claims.md) | finished | 2 |
 
 ### Part 1. Foundations
 
@@ -23,11 +23,11 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
-| 1.1 | [Prefill and decode](../docs/part-1-foundations/1.1-prefill-and-decode.md) | draft | 2 |
-| 1.2 | [Memory, bandwidth and the roofline](../docs/part-1-foundations/1.2-memory-bandwidth-roofline.md) | draft | 2 |
-| 1.3 | [The KV cache](../docs/part-1-foundations/1.3-kv-cache.md) | draft | 2 |
-| 1.4 | [Batching and the speed-against-cost curve](../docs/part-1-foundations/1.4-batching-speed-cost.md) | draft | 2 |
-| 1.5 | [Workloads](../docs/part-1-foundations/1.5-workloads.md) | draft | 2 |
+| 1.1 | [Prefill and decode](../docs/part-1-foundations/1.1-prefill-and-decode.md) | finished | 2 |
+| 1.2 | [Memory, bandwidth and the roofline](../docs/part-1-foundations/1.2-memory-bandwidth-roofline.md) | finished | 2 |
+| 1.3 | [The KV cache](../docs/part-1-foundations/1.3-kv-cache.md) | finished | 2 |
+| 1.4 | [Batching and the speed-against-cost curve](../docs/part-1-foundations/1.4-batching-speed-cost.md) | finished | 2 |
+| 1.5 | [Workloads](../docs/part-1-foundations/1.5-workloads.md) | finished | 2 |
 
 ### Part 2. Optimization techniques
 
@@ -35,7 +35,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
-| 2.0 | [How inference got fast: a history](../docs/part-2-techniques/2.00-history.md) | draft | 2 |
+| 2.0 | [How inference got fast: a history](../docs/part-2-techniques/2.00-history.md) | finished | 2 |
 | 2.1 | Kernels, compilers and graph optimization | planned | 3 |
 | 2.2 | Efficient attention designs | planned | 3 |
 | 2.3 | Prefix caching and cache reuse | planned | 3 |

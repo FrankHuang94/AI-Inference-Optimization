@@ -31,13 +31,14 @@ def kv_bytes_latent(layers: int, latent_dim: int, rope_dim: int, bytes_per_numbe
     return layers * (latent_dim + rope_dim) * bytes_per_number
 
 
-def cache_gb(bytes_per_token: float, context: int, users: int = 1) -> float:
-    return bytes_per_token * context * users / 1e9
+def cache_gb(bytes_per_token: float, context: int, users: int = 1, fixed: float = 0) -> float:
+    """`fixed`: bytes that each conversation holds whatever its length, for models that mix in linear layers."""
+    return (bytes_per_token * context + fixed) * users / 1e9
 
 
-def users_that_fit(memory_gb: float, weights_gb: float, bytes_per_token: float, context: int, reserve: float = .1) -> int:
+def users_that_fit(memory_gb: float, weights_gb: float, bytes_per_token: float, context: int, reserve: float = .1, fixed: float = 0) -> int:
     """Requests that fit beside the weights after `reserve` of memory is set aside for working space."""
-    return max(0, int((memory_gb * (1 - reserve) - weights_gb) * 1e9 // (bytes_per_token * context)))
+    return max(0, int((memory_gb * (1 - reserve) - weights_gb) * 1e9 // (bytes_per_token * context + fixed)))
 
 
 # ---------------------------------------------------------------- a tiny transformer, with random weights

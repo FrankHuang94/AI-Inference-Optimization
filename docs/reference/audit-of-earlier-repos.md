@@ -2,26 +2,26 @@
 
 Seven earlier repositories cover some of the same ground. This repo links to them instead of repeating them, but only after checking. This page records what was checked, what was wrong, and what has gone out of date. **The earlier repositories were read only. Nothing in them was changed.**
 
-**Status, 29 December 2026: complete for the two inference repositories, selective for the other five.**
+**Status, 29 December 2026: 117 of the 123 pages in the two inference repositories were read in full. The six not read are interview-question pages. The other five repositories were checked selectively.**
 
 ## Result
 
 <!-- overview:start -->
 | Repository | Pages checked | Safe to link | With notes | Do not link | Errors | Outdated | No source found |
 |---|---|---|---|---|---|---|---|
-| `ai_inference_claude` | 96 | 16 | 65 | 15 | 136 | 36 | 20 |
+| `ai_inference_claude` | 96 | 16 | 65 | 15 | 135 | 36 | 20 |
 | `vllm_sglang_claude` | 21 | 0 | 13 | 8 | 120 | 58 | 24 |
 | `model_quantization_claude` | 7 | 2 | 4 | 1 | 7 | 0 | 3 |
-| `ML_AI_Algorithm_Calude_Sonet_5` | 6 | 4 | 2 | 0 | 10 | 1 | 2 |
+| `ML_AI_Algorithm_Calude_Sonet_5` | 6 | 4 | 2 | 0 | 9 | 1 | 2 |
 | `datacenter_networking_claude` | 5 | 1 | 3 | 1 | 3 | 3 | 4 |
-| `nvidia_deep_dive_claude` | 6 | 4 | 2 | 0 | 5 | 0 | 2 |
+| `nvidia_deep_dive_claude` | 6 | 4 | 2 | 0 | 5 | 0 | 1 |
 | `custom_asic_claude_opus` | 6 | 0 | 1 | 5 | 10 | 2 | 2 |
-| **Total** | **147** | **27** | **90** | **30** | **291** | **100** | **57** |
+| **Total** | **147** | **27** | **90** | **30** | **289** | **100** | **56** |
 <!-- overview:end -->
 
 "With notes" means the page is worth reading if you keep its last column in mind. "No source found" means we could not confirm a claim. It does not mean the claim is false.
 
-**Why so many?** Both inference repositories were written in June 2026 without a single source link. Their explanations are mostly sound, and their numbers are not reliable. The errors cluster in quoted results, settings and hardware figures. Every finding is in [`data/audit_findings.csv`](../../data/audit_findings.csv), and every page verdict in [`data/audit_pages.csv`](../../data/audit_pages.csv).
+**Why so many?** Both inference repositories were written in June 2026 without source links, although many pages name a paper and its arXiv number. Their explanations are mostly sound, and their numbers are not reliable. The errors cluster in quoted results, settings and hardware figures. The totals count places, not separate mistakes: one error that appears in three pages counts three times. Every finding is in [`data/audit_findings.csv`](../../data/audit_findings.csv), and every page verdict in [`data/audit_pages.csv`](../../data/audit_pages.csv).
 
 ## Mistakes that repeat across pages
 
@@ -33,7 +33,7 @@ If you remember one part of this audit, make it this list.
 | 2 | Sarathi-Serve cuts the slowest waits by 2.6 to 5 times | Its headline is 2.6 to 5.6 times more *capacity* under a delay limit | [arXiv 2403.02310](https://arxiv.org/abs/2403.02310) |
 | 3 | Mixture-of-experts models do more arithmetic for each byte | They read less and split the batch, so each expert sees fewer tokens. They need larger batches | [DeepSeek, day 6](https://github.com/deepseek-ai/open-infra-index) |
 | 4 | Experts must stay inside one group of fast links; DeepSeek used 128 GPUs and DualPipe | DeepSeek serves across machines: 32 GPUs to read and 144 to write. DualPipe is a training method | Same |
-| 5 | Only SGLang reuses branching prompts; vLLM needs an exact whole match | Both match exact openings, block by block, and both reuse branches | [vLLM design notes](https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/docs/design/prefix_caching.md) |
+| 5 | Only SGLang reuses branching prompts; vLLM reuses only one straight opening | Both match exact openings, block by block, and both reuse branches | [vLLM design notes](https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/docs/design/prefix_caching.md) |
 | 6 | Compressing the cache breaks reuse | Matching uses fingerprints of the tokens, not of the stored numbers | Same |
 | 7 | Lower SGLang's `--mem-fraction-static` to get more cache | Raise it. The setting covers the weights *plus* the cache | SGLang 1.0.1 source |
 | 8 | FlashAttention makes memory traffic grow in a straight line | Traffic still grows with the square of the length, up to nine times less of it. Memory *use* grows in a straight line | [arXiv 2205.14135](https://arxiv.org/abs/2205.14135) |
@@ -43,7 +43,7 @@ If you remember one part of this audit, make it this list.
 | 12 | Hugging Face TGI is a sensible default | In maintenance mode since 11 December 2025 | [Project page](https://github.com/huggingface/text-generation-inference) |
 | 13 | Splitting reading from writing cuts cost 2 to 3 times | We found no source. The claim appears in five chapters | None |
 
-Rows 1 to 6 and 8 to 10 were wrong when written. Rows 11 and 12 were already out of date in June 2026.
+Rows 1 to 10 were wrong when written. Rows 11 and 12 were already out of date in June 2026.
 
 **Settings that no longer exist in vLLM** still appear in many chapters: `--num-scheduler-steps`, `--speculative-model`, `--swap-space`, `--preemption-mode` and the `guided_*` options. Alerts built on `vllm:gpu_cache_usage_perc` stay silent, because the measure is now called `vllm:kv_cache_usage_perc`.
 
@@ -254,7 +254,7 @@ Links open the current version of each older page.
 Medium and low findings are only in the data file.
 
 <!-- high:start -->
-<details><summary><code>ai_inference_claude</code>: 63 serious findings</summary>
+<details><summary><code>ai_inference_claude</code>: 62 serious findings</summary>
 
 | Id | Page | Kind | It says | What we found | Source |
 |---|---|---|---|---|---|
@@ -313,7 +313,6 @@ Medium and low findings are only in the data file.
 | AII-145 | `05_kv_cache_management_at_1M_tokens` | error | KV per token = base / (GQA factor x MLA factor x quantization factor) | GQA and MLA are alternatives, so their factors cannot be multiplied. DeepSeek-R1 (MLA) needs 70 KB per token against 328 KB for a 70B GQA model, both at 2 bytes | [link](https://arxiv.org/abs/2405.04434) |
 | AII-150 | `00_long_chain_of_thought_serving` | error | R1: 50k-token KV per request capped the batch at a handful | R1 uses MLA: 61 layers x 576 values x 2 bytes = 70 KB per token, so 50k tokens is 3.5 GB. After FP8 weights, an 8-GPU H200 server has room for about 120 such requests | [link](https://huggingface.co/deepseek-ai/DeepSeek-R1/raw/main/config.json) |
 | AII-151 | `00_long_chain_of_thought_serving` | error | A 100k-token reasoning request holds tens to hundreds of GB of KV | Its own formula gives 32.8 GB for a 70B GQA model. DeepSeek-R1 needs 7.0 GB | [link](https://huggingface.co/deepseek-ai/DeepSeek-R1/raw/main/config.json) |
-| AII-152 | `00_long_chain_of_thought_serving` | error | For reasoning models output dwarfs input; every request is long-context; TTFT is irrelevant | DeepSeek production, V3 and R1 together, 27-28 February 2025: 608B input tokens, 168B output, average KV length 4,989 tokens. Input was 3.6x output | [link](https://github.com/deepseek-ai/open-infra-index/blob/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md) |
 | AII-169 | `02_groq_lpu_architecture` | error | Sub-millisecond per token at hundreds of tokens per second | The two conflict: 500 tokens/s is 2 ms per token. Groq lists 280 tokens/s for Llama 3.3 70B (3.6 ms) and 1,000 for gpt-oss-20b (1 ms) | [link](https://console.groq.com/docs/models) |
 | AII-170 | `02_groq_lpu_architecture` | outdated | Presents the LPU as a stand-alone Groq product line, with no mention of NVIDIA | 24 December 2025: non-exclusive license to NVIDIA. Founder Jonathan Ross and President Sunny Madra joined NVIDIA. Groq stayed independent and runs GroqCloud | [link](https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale) |
 | AII-171 | `02_groq_lpu_architecture` | outdated | SRAM is about 230 MB per chip | True for the first LPU. NVIDIA Groq 3 LPU (16 March 2026) has 500 MB and 150 TB/s per chip; an LPX rack has 256 chips, 128 GB and 40 PB/s | [link](https://developer.nvidia.com/blog/inside-nvidia-groq-3-lpx-the-low-latency-inference-accelerator-for-the-nvidia-vera-rubin-platform/) |
@@ -436,7 +435,8 @@ Medium and low findings are only in the data file.
 
 ## How it was done, and its limits
 
-- Every page of the two inference repositories was read in full. Five parallel readers were used, and the author of this repo rechecked a sample of the serious findings against code, papers or arithmetic.
+- Four parallel readers did the checking, and the author of this repo rechecked a sample of the serious findings against code, papers or arithmetic.
+- **The audit was itself audited.** An independent reviewer reopened 64 randomly chosen findings. None of the corrections was wrong. Five were unfair or out of context, mostly minor ones; those were fixed or removed. By that sample, expect up to one finding in ten to be harsher than the old page deserves.
 - **Not every sentence was checked.** The readers checked the claims that a reader is most likely to repeat. A "yes" means that nothing wrong was found in those.
 - For many papers only the abstract or one table was opened.
 - For the other five repositories, about 30 pages were chosen as useful to link. The rest were not audited.

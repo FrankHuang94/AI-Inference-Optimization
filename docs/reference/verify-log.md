@@ -17,7 +17,8 @@ What we could not confirm, what conflicts, and what could not be opened. Newest 
 | 1.5, 2.0 | Agents sent 79% of tokens | One marketplace, its own classifier | Stated |
 | 2.0 | Google priced cached tokens first, on 14 May 2024 | The price rests on a same-day post by a third party | Grade E, stated |
 | 2.0 | Model design made writing 3.5 to 8.6 times cheaper | Company test, read from its chart | Grade C, stated |
-| 2.0 | Rubin CPX was shelved | Press only; no statement from NVIDIA found | Stated |
+| 2.0 | Rubin CPX, a chip for reading only | Off NVIDIA's 2026 roadmap by press accounts; an NVIDIA vice president said in March 2026 that the idea may return | Quoted through The Register |
+| 2.0 | Who earned the money | The page compares NVIDIA's data center revenue, which mixes training and inference, with run rates that services state themselves. NVIDIA does not publish an inference figure | Both limits stated |
 
 ### `[VERIFY]` later
 

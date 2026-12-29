@@ -60,7 +60,7 @@ def reached():
     small = [b(f"f-bm-dram-{m}") for m in ("opt13b", "opt27b", "llama27b", "llama213b")]
     one = lambda n, v, e: (n, v, v, e)
     items = [one("Simple read loop, H100", round(100 * K.bench("f-bm-ix-membw-h100", "gain_x")), "the practical ceiling"), ("Four small models, one H100, full batches", min(small), max(small), "vLLM, 2024"), one("Qwen 2.5 7B, one user, L4 (a slow chip)", b("f-bm-b1-l4"), "Transformers"),
-             one("Qwen 2.5 7B, one user, H100", b("f-bm-b1-h100"), "Transformers"), one("Llama 70B, four H100s, 32 users", b("f-bm-rpu-h100"), "vLLM with Dynamo"), one("Qwen3 32B, one H100, 32 users", b("f-bm-qwen32b-vllm"), "vLLM")]
+             one("Qwen 2.5 7B, one user, H100", b("f-bm-b1-h100"), "Transformers"), one("Llama 70B, four H100s, 32 users", b("f-bm-rpu-h100"), "vLLM with Dynamo")]
     fig, ax = K.figure("Real engines leave much of the memory bandwidth unused", "Share of peak memory bandwidth in use while writing", h=4.7, left=.4, bottom=.16, right=.94)
     for i, (n, a, b, e) in enumerate(items[::-1]):
         c = C.INK3 if "ceiling" in e else C.MEMORY
@@ -69,7 +69,7 @@ def reached():
             ax.barh(i, b - a, left=a, height=.5, color=C.TINT[C.MEMORY], edgecolor=C.MEMORY, lw=1)
         ax.text(b + 1.5, i, (f"{a} to {b}%" if a != b else f"{b}%"), va="center", fontweight="bold", fontsize=10.5)
     ax.set_yticks(range(len(items)), [f"{q[0]}\n{q[3]}" for q in items[::-1]], fontsize=9.8); ax.set_xlim(0, 104); ax.set_xticks(range(0, 101, 25), [f"{v}%" for v in range(0, 101, 25)]); ax.grid(axis="y", visible=False)
-    K.save(fig, "charts/roof-reached.svg", "Source: InferenceX uBenchX (October 2026); arXiv 2503.08311, 2605.30571, 2602.18568 and 2610.13325 (2025 to 2026). Setups differ, so compare the general level only.",
+    K.save(fig, "charts/roof-reached.svg", "Source: InferenceX uBenchX (October 2026); arXiv 2503.08311, 2605.30571 and 2602.18568 (2025 to 2026). Setups differ, so compare the general level only.",
            "Share of memory bandwidth used while writing", "; ".join(f"{n}: {a}{'' if a == b else f' to {b}'} percent" for n, a, b, _ in items))
 
 

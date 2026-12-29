@@ -97,11 +97,11 @@ class TestBrowserPages(unittest.TestCase):
             self.assertEqual(f, roof.max_users(m, c, n))
 
     def test_kv_page(self):
-        cases = [(1440, 689, 70272, 8192), (80, 16.1, 131072, 100_000), (80, 100, 1, 1)]
-        got = browser("kv-cache-calculator.html", f"{json.dumps(cases)}.map(a=>[usersThatFit(...a),cacheGB(a[2],a[3],3)])")
+        cases = [(1440, 689, 70272, 8192, .1, 0), (80, 16.1, 131072, 100_000, .1, 0), (80, 100, 1, 1, .1, 0), (4608, 1561.3, 16992, 2048, .1, 449372160)]
+        got = browser("kv-cache-calculator.html", f"{json.dumps(cases)}.map(a=>[usersThatFit(...a),cacheGB(a[2],a[3],3,a[5])])")
         for a, (f, g) in zip(cases, got):
             self.assertEqual(f, kv.users_that_fit(*a))
-            self.assertAlmostEqual(g, kv.cache_gb(a[2], a[3], 3), places=9)
+            self.assertAlmostEqual(g, kv.cache_gb(a[2], a[3], 3, a[5]), places=9)
 
     def test_lifecycle_page_matches_the_measured_machine(self):
         """At the benchmark's own lengths, the page must give back the measured waits and the site's own cost."""
@@ -110,6 +110,12 @@ class TestBrowserPages(unittest.TestCase):
         for q, g in zip(r, got):
             self.assertAlmostEqual(g["first"] / float(q["ttft_median_s"]), 1, delta=.03)
             self.assertAlmostEqual(g["cents"] / (float(q["cost_usd_per_mtok_total"]) * (7373 + 922) / 1e4), 1, delta=.06, msg=q["concurrency"])
+
+    def test_new_text_is_not_free_in_a_crowd(self):
+        """100,000 new tokens keep the machine's arithmetic busy for about 1.9 seconds, however many others are served."""
+        a, b = browser("request-lifecycle-explorer.html", "[0.96,0].map(hit=>life({input:100000,hit,think:0,answer:250,rtt:70},CURVE.find(q=>q.n===16)).cents)")
+        self.assertGreater(b, 100_000 * 19e-6 * 4 * 1.22 / 3600 * 100 * .9)
+        self.assertGreater(b / a, 5)
 
     def test_batching_page(self):
         rnd = batch.Random(5)

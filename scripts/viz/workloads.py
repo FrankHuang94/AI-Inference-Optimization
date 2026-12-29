@@ -28,7 +28,7 @@ def shapes():
 
 
 def reuse():
-    items = [("Coding agents, developers' logs", val("coding_agent", "cache_hit_rate", "4,265 sessions", "token-weighted")), ("Coding agents, OpenRouter", val("coding_agent", "cache_hit_rate", "OpenRouter", "share")), ("Copilot, within a session", val("coding_agent", "cache_hit_rate", "GitHub Copilot", "within")), ("Copilot, after the user returns", val("coding_agent", "cache_hit_rate", "GitHub Copilot", "turn boundary")),
+    items = [("Coding agents, developers' logs", val("coding_agent", "cache_hit_rate", "4,265 sessions", "token-weighted")), ("Agents, OpenRouter", val("coding_agent", "cache_hit_rate", "OpenRouter", "share")), ("Copilot, within a session", val("coding_agent", "cache_hit_rate", "GitHub Copilot", "within")), ("Copilot, after the user returns", val("coding_agent", "cache_hit_rate", "GitHub Copilot", "turn boundary")),
              ("Copilot, after a model switch", val("coding_agent", "cache_hit_rate", "GitHub Copilot", "model switch")), ("DeepSeek's whole service, 2025", val("mixed_consumer", "cache_hit_rate", "DeepSeek", "24-hour")), ("Kimi long documents", val("long_document", "cache_hit_rate", "Kimi", "approx")), ("Chat, OpenRouter", val("chat", "cache_hit_rate", "OpenRouter", "share"))]
     fig, ax = K.figure("Agents reuse nine tenths of their input, until someone pauses", "Share of input tokens found in the cache", h=5.2, left=.34, bottom=.13, right=.94)
     for i, (n, v) in enumerate(items[::-1]):

@@ -4,7 +4,7 @@
 <defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
 <rect width="960" height="822" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Seven families grew side by side, and met in 2025</text>
-<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Left edge of each box is the date of the first public version. Dashed lines: one family borrowing from another.</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Left edge of each box is the date of the first public version. Dashed: ideas that DeepSeek&#x27;s posts name as parts of its design.</text>
 <text x="112.0" y="92.0" font-size="12" fill="#555555" text-anchor="start" >2018</text>
 <path d="M112.0,98.0 L112.0,770.0" fill="none" stroke="#e4e6ea" stroke-width="1" stroke-linejoin="round" />
 <text x="193.6" y="92.0" font-size="12" fill="#555555" text-anchor="start" >2019</text>
@@ -37,11 +37,8 @@
 <text x="30.0" y="647.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Guessing</text>
 <rect x="20.0" y="688.0" width="920.0" height="80.0" rx="8" fill="none" stroke="#e4e6ea" stroke-width="1" ></rect>
 <text x="30.0" y="733.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Splitting</text>
-<path d="M502,138 C502,175 572,155 572,197" fill="none" stroke="#555555" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="4 3" marker-end="url(#a555555)" />
-<path d="M649,258 C649,269 646,249 646,265" fill="none" stroke="#555555" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="4 3" marker-end="url(#a555555)" />
 <path d="M676,412 C676,561 711,541 711,695" fill="none" stroke="#555555" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="4 3" marker-end="url(#a555555)" />
-<path d="M662.6015370877617,743 L719,743 L719,724" fill="none" stroke="#555555" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="4 3" marker-end="url(#a555555)" />
-<path d="M725,636 C725,673 711,653 711,695" fill="none" stroke="#555555" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="4 3" marker-end="url(#a555555)" />
+<path d="M369,695 L369,683 L727,683 L727,695" fill="none" stroke="#555555" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="4 3" marker-end="url(#a555555)" />
 <rect x="137.5" y="112.0" width="85.1" height="26.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.4" ></rect>
 <text x="180.1" y="129.5" font-size="11.2" fill="#191919" text-anchor="middle" font-weight="700" >BatchMaker</text>
 <rect x="481.5" y="112.0" width="41.8" height="26.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.4" ></rect>

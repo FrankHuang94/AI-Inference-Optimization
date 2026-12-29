@@ -62,14 +62,14 @@ details{margin-top:18px}summary{cursor:pointer;font-weight:600}
 </div>
 <details><summary>Numbers at each stop</summary><table id="tab"><thead><tr><th>Stop</th><th>Time</th></tr></thead><tbody></tbody></table></details>
 <details><summary>The model, and what it leaves out</summary>
-<p>Speeds come from InferenceX, 5 June 2026: MiniMax-M2.5 on four H200 chips with vLLM 0.22.0, 8-bit, about 8,000 tokens in and 1,000 out. Reading time is a fixed start (0.09 s) plus 18 millionths of a second for each new prompt token, and it grows with load as measured. Writing speed is the measured speed at each load. Chip cost is the machine's hourly cost ($4.88 for four chips, an estimate by SemiAnalysis) for the time this request holds its seat, divided by the requests that share the machine. For 8,000 tokens in and 1,000 out this matches the site's own cost within 5%.</p>
+<p>Speeds come from InferenceX, 5 June 2026: MiniMax-M2.5 on four H200 chips with vLLM 0.22.0, 8-bit, about 8,000 tokens in and 1,000 out. Reading time is a fixed start (0.08 s) plus 19 millionths of a second for each new prompt token, taken from runs with 1,000 and 8,000 tokens, and it grows with load as measured. Writing speed is the measured speed at each load. Chip cost is the machine's hourly cost ($4.88 for four chips, an estimate by SemiAnalysis) for the time this request holds its seat, divided by the requests that share the machine. Reading more than eight new tokens for each token written cannot be shared, because it fills the arithmetic units, so that part is charged in full. For 8,000 tokens in and 1,000 out this matches the site's own cost within 5%.</p>
 <p>Left out: tokenizing long prompts, checks at the front door, retries, and lines that form when memory runs out. Reused tokens are counted as free, which is too kind: looking them up takes time and memory. Lengths far from 8,000 in and 1,000 out are a stretch of the data. Use it for shape, not for quotes.</p></details>
 </main>
 <script>
 const CURVE=[{"n":1,"u":131.6,"first":0.225,"cost":1.19045},{"n":2,"u":118.3,"first":0.239,"cost":0.66466},{"n":4,"u":105.9,"first":0.235,"cost":0.37766},{"n":8,"u":85.9,"first":0.241,"cost":0.23283},{"n":16,"u":62.5,"first":0.252,"cost":0.1577},{"n":32,"u":41.8,"first":0.271,"cost":0.11761},{"n":64,"u":27.6,"first":0.311,"cost":0.0872},{"n":128,"u":17.9,"first":0.468,"cost":0.06702},{"n":256,"u":10.8,"first":0.687,"cost":0.0558}];
-const BASE_READ=.09,PER_TOKEN=18e-6,MACHINE=4*1.22/3600; // four H200 chips at $1.22 an hour each, per second
-const life=(s,q)=>{const fresh=s.input*(1-s.hit),scale=q.first/CURVE[0].first,read=(BASE_READ+fresh*PER_TOKEN)*scale,think=s.think/q.u,write=s.answer/q.u,net=s.rtt/1000;
-return{net,read,think,write,first:net+read+think,total:net+read+think+write,cents:100*MACHINE*(read+think+write)/q.n}};
+const READ={"start":0.0825,"per":1.933e-05},MACHINE=4*1.22/3600; // four H200 chips at $1.22 an hour each, per second
+const life=(s,q)=>{const fresh=s.input*(1-s.hit),scale=q.first/CURVE[0].first,read=(READ.start+fresh*READ.per)*scale,think=s.think/q.u,write=s.answer/q.u,net=s.rtt/1000;
+return{net,read,think,write,first:net+read+think,total:net+read+think+write,cents:100*MACHINE*((read+think+write)/q.n+(1-1/q.n)*Math.max(0,fresh-8*(s.think+s.answer))*READ.per)}};
 if(typeof module!=='undefined')module.exports={life,CURVE};
 if(typeof document!=='undefined'){
 const $=i=>document.getElementById(i),col=v=>`var(--${v})`,esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));

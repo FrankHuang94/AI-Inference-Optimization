@@ -65,7 +65,7 @@ def crowd():
 
 def thinking():
     items = [(n, K.bench(f"aa-ttfa-{i:02d}")) for i, n in enumerate(["Llama 3.3 70B, no thinking", "gpt-oss-120b", "GLM-5.4", "DeepSeek V4.1 Flash", "Gemini 4 Carbon", "Claude Sonnet 5.6", "GPT-6.3 Astra", "Claude Opus 5.6"], 1)]
-    fig, ax = K.figure("When a model thinks first, the wait is writing, not reading", "Seconds until the first word of the real answer. Each model at the setting shown on its page.", h=4.9, left=.27, bottom=.15, right=.94)
+    fig, ax = K.figure("At maximum effort, the first word can take two to three minutes", "Seconds until the first word of the real answer. Each model at the setting shown on its page.", h=4.9, left=.27, bottom=.15, right=.94)
     for i, (n, v) in enumerate(items[::-1]):
         ax.barh(i, v, height=.56, color=C.WAIT); ax.text(v + 2, i, f"{v:.0f} s" if v > 9.5 else f"{v:.1f} s", va="center", fontweight="bold")
     ax.set_yticks(range(len(items)), [q[0] for q in items[::-1]]); ax.set_xlim(0, 182); ax.xaxis.set_major_formatter(lambda v, _: f"{v:.0f} s" if v else "0"); ax.grid(axis="y", visible=False)

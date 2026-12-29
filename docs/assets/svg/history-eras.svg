@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 562" width="960" height="562" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
 <title id="t">Six eras of inference</title>
-<desc id="d">Generic model servers (2016 to 2019): bottleneck Chips idle between small requests; winning idea Group requests; compile the model; companies Neural Magic, OctoML, Deci, Groq; Transformers get big (2019 to 2022): bottleneck Arithmetic, and models too big for one chip; winning idea Hand-written kernels; split the model; companies Modal, fal; Batch by the token (2022 to 2023): bottleneck Finished requests hold seats; memory is wasted; winning idea Continuous batching; paged cache; companies Together, Fireworks, FriendliAI; Stop repeating work (Late 2023 to 2024): bottleneck The same prompt computed again and again; winning idea Prefix caching; prefill apart from decode; companies Tensormesh and RadixArk, later; Expert models on racks (Late 2024 to 2025): bottleneck Memory speed, and the links between chips; winning idea Design the model and the server together; companies Dynamo and llm-d, inside big firms; Agents (2026): bottleneck Very long repeated input; engineers&#x27; time; winning idea Cache first; kernels written by AI; companies Inferact, RadixArk launch</desc>
+<desc id="d">Generic model servers (2016 to 2019): bottleneck Chips idle between small requests; winning idea Group requests; compile the model; companies Neural Magic, OctoML, Deci, Groq; Transformers get big (2019 to 2022): bottleneck Arithmetic, and models too big for one chip; winning idea Hand-written kernels; split the model; companies None we found; big firms led; Batch by the token (2022 to 2023): bottleneck Finished requests hold seats; memory is wasted; winning idea Continuous batching; paged cache; companies FriendliAI, Together, Fireworks, DeepInfra; Stop repeating work (Late 2023 to 2024): bottleneck The same prompt computed again and again; winning idea Prefix caching; prefill apart from decode; companies Tensormesh and RadixArk, founded later; Expert models on racks (Late 2024 to 2025): bottleneck Memory speed, and the links between chips; winning idea Design the model and the server together; companies None we found; NVIDIA and Red Hat led; Agents (2026): bottleneck Very long repeated input; engineers&#x27; time; winning idea Cache first; kernels written by AI; companies Inferact; RadixArk&#x27;s launch</desc>
 <defs></defs>
 <rect width="960" height="562" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Six eras: each winning idea moved the bottleneck somewhere else</text>
@@ -29,7 +29,7 @@
 <text x="292.0" y="214.5" font-size="12.5" fill="#555555" text-anchor="start" >for one chip</text>
 <text x="510.0" y="198.0" font-size="12.5" fill="#191919" text-anchor="start" >Hand-written kernels; split the</text>
 <text x="510.0" y="214.5" font-size="12.5" fill="#191919" text-anchor="start" >model</text>
-<text x="734.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Modal, fal</text>
+<text x="734.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >None we found; big firms led</text>
 <rect x="28.0" y="240.0" width="904.0" height="62.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
 <circle cx="48.0" cy="271.0" r="13" fill="#191919" stroke="none" stroke-width="1.5" ></circle>
 <text x="48.0" y="276.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >3</text>
@@ -38,7 +38,8 @@
 <text x="292.0" y="268.0" font-size="12.5" fill="#555555" text-anchor="start" >Finished requests hold seats;</text>
 <text x="292.0" y="284.5" font-size="12.5" fill="#555555" text-anchor="start" >memory is wasted</text>
 <text x="510.0" y="276.0" font-size="12.5" fill="#191919" text-anchor="start" >Continuous batching; paged cache</text>
-<text x="734.0" y="276.0" font-size="12.5" fill="#555555" text-anchor="start" >Together, Fireworks, FriendliAI</text>
+<text x="734.0" y="268.0" font-size="12.5" fill="#555555" text-anchor="start" >FriendliAI, Together, Fireworks,</text>
+<text x="734.0" y="284.5" font-size="12.5" fill="#555555" text-anchor="start" >DeepInfra</text>
 <rect x="28.0" y="310.0" width="904.0" height="62.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
 <circle cx="48.0" cy="341.0" r="13" fill="#191919" stroke="none" stroke-width="1.5" ></circle>
 <text x="48.0" y="346.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >4</text>
@@ -48,7 +49,8 @@
 <text x="292.0" y="354.5" font-size="12.5" fill="#555555" text-anchor="start" >again and again</text>
 <text x="510.0" y="338.0" font-size="12.5" fill="#191919" text-anchor="start" >Prefix caching; prefill apart from</text>
 <text x="510.0" y="354.5" font-size="12.5" fill="#191919" text-anchor="start" >decode</text>
-<text x="734.0" y="346.0" font-size="12.5" fill="#555555" text-anchor="start" >Tensormesh and RadixArk, later</text>
+<text x="734.0" y="338.0" font-size="12.5" fill="#555555" text-anchor="start" >Tensormesh and RadixArk,</text>
+<text x="734.0" y="354.5" font-size="12.5" fill="#555555" text-anchor="start" >founded later</text>
 <rect x="28.0" y="380.0" width="904.0" height="62.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
 <circle cx="48.0" cy="411.0" r="13" fill="#191919" stroke="none" stroke-width="1.5" ></circle>
 <text x="48.0" y="416.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >5</text>
@@ -58,8 +60,8 @@
 <text x="292.0" y="424.5" font-size="12.5" fill="#555555" text-anchor="start" >between chips</text>
 <text x="510.0" y="408.0" font-size="12.5" fill="#191919" text-anchor="start" >Design the model and the server</text>
 <text x="510.0" y="424.5" font-size="12.5" fill="#191919" text-anchor="start" >together</text>
-<text x="734.0" y="408.0" font-size="12.5" fill="#555555" text-anchor="start" >Dynamo and llm-d, inside big</text>
-<text x="734.0" y="424.5" font-size="12.5" fill="#555555" text-anchor="start" >firms</text>
+<text x="734.0" y="408.0" font-size="12.5" fill="#555555" text-anchor="start" >None we found; NVIDIA and</text>
+<text x="734.0" y="424.5" font-size="12.5" fill="#555555" text-anchor="start" >Red Hat led</text>
 <rect x="28.0" y="450.0" width="904.0" height="62.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
 <circle cx="48.0" cy="481.0" r="13" fill="#191919" stroke="none" stroke-width="1.5" ></circle>
 <text x="48.0" y="486.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >6</text>
@@ -68,6 +70,6 @@
 <text x="292.0" y="478.0" font-size="12.5" fill="#555555" text-anchor="start" >Very long repeated input;</text>
 <text x="292.0" y="494.5" font-size="12.5" fill="#555555" text-anchor="start" >engineers&#x27; time</text>
 <text x="510.0" y="486.0" font-size="12.5" fill="#191919" text-anchor="start" >Cache first; kernels written by AI</text>
-<text x="734.0" y="486.0" font-size="12.5" fill="#555555" text-anchor="start" >Inferact, RadixArk launch</text>
+<text x="734.0" y="486.0" font-size="12.5" fill="#555555" text-anchor="start" >Inferact; RadixArk&#x27;s launch</text>
 <text x="28.0" y="550.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv and data/companies.csv, December 2026. The division into eras is this repo&#x27;s judgment.</text>
 </svg>

@@ -37,7 +37,7 @@ def work_per_byte():
         ax.barh(i, v, height=.56, color=c, left=0); ax.text(v * 1.18, i, f"{v:,.0f}", va="center", fontweight="bold")
     ax.axvline(bal, color=C.INK2, lw=1.5, ls=(0, (6, 4))); ax.text(bal * 1.12, 5.62, f"An H100 can do {bal:.0f}", fontsize=10, color=C.INK2, va="center")
     ax.set_xscale("log"); ax.set_xlim(.7, 60000); ax.set_ylim(-.6, 5.95); ax.set_yticks(range(6), [q[0] for q in items[::-1]]); ax.xaxis.set_major_formatter(lambda v, _: f"{v:,.0f}"); ax.grid(axis="y", visible=False); ax.minorticks_off(); ax.set_xlabel("Left of the line, memory is the limit. Right of it, arithmetic is.")
-    K.save(fig, "charts/pd-work-per-byte.svg", "Source: this repo's model in labs/roofline/lab.py; Llama 3.1 8B configuration file and NVIDIA H100 data sheet. 1,000 tokens of context while writing.",
+    K.save(fig, "charts/pd-work-per-byte.svg", "Source: this repo's model in labs/roofline/lab.py, December 2026; Llama 3.1 8B configuration file and NVIDIA H100 data sheet. 1,000 tokens of context while writing.",
            "Operations per byte for reading and writing", "; ".join(f"{n}: {v:,.0f}" for n, v, _ in items) + f". The chip's own balance is {bal:.0f}.")
 
 
@@ -67,24 +67,25 @@ def interference():
 
 
 def time_share():
-    """Rates measured by InferenceX on one idle server (4 x H200, MiniMax-M2.5, FP8): about 18 microseconds for each extra prompt token and 7.6 ms for each output token."""
-    c = [q for q in K.rows("curves.csv") if q["curve_id"] == "f-cv-m25-h200" and q["concurrency"] == "1"][0]
-    dec = 1 / float(c["speed_per_user_tps"]); pre = 18e-6
+    """Rates measured by InferenceX on one idle server (4 x H200, MiniMax-M2.5, FP8). Two prompt lengths give a fixed start and a cost for each further token."""
+    q8, q1 = ([q for q in K.rows("curves.csv") if q["curve_id"] == c and q["concurrency"] == "1"][0] for c in ("f-cv-m25-h200", "f-cv-m25-h200-short"))
+    dec = 1 / float(q8["speed_per_user_tps"]); t8, t1 = float(q8["ttft_median_s"]), float(q1["ttft_median_s"])
+    pre = (t8 - t1) / (.9 * (8192 - 1024)); start = t1 - .9 * 1024 * pre      # requests draw 80% to 100% of the nominal length
     w = {q["workload_id"]: float(q["value"]) for q in K.rows("workloads.csv") if q["value"].replace(".", "").isdigit()}
     def find(wl, metric, val):
         assert any(q["workload"] == wl and q["metric"] == metric and float(q["value"] or 0) == val for q in K.rows("workloads.csv")), (wl, metric, val); return val
     items = [("Chat (Azure, 2023)", find("chat", "input_tokens", 1020), find("chat", "output_tokens", 129)), ("Reasoning (Alibaba)", find("reasoning", "input_tokens", 3680), find("reasoning", "output_tokens", 1666)),
              ("Long document (Alibaba)", find("long_document", "input_tokens", 5712), find("long_document", "output_tokens", 522)), ("Code completion (Azure, 2023)", find("code_completion_2023", "input_tokens", 1500), find("code_completion_2023", "output_tokens", 13)),
              ("Coding agent, text in the cache", find("coding_agent", "new_input_tokens", 875), find("coding_agent", "output_tokens", 214)), ("Coding agent, nothing cached", 119000 + 875, 214)]
-    fig, ax = K.figure("Writing takes most of the time, unless a huge prompt is not cached", "Share of model time for one request on an idle server. A model built from measured speeds.", h=4.9, left=.3, bottom=.17, right=.96, top=.78)
+    fig, ax = K.figure("Writing takes most of the time, except for tiny answers and huge new prompts", "Share of model time for one request on an idle server. A model built from measured speeds.", h=4.9, left=.3, bottom=.17, right=.96, top=.78)
     out = []
     for i, (n, a, b) in enumerate(items[::-1]):
-        r, d = a * pre, b * dec; s = 100 * r / (r + d)
+        r, d = start + a * pre, b * dec; s = 100 * r / (r + d)
         ax.barh(i, s, height=.58, color=C.COMPUTE); ax.barh(i, 100 - s, left=s, height=.58, color=C.MEMORY)
         ax.text(max(s, 0) + 1.2 if s < 30 else s / 2, i, f"{s:.0f}% reading" if s >= 1 else "under 1% reading", va="center", ha="left" if s < 30 else "center", color="white", fontweight="bold", fontsize=10.5); out.append(f"{n}: {s:.0f}% reading")
     ax.set_yticks(range(len(items)), [f"{n}\n{a:,.0f} in, {b:,.0f} out" for n, a, b in items[::-1]], fontsize=10); ax.set_xlim(0, 100); ax.set_xticks([0, 25, 50, 75, 100], ["0", "25%", "50%", "75%", "100%"]); ax.grid(axis="y", visible=False)
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=l) for c, l in ((C.COMPUTE, "Reading the prompt"), (C.MEMORY, "Writing the answer"))], loc="upper left", bbox_to_anchor=(.02, .85), ncols=2, fontsize=10)
-    K.save(fig, "charts/pd-time-share.svg", "Source: typical (median) lengths from data/workloads.csv; speeds from InferenceX, 5 June 2026 (MiniMax-M2.5, four H200 chips, vLLM 0.22.0): 18 millionths of a second for each prompt token, 7.6 thousandths for each output token. Time to read is assumed to grow in a straight line.",
+    K.save(fig, "charts/pd-time-share.svg", "Source: typical (median) lengths from data/workloads.csv; speeds from InferenceX, 5 June 2026 (MiniMax-M2.5, four H200 chips, vLLM 0.22.0): a start of 0.08 seconds, 19 millionths for each prompt token, 7.6 thousandths for each output token. Reading is assumed to grow in a straight line.",
            "Share of time spent reading and writing by workload", "; ".join(out[::-1]))
 
 

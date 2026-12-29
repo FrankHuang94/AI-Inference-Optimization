@@ -53,7 +53,7 @@ def animation():
                 s.rect(86 + 16 * cw + 12, y0 + 12, 120, 46, C.TINT[C.GOOD], C.GOOD); s.text(86 + 16 * cw + 72, y0 + 32, "all 8 done", 13, bold=True, anchor="middle"); s.text(86 + 16 * cw + 72, y0 + 49, f"step {len(run)}", 12.5, C.INK2, anchor="middle")
     s.frames(draw, N, .7)
     s.legend([(C.MEMORY, "writing a token"), (C.WAIT, "finished, but the seat is held")], 86, 368)
-    s.source("Simulation in scripts/viz/batching.py with the rules of labs/batching/lab.py. Answer lengths 4, 9, 2, 6, 3, 5, 7 and 2 tokens.")
+    s.source("Simulation, December 2026, in scripts/viz/batching.py with the rules of labs/batching/lab.py. Answer lengths 4, 9, 2, 6, 3, 5, 7 and 2 tokens.")
     s.save("anim/batching-seats.svg")
 
 

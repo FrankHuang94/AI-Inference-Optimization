@@ -194,6 +194,7 @@ files:
       kv_formula: {req: true}
       kv_bytes_per_token: {req: true, type: num}
       kv_format: {}
+      kv_fixed_bytes: {type: num}   # cache that each conversation holds whatever its length (hybrid models)
       kv_bytes_published: {type: num}
       simple_formula: {req: true, enum: ["yes", "no"]}
       config_url: {type: url}

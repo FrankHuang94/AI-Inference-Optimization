@@ -36,7 +36,7 @@ details{margin-top:18px}summary{cursor:pointer;font-weight:600}
 <h1>Batching simulator: who sits in the chip's seats?</h1>
 <p class="sub">A chip writes one token for every seated request at each step. Under static batching, everyone waits for the longest answer. Under continuous batching, a free seat is refilled at once. Same requests, same chip, two rules.</p>
 <div class="presets" role="group" aria-label="Example settings">
-<button data-p="8,40,1,0">Mixed answers</button><button data-p="8,40,0,0">All answers the same length</button><button data-p="16,40,1,0.6">Quiet hour</button><button data-p="32,40,1,0">Large batch</button>
+<button data-p="8,40,1,0">Mixed answers</button><button data-p="8,40,0,0">All answers the same length</button><button data-p="16,40,1,4">Quiet hour</button><button data-p="32,40,1,0">Large batch</button>
 </div>
 <div class="controls">
 <label>Seats (largest batch) <output id="ob"></output><input id="b" type="range" min="1" max="32" step="1"><small>Limited in practice by memory for each request's cache.</small></label>
@@ -95,7 +95,7 @@ function draw(){for(const q in S)$(q).value=S[q];$('ob').value=S.b;$('om').value
 const rnd=random(5),L=[],A=[];let t=0;for(let i=0;i<640;i++){L.push(drawLength(S.k?'varied':'same',S.m,rnd));A.push(t);t+=S.g?-Math.log(1-rnd())*S.g:0}
 const s=simulate('static',S.b,L,A,1,0,160),c=simulate('continuous',S.b,L,A,1,0,160),g=c.throughput/s.throughput;
 $('t1').textContent=g.toFixed(2)+'×';$('t2').textContent=Math.round(s.useful*100)+'%';$('t3').textContent=Math.round(c.useful*100)+'%';$('t4').textContent=`${fmt(s.first)} / ${fmt(c.first)}`;
-$('v').textContent=g<1.05?(S.k&&S.b>1?'Almost no difference in tokens per second: seats are not scarce here. The waiting time still differs.':'No difference in speed: with equal answers, everyone finishes together.'):`Refilling seats at once gives ${g.toFixed(1)} times the tokens from the same chip. The gain comes from differences in answer length, and it grows with the batch.`;
+$('v').textContent=g<1.05?(S.k&&S.b>1?'Almost no difference in tokens per second: seats are not scarce here. The waiting time still differs.':(S.g&&s.first>c.first*1.2?`Same tokens a second, because every answer is equally long. But newcomers wait ${fmt(s.first)} steps for a first token instead of ${fmt(c.first)}, since they can take a free seat at once.`:'No difference in speed: with equal answers, everyone finishes together.')):`Refilling seats at once gives ${g.toFixed(1)} times the tokens from the same chip. The gain comes from differences in answer length, and it grows with the batch.`;
 grid('g1',s,S.b);grid('g2',c,S.b)}
 for(const q of['b','m','k','g'])$(q).addEventListener('input',e=>{S[q]=+e.target.value;draw()});
 document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{const p=b.dataset.p.split(',').map(Number);Object.assign(S,{b:p[0],m:p[1],k:p[2],g:p[3]});draw()}));draw()}

@@ -12,7 +12,7 @@ A visual, sourced knowledge base. Software comes first: techniques, engines, fra
 |---|---|
 | [The one-page map](docs/part-0-start-here/0.1-one-page-map.md) | What are the parts, and who sits where? |
 | [The life of one request](docs/part-0-start-here/0.2-life-of-one-request.md) | Where do the seconds and the cents go? |
-| [How to read a performance claim](docs/part-0-start-here/0.3-reading-performance-claims.md) | How can one pair of chips be 3 times and 81 times faster on the same day? |
+| [How to read a performance claim](docs/part-0-start-here/0.3-reading-performance-claims.md) | How can one rack be 3 times and 81 times faster than another on the same day? |
 
 ![Animation of static and continuous batching: the same eight requests finish in 16 steps or 12, because continuous batching refills a free seat at once.](docs/assets/anim/batching-seats.svg)
 

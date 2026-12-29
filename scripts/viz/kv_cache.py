@@ -23,7 +23,7 @@ def notes():
                 s.text(x0 + i * (w + 3) + w / 2, y + 19, (base + ["Because", "sunlight", "scatters"])[i], 9.8, "#ffffff" if fresh else C.INK, True, "middle")
         n = sum(5 + r for r in range(4)) if not cached else 5 + 3
         s.box(x0, 322, 421, 44, f"{n} tokens computed for 4 new words", "", C.COMPUTE if not cached else C.MEMORY, size=14, fill="#ffffff")
-    s.source("Schematic. Words stand in for tokens. The fourth new word comes out of the last row.")
+    s.source("Schematic, December 2026. Words stand in for tokens. The fourth new word comes out of the last row.")
     s.save("svg/kv-notes.svg")
 
 
@@ -61,7 +61,7 @@ def worked():
     s.box(740, 108, 192, 66, "356 bytes", "one entry", C.INK, size=17)
     s.text(28, 208, "Step 2. Entries stored for each token", 14.5, bold=True)
     for i in range(40):
-        c = {1: C.MEMORY, 7: C.MEMORY, 13: C.MEMORY, 19: C.MEMORY}.get(i)
+        c = {2: C.MEMORY, 8: C.MEMORY, 14: C.MEMORY, 20: C.MEMORY}.get(i)       # kv_source_layer_ids, counted from zero
         s.rect(28 + i * 17.4, 222, 14, 34, c or C.PANEL, C.MEMORY if c else C.GRID, 1.2, 3)
     s.text(28, 276, "Of 40 layers, only the four colored ones store a lasting cache. Three keep one entry for every two tokens, and the fourth keeps one for every token.", 12, C.INK2, maxw=700)
     s.box(740, 216, 192, 66, "2.5 entries", "3 × ½ + 1", C.INK, size=17)
