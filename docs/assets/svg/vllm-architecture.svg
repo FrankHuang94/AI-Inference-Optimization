@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 650" width="960" height="650" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">vLLM processes and components</title>
+<desc id="d">Clients talk to an API server process that turns text into tokens. An engine core process holds the scheduler and the KV cache manager. One worker process per GPU holds the model runner, the kernels, the weights and the KV cache. Results flow back the same way.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker><marker id="a008a17" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008a17"/></marker><marker id="a6a4ce2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker></defs>
+<rect width="960" height="650" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Three kinds of process: one talks, one decides, one computes</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >What runs when you start one vLLM server on two GPUs</text>
+<rect x="28.0" y="86.0" width="150.0" height="60.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="103.0" y="110.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Client</text>
+<text x="103.0" y="130.2" font-size="12" fill="#555555" text-anchor="middle" >OpenAI-style request</text>
+<rect x="214.0" y="78.0" width="718.0" height="142.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.5" ></rect>
+<text x="230.0" y="100.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700" >1  API server process</text>
+<text x="918.0" y="100.0" font-size="12.5" fill="#555555" text-anchor="end" >runs on CPU</text>
+<rect x="230.0" y="116.0" width="162.0" height="88.0" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="311.0" y="138.8" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >HTTP routes</text>
+<text x="311.0" y="158.4" font-size="12" fill="#555555" text-anchor="middle" >chat, completions,</text>
+<text x="311.0" y="174.2" font-size="12" fill="#555555" text-anchor="middle" >Anthropic-style</text>
+<text x="311.0" y="190.1" font-size="12" fill="#555555" text-anchor="middle" >messages</text>
+<rect x="404.0" y="116.0" width="162.0" height="88.0" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="485.0" y="146.7" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Input processor</text>
+<text x="485.0" y="166.3" font-size="12" fill="#555555" text-anchor="middle" >chat template, text to</text>
+<text x="485.0" y="182.2" font-size="12" fill="#555555" text-anchor="middle" >tokens</text>
+<rect x="578.0" y="116.0" width="162.0" height="88.0" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="659.0" y="146.7" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >AsyncLLM</text>
+<text x="659.0" y="166.3" font-size="12" fill="#555555" text-anchor="middle" >tracks requests, streams</text>
+<text x="659.0" y="182.2" font-size="12" fill="#555555" text-anchor="middle" >results</text>
+<rect x="752.0" y="116.0" width="162.0" height="88.0" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="833.0" y="146.7" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Output processor</text>
+<text x="833.0" y="166.3" font-size="12" fill="#555555" text-anchor="middle" >tokens to text, stop</text>
+<text x="833.0" y="182.2" font-size="12" fill="#555555" text-anchor="middle" >strings</text>
+<rect x="214.0" y="262.0" width="718.0" height="148.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<text x="230.0" y="285.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700" >2  Engine core process</text>
+<text x="918.0" y="285.0" font-size="12.5" fill="#555555" text-anchor="end" >one per copy of the model</text>
+<rect x="230.0" y="302.0" width="162.0" height="92.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="311.0" y="334.7" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Busy loop</text>
+<text x="311.0" y="354.3" font-size="12" fill="#555555" text-anchor="middle" >take input, run a step,</text>
+<text x="311.0" y="370.2" font-size="12" fill="#555555" text-anchor="middle" >repeat</text>
+<rect x="404.0" y="302.0" width="162.0" height="92.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="485.0" y="334.7" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Scheduler</text>
+<text x="485.0" y="354.3" font-size="12" fill="#555555" text-anchor="middle" >who gets how many</text>
+<text x="485.0" y="370.2" font-size="12" fill="#555555" text-anchor="middle" >tokens this step</text>
+<rect x="578.0" y="302.0" width="162.0" height="92.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="659.0" y="326.8" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >KV cache manager</text>
+<text x="659.0" y="346.4" font-size="12" fill="#555555" text-anchor="middle" >hands out memory</text>
+<text x="659.0" y="362.2" font-size="12" fill="#555555" text-anchor="middle" >blocks, finds reusable</text>
+<text x="659.0" y="378.1" font-size="12" fill="#555555" text-anchor="middle" >ones</text>
+<rect x="752.0" y="302.0" width="162.0" height="92.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="833.0" y="334.7" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Executor</text>
+<text x="833.0" y="354.3" font-size="12" fill="#555555" text-anchor="middle" >sends the plan to every</text>
+<text x="833.0" y="370.2" font-size="12" fill="#555555" text-anchor="middle" >worker</text>
+<rect x="214.0" y="452.0" width="330.0" height="142.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="230.0" y="475.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700" >3  Worker process, GPU 0</text>
+<rect x="224.0" y="490.0" width="100.0" height="90.0" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="274.0" y="513.9" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Model</text>
+<text x="274.0" y="530.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >runner</text>
+<text x="274.0" y="549.0" font-size="11.5" fill="#555555" text-anchor="middle" >builds inputs,</text>
+<text x="274.0" y="564.2" font-size="11.5" fill="#555555" text-anchor="middle" >runs the pass</text>
+<rect x="329.0" y="490.0" width="100.0" height="90.0" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="379.0" y="522.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Kernels</text>
+<text x="379.0" y="540.9" font-size="11.5" fill="#555555" text-anchor="middle" >attention and</text>
+<text x="379.0" y="556.0" font-size="11.5" fill="#555555" text-anchor="middle" >matrix code</text>
+<rect x="434.0" y="490.0" width="100.0" height="90.0" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="484.0" y="513.9" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >GPU</text>
+<text x="484.0" y="530.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >memory</text>
+<text x="484.0" y="549.0" font-size="11.5" fill="#555555" text-anchor="middle" >weights and</text>
+<text x="484.0" y="564.2" font-size="11.5" fill="#555555" text-anchor="middle" >KV blocks</text>
+<rect x="602.0" y="452.0" width="330.0" height="142.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="618.0" y="475.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700" >3  Worker process, GPU 1</text>
+<rect x="612.0" y="490.0" width="100.0" height="90.0" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="662.0" y="513.9" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Model</text>
+<text x="662.0" y="530.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >runner</text>
+<text x="662.0" y="549.0" font-size="11.5" fill="#555555" text-anchor="middle" >builds inputs,</text>
+<text x="662.0" y="564.2" font-size="11.5" fill="#555555" text-anchor="middle" >runs the pass</text>
+<rect x="717.0" y="490.0" width="100.0" height="90.0" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="767.0" y="522.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Kernels</text>
+<text x="767.0" y="540.9" font-size="11.5" fill="#555555" text-anchor="middle" >attention and</text>
+<text x="767.0" y="556.0" font-size="11.5" fill="#555555" text-anchor="middle" >matrix code</text>
+<rect x="822.0" y="490.0" width="100.0" height="90.0" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="872.0" y="513.9" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >GPU</text>
+<text x="872.0" y="530.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >memory</text>
+<text x="872.0" y="549.0" font-size="11.5" fill="#555555" text-anchor="middle" >weights and</text>
+<text x="872.0" y="564.2" font-size="11.5" fill="#555555" text-anchor="middle" >KV blocks</text>
+<path d="M178.0,108.0 L212.0,108.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<path d="M212.0,132.0 L180.0,132.0" fill="none" stroke="#008a17" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<path d="M485.0,206.0 L485.0,260.0" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<path d="M833.0,260.0 L833.0,206.0" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="496.0" y="245.0" font-size="12.5" fill="#555555" text-anchor="start" >ZeroMQ messages: token ids</text>
+<text x="822.0" y="245.0" font-size="12.5" fill="#555555" text-anchor="end" >new tokens</text>
+<path d="M390.0,396.0 L390.0,450.0" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<path d="M756.0,396.0 L756.0,450.0" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="402.0" y="434.0" font-size="12.5" fill="#555555" text-anchor="start" >shared memory: this step&#x27;s plan</text>
+<path d="M546.0,522.0 L600.0,522.0" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<path d="M600.0,540.0 L546.0,540.0" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="573.0" y="512.0" font-size="11.5" fill="#555555" text-anchor="middle" >GPU link</text>
+<text x="28.0" y="180.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Process count</text>
+<text x="28.0" y="199.0" font-size="12.5" fill="#555555" text-anchor="start" >1 API server</text>
+<text x="28.0" y="215.5" font-size="12.5" fill="#555555" text-anchor="start" >+ 1 engine core</text>
+<text x="28.0" y="232.0" font-size="12.5" fill="#555555" text-anchor="start" >+ 1 worker per GPU</text>
+<text x="28.0" y="248.5" font-size="12.5" fill="#555555" text-anchor="start" >= 4 for two GPUs</text>
+<text x="28.0" y="624.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: vLLM v0.36.0, commit 770a0d5 (25 December 2026): docs/design/arch_overview.md, v1/engine/core.py, v1/executor/multiproc_executor.py,</text>
+<text x="28.0" y="638.0" font-size="11" fill="#8a8a8a" text-anchor="start" >v1/worker/gpu/model_runner.py.</text>
+</svg>

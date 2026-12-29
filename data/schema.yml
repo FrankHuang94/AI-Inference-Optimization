@@ -1,0 +1,211 @@
+# Schema for every CSV in data/. Checked by scripts/checks/check_data.py. Human guide: docs/reference/data-schema.md
+# Column spec: req = may not be empty; enum = allowed values; type = str|num|int|date|url|bool; fk = file.column
+common:
+  source_url: {req: true, type: url}
+  source_type: {req: true, enum: [filing, paper, official_docs, release_notes, source_code, repo_metadata, package_index, company_post, press_release, benchmark, press, estimate]}
+  as_of: {req: true, type: date}
+  retrieved: {req: true, type: date}
+  evidence: {req: true, enum: [A, B, C, D, E]}
+  notes: {}
+files:
+  companies.csv:
+    min_rows: 140
+    key: company_id
+    columns:
+      company_id: {req: true}
+      name: {req: true}
+      group: {req: true, enum: [inference_cloud, serverless_platform, media_inference, engine_company, cache_memory_software, compiler_optimization, routing_orchestration, model_compression, large_cloud, ai_lab, local_edge, chip_maker]}
+      country: {}
+      founded: {type: date}
+      product: {req: true}
+      techniques: {type: techniques}
+      open_source_link: {type: url}
+      business_model: {}
+      compute_ownership: {enum: [owns, rents, mixed, customer, none, not_disclosed]}
+      customers: {}
+      customer_evidence: {}
+      headcount: {type: int}
+      status: {req: true, enum: [independent, public, acquired, acquisition_pending, subsidiary, license_and_hire, closed]}
+      software_or_services: {req: true, enum: ["yes", "no"]}
+  funding.csv:
+    min_rows: 200
+    key: funding_id
+    columns:
+      funding_id: {req: true}
+      company_id: {req: true, fk: companies.csv.company_id}
+      date: {req: true, type: date}
+      round: {req: true}
+      amount_usd_m: {type: num}
+      valuation_usd_m: {type: num}
+      valuation_basis: {enum: [pre, post, unspecified]}
+      lead_investors: {}
+      status: {req: true, enum: [closed, announced, reported]}
+  revenue.csv:
+    min_rows: 40
+    key: revenue_id
+    columns:
+      revenue_id: {req: true}
+      company_id: {req: true, fk: companies.csv.company_id}
+      figure_usd_m: {type: num}        # empty when only a multiple was given; then `qualifier` says what
+      qualifier: {}
+      type: {req: true, enum: [recognized, run_rate, bookings, forecast]}
+      period: {req: true}
+      said_by: {req: true}
+  deals.csv:
+    min_rows: 50
+    key: deal_id
+    columns:
+      deal_id: {req: true}
+      buyer: {req: true}
+      target: {req: true}
+      date: {req: true, type: date}
+      structure: {req: true, enum: [acquisition, asset_purchase, license_and_hire, license, merger, partnership]}
+      price_usd_m: {type: num}
+      price_basis: {}
+      status: {req: true, enum: [completed, announced, reported, terminated]}
+      reason: {}
+  techniques.csv:
+    min_rows: 16
+    key: technique_id
+    columns:
+      technique_id: {req: true}
+      name: {req: true}
+      bottleneck: {req: true}
+      gain_low_x: {type: num}
+      gain_high_x: {type: num}
+      gain_metric: {}
+      gain_conditions: {}
+      quality_cost: {}
+      maturity: {req: true, enum: [standard, common, emerging, research, to_assess]}
+      first_paper_date: {type: date}
+      open_source_date: {type: date}
+  benchmarks.csv:
+    min_rows: 200
+    key: benchmark_id
+    columns:
+      benchmark_id: {req: true}
+      date: {req: true, type: date}
+      benchmark: {req: true}
+      technique_id: {type: techniques}
+      model: {}
+      hardware: {}
+      chip_count: {}
+      engine: {}
+      engine_version: {}
+      precision: {}
+      input_tokens: {}
+      output_tokens: {}
+      batch_or_concurrency: {}
+      speed_per_user_tps: {}
+      throughput: {}
+      throughput_unit: {}
+      cost_usd_per_mtok: {type: num}
+      baseline: {}
+      gain_x: {}
+      gain_metric: {}
+      status: {req: true, enum: [preview, official, paper, vendor]}
+  milestones.csv:
+    min_rows: 120
+    key: milestone_id
+    columns:
+      milestone_id: {req: true}
+      date: {req: true, type: date}
+      event: {req: true}
+      type: {req: true, enum: [paper, product, chip, company, price, release]}
+      people: {}
+      organization: {}
+      significance: {}
+      built_on: {}
+      technique_id: {type: techniques}
+  frameworks.csv:
+    min_rows: 40
+    key: framework_id
+    columns:
+      framework_id: {req: true}
+      name: {req: true}
+      layer: {req: true, enum: [engine, cluster, cache, compiler, kernel, toolkit, gateway, structured_output, local, media]}
+      first_release: {type: date}
+      latest_version: {}
+      latest_version_date: {type: date}
+      pinned_version: {}
+      pinned_commit: {type: sha}
+      licence: {}
+      governance: {}
+      lead_organization: {}
+      contributors: {type: int}
+      chips_supported: {}
+      status: {req: true, enum: [active, maintenance, archived]}
+      repo_url: {req: true, type: url}
+  framework_features.csv:
+    min_rows: 250
+    key: feature_id
+    columns:
+      feature_id: {req: true}
+      framework_id: {req: true, fk: frameworks.csv.framework_id}
+      technique_id: {req: true, type: techniques}
+      feature: {req: true}
+      supported: {req: true, enum: ["yes", "partial", "no"]}
+      since_version: {}
+      maturity: {enum: [default, stable, beta, experimental, deprecated, not_stated]}
+      doc_link: {type: url}
+  hardware_generations.csv:
+    min_rows: 20
+    key: hardware_id
+    columns:
+      hardware_id: {req: true}
+      name: {req: true}
+      vendor: {req: true}
+      date: {type: date}
+      memory_gb: {type: num}
+      bandwidth_tb_s: {type: num}
+      number_formats: {}
+      links: {}
+      power_w: {type: num}
+      status: {req: true, enum: [shipping, announced, shelved]}
+  case_studies.csv:
+    min_rows: 38
+    key: case_id
+    columns:
+      case_id: {req: true}
+      organization: {req: true}
+      period: {req: true}
+      techniques: {type: techniques}
+      claimed_result: {req: true}
+      conditions: {}
+      primary_source: {req: true, type: url}
+  prices.csv:
+    min_rows: 200
+    key: price_id
+    columns:
+      price_id: {req: true}
+      provider: {req: true}
+      model: {req: true}
+      input_usd_per_mtok: {type: num}
+      cached_input_usd_per_mtok: {type: num}
+      output_usd_per_mtok: {type: num}
+      unit_note: {}
+      date: {req: true, type: date}
+  gpu_prices.csv:
+    min_rows: 0
+    key: gpu_price_id
+    columns:
+      gpu_price_id: {req: true}
+      provider: {req: true}
+      gpu: {req: true}
+      usd_per_gpu_hour: {req: true, type: num}
+      terms: {}
+  visuals.csv:
+    min_rows: 480
+    key: visual_id
+    common: false
+    columns:
+      visual_id: {req: true}
+      page: {req: true}
+      file: {}
+      kind: {req: true, enum: [svg, chart, animation, mermaid, interactive]}
+      script: {req: true}
+      takeaway: {req: true}
+      sources: {req: true}
+      as_of: {req: true, type: date}
+      viewed: {type: date}
+      viewed_hash: {}

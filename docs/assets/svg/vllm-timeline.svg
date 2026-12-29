@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 436" width="960" height="436" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Three and a half years, two rewrites</title>
+<desc id="d">vLLM timeline from its first commit in February 2023 to version 0.36.0 in December 2026.</desc>
+<defs></defs>
+<rect width="960" height="436" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Three and a half years, two rewrites</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: code. Green: adoption and governance. Red: problem admitted or code removed. Orange: money.</text>
+<path d="M34.0,92.0 L34.0,361.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >9 Feb 2023</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >First commit at Berkeley, under the name</text>
+<text x="50.0" y="129.5" font-size="12.5" fill="#555555" text-anchor="start" >CacheFlow</text>
+<circle cx="34.0" cy="154.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="159.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Apr 2023</text>
+<text x="50.0" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >Starts serving Chatbot Arena</text>
+<circle cx="34.0" cy="200.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="205.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >20 Jun 2023</text>
+<text x="50.0" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >Public launch</text>
+<circle cx="34.0" cy="247.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="252.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >12 Sep 2023</text>
+<text x="50.0" y="269.0" font-size="12.5" fill="#555555" text-anchor="start" >PagedAttention paper</text>
+<circle cx="34.0" cy="293.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="298.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >31 Mar 2024</text>
+<text x="50.0" y="315.5" font-size="12.5" fill="#555555" text-anchor="start" >Automatic prefix caching, after SGLang&#x27;s</text>
+<text x="50.0" y="332.0" font-size="12.5" fill="#555555" text-anchor="start" >paper</text>
+<circle cx="34.0" cy="356.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="361.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >25 Jul 2024</text>
+<text x="50.0" y="378.5" font-size="12.5" fill="#555555" text-anchor="start" >Joins the Linux Foundation&#x27;s AI group</text>
+<path d="M335.3,92.0 L335.3,345.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >5 Sep 2024</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Team admits the GPU works only 38% of</text>
+<text x="351.3" y="129.5" font-size="12.5" fill="#555555" text-anchor="start" >the time</text>
+<circle cx="335.3" cy="154.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="159.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >27 Jan 2025</text>
+<text x="351.3" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >V1: new core, opt-in</text>
+<circle cx="335.3" cy="200.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="205.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >7 May 2025</text>
+<text x="351.3" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >Hosted by the PyTorch Foundation</text>
+<circle cx="335.3" cy="247.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="252.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >4 Oct 2025</text>
+<text x="351.3" y="269.0" font-size="12.5" fill="#555555" text-anchor="start" >Old V0 engine deleted</text>
+<circle cx="335.3" cy="293.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="298.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >20 Jan 2026</text>
+<text x="351.3" y="315.5" font-size="12.5" fill="#555555" text-anchor="start" >Overlapped scheduling on by default</text>
+<circle cx="335.3" cy="340.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="345.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >22 Jan 2026</text>
+<text x="351.3" y="362.0" font-size="12.5" fill="#555555" text-anchor="start" >Inferact, founded by maintainers, raises</text>
+<text x="351.3" y="378.5" font-size="12.5" fill="#555555" text-anchor="start" >$150M</text>
+<path d="M636.7,92.0 L636.7,252.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >27 Apr 2026</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Version 0.20 ships two regressions</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >9 Sep 2026</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Second rewrite, of the model runner, is</text>
+<text x="652.7" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >default</text>
+<circle cx="636.7" cy="200.5" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="205.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >16 Nov 2026</text>
+<text x="652.7" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >First V1 runner deleted</text>
+<circle cx="636.7" cy="247.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="252.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >25 Dec 2026</text>
+<text x="652.7" y="269.0" font-size="12.5" fill="#555555" text-anchor="start" >Version 0.36.0</text>
+<text x="28.0" y="424.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv: git history, PyPI, release notes and project posts, 2023 to 2026.</text>
+</svg>

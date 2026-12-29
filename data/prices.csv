@@ -1,0 +1,37 @@
+price_id,provider,model,input_usd_per_mtok,cached_input_usd_per_mtok,output_usd_per_mtok,unit_note,date,source_url,source_type,as_of,retrieved,evidence,notes
+bt-price-01,Baseten,bison-1,0.10,,,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,Decision model: no output tokens billed.
+bt-price-02,Baseten,groundhog-1,0.035,,,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,Decision model: no output tokens billed.
+bt-price-03,Baseten,mammoth-1,0.10,,,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,Decision model: no output tokens billed.
+bt-price-04,Baseten,elephant-1,0.035,,,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,Decision model: no output tokens billed.
+bt-price-05,Baseten,joey-1,0.01,,,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,Decision model: no output tokens billed.
+bt-price-06,Baseten,Beam,0.40,0.04,1.20,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-07,Baseten,Muse Spark Open,1.25,0.15,4.25,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-08,Baseten,GLM-5.4,1.40,0.18,4.40,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,Cached input 0.18 vs 0.14 for GLM-5.3.
+bt-price-09,Baseten,GLM-5.3 Fast,2.10,0.21,6.60,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-10,Baseten,GLM-5.3,1.40,0.14,4.40,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-11,Baseten,GLM-5.3-Flash,0.15,0.03,0.50,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-12,Baseten,GLM-5.2 Fast,2.10,0.21,6.60,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-13,Baseten,GLM-5.2,1.40,0.14,4.40,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-14,Baseten,DeepSeek V4.1 Flash 1214 Fast,0.50,0.01,2.00,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-15,Baseten,DeepSeek V4.1 Flash 1214,0.25,0.005,1.00,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-16,Baseten,DeepSeek V4.1 Flash 1017 Fast,0.60,0.014,2.40,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-17,Baseten,DeepSeek V4.1 Flash 1017,0.30,0.007,1.20,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-18,Baseten,DeepSeek V4.1 Flash Fast,0.60,0.014,2.40,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-19,Baseten,DeepSeek V4.1 Flash,0.30,0.007,1.20,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-20,Baseten,DeepSeek V4 Pro 0813,1.32,0.132,3.96,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-21,Baseten,DeepSeek-V4-Flash-0731,0.13,0.028,0.26,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-22,Baseten,Kimi K3.1 Pro,2.00,0.20,10.00,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-23,Baseten,Kimi K3,3.00,0.30,15.00,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-24,Baseten,Nemotron 3.5 Super VL,0.20,0.04,0.50,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-25,Baseten,NVIDIA Nemotron 3 Ultra,0.60,0.12,2.40,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,
+bt-price-26,Baseten,GPT OSS 120B,0.10,,0.50,"USD per 1M tokens, shared Model APIs, list price",2026-12-29,https://www.baseten.co/pricing/,official_docs,2026-12-29,2026-12-29,B,No cached-input price listed.
+fw-price-01,Fireworks AI,Kimi K3.1 Pro (Standard),2.00,0.20,10.00,"USD per 1M tokens, serverless, list price; comparison row",2026-12-29,https://fireworks.ai/pricing,official_docs,2026-12-29,2026-12-29,B,
+fw-price-02,Fireworks AI,Kimi K3 (Standard),3.00,0.30,15.00,"USD per 1M tokens, serverless, list price; comparison row",2026-12-29,https://fireworks.ai/pricing,official_docs,2026-12-29,2026-12-29,B,
+fw-price-03,Fireworks AI,GLM 5.3 (Standard),1.40,0.26,4.40,"USD per 1M tokens, serverless, list price; comparison row",2026-12-29,https://fireworks.ai/pricing,official_docs,2026-12-29,2026-12-29,B,Same input/output as Baseten; cached input 0.26 vs 0.14 at Baseten.
+fw-price-04,Fireworks AI,GLM 5.3 Flash (Standard),0.15,0.03,0.50,"USD per 1M tokens, serverless, list price; comparison row",2026-12-29,https://fireworks.ai/pricing,official_docs,2026-12-29,2026-12-29,B,
+fw-price-05,Fireworks AI,Muse Spark Open (Standard),1.25,0.15,4.25,"USD per 1M tokens, serverless, list price; comparison row",2026-12-29,https://fireworks.ai/pricing,official_docs,2026-12-29,2026-12-29,B,
+fw-price-06,Fireworks AI,NVIDIA Nemotron 3 Ultra (Standard),0.60,0.12,2.40,"USD per 1M tokens, serverless, list price; comparison row",2026-12-29,https://fireworks.ai/pricing,official_docs,2026-12-29,2026-12-29,B,
+fw-price-07,Fireworks AI,DeepSeek V4.1 Flash 1017 (Standard),0.30,0.006,1.20,"USD per 1M tokens, serverless, list price; comparison row",2026-12-29,https://fireworks.ai/pricing,official_docs,2026-12-29,2026-12-29,B,
+fw-price-08,Fireworks AI,DeepSeek V4.1 Flash 1214 (Standard),0.15,0.003,0.60,"USD per 1M tokens, serverless, list price; comparison row",2026-12-29,https://fireworks.ai/pricing,official_docs,2026-12-29,2026-12-29,B,40% below Baseten list price for the same model on the same day.
+fw-price-09,Fireworks AI,"DeepSeek V4.1 Flash 1214 (Ultra-fast, Preview)",0.375,0.0075,1.50,"USD per 1M tokens, serverless, list price; comparison row",2026-12-29,https://fireworks.ai/pricing,official_docs,2026-12-29,2026-12-29,B,
+fw-price-10,Fireworks AI,OpenAI GPT OSS 120B (Standard),0.15,0.015,0.60,"USD per 1M tokens, serverless, list price; comparison row",2026-12-29,https://fireworks.ai/pricing,official_docs,2026-12-29,2026-12-29,B,Above Baseten list price (0.10 / 0.50).

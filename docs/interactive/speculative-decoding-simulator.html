@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speculative decoding simulator</title>
+<style>
+:root{color-scheme:light;--bg:#fff;--panel:#f5f6f8;--ink:#191919;--ink2:#555;--line:#d9dce1;--grid:#e4e6ea;
+--compute:#257de0;--memory:#00b894;--draft:#f2a600;--good:#008a17;--bad:#ec4647;--wait:#a9a9a9}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#191919;--panel:#242424;--ink:#efefef;--ink2:#b5b5b5;--line:#444;--grid:#333;
+--compute:#338ced;--memory:#00a888;--draft:#d28e05;--good:#0aac23;--bad:#eb6263;--wait:#8a8a8a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:24px 20px 60px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px}h2{font-size:18px;margin:0 0 4px}
+p{margin:0 0 12px;max-width:72ch}.sub{color:var(--ink2)}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+button{font:inherit;font-size:14px;padding:7px 13px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--compute)}button:focus-visible,input:focus-visible{outline:2px solid var(--compute);outline-offset:2px}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:14px 22px;background:var(--panel);padding:16px 18px;border-radius:12px}
+label{display:block;font-size:14px;font-weight:600}label output{float:right;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--compute);margin:6px 0 2px}small{color:var(--ink2);display:block;font-size:12.5px;line-height:1.35;font-weight:400}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:18px 0}
+.tile{border:1px solid var(--line);border-radius:12px;padding:12px 14px}.tile b{display:block;font-size:28px;line-height:1.2;font-variant-numeric:tabular-nums}
+.tile span{font-size:13px;color:var(--ink2)}
+.verdict{border-left:4px solid var(--compute);padding:8px 14px;background:var(--panel);border-radius:0 8px 8px 0;margin:0 0 20px}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+figure{margin:0}figcaption{font-size:13px;color:var(--ink2)}svg{width:100%;height:auto;display:block}
+.rounds{overflow-x:auto;padding:4px 0 8px}
+table{border-collapse:collapse;font-size:14px;width:100%;font-variant-numeric:tabular-nums}td,th{padding:4px 8px;border-bottom:1px solid var(--grid);text-align:right}th:first-child,td:first-child{text-align:left}
+details{margin-top:18px}summary{cursor:pointer;font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--ink2);margin:6px 0}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+</style>
+</head>
+<body>
+<main>
+<h1>Speculative decoding: when does guessing ahead pay?</h1>
+<p class="sub">A small, cheap model guesses the next few tokens. The large model checks them all in one pass and keeps the ones it agrees with. Move the sliders to see when that saves time and when it wastes it.</p>
+
+<div class="presets" role="group" aria-label="Example settings">
+<button data-p="0.7,5,0.02,0">Idle chip</button>
+<button data-p="0.7,5,0.02,0.5">Busy chip, same settings</button>
+<button data-p="0.9,5,0.02,0.25">Predictable text such as code edits</button>
+<button data-p="0.4,5,0.1,0.1">Poor, costly guesser</button>
+</div>
+
+<div class="controls">
+<label>Acceptance per guess <output id="oa"></output><input id="a" type="range" min="0.05" max="0.98" step="0.01"><small>How often the large model agrees with each guess.</small></label>
+<label>Guesses per round, K <output id="ok"></output><input id="k" type="range" min="0" max="16" step="1"><small>0 switches speculation off.</small></label>
+<label>Cost of one guess <output id="oc"></output><input id="c" type="range" min="0" max="0.3" step="0.005"><small>Time for one guess, as a share of one large-model pass.</small></label>
+<label>Compute-bound share <output id="ol"></output><input id="l" type="range" min="0" max="1" step="0.01"><small>0: the chip waits on memory, so extra checks are free. 1: the chip is full, so every check costs a whole token.</small></label>
+</div>
+
+<div class="tiles" aria-live="polite">
+<div class="tile"><b id="t1"></b><span>speed against plain decoding</span></div>
+<div class="tile"><b id="t2"></b><span>tokens kept per large-model pass</span></div>
+<div class="tile"><b id="t3"></b><span>of guesses thrown away</span></div>
+<div class="tile"><b id="t4"></b><span>best K at these settings</span></div>
+</div>
+<p class="verdict" id="v"></p>
+
+<h2>Twelve simulated rounds</h2>
+<div class="key"><span><i style="background:var(--good)"></i>✓ guess kept</span><span><i style="background:var(--bad)"></i>✕ first miss, replaced by the large model</span><span><i style="background:var(--wait)"></i>– never checked, thrown away</span><span><i style="background:var(--compute)"></i>+ bonus token</span></div>
+<div class="rounds" id="rounds"></div>
+<p><button id="again">Draw new rounds</button></p>
+
+<div class="charts">
+<figure><h2>Speed against guesses per round</h2><svg id="c1" viewBox="0 0 460 290" role="img" aria-label="Line chart of speed against guesses per round"></svg><figcaption>More guesses help until misses and checking costs outweigh them. The dot is your setting.</figcaption></figure>
+<figure><h2>Speed against how busy the chip is</h2><svg id="c2" viewBox="0 0 460 290" role="img" aria-label="Line chart of speed against compute-bound share"></svg><figcaption>Solid line: your fixed K. Dashed line: K re-chosen for each load, which never falls below 1×.</figcaption></figure>
+</div>
+
+<details><summary>Numbers behind the first chart</summary><table id="tab"><thead><tr><th>Guesses per round</th><th>Tokens kept</th><th>Pass cost</th><th>Speed</th></tr></thead><tbody></tbody></table></details>
+<details><summary>The model, and what it leaves out</summary>
+<p>Tokens kept per pass = (1 − a<sup>K+1</sup>) / (1 − a), from equation 1 of Leviathan, Kalman and Matias (ICML 2023, <a href="https://arxiv.org/abs/2211.17192">arXiv 2211.17192</a>). Pass cost = 1 + load × K + cost × K. With load at zero this is their Theorem 3.8. The load term is this repo's simplification.</p>
+<p>Left out: acceptance usually falls with each position; batches mix requests; memory for the draft model; and the fact that real chips move from memory-bound to compute-bound gradually. Use the shape, not the exact numbers. The Python lab in <code>labs/speculative-decoding</code> uses the same formulas and tests them against a simulation.</p></details>
+</main>
+<script>
+// Same formulas as labs/speculative-decoding/lab.py; tests/test_speculative.py compares the two.
+const expectedTokens=(a,k)=>a>=1?k+1:(1-Math.pow(a,k+1))/(1-a);
+const speedup=(a,k,c,load)=>expectedTokens(a,k)/(1+load*k+c*k);
+const bestK=(a,c,load,kmax=16)=>{let b=0;for(let j=1;j<=kmax;j++)if(speedup(a,j,c,load)>speedup(a,b,c,load)+1e-12)b=j;return b};
+if(typeof module!=='undefined')module.exports={expectedTokens,speedup,bestK};
+if(typeof document!=='undefined'){
+const $=i=>document.getElementById(i),S={a:.7,k:5,c:.02,l:0};let seed=11;
+const rnd=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
+const f2=x=>x.toFixed(2)+'×',pc=x=>Math.round(x*100)+'%',col=v=>`var(--${v})`;
+function line(pts,x,y){return pts.map((p,i)=>(i?'L':'M')+x(p[0]).toFixed(1)+','+y(p[1]).toFixed(1)).join('')}
+function chart(id,sets,xt,xl,dot,xmax){const all=sets.flatMap(s=>s.pts.map(p=>p[1])).concat(dot[1]);const top=Math.max(2,Math.ceil(Math.max(...all)*2)/2);
+const x=v=>46+v/xmax*394,y=v=>240-v/top*212;let h='';const st=top>8?2:top>4?1:.5;
+for(let v=0;v<=top+1e-9;v+=st)h+=`<line x1="46" x2="440" y1="${y(v)}" y2="${y(v)}" stroke="${col('grid')}"/><text x="40" y="${y(v)+4}" text-anchor="end" font-size="12" fill="${col('ink2')}">${v%1?v.toFixed(1):v}×</text>`;
+h+=`<line x1="46" x2="440" y1="${y(1)}" y2="${y(1)}" stroke="${col('ink2')}" stroke-width="1.5" stroke-dasharray="6 4"/><text x="438" y="${y(1)+15}" text-anchor="end" font-size="12" fill="${col('ink2')}">1× = no gain</text>`;
+xt.forEach(v=>h+=`<text x="${x(v)}" y="258" text-anchor="middle" font-size="12" fill="${col('ink2')}">${xmax===1?pc(v):v}</text>`);
+h+=`<text x="243" y="280" text-anchor="middle" font-size="12.5" fill="${col('ink2')}">${xl}</text>`;
+sets.forEach(s=>h+=`<path d="${line(s.pts,x,y)}" fill="none" stroke="${col('compute')}" stroke-width="2" ${s.dash?'stroke-dasharray="2 4" stroke-linecap="round"':''}/>`);
+h+=`<circle cx="${x(dot[0])}" cy="${y(dot[1])}" r="6" fill="${col('compute')}" stroke="${col('bg')}" stroke-width="2"/><text x="${Math.min(x(dot[0])+10,392)}" y="${Math.max(y(dot[1])-10,16)}" font-size="13" font-weight="700" fill="${col('ink')}">${f2(dot[1])}</text>`;
+$(id).innerHTML=h}
+function rounds(){const {a,k}=S;let h='',w=Math.max(1,k)+1;const cs=30;h=`<svg viewBox="0 0 ${130+w*cs+110} ${12*24+6}" style="width:${130+w*cs+110}px;max-width:none" role="img" aria-label="Twelve simulated rounds">`;let kept=0;
+for(let r=0;r<12;r++){const y=r*24+4;let n=0,miss=false;h+=`<text x="0" y="${y+14}" font-size="13" fill="${col('ink2')}">Round ${r+1}</text>`;
+for(let i=0;i<k;i++){let c='wait',t='–';if(!miss){if(rnd()<a){c='good';t='✓';n++}else{c='bad';t='✕';miss=true;n++}}
+h+=`<rect x="${76+i*cs}" y="${y}" width="${cs-3}" height="19" rx="4" fill="${col(c)}"/><text x="${76+i*cs+(cs-3)/2}" y="${y+14}" text-anchor="middle" font-size="12" fill="#fff">${t}</text>`}
+if(!miss){n++;h+=`<rect x="${76+k*cs}" y="${y}" width="${cs-3}" height="19" rx="4" fill="${col('compute')}"/><text x="${76+k*cs+(cs-3)/2}" y="${y+14}" text-anchor="middle" font-size="12" fill="#fff">+</text>`}
+kept+=n;h+=`<text x="${76+w*cs+10}" y="${y+14}" font-size="13" fill="${col('ink')}">${n} token${n>1?'s':''}</text>`}
+$('rounds').innerHTML=h+'</svg>'+`<small>${kept} tokens from 12 large-model passes in this draw. The formula expects ${(12*expectedTokens(a,k)).toFixed(1)}.</small>`}
+function draw(redraw=true){const {a,k,c,l}=S,s=speedup(a,k,c,l),e=expectedTokens(a,k),b=bestK(a,c,l);
+for(const q of['a','k','c','l'])$(q).value=S[q];$('oa').value=pc(a);$('ok').value=k;$('oc').value=(c*100).toFixed(1)+'%';$('ol').value=pc(l);
+$('t1').textContent=f2(s);$('t2').textContent=e.toFixed(2);$('t3').textContent=k?pc(1-(e-1)/k):'0%';$('t4').textContent=b?`${b} (${f2(speedup(a,b,c,l))})`:'off';
+$('v').textContent=k===0?'Speculation is off. Each large-model pass produces exactly one token.':s<1?`These settings make the server slower. The chip spends more time checking guesses than it saves. ${b?`K = ${b} would be better.`:'Switch speculation off here.'}`:s<1.15?'Barely worth it. Small changes in traffic could turn this into a loss.':b===k?'This is the best number of guesses for these settings.':`Worth it, though K = ${b} would be ${((speedup(a,b,c,l)/s-1)*100).toFixed(0)}% faster.`;
+const ks=[...Array(17).keys()];chart('c1',[{pts:ks.map(j=>[j,speedup(a,j,c,l)])}],[0,4,8,12,16],'Guesses per round, K',[k,s],16);
+const ls=[...Array(41).keys()].map(i=>i/40);chart('c2',[{pts:ls.map(z=>[z,speedup(a,k,c,z)])},{dash:1,pts:ls.map(z=>[z,speedup(a,bestK(a,c,z),c,z)])}],[0,.25,.5,.75,1],'Compute-bound share of a pass',[l,s],1);
+$('tab').tBodies[0].innerHTML=ks.map(j=>`<tr><td>${j}</td><td>${expectedTokens(a,j).toFixed(2)}</td><td>${(1+l*j+c*j).toFixed(2)}</td><td>${f2(speedup(a,j,c,l))}</td></tr>`).join('');
+if(redraw)rounds()}
+for(const q of['a','k','c','l'])$(q).addEventListener('input',ev=>{S[q]=+ev.target.value;draw(q==='a'||q==='k')});
+document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{const p=b.dataset.p.split(',').map(Number);Object.assign(S,{a:p[0],k:p[1],c:p[2],l:p[3]});draw()}));
+$('again').addEventListener('click',rounds);draw()}
+</script>
+</body>
+</html>

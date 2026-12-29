@@ -1,0 +1,21 @@
+{
+ "gpu_hour_usd": 9.98,
+ "slow": {
+  "user_tps": 33.0,
+  "tokens_per_chip_off": 7345.0,
+  "tokens_per_chip_on": 8006.05,
+  "gain": 1.09,
+  "usd_per_mtok_off": 0.37742984645639516,
+  "usd_per_mtok_on": 0.346265914180179
+ },
+ "fast": {
+  "user_tps": 80.0,
+  "tokens_per_chip_off": 965.0,
+  "tokens_per_chip_on": 4004.7500000000005,
+  "gain": 4.15,
+  "usd_per_mtok_off": 2.872769142199194,
+  "usd_per_mtok_on": 0.6922335282407696
+ },
+ "fast_premium_off": 7.6113989637305695,
+ "fast_premium_on": 1.9991385230039327
+}

@@ -1,0 +1,404 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">One request after another moving through the vLLM scheduler</title>
+<desc id="d">Flip-book of scheduler steps. Each step fills one token budget: running requests first, then waiting prompts. Memory blocks fill, are shared, run out and are freed.</desc>
+<defs></defs>
+<rect width="960" height="440" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Every step, the scheduler fills one budget: writers first, then readers</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Toy model with the real rules: 8 tokens per step, 4 per memory block. On an H100 server the defaults are 8,192 and 64.</text>
+<text x="28.0" y="100.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Waiting</text>
+<text x="200.0" y="100.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >This step&#x27;s token budget</text>
+<text x="610.0" y="100.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >KV cache blocks on the GPU</text>
+<rect x="200.0" y="202.0" width="12.0" height="12.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="218.0" y="212.0" font-size="12.5" fill="#555555" text-anchor="start" >prompt token</text>
+<rect x="318.1" y="202.0" width="12.0" height="12.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="336.1" y="212.0" font-size="12.5" fill="#555555" text-anchor="start" >output token</text>
+<rect x="610.0" y="258.0" width="12.0" height="12.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="628.0" y="268.0" font-size="12.5" fill="#555555" text-anchor="start" >in use</text>
+<rect x="683.6" y="258.0" width="12.0" height="12.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="701.6" y="268.0" font-size="12.5" fill="#555555" text-anchor="start" >shared</text>
+<rect x="200.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<rect x="246.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<rect x="292.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<rect x="338.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<rect x="384.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<rect x="430.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<rect x="476.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<rect x="522.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<rect x="610.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<rect x="690.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<rect x="770.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<rect x="850.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<rect x="610.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<rect x="690.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<rect x="770.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<rect x="850.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<text x="28.0" y="268.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Tokens written so far</text>
+<g opacity="1"><animate attributeName="opacity" calcMode="discrete" dur="19.8s" repeatCount="indefinite" values="1;0;0;0;0;0;0;0;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="830.0" y="22.0" width="102.0" height="30.0" rx="15" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="881.0" y="42.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 1 of 9</text>
+<text x="28.0" y="138.0" font-size="13.5" fill="#8a8a8a" text-anchor="start" >empty</text>
+<rect x="200.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="221.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="246.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="267.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="292.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="313.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="338.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="359.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="384.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="405.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="430.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="451.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="476.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="497.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="522.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="543.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="610.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="690.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="727.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="770.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="807.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<text x="28.0" y="292.0" font-size="13" fill="#555555" text-anchor="start" >Request A</text>
+<rect x="112.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="318.0" font-size="13" fill="#555555" text-anchor="start" >Request B</text>
+<text x="28.0" y="344.0" font-size="13" fill="#555555" text-anchor="start" >Request C</text>
+<rect x="28.0" y="366.0" width="904.0" height="40.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="44.0" y="391.0" font-size="14.5" fill="#191919" text-anchor="start" >A and B fill the budget with prompt tokens. B&#x27;s prompt is cut into pieces to fit.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="19.8s" repeatCount="indefinite" values="0;1;0;0;0;0;0;0;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="830.0" y="22.0" width="102.0" height="30.0" rx="15" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="881.0" y="42.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 2 of 9</text>
+<text x="28.0" y="138.0" font-size="13.5" fill="#8a8a8a" text-anchor="start" >empty</text>
+<rect x="200.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="221.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="246.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="267.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="292.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="313.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="338.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="359.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="384.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="405.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="430.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="451.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="476.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="497.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="522.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="543.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="610.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="690.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="727.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="770.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="807.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="850.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="887.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="610.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<text x="28.0" y="292.0" font-size="13" fill="#555555" text-anchor="start" >Request A</text>
+<rect x="112.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="318.0" font-size="13" fill="#555555" text-anchor="start" >Request B</text>
+<text x="28.0" y="344.0" font-size="13" fill="#555555" text-anchor="start" >Request C</text>
+<rect x="28.0" y="366.0" width="904.0" height="40.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="44.0" y="391.0" font-size="14.5" fill="#191919" text-anchor="start" >A is writing, so it gets one token first. B fills the rest of the budget with prompt tokens.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="19.8s" repeatCount="indefinite" values="0;0;1;0;0;0;0;0;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="830.0" y="22.0" width="102.0" height="30.0" rx="15" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="881.0" y="42.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 3 of 9</text>
+<text x="28.0" y="138.0" font-size="13.5" fill="#8a8a8a" text-anchor="start" >empty</text>
+<rect x="200.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="221.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="246.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="267.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="292.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="313.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="338.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="359.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="384.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="405.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="610.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >A + C</text>
+<rect x="690.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="727.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="770.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="807.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="850.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="887.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="610.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="690.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="727.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<text x="28.0" y="292.0" font-size="13" fill="#555555" text-anchor="start" >Request A</text>
+<rect x="112.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="318.0" font-size="13" fill="#555555" text-anchor="start" >Request B</text>
+<rect x="112.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="344.0" font-size="13" fill="#555555" text-anchor="start" >Request C</text>
+<rect x="112.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="28.0" y="366.0" width="904.0" height="40.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="44.0" y="391.0" font-size="14.5" fill="#191919" text-anchor="start" >C starts with the same 4 tokens as A, so it reuses A&#x27;s block instead of computing it.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="19.8s" repeatCount="indefinite" values="0;0;0;1;0;0;0;0;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="830.0" y="22.0" width="102.0" height="30.0" rx="15" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="881.0" y="42.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 4 of 9</text>
+<text x="28.0" y="138.0" font-size="13.5" fill="#8a8a8a" text-anchor="start" >empty</text>
+<rect x="200.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="221.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="246.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="267.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="292.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="313.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="610.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >A + C</text>
+<rect x="690.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="727.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="770.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="807.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="850.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="887.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="610.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="690.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="727.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="770.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="807.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<text x="28.0" y="292.0" font-size="13" fill="#555555" text-anchor="start" >Request A</text>
+<rect x="112.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="172.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="318.0" font-size="13" fill="#555555" text-anchor="start" >Request B</text>
+<rect x="112.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="344.0" font-size="13" fill="#555555" text-anchor="start" >Request C</text>
+<rect x="112.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="28.0" y="366.0" width="904.0" height="40.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="44.0" y="391.0" font-size="14.5" fill="#191919" text-anchor="start" >A, B and C are writing, so each gets one token first. 5 token slots stay empty.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="19.8s" repeatCount="indefinite" values="0;0;0;0;1;0;0;0;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="830.0" y="22.0" width="102.0" height="30.0" rx="15" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="881.0" y="42.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 5 of 9</text>
+<text x="28.0" y="138.0" font-size="13.5" fill="#8a8a8a" text-anchor="start" >empty</text>
+<rect x="200.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="221.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="246.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="267.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="292.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="313.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="610.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >A + C</text>
+<rect x="690.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="727.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="770.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="807.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="850.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="887.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="610.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="690.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="727.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="770.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="807.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="850.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="887.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<text x="28.0" y="292.0" font-size="13" fill="#555555" text-anchor="start" >Request A</text>
+<rect x="112.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="172.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="192.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="318.0" font-size="13" fill="#555555" text-anchor="start" >Request B</text>
+<rect x="112.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="344.0" font-size="13" fill="#555555" text-anchor="start" >Request C</text>
+<rect x="112.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="28.0" y="366.0" width="904.0" height="40.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="44.0" y="391.0" font-size="14.5" fill="#191919" text-anchor="start" >A, B and C are writing, so each gets one token first. 5 token slots stay empty.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="19.8s" repeatCount="indefinite" values="0;0;0;0;0;1;0;0;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="830.0" y="22.0" width="102.0" height="30.0" rx="15" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="881.0" y="42.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 6 of 9</text>
+<rect x="28.0" y="116.0" width="108.0" height="34.0" rx="6" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.5" ></rect>
+<text x="82.0" y="138.0" font-size="13.5" fill="#191919" text-anchor="middle" >Request C</text>
+<rect x="200.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="221.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="246.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="267.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="610.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="690.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="727.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="770.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="807.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="850.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="887.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="610.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="690.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="727.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="770.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="807.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<text x="28.0" y="292.0" font-size="13" fill="#555555" text-anchor="start" >Request A</text>
+<rect x="112.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="172.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="192.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="212.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="318.0" font-size="13" fill="#555555" text-anchor="start" >Request B</text>
+<rect x="112.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="172.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="344.0" font-size="13" fill="#555555" text-anchor="start" >Request C</text>
+<rect x="112.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="28.0" y="366.0" width="904.0" height="40.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="44.0" y="391.0" font-size="14.5" fill="#191919" text-anchor="start" >No free block. C, admitted last, gives up its memory and goes back to the queue. A is finished and frees its memory.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="19.8s" repeatCount="indefinite" values="0;0;0;0;0;0;1;0;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="830.0" y="22.0" width="102.0" height="30.0" rx="15" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="881.0" y="42.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 7 of 9</text>
+<text x="28.0" y="138.0" font-size="13.5" fill="#8a8a8a" text-anchor="start" >empty</text>
+<rect x="200.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="221.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="246.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="267.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="292.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="313.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="338.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="359.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="384.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="405.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="430.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="451.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="476.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="497.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="610.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="690.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="727.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="770.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="807.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="850.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="887.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="610.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="690.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="727.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="770.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="807.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<text x="28.0" y="292.0" font-size="13" fill="#555555" text-anchor="start" >Request A</text>
+<rect x="112.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="172.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="192.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="212.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="318.0" font-size="13" fill="#555555" text-anchor="start" >Request B</text>
+<rect x="112.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="172.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="192.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="344.0" font-size="13" fill="#555555" text-anchor="start" >Request C</text>
+<rect x="112.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="172.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="28.0" y="366.0" width="904.0" height="40.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="44.0" y="391.0" font-size="14.5" fill="#191919" text-anchor="start" >C returns. Its first block is still in memory, so only the other 6 tokens are computed again.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="19.8s" repeatCount="indefinite" values="0;0;0;0;0;0;0;1;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="830.0" y="22.0" width="102.0" height="30.0" rx="15" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="881.0" y="42.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 8 of 9</text>
+<text x="28.0" y="138.0" font-size="13.5" fill="#8a8a8a" text-anchor="start" >empty</text>
+<rect x="200.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="221.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="246.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="267.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="610.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="690.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="727.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<rect x="770.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="807.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="850.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="887.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="610.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="690.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="727.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="770.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="807.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >C</text>
+<text x="28.0" y="292.0" font-size="13" fill="#555555" text-anchor="start" >Request A</text>
+<rect x="112.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="172.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="192.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="212.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="318.0" font-size="13" fill="#555555" text-anchor="start" >Request B</text>
+<rect x="112.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="172.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="192.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="212.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="344.0" font-size="13" fill="#555555" text-anchor="start" >Request C</text>
+<rect x="112.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="172.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="192.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="28.0" y="366.0" width="904.0" height="40.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="44.0" y="391.0" font-size="14.5" fill="#191919" text-anchor="start" >B and C are writing, so each gets one token first. 6 token slots stay empty. C is finished and frees its memory.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="19.8s" repeatCount="indefinite" values="0;0;0;0;0;0;0;0;1" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="830.0" y="22.0" width="102.0" height="30.0" rx="15" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="881.0" y="42.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 9 of 9</text>
+<text x="28.0" y="138.0" font-size="13.5" fill="#8a8a8a" text-anchor="start" >empty</text>
+<rect x="200.0" y="116.0" width="42.0" height="62.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="221.0" y="153.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="770.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="807.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="850.0" y="116.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="887.0" y="151.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="610.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<rect x="690.0" y="182.0" width="74.0" height="58.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="727.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >B</text>
+<text x="28.0" y="292.0" font-size="13" fill="#555555" text-anchor="start" >Request A</text>
+<rect x="112.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="172.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="192.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="212.0" y="279.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="318.0" font-size="13" fill="#555555" text-anchor="start" >Request B</text>
+<rect x="112.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="172.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="192.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="212.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="232.0" y="305.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="344.0" font-size="13" fill="#555555" text-anchor="start" >Request C</text>
+<rect x="112.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="132.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="152.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="172.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="192.0" y="331.0" width="17.0" height="17.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="28.0" y="366.0" width="904.0" height="40.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="44.0" y="391.0" font-size="14.5" fill="#191919" text-anchor="start" >B is writing, so it gets one token first. 7 token slots stay empty. B is finished and frees its memory.</text>
+</g>
+<text x="28.0" y="428.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: simulation in scripts/viz/vllm_code.py, following v1/core/sched/scheduler.py in vLLM v0.36.0, commit 770a0d5 (25 December 2026).</text>
+</svg>

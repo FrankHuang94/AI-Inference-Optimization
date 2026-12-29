@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Finding reusable memory by fingerprint</title>
+<desc id="d">Each full block gets a fingerprint made from its own tokens and the fingerprint of the block before it. A new request with the same opening finds the same fingerprints.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker><marker id="a6a4ce2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker></defs>
+<rect width="960" height="360" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >A chain of fingerprints finds every reusable block</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each fingerprint covers the block and everything before it, so a match means the whole opening is identical</text>
+<text x="28.0" y="118.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Request 1</text>
+<rect x="170.0" y="88.0" width="176.0" height="52.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="258.0" y="109.0" font-size="12.5" fill="#191919" text-anchor="middle" >system prompt, part 1</text>
+<text x="258.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >hash 7f3a</text>
+<rect x="366.0" y="88.0" width="176.0" height="52.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="454.0" y="109.0" font-size="12.5" fill="#191919" text-anchor="middle" >system prompt, part 2</text>
+<text x="454.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >hash c81e</text>
+<path d="M347.0,114.0 L364.0,114.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="562.0" y="88.0" width="176.0" height="52.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="650.0" y="109.0" font-size="12.5" fill="#191919" text-anchor="middle" >question 1</text>
+<text x="650.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >hash 02bd</text>
+<path d="M543.0,114.0 L560.0,114.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="28.0" y="220.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Request 2</text>
+<rect x="170.0" y="190.0" width="176.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.5" ></rect>
+<text x="258.0" y="211.0" font-size="12.5" fill="#191919" text-anchor="middle" >system prompt, part 1</text>
+<text x="258.0" y="231.0" font-size="12.5" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >hash 7f3a</text>
+<rect x="366.0" y="190.0" width="176.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.5" ></rect>
+<text x="454.0" y="211.0" font-size="12.5" fill="#191919" text-anchor="middle" >system prompt, part 2</text>
+<text x="454.0" y="231.0" font-size="12.5" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >hash c81e</text>
+<path d="M347.0,216.0 L364.0,216.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="562.0" y="190.0" width="176.0" height="52.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<text x="650.0" y="211.0" font-size="12.5" fill="#191919" text-anchor="middle" >question 2</text>
+<text x="650.0" y="231.0" font-size="12.5" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >hash e94c</text>
+<path d="M543.0,216.0 L560.0,216.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<path d="M258.0,188.0 L258.0,142.0" fill="none" stroke="#6a4ce2" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#a6a4ce2)" />
+<path d="M454.0,188.0 L454.0,142.0" fill="none" stroke="#6a4ce2" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#a6a4ce2)" />
+<text x="356.0" y="170.0" font-size="12.5" fill="#555555" text-anchor="middle" >same fingerprint, so reuse</text>
+<text x="762.0" y="214.0" font-size="13" fill="#555555" text-anchor="start" >different text:</text>
+<text x="762.0" y="232.0" font-size="13" fill="#555555" text-anchor="start" >compute only this</text>
+<rect x="170.0" y="264.0" width="12.0" height="12.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="188.0" y="274.0" font-size="12.5" fill="#555555" text-anchor="start" >already in memory</text>
+<rect x="320.8" y="264.0" width="12.0" height="12.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="338.8" y="274.0" font-size="12.5" fill="#555555" text-anchor="start" >reused</text>
+<rect x="399.5" y="264.0" width="12.0" height="12.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="417.5" y="274.0" font-size="12.5" fill="#555555" text-anchor="start" >computed now</text>
+<text x="28.0" y="308.0" font-size="13" fill="#555555" text-anchor="start" >Freed blocks keep their fingerprint and wait in a queue. The one unused for longest is overwritten first. Only full blocks are shared by default.</text>
+<text x="28.0" y="334.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: vLLM v0.36.0, commit 770a0d5 (25 December 2026): docs/design/prefix_caching.md, v1/core/kv_cache_utils.py and block_pool.py. Fingerprints shown are</text>
+<text x="28.0" y="348.0" font-size="11" fill="#8a8a8a" text-anchor="start" >invented; the real ones are SHA-256.</text>
+</svg>
