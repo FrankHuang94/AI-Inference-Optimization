@@ -34,7 +34,7 @@ def anatomy():
 def one_pair():
     sp = [("200", "w-bm-11", "w-bm-11c"), ("330", "w-bm-12", "w-bm-12c"), ("387", "w-bm-13", "w-bm-13c"), ("500", "w-bm-13b", "w-bm-13d")]
     v = [(s, K.bench(a, "gain_x"), K.bench(b, "gain_x")) for s, a, b in sp]
-    fig, ax = K.figure("One pair of racks, one day: 3 times or 81, depending on speed and software", "How many times more tokens a chip in the new rack handled, at four speeds for the user", h=5.0, left=.2, bottom=.17, right=.95, top=.76)
+    fig, ax = K.figure("One pair of racks: 3 times or 81, depending on speed and software", "How many times more tokens a chip in the new rack handled, at four speeds for the user", h=5.0, left=.2, bottom=.17, right=.95, top=.76)
     for i, (s, a, b) in enumerate(v[::-1]):
         ax.barh(i + .19, a, height=.34, color=C.TINT[C.COMPUTE], edgecolor=C.COMPUTE, lw=1); ax.barh(i - .19, b, height=.34, color=C.COMPUTE)
         ax.text(a + 1, i + .19, f"{a:g}×" + ("  the headline" if s == "387" else ""), va="center", fontsize=10.5, fontweight="bold"); ax.text(b + 1, i - .19, f"{b:g}×", va="center", fontsize=10.5, fontweight="bold")
