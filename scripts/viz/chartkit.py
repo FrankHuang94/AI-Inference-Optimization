@@ -8,8 +8,11 @@ from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
+import matplotlib.font_manager as fm
 import matplotlib.pyplot as plt
+from matplotlib.textpath import text_to_path
 
+fm.fontManager.ttflist = [f for f in fm.fontManager.ttflist if f.name != "DejaVu Sans" or "mpl-data" in f.fname]   # only the copy shipped with matplotlib
 sys.path.insert(0, str(Path(__file__).parent))
 from palette import *  # noqa: F401,F403
 import palette as C
@@ -53,8 +56,7 @@ def save(fig, rel, source, title, desc):
     src = fig.text(.03, .02, "", fontsize=8, color=C.INK3, va="bottom", linespacing=1.35)
     lines, line = [], ""
     for w in source.split():                 # wrap the source line to the figure width
-        src.set_text(f"{line} {w}".strip())
-        if src.get_window_extent(rd).x1 > .975 * W:
+        if text_to_path.get_text_width_height_descent(f"{line} {w}".strip(), src.get_fontproperties(), False)[0] * fig.dpi / 72 > .945 * W:   # width without hinting: same on every machine
             lines.append(line)
             line = w
         else:

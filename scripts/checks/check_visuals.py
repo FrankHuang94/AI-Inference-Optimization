@@ -11,6 +11,7 @@ import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import matplotlib
+from matplotlib.font_manager import findfont
 from common import ROOT, Report
 
 TOLERANCE = 1.0
@@ -61,5 +62,5 @@ with tempfile.TemporaryDirectory() as tmp:
                 (r.err if pinned or "/charts/" not in "/" + k else r.warn)(f"{k}: {why}; run `make visuals`")
             else:
                 r.note(f"{k}: same picture, numbers within {shift:.3f} px on this machine")
-r.note(f"{len(have)} pictures rebuilt and compared")
+r.note(f"{len(have)} pictures rebuilt and compared; matplotlib {matplotlib.__version__}, font {findfont('DejaVu Sans')}")
 r.finish()
