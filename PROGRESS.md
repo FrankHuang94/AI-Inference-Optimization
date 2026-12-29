@@ -30,7 +30,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.7 Speculative decoding | 2,636 | 2,800 | 13 | 8 |
 | 2.19.2 DeepSeek case study | 1,431 | 1,500 | 8 | 5 |
 | 3.1 vLLM | 2,599 | 3,000 | 14 | 8 |
-| 4.3.1 Baseten | 2,070 | 1,800 | 8 | 5 |
+| 4.3.1 Baseten | 2,068 | 1,800 | 8 | 5 |
 
 Also done: 1 interactive page of 14, 2 animations of 24, 1 lab of 8.
 

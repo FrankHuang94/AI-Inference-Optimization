@@ -205,7 +205,7 @@ Each factor gets a score from 0 to 5: 0 none, 1 weak, 2 some, 3 clear but copyab
 
 **Bear.** Open engines and AI-written kernels erase speed differences. Customers split traffic between providers and push prices down. Baseten is left with long GPU contracts and falling prices.
 
-**The fact that would settle it:** gross margin after GPU costs, together with how much customers from a year ago still spend. Neither is public. A listing or a leaked investor document would show both.
+**The fact that would settle it:** gross margin after GPU costs, together with how much of the growth comes from a few large customers. Neither is public. A stock-market filing would show both.
 
 The nearest semiconductor comparison is an outsourced assembly and test company in a boom: real skill and full lines, but the customer owns the design and the supplier owns the scarce input. It breaks down because moving work to a new supplier is quick here, for Baseten and for its customers alike.
 
