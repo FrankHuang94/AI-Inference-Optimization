@@ -17,7 +17,7 @@ pages:
   path: docs/part-0-start-here/0.1-one-page-map.md
   target_words: 1500
   session: 2
-  status: planned
+  status: draft
 - id: '0.2'
   part: 0
   type: page
@@ -25,7 +25,7 @@ pages:
   path: docs/part-0-start-here/0.2-life-of-one-request.md
   target_words: 2000
   session: 2
-  status: planned
+  status: draft
 - id: '0.3'
   part: 0
   type: page
@@ -33,7 +33,7 @@ pages:
   path: docs/part-0-start-here/0.3-reading-performance-claims.md
   target_words: 2000
   session: 2
-  status: planned
+  status: draft
 - id: '1.1'
   part: 1
   type: page
@@ -41,7 +41,7 @@ pages:
   path: docs/part-1-foundations/1.1-prefill-and-decode.md
   target_words: 1900
   session: 2
-  status: planned
+  status: draft
 - id: '1.2'
   part: 1
   type: page
@@ -49,7 +49,7 @@ pages:
   path: docs/part-1-foundations/1.2-memory-bandwidth-roofline.md
   target_words: 1900
   session: 2
-  status: planned
+  status: draft
 - id: '1.3'
   part: 1
   type: page
@@ -57,7 +57,7 @@ pages:
   path: docs/part-1-foundations/1.3-kv-cache.md
   target_words: 1900
   session: 2
-  status: planned
+  status: draft
 - id: '1.4'
   part: 1
   type: page
@@ -65,7 +65,7 @@ pages:
   path: docs/part-1-foundations/1.4-batching-speed-cost.md
   target_words: 1900
   session: 2
-  status: planned
+  status: draft
 - id: '1.5'
   part: 1
   type: page
@@ -73,7 +73,7 @@ pages:
   path: docs/part-1-foundations/1.5-workloads.md
   target_words: 1900
   session: 2
-  status: planned
+  status: draft
 - id: '2.0'
   part: 2
   type: history
@@ -81,7 +81,7 @@ pages:
   path: docs/part-2-techniques/2.00-history.md
   target_words: 4500
   session: 2
-  status: planned
+  status: draft
 - id: '2.1'
   part: 2
   type: technique_card

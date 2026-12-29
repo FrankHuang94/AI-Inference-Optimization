@@ -146,6 +146,23 @@ def cache_price():
     K.save(fig, "charts/history-cache-price.svg", "Source: data/milestones.csv: company posts and release notes, 2024. Google's price is from a same-day press post (grade E); its service opened on 27 June.", "Order in which sellers priced cached tokens", "; ".join(f"{n}: {ms[k]['date']}" for k, n, *_ in it))
 
 
+LAG = [("Shared keys (grouped-query attention)", "h-mqa19", "h-mistral7b-23", "Mistral 7B"), ("Reading apart from writing", "h-splitwise23", "h-dynamo25", "NVIDIA Dynamo"), ("Exact guessing ahead", "ms-sd-lev22", "ms-sd-hf23", "Transformers"),
+       ("Automatic prefix reuse", "h-radixattention23", "vllm-m09", "vLLM 0.4.0"), ("Continuous batching", "h-orca22", "h-tgi22", "TGI"), ("Load-aware guessing", "ms-sd-dspark26", "V28", "vLLM 0.28.0")]
+
+
+def lag():
+    import datetime as dt
+    ms = {m["milestone_id"]: m["date"] for m in K.rows("milestones.csv")} | {"V28": "2026-08-26"}      # vLLM 0.28.0 on PyPI, see data/calc/vllm_releases.csv
+    assert any(r["version"].startswith("0.28.0") and r["date"].startswith("2026-08-26") for r in __import__("csv").DictReader((K.ROOT / "data/calc/vllm_releases.csv").open()))
+    v = [(n, (dt.date.fromisoformat(ms[b]) - dt.date.fromisoformat(ms[a])).days / 30.44, w) for n, a, b, w in LAG]; v.sort(key=lambda q: -q[1])
+    fig, ax = K.figure("Engine-only ideas reach open code in months; model and rack ideas take years", "Months from the first paper to the first widely used open version", h=4.7, left=.36, bottom=.19, right=.93)
+    for i, (n, x, w) in enumerate(v[::-1]):
+        ax.barh(i, x, height=.55, color=C.INK2); ax.text(x + .6, i, f"{x:.0f}, {w}", va="center", fontweight="bold", fontsize=10.5)
+    ax.set_yticks(range(len(v)), [q[0] for q in v[::-1]]); ax.set_xlim(0, 60); ax.grid(axis="y", visible=False)
+    K.save(fig, "charts/history-lag.svg", "Source: data/milestones.csv: first arXiv version or conference date, then the first tagged release or launch. Which open version counts as widely used is this repo's judgment.",
+           "Months from paper to open code for six ideas", "; ".join(f"{n}: {x:.0f} months, {w}" for n, x, w in v))
+
+
 DEAD = [("Smarter fixed batches", "FasterTransformer, TurboTransformers", "Continuous batching removed the problem"), ("Compiler only", "TensorRT engines, OctoML", "Hand-written kernels plus PyTorch"), ("Sparse models on processors", "Neural Magic DeepSparse", "GPUs with vLLM; tools ended June 2025"), ("Swapping a paused request", "vLLM's first engine", "Computing it again is simpler"),
         ("Medusa heads", "vLLM, TensorRT-LLM", "Better guessers; removed October 2026"), ("Text Generation Inference", "Hugging Face", "vLLM and SGLang; stopped December 2025"), ("8-bit as a speed trick", "LLM.int8(), 2022", "It saved memory, not time, until chips had 8-bit units"), ("Window-only attention", "Mistral 7B, first version", "Full attention came back in version 0.2")]
 
@@ -162,4 +179,4 @@ def dead():
 
 
 if __name__ == "__main__":
-    eras(); tree(); when(); gains(); agents(); cache_price(); dead()
+    eras(); tree(); when(); gains(); agents(); cache_price(); lag(); dead()

@@ -43,7 +43,7 @@ def one_pair():
 
 def dumbbell():
     # headline, fuller picture, note. Every pair is sourced in the table on the page.
-    items = [("Rack against H100 (2024)", 30, 18, "same number format on both sides"), ("Continuous batching (2023)", 23, 5.8, "against the best older engine"), ("Rack against one server, video (2026)", 9, 1.17, "divided by the number of chips"),
+    items = [("Rack against H100 (2024)", 30, 18, "same number format on both sides"), ("Continuous batching (2023)", 23, 5.5, "against the best older engine"), ("Rack against one server, video (2026)", 9, 1.17, "divided by the number of chips"),
              ("New rack, image questions (2026)", 3.7, 1.8, "with no speed limit"), ("Rack against H100 (2026)", 98, 9.7, "per dollar, at 40 tokens a second")]
     fig, ax = K.figure("The headline and the fuller picture are often several times apart", "Claimed gain (red) and what a second look shows (blue). Each mark is ten times the last.", h=5.0, left=.32, bottom=.15, right=.95)
     for i, (n, a, b, w) in enumerate(items[::-1]):

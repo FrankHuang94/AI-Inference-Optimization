@@ -1,13 +1,13 @@
 PY ?= python3
 VIZ := $(filter-out scripts/viz/svgkit.py scripts/viz/chartkit.py scripts/viz/palette.py scripts/viz/timeline.py,$(wildcard scripts/viz/*.py))
 
-.PHONY: setup check data pages links nav-check interactive-check offline mermaid tests visuals-check visuals interactive calc nav labs check-external
+.PHONY: setup check data pages links nav-check audit audit-check interactive-check offline mermaid tests visuals-check visuals interactive calc nav labs check-external
 
 setup:            ## install what the checks need
 	$(PY) -m pip install -r requirements.txt
 	npm install --no-audit --no-fund
 
-check: data pages links nav-check interactive-check tests visuals-check offline mermaid   ## everything that must pass before a push
+check: data pages links nav-check audit-check interactive-check tests visuals-check offline mermaid   ## everything that must pass before a push
 	@echo "All checks passed."
 
 data:             ## CSV files against data/schema.yml
@@ -16,6 +16,10 @@ pages:            ## templates, captions, word counts, quotes, viewed pictures
 	@$(PY) scripts/checks/check_pages.py
 links:            ## internal links, pinned source links
 	@$(PY) scripts/checks/check_links.py
+audit:            ## rebuild the audit tables from data/audit_*.csv
+	@$(PY) scripts/build_audit.py
+audit-check:
+	@$(PY) scripts/build_audit.py --check
 nav-check:
 	@$(PY) scripts/build_nav.py --check
 interactive-check:

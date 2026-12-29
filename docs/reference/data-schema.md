@@ -30,7 +30,11 @@ Dates are ISO: `2026-12-29`, or `2026-12` or `2026` when the source gives no mor
 | `framework_features.csv` | one feature in one framework | `since_version` only when a release note or the code history proves it |
 | `prices.csv`, `gpu_prices.csv` | one price on one day | list price, not a negotiated price |
 | `case_studies.csv` | a case | must have a primary source |
-| `hardware_generations.csv` | a chip or system | only what explains software |
+| `hardware_generations.csv` | one chip | dense arithmetic only; vendors often print figures "with sparsity", which double it |
+| `models.csv` | an open model | cache size for each token, computed from the published configuration; `simple_formula` says whether the textbook formula holds |
+| `curves.csv` | one measured point on a speed-against-throughput curve | total tokens include input, and cached input for agent runs |
+| `workloads.csv` | one measured fact about traffic | median and mean differ widely; `population` says whose traffic |
+| `audit_pages.csv`, `audit_findings.csv` | a page of an earlier repo; one wrong, outdated or unsourced statement | the audit page is built from these by `make audit` |
 | `visuals.csv` | a picture | `viewed` is the date someone looked at the rendered result |
 | `calc/*.json` | output of a calculation script | rebuilt by `make calc`, never edited by hand |
 | `outline.yml` | the page list | `status` drives the navigation and the checks |

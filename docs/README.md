@@ -2,40 +2,40 @@
 
 All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
-**Interactive pages** (download, then open in a browser): [speculative decoding simulator](interactive/speculative-decoding-simulator.html).
+**Interactive pages** (download, then open in a browser): [request lifecycle explorer](interactive/request-lifecycle-explorer.html) · [roofline explorer](interactive/roofline-explorer.html) · [KV cache calculator](interactive/kv-cache-calculator.html) · [batching simulator](interactive/batching-simulator.html) · [speculative decoding simulator](interactive/speculative-decoding-simulator.html) · [breakthrough timeline](interactive/breakthrough-timeline.html).
 
 **Working references:** [evidence rules](reference/evidence-rules.md) · [visual style](reference/visual-style.md) · [data guide](reference/data-schema.md) · [audit of the earlier repositories](reference/audit-of-earlier-repos.md) · [verification log](reference/verify-log.md)
 
 <!-- nav:start -->
 ### Part 0. Start here
 
-0 of 3 pages written.
+3 of 3 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
-| 0.1 | The one-page map | planned | 2 |
-| 0.2 | The life of one request | planned | 2 |
-| 0.3 | How to read a performance claim | planned | 2 |
+| 0.1 | [The one-page map](../docs/part-0-start-here/0.1-one-page-map.md) | draft | 2 |
+| 0.2 | [The life of one request](../docs/part-0-start-here/0.2-life-of-one-request.md) | draft | 2 |
+| 0.3 | [How to read a performance claim](../docs/part-0-start-here/0.3-reading-performance-claims.md) | draft | 2 |
 
 ### Part 1. Foundations
 
-0 of 5 pages written.
+5 of 5 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
-| 1.1 | Prefill and decode | planned | 2 |
-| 1.2 | Memory, bandwidth and the roofline | planned | 2 |
-| 1.3 | The KV cache | planned | 2 |
-| 1.4 | Batching and the speed-against-cost curve | planned | 2 |
-| 1.5 | Workloads | planned | 2 |
+| 1.1 | [Prefill and decode](../docs/part-1-foundations/1.1-prefill-and-decode.md) | draft | 2 |
+| 1.2 | [Memory, bandwidth and the roofline](../docs/part-1-foundations/1.2-memory-bandwidth-roofline.md) | draft | 2 |
+| 1.3 | [The KV cache](../docs/part-1-foundations/1.3-kv-cache.md) | draft | 2 |
+| 1.4 | [Batching and the speed-against-cost curve](../docs/part-1-foundations/1.4-batching-speed-cost.md) | draft | 2 |
+| 1.5 | [Workloads](../docs/part-1-foundations/1.5-workloads.md) | draft | 2 |
 
 ### Part 2. Optimization techniques
 
-2 of 40 pages written.
+3 of 40 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
-| 2.0 | How inference got fast: a history | planned | 2 |
+| 2.0 | [How inference got fast: a history](../docs/part-2-techniques/2.00-history.md) | draft | 2 |
 | 2.1 | Kernels, compilers and graph optimization | planned | 3 |
 | 2.2 | Efficient attention designs | planned | 3 |
 | 2.3 | Prefix caching and cache reuse | planned | 3 |
