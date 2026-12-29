@@ -85,4 +85,6 @@ This repo was written by Claude, made by Anthropic, a large inference user that 
 
 ## Lessons from the owner's reviews
 
-None yet. Add lasting feedback here after each review.
+- **Session 1 (29 December 2026): the four samples are approved as the pattern.** Copy their depth, tone, grading and picture density. No changes were asked for.
+- Strict grading stays, even when it leaves most company claims at D.
+- Add lasting feedback here after each review.

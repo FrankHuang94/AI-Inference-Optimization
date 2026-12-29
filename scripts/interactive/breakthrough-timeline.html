@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breakthrough timeline</title>
+<style>
+/*BASE*/
+.year{display:grid;grid-template-columns:64px 1fr;gap:12px;border-top:1px solid var(--grid);padding:10px 0}.year>b{font-size:20px}
+.ev{display:block;width:100%;text-align:left;border:0;border-left:4px solid var(--c);border-radius:0 6px 6px 0;padding:5px 10px;margin:0 0 5px;background:var(--panel);font-size:14px}
+.ev time{color:var(--ink2);font-variant-numeric:tabular-nums;margin-right:8px}.ev[aria-expanded=true]{outline:1px solid var(--c)}.more{padding:4px 12px 10px 16px;font-size:14px;color:var(--ink2)}.more p{margin:2px 0}
+.bars rect{cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+<h1>Breakthrough timeline: how inference got fast</h1>
+<p class="sub">Every event has a dated source and an evidence grade. Pick a technique to follow one family from its first paper to today's engines.</p>
+<div class="controls">
+<label>Technique <select id="q"></select></label>
+<label>Kind of event <select id="t"><option value="">All kinds</option><option value="paper">Papers</option><option value="release">Software releases</option><option value="product">Products</option><option value="company">Companies</option><option value="price">Prices</option><option value="chip">Chips</option></select></label>
+<label>Search <input id="s" type="search" placeholder="DeepSeek, cache, vLLM" style="width:100%;margin-top:4px"></label>
+</div>
+<div class="key" style="margin-top:12px"><span><i style="background:var(--compute)"></i>paper</span><span><i style="background:var(--good)"></i>release or product</span><span><i style="background:var(--money)"></i>company or price</span><span><i style="background:var(--memory)"></i>chip</span></div>
+<svg id="bars" class="bars" viewBox="0 0 960 130" role="img" aria-label="Events per year"></svg>
+<p class="verdict" id="v" aria-live="polite"></p>
+<div id="list"></div>
+</main>
+<script>
+/*LIB*/
+const EV=/*EVENTS*/;
+const TECH={'2.1':'Kernels and compilers','2.2':'Efficient attention','2.3':'Prefix caching','2.4':'KV cache compression','2.5':'KV cache offloading','2.6':'Quantization','2.7':'Speculative decoding','2.8':'Prefill and decode split','2.9':'Mixture-of-experts serving','2.10':'Parallelism and racks','2.11':'Scheduling and batching','2.12':'Model routing','2.13':'Pruning and distillation','2.14':'Media generation','2.15':'Structured output and agents','2.16':'AI-written inference code'};
+const C={paper:'compute',release:'good',product:'good',company:'money',price:'money',chip:'memory'},M='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
+const when=d=>{const p=d.split('-');return p.length<2?p[0]:(p[2]?+p[2]+' ':'')+M[p[1]-1]};
+const S={q:'',t:'',s:''},has=(e,k)=>(';'+e.q.replace(/\s/g,'')+';').includes(';'+k+';');
+$('q').innerHTML='<option value="">All techniques</option>'+Object.entries(TECH).filter(([k])=>EV.some(e=>has(e,k))).map(([k,n])=>`<option value="${k}">${n} (${EV.filter(e=>has(e,k)).length})</option>`).join('');
+function draw(){const w=S.s.trim().toLowerCase(),l=EV.filter(e=>(!S.q||has(e,S.q))&&(!S.t||e.t===S.t)&&(!w||(e.e+' '+e.o+' '+e.s+' '+e.b).toLowerCase().includes(w)));
+const ys=[...new Set(EV.map(e=>+e.d.slice(0,4)))],a=Math.min(...ys),b=Math.max(...ys),n=b-a+1,bw=920/n,by=y=>l.filter(e=>+e.d.slice(0,4)===y),mx=Math.max(1,...ys.map(y=>EV.filter(e=>+e.d.slice(0,4)===y).length));let h='';
+for(let y=a;y<=b;y++){const z=by(y);let yy=104;for(const k of['paper','release','product','company','price','chip']){const c=z.filter(e=>e.t===k).length,g=c/mx*86;if(c){h+=`<rect x="${20+(y-a)*bw+bw*.18}" y="${yy-g}" width="${bw*.64}" height="${Math.max(1,g-1)}" fill="${col(C[k])}"/>`;yy-=g}}
+h+=`<text x="${20+(y-a)*bw+bw/2}" y="122" text-anchor="middle" font-size="12" fill="${col('ink2')}">${y}</text>`+(z.length?`<text x="${20+(y-a)*bw+bw/2}" y="${yy-4}" text-anchor="middle" font-size="12" font-weight="700" fill="${col('ink')}">${z.length}</text>`:'')}
+$('bars').innerHTML=h;$('v').textContent=l.length?`${l.length} events. First: ${l[0].e} (${l[0].d}).`:'Nothing matches. Clear the search or choose another technique.';
+const g={};l.forEach(e=>(g[e.d.slice(0,4)]??=[]).push(e));
+$('list').innerHTML=Object.entries(g).map(([y,z])=>`<div class="year"><b>${y}</b><div>${z.map(e=>`<button class="ev" style="--c:var(--${C[e.t]})" aria-expanded="false" data-i="${esc(e.id)}"><time>${when(e.d)}</time>${esc(e.e)}</button>`).join('')}</div></div>`).join('')}
+$('list').addEventListener('click',v=>{const b=v.target.closest('.ev');if(!b)return;const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o);if(o){b.nextElementSibling.remove();return}
+const e=EV.find(q=>q.id===b.dataset.i),d=document.createElement('div');d.className='more';d.innerHTML=(e.o?`<p><b>Who:</b> ${esc(e.o)}</p>`:'')+(e.s?`<p><b>Why it matters:</b> ${esc(e.s)}</p>`:'')+(e.b?`<p><b>Built on:</b> ${esc(e.b)}</p>`:'')+`<p><a href="${esc(e.u)}">Source</a>, grade ${esc(e.g)}</p>`;b.after(d)});
+for(const k in S)$(k).addEventListener('input',e=>{S[k]=e.target.value;draw()});draw();
+</script>
+</body>
+</html>

@@ -42,7 +42,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 2.4 | KV cache compression | planned | 3 |
 | 2.5 | KV cache offloading and storage tiers | planned | 3 |
 | 2.6 | Quantization and number formats | planned | 3 |
-| 2.7 | [Speculative decoding and multi-token prediction](../docs/part-2-techniques/cards/2.07-speculative-decoding.md) | sample, ready for review | 1 |
+| 2.7 | [Speculative decoding and multi-token prediction](../docs/part-2-techniques/cards/2.07-speculative-decoding.md) | finished | 1 |
 | 2.8 | Splitting prefill from decode | planned | 3 |
 | 2.9 | Serving mixture-of-experts models | planned | 4 |
 | 2.10 | Parallelism and rack-scale serving | planned | 4 |
@@ -66,7 +66,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 2.18.11 | Reasoning models and agents | planned | 5 |
 | 2.18.12 | AI systems that write inference code | planned | 5 |
 | 2.19.1 | Character.AI: redesigning the model and cache | planned | 5 |
-| 2.19.2 | [DeepSeek: the V3/R1 inference system](../docs/part-2-techniques/case-studies/02-deepseek-inference-system.md) | sample, ready for review | 1 |
+| 2.19.2 | [DeepSeek: the V3/R1 inference system](../docs/part-2-techniques/case-studies/02-deepseek-inference-system.md) | finished | 1 |
 | 2.19.3 | Moonshot (Kimi): Mooncake | planned | 5 |
 | 2.19.4 | Cursor and Fireworks: speculative edits | planned | 5 |
 | 2.19.5 | Prompt caching at API providers | planned | 5 |
@@ -83,7 +83,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | Page | Title | Status | Session |
 |---|---|---|---|
 | 3.0 | How inference software developed | planned | 6 |
-| 3.1 | [vLLM](../docs/part-3-frameworks/deep-dives/3.01-vllm.md) | sample, ready for review | 1 |
+| 3.1 | [vLLM](../docs/part-3-frameworks/deep-dives/3.01-vllm.md) | finished | 1 |
 | 3.2 | SGLang | planned | 6 |
 | 3.3 | TensorRT-LLM | planned | 6 |
 | 3.4 | NVIDIA Dynamo | planned | 6 |
@@ -117,7 +117,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 4.0 | How the industry formed | planned | 8 |
 | 4.1 | Market map and 12 category briefs | planned | 8 |
 | 4.2 | The company database | planned | 8 |
-| 4.3.1 | [Baseten](../docs/part-4-companies/deep-dives/baseten.md) | sample, ready for review | 1 |
+| 4.3.1 | [Baseten](../docs/part-4-companies/deep-dives/baseten.md) | finished | 1 |
 | 4.3.2 | Fireworks AI | planned | 8 |
 | 4.3.3 | Together AI | planned | 8 |
 | 4.3.4 | Modal | planned | 8 |

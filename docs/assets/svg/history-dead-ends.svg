@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Eight ideas that lost</title>
+<desc id="d">Smarter fixed batches (FasterTransformer, TurboTransformers): Continuous batching removed the problem; Compiler only (TensorRT engines, OctoML): Hand-written kernels plus PyTorch; Sparse models on processors (Neural Magic DeepSparse): GPUs with vLLM; tools ended June 2025; Swapping a paused request (vLLM&#x27;s first engine): Computing it again is simpler; Medusa heads (vLLM, TensorRT-LLM): Better guessers; removed October 2026; Text Generation Inference (Hugging Face): vLLM and SGLang; stopped December 2025; 8-bit as a speed trick (LLM.int8(), 2022): It saved memory, not time, until chips had 8-bit units; Window-only attention (Mistral 7B, first version): Full attention came back in version 0.2</desc>
+<defs></defs>
+<rect width="960" height="400" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Eight ideas that lost, and what beat them</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Most were good ideas for the bottleneck of their day</text>
+<rect x="28.0" y="80.0" width="218.0" height="134.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.3" stroke-dasharray="5 4" ></rect>
+<text x="40.0" y="104.0" font-size="13.2" fill="#191919" text-anchor="start" font-weight="700" >Smarter fixed batches</text>
+<text x="40.0" y="121.0" font-size="11.8" fill="#555555" text-anchor="start" >FasterTransformer,</text>
+<text x="40.0" y="136.6" font-size="11.8" fill="#555555" text-anchor="start" >TurboTransformers</text>
+<text x="40.0" y="168.0" font-size="12.3" fill="#191919" text-anchor="start" >Continuous batching removed</text>
+<text x="40.0" y="184.2" font-size="12.3" fill="#191919" text-anchor="start" >the problem</text>
+<rect x="256.0" y="80.0" width="218.0" height="134.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.3" stroke-dasharray="5 4" ></rect>
+<text x="268.0" y="104.0" font-size="13.2" fill="#191919" text-anchor="start" font-weight="700" >Compiler only</text>
+<text x="268.0" y="121.0" font-size="11.8" fill="#555555" text-anchor="start" >TensorRT engines, OctoML</text>
+<text x="268.0" y="168.0" font-size="12.3" fill="#191919" text-anchor="start" >Hand-written kernels plus</text>
+<text x="268.0" y="184.2" font-size="12.3" fill="#191919" text-anchor="start" >PyTorch</text>
+<rect x="484.0" y="80.0" width="218.0" height="134.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.3" stroke-dasharray="5 4" ></rect>
+<text x="496.0" y="104.0" font-size="13.2" fill="#191919" text-anchor="start" font-weight="700" >Sparse models on</text>
+<text x="496.0" y="121.4" font-size="13.2" fill="#191919" text-anchor="start" font-weight="700" >processors</text>
+<text x="496.0" y="138.0" font-size="11.8" fill="#555555" text-anchor="start" >Neural Magic DeepSparse</text>
+<text x="496.0" y="168.0" font-size="12.3" fill="#191919" text-anchor="start" >GPUs with vLLM; tools ended</text>
+<text x="496.0" y="184.2" font-size="12.3" fill="#191919" text-anchor="start" >June 2025</text>
+<rect x="712.0" y="80.0" width="218.0" height="134.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.3" stroke-dasharray="5 4" ></rect>
+<text x="724.0" y="104.0" font-size="13.2" fill="#191919" text-anchor="start" font-weight="700" >Swapping a paused</text>
+<text x="724.0" y="121.4" font-size="13.2" fill="#191919" text-anchor="start" font-weight="700" >request</text>
+<text x="724.0" y="138.0" font-size="11.8" fill="#555555" text-anchor="start" >vLLM&#x27;s first engine</text>
+<text x="724.0" y="168.0" font-size="12.3" fill="#191919" text-anchor="start" >Computing it again is simpler</text>
+<rect x="28.0" y="224.0" width="218.0" height="134.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.3" stroke-dasharray="5 4" ></rect>
+<text x="40.0" y="248.0" font-size="13.2" fill="#191919" text-anchor="start" font-weight="700" >Medusa heads</text>
+<text x="40.0" y="265.0" font-size="11.8" fill="#555555" text-anchor="start" >vLLM, TensorRT-LLM</text>
+<text x="40.0" y="312.0" font-size="12.3" fill="#191919" text-anchor="start" >Better guessers; removed</text>
+<text x="40.0" y="328.2" font-size="12.3" fill="#191919" text-anchor="start" >October 2026</text>
+<rect x="256.0" y="224.0" width="218.0" height="134.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.3" stroke-dasharray="5 4" ></rect>
+<text x="268.0" y="248.0" font-size="13.2" fill="#191919" text-anchor="start" font-weight="700" >Text Generation Inference</text>
+<text x="268.0" y="265.0" font-size="11.8" fill="#555555" text-anchor="start" >Hugging Face</text>
+<text x="268.0" y="312.0" font-size="12.3" fill="#191919" text-anchor="start" >vLLM and SGLang; stopped</text>
+<text x="268.0" y="328.2" font-size="12.3" fill="#191919" text-anchor="start" >December 2025</text>
+<rect x="484.0" y="224.0" width="218.0" height="134.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.3" stroke-dasharray="5 4" ></rect>
+<text x="496.0" y="248.0" font-size="13.2" fill="#191919" text-anchor="start" font-weight="700" >8-bit as a speed trick</text>
+<text x="496.0" y="265.0" font-size="11.8" fill="#555555" text-anchor="start" >LLM.int8(), 2022</text>
+<text x="496.0" y="312.0" font-size="12.3" fill="#191919" text-anchor="start" >It saved memory, not time, until</text>
+<text x="496.0" y="328.2" font-size="12.3" fill="#191919" text-anchor="start" >chips had 8-bit units</text>
+<rect x="712.0" y="224.0" width="218.0" height="134.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.3" stroke-dasharray="5 4" ></rect>
+<text x="724.0" y="248.0" font-size="13.2" fill="#191919" text-anchor="start" font-weight="700" >Window-only attention</text>
+<text x="724.0" y="265.0" font-size="11.8" fill="#555555" text-anchor="start" >Mistral 7B, first version</text>
+<text x="724.0" y="312.0" font-size="12.3" fill="#191919" text-anchor="start" >Full attention came back in</text>
+<text x="724.0" y="328.2" font-size="12.3" fill="#191919" text-anchor="start" >version 0.2</text>
+<text x="28.0" y="388.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: project files, release notes and papers listed in data/milestones.csv; evidence for each is in the table on the page. December 2026.</text>
+</svg>

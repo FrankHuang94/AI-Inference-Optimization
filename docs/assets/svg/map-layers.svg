@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 712" width="960" height="712" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Inference in eight layers, from the application to the chip</title>
+<desc id="d">Application: decides what to send, and how much text to repeat. Techniques: 2.15 structured output and agents. Examples: ChatGPT, Claude Code, GitHub Copilot, Cursor; Gateway: picks the model and the seller, counts tokens. Techniques: 2.12 model routing. Examples: OpenRouter, LiteLLM, vLLM Semantic Router; Inference service: sells answers by the token or chips by the hour. Techniques: all of them, bundled. Examples: Baseten, Fireworks, Together, Modal, fal, Bedrock; Cluster control: spreads requests over many machines. Techniques: 2.8 split · 2.10 racks · 2.11 routing. Examples: NVIDIA Dynamo, llm-d, Ray Serve, KServe; Engine: turns requests into batches, and batches into tokens. Techniques: 2.6 numbers · 2.7 guessing · 2.9 experts · 2.11. Examples: vLLM, SGLang, TensorRT-LLM, llama.cpp; Cache: keeps earlier work so that it is not repeated. Techniques: 2.3 reuse · 2.4 compression · 2.5 storage. Examples: LMCache, Mooncake, NIXL; Compilers and kernels: the small programs that do the arithmetic. Techniques: 2.1 kernels · 2.16 AI-written code. Examples: torch.compile, FlashInfer, Triton, Modular; Chips and links: memory, arithmetic and wires. Techniques: Part 3.18, one short chapter. Examples: NVIDIA, AMD, Google TPU, AWS Trainium, Cerebras</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker><marker id="a008a17" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008a17"/></marker></defs>
+<rect width="960" height="712" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Everything in this repo, in eight layers</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >A question goes down, an answer comes up. Numbers are the technique cards in Part 2.</text>
+<text x="62.0" y="92.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Layer and its job</text>
+<text x="404.0" y="92.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Techniques that live here</text>
+<text x="694.0" y="92.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Examples</text>
+<rect x="52.0" y="102.0" width="880.0" height="60.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.4" ></rect>
+<text x="64.0" y="127.0" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Application</text>
+<text x="64.0" y="147.0" font-size="12" fill="#555555" text-anchor="start" >decides what to send, and how much text to repeat</text>
+<text x="404.0" y="137.0" font-size="12.5" fill="#191919" text-anchor="start" >2.15 structured output and agents</text>
+<text x="694.0" y="128.0" font-size="12.5" fill="#555555" text-anchor="start" >ChatGPT, Claude Code, GitHub</text>
+<text x="694.0" y="144.5" font-size="12.5" fill="#555555" text-anchor="start" >Copilot, Cursor</text>
+<rect x="52.0" y="170.0" width="880.0" height="60.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.4" ></rect>
+<text x="64.0" y="195.0" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Gateway</text>
+<text x="64.0" y="215.0" font-size="12" fill="#555555" text-anchor="start" >picks the model and the seller, counts tokens</text>
+<text x="404.0" y="205.0" font-size="12.5" fill="#191919" text-anchor="start" >2.12 model routing</text>
+<text x="694.0" y="196.0" font-size="12.5" fill="#555555" text-anchor="start" >OpenRouter, LiteLLM, vLLM Semantic</text>
+<text x="694.0" y="212.5" font-size="12.5" fill="#555555" text-anchor="start" >Router</text>
+<rect x="52.0" y="238.0" width="880.0" height="60.0" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.4" ></rect>
+<text x="64.0" y="263.0" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Inference service</text>
+<text x="64.0" y="283.0" font-size="12" fill="#555555" text-anchor="start" >sells answers by the token or chips by the hour</text>
+<text x="404.0" y="273.0" font-size="12.5" fill="#191919" text-anchor="start" >all of them, bundled</text>
+<text x="694.0" y="264.0" font-size="12.5" fill="#555555" text-anchor="start" >Baseten, Fireworks, Together, Modal,</text>
+<text x="694.0" y="280.5" font-size="12.5" fill="#555555" text-anchor="start" >fal, Bedrock</text>
+<rect x="52.0" y="306.0" width="880.0" height="60.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="64.0" y="331.0" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Cluster control</text>
+<text x="64.0" y="351.0" font-size="12" fill="#555555" text-anchor="start" >spreads requests over many machines</text>
+<text x="404.0" y="341.0" font-size="12.5" fill="#191919" text-anchor="start" >2.8 split · 2.10 racks · 2.11 routing</text>
+<text x="694.0" y="332.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA Dynamo, llm-d, Ray Serve,</text>
+<text x="694.0" y="348.5" font-size="12.5" fill="#555555" text-anchor="start" >KServe</text>
+<rect x="52.0" y="374.0" width="880.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.4" ></rect>
+<text x="64.0" y="399.0" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Engine</text>
+<text x="64.0" y="419.0" font-size="12" fill="#555555" text-anchor="start" >turns requests into batches, and batches into tokens</text>
+<text x="404.0" y="409.0" font-size="12.5" fill="#191919" text-anchor="start" >2.6 numbers · 2.7 guessing · 2.9 experts · 2.11</text>
+<text x="694.0" y="400.0" font-size="12.5" fill="#555555" text-anchor="start" >vLLM, SGLang, TensorRT-LLM,</text>
+<text x="694.0" y="416.5" font-size="12.5" fill="#555555" text-anchor="start" >llama.cpp</text>
+<rect x="52.0" y="442.0" width="880.0" height="60.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="64.0" y="467.0" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Cache</text>
+<text x="64.0" y="487.0" font-size="12" fill="#555555" text-anchor="start" >keeps earlier work so that it is not repeated</text>
+<text x="404.0" y="477.0" font-size="12.5" fill="#191919" text-anchor="start" >2.3 reuse · 2.4 compression · 2.5 storage</text>
+<text x="694.0" y="477.0" font-size="12.5" fill="#555555" text-anchor="start" >LMCache, Mooncake, NIXL</text>
+<rect x="52.0" y="510.0" width="880.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.4" ></rect>
+<text x="64.0" y="535.0" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Compilers and kernels</text>
+<text x="64.0" y="555.0" font-size="12" fill="#555555" text-anchor="start" >the small programs that do the arithmetic</text>
+<text x="404.0" y="545.0" font-size="12.5" fill="#191919" text-anchor="start" >2.1 kernels · 2.16 AI-written code</text>
+<text x="694.0" y="536.0" font-size="12.5" fill="#555555" text-anchor="start" >torch.compile, FlashInfer, Triton,</text>
+<text x="694.0" y="552.5" font-size="12.5" fill="#555555" text-anchor="start" >Modular</text>
+<rect x="52.0" y="578.0" width="880.0" height="60.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.4" ></rect>
+<text x="64.0" y="603.0" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Chips and links</text>
+<text x="64.0" y="623.0" font-size="12" fill="#555555" text-anchor="start" >memory, arithmetic and wires</text>
+<text x="404.0" y="613.0" font-size="12.5" fill="#191919" text-anchor="start" >Part 3.18, one short chapter</text>
+<text x="694.0" y="604.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA, AMD, Google TPU, AWS</text>
+<text x="694.0" y="620.5" font-size="12.5" fill="#555555" text-anchor="start" >Trainium, Cerebras</text>
+<path d="M22,106 L22,640" fill="none" stroke="#555555" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a555555)" />
+<path d="M38,640 L38,106" fill="none" stroke="#008a17" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<rect x="52.0" y="650.0" width="880.0" height="32.0" rx="8" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2" stroke-dasharray="5 4" ></rect>
+<text x="492.0" y="671.0" font-size="12.5" fill="#191919" text-anchor="middle" >Beside all layers: the model&#x27;s own design. 2.2 efficient attention · 2.13 smaller models · 2.14 media models</text>
+<text x="28.0" y="700.0" font-size="11" fill="#8a8a8a" text-anchor="start" >This repo&#x27;s map, December 2026. Status of every example is in data/companies.csv and data/frameworks.csv.</text>
+</svg>

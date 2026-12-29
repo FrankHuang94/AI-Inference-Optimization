@@ -39,6 +39,14 @@ def rows(name):
         return list(csv.DictReader(f))
 
 
+def bench(bid, field="throughput"):
+    """One number from data/benchmarks.csv, so that charts never carry typed-in results."""
+    z = [r for r in rows("benchmarks.csv") if r["benchmark_id"] == bid]
+    if len(z) != 1 or not z[0][field]:
+        raise SystemExit(f"benchmarks.csv: no {field} for {bid}")
+    return float(z[0][field])
+
+
 def figure(title, sub="", w=9.6, h=5.0, top=.80, bottom=.17, left=.09, right=.96, **kw):
     fig, ax = plt.subplots(figsize=(w, h), **kw)
     fig.subplots_adjust(top=top, bottom=bottom, left=left, right=right)
@@ -63,17 +71,18 @@ def save(fig, rel, source, title, desc):
             line = f"{line} {w}".strip()
     src.set_text("\n".join(lines + [line]))
     fig_level = {id(t) for t in fig.texts}
-    boxes, hidden = [], set()
+    boxes, hidden, ticks = [], set(), set()
     for ax in fig.axes:                      # ticks beyond the axis limits exist as objects but are not drawn
         for axis, lim in ((ax.xaxis, ax.get_xlim()), (ax.yaxis, ax.get_ylim())):
             lo, hi = sorted(lim)
             hidden |= {id(x) for k in axis.get_major_ticks() if not lo - 1e-9 <= k.get_loc() <= hi + 1e-9 for x in (k.label1, k.label2)}
+            ticks |= {id(x) for k in axis.get_major_ticks() for x in (k.label1, k.label2)}
     for t in fig.findobj(matplotlib.text.Text):
         if id(t) in hidden or not t.get_visible() or not t.get_text().strip():
             continue
         b = matplotlib.text.Text.get_window_extent(t, rd)      # for annotations: the words, not the pointer line
         if b.x0 < -1 or b.y0 < -1 or b.x1 > W + 1 or b.y1 > H + 1:
-            if t.get_clip_on() and id(t) not in fig_level:
+            if t.get_clip_on() and id(t) not in fig_level | ticks:
                 continue
             raise SystemExit(f"{rel}: text outside the figure: {t.get_text()!r}")
         boxes.append((b, t.get_text()))

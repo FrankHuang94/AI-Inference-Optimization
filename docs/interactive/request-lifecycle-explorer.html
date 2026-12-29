@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request lifecycle explorer</title>
+<style>
+:root{color-scheme:light;--bg:#fff;--panel:#f5f6f8;--ink:#191919;--ink2:#555;--line:#d9dce1;--grid:#e4e6ea;
+--compute:#257de0;--memory:#00b894;--network:#6a4ce2;--money:#f47230;--draft:#f2a600;--good:#008a17;--bad:#ec4647;--wait:#a9a9a9}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#191919;--panel:#242424;--ink:#efefef;--ink2:#b5b5b5;--line:#444;--grid:#333;
+--compute:#338ced;--memory:#00a888;--network:#8d74f0;--money:#ef7a3f;--draft:#d28e05;--good:#0aac23;--bad:#eb6263;--wait:#8a8a8a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:24px 20px 60px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px}h2{font-size:18px;margin:0 0 4px}
+p{margin:0 0 12px;max-width:72ch}.sub{color:var(--ink2)}a{color:var(--compute)}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+button,select,input[type=search]{font:inherit;font-size:14px;padding:7px 13px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);max-width:100%}
+button{cursor:pointer}button:hover{border-color:var(--compute)}button[aria-pressed=true]{background:var(--compute);border-color:var(--compute);color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--compute);outline-offset:2px}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:14px 22px;background:var(--panel);padding:16px 18px;border-radius:12px}
+label{display:block;font-size:14px;font-weight:600}label output{float:right;font-variant-numeric:tabular-nums}label select{width:100%;margin-top:4px}
+input[type=range]{width:100%;accent-color:var(--compute);margin:6px 0 2px}small{color:var(--ink2);display:block;font-size:12.5px;line-height:1.35;font-weight:400}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:18px 0}
+.tile{border:1px solid var(--line);border-radius:12px;padding:12px 14px}.tile b{display:block;font-size:28px;line-height:1.2;font-variant-numeric:tabular-nums}.tile span{font-size:13px;color:var(--ink2)}
+.verdict{border-left:4px solid var(--compute);padding:8px 14px;background:var(--panel);border-radius:0 8px 8px 0;margin:0 0 20px}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+figure{margin:0}figcaption{font-size:13px;color:var(--ink2)}svg{width:100%;height:auto;display:block}.scroll{overflow-x:auto;padding:4px 0 8px}
+table{border-collapse:collapse;font-size:14px;width:100%;font-variant-numeric:tabular-nums}td,th{padding:4px 8px;border-bottom:1px solid var(--grid);text-align:right}th:first-child,td:first-child{text-align:left}
+details{margin-top:18px}summary{cursor:pointer;font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--ink2);margin:6px 0}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+</style>
+</head>
+<body>
+<main>
+<h1>Request lifecycle explorer: where do the seconds and the cents go?</h1>
+<p class="sub">Follow one question from send to last word. Change the prompt, the answer, how much is already in the cache and how busy the server is. Speeds come from one measured machine.</p>
+<div class="presets" role="group" aria-label="Example settings">
+<button data-p="chat">Chat</button><button data-p="doc">Long document</button><button data-p="think">Reasoning</button><button data-p="agent">Coding agent, cached</button><button data-p="cold">Coding agent, cache lost</button>
+</div>
+<div class="controls">
+<label>Prompt, tokens <output id="oi"></output><input id="i" type="range" min="6" max="18" step="0.25"><small>About three quarters of a word each.</small></label>
+<label>Share already in the cache <output id="oh"></output><input id="h" type="range" min="0" max="99" step="1"><small>Reused text is looked up, not read again.</small></label>
+<label>Hidden thinking, tokens <output id="ot"></output><input id="t" type="range" min="0" max="16000" step="250"><small>Written before the first word you see.</small></label>
+<label>Answer, tokens <output id="oo"></output><input id="o" type="range" min="10" max="4000" step="10"><small>What you see.</small></label>
+<label>Requests served at once <output id="on"></output><input id="n" type="range" min="0" max="8" step="1"><small>From an idle server to a full one.</small></label>
+<label>Network, there and back <output id="or"></output><input id="r" type="range" min="5" max="250" step="5"><small>Across the United States is about 70 ms.</small></label>
+</div>
+<div class="tiles" aria-live="polite">
+<div class="tile"><b id="t1"></b><span>until the first word you see</span></div>
+<div class="tile"><b id="t2"></b><span>until the last word</span></div>
+<div class="tile"><b id="t3"></b><span>of the time is writing</span></div>
+<div class="tile"><b id="t4"></b><span>of chip time</span></div>
+</div>
+<p class="verdict" id="v"></p>
+<h2>The clock</h2>
+<svg id="bar" viewBox="0 0 960 150" role="img" aria-label="Time line of one request"></svg>
+<div class="key"><span><i style="background:var(--network)"></i>network</span><span><i style="background:var(--compute)"></i>read the prompt</span><span><i style="background:var(--draft)"></i>hidden thinking</span><span><i style="background:var(--memory)"></i>write the answer</span></div>
+<div class="charts" style="margin-top:18px">
+<figure><h2>The same request at other loads: time</h2><svg id="c1" viewBox="0 0 460 300" role="img" aria-label="Line chart of total time against load"></svg><figcaption>Seconds until the last word.</figcaption></figure>
+<figure><h2>The same request at other loads: cost</h2><svg id="c2" viewBox="0 0 460 300" role="img" aria-label="Line chart of chip cost against load"></svg><figcaption>US cents of chip time. Sharing the machine is what makes tokens cheap.</figcaption></figure>
+</div>
+<details><summary>Numbers at each stop</summary><table id="tab"><thead><tr><th>Stop</th><th>Time</th></tr></thead><tbody></tbody></table></details>
+<details><summary>The model, and what it leaves out</summary>
+<p>Speeds come from InferenceX, 5 June 2026: MiniMax-M2.5 on four H200 chips with vLLM 0.22.0, 8-bit, about 8,000 tokens in and 1,000 out. Reading time is a fixed start (0.09 s) plus 18 millionths of a second for each new prompt token, and it grows with load as measured. Writing speed is the measured speed at each load. Chip cost is the machine's hourly cost ($4.88 for four chips, an estimate by SemiAnalysis) for the time this request holds its seat, divided by the requests that share the machine. For 8,000 tokens in and 1,000 out this matches the site's own cost within 5%.</p>
+<p>Left out: tokenizing long prompts, checks at the front door, retries, and lines that form when memory runs out. Reused tokens are counted as free, which is too kind: looking them up takes time and memory. Lengths far from 8,000 in and 1,000 out are a stretch of the data. Use it for shape, not for quotes.</p></details>
+</main>
+<script>
+const CURVE=[{"n":1,"u":131.6,"first":0.225,"cost":1.19045},{"n":2,"u":118.3,"first":0.239,"cost":0.66466},{"n":4,"u":105.9,"first":0.235,"cost":0.37766},{"n":8,"u":85.9,"first":0.241,"cost":0.23283},{"n":16,"u":62.5,"first":0.252,"cost":0.1577},{"n":32,"u":41.8,"first":0.271,"cost":0.11761},{"n":64,"u":27.6,"first":0.311,"cost":0.0872},{"n":128,"u":17.9,"first":0.468,"cost":0.06702},{"n":256,"u":10.8,"first":0.687,"cost":0.0558}];
+const BASE_READ=.09,PER_TOKEN=18e-6,MACHINE=4*1.22/3600; // four H200 chips at $1.22 an hour each, per second
+const life=(s,q)=>{const fresh=s.input*(1-s.hit),scale=q.first/CURVE[0].first,read=(BASE_READ+fresh*PER_TOKEN)*scale,think=s.think/q.u,write=s.answer/q.u,net=s.rtt/1000;
+return{net,read,think,write,first:net+read+think,total:net+read+think+write,cents:100*MACHINE*(read+think+write)/q.n}};
+if(typeof module!=='undefined')module.exports={life,CURVE};
+if(typeof document!=='undefined'){
+const $=i=>document.getElementById(i),col=v=>`var(--${v})`,esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=(x,d=0)=>x.toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:0});
+const sig=x=>x>=100?fmt(x):x>=10?fmt(x,1):x>=1?fmt(x,2):x>=.01?fmt(x,3):x.toExponential(1);
+/* A small line chart. o = {x:{min,max,log,ticks,f,label}, y:{...}, lines:[{pts,c,dash,label}], dots:[{x,y,c,t,left}], v:[{x,t}], areas:[{x0,x1,c}]} */
+function plot(id,o){const W=460,H=300,L=54,R=446,T=14,B=246;const sc=(a,p,q)=>v=>{const k=a.log?Math.log10(v/a.min)/Math.log10(a.max/a.min):(v-a.min)/(a.max-a.min);return p+Math.max(-.02,Math.min(1.02,k))*(q-p)};
+const x=sc(o.x,L,R),y=sc(o.y,B,T);let h='';(o.areas||[]).forEach(a=>h+=`<rect x="${x(a.x0)}" y="${T}" width="${x(a.x1)-x(a.x0)}" height="${B-T}" fill="${col(a.c)}" opacity=".1"/>`);
+o.y.ticks.forEach(v=>h+=`<line x1="${L}" x2="${R}" y1="${y(v)}" y2="${y(v)}" stroke="${col('grid')}"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" font-size="11.5" fill="${col('ink2')}">${o.y.f(v)}</text>`);
+o.x.ticks.forEach(v=>h+=`<text x="${x(v)}" y="${B+17}" text-anchor="middle" font-size="11.5" fill="${col('ink2')}">${o.x.f(v)}</text>`);
+h+=`<text x="${(L+R)/2}" y="${B+38}" text-anchor="middle" font-size="12.5" fill="${col('ink2')}">${o.x.label}</text>`;
+(o.v||[]).forEach(q=>h+=`<line x1="${x(q.x)}" x2="${x(q.x)}" y1="${T}" y2="${B}" stroke="${col('ink2')}" stroke-width="1.5" stroke-dasharray="6 4"/><text x="${x(q.x)+(q.left?-6:6)}" y="${T+12}" text-anchor="${q.left?'end':'start'}" font-size="11.5" fill="${col('ink2')}">${q.t}</text>`);
+o.lines.forEach(s=>{h+=`<path d="${s.pts.map((p,i)=>(i?'L':'M')+x(p[0]).toFixed(1)+','+y(p[1]).toFixed(1)).join('')}" fill="none" stroke="${col(s.c)}" stroke-width="2.2" ${s.dash?'stroke-dasharray="3 5" stroke-linecap="round"':''}/>`;
+if(s.label){const e=s.at||s.pts[s.pts.length-1];h+=`<text x="${x(e[0])+(s.dx||0)}" y="${y(e[1])+(s.dy||-8)}" text-anchor="${s.anchor||'end'}" font-size="12" fill="${col('ink')}">${s.label}</text>`}});
+(o.dots||[]).forEach(d=>h+=`<circle cx="${x(d.x)}" cy="${y(d.y)}" r="6" fill="${col(d.c)}" stroke="${col('bg')}" stroke-width="2"/>`+(d.t?`<text x="${x(d.x)+(d.left?-10:10)}" y="${y(d.y)+(d.dy||-9)}" text-anchor="${d.left?'end':'start'}" font-size="12.5" font-weight="700" fill="${col('ink')}">${d.t}</text>`:''));
+$(id).innerHTML=h}
+const S={i:13,h:0,t:0,o:920,n:0,r:70},st=()=>({input:Math.round(2**S.i),hit:S.h/100,think:S.t,answer:S.o,rtt:S.r});
+const sec=x=>x<.0995?fmt(x*1000)+' ms':x<10?x.toFixed(1)+' s':x<100?fmt(x)+' s':fmt(x/60,1)+' min',ct=x=>x>=10?'$'+(x/100).toFixed(2):x>=1?x.toFixed(1)+'¢':x>=.01?x.toFixed(2)+'¢':x.toFixed(3)+'¢';
+function draw(){const s=st(),q=CURVE[S.n],L=life(s,q);for(const k in S)$(k).value=S[k];$('oi').value=fmt(s.input);$('oh').value=S.h+'%';$('ot').value=fmt(S.t);$('oo').value=fmt(S.o);$('on').value=q.n;$('or').value=S.r+' ms';
+$('t1').textContent=sec(L.first);$('t2').textContent=sec(L.total);$('t3').textContent=Math.round(100*(L.think+L.write)/L.total)+'%';$('t4').textContent=ct(L.cents);
+const big=Object.entries({reading:L.read,'hidden thinking':L.think,writing:L.write,'the network':L.net}).sort((a,b)=>b[1]-a[1])[0][0];
+$('v').textContent=`Most of the time goes to ${big}. `+(big==='reading'?'Reusing cached text would help most here (cards 2.3 and 2.5).':big==='the network'?'A closer data center would help more than a faster chip.':q.n>=64?'The server is crowded, so each user gets a slow stream. That is what keeps the price low.':'Speculative decoding or a faster memory system would help most (card 2.7).');
+const X=v=>8+v/L.total*944;let h='',x=0;for(const[k,v,c]of[['network',L.net,'network'],['read',L.read,'compute'],['think',L.think,'draft'],['write',L.write,'memory']]){if(v<=0)continue;const w=Math.max(1.5,X(x+v)-X(x)-1.5);h+=`<rect x="${X(x)}" y="30" width="${w}" height="56" fill="${col(c)}"/>`;if(w>90)h+=`<text x="${X(x)+w/2}" y="63" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">${k} ${sec(v)}</text>`;x+=v}
+const fx=X(L.first);h+=`<line x1="${fx}" x2="${fx}" y1="16" y2="100" stroke="${col('ink')}" stroke-width="2"/><text x="${Math.min(Math.max(fx,60),880)}" y="120" text-anchor="middle" font-size="14" fill="${col('ink')}">first word: ${sec(L.first)}</text><text x="952" y="${fx>700?142:120}" text-anchor="end" font-size="14" fill="${col('ink')}">last word: ${sec(L.total)}</text>`;$('bar').innerHTML=h;
+const all=CURVE.map(c=>[c.n,life(s,c)]),mt=Math.max(...all.map(a=>a[1].total))*1.12,mc=Math.max(...all.map(a=>a[1].cents))*1.12,xt=[1,4,16,64,256],nice=v=>{const e=10**Math.floor(Math.log10(v/4));return[1,2,5,10].map(k=>k*e).find(k=>k>=v/5)},tk=m=>{const z=nice(m);return[...Array(Math.floor(m/z)+1).keys()].map(i=>i*z)};
+plot('c1',{x:{min:1,max:256,log:1,ticks:xt,f:v=>v,label:'Requests served at once'},y:{min:0,max:mt,ticks:tk(mt),f:v=>fmt(v,1)+' s'},lines:[{pts:all.map(a=>[a[0],a[1].total]),c:'memory'}],dots:[{x:q.n,y:L.total,c:'memory',t:sec(L.total),left:S.n>4}]});
+plot('c2',{x:{min:1,max:256,log:1,ticks:xt,f:v=>v,label:'Requests served at once'},y:{min:0,max:mc,ticks:tk(mc),f:v=>+v.toPrecision(2)+'¢'},lines:[{pts:all.map(a=>[a[0],a[1].cents]),c:'money'}],dots:[{x:q.n,y:L.cents,c:'money',t:ct(L.cents),left:S.n>4}]});
+$('tab').tBodies[0].innerHTML=[['Network, there and back',L.net],['Read the prompt',L.read],['Hidden thinking',L.think],['Write the answer',L.write],['Total',L.total]].map(r=>`<tr><td>${r[0]}</td><td>${sec(r[1])}</td></tr>`).join('')}
+for(const k in S)$(k).addEventListener('input',e=>{S[k]=+e.target.value;draw()});
+const P={chat:{i:10,h:25,t:0,o:130,n:5},doc:{i:13,h:0,t:0,o:920,n:0},think:{i:12,h:0,t:6000,o:600,n:4},agent:{i:17,h:96,t:0,o:250,n:4},cold:{i:17,h:0,t:0,o:250,n:4}};document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{Object.assign(S,P[b.dataset.p]);draw()}));draw()}
+</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+ "toy": [
+  {
+   "new_tokens": 10,
+   "passes_without": 245,
+   "passes_with": 29,
+   "cache_numbers": 1856
+  },
+  {
+   "new_tokens": 50,
+   "passes_without": 2225,
+   "passes_with": 69,
+   "cache_numbers": 4416
+  },
+  {
+   "new_tokens": 200,
+   "passes_without": 23900,
+   "passes_with": 219,
+   "cache_numbers": 14016
+  }
+ ],
+ "models": [
+  {
+   "model": "Llama 3.1 8B",
+   "kb_per_token": 131.072,
+   "published_kb": null
+  },
+  {
+   "model": "Qwen 2.5 72B",
+   "kb_per_token": 327.68,
+   "published_kb": 327.68
+  },
+  {
+   "model": "Llama 3.1 405B",
+   "kb_per_token": 516.096,
+   "published_kb": 516.096
+  },
+  {
+   "model": "DeepSeek-V3",
+   "kb_per_token": 70.272,
+   "published_kb": 70.272
+  }
+ ]
+}

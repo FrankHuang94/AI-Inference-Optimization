@@ -38,3 +38,12 @@ company_deep_dive:
              "The insight behind the company", "Contributions to open source", "Independent performance evidence",
              "Customer case study", "Customers", "Pricing", "Revenue", "Compute", "Competitors", "Advantage test",
              "Bull case, bear case", "Related pages", "Sources"]
+page:
+  visuals: 4
+  words: [1200, 2600]
+  headings: ["The short version", "Related pages", "Sources"]
+history:
+  visuals: 8
+  words: [3400, 5400]
+  needs: [timeline]
+  headings: ["The short version", "The eras", "Three turning points", "Dead ends", "Where the gains came from", "Related pages", "Sources"]

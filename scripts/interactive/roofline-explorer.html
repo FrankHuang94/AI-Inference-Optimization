@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roofline explorer</title>
+<style>
+/*BASE*/
+</style>
+</head>
+<body>
+<main>
+<h1>Roofline explorer: is the chip waiting for memory or for arithmetic?</h1>
+<p class="sub">Each step of a language model reads bytes from memory and does arithmetic on them. The slower half sets the time. Choose a chip and a model, then change how many users share each step.</p>
+<div class="presets" role="group" aria-label="Example settings">
+<button data-p="one">One user</button><button data-p="busy">A busy server</button><button data-p="long">Long documents</button><button data-p="fill">Fill the chip</button>
+</div>
+<div class="controls">
+<label>Chip <select id="chip"></select><small id="chipnote"></small></label>
+<label>Model <select id="model"></select><small>Dense models whose weights and cache fit on one chip.</small></label>
+<label>Number format <select id="fmt"><option value="2">16-bit</option><option value="1">8-bit</option></select><small>Weights and arithmetic. The cache stays at 16 bits.</small></label>
+<label>Users sharing each step <output id="ou"></output><input id="u" type="range" min="0" max="10" step="0.1"><small>Doubles with each notch.</small></label>
+<label>Tokens each user holds <output id="oc"></output><input id="c" type="range" min="7" max="17" step="0.25"><small>Prompt plus answer so far.</small></label>
+<label>Share of peak really reached <output id="or"></output><input id="r" type="range" min="0.3" max="1" step="0.05"><small>Data-sheet peaks are never fully reached.</small></label>
+</div>
+<div class="tiles" aria-live="polite">
+<div class="tile"><b id="t1"></b><span>tokens a second for each user</span></div>
+<div class="tile"><b id="t2"></b><span>tokens a second for the chip</span></div>
+<div class="tile"><b id="t3"></b><span>of the arithmetic units in use</span></div>
+<div class="tile"><b id="t4"></b><span>to read a prompt of this length</span></div>
+</div>
+<p class="verdict" id="v"></p>
+<div class="charts">
+<figure><h2>The roofline</h2><svg id="c1" viewBox="0 0 460 300" role="img" aria-label="Roofline chart: speed against operations per byte"></svg><figcaption>Slanted part: memory sets the speed. Flat part: arithmetic does. Both scales multiply by ten at each mark.</figcaption></figure>
+<figure><h2>Speed for each user against speed for the chip</h2><svg id="c2" viewBox="0 0 460 300" role="img" aria-label="Line chart of chip throughput against speed per user"></svg><figcaption>Each point on the line is a number of users. Right is fast service; up is cheap service.</figcaption></figure>
+</div>
+<details><summary>Numbers behind the second chart</summary><table id="tab"><thead><tr><th>Users</th><th>Speed for each</th><th>Speed for the chip</th><th>Arithmetic in use</th><th>Limit</th></tr></thead><tbody></tbody></table></details>
+<details><summary>The model, and what it leaves out</summary>
+<p>Step time = the larger of operations ÷ chip speed and bytes ÷ memory bandwidth (Williams, Waterman and Patterson, 2009). Writing one token takes about 2 operations for each weight, plus 4 for each number in the attention width for every token held. Bytes are the weights once, plus each user's cache.</p>
+<p>Left out: time to schedule, sample and move data; attention kernels that are slower than matrix kernels; links between chips; and prompts being read while answers are written. Real servers fall below these curves. The Python lab in <code>labs/roofline</code> uses the same formulas.</p>
+<p>Chip and model figures come from <code>data/hardware_generations.csv</code> and <code>data/models.csv</code>, each with its source.</p></details>
+</main>
+<script>
+// Same formulas as labs/roofline/lab.py; tests/test_foundations.py compares the two.
+const decode=(m,chip,b,users,context,reach=1)=>{const ops=users*(2*m.active*1e9+4*m.width*context),by=m.params*1e9*b+users*context*m.kv,F=(b===2?chip.fp16:chip.fp8)*1e12*reach,B=chip.bw*1e12*reach,t=Math.max(ops/F,by/B);
+return{each:1/t,total:users/t,used:ops/F/t,limit:ops/F>by/B?'arithmetic':'memory',ratio:ops/by}};
+const prefill=(m,chip,b,n,reach=1)=>{const ops=2*m.active*1e9*n+2*m.width*n*n,by=m.params*1e9*b+n*m.kv;return{ms:1e3*Math.max(ops/((b===2?chip.fp16:chip.fp8)*1e12*reach),by/(chip.bw*1e12*reach)),ratio:ops/by}};
+const fits=(m,chip,b,context)=>Math.max(0,Math.floor((chip.memory*1e9-m.params*1e9*b)/(context*m.kv)));
+if(typeof module!=='undefined')module.exports={decode,prefill,fits};
+if(typeof document!=='undefined'){
+/*LIB*/
+const CHIPS=/*CHIPS*/.filter(c=>c.fp16&&c.fp8&&c.memory>=48&&c.memory<400&&c.status!=='shelved'),MODELS=/*MODELS*/.filter(m=>m.simple==='yes'&&m.params<=80);
+$('chip').innerHTML=CHIPS.map((c,i)=>`<option value="${i}">${esc(c.name)}</option>`).join('');$('model').innerHTML=MODELS.map((m,i)=>`<option value="${i}">${esc(m.name)}</option>`).join('');
+const S={chip:Math.max(0,CHIPS.findIndex(c=>/H100/.test(c.name))),model:Math.max(0,MODELS.findIndex(m=>/3\.1 8B/.test(m.name))),fmt:2,u:0,c:10,r:1};
+function draw(){const c=CHIPS[S.chip],m=MODELS[S.model],b=+S.fmt,n=Math.round(2**S.u),ctx=Math.round(2**S.c),d=decode(m,c,b,n,ctx,S.r),p=prefill(m,c,b,ctx,S.r),cap=fits(m,c,b,ctx);
+for(const k of['chip','model','fmt','u','c','r'])$(k).value=S[k];$('ou').value=fmt(n);$('oc').value=fmt(ctx);$('or').value=Math.round(S.r*100)+'%';
+$('chipnote').textContent=`${c.memory} GB, ${c.bw} TB/s, ${fmt(b===2?c.fp16:c.fp8)} trillion ${b===2?16:8}-bit operations/s`;
+$('t1').textContent=fmt(d.each);$('t2').textContent=fmt(d.total);$('t3').textContent=d.used>=.995?'100%':(d.used*100).toFixed(d.used<.1?1:0)+'%';$('t4').textContent=p.ms>=1000?fmt(p.ms/1000,1)+' s':fmt(p.ms,p.ms<10?1:0)+' ms';
+$('v').textContent=cap<1?'The weights and one cache do not fit in this memory. Choose a smaller model, a smaller format or a bigger chip.':n>cap?`Only ${fmt(cap)} users of this length fit in memory. Memory size, not speed, is the limit here.`:d.limit==='memory'&&n*ctx*m.kv<m.params*1e9*b?`The chip waits for memory. Its arithmetic units could do ${fmt(1/d.used,1/d.used<10?1:0)} times more work in the same time. Most of the reading is the weights, which users share, so an extra user costs little.`:d.limit==='memory'?'The chip still waits for memory, but now most of the reading is the users\' own caches, which nobody shares. Every extra user slows down the others.':'Arithmetic is the limit. Every extra user now slows down all the others.';
+const F=(b===2?c.fp16:c.fp8)*S.r,bal=F/c.bw/S.r,lx=[.1,1e5],roof=q=>Math.min(F,q*c.bw*S.r);
+plot('c1',{x:{min:lx[0],max:lx[1],log:1,ticks:[.1,1,10,100,1e3,1e4,1e5],f:v=>v>=1e3?v/1e3+'K':v,label:'Operations for each byte read'},y:{min:.1,max:1e4,log:1,ticks:[.1,1,10,100,1e3,1e4],f:v=>v<1?v:fmt(v)},
+areas:[{x0:lx[0],x1:bal,c:'memory'},{x0:bal,x1:lx[1],c:'compute'}],lines:[{pts:[[lx[0],roof(lx[0])],[bal,F],[lx[1],F]],c:'ink'}],v:[{x:bal,t:`balance: ${fmt(bal)}`,left:1}],
+dots:[{x:d.ratio,y:roof(d.ratio),c:'memory',t:'writing',dy:20},{x:p.ratio,y:roof(p.ratio),c:'compute',t:'reading',dy:-10}]});
+const us=[...Array(41).keys()].map(i=>Math.round(2**(i/4))).filter((v,i,a)=>a.indexOf(v)===i),ok=us.filter(z=>z<=cap),pts=(ok.length>1?ok:[1,2]).map(z=>{const q=decode(m,c,b,z,ctx,S.r);return[q.each,q.total,z,q]});
+const xm=Math.max(...pts.map(q=>q[0]))*1.08,ym=Math.max(...pts.map(q=>q[1]),d.total)*1.15,nice=v=>{const e=10**Math.floor(Math.log10(v));return[1,2,5,10].map(k=>k*e).find(k=>k>=v/4)},tk=(mx)=>{const s=nice(mx);return[...Array(Math.floor(mx/s)+1).keys()].map(i=>i*s)};
+plot('c2',{x:{min:0,max:xm,ticks:tk(xm),f:v=>fmt(v),label:'Tokens a second for each user'},y:{min:0,max:ym,ticks:tk(ym),f:v=>v>=1e3?fmt(v/1e3,1)+'K':fmt(v)},lines:[{pts,c:'compute'}],dots:n<=cap?[{x:d.each,y:d.total,c:'compute',t:`${fmt(n)} user${n>1?'s':''}`,left:d.each>xm*.6}]:[]});
+$('tab').tBodies[0].innerHTML=pts.filter(q=>Math.log2(q[2])%1===0).map(q=>`<tr><td>${fmt(q[2])}</td><td>${fmt(q[0],1)}</td><td>${fmt(q[1])}</td><td>${(q[3].used*100).toFixed(1)}%</td><td>${q[3].limit}</td></tr>`).join('')}
+for(const k of['chip','model','fmt','u','c','r'])$(k).addEventListener('input',e=>{S[k]=+e.target.value;draw()});
+const P={one:{u:0,c:10},busy:{u:6,c:11},long:{u:3,c:16},fill:{u:9,c:8}};document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{Object.assign(S,P[b.dataset.p]);draw()}));draw()}
+</script>
+</body>
+</html>

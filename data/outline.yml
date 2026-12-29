@@ -137,7 +137,7 @@ pages:
   path: docs/part-2-techniques/cards/2.07-speculative-decoding.md
   target_words: 2800
   session: 1
-  status: sample
+  status: final
 - id: '2.8'
   part: 2
   type: technique_card
@@ -329,7 +329,7 @@ pages:
   path: docs/part-2-techniques/case-studies/02-deepseek-inference-system.md
   target_words: 1500
   session: 1
-  status: sample
+  status: final
 - id: 2.19.3
   part: 2
   type: case_study
@@ -409,7 +409,7 @@ pages:
   path: docs/part-3-frameworks/deep-dives/3.01-vllm.md
   target_words: 3000
   session: 1
-  status: sample
+  status: final
 - id: '3.2'
   part: 3
   type: framework_deep_dive
@@ -625,7 +625,7 @@ pages:
   path: docs/part-4-companies/deep-dives/baseten.md
   target_words: 1800
   session: 1
-  status: sample
+  status: final
 - id: 4.3.2
   part: 4
   type: company_deep_dive

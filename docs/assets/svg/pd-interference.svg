@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">A long prompt can stall everyone who is waiting for words</title>
+<desc id="d">Three ways to mix reading and writing on a chip: read the whole prompt first, cut it into chunks, or use a separate machine.</desc>
+<defs><marker id="a6a4ce2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker></defs>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >One long prompt can freeze every other answer; two fixes exist</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each block is a slice of one chip&#x27;s time. Relative lengths are illustrative.</text>
+<text x="28.0" y="112.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Read first</text>
+<text x="28.0" y="132.0" font-size="12.5" fill="#555555" text-anchor="start" >Writers stop until the prompt is done</text>
+<rect x="300.0" y="92.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="326.0" y="92.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="352.0" y="92.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="378.0" y="92.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="404.0" y="92.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="430.0" y="92.0" width="257.0" height="40.0" rx="4" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="560.0" y="117.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >reading a long prompt</text>
+<rect x="690.0" y="92.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="716.0" y="92.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="742.0" y="92.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="768.0" y="92.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="794.0" y="92.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="820.0" y="92.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<path d="M430,150 L430,140 M430,146 L690,146 M690,150 L690,140" fill="none" stroke="#ec4647" stroke-width="2" stroke-linejoin="round" />
+<text x="560.0" y="164.0" font-size="12.5" fill="#ec4647" text-anchor="middle" font-weight="700" >nobody gets a word</text>
+<text x="28.0" y="216.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Cut into chunks</text>
+<text x="28.0" y="236.0" font-size="12.5" fill="#555555" text-anchor="start" >A slice of the prompt rides along with</text>
+<text x="28.0" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >each writing step</text>
+<rect x="300.0" y="196.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="326.0" y="196.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="352.0" y="196.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="378.0" y="196.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="404.0" y="196.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="430.0" y="196.0" width="41.0" height="40.0" rx="4" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="430.0" y="222.0" width="41.0" height="14.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="474.0" y="196.0" width="41.0" height="40.0" rx="4" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="474.0" y="222.0" width="41.0" height="14.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="518.0" y="196.0" width="41.0" height="40.0" rx="4" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="518.0" y="222.0" width="41.0" height="14.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="562.0" y="196.0" width="41.0" height="40.0" rx="4" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="562.0" y="222.0" width="41.0" height="14.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="606.0" y="196.0" width="41.0" height="40.0" rx="4" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="606.0" y="222.0" width="41.0" height="14.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="650.0" y="196.0" width="41.0" height="40.0" rx="4" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="650.0" y="222.0" width="41.0" height="14.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="694.0" y="196.0" width="41.0" height="40.0" rx="4" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="694.0" y="222.0" width="41.0" height="14.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="738.0" y="196.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="764.0" y="196.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="790.0" y="196.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="816.0" y="196.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="842.0" y="196.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="868.0" y="196.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="300.0" y="256.0" font-size="12.5" fill="#555555" text-anchor="start" >every step is a little slower, but no one freezes</text>
+<text x="28.0" y="310.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Separate machines</text>
+<text x="28.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="start" >Card 2.8. Costs a transfer of the cache</text>
+<rect x="300.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="326.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="352.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="378.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="404.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="430.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="456.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="482.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="508.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="534.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="560.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="586.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="612.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="638.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="664.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="690.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="716.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="742.0" y="290.0" width="23.0" height="40.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="430.0" y="338.0" width="257.0" height="26.0" rx="4" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="558.0" y="356.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >another machine reads</text>
+<path d="M689,351 L712,351 L712,334" fill="none" stroke="#6a4ce2" stroke-width="2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="722.0" y="356.0" font-size="12.5" fill="#555555" text-anchor="start" >cache is sent over</text>
+<rect x="300.0" y="382.0" width="12.0" height="12.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="318.0" y="392.0" font-size="12.5" fill="#555555" text-anchor="start" >writing one token for each user</text>
+<rect x="524.6" y="382.0" width="12.0" height="12.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="542.6" y="392.0" font-size="12.5" fill="#555555" text-anchor="start" >reading a prompt</text>
+<text x="28.0" y="408.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Schematic. Chunking: Agrawal et al., Sarathi (arXiv 2308.16369, 2023). Splitting: Patel et al., Splitwise (arXiv 2311.18677, 2023).</text>
+</svg>

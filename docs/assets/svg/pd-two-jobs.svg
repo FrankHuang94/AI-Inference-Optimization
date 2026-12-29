@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Prefill reads all at once; decode writes one token at a time</title>
+<desc id="d">Left: six prompt tokens go through the model together in one pass. Right: each new token needs its own pass, and each pass reads all the weights again.</desc>
+<defs><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="a008a17" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008a17"/></marker><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="400" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >One pass reads the whole prompt; every new word needs its own pass</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >The same model, the same weights, two different jobs</text>
+<text x="28.0" y="96.0" font-size="16" fill="#191919" text-anchor="start" font-weight="700" >Prefill: read the prompt</text>
+<text x="496.0" y="96.0" font-size="16" fill="#191919" text-anchor="start" font-weight="700" >Decode: write the answer</text>
+<rect x="28.0" y="112.0" width="64.0" height="34.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="60.0" y="133.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Why</text>
+<path d="M60.0,148.0 L60.0,172.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" marker-end="url(#a257de0)" />
+<rect x="98.0" y="112.0" width="64.0" height="34.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="130.0" y="133.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >is</text>
+<path d="M130.0,148.0 L130.0,172.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" marker-end="url(#a257de0)" />
+<rect x="168.0" y="112.0" width="64.0" height="34.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="200.0" y="133.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the</text>
+<path d="M200.0,148.0 L200.0,172.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" marker-end="url(#a257de0)" />
+<rect x="238.0" y="112.0" width="64.0" height="34.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="270.0" y="133.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >sky</text>
+<path d="M270.0,148.0 L270.0,172.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" marker-end="url(#a257de0)" />
+<rect x="308.0" y="112.0" width="64.0" height="34.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="340.0" y="133.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >blue</text>
+<path d="M340.0,148.0 L340.0,172.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" marker-end="url(#a257de0)" />
+<rect x="378.0" y="112.0" width="64.0" height="34.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="410.0" y="133.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >?</text>
+<path d="M410.0,148.0 L410.0,172.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" marker-end="url(#a257de0)" />
+<rect x="28.0" y="176.0" width="414.0" height="62.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="235.0" y="201.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >One pass of the model</text>
+<text x="235.0" y="221.4" font-size="12.5" fill="#555555" text-anchor="middle" >all six tokens share one read of the weights</text>
+<path d="M235.0,240.0 L235.0,262.0" fill="none" stroke="#008a17" stroke-width="2" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<rect x="170.0" y="266.0" width="130.0" height="34.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="235.0" y="287.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Because</text>
+<rect x="496.0" y="176.0" width="100.0" height="62.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="546.0" y="194.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Pass</text>
+<text x="546.0" y="212.9" font-size="11.5" fill="#555555" text-anchor="middle" >all weights</text>
+<text x="546.0" y="228.0" font-size="11.5" fill="#555555" text-anchor="middle" >again</text>
+<path d="M546.0,240.0 L546.0,262.0" fill="none" stroke="#008a17" stroke-width="2" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<rect x="496.0" y="266.0" width="100.0" height="34.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="546.0" y="287.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >sunlight</text>
+<path d="M598,283 L602,283 L602,207 L606,207" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="607.0" y="176.0" width="100.0" height="62.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="657.0" y="194.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Pass</text>
+<text x="657.0" y="212.9" font-size="11.5" fill="#555555" text-anchor="middle" >all weights</text>
+<text x="657.0" y="228.0" font-size="11.5" fill="#555555" text-anchor="middle" >again</text>
+<path d="M657.0,240.0 L657.0,262.0" fill="none" stroke="#008a17" stroke-width="2" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<rect x="607.0" y="266.0" width="100.0" height="34.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="657.0" y="287.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >scatters</text>
+<path d="M709,283 L713,283 L713,207 L717,207" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="718.0" y="176.0" width="100.0" height="62.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="768.0" y="194.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Pass</text>
+<text x="768.0" y="212.9" font-size="11.5" fill="#555555" text-anchor="middle" >all weights</text>
+<text x="768.0" y="228.0" font-size="11.5" fill="#555555" text-anchor="middle" >again</text>
+<path d="M768.0,240.0 L768.0,262.0" fill="none" stroke="#008a17" stroke-width="2" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<rect x="718.0" y="266.0" width="100.0" height="34.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="768.0" y="287.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >off</text>
+<path d="M820,283 L824,283 L824,207 L828,207" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="829.0" y="176.0" width="100.0" height="62.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="879.0" y="194.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Pass</text>
+<text x="879.0" y="212.9" font-size="11.5" fill="#555555" text-anchor="middle" >all weights</text>
+<text x="879.0" y="228.0" font-size="11.5" fill="#555555" text-anchor="middle" >again</text>
+<path d="M879.0,240.0 L879.0,262.0" fill="none" stroke="#008a17" stroke-width="2" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<rect x="829.0" y="266.0" width="100.0" height="34.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="879.0" y="287.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >air</text>
+<rect x="28.0" y="318.0" width="414.0" height="44.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="235.0" y="344.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Limited by arithmetic</text>
+<rect x="496.0" y="318.0" width="433.0" height="44.0" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="712.5" y="344.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Limited by reading memory</text>
+<text x="28.0" y="388.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Schematic. Words stand in for tokens. This repo, December 2026.</text>
+</svg>
