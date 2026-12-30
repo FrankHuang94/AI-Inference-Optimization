@@ -1,30 +1,30 @@
 model,released,engine,days_to_main,days_to_stable,first_stable,last_answer_fix,fix_date,days_to_fix,stable_with_fix,stable_with_fix_date,days_to_stable_with_fix,what_was_wrong
-gpt-oss-120b,2025-08-05,vLLM,0,13,v0.10.1,fb691ee4e7,2025-09-06,32,v0.10.2,2025-10-07,63,chat answers wrong without the tool parser
+gpt-oss-120b,2025-08-05,vLLM,0,14,v0.10.1,fb691ee4e7,2025-09-06,32,v0.10.2,2025-09-13,39,chat answers wrong without the tool parser
 gpt-oss-120b,2025-08-05,SGLang,0,18,v0.5.1,28c79dc84a,2025-09-15,41,v0.5.3,2025-10-06,62,streamed text lost when tools were offered but not used
-gpt-oss-120b,2025-08-05,TensorRT-LLM,2,128,v1.1.0,6654b78c9,2025-09-24,50,v1.1.0,2025-12-11,128,badly formed harmony messages
+gpt-oss-120b,2025-08-05,TensorRT-LLM,2,136,v1.1.0,6654b78c9,2025-09-24,50,v1.1.0,2025-12-19,136,badly formed harmony messages
 gpt-oss-120b,2025-08-05,llama.cpp,0,0,b6096,657b8a77b,2025-08-20,15,b6215,2025-08-20,15,end-of-turn token
 gpt-oss-120b,2025-08-05,MLX-LM,0,1,v0.26.3,,,,,,,none found
-DeepSeek-V3.2-Exp,2025-09-29,vLLM,1,50,v0.11.1,88f5b19f0b,2025-11-19,51,v0.12.0,2025-12-02,64,"position code of the indexer, copied from the maker's demo code"
-DeepSeek-V3.2-Exp,2025-09-29,SGLang,7,7,v0.5.3,7291c72e57,2025-11-20,52,v0.5.6,2025-12-02,64,indexer weights to 32 bits; the position code two days earlier (9b64f6f359)
-DeepSeek-V3.2-Exp,2025-09-29,TensorRT-LLM,25,162,v1.2.0,8e001dd19,2025-11-18,50,v1.2.0,2026-03-10,162,position code of the indexer
+DeepSeek-V3.2-Exp,2025-09-29,vLLM,1,51,v0.11.1,88f5b19f0b,2025-11-19,51,v0.12.0,2025-12-03,65,"position code of the indexer, copied from the maker's demo code"
+DeepSeek-V3.2-Exp,2025-09-29,SGLang,7,7,v0.5.3,7291c72e57,2025-11-20,52,v0.5.6,2025-12-03,65,indexer weights to 32 bits; the position code two days earlier (9b64f6f359)
+DeepSeek-V3.2-Exp,2025-09-29,TensorRT-LLM,25,164,v1.2.0,8e001dd19,2025-11-18,50,v1.2.0,2026-03-12,164,position code of the indexer
 DeepSeek-V3.2-Exp,2025-09-29,llama.cpp,242,242,b9411,1f0aa2a69,2026-05-29,242,b9411,2026-05-29,242,first version with the sparse attention
 DeepSeek-V3.2-Exp,2025-09-29,MLX-LM,65,65,v0.28.4,8f1c56e,2026-02-10,134,v0.30.7,2026-02-12,136,indexer cache shape
-Qwen3.5-397B (hybrid),2026-02-16,vLLM,-7,18,v0.17.0,f3c7941ec8,2026-04-09,52,v0.20.0,2026-04-27,70,expert parallelism lost precision
+Qwen3.5-397B (hybrid),2026-02-16,vLLM,-7,19,v0.17.0,f3c7941ec8,2026-04-09,52,v0.20.0,2026-04-27,70,expert parallelism lost precision
 Qwen3.5-397B (hybrid),2026-02-16,SGLang,-6,7,v0.5.9,8ba9646044,2026-04-10,53,v0.5.11,2026-05-05,78,accuracy fell on the 27B model
-Qwen3.5-397B (hybrid),2026-02-16,TensorRT-LLM,32,273,v1.3.0,93d99f101,2026-03-25,37,v1.3.0,2026-11-16,273,three-part position numbers
+Qwen3.5-397B (hybrid),2026-02-16,TensorRT-LLM,32,277,v1.3.0,93d99f101,2026-03-25,37,v1.3.0,2026-11-20,277,three-part position numbers
 Qwen3.5-397B (hybrid),2026-02-16,llama.cpp,-6,-6,b7990,da348c9df,2026-02-19,3,b8108,2026-02-19,3,shapes of two tensors
-Qwen3.5-397B (hybrid),2026-02-16,MLX-LM,-4,-4,v0.30.7,ed7884c,2026-03-19,31,v0.31.2,2026-04-06,49,the running memory did not advance
-DeepSeek-V4,2026-04-24,vLLM,2,3,v0.20.0,986edc858a,2026-05-09,15,v0.21.0,2026-05-14,20,top-k read the wrong rows when the maximum length was not a round number
-DeepSeek-V4,2026-04-24,SGLang,13,22,v0.5.12,888a8794ef,2026-05-20,26,v0.5.13,2026-06-10,47,stale map wrote notes to the wrong place
-DeepSeek-V4,2026-04-24,TensorRT-LLM,65,206,v1.3.0,,,,,,,none found by title
+Qwen3.5-397B (hybrid),2026-02-16,MLX-LM,-4,-4,v0.30.7,ed7884c,2026-03-19,31,v0.31.2,2026-04-07,50,the running memory did not advance
+DeepSeek-V4,2026-04-24,vLLM,2,3,v0.20.0,986edc858a,2026-05-09,15,v0.21.0,2026-05-15,21,top-k read the wrong rows when the maximum length was not a round number
+DeepSeek-V4,2026-04-24,SGLang,13,22,v0.5.12,888a8794ef,2026-05-20,26,v0.5.13,2026-06-11,48,stale map wrote notes to the wrong place
+DeepSeek-V4,2026-04-24,TensorRT-LLM,65,210,v1.3.0,,,,,,,none found by title
 DeepSeek-V4,2026-04-24,llama.cpp,66,66,b9840,b0539c43e,2026-08-23,121,b10593,2026-08-23,121,rollback with several conversations could corrupt the state
-Kimi K3 (hybrid),2026-07-27,vLLM,3,14,v0.27.0,f4e6136146,2026-09-02,37,v0.30.0,2026-09-21,56,unstable matrix inverse in the maker's kernel library
-Kimi K3 (hybrid),2026-07-27,SGLang,8,11,v0.5.17,3fbb5330c7,2026-08-08,12,v0.5.18,2026-08-20,24,expert router read 32-bit input as 16-bit
-Kimi K3 (hybrid),2026-07-27,TensorRT-LLM,10,112,v1.3.0,,,,,,,none found by title
+Kimi K3 (hybrid),2026-07-27,vLLM,3,14,v0.27.0,f4e6136146,2026-09-02,37,v0.30.0,2026-09-22,57,unstable matrix inverse in the maker's kernel library
+Kimi K3 (hybrid),2026-07-27,SGLang,8,12,v0.5.17,3fbb5330c7,2026-08-08,12,v0.5.18,2026-08-21,25,expert router read 32-bit input as 16-bit
+Kimi K3 (hybrid),2026-07-27,TensorRT-LLM,10,116,v1.3.0,,,,,,,none found by title
 Kimi K3 (hybrid),2026-07-27,llama.cpp,19,19,b10448,,,,,,,none found by title
-Kimi K3 (hybrid),2026-07-27,MLX-LM,36,65,v0.32.0,,,,,,,none found by title
-DeepSeek-V4.1-Flash,2026-09-10,vLLM,1,11,v0.30.0,9bd5c2a058,2026-10-23,43,v0.33.0,2026-10-31,51,unused index slots not marked empty
-DeepSeek-V4.1-Flash,2026-09-10,SGLang,8,19,v0.5.21,d4daf52369,2026-10-14,34,v0.5.23,2026-10-28,48,padding rows sent through the experts
+Kimi K3 (hybrid),2026-07-27,MLX-LM,36,66,v0.32.0,,,,,,,none found by title
+DeepSeek-V4.1-Flash,2026-09-10,vLLM,1,12,v0.30.0,9bd5c2a058,2026-10-23,43,v0.33.0,2026-11-02,53,unused index slots not marked empty
+DeepSeek-V4.1-Flash,2026-09-10,SGLang,8,21,v0.5.21,d4daf52369,2026-10-14,34,v0.5.23,2026-10-30,50,padding rows sent through the experts
 DeepSeek-V4.1-Flash,2026-09-10,TensorRT-LLM,31,,,,,,,,,not read
 DeepSeek-V4.1-Flash,2026-09-10,llama.cpp,45,45,b11870,,,,,,,none found by title
-DeepSeek-V4.1-Flash,2026-09-10,MLX-LM,19,20,v0.32.0,,,,,,,none found by title
+DeepSeek-V4.1-Flash,2026-09-10,MLX-LM,19,21,v0.32.0,,,,,,,none found by title

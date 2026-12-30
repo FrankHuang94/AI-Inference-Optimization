@@ -4,7 +4,7 @@
 <defs><marker id="aec4647" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ec4647"/></marker></defs>
 <rect width="960" height="400" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Give up the weights to save the result</text>
-<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Rounding one layer to 4 bits, column by column. Yellow: the column being rounded now</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Rounding one layer to 4 bits, column by column. Black: the column being rounded now</text>
 <text x="28.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Plain rounding</text>
 <rect x="28.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#257de0" stroke="#8a8a8a" stroke-width="1.2" ></rect>
 <text x="52.0" y="159.0" font-size="11" fill="#ffffff" text-anchor="middle" >4 bit</text>
@@ -12,8 +12,8 @@
 <text x="106.0" y="159.0" font-size="11" fill="#ffffff" text-anchor="middle" >4 bit</text>
 <rect x="136.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#257de0" stroke="#8a8a8a" stroke-width="1.2" ></rect>
 <text x="160.0" y="159.0" font-size="11" fill="#ffffff" text-anchor="middle" >4 bit</text>
-<rect x="190.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#f2a600" stroke="#8a8a8a" stroke-width="1.2" ></rect>
-<text x="214.0" y="159.0" font-size="11" fill="#191919" text-anchor="middle" >4 bit</text>
+<rect x="190.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#191919" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="214.0" y="159.0" font-size="11" fill="#ffffff" text-anchor="middle" >4 bit</text>
 <rect x="244.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2" ></rect>
 <text x="268.0" y="159.0" font-size="11" fill="#191919" text-anchor="middle" >16 bit</text>
 <rect x="298.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2" ></rect>
@@ -38,8 +38,8 @@
 <text x="578.0" y="159.0" font-size="11" fill="#ffffff" text-anchor="middle" >4 bit</text>
 <rect x="608.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#257de0" stroke="#8a8a8a" stroke-width="1.2" ></rect>
 <text x="632.0" y="159.0" font-size="11" fill="#ffffff" text-anchor="middle" >4 bit</text>
-<rect x="662.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#f2a600" stroke="#8a8a8a" stroke-width="1.2" ></rect>
-<text x="686.0" y="159.0" font-size="11" fill="#191919" text-anchor="middle" >4 bit</text>
+<rect x="662.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#191919" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="686.0" y="159.0" font-size="11" fill="#ffffff" text-anchor="middle" >4 bit</text>
 <rect x="716.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2" ></rect>
 <text x="740.0" y="159.0" font-size="11" fill="#191919" text-anchor="middle" >16 bit</text>
 <path d="M686,128 C686,100 740,100 740,126" fill="none" stroke="#ec4647" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aec4647)" />

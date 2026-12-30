@@ -5,9 +5,9 @@
 ## The short version
 
 - When a new open model appears, vLLM and SGLang often run it the same day. **"Day 0" means a special container, not a release.**
-- For ten models the main code of vLLM followed after 2 days in the middle, SGLang after 7.5. A stable release took 16 and 17.5.
-- **The first support is not yet correct support.** The last repair that changes answers reached a stable vLLM after about 60 days in the middle of six models.
-- The work has grown. gpt-oss needed 1,900 new lines in vLLM, Kimi K3 needed 38,700. Half of those are kernels.
+- For ten models the main code of vLLM followed after 2 days in the middle, SGLang after 7.5. A stable release took 18 in both.
+- **The first support is not yet correct support.** The last repair that changes answers reached a stable release after 55 days with vLLM and 56 with SGLang, in the middle of six models.
+- **The work depends on what is new in the model.** Qwen3.5 needed 1,500 new lines in vLLM, Kimi K3 needed 38,700 and Kimi K3.1 Pro 41,000. About half of those are kernels.
 - **A maker's own code can be wrong, too.** One error in DeepSeek's demo code sat in three engines for weeks.
 - *Conflict note.* Claude, made by Anthropic, is named as a co-author of SGLang's first support for DeepSeek V4 and Kimi K3 and of llama.cpp's for Kimi K3. Claude also wrote this page.
 
@@ -29,11 +29,11 @@ The date is set by the maker, and the design may change until the last moment.
 
 **Figure 1. "Supported" is eight jobs.** Source: vLLM's first support for Kimi K3, July 2026; the division is ours.
 
-**How much it is depends on one question: are the parts known?** Qwen3.5 was built from parts that vLLM had, and needed 1,500 lines. Kimi K3 brought a new kind of attention and needed 25 times as much.
+**How much it is depends on one question: are the parts known?** Qwen3.5 was built from parts that vLLM had, and needed 1,500 lines. DeepSeek V4.1 needed 4,000, and nearly all of them are tests. Kimi K3 brought a new kind of attention and needed 25 times as much as Qwen3.5.
 
-![Stacked bars. New lines in vLLM: gpt-oss 1,896, Qwen3.5 1,501, DeepSeek V4 16,313, Kimi K3 38,722. Of the last, kernels are 18,301, the model 7,896, tests 7,180 and formats 4,365.](../../assets/charts/zero-lines.svg)
+![Stacked bars for ten models by month. New lines in vLLM: gpt-oss 1,896, DeepSeek V3.2 3,918, Qwen3.5 1,501, DeepSeek V4 16,313, MiniMax M3 14,746, Kimi K3 38,722, DeepSeek V4.1 3,996, Muse Spark 7,369, Kimi K3.1 Pro 41,020, Ergo 6,840.](../../assets/charts/zero-lines.svg)
 
-**Figure 2. New ideas in a model become kernels in the engine.** Source: vLLM git history, 2025 and 2026, our count.
+**Figure 2. New ideas in a model become kernels in the engine, and tests.** Source: vLLM git history, 2025 and 2026, our count.
 
 **Step 5 is the one that outsiders miss.** A chat is turned into one long text with special marks before the model sees it, and the answer must be cut apart again. DeepSeek V4 and Kimi K3 ship a program for this and no simple template. With an older Kimi model on vLLM only 218 tool calls worked, against 1,286 on the maker's own service. All of the arithmetic was right. The format was not.
 
@@ -54,22 +54,22 @@ The date is set by the maker, and the design may change until the last moment.
 
 **Figure 3. The big engines are quick with everything, the small ones with the simple models.** Source: git histories, 30 December 2026, our count.
 
-**What a day-0 container is.** On 27 July 2026 Kimi K3's files appeared on Hugging Face at 13:31 UTC. The containers of vLLM and SGLang were uploaded between 15:16 and 15:18. The changes entered the main code 3 and 8 days later, and a stable release after 14 and 11.
+**What a day-0 container is.** On 27 July 2026 Kimi K3's files appeared on Hugging Face at 13:31 UTC. The containers of vLLM and SGLang were uploaded between 15:16 and 15:18. The changes entered the main code 3 and 8 days later, and a stable release after 14 and 12.
 
-![Two lanes for Kimi K3. vLLM: image on day 0, main code day 3, stable release day 14, last repair day 37, in a release day 56. SGLang: day 0, 8, 11, 12 and 24.](../../assets/svg/zero-lanes.svg)
+![Two lanes for Kimi K3. vLLM: image on day 0, main code day 3, stable release day 14, last repair day 37, in a release day 57. SGLang: day 0, 8, 12, 12 and 25.](../../assets/svg/zero-lanes.svg)
 
 **Figure 4. Five different meanings of "ready".** Source: Docker Hub and git, July to September 2026, our count.
 
 | What was measured | Conditions | Result | Grade |
 |---|---|---|---|
-| Speed later against day 0 | [InferenceX](https://inferencex.semianalysis.com), DeepSeek V4 Pro on B200, SGLang, 20 tokens a second for each user | **5.1 times the output** after 68 days | A |
-| The same with vLLM | From day 3 to day 132 | 2.4 times | A |
-| Quality on day 0 | [vLLM's post](https://vllm.ai/blog/2026-07-22-kimi-k3-preview) and Moonshot's test, Kimi K3 | At the level of the maker's service in four tests | C |
-| Repairs in the first 30 days | Titles that name the model, Kimi K3 | 22 in vLLM, 13 in SGLang | C |
+| Speed later against day 0 | [InferenceX](https://inferencex.semianalysis.com), DeepSeek V4 Pro on B200, SGLang, 8,192 tokens in and 1,024 out, no guessing ahead, 10 to 30 tokens a second for each user | **3.2 to 5.1 times the output** after 68 days. Measured from day 2, 3.6 times at 20 tokens a second | B |
+| The same with vLLM | From day 3 to day 132 | 2.0 to 2.4 times | B |
+| Quality on day 0 | [vLLM's post](https://vllm.ai/blog/2026-07-27-k3), Kimi K3 | Four scores, without the maker's values beside them | C |
+| Quality later, version not stated | [Moonshot's own list](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), read on 30 December | vLLM and SGLang within 0.02 of the maker's service in four tests | C |
 
 ## Checking the arithmetic
 
-![Two lines. vLLM: main code after 2 days, stable release after 16, a stable release with the last repair after 59.5. SGLang: 7.5, 17.5 and 55.](../../assets/charts/zero-ladder.svg)
+![Two lines. vLLM: main code after 2 days, stable release after 18, a stable release with the last repair after 55. SGLang: 7.5, 18 and 56.](../../assets/charts/zero-ladder.svg)
 
 **Figure 5. The last step takes longest and is announced by nobody.** Source: git histories, 2025 and 2026, our reading.
 
@@ -79,7 +79,7 @@ For the last step we read the titles of all repairs that name one of six models,
 - Many repairs touch one chip or one number format. Most users may have had right answers earlier.
 - Popular models get more repairs because more people look. A model without repairs may only be a model without users.
 
-**The shares.** Of 38,722 lines for Kimi K3, 18,301 are kernels: 47%. With the model itself it is 68%, tests are 19% and formats 11%. Against gpt-oss the total is 20.4 times. Part of the work for K3 had been merged earlier and is not counted.
+**The shares.** Of 38,722 lines for Kimi K3, 18,301 are kernels: 47%. With the model itself it is 68%, tests are 19% and formats 11%. Against Qwen3.5 the total is 25.8 times. Part of the work for K3 had been merged earlier and is not counted. The dates of releases are those of the package index.
 
 **What a repair looks like.** For two weeks DeepSeek V4 could give wrong answers on vLLM if the maximum length was not a round number. The cure was one word in two places:
 
@@ -102,11 +102,11 @@ A table in memory may have unused space at the end of each row. The step that pi
 
 ![Bars for one error. DeepSeek's demo code was wrong for 49 days in 2025. The copies in SGLang, TensorRT-LLM and vLLM were wrong for 43, 25 and 50 days.](../../assets/svg/zero-demo.svg)
 
-**Figure 6. Three engines copied the same error.** Source: DeepSeek's model card and git histories, 2025.
+**Figure 6. Three engines had the same error.** Source: DeepSeek's model card and git histories, 2025.
 
 **They can copy the maker's code, with its errors.** DeepSeek [wrote on 17 November 2025](https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp/blob/main/README.md) that its demo code had handled positions wrongly. All three engines were repaired within two days.
 
-**They can copy the tests.** Moonshot publishes the test that it uses for sellers. It needed about 15 hours on two servers with eight chips for an earlier model. When Kimi K3 ran on vLLM and SGLang, both matched the maker's service.
+**They can copy the tests.** Moonshot publishes the test that it uses for sellers. It needed about 15 hours on two servers with eight chips for an earlier model. In its list vLLM and SGLang match the maker's service with Kimi K3.
 
 **Small teams cannot copy the breadth.** MLX-LM has no version of DeepSeek V4, Kimi K3.1 or Ergo. llama.cpp needed 242 days for the special attention of DeepSeek V3.2.
 

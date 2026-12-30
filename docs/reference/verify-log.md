@@ -16,11 +16,11 @@ Covers the layer chapters (3.8 to 3.14), the comparison (3.15), measuring (3.16)
 | 3.11 | Seconds of a cold start | NVIDIA's own figures; they changed with version and storage | Both runs are given |
 | 3.12 | Isolation of sandboxes | Sellers' own words; no neutral test | Said on the page |
 | 3.13 | Speeds of media engines | Every number comes from a project, a chip maker or a rival | Said on the page, grades C and D |
-| 3.14 | Trainium3 is a third of a GB300, or 2.28 times better for each dollar | Different date, speed and price input | Both stand in one table with the reason |
+| 3.14 | Trainium3 was 2.28 times better for each dollar in November and is about half as good in December | NVIDIA's side got new runs with a newer model; costs are the tester's estimate | Both days stand in the table with the reason |
 | 3.15 | Which engine is faster | The mix of tests changes with the date; best public pairs only | All pairs are drawn, with the middle |
-| 3.16 | 91 public results with a faulty ruler | Read from public logs; the owner has corrected the site | Dates and rows are named |
-| 3.18 | First test of a mixed pair | Handed in by the seller, marked as preview, no recipe | Four cautions beside the table; grade B |
-| 3.18 | 17 against 20 million tokens a second for each megawatt | Quoted in a release and in the press; the tester's page was not found | Grade D |
+| 3.16 | 91 public results with a faulty ruler | Read from public logs. The tester was repaired; the wrong results are still in the public history | Dates and rows are named; none is used in the book |
+| 3.18 | A mixed pair against its rivals | Handed in by the seller, marked as preview, no recipe; rivals read from straight lines | Six cautions beside the table; grade B |
+| 3.18 | Nearly 17 million tokens a second for each megawatt of a mixed pair | Quoted in a release; rests on 470 W for each writing chip. InferenceX lists 1,018 W and 8.7 million | Both stand on the page; grade D and B |
 | 3.18 | NVIDIA's reading chip is back | One analyst | Grade E |
 | 3.19.1 | 71,012 lines removed | Counts titles that name the old engine | "About 71,000" |
 | 3.19.2 | xAI left SGLang | Press reports of a post that we could not open | Grade E |
@@ -39,7 +39,7 @@ Covers the layer chapters (3.8 to 3.14), the comparison (3.15), measuring (3.16)
 - **ChatGPT's voice:** LiveKit says that OpenAI uses it. OpenAI describes a service of its own and does not name LiveKit. We print OpenAI's word for today.
 - **InferenceX addresses mix models.** The address for GLM-5.2 also returns GLM-5.3. We separated them by the name in each row.
 - **MLPerf and InferenceX disagree about AMD.** The first runs one old model that the maker has tuned. The second runs public recipes on new models.
-- **Power of the SN50:** about 470 W by a quote in the maker's release, 1,018 W for each writing chip in InferenceX. We use neither.
+- **Power of the SN50:** about 470 W by a quote in the maker's release, 1,018 W for each writing chip in InferenceX. The page prints both.
 - **NVIDIA's share of changes to vLLM:** 3.1% by address, 4.3% with names and sign-off lines.
 - **AMD test groups:** AMD counts those that pass. SemiAnalysis counts those that can stop a change. Both can be true.
 

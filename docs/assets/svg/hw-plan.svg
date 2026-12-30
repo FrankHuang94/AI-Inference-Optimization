@@ -8,27 +8,27 @@
 <path d="M200.0,98.0 L932.0,98.0" fill="none" stroke="#555555" stroke-width="2" stroke-linejoin="round" marker-end="url(#a555555)" />
 <text x="200.0" y="88.0" font-size="12.5" fill="#555555" text-anchor="start" >late, flexible</text>
 <text x="932.0" y="88.0" font-size="12.5" fill="#555555" text-anchor="end" >early, rigid</text>
-<rect x="28.0" y="114.0" width="214.0" height="170.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<rect x="28.0" y="114.0" width="214.0" height="170.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
 <text x="42.0" y="140.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >NVIDIA, AMD, Intel GPU</text>
 <text x="42.0" y="182.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >while it runs</text>
 <text x="42.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Small programs start one after</text>
 <text x="42.0" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >another. A new model runs at</text>
 <text x="42.0" y="239.0" font-size="12.5" fill="#555555" text-anchor="start" >once, if slowly</text>
-<rect x="258.0" y="114.0" width="214.0" height="170.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<rect x="258.0" y="114.0" width="214.0" height="170.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
 <text x="272.0" y="140.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Google TPU, AWS</text>
 <text x="272.0" y="158.5" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Trainium</text>
 <text x="272.0" y="182.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >when the server starts</text>
 <text x="272.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >A compiler makes a program</text>
 <text x="272.0" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >for each size of batch. The</text>
 <text x="272.0" y="239.0" font-size="12.5" fill="#555555" text-anchor="start" >start takes minutes</text>
-<rect x="488.0" y="114.0" width="214.0" height="170.0" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.6" ></rect>
+<rect x="488.0" y="114.0" width="214.0" height="170.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
 <text x="502.0" y="140.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Groq LPU, Cerebras,</text>
 <text x="502.0" y="158.5" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >SambaNova</text>
 <text x="502.0" y="182.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >before the server starts</text>
 <text x="502.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >A compiler lays the whole</text>
 <text x="502.0" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >model out. A new model needs</text>
 <text x="502.0" y="239.0" font-size="12.5" fill="#555555" text-anchor="start" >a new bundle</text>
-<rect x="718.0" y="114.0" width="214.0" height="170.0" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.6" ></rect>
+<rect x="718.0" y="114.0" width="214.0" height="170.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
 <text x="732.0" y="140.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Taalas</text>
 <text x="732.0" y="182.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >in the factory</text>
 <text x="732.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >The weights are metal. A new</text>

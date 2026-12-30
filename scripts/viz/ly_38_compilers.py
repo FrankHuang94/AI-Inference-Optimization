@@ -21,7 +21,7 @@ def moved():
         s.rect(x, y + 6, 432, 172, C.PANEL, C.INK2, 1.6); s.text(x + 216, y + 28, "the engine calls finished kernels", 13, bold=True, anchor="middle")
         for i, (a, b) in enumerate((("attention", "written by people or machines"), ("experts", "written by people or machines"), ("scale and add", "one joined kernel"))):
             s.box(x + 14 + i * 137, y + 50, 130, 112, a, b, C.COMPUTE, size=13, body_size=11.5); s.text(x + 79 + i * 137, y + 154, "own small compiler", 10.5, C.INK2, anchor="middle")
-    two_panels("svg/compile-moved.svg", "The compiler did not disappear. It moved inside the kernels", "How a large language model reaches the chip", "Left: until 2026 a compiler recorded and translated the whole model. Right: at the end of 2026 the engine calls finished kernels, and small compilers build each kernel.",
+    two_panels("svg/compile-moved.svg", "The compiler did not disappear. It moved inside the kernels", "How a large language model reaches the chip", "Left: by the plan of 2023 to 2025 a compiler recorded and translated the whole model. Right: at the end of 2026 the engine calls finished kernels, and small compilers build each kernel.",
                ("The plan of 2023 to 2025", around, "One change of the model, and the translation starts anew", C.BAD), ("What the engines do at the end of 2026", inside, "Each kernel is built once and used by many models", C.GOOD),
                "Source: our drawing after vLLM, SGLang and TensorRT-LLM source code and posts, December 2026. Simplified.", h=404)
 
@@ -50,15 +50,15 @@ def vision():
     q = EK.calc("yolo_tensorrt.csv"); T = [("tensorrt_fp16_ms", "TensorRT, 16 bits", C.GOOD), ("tensorrt_fp32_ms", "TensorRT, 32 bits", C.COMPUTE), ("onnx_ms", "ONNX Runtime", C.BAD)]
     fig, ax = K.figure("For vision models a compiler still wins, and not every compiler", "Times as fast as plain PyTorch. Five models for finding objects on four small NVIDIA boards", h=3.6, left=.2, bottom=.2, top=.75, right=.95); say = []
     for i, (k, n, c) in enumerate(T[::-1]):
-        v = sorted(float(r["pytorch_ms"]) / float(r[k]) for r in q); m = st.median(v); ax.scatter(v, [i + (.1 if j % 2 else -.1) for j in range(len(v))], s=46, color=c, alpha=.5, edgecolors="none"); ax.plot([m, m], [i - .28, i + .28], color=C.INK, lw=3); ax.text(m, i + .32, f"{m:.2f}×", ha="center", va="bottom", fontweight="bold", fontsize=11); say.append(f"{n}: {v[0]:.2f} to {v[-1]:.2f}, middle {m:.2f}")
+        v = sorted(float(r["pytorch_ms"]) / float(r[k]) for r in q); m = st.median(v); ax.scatter(v, [i + (.1 if j % 2 else -.1) for j in range(len(v))], s=46, color=c, alpha=.5, edgecolors="none"); ax.plot([m, m], [i - .28, i + .28], color=C.INK, lw=3); ax.text(m if m > 1 else m - .03, i + .32, f"{m:.2f}×", ha="center" if m > 1 else "right", va="bottom", fontweight="bold", fontsize=11); say.append(f"{n}: {v[0]:.2f} to {v[-1]:.2f}, middle {m:.2f}")
     ax.axvline(1, color=C.INK2, lw=1.4); ax.set_yticks(range(3), [n for _, n, _ in T[::-1]]); ax.set_xlim(.4, 5.6); ax.set_ylim(-.5, 2.75); ax.set_xticks([1, 2, 3, 4, 5], ["1× PyTorch", "2×", "3×", "4×", "5×"]); ax.grid(axis="y", visible=False)
     K.save(fig, "charts/compile-vision.svg", "Source: Ultralytics, maker of the YOLO26 models, 2026, grade C; data/calc/yolo_tensorrt.csv. Bar: middle of 20 cases.", "Twenty vision cases", "; ".join(say))
 
 
 def alive():
     q = {r["repo"]: r for r in EK.calc("compiler_activity.csv")}
-    L = [("openxla/xla", "XLA"), ("modular/modular", "Mojo and MAX"), ("openvinotoolkit/openvino", "OpenVINO"), ("microsoft/onnxruntime", "ONNX Runtime"), ("iree-org/iree", "IREE"), ("apache/tvm", "TVM"), ("pytorch/TensorRT", "Torch-TensorRT"), ("NVIDIA/Fuser", "nvFuser"), ("pytorch/xla", "PyTorch/XLA"), ("hidet-org/hidet", "Hidet"), ("pytorch/glow", "Glow"), ("plaidml/plaidml", "PlaidML"), ("NervanaSystems/ngraph", "nGraph")]
-    fig, ax = K.figure("Seven of thirteen are busy, and six have gone quiet", "Changes to the code in the twelve months to 30 December 2026", h=5.0, left=.18, bottom=.07, top=.83, right=.95)
+    L = [("modular/modular", "Mojo and MAX"), ("openxla/xla", "XLA"), ("openvinotoolkit/openvino", "OpenVINO"), ("microsoft/onnxruntime", "ONNX Runtime"), ("iree-org/iree", "IREE"), ("apache/tvm", "TVM"), ("pytorch/TensorRT", "Torch-TensorRT"), ("NVIDIA/Fuser", "nvFuser"), ("pytorch/xla", "PyTorch/XLA"), ("hidet-org/hidet", "Hidet"), ("pytorch/glow", "Glow"), ("plaidml/plaidml", "PlaidML"), ("NervanaSystems/ngraph", "nGraph")]
+    fig, ax = K.figure("Seven of thirteen are busy, and six have gone quiet", "Changes to the code in the twelve months to 30 December 2026. Blue: busy. Gray: quiet", h=5.0, left=.18, bottom=.07, top=.83, right=.95)
     for i, (k, n) in enumerate(L[::-1]):
         r = q[k]; v = int(r["commits_12m"]); dead = r["commits_last_90d"] == "0" or v < 10; ax.barh(i, max(v, 40), height=.62, color=C.WAIT if dead else C.COMPUTE)
         ax.text(max(v, 40) + 200, i, f"{v:,}" + (f"  last change {K.MONTH(r['last_commit'][:7])}" if dead else ""), va="center", fontsize=10.5, fontweight="bold")

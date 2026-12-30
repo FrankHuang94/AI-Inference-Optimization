@@ -22,7 +22,7 @@ def lanes():
         y = 118 + i * 74; a, b, c, d = day("Kimi K3 (", e, "days_to_main"), day("Kimi K3 (", e, "days_to_stable"), day("Kimi K3 (", e, "days_to_fix", FIX), day("Kimi K3 (", e, "days_to_stable_with_fix", FIX); txt.append(f"{e}: image day 0, main code day {a}, stable release day {b}, last repair found day {c}, in a stable release day {d}")
         s.text(28, y + 14, e, 15, bold=True)
         for x0, x1, col, lab in ((0, a, C.WAIT, ""), (a, b, C.TINT[C.COMPUTE], ""), (b, d, C.TINT[C.BAD], "repairs"), (d, 60, C.TINT[C.GOOD], "")):
-            s.rect(W(x0), y, W(x1) - W(x0), 26, col, r=3); s.text((W(x0) + W(x1)) / 2, y + 17, lab, 11.5, C.INK2, anchor="middle")
+            s.rect(W(x0), y, W(x1) - W(x0), 26, col, r=3); s.text((W(b) + W(c if c - b > 8 else d)) / 2, y + 17, lab, 11.5, C.INK2, anchor="middle")
         for x, t, up, an in ((0, "image", 0, "middle"), (a, f"main code, {a}", 1, "end" if a > 5 else "middle"), (b, f"stable, {b}", 0, "middle"), (c, f"last repair, {c}", 1, "start"), (d, f"in a release, {d}", 0, "middle")):
             s.circle(W(x), y + 13, 5, C.INK, "#fff", 1.5); s.text(W(x), y - 6 if up else y + 42, t, 11.5, C.INK, anchor=an)
     s.desc = ". ".join(txt); s.source("Source: Docker Hub, git tags and commits, our count; data/calc/zero_days.csv and zero_correct.csv. \"Last repair\": the last one that changes answers, found within 60 days."); s.save("svg/zero-lanes.svg")
@@ -43,21 +43,18 @@ def table():
     s.source("Source: git histories, our count, 30 December 2026; data/calc/zero_days.csv. Green: up to 3 days. Red: more than 20."); s.save("svg/zero-table.svg")
 
 
-G = [("kernels", ("kernels and attention",), C.COMPUTE), ("the model itself", ("model definition and weights",), C.MEMORY), ("tests", ("tests and CI",), C.WAIT), ("prompt and answer format", ("chat format, parsers, API",), C.NETWORK), ("rest", ("settings and other", "docs and recipes", "memory, scheduler, runner"), C.INK3)]
+G = [("kernels", ("kernels and attention",), C.COMPUTE), ("the model itself", ("model definition and weights",), C.MEMORY), ("tests", ("tests and CI",), C.WAIT), ("prompt and answer format", ("chat format, parsers, API",), C.NETWORK), ("rest", ("settings and other", "docs and recipes", "memory, scheduler, runner"), C.INK)]
 
 
 def lines():
-    M = [("gpt-oss-120b", "gpt-oss\nAug 2025"), ("Qwen3.5", "Qwen3.5\nFeb 2026"), ("DeepSeek-V4", "DeepSeek V4\nApr 2026"), ("Kimi K3", "Kimi K3\nJul 2026")]; fig, ax = K.figure("The work grew twentyfold in a year, unless the parts were known", "New lines in vLLM for the first support of a model", h=4.3, left=.06, bottom=.15, top=.77, right=.69); say = []
+    M = [("gpt-oss-120b", "gpt-oss\nAug 25"), ("DeepSeek-V3.2-Exp", "V3.2\nSep 25"), ("Qwen3.5", "Qwen3.5\nFeb 26"), ("DeepSeek-V4", "V4\nApr"), ("MiniMax M3", "MiniMax\nM3, Jun"), ("Kimi K3", "Kimi K3\nJul"), ("DeepSeek-V4.1-Flash", "V4.1\nSep"), ("Muse Spark Open", "Muse\nSpark, Oct"), ("Kimi K3.1 Pro", "Kimi\nK3.1, Nov"), ("Ergo", "Ergo\nDec")]; fig, ax = K.figure("How much work a model makes depends on what is new in it", "New lines in vLLM for the first support of ten models, August 2025 to December 2026", h=4.6, left=.04, bottom=.15, top=.74, right=.98); say = []
     for i, (m, n) in enumerate(M):
         b = 0
         for g, keys, c in G:
-            v = sum(int(r["lines_added"]) for r in TYPES if r["model"] == m and r["engine"] == "vLLM" and r["type_of_file"] in keys); ax.bar(i, v, bottom=b, width=.62, color=c, edgecolor="white", linewidth=1.2)
-            if i == 3 and v > 900:
-                ax.text(i + .38, b + v / 2, f"{g} {v:,}", va="center", fontsize=11)
-            b += v
-        ax.text(i, b + 700, f"{b:,}", ha="center", fontweight="bold", fontsize=12.5); say.append(f"{n.replace(chr(10), ', ')}: {b:,}")
-    ax.set_xticks(range(len(M)), [n for _, n in M]); ax.set_yticks([]); ax.set_ylim(0, 43000); ax.set_xlim(-.5, 3.45); ax.grid(False); ax.spines["left"].set_visible(False)
-    K.save(fig, "charts/zero-lines.svg", "Source: vLLM git history, our count; data/calc/zero_types.csv. The set of changes that counts as first support is our choice.", "Lines for a new model", "; ".join(say))
+            v = sum(int(r["lines_added"]) for r in TYPES if r["model"] == m and r["engine"] == "vLLM" and r["type_of_file"] in keys); ax.bar(i, v, bottom=b, width=.7, color=c, edgecolor="white", linewidth=1, label=g if i == 0 else None); b += v
+        ax.text(i, b + 700, f"{b:,}", ha="center", fontweight="bold", fontsize=11.5); say.append(f"{m}: {b:,}")
+    ax.set_xticks(range(len(M)), [n for _, n in M], fontsize=9.5); ax.set_yticks([]); ax.set_ylim(0, 45500); ax.grid(False); ax.spines["left"].set_visible(False); ax.legend(loc="lower left", bbox_to_anchor=(-.01, 1.0), ncol=5, frameon=False, fontsize=10.5, handlelength=1.2, columnspacing=1.4)
+    K.save(fig, "charts/zero-lines.svg", "Source: vLLM git history, our count; data/calc/zero_types.csv. V3.2, V4 and V4.1: DeepSeek. The set of changes that counts as first support is our choice; for Kimi K3.1 it is the first three parts of six.", "Lines for a new model", "; ".join(say))
 
 
 def ladder():

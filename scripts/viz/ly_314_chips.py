@@ -2,11 +2,17 @@
 import re
 import statistics as st
 
+import sys
+from pathlib import Path
+
 import palette as C
 import chartkit as K
 import engine_kit as EK
 from svgkit import SVG
 from timeline import column_timeline
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "calc"))
+import cloud_chips
 
 
 def stack():
@@ -53,15 +59,16 @@ def holes():
 
 
 def results():
-    R = [("Google TPU v7, GLM-5.2", K.rows("benchmarks.csv"), "l314-bm-tpu7-glm52"), ("Amazon Trainium3, GLM-5.3", K.rows("benchmarks.csv"), "l314-bm-trn3-glm53")]; fig, ax = K.figure("Per chip, the TPU keeps up with NVIDIA's rack and Trainium3 does not", "Work of one chip divided by one GB300 at the same speed for each user, coding sessions", h=2.9, left=.28, bottom=.22, top=.72, right=.95); say = []
-    for i, (n, rows, k) in enumerate(R[::-1]):
-        g = next(r for r in rows if r["benchmark_id"] == k)["gain_x"]; a, b, m = map(float, re.match(r"([\d.]+) to ([\d.]+) against GB300[^(]*\(middle ([\d.]+)\)", g).groups())
-        ax.plot([a, b], [i, i], color=C.TINT[C.COMPUTE], lw=14, solid_capstyle="round", zorder=1); ax.plot(m, i, "o", ms=13, color=C.COMPUTE if m > 1 else C.INK3, zorder=3)
-        for x, t in ((a, "right"), (b, "left")):
-            ax.text(x * (.93 if t == "right" else 1.08), i, f"{x:g}×", ha=t, va="center", fontsize=10.5)
-        ax.text(m, i + .27, f"middle {m:g}×", ha="center", fontweight="bold", fontsize=11); say.append(f"{n}: {a} to {b}, middle {m}")
-    ax.axvline(1, color=C.INK2, lw=1.5); ax.set_xscale("log"); ax.set_xlim(.12, 3.2); ax.set_ylim(-.6, 1.7); ax.set_xticks([.25, .5, 1, 2], ["0.25×", "0.5×", "1× GB300", "2×"]); ax.xaxis.minorticks_off(); ax.set_yticks([1, 0], [n for n, _, _ in R]); ax.grid(axis="y", visible=False)
-    K.save(fig, "charts/chips-results.svg", "Source: InferenceX, 4 and 18 December 2026, grade B. The GB300 results for the TPU row are four to eight weeks older. Not a comparison of price.", "Two chips against GB300", "; ".join(say))
+    R = [("Google TPU v7,\nGLM-5.2", "GLM-5.2", "tpuv7"), ("Google TPU v7,\nKimi K3.1 Pro", "Kimi K3.1 Pro", "tpuv7"), ("Amazon Trainium3,\nGLM-5.3", "GLM-5.3", "trn3")]; fig, ax = K.figure("The TPU leads on one model and trails on another. Trainium3 trails", "Work of one chip divided by that of one GB300 at the same speed for each user, coding sessions. One dot for each speed", h=3.7, left=.2, bottom=.18, top=.78, right=.95); say = []
+    for i, (n, m, c) in enumerate(R[::-1]):
+        q = cloud_chips.against_gb300(m, c); v = [r for _, r in q]; mid = st.median(v)
+        for s, r in q:
+            ax.plot(r, i, "o", ms=11, color=C.COMPUTE if r > 1 else C.INK3, alpha=.75, mec="white")
+        for s, r in (min(q, key=lambda t: t[1]), max(q, key=lambda t: t[1])):
+            ax.text(r, i + .22, f"{r:.2f}×\nat {s:.0f}", ha="center", va="bottom", fontsize=9.5, fontweight="bold")
+        say.append(f"{n.replace(chr(10), ' ')}: " + ", ".join(f"{r:.2f} at {s:.0f} tokens a second" for s, r in q))
+    ax.axvline(1, color=C.INK2, lw=1.5); ax.set_xscale("log"); ax.set_xlim(.12, 6); ax.set_ylim(-.5, 2.9); ax.set_xticks([.25, .5, 1, 2, 4], ["0.25×", "0.5×", "1× GB300", "2×", "4×"]); ax.xaxis.minorticks_off(); ax.set_yticks(range(3), [n for n, _, _ in R[::-1]]); ax.grid(axis="y", visible=False)
+    K.save(fig, "charts/chips-results.svg", "Source: InferenceX, December 2026, grade B; data/calc/cloud_chip_points.csv, read on straight lines. GB300 with public engines; its runs are 5 to 8 weeks older in the first row and 12 to 15 days newer in the last. Not a comparison of price.", "Two chips against GB300", "; ".join(say))
 
 
 if __name__ == "__main__":

@@ -4,11 +4,11 @@
 
 ## The short version
 
-- *Text Generation Inference*, or TGI, was one of the first engines for language models that could serve many users. In July 2023 Hugging Face put it under a license that forbade one thing: selling it as a hosted service.
+- *Text Generation Inference*, or TGI, was one of the first engines for language models that could serve many users. In July 2023 Hugging Face put it under a license that forbade above all one thing: selling it as a hosted service.
 - **Eight months later it took the license back.** By its own word it had brought no business.
 - We see no clear loss of contributors under the license, and no gain after it. TGI had always been one company's engine.
 - **In 2025 one engineer of Hugging Face made more changes to vLLM than everybody together made to TGI.** In December 2025 TGI went into maintenance.
-- Today none of the 125 ready-made text models in Hugging Face's paid service runs on TGI. **What was scarce was the shelf of models, not the engine.**
+- Today none of the 125 ready-made models that write text in Hugging Face's paid service runs on TGI. **In our reading the scarce thing was the shelf of models, not the engine.**
 
 ## The organization and its workload
 
@@ -24,15 +24,15 @@ And there was a second limit that nobody named at the time. **83% of all 1,450 c
 
 ## What they changed
 
-**First change: close one door.** On 28 July 2023 version 1.0 came with a [new license](https://github.com/huggingface/text-generation-inference/blob/bde25e62b33b05113519e5dbf75abda06a03328e/LICENSE). Everything stayed allowed, except to "distribute the Software as a hosted or managed, and paid service". The company said itself that this was not true open source.
+**First change: close one door.** On 28 July 2023 version 1.0 came with a [new license](https://github.com/huggingface/text-generation-inference/blob/bde25e62b33b05113519e5dbf75abda06a03328e/LICENSE). Nearly everything stayed allowed, except to "distribute the Software as a hosted or managed, and paid service". The company said itself that this was not true open source.
 
-**The answer came in six days.** Two users of TGI announced free copies of the last open version. Neither copy lasted. The real rival was another project. vLLM had appeared five weeks earlier, under a free license.
+**The answer came within two weeks.** Two users of TGI announced free copies of the last open version, Scale AI after six days and DeepInfra after twelve. DeepInfra's stopped after two months. Scale's we could not open. The real rival was another project. vLLM had appeared five weeks earlier, under a free license.
 
 **Second change: open it again,** on 8 April 2024. Chaumond gave the reason openly. The experiment ["wasn't successful"](https://simonwillison.net/2024/Apr/8/julien-chaumond/). It had brought no additional business, and legal doubt had made contributing harder. The license had been in force for 255 days.
 
 **Third change: rebuild.** Version 2 brought recorded launches, version 2.3 switched on the memory for known text, and version 3 of December 2024 came with a famous claim, which is taken apart below. All of it was the work of a few people, who also had to add every new model. In January 2025 TGI was to become a shell around the engines of others. The part for vLLM never got beyond a side branch.
 
-**Fourth change: move into the rivals.** Since April 2025 vLLM can run any model with the code from Hugging Face's library. That made the library useful in every engine.
+**Fourth change: move into the rivals.** Since version 0.7.2 of February 2025 vLLM can run compatible models with the code from Hugging Face's library. That made the library useful in every engine.
 
 ![Two bars for 2025. One engineer of Hugging Face made 359 changes to vLLM. Everybody together made 256 to TGI.](../../assets/charts/tgi-moved.svg)
 
@@ -53,9 +53,9 @@ On 11 December 2025 a notice in TGI announced maintenance only. It names vLLM an
 
 ![Bars for people from outside in each month from January 2023 to June 2025. Before the license 1 to 10, under it 0 to 9, after it 2 to 10.](../../assets/charts/tgi-people.svg)
 
-**Figure 2. No clear dent, and no recovery.** Source: TGI git history, our count, 2023 to 2025.
+**Figure 2. The number of outside helpers shows no clear dent, and no recovery.** Source: TGI git history, our count, 2023 to 2025.
 
-Under the license between nobody and nine outsiders a month worked on TGI. Afterward it was between two and ten. In the same eight months the number of people at vLLM grew from 26 to 81. **The license did not visibly drive people out. It did nothing to bring them in.** That is our reading of a small count.
+Under the license between nobody and nine outsiders a month worked on TGI. Afterward it was between two and ten. In the same eight months the number of people at vLLM grew from 26 to 81. **The number does not show that nobody left.** The strongest helper from outside, an engineer of IBM with 13 changes, made the last one three weeks before the license and none after. That is our reading of a small count.
 
 ![Bars. Of 125 text models in the catalog 97 can run on vLLM, 22 on llama.cpp, 6 on SGLang and none on TGI.](../../assets/charts/tgi-shelf.svg)
 
@@ -65,9 +65,9 @@ Under the license between nobody and nine outsiders a month worked on TGI. After
 |---|---|---|---|
 | [Hugging Face, TGI 3](https://github.com/huggingface/text-generation-inference/blob/v3.0.0/docs/source/conceptual/chunking.md) | Twelve pairs, Llama 3.1, L4 and H100; version of vLLM not stated | 0.97 to 13.75 times faster than vLLM, **1.12 in the middle** | D |
 | Study of November 2025 | TGI 2.3 against vLLM 0.6.1 | vLLM had 2.1 to 3.7 times the output. TGI was quicker with the first word at low load | C |
-| InferenceBench, 2026 | TGI 3.3.6, 64 users, one old 7B model | TGI won after tuning | B |
+| InferenceBench, 2026 | TGI 3.3.6 against vLLM 0.11, both after tuning, one old 7B model | TGI won one test of four, the one with 64 users: 89.0 against 46.7 times plain PyTorch. Over all four vLLM led, 11.5 against 9.7 | B |
 
-**So TGI did not die of slowness.** It was close to vLLM in most tests, ahead in some and behind in others. What it lacked was breadth. In the summer of 2024 vLLM had five to fourteen times as many active people, and each of them brought a chip, a model or a feature that their own employer needed.
+**We cannot say that TGI died of slowness, and we cannot rule it out.** It was close to vLLM in its maker's own table. In both outside tests it was behind, except with 64 users. In our reading what it lacked most was breadth. In the summer of 2024 vLLM had five to fourteen times as many active people, and many of them brought a chip, a model or a feature that their own employer needed.
 
 ## Checking the arithmetic
 
@@ -88,15 +88,15 @@ So the number shows that one feature failed in one setup of the rival. The first
 
 ## What others could and could not copy
 
-**They could copy the exit.** Hugging Face stopped early and told users where to go. Most of the dead engines on [page 3.0](../3.00-history.md) did not.
+**They could copy the exit.** Hugging Face said publicly that it stopped, and it told users where to go. Several of the dead engines on [page 3.0](../3.00-history.md) gave no reason.
 
 **They could not copy the shelf.** Only the owner of the common library can move that library into every engine, and only the place where models are found can send people to any of them.
 
-![Two panels. In July 2023 the engine was guarded and the shelf open. In December 2026 hosting is passed through at cost, and the shelf is what NVIDIA has agreed to buy.](../../assets/svg/tgi-scarce.svg)
+![Two panels. In July 2023 the engine was guarded and the shelf open. In December 2026 the hosting of others is passed on at cost, and the shelf is part of what NVIDIA has agreed to buy.](../../assets/svg/tgi-scarce.svg)
 
 **Figure 5. What was guarded had become a commodity.** Source: license, documentation and filings, 2023 and 2026; the reading is ours.
 
-Today Hugging Face also passes requests to other companies' servers "with no markup". In 2023 it guarded the act of hosting. In 2026 it gives hosting away. NVIDIA has agreed to buy the company for $11.9 billion; the deal has not closed.
+Today Hugging Face also passes requests to other companies' servers, and users pay those companies' price ["with no markup"](https://huggingface.co/docs/inference-providers/pricing). In 2023 it guarded the act of hosting. In 2026 it also sells the hosting of others and adds nothing to the price. NVIDIA has agreed to buy the company for $11.9 billion; the deal has not closed.
 
 ## The lesson
 

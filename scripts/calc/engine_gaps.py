@@ -24,7 +24,8 @@ def middle(v):
 def gaps():
     out = {}
     pairs = rows("sglang_vllm_pairs.csv")
-    out["SGLang or vLLM"] = [float(r["middle_ratio"]) for r in pairs]
+    out["SGLang or vLLM, one server"] = [float(r["middle_ratio"]) for r in pairs if r["layout"] == "one server"]
+    out["SGLang or vLLM, split"] = [float(r["middle_ratio"]) for r in pairs if r["layout"] == "split"]
     trt = defaultdict(list)
     for r in rows("trt_ratios.csv"):
         trt[r["test"], r["trt_series"], r["rival_series"], r["trt_date"]].append(float(r["ratio"]))
@@ -37,7 +38,7 @@ def gaps():
     v = [[q for _, q in sorted(x)] for x in split.values()]
     out["Split with Dynamo or one server, slowest users"] = [x[0] for x in v]
     out["Split with Dynamo or one server, fastest users"] = [x[-1] for x in v]
-    return {k: dict(pairs=len(q), ratios=[round(x, 3) for x in q], typical_gap=round(st.median(max(x, 1 / x) for x in q), 2), over_1_5=sum(max(x, 1 / x) > 1.5 for x in q)) for k, q in out.items()}
+    return {k: dict(pairs=len(q), ratios=[round(x, 3) for x in q], typical_gap=round(st.median(max(x, 1 / x) for x in q), 2), middle=round(st.median(q), 2), over_1_5=sum(max(x, 1 / x) > 1.5 for x in q)) for k, q in out.items()}
 
 
 def flips():
@@ -48,10 +49,10 @@ def flips():
         t[r["test"], r["trt_series"], r["rival_series"]].append(float(r["ratio"]))
     f = lambda *k: float(s[k]["middle_ratio"])
     one = s["DeepSeek-V4-Pro", "gb200", "split"]
-    return [dict(change="The model", who="TensorRT-LLM against SGLang, coding sessions, GB300", a="GLM-5.3", ra=middle(t["GLM-5.3, agent traces", "gb300_dynamo-trt", "gb300_dynamo-sglang"]), b="DeepSeek V4 Pro", rb=middle(t["DeepSeek-V4-Pro, agent traces", "gb300_dynamo-trt", "gb300_dynamo-sglang"])),
-            dict(change="The chip", who="TensorRT-LLM against vLLM, gpt-oss-120b, 8,192 in", a="B200", ra=middle(t["gpt-oss-120b, 8k in, 1k out", "b200_trt", "b200_vllm"]), b="H200", rb=middle(t["gpt-oss-120b, 8k in, 1k out", "h200_trt", "h200_vllm"])),
-            dict(change="The layout", who="SGLang against vLLM, DeepSeek V4.1 Flash, GB300", a="split over a rack", ra=f("DeepSeek-V4.1-Flash", "gb300", "split"), b="one server", rb=f("DeepSeek-V4.1-Flash", "gb300", "one server")),
-            dict(change="The speed for each user", who="SGLang against vLLM, DeepSeek V4 Pro, GB200, split", a=f"{float(one['high_speed_tps']):.0f} tokens a second", ra=float(one["high_ratio"]), b=f"{float(one['low_speed_tps']):.0f} a second", rb=float(one["low_ratio"]))]
+    return [dict(change="The model", also="the guesser and the date, too", who="TensorRT-LLM against SGLang, coding sessions, GB300", a="GLM-5.3", ra=middle(t["GLM-5.3, agent traces", "gb300_dynamo-trt", "gb300_dynamo-sglang"]), b="DeepSeek V4 Pro", rb=middle(t["DeepSeek-V4-Pro, agent traces", "gb300_dynamo-trt", "gb300_dynamo-sglang"])),
+            dict(change="The chip", also="", who="TensorRT-LLM against vLLM, gpt-oss-120b, 8,192 in", a="B200", ra=middle(t["gpt-oss-120b, 8k in, 1k out", "b200_trt", "b200_vllm"]), b="H200", rb=middle(t["gpt-oss-120b, 8k in, 1k out", "h200_trt", "h200_vllm"])),
+            dict(change="The layout", also="the version and the store, too", who="SGLang against vLLM, DeepSeek V4.1 Flash, GB300", a="split over a rack", ra=f("DeepSeek-V4.1-Flash", "gb300", "split"), b="one server", rb=f("DeepSeek-V4.1-Flash", "gb300", "one server")),
+            dict(change="The speed for each user", also="", who="SGLang against vLLM, DeepSeek V4 Pro, GB200, split", a=f"{float(one['high_speed_tps']):.0f} tokens a second", ra=float(one["high_ratio"]), b=f"{float(one['low_speed_tps']):.0f} a second", rb=float(one["low_ratio"]))]
 
 
 if __name__ == "__main__":

@@ -7,7 +7,7 @@ technique_id,short_name,vllm,sglang,tensorrt-llm,llama-cpp,dynamo,llm-d
 2.6,Quantized weights,model,model,model,model,engine,engine
 2.7,Guessing ahead,option,option,option,option,engine,engine
 2.8,Reading split from writing,early,option,early,no,option,option
-2.9,Spread expert models,option,option,option,no,engine,option
+2.9,Experts spread over chips,option,option,option,no,engine,option
 2.10,Several chips for one model,option,option,option,default,option,option
 2.11,Queue or routing,default,default,default,default,option,default
 2.12,Choosing among models,no,no,no,option,no,option

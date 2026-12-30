@@ -42,34 +42,33 @@ def matrix():
 
 
 def gaps():
-    names = list(D["gaps"]); fig, ax = K.figure("vLLM or SGLang matters less than updates and layout", "Larger result divided by the smaller, same chip, same speed for each user. One dot for each pair", h=5.0, left=.36, bottom=.2, top=.81, right=.97)
-    col = [C.INK, C.INK, C.COMPUTE, C.NETWORK, C.NETWORK]
-    label = ["SGLang against vLLM", "TensorRT-LLM against a rival", "One engine, 7 to 14 months later", "Split or one server, slow answers", "Split or one server, fastest answers"]
-    for i, n in enumerate(names):
-        y = len(names) - 1 - i; v = [max(x, 1 / x) for x in D["gaps"][n]["ratios"]]; m = D["gaps"][n]["typical_gap"]
-        for k, x in enumerate(sorted(v)):
-            ax.plot(x, y + (.14 if k % 2 else -.02) - .06, "o", ms=6.5, color=col[i], alpha=.45, mec="none")
-        ax.plot([m, m], [y - .3, y + .3], color=col[i], lw=3); ax.text(m, y + .36, f"{m:.1f}×", ha="center", fontweight="bold", fontsize=11)
-    ax.set_yticks(range(len(names)), [f"{l}\n{D['gaps'][n]['pairs']} pairs" for l, n in zip(label, names)][::-1]); ax.set_xscale("log"); ax.set_xlim(.97, 7); ax.set_ylim(-.5, len(names) - .3)
-    ax.set_xticks([1, 1.5, 2, 3, 4, 6], ["1×\nno gap", "1.5×", "2×", "3×", "4×", "6×"]); ax.xaxis.minorticks_off(); ax.grid(axis="y", visible=False)
-    K.save(fig, "charts/guide-gaps.svg", "Source: InferenceX, 2025 and 2026; scripts/calc/engine_gaps.py. Bar: middle of the pairs. The rows use different models and dates, so compare sizes only roughly.", "Sizes of the gaps", "; ".join(f"{n}: typical gap {D['gaps'][n]['typical_gap']} times in {D['gaps'][n]['pairs']} pairs" for n in names))
+    L = [("SGLang or vLLM, one server", "SGLang divided by vLLM,\non one server", C.INK), ("SGLang or vLLM, split", "SGLang divided by vLLM,\nreading split from writing", C.INK), ("TensorRT-LLM or a rival", "TensorRT-LLM divided by\na rival", C.INK), ("The same engine, 7 to 14 months later", "One engine divided by itself,\n7 to 14 months earlier", C.COMPUTE), ("Split with Dynamo or one server, slowest users", "Split divided by one server,\nmany users for each chip", C.NETWORK), ("Split with Dynamo or one server, fastest users", "Split divided by one server,\nhighest speed for each user", C.NETWORK)]
+    fig, ax = K.figure("The engine, its version and the layout each move the result by about half", "First system divided by the second, same chip, same speed for each user. One dot for each pair", h=6.0, left=.29, bottom=.14, top=.84, right=.84); say = []
+    for i, (n, t, c) in enumerate(L):
+        g = D["gaps"][n]; y = len(L) - 1 - i; v = sorted(g["ratios"])
+        for k, x in enumerate(v):
+            ax.plot(x, y + (.1 if k % 2 else -.1), "o", ms=6.5, color=c, alpha=.45, mec="none")
+        ax.plot([g["middle"]] * 2, [y - .27, y + .27], color=C.INK, lw=3); ax.text(g["middle"], y + .31, f"{g['middle']:.2f}×", ha="center", fontweight="bold", fontsize=10.5); ax.text(1.03, y, f"typical gap\n{g['typical_gap']:.2g}×" if g["typical_gap"] != 1.15 else "typical gap\n1.15×", transform=ax.get_yaxis_transform(), va="center", fontsize=10.5, fontweight="bold"); say.append(f"{t.replace(chr(10), ' ')}: middle {g['middle']}, typical gap {g['typical_gap']} times, {g['pairs']} pairs")
+    ax.axvline(1, color=C.INK2, lw=1.4); ax.set_yticks(range(len(L)), [f"{t}  ({D['gaps'][n]['pairs']})" for n, t, _ in L][::-1], fontsize=10); ax.set_xscale("log"); ax.set_xlim(.14, 3.4); ax.set_ylim(-.5, len(L) - .35)
+    ax.set_xticks([.2, .33, .5, 1, 2, 3], ["0.2×", "0.33×", "0.5×", "1×\nlevel", "2×", "3×"]); ax.xaxis.minorticks_off(); ax.grid(axis="y", visible=False)
+    K.save(fig, "charts/guide-gaps.svg", "Source: InferenceX, 2025 and 2026; scripts/calc/engine_gaps.py. Black bar: middle. Typical gap: larger divided by smaller, whoever won. The rows use different models and dates, so compare them only roughly.", "Sizes of the gaps", "; ".join(say))
 
 
 def flips():
-    q = D["flips"]; fig, ax = K.figure("Change one condition, and the winner changes", "Output of the first engine divided by the second, same chip, same speed for each user", h=4.7, left=.34, bottom=.17, top=.8, right=.97)
+    q = D["flips"]; fig, ax = K.figure("The winner changes with the test", "Output of the first engine divided by the second, same chip, same speed for each user", h=5.1, left=.34, bottom=.16, top=.8, right=.97)
     for i, r in enumerate(q):
         y = len(q) - 1 - i; ax.plot([r["ra"], r["rb"]], [y, y], color=C.GRID, lw=7, zorder=1, solid_capstyle="round")
         for x, t in ((r["ra"], r["a"]), (r["rb"], r["b"])):
             ax.plot(x, y, "o", ms=11, color=C.COMPUTE if x > 1 else C.INK3, zorder=3); ax.text(x, y + .2, f"{t}: {x:.2f}×", ha="center" if .3 < x < 1.6 else ("left" if x < 1 else "right"), fontsize=10, fontweight="bold", zorder=4, bbox=dict(fc="white", ec="none", pad=1.2))
         ax.text(-.02, y + .1, r["change"], transform=ax.get_yaxis_transform(), ha="right", fontweight="bold"); a, _, b = r["who"].partition(", ")
-        ax.text(-.02, y - .13, a, transform=ax.get_yaxis_transform(), ha="right", fontsize=9.5, color=C.INK2); ax.text(-.02, y - .33, b, transform=ax.get_yaxis_transform(), ha="right", fontsize=9.5, color=C.INK2)
-    ax.axvline(1, color=C.INK2, lw=1.4); ax.set_xscale("log"); ax.set_xlim(.22, 2.3); ax.set_ylim(-.6, len(q) - .45); ax.set_yticks([]); ax.xaxis.minorticks_off(); ax.set_xticks([.25, .5, 1, 2], ["0.25×", "0.5×", "1× equal", "2×"])
+        ax.text(-.02, y - .13, a, transform=ax.get_yaxis_transform(), ha="right", fontsize=9.5, color=C.INK2); ax.text(-.02, y - .33, b, transform=ax.get_yaxis_transform(), ha="right", fontsize=9.5, color=C.INK2); ax.text(-.02, y - .53, f"(changed: {r['also']})" if r["also"] else "", transform=ax.get_yaxis_transform(), ha="right", fontsize=9.5, color=C.BAD)
+    ax.axvline(1, color=C.INK2, lw=1.4); ax.set_xscale("log"); ax.set_xlim(.22, 2.3); ax.set_ylim(-.75, len(q) - .45); ax.set_yticks([]); ax.xaxis.minorticks_off(); ax.set_xticks([.25, .5, 1, 2], ["0.25×", "0.5×", "1× equal", "2×"])
     K.save(fig, "charts/guide-flips.svg", "Source: InferenceX, May to December 2026; data/calc/engine_gaps.json. Middle reading of each pair, except the last row, which shows the two ends of one pair. Dates inside a row differ by up to four months.", "How a winner flips", "; ".join(f"{r['change']}: {r['who']}, {r['a']} {r['ra']:.2f}, {r['b']} {r['rb']:.2f}" for r in q))
 
 
 STEPS = [("Is it for one person, on one computer?", "llama.cpp, or a program built on it", "Page 3.7"),
          ("Which chips do you have?", "NVIDIA only: every engine is open to you. AMD: vLLM or SGLang. Google or Amazon: a version made for that chip", "Page 3.14"),
-         ("Is the model new, or rare?", "The engine that the model's maker names, at the version it names", "Case 3.19.5"),
+         ("Is the model new, or rare?", "The engine that the model's maker names, if it names one, at that version", "Case 3.19.5"),
          ("Does one server carry the load?", "Test vLLM first, then SGLang with the same settings. No conductor", "Pages 3.1 and 3.2"),
          ("Does it need many servers?", "Add a conductor: llm-d if you run Kubernetes, Dynamo for NVIDIA racks. Start with routing alone", "Pages 3.4 and 3.5"),
          ("Do users come back after minutes or hours?", "First the engine's own store, then LMCache or Mooncake", "Page 3.6"),
@@ -77,7 +76,7 @@ STEPS = [("Is it for one person, on one computer?", "llama.cpp, or a program bui
 
 
 def ladder():
-    h = 66; s = SVG(960, 84 + len(STEPS) * h + 34, "Seven questions in order", "; ".join(f"{a} {b}." for a, b, _ in STEPS)); s.heading("Seven questions, in this order", "Speed comes late in the list, because the first questions leave only one or two engines")
+    h = 66; s = SVG(960, 84 + len(STEPS) * h + 34, "Seven questions in order", "; ".join(f"{a} {b}." for a, b, _ in STEPS)); s.heading("Seven questions, in this order", "Speed comes late in the list, because the first four questions usually leave one or two engines")
     for i, (a, b, c) in enumerate(STEPS):
         y = 80 + i * h
         if i:

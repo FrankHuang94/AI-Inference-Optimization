@@ -8,7 +8,7 @@ from svgkit import SVG
 
 
 def people():
-    q = [r for r in EK.calc("tgi_people.csv") if "2023-01" <= r["month"] <= "2025-06"]; x = range(len(q)); fig, ax = K.figure("The license scared nobody away, and brought nobody in", "People from outside Hugging Face who changed TGI in each month", h=4.2, left=.06, bottom=.16, top=.79, right=.97)
+    q = [r for r in EK.calc("tgi_people.csv") if "2023-01" <= r["month"] <= "2025-06"]; x = range(len(q)); fig, ax = K.figure("No clear dent under the license, and no recovery after it", "People from outside Hugging Face who changed TGI in each month", h=4.2, left=.06, bottom=.16, top=.79, right=.97)
     a, b = next(i for i, r in enumerate(q) if r["month"] == "2023-08"), next(i for i, r in enumerate(q) if r["month"] == "2024-04"); ax.axvspan(a - .9, b - .75, color=C.TINT[C.BAD], zorder=0); ax.text((a + b) / 2 - .8, 11.6, "restricted license", ha="center", fontweight="bold", fontsize=11)
     for i, r in zip(x, q):
         v = int(r["outside_people"]); ax.bar(i, v, width=.7, color=C.INK2); ax.text(i, v + .15, str(v), ha="center", fontsize=9.5)
@@ -44,8 +44,8 @@ def shelf():
 
 
 def scarce():
-    s = SVG(960, 326, "What was guarded and what was scarce", "2023: guarded was the act of hosting a model, because TGI was part of the paid service. 2026: hosting is passed through at cost, and the shelf of models is what others pay to reach."); s.heading("It guarded the engine. The scarce thing was the shelf", "Hugging Face's position in two years")
-    for i, (y, a, at, b, bt) in enumerate((("July 2023", "Guarded: the engine", "\"You may not\" sell it as a hosted service", "Open: the shelf", "Anyone may fetch the models"), ("December 2026", "Given away: hosting", "Other companies' servers, \"with no markup\"", "Wanted: the shelf", "NVIDIA has agreed to pay $11.9 billion for the company; not closed"))):
+    s = SVG(960, 326, "What was guarded and what was scarce", "2023: guarded was the act of hosting a model, because TGI was part of the paid service. 2026: the hosting of others is passed on at cost, and the shelf of models is part of what NVIDIA has agreed to buy."); s.heading("It guarded the engine. The scarce thing was the shelf", "Hugging Face's position in two years")
+    for i, (y, a, at, b, bt) in enumerate((("July 2023", "Guarded: the engine", "\"You may not\" sell it as a hosted service", "Open: the shelf", "Anyone may fetch the models"), ("December 2026", "Passed on at cost: hosting by others", "Other companies' servers, \"with no markup\"", "Wanted: the shelf", "NVIDIA has agreed to pay $11.9 billion for the company; not closed"))):
         x = 28 + i * 460; s.text(x, 92, y, 15, bold=True)
         for j, (h, t, c) in enumerate(((a, at, C.BAD if i == 0 else C.WAIT), (b, bt, C.WAIT if i == 0 else C.GOOD))):
             s.rect(x, 106 + j * 88, 444, 76, C.TINT[c], c, 1.6); s.text(x + 16, 136 + j * 88, h, 14.5, bold=True); s.text(x + 16, 160 + j * 88, t, 12.5, C.INK2, maxw=412)

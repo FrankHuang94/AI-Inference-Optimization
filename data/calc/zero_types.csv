@@ -104,3 +104,37 @@ Qwen3.5,llama.cpp,model definition and weights,1714
 Qwen3.5,llama.cpp,"chat format, parsers, API",3
 Qwen3.5,MLX-LM,model definition and weights,440
 Qwen3.5,MLX-LM,tests and CI,94
+DeepSeek-V3.2-Exp,vLLM,kernels and attention,1688
+DeepSeek-V3.2-Exp,vLLM,settings and other,277
+DeepSeek-V3.2-Exp,vLLM,tests and CI,1308
+DeepSeek-V3.2-Exp,vLLM,"memory, scheduler, runner",136
+DeepSeek-V3.2-Exp,vLLM,model definition and weights,509
+MiniMax M3,vLLM,settings and other,1009
+MiniMax M3,vLLM,kernels and attention,4270
+MiniMax M3,vLLM,docs and recipes,14
+MiniMax M3,vLLM,tests and CI,2303
+MiniMax M3,vLLM,"chat format, parsers, API",1329
+MiniMax M3,vLLM,"memory, scheduler, runner",45
+MiniMax M3,vLLM,model definition and weights,5776
+DeepSeek-V4.1-Flash,vLLM,tests and CI,3630
+DeepSeek-V4.1-Flash,vLLM,settings and other,62
+DeepSeek-V4.1-Flash,vLLM,kernels and attention,173
+DeepSeek-V4.1-Flash,vLLM,"memory, scheduler, runner",116
+DeepSeek-V4.1-Flash,vLLM,model definition and weights,15
+Muse Spark Open,vLLM,tests and CI,1408
+Muse Spark Open,vLLM,settings and other,11
+Muse Spark Open,vLLM,kernels and attention,2555
+Muse Spark Open,vLLM,model definition and weights,3395
+Kimi K3.1 Pro,vLLM,docs and recipes,1
+Kimi K3.1 Pro,vLLM,tests and CI,15011
+Kimi K3.1 Pro,vLLM,model definition and weights,1578
+Kimi K3.1 Pro,vLLM,settings and other,123
+Kimi K3.1 Pro,vLLM,kernels and attention,20386
+Kimi K3.1 Pro,vLLM,"memory, scheduler, runner",3759
+Kimi K3.1 Pro,vLLM,"chat format, parsers, API",162
+Ergo,vLLM,kernels and attention,674
+Ergo,vLLM,docs and recipes,2
+Ergo,vLLM,"chat format, parsers, API",3216
+Ergo,vLLM,tests and CI,1894
+Ergo,vLLM,settings and other,14
+Ergo,vLLM,model definition and weights,1040

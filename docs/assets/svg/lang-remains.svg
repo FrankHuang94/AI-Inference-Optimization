@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 406" width="960" height="406" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
 <title id="t">What the server kept of the language</title>
-<desc id="d">fork: split a prompt into branches became: The tree of shared text; gen with a pattern became: Fixed formats; many calls at once became: Ordinary parallel requests; select among answers became: Scores of given answers; the choice is left to you; guessing ahead for closed services became: Nothing; a compiler for prompt programs became: Nothing. Never finished</desc>
+<desc id="d">fork: split a prompt into branches became: The tree of shared text; gen with a pattern became: Fixed formats; many calls at once became: Ordinary parallel requests; select among answers became: Scores of given answers; the choice is left to you; guessing ahead for closed services became: Nothing; a compiler for prompt programs became: Nothing. Deleted in 2025</desc>
 <defs><marker id="a008a17" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008a17"/></marker><marker id="aa9a9a9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a9a9a9"/></marker><marker id="aec4647" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ec4647"/></marker></defs>
 <rect width="960" height="406" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The server kept the lesson and dropped the grammar</text>
@@ -36,6 +36,6 @@
 <text x="42.0" y="347.0" font-size="13" fill="#191919" text-anchor="start" >a compiler for prompt programs</text>
 <path d="M412.0,342.0 L552.0,342.0" fill="none" stroke="#ec4647" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#aec4647)" />
 <rect x="560.0" y="324.0" width="372.0" height="36.0" rx="8" fill="#fce1e1" stroke="none" stroke-width="1.5" ></rect>
-<text x="574.0" y="347.0" font-size="13" fill="#191919" text-anchor="start" >Nothing. Never finished</text>
+<text x="574.0" y="347.0" font-size="13" fill="#191919" text-anchor="start" >Nothing. Deleted in 2025</text>
 <text x="28.0" y="394.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: SGLang source code at versions 0.1.3 and 1.0.1, December 2026.</text>
 </svg>

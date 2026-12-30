@@ -6,6 +6,7 @@ from pathlib import Path
 CALC = Path(__file__).resolve().parents[2] / "data/calc"
 REQUEST_S, TOOL_SHARE, MODEL_SHARE, CALLS, TOKENS_USD = 4.3 * 60, .598, .410, 10.8, 1.01
 SESSION_H, SESSION_TOKENS_USD = 8.2, 9.70
+MIDDLE = dict(request_s=38.3, model_s=28.8, tools_s=.3)      # table 7 of the same paper: three separate middles, so they need not come from one request
 
 
 def sandboxes():

@@ -1,9 +1,16 @@
-speed_per_user,setup,total_tokens_s_per_chip,chips,engine,result_id,date
-218,"B200 reads, SN50 writes",8896,320,vLLM,450097,2026-12-21
-218,"B200 alone",2140,16,vLLM with Dynamo,,2026-12-21
-218,"GB300 rack, public software",14463,48,vLLM with Dynamo,,2026-12-06
-218,"Rubin rack",103490,48,vLLM with Dynamo,449160,2026-12-07
-256,"B200 reads, SN50 writes",3211,416,vLLM,450098,2026-12-21
-256,"B200 alone",1504,16,vLLM with Dynamo,,2026-12-21
-256,"GB300 rack, public software",7450,,vLLM with llm-d,,2026-12
-256,"Rubin rack",70892,48,vLLM with Dynamo,449159,2026-12-07
+setup,result_id,date,engine,guessing,chips,reading_chips,writing_chips,users,speed_p90,tokens_s_per_chip,first_word_p90_s,joules_per_token,watts_per_writing_chip
+"B200 reads, SN50 writes",450097,2026-12-21,vllm,draft_model,320,192,128,520,218.3,8896,10.37,0.1149,1018
+"B200 reads, SN50 writes",450098,2026-12-21,vllm,draft_model,416,160,256,240,256.4,3211,10.89,0.2715,904
+B200 alone,450076,2026-12-21,dynamo-vllm,draft_model,16,,,8,157.0,3649,0.75,0.1322,
+B200 alone,450074,2026-12-21,dynamo-vllm,draft_model,16,,,4,245.7,2140,0.75,0.1854,
+B200 alone,450071,2026-12-21,dynamo-vllm,draft_model,16,,,2,264.6,1504,0.74,0.2409,
+MI355X servers,448909,2026-12-04,vllm,mtp,32,8,24,48,156.2,9305,7.56,,
+MI355X servers,448907,2026-12-04,vllm,mtp,24,8,16,16,258.4,4562,4.63,,
+B300 servers,448877,2026-12-04,dynamo-vllm,mtp,32,8,24,48,197.2,10868,1.33,0.0678,786
+B300 servers,448876,2026-12-04,dynamo-vllm,mtp,32,8,24,20,299.4,4689,0.88,0.1106,568
+GB300 rack,448947,2026-12-06,dynamo-vllm,mtp,48,16,32,256,117.2,30371,3.44,0.0287,756
+GB300 rack,448943,2026-12-06,dynamo-vllm,mtp,48,8,40,104,221.7,14463,4.16,0.0586,824
+GB300 rack,448945,2026-12-06,dynamo-vllm,mtp,48,8,40,44,353.4,6878,0.95,0.0885,624
+Rubin rack,449157,2026-12-07,dynamo-vllm,mtp,64,32,32,1536,163.4,144211,3.17,0.011,1548
+Rubin rack,449160,2026-12-07,dynamo-vllm,mtp,48,16,32,768,238.1,103490,2.97,0.0145,1410
+Rubin rack,449159,2026-12-07,dynamo-vllm,mtp,48,16,32,512,269.5,70892,2.12,0.0195,1344

@@ -30,8 +30,8 @@ def owners():
 
 
 def timeline():
-    P, G, A = C.COMPUTE, C.GOOD, C.INK2
-    column_timeline("svg/klang-timeline.svg", "From one language to a dozen, and then to machines that write them", "Blue: a language or library. Green: kernels given to the open engines. Gray: written by machines", "Timeline from CUDA in November 2006 to ten million lines in FlashInfer in November 2026.",
+    P, G, A = C.COMPUTE, C.GOOD, C.COMPUTE
+    column_timeline("svg/klang-timeline.svg", "From one language to a dozen, and then to machines that write them", "Blue: a language, a library or a technical step. Green: kernels given to the open engines", "Timeline from CUDA in November 2006 to ten million lines in FlashInfer in November 2026.",
                     [("l39-ms-cuda06", "NVIDIA shows CUDA", P), ("l39-ms-cutlass17", "CUTLASS, building blocks", P), ("h-tritonlang21", "Triton, by OpenAI", P), ("h-flashattention22", "FlashAttention", P), ("l39-ms-pallas23", "Pallas: handwriting for the TPU", P), ("l39-ms-amdvllm24", "AMD writes a kernel for vLLM", G),
                      ("l39-ms-aiter24", "AITER, AMD's library", P), ("f33-ms-flashinfer25", "NVIDIA gives its programs to FlashInfer", G), ("l39-ms-cutedsl25", "CUTLASS in Python", P), ("l39-ms-cutile25", "CUDA Tile, NVIDIA's answer to Triton", P), ("l39-ms-flydsl26", "FlyDSL, by AMD", P), ("l39-ms-cake26", "CAKE, a language for AI agents", A),
                      ("l39-ms-rubin26", "First open kernels for Rubin", G), ("l39-ms-humming26", "Humming, built from parts", P), ("l39-ms-fi10m26", "FlashInfer passes ten million lines", A)],
@@ -52,9 +52,9 @@ def ladder():
 
 
 def lag():
-    pick = [("H100", "maker"), ("H100", "outside"), ("H100", "engine"), ("MI300X", "engine: AMD"), ("MI300X", "engine: AITER in SGLang"), ("MI355X", "maker"), ("MI455X", "maker")]
-    name = {("H100", "maker"): "H100 (2022): NVIDIA's first public programs", ("H100", "outside"): "H100: FlashAttention-3", ("H100", "engine"): "H100: FlashAttention-3 in vLLM", ("MI300X", "engine: AMD"): "MI300X (2023): AMD's kernel in vLLM", ("MI300X", "engine: AITER in SGLang"): "MI300X: AITER in SGLang", ("MI355X", "maker"): "MI355X (2025): first programs in AITER", ("MI455X", "maker"): "MI455X (2026): first kernels in AITER"}
-    q = EK.calc("kernel_lag.csv"); fig, ax = K.figure("Kernels used to come a year or two late. AMD now has them before the chip", "Months from the chip's first shipment to the first public kernel made for it", h=4.2, left=.42, bottom=.14, top=.8, right=.95); say = []
+    pick = [("H100", "maker"), ("H100", "outside"), ("H100", "engine"), ("MI300X", "engine: AMD"), ("MI300X", "maker"), ("MI300X", "engine: AITER in SGLang"), ("MI355X", "maker"), ("MI455X", "maker")]
+    name = {("H100", "maker"): "H100 (2022): NVIDIA's first public programs", ("H100", "outside"): "H100: FlashAttention-3", ("H100", "engine"): "H100: FlashAttention-3 in vLLM", ("MI300X", "engine: AMD"): "MI300X (2023): AMD's kernel in vLLM", ("MI300X", "maker"): "MI300X: first code of AMD's library AITER", ("MI300X", "engine: AITER in SGLang"): "MI300X: AITER in SGLang", ("MI355X", "maker"): "MI355X (2025): first programs in AITER", ("MI455X", "maker"): "MI455X (2026): first kernels in AITER"}
+    q = EK.calc("kernel_lag.csv"); fig, ax = K.figure("Kernels used to come a year or two late. First files now come before the chip", "Months from the chip's first shipment to the first public kernel made for it", h=4.6, left=.42, bottom=.14, top=.8, right=.95); say = []
     for i, k in enumerate(pick[::-1]):
         r = next(r for r in q if r["chip"] == k[0] and r["what"].startswith(k[1])); v = float(r["months_after_shipping"]); ax.barh(i, v, height=.6, color=C.GOOD if v < 0 else C.INK2); ax.text(v + .5 if v > 0 else .5, i, f"{v:.0f} months" if v > 0 else f"{-v:.0f} month{'s' if -v >= 1.5 else ''} before", va="center", fontweight="bold", fontsize=10.5); say.append(f"{name[k]}: {v} months")
     ax.axvline(0, color=C.INK, lw=1.4); ax.set_yticks(range(len(pick)), [name[k] for k in pick[::-1]], fontsize=10.5); ax.set_xlim(-6, 34); ax.set_xticks([0, 12, 24], ["shipment", "1 year", "2 years"]); ax.grid(axis="y", visible=False)

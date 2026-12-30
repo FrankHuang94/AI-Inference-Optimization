@@ -11,6 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts/calc"))
 import agent_request
+import amd_gap
+import cloud_chips
 import cold_start
 import engine_gaps
 import pairing
@@ -38,8 +40,9 @@ class Case(unittest.TestCase):
 class Guide(Case):
     def test_gaps(self):
         d = json.loads((ROOT / "data/calc/engine_gaps.json").read_text(encoding="utf-8")); self.assertEqual(d["gaps"], engine_gaps.gaps()); self.assertEqual(d["flips"], engine_gaps.flips())
-        g = d["gaps"]; self.assertEqual([round(v["typical_gap"], 1) for v in g.values()], [1.2, 1.5, 1.5, 1.6, 1.9]); self.assertEqual((g["SGLang or vLLM"]["pairs"], g["SGLang or vLLM"]["over_1_5"]), (31, 11))
-        self.has(page("3.15-comparison-guide.md"), "typical gap between them is 1.2 times", "In 11 of 31 pairs the gap is above 1.5", "vLLM did more work in 36 of 60 readings and SGLang in 20", "SGLang led in 19 of 33 and vLLM in 9")
+        g = d["gaps"]; self.assertEqual([(v["pairs"], round(v["typical_gap"], 2), round(v["middle"], 2)) for v in g.values()], [(20, 1.5, .88), (11, 1.15, 1.11), (16, 1.47, 1.07), (18, 1.5, 1.46), (8, 1.57, 1.57), (8, 1.89, .53)])
+        self.has(page("3.15-comparison-guide.md"), "typical gap between them is 1.5 times on one server and 1.15 times when reading is split from writing", "In the middle of 18 series the newer version did 1.46 times the work", "vLLM did more work in 36 of 60 readings and SGLang in 20", "SGLang led in 19 of 33 and vLLM in 9")
+        s, f = (g[f"Split with Dynamo or one server, {k} users"]["ratios"] for k in ("slowest", "fastest")); self.assertEqual((sum(x > 1 for x in s), sum(x < 1 for x in f)), (8, 7))
 
     def test_matrix(self):
         q = calc("engine_matrix.csv"); same = sum(r["vllm"] == r["sglang"] == r["tensorrt-llm"] for r in q)
@@ -85,6 +88,7 @@ class Agents(Case):
         self.assertEqual([round(r[k]) for k in ("request_s", "model_s", "tools_s", "model_twice_as_fast", "tools_twice_as_fast")], [258, 106, 154, 20, 30]); self.assertEqual((round(r["rent_cents"], 1), round(r["left_on_usd"], 2)), (1.2, 1.36))
         self.assertEqual([round(x) for x in r["new_room_each_call"]], [2, 6]); self.assertEqual((round(r["model_s"] / 2), round(r["tools_s"] / 2)), (53, 77))
         self.has(t, "saves 53 seconds, a fifth", "save 77", "0.2% to 0.5%", "2% to 6%", "$1.36", "1.2 cents")
+        m = agent_request.MIDDLE; self.assertTrue(1 / 3 < m["model_s"] / 2 / m["request_s"] < .4); self.has(t, "the model takes about 29 of 38 seconds", "There a model twice as fast saves over a third")
 
     def test_rooms_and_forms(self):
         q = [float(r["start_median_s"]) for r in calc("sandboxes.csv")]; b = [float(r["build_job_s"]) for r in calc("sandboxes.csv")]; self.assertEqual((len(q), sum(x < 1 for x in q), min(b), round(max(b))), (11, 10, 48.0, 132))
@@ -100,6 +104,13 @@ class Chips(Case):
             n[r["state"]] += r["chip"] != "NVIDIA GPU"
         self.assertEqual(dict(n), {"full": 25, "part": 26, "no": 6, "untested": 3}); self.has(page("layers/3.14-one-framework-many-chips.md"), "25 say yes, 26 partly, 6 no and 3 untested", "The middle plug-in is five versions behind")
         c = calc("sglang_neuron_cells.csv"); s = [sum(int(r[k]) for r in c) for k in ("tested", "served", "refused")]; self.assertEqual((sum(s), [round(100 * x / sum(s)) for x in s]), (269, [30, 17, 52]))
+
+
+    def test_cloud_chips(self):
+        t = page("layers/3.14-one-framework-many-chips.md"); f = lambda m, c: [(s, round(r, 2)) for s, r in cloud_chips.against_gb300(m, c)]
+        g = f("GLM-5.2", "tpuv7"); self.assertEqual((g[0], g[-2], g[-1]), ((95.9, .7), (226.8, 1.86), (319.5, 4.24))); k = [r for _, r in f("Kimi K3.1 Pro", "tpuv7")]; self.assertEqual((min(k), max(k)), (.34, .55)); a = [r for _, r in f("GLM-5.3", "trn3")]; self.assertEqual((min(a), max(a), st.median(a)), (.18, .33, .22))
+        n, d = cloud_chips.by_day("2026-11-25", False), cloud_chips.by_day("latest", True); self.assertTrue(all(.95 < n[s] < 1.05 for s in (150, 200, 250))); self.assertEqual((round(min(d.values()), 2), round(max(d.values()), 2)), (.34, .67)); self.assertAlmostEqual(cloud_chips.by_day("2026-11-25", True)[200], 2.28, delta=.05)
+        self.has(t, "0.70 to 1.9 times one GB300 up to 227 tokens a second", "**0.34 to 0.55** times one GB300", "0.18 to 0.33 times one GB300, **0.22 in the middle**", "**0.34 to 0.67**")
 
 
 class Compilers(Case):
@@ -127,7 +138,7 @@ class Kernels(Case):
 class Toolkits(Case):
     def test_costs(self):
         q = {r["job"].split()[0] + r["kind"]: r for r in calc("toolkit_runs.csv")}; a = 1.2 + .5; t = page("layers/3.10-toolkits.md")
-        self.assertEqual((round(a * 7.69), int(q["Retrainrepair"]["usd"]) if q["Retrainrepair"]["gpu_hours"] == "735" else 5652, round(735 / a)), (13, 5652, 432)); self.has(t, "$5,652, or 432 times as much", "$5,639")
+        self.assertEqual((round(a * 7.69), int(q["Retrainrepair"]["usd"]) if q["Retrainrepair"]["gpu_hours"] == "735" else 5652, round(735 / a)), (13, 5652, 432)); self.has(t, "$5,652, or 432 times as much", "by 2.6 and 1.2 points")
         r = {x["step"]: x for x in calc("retraining_quality.csv")}; self.assertEqual([float(x["six_test_average"]) for x in r.values()], [70.4, 69.8, 69.9, 70.1])
 
     def test_toy(self):
@@ -139,7 +150,7 @@ class Toolkits(Case):
 
 class Measuring(Case):
     def test_ruler(self):
-        r = wrong_ruler.recount(); self.assertEqual((r["published"], r["counted_right"], r["after_repair"], r["prompt_before"]), (1193, 5651, 5676, 38607)); self.has(page("3.16-measuring-performance.md"), "5,651", "About 38,600 arrived")
+        r = wrong_ruler.recount(); self.assertEqual((r["published"], r["counted_right"], r["after_repair"], r["prompt_before"], r["prompt_after"]), (1193, 5668, 5676, 38600, 7398)); self.assertEqual(wrong_ruler.too_long(), (91, 838)); self.has(page("3.16-measuring-performance.md"), "5,668", "About 38,600 arrived", "Of 838 results for this model with a log we found 91")
 
     def test_lab(self):
         d = ROOT / "labs/load-test"; r = json.loads((d / "results.json").read_text(encoding="utf-8")); s = json.loads((d / "sizes.json").read_text(encoding="utf-8")); z = json.loads((d / "seats.json").read_text(encoding="utf-8")); t = page("3.16-measuring-performance.md")
@@ -166,14 +177,29 @@ class Cases(unittest.TestCase):
         self.assertEqual((f("2024-01", "2024-12"), f("2026-07", "2026-12")), (7, 760)); self.assertAlmostEqual(1.5 / (35.1 * 4), .011, 3)
 
     def test_new_models(self):
-        q = calc("zero_days.csv"); m = lambda e, k: st.median(int(r[k]) for r in q if r["engine"] == e and r[k]); self.assertEqual([m("vLLM", "days_to_main"), m("SGLang", "days_to_main"), m("vLLM", "days_to_stable"), m("SGLang", "days_to_stable")], [2, 7.5, 16, 17.5])
+        q = calc("zero_days.csv"); m = lambda e, k: st.median(int(r[k]) for r in q if r["engine"] == e and r[k]); self.assertEqual([m("vLLM", "days_to_main"), m("SGLang", "days_to_main"), m("vLLM", "days_to_stable"), m("SGLang", "days_to_stable")], [2, 7.5, 18, 18])
         t = [r for r in calc("zero_types.csv") if r["model"] == "Kimi K3" and r["engine"] == "vLLM"]; n = sum(int(r["lines_added"]) for r in t); k = next(int(r["lines_added"]) for r in t if r["type_of_file"] == "kernels and attention"); self.assertEqual((n, round(100 * k / n)), (38722, 47))
 
+    def test_new_models_correct(self):
+        q = calc("zero_correct.csv"); m = lambda e: st.median(int(r["days_to_stable_with_fix"]) for r in q if r["engine"] == e and r["days_to_stable_with_fix"]); self.assertEqual((m("vLLM"), m("SGLang")), (55, 56)); self.assertIn("after 55 days with vLLM and 56 with SGLang", self.page("05-day-zero-support.md"))
+        t = defaultdict(int)
+        for r in calc("zero_types.csv"):
+            t[r["model"]] += int(r["lines_added"]) if r["engine"] == "vLLM" else 0
+        self.assertEqual((t["Qwen3.5"], t["Kimi K3"], t["Kimi K3.1 Pro"], round(t["Kimi K3"] / t["Qwen3.5"], 1)), (1501, 38722, 41020, 25.8))
+
+    def test_vllm(self):
+        q = calc("vllm_fallbacks.csv"); f = {r["version"]: (r["date"], int(r["reasons_to_fall_back"])) for r in q}; self.assertEqual((f["v0.8.0"][1], f["v0.10.2"], f["v0.33.0"][1]), (25, ("2025-09-13", 13), 5)); self.assertIn("had 13 of the 25 reasons left", self.page("01-vllm-history.md"))
+
     def test_amd(self):
-        q = [r for r in calc("amd_first_last.csv") if r["amd"] == "mi355x" and r["last_month"] == "2026-12"]; f = lambda n: sorted(float(r["last_mid"]) for r in q if r["nvidia"] == n); p = self.page("06-rocm-amd.md")
+        p = self.page("06-rocm-amd.md"); q = amd_gap.readings()
         for n, name in (("b200", "B200"), ("b300", "B300")):
-            v = f(n); self.assertIn(f"{name}: **{st.median(v):.2f}** ({v[0]:.2f} to {v[-1]:.2f})", p)
-        v = sorted(float(r["ratio_per_chip"]) for r in calc("amd_rack.csv") if r["amd"] == "mi355x" and r["nvidia"] == "gb300" and r["place"] == "50%"); self.assertIn(f"GB300 rack: **{st.median(v):.2f}** ({v[0]:.2f} to {v[-1]:.2f})", p); self.assertAlmostEqual(2687 / 348.5, 7.7, 1); self.assertAlmostEqual(.962 * 1.73 / 1.5, 1.11, 2); self.assertAlmostEqual(.4585 * 2.31 / 1.5, .71, 2)
+            v = amd_gap.december(n); w = sorted(float(r["last_mid"]) for r in calc("amd_first_last.csv") if r["amd"] == "mi355x" and r["last_month"] == "2026-12" and r["nvidia"] == n); self.assertEqual(len(v), len(w)); self.assertLess(max(abs(x - y) for x, y in zip(v, w)), .002); self.assertIn(f"{name}: **{st.median(v):.2f}** ({v[0]:.2f} to {v[-1]:.2f})", p)
+        for n, t in (("gb300", "GB300 rack of 2025: **{:.2f}** ({:.2f} to {:.2f})"), ("vr200", "Rubin rack of 2026: **{:.2f}** ({:.2f} to {:.2f})")):
+            v = sorted(float(r["ratio_per_chip"]) for r in calc("amd_rack.csv") if r["amd"] == "mi355x" and r["nvidia"] == n and r["place"] == "50%"); self.assertIn(t.format(st.median(v) + 1e-9, v[0], v[-1]), p)
+        for r in calc("amd_old_tests.csv"):
+            self.assertAlmostEqual(q[r["series"], r["month"]], float(r["ratio"]), 1)
+        d = calc("amd_days90.csv"); self.assertEqual((sum(r["day_90pct"].isdigit() for r in d), len(d)), (7, 13)); self.assertIn("In seven of thirteen cases it closed again", p)
+        self.assertEqual((round(1647.3 / 348.5, 1), round(2686.8 / 4021, 2), round(.962 * 1.73 / 1.5, 2), round(.4585 * 2.31 / 1.5, 2), round(.075 * 3.61 / 1.5, 2)), (4.7, .67, 1.11, .71, .18))
 
 
 class Hardware(Case):
@@ -182,8 +208,10 @@ class Hardware(Case):
         self.assertEqual([round(1000 / pairing.read_ms(c)) for c in ("aws-trainium3", "nvidia-rubin")], [34, 67]); self.assertEqual([pairing.chips_to_hold(c) for c in ("nvidia-b200-sxm", "nvidia-groq3-lpu", "cerebras-wse3")], [9, 3123, 36]); self.has(t, "34 to 67 tokens a second", "9 B200 or 3,123 LPUs")
 
     def test_pair(self):
-        q = {(r["speed_per_user"], r["setup"]): int(r["total_tokens_s_per_chip"]) for r in calc("mixed_pairs.csv")}; g = lambda s, k: q[s, "B200 reads, SN50 writes"] / q[s, k]
-        self.assertEqual([round(g(s, k), 2) for k in ("GB300 rack, public software", "Rubin rack") for s in ("218", "256")], [.62, .43, .09, .05]); self.assertEqual([round(g(s, "B200 alone"), 1) for s in ("218", "256")], [4.2, 2.1])
+        t = page("3.18-hardware.md"); a = {r: pairing.pair_against(r) for r in pairing.RIVALS}
+        self.assertEqual([[round(x, 2) for x in a[r]] for r in ("MI355X servers", "B300 servers", "GB300 rack", "Rubin rack")], [[1.39, .69], [.93, .44], [.59, .26], [.08, .04]]); self.assertEqual([round(x, 1) for x in a["B200 alone"]], [3.4, 1.8])
+        self.has(t, "**3.4 times** | **1.8 times**", "| 1.4 | 0.69 |", "| 0.93 | 0.44 |", "| 0.59 | **0.26** |", "| 0.08 | 0.04 |"); q = {r["result_id"]: r for r in calc("mixed_pairs.csv")}
+        self.assertEqual([round(1 / float(q[i]["joules_per_token"]), 1) for i in ("450097", "448943")], [8.7, 17.1]); self.assertGreater(float(q["450097"]["first_word_p90_s"]), 10)
 
 
 if __name__ == "__main__":

@@ -53,20 +53,20 @@ def push():
     def row(kind):
         def draw(s, x, y):
             for i in range(8):
-                c = C.COMPUTE if i < 3 else C.DRAFT if i == 3 else C.SURFACE; s.rect(x + i * 54, y + 26, 48, 48, c, C.INK3, 1.2, 6); s.text(x + i * 54 + 24, y + 55, "4 bit" if i <= 3 else "16 bit", 11, "#ffffff" if i < 3 else C.INK, anchor="middle")
+                c = C.COMPUTE if i < 3 else C.INK if i == 3 else C.SURFACE; s.rect(x + i * 54, y + 26, 48, 48, c, C.INK3, 1.2, 6); s.text(x + i * 54 + 24, y + 55, "4 bit" if i <= 3 else "16 bit", 11, "#ffffff" if i <= 3 else C.INK, anchor="middle")
                 if kind == "push on" and i > 3:
                     s.path(f"M{x + 3 * 54 + 24},{y + 24} C{x + 3 * 54 + 24},{y - 4} {x + i * 54 + 24},{y - 4} {x + i * 54 + 24},{y + 22}", C.BAD, 1.6, arrow=True)
             s.text(x, y + 100, "each column alone" if kind == "plain" else "the error of this column moves on to the open ones", 12.5, C.INK2)
             for j, (n, k) in enumerate((("Error of the weights", "weights"), ("Error of the result", "output"))):
                 v = t[kind][k]; yy = y + 128 + j * 40; s.text(x, yy + 15, n, 13); s.rect(x + 160, yy, v * 14, 22, C.INK3 if k == "weights" else C.BAD if kind == "plain" else C.GOOD, r=3); s.text(x + 168 + v * 14, yy + 16, f"{v}%", 13, bold=True)
         return draw
-    two_panels("svg/kit-push.svg", "Give up the weights to save the result", "Rounding one layer to 4 bits, column by column. Yellow: the column being rounded now", f"Left, plain rounding: weights are off by {t['plain']['weights']}% and the result by {t['plain']['output']}%. Right, the error is pushed on to the columns not rounded yet: weights are off by {t['push on']['weights']}% and the result only by {t['push on']['output']}%.",
+    two_panels("svg/kit-push.svg", "Give up the weights to save the result", "Rounding one layer to 4 bits, column by column. Black: the column being rounded now", f"Left, plain rounding: weights are off by {t['plain']['weights']}% and the result by {t['plain']['output']}%. Right, the error is pushed on to the columns not rounded yet: weights are off by {t['push on']['weights']}% and the result only by {t['push on']['output']}%.",
                ("Plain rounding", row("plain"), "The errors add up", C.BAD), ("Rounding that pushes the error on", row("push on"), "The errors cancel", C.GOOD), "Source: scripts/calc/rounding_toy.py, a toy layer with random numbers, after LLM Compressor 0.16.0, December 2026.", h=400)
 
 
 def scores():
     q = EK.calc("retraining_quality.csv"); x = range(len(q)); fig, axs = plt.subplots(1, 2, figsize=(9.6, 4.3)); fig.subplots_adjust(top=.66, bottom=.2, left=.07, right=.97, wspace=.2)
-    fig.text(.03, 1 - .32 / 4.3, "Six tests say that nothing happened. The seventh disagrees", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 4.3, "Qwen3.6 35B before and after rounding to 4 bits, and after retraining", fontsize=10.5, color=C.INK2, va="center")
+    fig.text(.03, 1 - .32 / 4.3, "The average of six tests hardly moves. The seventh test does", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 4.3, "Qwen3.6 35B before and after rounding to 4 bits, and after retraining", fontsize=10.5, color=C.INK2, va="center")
     lab = ["original\n16 bits", "4-bit\nweights", "4-bit weights\nand arithmetic", "after\nretraining"]
     for ax, k, t, c, lim in ((axs[0], "six_test_average", "Average of six tests", C.INK2, (0, 90)), (axs[1], "omniscience_index", "Index that punishes guessing", C.BAD, (-32, 4))):
         v = [float(r[k]) for r in q]; ax.bar(x, v, width=.56, color=c); ax.set_title(t, fontsize=11, loc="left", fontweight="bold", x=-.02); ax.set_xticks(x, lab, fontsize=9.5); ax.set_ylim(*lim); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
@@ -78,13 +78,13 @@ def scores():
 
 
 def tuning():
-    q = {r["method"]: r for r in EK.calc("inferencebench_search.csv")}; R = [("vLLM as installed", "vLLM as installed", C.INK3), ("vLLM, random search", "Trying at random", C.COMPUTE), ("vLLM, SMAC", "Best clever search", C.COMPUTE), ("best AI agent (Claude Sonnet 4.6)", "Best AI agent", C.INK)]
-    fig, axs = plt.subplots(1, 2, figsize=(9.6, 3.7), sharey=True); fig.subplots_adjust(top=.68, bottom=.12, left=.2, right=.96, wspace=.12)
-    fig.text(.03, 1 - .32 / 3.7, "Tuning helps a few users. For a full server the default is best", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 3.7, "Times as fast as plain PyTorch, one H100, two hours for each search", fontsize=10.5, color=C.INK2, va="center")
-    for ax, k, t in ((axs[0], "writing", "Speed of writing, one to four users"), (axs[1], "throughput", "Total work, 64 users")):
+    q = {r["method"]: r for r in EK.calc("inferencebench_search.csv")}; R = [("vLLM as installed", "vLLM as installed", C.INK3), ("vLLM, random search", "vLLM, tried at random", C.COMPUTE), ("vLLM, SMAC", "vLLM, best search", C.COMPUTE), ("TGI as installed", "TGI as installed", C.INK3), ("TGI, random search", "TGI, tried at random", C.COMPUTE), ("best AI agent (Claude Sonnet 4.6)", "Best AI agent", C.INK)]
+    fig, axs = plt.subplots(1, 2, figsize=(9.6, 4.5), sharey=True); fig.subplots_adjust(top=.74, bottom=.1, left=.22, right=.96, wspace=.12)
+    fig.text(.03, 1 - .32 / 4.5, "Tuning helps a few users. For a full server it depends on the engine", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 4.5, "Times as fast as plain PyTorch, Mistral 7B on one H100, two hours for each search", fontsize=10.5, color=C.INK2, va="center")
+    for ax, k, t in ((axs[0], "writing", "Speed of writing, one user"), (axs[1], "throughput", "Total work, 64 users")):
         m = max(float(q[r[0]][k]) for r in R)
         for i, (r, n, c) in enumerate(R[::-1]):
-            v = float(q[r][k]); ax.barh(i, v, height=.6, color=c); ax.text(v + m * .02, i, f"{v:.1f}×", va="center", fontweight="bold", fontsize=11)
+            v = float(q[r][k]); ax.barh(i, v, height=.6, color=c); ax.text(v + m * .02, i, f"{v + 1e-9:.1f}×", va="center", fontweight="bold", fontsize=11)
         ax.set_title(t, fontsize=11, loc="left", fontweight="bold"); ax.set_xlim(0, m * 1.2); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
     axs[0].set_yticks(range(len(R)), [n for _, n, _ in R[::-1]])
     K.save(fig, "charts/kit-tuning.svg", "Source: InferenceBench, May 2026, grade B; data/calc/inferencebench_search.csv. The best agent was built on Claude Sonnet 4.6, by Anthropic.", "Search against the default", "; ".join(f"{n}: writing {q[r]['writing']}, total work {q[r]['throughput']}" for r, n, _ in R))

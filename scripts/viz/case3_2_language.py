@@ -35,17 +35,17 @@ def work():
 
 def questions():
     fig, axs = __import__("matplotlib.pyplot", fromlist=["x"]).subplots(1, 2, figsize=(9.6, 3.6), gridspec_kw=dict(wspace=.3)); fig.subplots_adjust(top=.68, bottom=.1, left=.2, right=.93)
-    fig.text(.03, 1 - .32 / 3.6, "The users had chosen the server long before", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 3.6, "Reports by users that name the starting command of the server, or the language", fontsize=10.5, color=C.INK2, va="center")
+    fig.text(.03, 1 - .32 / 3.6, "Reports name the server, before the turn and after", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 3.6, "Reports by users that name the starting command of the server, or the language", fontsize=10.5, color=C.INK2, va="center")
     for ax, (k, t) in zip(axs, (("before", "Before 19 July 2024"), ("after", "Since then"))):
         l, s = ISSUES[k]; m = max(l, s)
         for i, (n, v, c) in enumerate((("the language", l, C.NETWORK), ("the server", s, C.COMPUTE))):
             ax.barh(i, v, height=.56, color=c); ax.text(v + m * .02, i, f"{v:,}", va="center", fontweight="bold", fontsize=12)
         ax.set_yticks([0, 1], ["the language", "the server"] if k == "before" else ["", ""]); ax.set_xlim(0, m * 1.2); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False); ax.set_title(t, fontsize=11.5, loc="left", fontweight="bold")
-    K.save(fig, "charts/lang-questions.svg", "Source: search of GitHub issues on 30 December 2026 for \"sgl.function\" and \"launch_server\", grade B. A count of texts, not of users.", "What users asked about", f"Before: language {ISSUES['before'][0]}, server {ISSUES['before'][1]}. After: language {ISSUES['after'][0]}, server {ISSUES['after'][1]}")
+    K.save(fig, "charts/lang-questions.svg", "Source: search of GitHub issues on 30 December 2026 for \"sgl.function\" and \"launch_server\", grade B. A count of texts, not of users. A new report form of 17 July 2024 asks for the command.", "What users asked about", f"Before: language {ISSUES['before'][0]}, server {ISSUES['before'][1]}. After: language {ISSUES['after'][0]}, server {ISSUES['after'][1]}")
 
 
 def dots():
-    q = EK.calc("sglang_july24.csv"); fig, ax = K.figure("\"Up to 3.1 times\" is one dot of 24", "Output of SGLang divided by a rival's, in the test that made the server known, July 2024", h=3.4, left=.22, bottom=.2, top=.74, right=.95); say = []
+    q = EK.calc("sglang_july24.csv"); fig, ax = K.figure("\"Up to 3.1 times\" is one dot of 24", "Output of SGLang divided by a rival's, in the best-known test of the new server, July 2024", h=3.4, left=.22, bottom=.2, top=.74, right=.95); say = []
     for i, (k, n, c) in enumerate((("trtllm_height", "against\nTensorRT-LLM", C.INK2), ("vllm_height", "against vLLM\nwith default settings", C.COMPUTE))):
         v = sorted(float(r["sglang_height"]) / float(r[k]) for r in q if r[k]); m = st.median(v); ax.scatter(v, [i + (.09 if j % 2 else -.09) for j in range(len(v))], s=50, color=c, alpha=.5, edgecolors="none"); ax.plot([m, m], [i - .28, i + .28], color=C.INK, lw=3); ax.text(m, i + .32, f"middle {m:.2f}×", ha="center", va="bottom", fontweight="bold", fontsize=11); say.append(f"{n.replace(chr(10), ' ')}: {v[0]:.2f} to {v[-1]:.2f}, middle {m:.2f}, {len(v)} pairs")
         if i:
@@ -54,7 +54,7 @@ def dots():
     K.save(fig, "charts/lang-dots.svg", "Source: LMSYS, 25 July 2024, heights of its bars read by us, grade D; data/calc/sglang_july24.csv. Llama 3 with 8, 70 and 405 billion weights on A100 and H100.", "All pairs of the launch test", "; ".join(say))
 
 
-MAP = [("fork: split a prompt into branches", "The tree of shared text", True), ("gen with a pattern", "Fixed formats", True), ("many calls at once", "Ordinary parallel requests", True), ("select among answers", "Scores of given answers; the choice is left to you", None), ("guessing ahead for closed services", "Nothing", False), ("a compiler for prompt programs", "Nothing. Never finished", False)]
+MAP = [("fork: split a prompt into branches", "The tree of shared text", True), ("gen with a pattern", "Fixed formats", True), ("many calls at once", "Ordinary parallel requests", True), ("select among answers", "Scores of given answers; the choice is left to you", None), ("guessing ahead for closed services", "Nothing", False), ("a compiler for prompt programs", "Nothing. Deleted in 2025", False)]
 
 
 def remains():

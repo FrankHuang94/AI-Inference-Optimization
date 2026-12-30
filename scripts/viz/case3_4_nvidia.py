@@ -8,15 +8,15 @@ N = {r["name"]: float(r["value"]) for r in EK.calc("case_counts.csv")}
 
 
 def closed():
-    V = [("0.5.0", "October 2023"), ("0.18.2", "April 2025"), ("0.19.0", "May 2025"), ("1.3.0", "November 2026")]; s = SVG(960, 316, "What was closed in NVIDIA's engine", "; ".join(f"{v}, {d}: {int(N['trt_closed_' + v])} closed files" for v, d in V) + ". Since 2025 the compiled programs for the arithmetic, 9,330 in version 1.3.0, are closed, too.")
-    s.heading("NVIDIA opened the rules and kept the arithmetic", "Closed library files in TensorRT-LLM at four versions")
-    for i, (v, d) in enumerate(V):
+    V = [("0.5.0", "October 2023", ["planner"]), ("0.18.2", "April 2025", ["planner", "server", "kernels", "two connectors"]), ("0.19.0", "May 2025", []), ("1.3.0", "November 2026", ["two that build kernels"])]; s = SVG(960, 316, "What was closed in NVIDIA's engine", "; ".join(f"{v}, {d}: {int(N['trt_closed_' + v])} closed libraries" for v, d, _ in V) + ". Beside them the compiled programs for the arithmetic, 9,330 in version 1.3.0, are closed, too.")
+    s.heading("NVIDIA opened the rules and kept the arithmetic", "Closed libraries in TensorRT-LLM at four versions")
+    for i, (v, d, what) in enumerate(V):
         x = 28 + i * 230; n = int(N["trt_closed_" + v]); s.rect(x, 82, 214, 172, C.PANEL); s.text(x + 14, 106, v, 15, bold=True); s.text(x + 14, 126, d, 12.5, C.INK2)
         for j in range(n):
-            s.rect(x + 14 + (j % 8) * 24, 142 + (j // 8) * 26, 20, 20, C.INK, r=3)
-        s.text(x + 14, 212, f"{n} closed files" if n else "none", 13.5, bold=True); s.text(x + 14, 236, {"0.5.0": "the planner", "0.18.2": "planner, server, kernels", "0.19.0": "all rules can be read", "1.3.0": "a kernel builder"}[v], 12.5, C.INK2)
+            s.rect(x + 14 + j * 36, 142, 30, 30, C.INK, r=3)
+        s.text(x + 14, 200, f"{n} closed" if n else "none", 13.5, bold=True); s.text(x + 14, 222, ", ".join(what) if what else "all rules can be read", 12.5, C.INK2, maxw=190)
     s.text(28, 280, "Beside them in 1.3.0: 9,330 compiled programs for the chip, without source and under NVIDIA's own license", 13, C.INK)
-    s.source("Source: TensorRT-LLM source code at four tags, December 2026, our count; data/calc/case_counts.csv."); s.save("svg/gift-closed.svg")
+    s.source("Source: TensorRT-LLM source code at four tags, December 2026, our count; data/calc/case_counts.csv. Copies for two kinds of processors are counted once."); s.save("svg/gift-closed.svg")
 
 
 def nim():
@@ -47,7 +47,7 @@ def people():
 
 def scale():
     d = N["nvidia_dc_sales_fy2026_busd"]; R = [("Data center sales, one year", d, C.MONEY), ("One percent of that", d / 100, C.MONEY), ("All software, yearly rate, November 2024", next(float(r["figure_usd_m"]) for r in K.rows("revenue.csv") if r["revenue_id"] == "c319-4-rev-nvsw-2024-11") / 1000, C.INK2)]
-    fig, ax = K.figure("One percent more chips earns as much as all the software", "Billions of dollars", h=3.0, left=.39, bottom=.13, top=.74, right=.9)
+    fig, ax = K.figure("One percent of the chips is worth all the software of late 2024", "Billions of dollars", h=3.0, left=.39, bottom=.13, top=.74, right=.9)
     for i, (n, v, c) in enumerate(R[::-1]):
         ax.barh(i, v, height=.56, color=c); ax.text(v + 2, i, f"${v:.1f}B", va="center", fontweight="bold", fontsize=12.5)
     ax.set_yticks(range(3), [n for n, _, _ in R[::-1]]); ax.set_xlim(0, d * 1.14); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
@@ -55,7 +55,7 @@ def scale():
 
 
 def motives():
-    R = [("Said about this decision", C.GOOD, ["Others can \"develop and optimize\" with it (Dynamo, March 2025)", "Rivals' engines get new kernels without waiting (June 2025)", "Easier to use (the change to PyTorch)"]), ("Said about something else", C.WAIT, ["Models tuned on US platforms bring use and feedback (May 2025)", "Open models on competitors' chips \"could reduce demand\" (annual report)"]), ("Our reading, said by nobody", C.DRAFT, ["Users had left for engines they could read and change", "New models ran elsewhere first", "The money is in the chip"])]
+    R = [("Said about this decision", C.GOOD, ["Others can \"develop and optimize\" with it (Dynamo, March 2025)", "Kernels \"for easy integration\" into rivals' engines (June 2025)", "Easier to use (the change to PyTorch)"]), ("Said about something else", C.WAIT, ["Models tuned on US platforms bring use and feedback (May 2025)", "Open models on competitors' chips \"could reduce demand\" (annual report)"]), ("Our reading, said by nobody", C.DRAFT, ["Users preferred engines that they could read and change", "New models ran elsewhere first", "The money is in the chip"])]
     s = SVG(960, 296, "Three kinds of reasons", "; ".join(f"{h}: {', '.join(t)}" for h, _, t in R)); s.heading("What was said, what was said about something else, and what is our reading", "Reasons for giving the software away")
     for i, (h, c, t) in enumerate(R):
         x = 28 + i * 306; s.rect(x, 78, 292, 176, C.TINT[c], c, 1.6); s.text(x + 14, 104, h, 14, bold=True, maxw=264); y = 134

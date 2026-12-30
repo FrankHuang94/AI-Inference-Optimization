@@ -9,34 +9,47 @@ from svgkit import SVG
 R = {k: EK.calc(f"amd_{k}.csv") for k in ("catchup", "tests", "days90", "median", "first_last", "rack")}
 
 
+NAMES = {"DeepSeek-V4-Pro": "DeepSeek V4", "GLM-5": "GLM-5", "Qwen3.5-397B": "Qwen3.5", "MiniMax-M3": "MiniMax M3", "MiniMax-M2.5": "MiniMax M2.5", "DeepSeek-V4.1-Flash": "DeepSeek V4.1", "MiniMax-M3.1-Flash": "MiniMax M3.1", "Muse Spark Open": "Muse Spark", "Qwen3.8-Flash-Next": "Qwen3.8", "Ergo": "Ergo"}
+MONTHS = {"DeepSeek-V4-Pro": "April", "GLM-5": "February", "Qwen3.5-397B": "February", "MiniMax-M3": "June", "MiniMax-M2.5": "February", "DeepSeek-V4.1-Flash": "September", "MiniMax-M3.1-Flash": "October", "Muse Spark Open": "October", "Qwen3.8-Flash-Next": "August", "Ergo": "December"}
+ENGINE = {"sglang": "SGLang", "vllm": "vLLM"}
+
+
 def restart():
-    P = [("DeepSeek-V4-Pro", "sglang", "DeepSeek V4, April", C.INK2, (30, .27)), ("DeepSeek-V4.1-Flash", "vllm", "DeepSeek V4.1 Flash, September", C.COMPUTE, (62, .66)), ("Muse Spark Open", "sglang", "Muse Spark, October", C.NETWORK, (21, 1.35)), ("Ergo", "vllm", "Ergo, December", C.MONEY, (22, 2.1))]
-    fig, ax = K.figure("The gap opens again with every model, and closes faster", "Work of an MI355X divided by that of a B200, same engine, by days after the model's release", h=4.4, left=.09, bottom=.17, top=.79, right=.96); say = []
-    for m, e, n, c, (tx, ty) in P:
-        q = sorted((int(r["days_after_release"]), float(r["ratio"])) for r in R["catchup"] if r["model"] == m and r["engine"] == e); ax.plot([a for a, _ in q], [b for _, b in q], color=c, lw=2.2, marker="o", ms=5); say.append(f"{n}: " + ", ".join(f"day {a} {b:.2f}" for a, b in q))
-    for m, e, n, c, (tx, ty) in P:
-        ax.text(tx, ty, n, color=c, fontsize=11, fontweight="bold")
-    ax.axhline(1, color=C.INK2, lw=1.4); ax.text(101, 1.03, "equal to a B200", ha="right", fontsize=10.5, color=C.INK2); ax.set_xlim(0, 102); ax.set_ylim(0, 2.3); ax.set_yticks([0, .5, 1, 1.5, 2], ["0", "0.5×", "1×", "1.5×", "2×"]); ax.set_xlabel("days after release", fontsize=11)
-    K.save(fig, "charts/amdgap-restart.svg", "Source: InferenceX, 2026, middle of the speeds that both chips reach, our reading, grade B; data/calc/amd_catchup.csv. V4 at fixed lengths, the others with coding agents.", "The gap by days after release", "; ".join(say))
+    plt = __import__("matplotlib.pyplot", fromlist=["x"]); fig, axs = plt.subplots(1, 2, figsize=(9.6, 4.9), sharey=True, gridspec_kw=dict(wspace=.08)); fig.subplots_adjust(top=.76, bottom=.12, left=.08, right=.97); say = []
+    fig.text(.03, 1 - .32 / 4.9, "The gap opens with every new model. In seven of thirteen cases it closed", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 4.9, "Work of an MI355X divided by that of a B200, same engine, by days after the model's release", fontsize=10.5, color=C.INK2, va="center")
+    T = {("Ergo", "vllm"): (24, 2.09, "left"), ("MiniMax-M3.1-Flash", "vllm"): (24, 1.92, "left"), ("Muse Spark Open", "sglang"): (73, 1.72, "left"), ("DeepSeek-V4.1-Flash", "vllm"): (105, .80, "left"), ("DeepSeek-V4.1-Flash", "sglang"): (96, 1.03, "left"), ("DeepSeek-V4-Pro", "sglang"): (28, .28, "left"), ("Qwen3.8-Flash-Next", "sglang"): (105, 1.19, "left"),
+         ("GLM-5", "sglang"): (99, .90, "left"), ("DeepSeek-V4-Pro", "vllm"): (142, .47, "left"), ("Qwen3.5-397B", "sglang"): (168, .93, "left"), ("MiniMax-M3", "vllm"): (2, .86, "left"), ("MiniMax-M2.5", "vllm"): (92, .27, "left"), ("MiniMax-M3.1-Flash", "sglang"): (76, .12, "left")}
+    for r in R["days90"]:
+        m, e = r["model"], r["engine"]; ok = r["day_90pct"].isdigit(); ax = axs[0 if ok else 1]; q = sorted((int(x["days_after_release"]), float(x["ratio"])) for x in R["catchup"] if x["model"] == m and x["engine"] == e)
+        ax.plot([a for a, _ in q], [b for _, b in q], color=C.COMPUTE if ok else C.INK2, lw=2, marker="o", ms=4, alpha=.85); x, y, h = T[m, e]
+        if (m, e) in (("MiniMax-M2.5", "vllm"), ("MiniMax-M3.1-Flash", "sglang")):
+            k = (88, .635) if e == "vllm" else (59, .54); ax.plot([k[0], x + 8], [k[1], y + .06], color=C.INK3, lw=.9)
+        both = sum(t["model"] == m for t in R["days90"]) > 1; ax.text(x, y, NAMES[m] + (f", {ENGINE[e]}" if both else ""), color=C.INK, fontsize=9.5, ha=h, va="center"); say.append(f"{NAMES[m]}, {ENGINE[e]}: " + ", ".join(f"day {a} {b:.2f}" for a, b in q))
+    for ax, t, w, k in ((axs[0], "Reached nine tenths: 7", 170, (0, 30, 60, 90)), (axs[1], "Never did while they were tested: 6", 228, (0, 60, 120, 180))):
+        ax.axhline(1, color=C.INK2, lw=1.4); ax.set_xlim(-3, w); ax.set_ylim(0, 2.3); ax.set_yticks([0, .5, 1, 1.5, 2], ["0", "0.5×", "1×", "1.5×", "2×"]); ax.set_xticks(k, ["release"] + [f"day {d}" for d in k[1:]]); ax.set_title(t, fontsize=11.5, loc="left", fontweight="bold")
+    K.save(fig, "charts/amdgap-restart.svg", "Source: InferenceX, 2026, middle of the speeds that both chips reach, our reading, grade B; data/calc/amd_catchup.csv. Older models at fixed lengths, those since August with coding agents. Kimi K2.5 is left out: its B200 results jump.", "The gap by days after release", "; ".join(say))
 
 
 def ninety():
-    q = [r for r in R["days90"] if r["day_90pct"].isdigit()]; O = {"DeepSeek-V4-Pro": 0, "DeepSeek-V4.1-Flash": 1, "MiniMax-M3.1-Flash": 2, "Muse Spark Open": 3, "Ergo": 4}; no = [r for r in R["days90"] if not r["day_90pct"].isdigit()]; q = sorted((r for r in q if r["model"] in O), key=lambda r: (O[r["model"]], r["engine"] != "sglang"))
-    N = {"DeepSeek-V4-Pro": "DeepSeek V4, April", "DeepSeek-V4.1-Flash": "DeepSeek V4.1, September", "MiniMax-M3.1-Flash": "MiniMax M3.1, October", "Muse Spark Open": "Muse Spark, October", "Ergo": "Ergo, December"}; E = {"sglang": "SGLang", "vllm": "vLLM"}
-    fig, ax = K.figure("From 52 days to 15", "Days until an MI355X did nine tenths of the work of a B200", h=3.4, left=.33, bottom=.08, top=.78, right=.93)
+    q = sorted(R["days90"], key=lambda r: (not r["day_90pct"].isdigit(), -int(r["day_90pct"]) if r["day_90pct"].isdigit() else 0)); n = sum(r["day_90pct"].isdigit() for r in q); assert (n, len(q)) == (7, 13)
+    order = list(MONTHS); mon = ["February", "April", "June", "August", "September", "October", "December"]; q.sort(key=lambda r: (not r["day_90pct"].isdigit(), mon.index(MONTHS[r["model"]]), r["engine"] != "sglang"))
+    fig, ax = K.figure("52 days in April, 15 in December, and six cases that never got there", "Days until an MI355X did nine tenths of the work of a B200, by month of the model's release in 2026", h=5.5, left=.33, bottom=.09, top=.86, right=.95)
     for i, r in enumerate(q[::-1]):
-        d = int(r["day_90pct"]); ax.barh(i, d, height=.6, color=C.COMPUTE); ax.text(d + .7, i, str(d), va="center", fontweight="bold", fontsize=12.5)
-    ax.set_yticks(range(len(q)), [f"{N[r['model']]}, {E[r['engine']]}" for r in q[::-1]]); ax.set_xticks([]); ax.set_xlim(0, 60); ax.grid(False); ax.spines["bottom"].set_visible(False)
-    K.save(fig, "charts/amdgap-ninety.svg", f"Source: InferenceX, 2026, our reading; data/calc/amd_days90.csv. Not shown: {len(no)} cases that never reached it, and Qwen3.8 (day 69, first AMD test on day 66).", "Days to nine tenths", "; ".join(f"{N[r['model']]}, {E[r['engine']]}: {r['day_90pct']}" for r in q))
+        if r["day_90pct"].isdigit():
+            d = int(r["day_90pct"]); ax.barh(i, d, height=.6, color=C.COMPUTE); ax.text(d + .8, i, str(d) + (", first test on day 66" if d == 69 else ""), va="center", fontweight="bold", fontsize=11.5)
+        else:
+            ax.text(.8, i, f"not reached. {float(r['last_ratio']):.2f} on day {r['last_day']}, the last test", va="center", fontsize=11, color=C.INK2)
+    ax.set_yticks(range(len(q)), [f"{NAMES[r['model']]}, {MONTHS[r['model']]}, {ENGINE[r['engine']]}" for r in q[::-1]], fontsize=10.5); ax.set_xticks([]); ax.set_xlim(0, 100); ax.grid(False); ax.spines["bottom"].set_visible(False)
+    K.save(fig, "charts/amdgap-ninety.svg", "Source: InferenceX, 2026, our reading; data/calc/amd_days90.csv. First day above 0.9, against the B200's last run of that time.", "Days to nine tenths", "; ".join(f"{NAMES[r['model']]}, {ENGINE[r['engine']]}: {r['day_90pct']}" for r in q))
 
 
 def december():
-    a = {n: sorted(float(r["last_mid"]) for r in R["first_last"] if r["amd"] == "mi355x" and r["nvidia"] == n and r["last_month"] == "2026-12") for n in ("b200", "b300")}; a["gb300"] = sorted(float(r["ratio_per_chip"]) for r in R["rack"] if r["amd"] == "mi355x" and r["nvidia"] == "gb300" and r["place"] == "50%")
-    T = [("b200", "one server\nagainst a B200"), ("b300", "one server\nagainst a B300"), ("gb300", "best setup of each\nagainst a GB300 rack")]; fig, ax = K.figure("Level with last year's server, and half of this year's rack", "Work of an MI355X divided by that of NVIDIA's chip, one dot for each model and setup, December 2026", h=3.7, left=.22, bottom=.15, top=.76, right=.95); say = []
+    a = {n: sorted(float(r["last_mid"]) for r in R["first_last"] if r["amd"] == "mi355x" and r["nvidia"] == n and r["last_month"] == "2026-12") for n in ("b200", "b300")}; a.update({n: sorted(float(r["ratio_per_chip"]) for r in R["rack"] if r["amd"] == "mi355x" and r["nvidia"] == n and r["place"] == "50%") for n in ("gb200", "gb300", "vr200")})
+    T = [("b200", "a server with B200\n(chip of 2024)"), ("b300", "a server with B300\n(chip of 2025)"), ("gb200", "a rack with GB200\n(2024)"), ("gb300", "a rack with GB300\n(2025)"), ("vr200", "a rack with Rubin\n(2026)")]; fig, ax = K.figure("The answer depends on NVIDIA's year", "Work of an MI355X divided by that of one of NVIDIA's chips in", h=5.0, left=.2, bottom=.12, top=.82, right=.95); say = []
     for i, (k, n) in enumerate(T[::-1]):
-        v = a[k]; m = st.median(v); ax.scatter(v, [i + (.09 if j % 2 else -.09) for j in range(len(v))], s=70, color=C.COMPUTE, alpha=.5, edgecolors="none"); ax.plot([m, m], [i - .27, i + .27], color=C.INK, lw=3); ax.text(m - .02, i + .3, f"{m:.2f}×", ha="right", fontweight="bold", fontsize=12); say.append(f"{n.replace(chr(10), ' ')}: {v[0]:.2f} to {v[-1]:.2f}, middle {m:.2f}, {len(v)} pairs")
-    ax.axvline(1, color=C.INK2, lw=1.4); ax.set_yticks(range(3), [n for _, n in T[::-1]]); ax.set_xlim(0, 2.3); ax.set_ylim(-.5, 2.7); ax.set_xticks([0, .5, 1, 1.5, 2], ["0", "0.5×", "1× equal", "1.5×", "2×"]); ax.grid(axis="y", visible=False)
-    K.save(fig, "charts/amdgap-december.svg", "Source: InferenceX, last results up to 24 December 2026, our reading, grade B; data/calc/amd_first_last.csv and amd_rack.csv. A bar marks the middle.", "December 2026", "; ".join(say))
+        v = a[k]; m = st.median(v); ax.scatter(v, [i + (.09 if j % 2 else -.09) for j in range(len(v))], s=62, color=C.COMPUTE, alpha=.5, edgecolors="none"); ax.plot([m, m], [i - .27, i + .27], color=C.INK, lw=3); ax.text(m + (.02 if m < .2 else -.02), i + .29, f"{m + 1e-9:.2f}×", ha="left" if m < .2 else "right", fontweight="bold", fontsize=12); say.append(f"{n.replace(chr(10), ' ')}: {v[0]:.2f} to {v[-1]:.2f}, middle {m + 1e-9:.2f}, {len(v)} pairs")
+    ax.axvline(1, color=C.INK2, lw=1.4); ax.set_yticks(range(len(T)), [n for _, n in T[::-1]]); ax.set_xlim(0, 2.3); ax.set_ylim(-.5, len(T) - .3); ax.set_xticks([0, .5, 1, 1.5, 2], ["0", "0.5×", "1× equal", "1.5×", "2×"]); ax.grid(axis="y", visible=False)
+    K.save(fig, "charts/amdgap-december.svg", "Source: InferenceX, coding agents, results up to 24 December 2026, our reading, grade B; data/calc/amd_first_last.csv and amd_rack.csv. One dot for each model and format; a bar marks the middle. Racks: best public setup of each side.", "December 2026", "; ".join(say))
 
 
 def tests():
@@ -48,7 +61,7 @@ def tests():
 
 
 def shim():
-    s = SVG(960, 372, "Eight heads for a tool that takes sixteen", "The fast kernel accepts 16 or 128 attention heads. Kimi K2.5 on eight chips leaves eight per chip, so vLLM fell back to a slow kernel. The repair doubles each head, runs the fast kernel and throws the copies away: 7.7 times the output."); s.heading("The part did not fit the tool", "Kimi K2.5 on an MI355X: eight attention heads for a kernel that takes sixteen, 2026")
+    s = SVG(960, 372, "Eight heads for a tool that takes sixteen", "The fast kernel accepts 16 or 128 attention heads. Kimi K2.5 on eight chips leaves eight per chip, so vLLM fell back to a slow kernel. The repair doubles each head, runs the fast kernel and throws the copies away: 4.7 times the output with 64 users."); s.heading("The part did not fit the tool", "Kimi K2.5 on eight MI355X with 64 users: eight attention heads for a kernel that takes sixteen, 2026")
     s.text(28, 90, "Before", 15, bold=True); s.text(28, 222, "After", 15, bold=True)
     for j in range(8):
         s.rect(110 + j * 26, 74, 22, 40, C.COMPUTE, r=3); s.rect(110 + j * 26, 206, 22, 40, C.COMPUTE, r=3)
@@ -58,20 +71,19 @@ def shim():
     s.line(330, 226, 420, 226, C.GOOD, 2.4, arrow=True)
     for j in range(16):
         s.rect(430 + j * 14, 206, 11, 40, C.COMPUTE if j % 2 == 0 else C.WAIT, r=2)
-    s.text(542, 266, "each head twice makes 16", 12.5, C.INK2, anchor="middle"); s.line(542, 274, 542, 290, C.GOOD, 2.4, arrow=True); s.rect(430, 294, 224, 40, C.TINT[C.GOOD], C.GOOD, 1.6); s.text(542, 319, "fast kernel, 16 heads", 13.5, bold=True, anchor="middle"); s.text(674, 312, "2,687 tokens a second for each chip.", 13); s.text(674, 330, "The gray copies are thrown away", 12.5, C.INK2)
-    s.source("Source: vLLM, change 35850 of 6 March 2026; InferenceX, 22 April 2026, best output. Other changes came in the same test."); s.save("svg/amdgap-shim.svg")
+    s.text(542, 266, "each head twice makes 16", 12.5, C.INK2, anchor="middle"); s.line(542, 274, 542, 290, C.GOOD, 2.4, arrow=True); s.rect(430, 294, 224, 40, C.TINT[C.GOOD], C.GOOD, 1.6); s.text(542, 319, "fast kernel, 16 heads", 13.5, bold=True, anchor="middle"); s.text(674, 312, "1,647 tokens a second for each chip.", 13); s.text(674, 330, "The gray copies are thrown away", 12.5, C.INK2)
+    s.source("Source: vLLM, change 35850 of 6 March 2026; InferenceX, 22 April 2026. A newer vLLM came in the same test."); s.save("svg/amdgap-shim.svg")
 
 
 def old():
-    q = {k: [r for r in EK.calc("amd_old_tests.csv") if r["series"] == k and r["month"] >= "2025-10"] for k in ("DeepSeek R1, MI325X against H200", "gpt-oss, MI355X against B200")}; fig, ax = K.figure("On old models the gap stayed or grew", "Middle of the speeds that both chips reach, fixed lengths of 8,192 and 1,024 tokens", h=3.4, left=.09, bottom=.13, top=.76, right=.96); ms = sorted({r["month"] for v in q.values() for r in v}); X = lambda m: (int(m[:4]) - 2025) * 12 + int(m[5:]) - 10
-    V = {(k, r["month"]): float(r["ratio"]) for k, v in q.items() for r in v}
-    for (k, v), c in zip(q.items(), (C.INK2, C.COMPUTE)):
-        x = [X(r["month"]) for r in v]; y = [float(r["ratio"]) for r in v]; ax.plot(x, y, color=c, lw=2.2, marker="o", ms=6)
-        for a, b, r in zip(x, y, v):
-            o = [V[j, r["month"]] for j in q if j != k and (j, r["month"]) in V]; dy = .05 if o and b > o[0] else -.12; ax.text(a, b + dy, f"{b:.2f}", ha="center", fontsize=11, fontweight="bold", color=c)
-    ax.text(7.4, .20, "gpt-oss, MI355X against B200, vLLM", color=C.COMPUTE, fontsize=11, fontweight="bold"); ax.text(12.3, .92, "DeepSeek R1, MI325X against H200, SGLang", va="top", color=C.INK2, fontsize=11, fontweight="bold", ha="right")
-    ax.axhline(1, color=C.INK2, lw=1.4); ax.set_ylim(0, 1.15); ax.set_xlim(-.6, 12.6); ax.set_yticks([0, .5, 1], ["0", "0.5×", "1× equal"]); ax.set_xticks([X(m) for m in ("2025-10", "2026-01", "2026-05", "2026-10")], ["Oct 2025", "Jan 2026", "May 2026", "Oct 2026"])
-    K.save(fig, "charts/amdgap-old.svg", "Source: InferenceX, our reading, grade B; data/calc/amd_old_tests.csv. Until about January 2026 AMD's results came from images that were not public.", "Old models", "; ".join(f"{k}: " + ", ".join(f"{r['month']} {r['ratio']}" for r in v) for k, v in q.items()))
+    L = [("DeepSeek R1, MI355X against B200", C.COMPUTE, "-", (12.25, 1.05, "DeepSeek R1, MI355X against B200")), ("gpt-oss, MI355X against B200", C.INK, "-", (4.35, .25, "gpt-oss, MI355X against B200")), ("DeepSeek R1, MI325X against H200", C.INK3, "--", (12.25, .40, "DeepSeek R1, MI325X against H200"))]; fig, ax = K.figure("On old models there is no common direction", "Middle of the speeds that both chips reach, fixed lengths of 8,192 and 1,024 tokens", h=4.0, left=.09, bottom=.12, top=.8, right=.96); X = lambda m: (int(m[:4]) - 2025) * 12 + int(m[5:]) - 10; say = []
+    for k, c, ls, (tx, ty, t) in L:
+        v = [r for r in EK.calc("amd_old_tests.csv") if r["series"] == k and "2025-10" <= r["month"] <= "2026-10"]; ax.plot([X(r["month"]) for r in v], [float(r["ratio"]) for r in v], color=c, lw=2.2, marker="o", ms=6, ls=ls); ax.text(tx, ty, t, color=c, fontsize=11, fontweight="bold", ha="right" if tx > 10 else "left"); say.append(f"{k}: " + ", ".join(f"{r['month']} {r['ratio']}" for r in v))
+        for r in (v[0], v[-1]):
+            up = (k.startswith("gpt") and r is v[0]) or (k.startswith("DeepSeek R1, MI325X"))
+            ax.text(X(r["month"]) + (0 if r is v[0] or X(r["month"]) < 11 else .12), float(r["ratio"]) + (.05 if up else -.1), r["ratio"], ha="center" if r is v[0] or X(r["month"]) < 11 else "left", fontsize=11, fontweight="bold", color=c)
+    ax.axhline(1, color=C.INK2, lw=1.4); ax.set_ylim(0, 1.15); ax.set_xlim(-.6, 13); ax.set_yticks([0, .5, 1], ["0", "0.5×", "1× equal"]); ax.set_xticks([X(m) for m in ("2025-10", "2026-01", "2026-05", "2026-10")], ["Oct 2025", "Jan 2026", "May 2026", "Oct 2026"])
+    K.save(fig, "charts/amdgap-old.svg", "Source: InferenceX, our reading, grade B; data/calc/amd_old_tests.csv. Until about January 2026 AMD's results came from images that were not public.", "Old models", "; ".join(say))
 
 
 if __name__ == "__main__":
