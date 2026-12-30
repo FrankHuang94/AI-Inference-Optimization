@@ -1,0 +1,12 @@
+tool,design,asked_rps,reached_rps,note
+InferenceX client,one process,100,38.59,"small cloud machine, 2 shared processor cores"
+Inference Perf,several processes,100,65.47,same small machine
+InferenceX client,one process,200,171.47,144 cores
+Inference Perf,several processes,200,199.57,144 cores
+vllm bench,one process,1000,146,144 cores
+InferenceX client,one process,1000,443,144 cores
+Inference Perf,several processes,1000,1000,144 cores
+Inference Perf,several processes,5000,4998,144 cores
+Locust,general web tester,5000,1634,no streaming
+MLPerf LoadGen,general,5000,1944,no streaming
+k6,general web tester,5000,5000,no streaming

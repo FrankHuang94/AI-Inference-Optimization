@@ -1,0 +1,16 @@
+technique_id,short_name,vllm,sglang,tensorrt-llm,llama-cpp,dynamo,llm-d
+2.1,Kernels and compilers,default,default,default,default,engine,engine
+2.2,Efficient attention,model,model,model,model,engine,engine
+2.3,Prefix caching,default,default,default,default,option,default
+2.4,Smaller notes (KV compression),option,option,model,option,engine,engine
+2.5,Notes in cheaper memory,option,option,default,default,early,option
+2.6,Quantized weights,model,model,model,model,engine,engine
+2.7,Guessing ahead,option,option,option,option,engine,engine
+2.8,Reading split from writing,early,option,early,no,option,option
+2.9,Experts spread over chips,option,option,option,no,engine,option
+2.10,Several chips for one model,option,option,option,default,option,option
+2.11,Queue or routing,default,default,default,default,option,default
+2.12,Choosing among models,no,no,no,option,no,option
+2.13,Making a model smaller,no,no,no,option,no,no
+2.14,Pictures and sound,option,option,early,early,option,early
+2.15,Fixed formats and tool calls,default,default,option,default,option,option

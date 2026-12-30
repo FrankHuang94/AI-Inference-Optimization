@@ -1,0 +1,15 @@
+case,unit,part,value,percent
+"Wan 2.1 1.3B clip, 81 frames, split over 3 H200 (SGLang docs)",time s,read the prompt,2.3,0.7
+"Wan 2.1 1.3B clip, 81 frames, split over 3 H200 (SGLang docs)",time s,50 cleaning steps,312.8,97.1
+"Wan 2.1 1.3B clip, 81 frames, split over 3 H200 (SGLang docs)",time s,turn into pixels,7.1,2.2
+MiniMax H3 clip on 8 B300 (vLLM blog 2026-09-01),time s,read the prompt,0.057,0.1
+MiniMax H3 clip on 8 B300 (vLLM blog 2026-09-01),time s,49 passes,51.8,91.0
+MiniMax H3 clip on 8 B300 (vLLM blog 2026-09-01),time s,turn into pixels and sound,1.007,1.8
+MiniMax H3 clip on 8 B300 (vLLM blog 2026-09-01),time s,pack the file,1.528,2.7
+MiniMax H3 clip on 8 B300 (vLLM blog 2026-09-01),time s,rest,2.525,4.4
+"MiniMax H3 weights held in host memory (SGLang cookbook, recipe B)",GB,prompt reader,46.18,41.1
+"MiniMax H3 weights held in host memory (SGLang cookbook, recipe B)",GB,main model,61.56,54.8
+"MiniMax H3 weights held in host memory (SGLang cookbook, recipe B)",GB,pixel part,4.5,4.0
+"Qwen-Image 2.1 weight files (Hugging Face, read 2026-12-30)",GB,prompt reader,17.534,52.9
+"Qwen-Image 2.1 weight files (Hugging Face, read 2026-12-30)",GB,main model,14.23,43.0
+"Qwen-Image 2.1 weight files (Hugging Face, read 2026-12-30)",GB,pixel part,1.351,4.1

@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 533" width="960" height="533" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Six features in eleven rows: NVIDIA and eight other chips</title>
+<desc id="d">NVIDIA GPU: Prefix reuse yes, Guessing ahead yes, Split yes, Expert models yes, 4-bit weights yes, Fixed formats yes; Huawei Ascend: Prefix reuse yes, Guessing ahead yes, Split yes, Expert models yes, 4-bit weights partly, Fixed formats yes; Google TPU, PyTorch path: Prefix reuse yes, Guessing ahead yes, Split yes, Expert models yes, 4-bit weights partly, Fixed formats partly; Google TPU, JAX path: Prefix reuse yes, Guessing ahead yes, Split yes, Expert models partly, 4-bit weights untested, Fixed formats untested; AWS Trainium, vLLM: Prefix reuse yes, Guessing ahead yes, Split yes, Expert models partly, 4-bit weights partly, Fixed formats yes; AWS Trainium, SGLang: Prefix reuse partly, Guessing ahead partly, Split yes, Expert models partly, 4-bit weights partly, Fixed formats partly; Intel Gaudi 3: Prefix reuse yes, Guessing ahead partly, Split partly, Expert models partly, 4-bit weights partly, Fixed formats partly; IBM Spyre: Prefix reuse yes, Guessing ahead no, Split no, Expert models no, 4-bit weights partly, Fixed formats yes; Qualcomm Cloud AI 100: Prefix reuse no, Guessing ahead partly, Split partly, Expert models partly, 4-bit weights no, Fixed formats untested; Apple M series: Prefix reuse yes, Guessing ahead yes, Split no, Expert models partly, 4-bit weights yes, Fixed formats yes; Tenstorrent: Prefix reuse partly, Guessing ahead partly, Split partly, Expert models partly, 4-bit weights partly, Fixed formats yes</desc>
+<defs></defs>
+<rect width="960" height="533" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >&quot;Runs on&quot; has holes</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Six features in the makers&#x27; own words. Without NVIDIA: 25 full, 26 partly, 6 no, 3 untested</text>
+<text x="313.0" y="92.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Prefix reuse</text>
+<text x="425.0" y="92.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Guessing ahead</text>
+<text x="537.0" y="92.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Split</text>
+<text x="649.0" y="92.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Expert models</text>
+<text x="761.0" y="92.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >4-bit weights</text>
+<text x="873.0" y="92.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Fixed formats</text>
+<text x="28.0" y="123.0" font-size="13" fill="#191919" text-anchor="start" >NVIDIA GPU</text>
+<rect x="260.0" y="104.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="313.0" y="123.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="372.0" y="104.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="425.0" y="123.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="484.0" y="104.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="537.0" y="123.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="596.0" y="104.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="649.0" y="123.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="708.0" y="104.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="761.0" y="123.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="820.0" y="104.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="873.0" y="123.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<text x="28.0" y="156.0" font-size="13" fill="#191919" text-anchor="start" >Huawei Ascend</text>
+<rect x="260.0" y="137.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="313.0" y="156.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="372.0" y="137.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="425.0" y="156.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="484.0" y="137.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="537.0" y="156.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="596.0" y="137.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="649.0" y="156.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="708.0" y="137.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="761.0" y="156.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="820.0" y="137.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="873.0" y="156.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<text x="28.0" y="189.0" font-size="13" fill="#191919" text-anchor="start" >Google TPU, PyTorch path</text>
+<rect x="260.0" y="170.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="313.0" y="189.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="372.0" y="170.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="425.0" y="189.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="484.0" y="170.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="537.0" y="189.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="596.0" y="170.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="649.0" y="189.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="708.0" y="170.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="761.0" y="189.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="820.0" y="170.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="873.0" y="189.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<text x="28.0" y="222.0" font-size="13" fill="#191919" text-anchor="start" >Google TPU, JAX path</text>
+<rect x="260.0" y="203.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="313.0" y="222.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="372.0" y="203.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="425.0" y="222.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="484.0" y="203.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="537.0" y="222.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="596.0" y="203.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="649.0" y="222.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="708.0" y="203.0" width="106.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<text x="761.0" y="222.0" font-size="12" fill="#555555" text-anchor="middle" >untested</text>
+<rect x="820.0" y="203.0" width="106.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<text x="873.0" y="222.0" font-size="12" fill="#555555" text-anchor="middle" >untested</text>
+<text x="28.0" y="255.0" font-size="13" fill="#191919" text-anchor="start" >AWS Trainium, vLLM</text>
+<rect x="260.0" y="236.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="313.0" y="255.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="372.0" y="236.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="425.0" y="255.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="484.0" y="236.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="537.0" y="255.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="596.0" y="236.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="649.0" y="255.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="708.0" y="236.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="761.0" y="255.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="820.0" y="236.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="873.0" y="255.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<text x="28.0" y="288.0" font-size="13" fill="#191919" text-anchor="start" >AWS Trainium, SGLang</text>
+<rect x="260.0" y="269.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="313.0" y="288.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="372.0" y="269.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="425.0" y="288.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="484.0" y="269.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="537.0" y="288.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="596.0" y="269.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="649.0" y="288.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="708.0" y="269.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="761.0" y="288.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="820.0" y="269.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="873.0" y="288.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<text x="28.0" y="321.0" font-size="13" fill="#191919" text-anchor="start" >Intel Gaudi 3</text>
+<rect x="260.0" y="302.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="313.0" y="321.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="372.0" y="302.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="425.0" y="321.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="484.0" y="302.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="537.0" y="321.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="596.0" y="302.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="649.0" y="321.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="708.0" y="302.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="761.0" y="321.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="820.0" y="302.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="873.0" y="321.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<text x="28.0" y="354.0" font-size="13" fill="#191919" text-anchor="start" >IBM Spyre</text>
+<rect x="260.0" y="335.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="313.0" y="354.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="372.0" y="335.0" width="106.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="425.0" y="354.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="484.0" y="335.0" width="106.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="537.0" y="354.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="596.0" y="335.0" width="106.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="649.0" y="354.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="708.0" y="335.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="761.0" y="354.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="820.0" y="335.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="873.0" y="354.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<text x="28.0" y="387.0" font-size="13" fill="#191919" text-anchor="start" >Qualcomm Cloud AI 100</text>
+<rect x="260.0" y="368.0" width="106.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="313.0" y="387.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="372.0" y="368.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="425.0" y="387.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="484.0" y="368.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="537.0" y="387.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="596.0" y="368.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="649.0" y="387.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="708.0" y="368.0" width="106.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="761.0" y="387.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="820.0" y="368.0" width="106.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<text x="873.0" y="387.0" font-size="12" fill="#555555" text-anchor="middle" >untested</text>
+<text x="28.0" y="420.0" font-size="13" fill="#191919" text-anchor="start" >Apple M series</text>
+<rect x="260.0" y="401.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="313.0" y="420.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="372.0" y="401.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="425.0" y="420.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="484.0" y="401.0" width="106.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="537.0" y="420.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="596.0" y="401.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="649.0" y="420.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="708.0" y="401.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="761.0" y="420.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="820.0" y="401.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="873.0" y="420.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<text x="28.0" y="453.0" font-size="13" fill="#191919" text-anchor="start" >Tenstorrent</text>
+<rect x="260.0" y="434.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="313.0" y="453.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="372.0" y="434.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="425.0" y="453.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="484.0" y="434.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="537.0" y="453.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="596.0" y="434.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="649.0" y="453.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="708.0" y="434.0" width="106.0" height="28.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="761.0" y="453.0" font-size="12" fill="#191919" text-anchor="middle" >partly</text>
+<rect x="820.0" y="434.0" width="106.0" height="28.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="873.0" y="453.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<text x="28.0" y="507.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: feature tables and code of vLLM 0.36.0, SGLang-Neuron 0.2.0 and the plug-ins, read on 30 December 2026; data/calc/chip_features.csv. A &quot;yes&quot; does not cover</text>
+<text x="28.0" y="521.0" font-size="11" fill="#8a8a8a" text-anchor="start" >every model.</text>
+</svg>

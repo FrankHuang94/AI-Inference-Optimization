@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 316" width="960" height="316" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
 <title id="t">Four weeks in March 2025</title>
-<desc id="d">1 March: DeepSeek shows its split system. 18 March: vLLM 0.8 turns on its second engine, and NVIDIA launches Dynamo. 22 March: TensorRT-LLM is opened. 27 March: SGLang no longer needs vLLM.</desc>
+<desc id="d">1 March: DeepSeek shows its split system. 18 March: vLLM 0.8 turns on its second engine, and NVIDIA launches Dynamo. 22 March: NVIDIA declares TensorRT-LLM fully open; the code had come on 11 March. 27 March: SGLang no longer needs vLLM.</desc>
 <defs></defs>
 <rect width="960" height="316" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Four weeks in March 2025</text>
@@ -60,8 +60,9 @@
 <circle cx="525.8" cy="176.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
 <path d="M525.8,184.0 L525.8,215.0" fill="none" stroke="#257de0" stroke-width="1.6" stroke-linejoin="round" />
 <rect x="580.0" y="82.0" width="230.0" height="62.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
-<text x="695.0" y="107.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >TensorRT-LLM</text>
-<text x="695.0" y="126.9" font-size="12" fill="#555555" text-anchor="middle" >opened, and developed in public</text>
+<text x="695.0" y="99.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >TensorRT-LLM</text>
+<text x="695.0" y="119.0" font-size="12" fill="#555555" text-anchor="middle" >declared fully open; the code came</text>
+<text x="695.0" y="134.8" font-size="12" fill="#555555" text-anchor="middle" >on 11 March</text>
 <circle cx="635.4" cy="176.0" r="6" fill="#008a17" stroke="none" stroke-width="1.5" ></circle>
 <path d="M635.4,168.0 L635.4,144.0" fill="none" stroke="#008a17" stroke-width="1.6" stroke-linejoin="round" />
 <rect x="690.0" y="216.0" width="230.0" height="62.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>

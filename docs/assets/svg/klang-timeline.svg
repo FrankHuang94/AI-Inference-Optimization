@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 356" width="960" height="356" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">From one language to a dozen, and then to machines that write them</title>
+<desc id="d">Timeline from CUDA in November 2006 to ten million lines in FlashInfer in November 2026.</desc>
+<defs></defs>
+<rect width="960" height="356" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >From one language to a dozen, and then to machines that write them</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: a language, a library or a technical step. Green: kernels given to the open engines</text>
+<path d="M34.0,92.0 L34.0,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >8 Nov 2006</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA shows CUDA</text>
+<circle cx="34.0" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >5 Dec 2017</text>
+<text x="50.0" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >CUTLASS, building blocks</text>
+<circle cx="34.0" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >28 Jul 2021</text>
+<text x="50.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Triton, by OpenAI</text>
+<circle cx="34.0" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >27 May 2022</text>
+<text x="50.0" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >FlashAttention</text>
+<circle cx="34.0" cy="277.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >30 Aug 2023</text>
+<text x="50.0" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >Pallas: handwriting for the TPU</text>
+<path d="M335.3,92.0 L335.3,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >13 Sep 2024</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >AMD writes a kernel for vLLM</text>
+<circle cx="335.3" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >11 Nov 2024</text>
+<text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >AITER, AMD&#x27;s library</text>
+<circle cx="335.3" cy="184.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >26 May 2025</text>
+<text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA gives its programs to FlashInfer</text>
+<circle cx="335.3" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >27 Jun 2025</text>
+<text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >CUTLASS in Python</text>
+<circle cx="335.3" cy="277.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >4 Dec 2025</text>
+<text x="351.3" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >CUDA Tile, NVIDIA&#x27;s answer to Triton</text>
+<path d="M636.7,92.0 L636.7,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >8 Feb 2026</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >FlyDSL, by AMD</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >12 Aug 2026</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >CAKE, a language for AI agents</text>
+<circle cx="636.7" cy="184.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >19 Aug 2026</text>
+<text x="652.7" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >First open kernels for Rubin</text>
+<circle cx="636.7" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >21 Oct 2026</text>
+<text x="652.7" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >Humming, built from parts</text>
+<circle cx="636.7" cy="277.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >4 Nov 2026</text>
+<text x="652.7" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >FlashInfer passes ten million lines</text>
+<text x="28.0" y="344.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv: git history, papers and posts, 2006 to 2026.</text>
+</svg>

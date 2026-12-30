@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">One error in the maker&#x27;s own code</title>
+<desc id="d">DeepSeek&#x27;s demo code for V3.2-Exp held an error in the position code from 29 September to 17 November 2025. SGLang and TensorRT-LLM repaired their copies on 18 November and vLLM on 19 November.</desc>
+<defs></defs>
+<rect width="960" height="300" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >When the recipe is wrong, every kitchen is wrong</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >An error in the position code of DeepSeek V3.2-Exp, 2025</text>
+<text x="28.0" y="104.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >DeepSeek&#x27;s demo code</text>
+<rect x="190.0" y="84.0" width="666.4" height="28.0" rx="4" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="202.0" y="103.0" font-size="12.5" fill="#191919" text-anchor="start" >wrong for 49 days</text>
+<text x="28.0" y="144.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >SGLang</text>
+<rect x="285.2" y="124.0" width="584.8" height="28.0" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" ></rect>
+<text x="297.2" y="143.0" font-size="12.5" fill="#191919" text-anchor="start" >wrong for 43 days</text>
+<text x="28.0" y="184.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >TensorRT-LLM</text>
+<rect x="530.0" y="164.0" width="340.0" height="28.0" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" ></rect>
+<text x="542.0" y="183.0" font-size="12.5" fill="#191919" text-anchor="start" >wrong for 25 days</text>
+<text x="28.0" y="224.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >vLLM</text>
+<rect x="203.6" y="204.0" width="680.0" height="28.0" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" ></rect>
+<text x="215.6" y="223.0" font-size="12.5" fill="#191919" text-anchor="start" >wrong for 50 days</text>
+<path d="M190.0,78.0 L190.0,250.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 3" />
+<text x="190.0" y="266.0" font-size="12" fill="#555555" text-anchor="middle" >29 September</text>
+<path d="M856.4,78.0 L856.4,250.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4 3" />
+<text x="856.4" y="266.0" font-size="12" fill="#555555" text-anchor="middle" >17 November</text>
+<text x="28.0" y="288.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: DeepSeek&#x27;s model card and git histories of the three engines, 2025. Bars of the engines start when their main code first ran the model.</text>
+</svg>

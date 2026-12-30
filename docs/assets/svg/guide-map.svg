@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 466" width="960" height="466" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Compare inside one row, never across rows</title>
+<desc id="d">Three rows. Conductors: Dynamo, llm-d, Ray Serve and KServe. Engines: vLLM, SGLang, TensorRT-LLM and llama.cpp. Shared notes: each engine&#x27;s own store, LMCache and Mooncake Store.</desc>
+<defs><marker id="a6a4ce2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker></defs>
+<rect width="960" height="466" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Compare inside one row, never across rows</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each row does another job. Asking whether Dynamo is faster than vLLM is asking whether a conductor plays louder than a violin</text>
+<rect x="28.0" y="80.0" width="904.0" height="76.8" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="42.0" y="114.9" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Conductors</text>
+<text x="42.0" y="133.1" font-size="12" fill="#555555" text-anchor="start" >many servers</text>
+<rect x="206.0" y="90.0" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="321.0" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >NVIDIA Dynamo</text>
+<text x="321.0" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >routes, plans, splits</text>
+<rect x="448.0" y="90.0" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="563.0" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >llm-d</text>
+<text x="563.0" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >the same for Kubernetes</text>
+<rect x="690.0" y="90.0" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="805.0" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Ray Serve, KServe</text>
+<text x="805.0" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >start, watch and scale any model</text>
+<path d="M258.0,158.8 L258.0,200.8" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="270.0" y="184.8" font-size="12.5" fill="#555555" text-anchor="start" >requests</text>
+<path d="M880.0,200.8 L880.0,158.8" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="868.0" y="184.8" font-size="12.5" fill="#555555" text-anchor="end" >load, notes held</text>
+<rect x="28.0" y="202.8" width="904.0" height="92.7" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="42.0" y="237.7" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Engines</text>
+<text x="42.0" y="255.8" font-size="12" fill="#555555" text-anchor="start" >one server, or one group</text>
+<text x="42.0" y="271.7" font-size="12" fill="#555555" text-anchor="start" >of chips</text>
+<rect x="206.0" y="212.8" width="169.5" height="72.7" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="290.8" y="235.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >vLLM</text>
+<text x="290.8" y="255.2" font-size="12" fill="#555555" text-anchor="middle" >widest choice of chips</text>
+<text x="290.8" y="271.0" font-size="12" fill="#555555" text-anchor="middle" >and models</text>
+<rect x="387.5" y="212.8" width="169.5" height="72.7" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="472.2" y="235.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >SGLang</text>
+<text x="472.2" y="255.2" font-size="12" fill="#555555" text-anchor="middle" >very large models,</text>
+<text x="472.2" y="271.0" font-size="12" fill="#555555" text-anchor="middle" >training</text>
+<rect x="569.0" y="212.8" width="169.5" height="72.7" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="653.8" y="243.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >TensorRT-LLM</text>
+<text x="653.8" y="263.1" font-size="12" fill="#555555" text-anchor="middle" >NVIDIA&#x27;s chips only</text>
+<rect x="750.5" y="212.8" width="169.5" height="72.7" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="835.2" y="243.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >llama.cpp</text>
+<text x="835.2" y="263.1" font-size="12" fill="#555555" text-anchor="middle" >one person&#x27;s computer</text>
+<path d="M258.0,297.5 L258.0,339.5" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="270.0" y="323.5" font-size="12.5" fill="#555555" text-anchor="start" >old notes</text>
+<path d="M880.0,339.5 L880.0,297.5" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="868.0" y="323.5" font-size="12.5" fill="#555555" text-anchor="end" >notes that return</text>
+<rect x="28.0" y="341.5" width="904.0" height="76.8" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="42.0" y="376.4" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Shared notes</text>
+<text x="42.0" y="394.6" font-size="12" fill="#555555" text-anchor="start" >memory outside the chip</text>
+<rect x="206.0" y="351.5" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="321.0" y="374.4" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >The engine&#x27;s own</text>
+<text x="321.0" y="393.9" font-size="12" fill="#555555" text-anchor="middle" >the first thing to try</text>
+<rect x="448.0" y="351.5" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="563.0" y="374.4" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >LMCache</text>
+<text x="563.0" y="393.9" font-size="12" fill="#555555" text-anchor="middle" >between engines and disks</text>
+<rect x="690.0" y="351.5" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="805.0" y="374.4" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Mooncake Store</text>
+<text x="805.0" y="393.9" font-size="12" fill="#555555" text-anchor="middle" >one pool for a cluster</text>
+<text x="28.0" y="454.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: pages 3.1 to 3.7 of this book, December 2026. Simplified: some engines can also split and route by themselves.</text>
+</svg>

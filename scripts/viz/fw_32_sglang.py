@@ -16,7 +16,7 @@ V = "SGLang v1.0.1, commit 48602b7 (18 December 2026)"
 def timeline():
     P, G, X, M = C.COMPUTE, C.GOOD, C.BAD, C.MONEY
     column_timeline("svg/sglang-timeline.svg", "A language that became an engine, and an engine that became a company", "Blue: code. Green: adoption. Red: dropped or broken. Orange: money.", "Timeline of SGLang from October 2023 to December 2026.",
-                    [("b07-ms-repo23", "First commit, at Stanford and Berkeley", P), ("h-radixattention23", "Paper: keep all notes in one tree", P), ("b07-ms-blog24", "Public launch, as a language", P), ("f32-ms-serving24", "Now calls itself a serving framework", P), ("c21-ms-sgl-overlap24", "The chip no longer waits for the processor", P), ("f32-ms-fcfs25", "The paper's queue order is switched off", X),
+                    [("b07-ms-repo23", "First commit, at Stanford and Berkeley", P), ("h-radixattention23", "Paper: keep all notes in one tree", P), ("b07-ms-blog24", "Public launch, as a language", P), ("c319-2-ms-readme24", "Now calls itself a serving framework", P), ("c21-ms-sgl-overlap24", "The chip no longer waits for the processor", P), ("f32-ms-fcfs25", "The paper's queue order is switched off", X),
                      ("h-lmsysep25", "Rebuilds DeepSeek's layout on 96 chips", G), ("f32-ms-slime25", "A training program built on SGLang alone", G), ("h-radixark26", "RadixArk raises $100 million", M), ("f32-ms-lang26", "The language is marked as no longer maintained", X), ("f32-ms-rusttree26", "The tree runs in Rust by default", P), ("f32-ms-cf26", "Cloudflare discloses a leak between customers", X),
                      ("f32-ms-summit26", "A consortium of nine companies", G), ("f32-ms-v1", "Version 1.0", P)], "Source: data/milestones.csv: git history, package index, project and company posts, 2023 to 2026.")
 
@@ -112,7 +112,7 @@ def machines():
 
 
 def rivals():
-    NAME = {"DeepSeek-V4.1-Flash": "DeepSeek V4.1 Flash", "MiniMax-M3.1-Flash": "MiniMax M3.1", "DeepSeek-V4-Pro": "DeepSeek V4 Pro", "Kimi-K3.1-Pro": "Kimi K3.1 Pro"}; r = calc("sglang_vllm_pairs.csv"); mid = lambda q: float(q["middle_ratio"])
+    NAME = {"DeepSeek-V4.1-Flash": "DeepSeek V4.1 Flash", "MiniMax-M3.1-Flash": "MiniMax M3.1 Flash", "DeepSeek-V4-Pro": "DeepSeek V4 Pro", "Kimi-K3.1-Pro": "Kimi K3.1 Pro"}; r = calc("sglang_vllm_pairs.csv"); mid = lambda q: float(q["middle_ratio"])
     rows = sorted((q for q in r if q["layout"] == "split"), key=mid, reverse=True) + sorted((q for q in r if q["layout"] != "split"), key=mid, reverse=True); n = sum(q["layout"] == "split" for q in r)
     fig, ax = K.figure("No winner, but a pattern: vLLM on one server, SGLang with the split", "SGLang's output divided by vLLM's on the same chip, at the low, middle and high end of the shared speeds. All 31 pairs", h=9.2, left=.3, bottom=.085, right=.96, top=.905); say = []
     for i, q in enumerate(rows[::-1]):

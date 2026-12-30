@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 476" width="960" height="476" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">One job, three parts, and only the middle one repeats</title>
+<desc id="d">A request passes a queue, the prompt reader once, the main model 49 times and the pixel part once. For MiniMax H3 the prompt reader is 41% of the weights and 0.1% of the time.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker></defs>
+<rect width="960" height="476" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >One job, three parts, and only the middle one repeats</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >No tokens, no waiting line inside the batch, and the length of the job is known before it starts</text>
+<rect x="28.0" y="96.0" width="118.0" height="74.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="87.0" y="119.7" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Queue</text>
+<text x="87.0" y="139.3" font-size="12" fill="#555555" text-anchor="middle" >takes the first</text>
+<text x="87.0" y="155.1" font-size="12" fill="#555555" text-anchor="middle" >job, alone</text>
+<rect x="176.0" y="96.0" width="176.0" height="74.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="264.0" y="127.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Read the prompt</text>
+<text x="264.0" y="147.2" font-size="12" fill="#555555" text-anchor="middle" >a language model, once</text>
+<path d="M148.0,133.0 L174.0,133.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="386.0" y="96.0" width="260.0" height="74.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="516.0" y="119.7" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Clean the noise</text>
+<text x="516.0" y="139.3" font-size="12" fill="#555555" text-anchor="middle" >the whole model over the whole picture,</text>
+<text x="516.0" y="155.1" font-size="12" fill="#555555" text-anchor="middle" >20 to 50 times</text>
+<path d="M354.0,133.0 L384.0,133.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="680.0" y="96.0" width="150.0" height="74.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="755.0" y="127.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Make pixels</text>
+<text x="755.0" y="147.2" font-size="12" fill="#555555" text-anchor="middle" >a small model, once</text>
+<path d="M648.0,133.0 L678.0,133.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="860.0" y="96.0" width="72.0" height="74.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="896.0" y="137.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >File</text>
+<path d="M832.0,133.0 L858.0,133.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<path d="M610,172 C610,206 422,206 422,174" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a257de0)" />
+<text x="516.0" y="218.0" font-size="12.5" fill="#555555" text-anchor="middle" >again, with a little less noise</text>
+<text x="28.0" y="254.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >The same three parts of MiniMax H3, a model for clips</text>
+<text x="28.0" y="284.0" font-size="13" fill="#555555" text-anchor="start" >Share of the weights in memory</text>
+<rect x="28.0" y="294.0" width="370.5" height="34.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="213.8" y="316.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >prompt reader 41%</text>
+<rect x="399.5" y="294.0" width="494.4" height="34.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="647.2" y="316.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >main model 55%</text>
+<rect x="894.9" y="294.0" width="35.2" height="34.0" rx="3" fill="#8a8a8a" stroke="none" stroke-width="1.5" ></rect>
+<text x="927.1" y="344.0" font-size="12" fill="#555555" text-anchor="end" >pixels 4%</text>
+<text x="28.0" y="366.0" font-size="13" fill="#555555" text-anchor="start" >Share of the time for one clip</text>
+<rect x="28.0" y="376.0" width="1.5" height="34.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="28.9" y="376.0" width="821.6" height="34.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="440.2" y="398.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >main model 91%</text>
+<rect x="851.5" y="376.0" width="79.5" height="34.0" rx="3" fill="#8a8a8a" stroke="none" stroke-width="1.5" ></rect>
+<text x="928.0" y="426.0" font-size="12" fill="#555555" text-anchor="end" >pixels, file and the rest 9%</text>
+<text x="28.0" y="426.0" font-size="12" fill="#555555" text-anchor="start" >prompt reader: 0.1%</text>
+<text x="28.0" y="464.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: SGLang cookbook (weights) and vLLM post of 1 September 2026 (time, eight B300, 56.9 seconds); data/calc/media_stage_share.csv.</text>
+</svg>

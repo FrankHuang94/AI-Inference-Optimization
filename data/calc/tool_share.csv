@@ -1,0 +1,13 @@
+study,date,tool_share_pct,of_what
+"TraceLab: real use of Claude Code and Codex, 43 developers",2026-06,59.8,response time of a request
+"FreeInference: real use, 13 programs, 12,002 sessions",2026-12,43.7,session time without waiting for people (our division)
+"SWE-agent on APPS, small server",2025-11,38,whole task
+"SWE-agent on BigCodeBench, small server",2025-11,25,whole task
+SWE-bench Verified (TomasuLLM paper),2026-09,35,whole task
+Terminal-Bench 2.0 (TomasuLLM paper),2026-09,40,whole task
+SWE-Marathon (TomasuLLM paper),2026-09,24,whole task
+"Three coding tests (Korea University, Microsoft)",2026-10,39,"whole task, average"
+Web search (same),2026-10,10.5,whole task; another 49% waits for web services
+Questions over documents (same),2026-10,62,"whole task, average"
+Desktop control (AgentSysBench),2026-08,70,"""over 70%"", sandbox alone"
+Research agent with experiments (AgentSysBench),2026-08,90,"""90%"", experiments"

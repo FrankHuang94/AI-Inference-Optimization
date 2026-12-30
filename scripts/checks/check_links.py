@@ -13,6 +13,10 @@ pins = {}                                # one repository can hold several frame
 for f in rows("frameworks.csv"):
     if f["pinned_commit"]:
         pins.setdefault(f["repo_url"].rstrip("/").lower(), set()).add(f["pinned_commit"])
+# Old versions that a case study quotes on purpose. Name the version in the text beside the link.
+HISTORIC = {"0b3ba88f165976e77ca5e6a7a3f5bba4562b80af": "vLLM 0.22.0, case 3.19.1", "2ccd9fd8c5331ee5bd53185772d7ed615a3a8c30": "SGLang 0.1.3, case 3.19.2",
+            "bde25e62b33b05113519e5dbf75abda06a03328e": "TGI 1.0.0, case 3.19.3", "v3.0.0": "TGI 3.0.0, page 3.16 and case 3.19.3",
+            "986edc858a13d92aa9bd2731710bd95e9e5c672d": "vLLM repair of May 2026, case 3.19.5", "c188749bcdaa2c72cc3c8a4a28e722af2abc4bb8": "vLLM change 35850, case 3.19.6"}
 OLD = ["ai_inference_claude", "vllm_sglang_claude", "model_quantization_claude", "ML_AI_Algorithm_Calude_Sonet_5",
        "datacenter_networking_claude", "nvidia_deep_dive_claude", "custom_asic_claude_opus"]
 files = [p for p in ROOT.rglob("*.md") if ".git" not in p.parts and p.name != "BUILD_SPEC_inference.md" and "node_modules" not in p.parts]
@@ -44,7 +48,7 @@ for f in files:
             if g and g.group(1) in OLD and g.group(2) != "HEAD":
                 r.err(f"{rel}: link earlier repos with /blob/HEAD/: {u}")
             g = re.match(r"(https://github\.com/[^/]+/[^/]+)/(?:blob|tree)/([^/]+)/", u)
-            if g and g.group(1).lower() in pins and g.group(2) not in pins[g.group(1).lower()]:
+            if g and g.group(1).lower() in pins and g.group(2) not in pins[g.group(1).lower()] and g.group(2) not in HISTORIC:
                 r.err(f"{rel}: source link is not at the pinned commit: {u}")
         elif u.startswith("mailto:"):
             r.err(f"{rel}: mailto link")

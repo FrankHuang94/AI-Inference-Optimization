@@ -1,0 +1,16 @@
+source,maker,how_it_comes_in,link
+FlashInfer,FlashInfer project,package,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/requirements/cuda.txt
+cuDNN's front end,NVIDIA,package,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/requirements/cuda.txt
+CuTe (CUTLASS in Python),NVIDIA,package,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/requirements/cuda.txt
+QuACK,not stated in the file,package,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/requirements/cuda.txt
+TokenSpeed-MLA,LightSeek (address of the package),package,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/requirements/cuda.txt
+Humming,vLLM project with Ant Group,package,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/requirements/cuda.txt
+TileLang,Tile-AI,package,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/requirements/cuda.txt
+FlashAttention,"Colfax, Meta, NVIDIA, Princeton, Together AI and others",built from source,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/cmake/external_projects/vllm_flash_attn.cmake
+DeepGEMM,DeepSeek,built from source,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/cmake/external_projects/deepgemm.cmake
+FlashMLA,DeepSeek,built from source,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/cmake/external_projects/flashmla.cmake
+DeepSelect,DeepSeek,built from source,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/cmake/external_projects/deepselect.cmake
+FlashKDA,Moonshot AI,built from source,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/cmake/external_projects/flashkda.cmake
+MSA,MiniMax,built from source,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/cmake/external_projects/fmha_sm100.cmake
+tml-fa4,not stated in the file,built from source,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/cmake/external_projects/tml_fa4.cmake
+triton_kernels,"OpenAI, in the Triton project",built from source,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/cmake/external_projects/triton_kernels.cmake

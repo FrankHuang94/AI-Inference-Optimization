@@ -1,0 +1,18 @@
+test,together,throughput_times_one_by_one
+GLM-Image writing part,1,1.0
+GLM-Image cleaning part,1,1.0
+GLM-Image writing part,2,1.92
+GLM-Image cleaning part,2,0.95
+GLM-Image writing part,4,3.58
+GLM-Image cleaning part,4,0.82
+GLM-Image writing part,8,6.3
+GLM-Image cleaning part,8,0.87
+GLM-Image writing part,16,11.1
+GLM-Image cleaning part,16,0.9
+GLM-Image writing part,32,19.66
+GLM-Image cleaning part,32,0.93
+"MiniMax H3 video, 2 H100, 672x384, 209 frames, 30 steps (vLLM-Omni recipe)",4,0.96
+"FLUX.3 picture, 1 GB300, 1024x1024, 50 steps (SGLang cookbook)",2,1.03
+"FLUX.3 picture, 1 GB300, 512x512, 8 steps",2,2.0
+"Qwen-Image, 1 H100, 512x512, 20 steps (vLLM-Omni report, table 9)",8,1.97
+"Qwen3-TTS speech, 1 H200, default voice, fused profile (same report, table 8)",64,39.24

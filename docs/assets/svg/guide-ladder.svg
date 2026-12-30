@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Seven questions in order</title>
+<desc id="d">Is it for one person, on one computer? llama.cpp, or a program built on it.; Which chips do you have? NVIDIA only: every engine is open to you. AMD: vLLM or SGLang. Google or Amazon: a version made for that chip.; Is the model new, or rare? The engine that the model&#x27;s maker names, if it names one, at that version.; Does one server carry the load? Test vLLM first, then SGLang with the same settings. No conductor.; Does it need many servers? Add a conductor: llm-d if you run Kubernetes, Dynamo for NVIDIA racks. Start with routing alone.; Do users come back after minutes or hours? First the engine&#x27;s own store, then LMCache or Mooncake.; Is it one fixed model at a large scale? Now test TensorRT-LLM, too, and splitting reading from writing.</desc>
+<defs><marker id="aa9a9a9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a9a9a9"/></marker></defs>
+<rect width="960" height="580" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Seven questions, in this order</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Speed comes late in the list, because the first four questions usually leave one or two engines</text>
+<circle cx="50.0" cy="106.0" r="16" fill="#191919" stroke="none" stroke-width="1.5" ></circle>
+<text x="50.0" y="111.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700" >1</text>
+<text x="80.0" y="102.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Is it for one person, on one</text>
+<text x="80.0" y="120.5" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >computer?</text>
+<rect x="336.0" y="80.0" width="430.0" height="52.0" rx="8" fill="#dcf0df" stroke="none" stroke-width="1.5" ></rect>
+<text x="348.0" y="111.0" font-size="13" fill="#191919" text-anchor="start" >llama.cpp, or a program built on it</text>
+<text x="782.0" y="111.0" font-size="12.5" fill="#555555" text-anchor="start" >Page 3.7</text>
+<path d="M50.0,130.0 L50.0,151.0" fill="none" stroke="#a9a9a9" stroke-width="2" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<circle cx="50.0" cy="172.0" r="16" fill="#191919" stroke="none" stroke-width="1.5" ></circle>
+<text x="50.0" y="177.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<text x="80.0" y="177.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Which chips do you have?</text>
+<rect x="336.0" y="146.0" width="430.0" height="52.0" rx="8" fill="#dcf0df" stroke="none" stroke-width="1.5" ></rect>
+<text x="348.0" y="168.5" font-size="13" fill="#191919" text-anchor="start" >NVIDIA only: every engine is open to you. AMD: vLLM or SGLang.</text>
+<text x="348.0" y="185.7" font-size="13" fill="#191919" text-anchor="start" >Google or Amazon: a version made for that chip</text>
+<text x="782.0" y="177.0" font-size="12.5" fill="#555555" text-anchor="start" >Page 3.14</text>
+<path d="M50.0,196.0 L50.0,217.0" fill="none" stroke="#a9a9a9" stroke-width="2" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<circle cx="50.0" cy="238.0" r="16" fill="#191919" stroke="none" stroke-width="1.5" ></circle>
+<text x="50.0" y="243.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700" >3</text>
+<text x="80.0" y="243.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Is the model new, or rare?</text>
+<rect x="336.0" y="212.0" width="430.0" height="52.0" rx="8" fill="#dcf0df" stroke="none" stroke-width="1.5" ></rect>
+<text x="348.0" y="234.5" font-size="13" fill="#191919" text-anchor="start" >The engine that the model&#x27;s maker names, if it names one, at</text>
+<text x="348.0" y="251.7" font-size="13" fill="#191919" text-anchor="start" >that version</text>
+<text x="782.0" y="243.0" font-size="12.5" fill="#555555" text-anchor="start" >Case 3.19.5</text>
+<path d="M50.0,262.0 L50.0,283.0" fill="none" stroke="#a9a9a9" stroke-width="2" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<circle cx="50.0" cy="304.0" r="16" fill="#191919" stroke="none" stroke-width="1.5" ></circle>
+<text x="50.0" y="309.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700" >4</text>
+<text x="80.0" y="309.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Does one server carry the load?</text>
+<rect x="336.0" y="278.0" width="430.0" height="52.0" rx="8" fill="#dcf0df" stroke="none" stroke-width="1.5" ></rect>
+<text x="348.0" y="300.5" font-size="13" fill="#191919" text-anchor="start" >Test vLLM first, then SGLang with the same settings. No</text>
+<text x="348.0" y="317.7" font-size="13" fill="#191919" text-anchor="start" >conductor</text>
+<text x="782.0" y="309.0" font-size="12.5" fill="#555555" text-anchor="start" >Pages 3.1 and 3.2</text>
+<path d="M50.0,328.0 L50.0,349.0" fill="none" stroke="#a9a9a9" stroke-width="2" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<circle cx="50.0" cy="370.0" r="16" fill="#191919" stroke="none" stroke-width="1.5" ></circle>
+<text x="50.0" y="375.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700" >5</text>
+<text x="80.0" y="375.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Does it need many servers?</text>
+<rect x="336.0" y="344.0" width="430.0" height="52.0" rx="8" fill="#dcf0df" stroke="none" stroke-width="1.5" ></rect>
+<text x="348.0" y="366.5" font-size="13" fill="#191919" text-anchor="start" >Add a conductor: llm-d if you run Kubernetes, Dynamo for NVIDIA</text>
+<text x="348.0" y="383.7" font-size="13" fill="#191919" text-anchor="start" >racks. Start with routing alone</text>
+<text x="782.0" y="375.0" font-size="12.5" fill="#555555" text-anchor="start" >Pages 3.4 and 3.5</text>
+<path d="M50.0,394.0 L50.0,415.0" fill="none" stroke="#a9a9a9" stroke-width="2" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<circle cx="50.0" cy="436.0" r="16" fill="#191919" stroke="none" stroke-width="1.5" ></circle>
+<text x="50.0" y="441.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700" >6</text>
+<text x="80.0" y="432.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Do users come back after</text>
+<text x="80.0" y="450.5" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >minutes or hours?</text>
+<rect x="336.0" y="410.0" width="430.0" height="52.0" rx="8" fill="#dcf0df" stroke="none" stroke-width="1.5" ></rect>
+<text x="348.0" y="441.0" font-size="13" fill="#191919" text-anchor="start" >First the engine&#x27;s own store, then LMCache or Mooncake</text>
+<text x="782.0" y="441.0" font-size="12.5" fill="#555555" text-anchor="start" >Page 3.6</text>
+<path d="M50.0,460.0 L50.0,481.0" fill="none" stroke="#a9a9a9" stroke-width="2" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<circle cx="50.0" cy="502.0" r="16" fill="#191919" stroke="none" stroke-width="1.5" ></circle>
+<text x="50.0" y="507.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700" >7</text>
+<text x="80.0" y="498.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Is it one fixed model at a large</text>
+<text x="80.0" y="516.5" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >scale?</text>
+<rect x="336.0" y="476.0" width="430.0" height="52.0" rx="8" fill="#dcf0df" stroke="none" stroke-width="1.5" ></rect>
+<text x="348.0" y="507.0" font-size="13" fill="#191919" text-anchor="start" >Now test TensorRT-LLM, too, and splitting reading from writing</text>
+<text x="782.0" y="507.0" font-size="12.5" fill="#555555" text-anchor="start" >Page 3.3, card 2.8</text>
+<text x="28.0" y="568.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: our reading of pages 3.1 to 3.7, December 2026. Not advice for a particular buyer.</text>
+</svg>

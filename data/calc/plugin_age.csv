@@ -1,0 +1,19 @@
+plugin,chip,maker,repo,newest_stable,plugin_date,last_commit,first_commit,targets_vllm,target_read_in,vllm_version_date,minor_versions_behind,age_of_engine_days,catch_up_days,authors_12m,commits_12m,commits_since_oct,commits_claude_coauthor_12m,python_lines,c_family_lines
+metal,Apple M series,vLLM community,vllm-project/vllm-metal,v0.36.0.post1,2026-12-28,2026-12-31,2025-12-12,0.36.0,tag name,2026-12-25,0,5,3,139,1066,477,33,51084,11996
+tpu-inference,Google TPU (JAX),Google,vllm-project/tpu-inference,v0.35.0,2026-12-11,2026-12-30,2025-05-09,0.35.0,tag name,2026-12-08,1,22,3,151,3177,407,5,161192,0
+torchtpu,Google TPU (PyTorch),Google and Inferact,vllm-project/vllm-torchtpu,v0.34.0,2026-12-02,2026-12-30,2025-05-09,0.34.0,tag name; pyproject.toml,2026-11-16,2,44,16,187,2544,1170,126,254852,0
+gaudi,Intel Gaudi 3,Intel,vllm-project/vllm-gaudi,v0.33.0,2026-12-04,2026-12-23,2025-06-25,0.33.0,docs/getting_started/compatibility_matrix.md,2026-11-02,3,58,32,85,668,183,47,45655,0
+tt,Tenstorrent,Tenstorrent,tenstorrent/vllm-tt-plugin,compat/vllm-0.33.0,2026-12-04,2026-12-21,2026-05-04,0.33.0,tag name,2026-11-02,3,58,32,27,211,108,118,28000,0
+neuron,AWS Trainium 2 and 3,AWS,vllm-project/vllm-neuron,v0.32.0.1.4.0,2026-12-17,2026-12-18,2025-07-08,0.32.0,tag name,2026-10-18,4,73,60,11,147,147,0,433997,0
+metax,MetaX C series,MetaX,MetaX-MACA/vLLM-metax,v0.32.0,2026-12-16,2026-12-29,2025-06-19,0.32.0,tag name; README,2026-10-18,4,73,59,19,500,207,0,99335,55872
+flagos,many (FlagOS),BAAI,flagos-ai/vllm-plugin-FL,v0.5.0,2026-12-24,2026-12-24,2025-11-24,0.32.0,README,2026-10-18,4,73,67,41,196,40,2,84835,62
+iluvatar,Iluvatar CoreX,Iluvatar,Deep-Spark/vllm-iluvatar,v0.31.0,2026-11-30,2026-12-29,2026-05-19,0.31.0,version.json,2026-10-05,5,86,56,43,908,663,0,152470,3174
+rbln,Rebellions ATOM and REBEL,Rebellions,PyPI vllm-rbln,0.12.1,2026-12-18,,,0.31.0,PyPI requires_dist: vllm==0.31.0+empty,2026-10-05,5,86,74,,,,,,
+ascend,Huawei Ascend,Huawei,vllm-project/vllm-ascend,v0.30.0.post2,2026-12-08,2026-12-30,2025-01-29,0.30.0,tag name,2026-09-22,6,99,77,863,6937,3175,54,346859,340687
+kunlun,Baidu Kunlun P800,Baidu,baidu/vLLM-Kunlun,v0.28.0,2026-12-23,2026-12-15,2025-12-10,0.28.0,tag name,2026-08-26,8,126,119,48,262,57,6,60529,322
+musa,Moore Threads S5000,Moore Threads,MooreThreads/vllm-musa,v0.28.0,2026-11-03,2026-12-29,2026-03-20,0.28.0,third_party/PINS,2026-08-26,8,126,69,14,418,219,29,38293,1525
+hygon,Hygon HCU,Hygon,HYGON-AI/vllm-plugin-das,v0.28.1,2026-11-27,2026-12-30,2026-04-02,0.28.0,tag name (0.28.1 has no vLLM twin on PyPI),2026-08-26,8,126,93,47,636,316,10,150410,2608
+spyre,IBM Spyre,IBM,vllm-project/vllm-spyre,v2.6.3,2026-10-01,2026-12-21,2025-01-22,0.28.0,"pyproject.toml: vllm>=0.26.0,<0.28.1",2026-08-26,8,126,36,31,226,1,3,11300,0
+qaic,Qualcomm Cloud AI 100,Qualcomm,qualcomm/vllm-qaic,v1.23.4,2026-11-13,2026-12-18,2026-06-19,0.23.0,README and pyproject.toml,2026-06-13,13,200,153,20,121,76,14,15610,2646
+sophgo,Sophgo SG2260,Sophgo,sophgo/vllm-tpu,HEAD,,2025-12-17,2025-12-17,0.11.0,README,2025-10-04,25,452,,0,0,0,0,15879,0
+mlu,Cambricon MLU370 and later,Cambricon,Cambricon/vllm-mlu,HEAD,,2026-05-11,2026-04-24,,not stated; no tag,,,,,2,2,0,0,36993,389

@@ -11,7 +11,7 @@
 | `as_of` | The date the fact was true or published |
 | `retrieved` | The date we opened the source |
 | `evidence` | A to E, see [evidence rules](evidence-rules.md) |
-| `notes` | Conflicts, missing conditions, exact wording |
+| `notes` | Conflicts, missing conditions, exact wording. A file named here must exist in this repository |
 
 Dates are ISO: `2026-12-29`, or `2026-12` or `2026` when the source gives no more. An empty cell means unknown. Never guess.
 
@@ -44,6 +44,7 @@ Dates are ISO: `2026-12-29`, or `2026-12` or `2026` when the source gives no mor
 | `workloads.csv` | one measured fact about traffic | median and mean differ widely; `population` says whose traffic |
 | `audit_pages.csv`, `audit_findings.csv` | a page of an earlier repo; one wrong, outdated or unsourced statement | the audit page is built from these by `make audit` |
 | `visuals.csv` | a picture | `viewed` is the date someone looked at the rendered result |
+| `calc/*.csv` | one count or reading behind a single page, for example lines counted in source code or points of a public benchmark | no common columns; the page, or the source line of its picture, names the file and says how it was made |
 | `calc/*.json` | output of a calculation script | rebuilt by `make calc`, never edited by hand |
 | `outline.yml` | the page list | `status` drives the navigation and the checks |
 | `templates.yml` | what each page type must contain | headings, pictures, word range |

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 352" width="960" height="352" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The same plan three times</title>
+<desc id="d">Engine: first code 22 October 2024, announced as an option 27 January 2025, default 18 March 2025, old one deleted 4 October 2025, 347 days. Model runner: 21 November 2025, 24 March, 29 May and 16 November 2026, 360 days. Web server: proposed 24 April 2026, an option since 29 May, still open.</desc>
+<defs></defs>
+<rect width="960" height="352" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The same plan three times, and each round takes about a year</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >New code beside the old one, then an option, then the default, then the old code is deleted</text>
+<path d="M277.2,78.0 L277.2,268.0" fill="none" stroke="#e4e6ea" stroke-width="1.2" stroke-linejoin="round" />
+<text x="277.2" y="286.0" font-size="12" fill="#555555" text-anchor="middle" >Jan 2025</text>
+<path d="M429.2,78.0 L429.2,268.0" fill="none" stroke="#e4e6ea" stroke-width="1.2" stroke-linejoin="round" />
+<text x="429.2" y="286.0" font-size="12" fill="#555555" text-anchor="middle" >Jul 2025</text>
+<path d="M583.6,78.0 L583.6,268.0" fill="none" stroke="#e4e6ea" stroke-width="1.2" stroke-linejoin="round" />
+<text x="583.6" y="286.0" font-size="12" fill="#555555" text-anchor="middle" >Jan 2026</text>
+<path d="M735.5,78.0 L735.5,268.0" fill="none" stroke="#e4e6ea" stroke-width="1.2" stroke-linejoin="round" />
+<text x="735.5" y="286.0" font-size="12" fill="#555555" text-anchor="middle" >Jul 2026</text>
+<path d="M890.0,78.0 L890.0,268.0" fill="none" stroke="#e4e6ea" stroke-width="1.2" stroke-linejoin="round" />
+<text x="890.0" y="286.0" font-size="12" fill="#555555" text-anchor="middle" >Jan 2027</text>
+<text x="28.0" y="116.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >The engine</text>
+<rect x="217.6" y="92.0" width="81.4" height="34.0" rx="0" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="299.1" y="92.0" width="42.0" height="34.0" rx="0" fill="#e3effc" stroke="none" stroke-width="1.5" ></rect>
+<rect x="341.0" y="92.0" width="167.9" height="34.0" rx="0" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="516.9" y="115.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >347 days</text>
+<text x="28.0" y="176.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >The model runner</text>
+<rect x="549.2" y="152.0" width="103.2" height="34.0" rx="0" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="652.4" y="152.0" width="55.4" height="34.0" rx="0" fill="#e3effc" stroke="none" stroke-width="1.5" ></rect>
+<rect x="707.8" y="152.0" width="143.5" height="34.0" rx="0" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="859.4" y="175.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >360 days</text>
+<text x="28.0" y="236.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >The web server, in</text>
+<text x="28.0" y="253.8" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Rust</text>
+<rect x="678.5" y="212.0" width="29.4" height="34.0" rx="0" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="707.8" y="212.0" width="180.5" height="34.0" rx="0" fill="#e3effc" stroke="none" stroke-width="1.5" ></rect>
+<text x="798.1" y="234.0" font-size="12.5" fill="#191919" text-anchor="middle" >still open</text>
+<rect x="200.0" y="300.0" width="12.0" height="12.0" rx="3" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<text x="218.0" y="310.0" font-size="12.5" fill="#555555" text-anchor="start" >code beside the old one</text>
+<rect x="381.1" y="300.0" width="12.0" height="12.0" rx="3" fill="#e3effc" stroke="none" stroke-width="1.5" ></rect>
+<text x="399.1" y="310.0" font-size="12.5" fill="#555555" text-anchor="start" >an option</text>
+<rect x="475.1" y="300.0" width="12.0" height="12.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="493.1" y="310.0" font-size="12.5" fill="#555555" text-anchor="start" >the default; the old one still there</text>
+<text x="28.0" y="340.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: vLLM git history and package index, October 2024 to 30 December 2026.</text>
+</svg>

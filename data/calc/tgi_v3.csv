@@ -1,0 +1,13 @@
+run,test,tgi_s,vllm_s,ratio
+"second run, text already read once","8B, 1 L4, short",17.5,19.9,1.14
+"second run, text already read once","8B, 1 L4, long",53,57,1.08
+"second run, text already read once","8B, 4 L4, short",4.8,6,1.25
+"second run, text already read once","8B, 4 L4, long",3.2,12.5,3.91
+"second run, text already read once","70B, 8 H100, short",6.2,7.4,1.19
+"second run, text already read once","70B, 8 H100, long",2,27.5,13.75
+"first run, nothing known","8B, 1 L4, short",19.9,19.9,1.0
+"first run, nothing known","8B, 1 L4, long",49.8,55,1.1
+"first run, nothing known","8B, 4 L4, short",13,12.6,0.97
+"first run, nothing known","8B, 4 L4, long",47,50.3,1.07
+"first run, nothing known","70B, 8 H100, short",7.5,7.6,1.01
+"first run, nothing known","70B, 8 H100, long",12.1,28.3,2.34

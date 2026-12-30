@@ -1,0 +1,3 @@
+version,date,lines,lines_in_files_that_import_pallas,files_that_import_pallas,rule,source
+0.34.0 (release),2026-12-02,254852,,,"Python lines in the package, blank lines left out",data/calc/plugin_age.csv
+a0036b2 (development),2026-12-30,429808,182949,358,"Python lines in the package, blank lines left out; a file counts when any line in it imports from Pallas",vllm-project/vllm-torchtpu git tree

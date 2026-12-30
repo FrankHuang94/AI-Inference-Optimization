@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="960" height="310" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">One reads, one writes: fifteen months</title>
+<desc id="d">Timeline of paired chips from September 2025 to December 2026.</desc>
+<defs></defs>
+<rect width="960" height="310" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >One reads, one writes: fifteen months</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: a chip or a test. Violet: a deal between companies. Green: in service</text>
+<path d="M34.0,92.0 L34.0,235.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >9 Sep 2025</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA announces a chip that only reads</text>
+<circle cx="34.0" cy="137.5" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >24 Dec 2025</text>
+<text x="50.0" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA takes a license to Groq&#x27;s chip</text>
+<circle cx="34.0" cy="184.0" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >13 Mar 2026</text>
+<text x="50.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Trainium reads, Cerebras writes</text>
+<circle cx="34.0" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >16 Mar 2026</text>
+<text x="50.0" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA shows LPX beside Rubin</text>
+<path d="M335.3,92.0 L335.3,235.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >8 Apr 2026</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Intel GPUs read, SambaNova writes</text>
+<circle cx="335.3" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >8 Jul 2026</text>
+<text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >A tester measures SN50 beside older GPUs</text>
+<circle cx="335.3" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >25 Aug 2026</text>
+<text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >OpenAI&#x27;s own chip does both</text>
+<circle cx="335.3" cy="230.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >17 Nov 2026</text>
+<text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >AMD reads, Cerebras writes, in service</text>
+<path d="M636.7,92.0 L636.7,235.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >1 Dec 2026</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA reads, Cerebras writes</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >1 Dec 2026</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >AWS shows its own writing chip</text>
+<circle cx="636.7" cy="184.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >16 Dec 2026</text>
+<text x="652.7" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >GB300 and Cerebras in one service</text>
+<circle cx="636.7" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >21 Dec 2026</text>
+<text x="652.7" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >A pair enters a public benchmark</text>
+<text x="28.0" y="298.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv: company announcements and InferenceX, 2025 and 2026.</text>
+</svg>

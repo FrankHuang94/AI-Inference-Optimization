@@ -2,6 +2,59 @@
 
 What we could not confirm, what conflicts, and what could not be opened. Newest session first.
 
+## Session 7, 30 December 2026
+
+Covers the layer chapters (3.8 to 3.14), the comparison (3.15), measuring (3.16), hardware (3.18) and the framework cases (3.19).
+
+### Claims used on a page with a caution
+
+| Page | Claim | Problem | How the page handles it |
+|---|---|---|---|
+| 3.8 | Why the large engines turned away from their compilers | vLLM gave no reason that we found. NVIDIA gave one for the change to PyTorch, usability, and none for deleting the old way | Said on the page; our reading is marked |
+| 3.8 | vLLM without its compiler, 1.01 to 1.08 times *faster* | The author warns that the results are not stable | `[VERIFY]` |
+| 3.9 | Millions of lines in FlashInfer | Most are compiler output, repeated for each setting | Said in the text and in the source line |
+| 3.10 | Two prices for shrinking a model | Our sums, with one price for a chip hour and two different jobs | The price and the jobs stand beside the result |
+| 3.11 | Seconds of a cold start | NVIDIA's own figures; they changed with version and storage | Both runs are given |
+| 3.12 | Isolation of sandboxes | Sellers' own words; no neutral test | Said on the page |
+| 3.12 | Tools take 60% of an agent's time | True for the sum of all hours in one study, 44% in another. In a typical request it is the reverse | All three stand in the short version |
+| 3.12 | Eleven sandboxes compared | Two of them were larger than the rest | Marked in the picture and the table |
+| 3.13 | Speeds of media engines | Every number comes from a project, a chip maker or a rival | Said on the page, grades C and D |
+| 3.14 | TPU v7 and Trainium3 against a GB300 | The verdict turns with the date of the rival's runs; costs are the tester's estimate; values between two results are the site's curve | Old and new rival runs stand side by side, for each chip and for each dollar |
+| 3.15 | Which engine is faster | The mix of tests changes with the date; best public pairs only | All pairs are drawn, with the middle |
+| 3.16 | 91 public results with a faulty ruler | Read from public logs. The tester was repaired; the wrong results are still in the public history | Dates and rows are named; none is used in the book |
+| 3.18 | A mixed pair against its rivals | Handed in by the seller, marked as preview, no recipe; rivals read from the site's curve. For the GB300 the two nearest results lie far apart | Six cautions beside the table, and a second reading of the rack; grade B |
+| 3.18 | Nearly 17 million tokens a second for each megawatt of a mixed pair | Quoted in a release; rests on 470 W for each writing chip. InferenceX lists 1,018 W and 8.7 million, and 3.7 million at the higher speed | Both stand on the page; grade D and B |
+| 3.18 | NVIDIA's reading chip is back | One analyst | Grade E |
+| 3.19.1 | 71,012 lines removed | Counts titles that name the old engine | "About 71,000" |
+| 3.19.2 | xAI left SGLang | Press reports of a post that we could not open | Grade E |
+| 3.19.2 | Heights of the bars of July 2024 | Read by us from the drawing | Said on the page; grade D |
+| 3.19.3 | The license did not visibly drive people out | Small monthly counts | "Our reading of a small count" |
+| 3.19.4 | Software at $1.5 billion a year | November 2024; nothing newer in six later calls | The date stands beside it |
+| 3.19.4 | Motives | Most were never stated | A picture keeps stated and guessed reasons apart |
+| 3.19.5 | Days to the "last repair" | Found by reading titles; not proof that no other exists | Three limits on the page; grade C |
+| 3.19.6 | 0.07 against NVIDIA's rack of 2026 | A preview; for seven of nine models the software has no public address | Said in the short version, the table and the picture |
+| 3.19.6 | Ratios between AMD and NVIDIA | The mix of tests changed within the year; AMD's early software was not public | Read at equal speed from all public points (`data/calc/amd_curves.csv`); same-test lines are shown apart |
+| 3.19.6 | 127 programs moved by agents | AMD's own count | "AMD's count" |
+
+### Conflicts between sources
+
+- **AMD's default attention in vLLM:** AMD's notes say Triton. The code says `ROCM_ATTN` since 0.19.0. Both were right on their day.
+- **NVIDIA's cold start of one model:** 85.5 seconds in May, 172.8 in November, with other storage and empty caches.
+- **ChatGPT's voice:** LiveKit says that OpenAI uses it. OpenAI describes a service of its own and does not name LiveKit. We print OpenAI's word for today.
+- **InferenceX addresses mix models.** The address for GLM-5.2 also returns GLM-5.3. We separated them by the name in each row.
+- **MLPerf and InferenceX disagree about AMD.** The first runs one old model that the maker has tuned. The second runs public recipes on new models.
+- **Power of the SN50:** about 470 W by a quote in the maker's release, 1,018 W for each writing chip in InferenceX. The page prints both.
+- **NVIDIA's share of changes to vLLM:** 3.1% by address, 4.3% with names and sign-off lines.
+- **AMD test groups:** AMD counts those that pass. SemiAnalysis counts those that can stop a change. Both can be true.
+
+### Could not open
+
+GitHub's web pages (issues and pull requests were read as commit messages, a few through a page reader); posts on X; TechCrunch, CNBC, Axios, HPCwire and Business Wire; Microsoft's posts on Maia; two of NVIDIA's calls; the tester's page behind the SN50 figures per watt; a paper on scaling at preprints.org.
+
+### Not found
+
+A reason for the end of SGLang's language, for the opening of NVIDIA's engine, or for the choice of vLLM in NIM. Anybody who paid for TGI's license. A seller's price for a mixed pair (InferenceX publishes its own cost estimate). A neutral test of media engines, of sandboxes, of cold starts, or of the shrinking tools against each other. A public vLLM plug-in for MTIA, Maia, SN50, Cerebras, LPX or Etched. Any public inference result for the MI455X. The length of early access before a model's release.
+
 ## Session 6, 30 December 2026
 
 Covers the history of the engines (3.0), the deep dives 3.2 to 3.7 and the tiny engine (3.17).

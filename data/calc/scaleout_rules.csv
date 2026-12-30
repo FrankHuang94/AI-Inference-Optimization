@@ -1,0 +1,6 @@
+rule,new_copies_share_pct,first_word_median_s,first_word_p90_s,per_token_ms,first_word_during_scaleup_s
+follow the cache (default),0,6.8,22.7,82,6.0
+forecast of delays (2 runs),73.5,0.185,0.26,39,0.55
+"default, batch capped at 64, limit 2 s",55,10.1,13.9,34,30
+"same, queue counted (2 runs)",72.5,0.35,6.4,35,30
+"ignore the cache, least load",75,0.15,0.18,39,0.7

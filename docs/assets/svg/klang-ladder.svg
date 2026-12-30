@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Five heights at which one can write a kernel</title>
+<desc id="d">One line: PyTorch. You control: Nothing. A library decides.; A loop: Helion, Humming. You control: What is computed. A search finds the rest.; Tiles: Triton, CUDA Tile, TileLang, Pallas. You control: Size and order of the blocks.; Layout and schedule: CUTLASS, CuTe, FlyDSL. You control: Also where every number lies.; Every thread: CUDA C++, HIP, Metal. You control: Everything.</desc>
+<defs></defs>
+<rect width="960" height="372" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The lower you go, the more you control, and the more you must write</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Five heights at which one can write a kernel</text>
+<rect x="28.0" y="84.0" width="176.0" height="42.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.4" ></rect>
+<text x="42.0" y="110.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >One line</text>
+<text x="330.0" y="110.0" font-size="13" fill="#191919" text-anchor="start" >PyTorch</text>
+<text x="610.0" y="110.0" font-size="13" fill="#555555" text-anchor="start" >Nothing. A library decides</text>
+<rect x="28.0" y="134.0" width="202.0" height="42.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.4" ></rect>
+<text x="42.0" y="160.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >A loop</text>
+<text x="330.0" y="160.0" font-size="13" fill="#191919" text-anchor="start" >Helion, Humming</text>
+<text x="610.0" y="160.0" font-size="13" fill="#555555" text-anchor="start" >What is computed. A search finds the rest</text>
+<rect x="28.0" y="184.0" width="228.0" height="42.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.4" ></rect>
+<text x="42.0" y="210.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Tiles</text>
+<text x="330.0" y="210.0" font-size="13" fill="#191919" text-anchor="start" >Triton, CUDA Tile, TileLang, Pallas</text>
+<text x="610.0" y="210.0" font-size="13" fill="#555555" text-anchor="start" >Size and order of the blocks</text>
+<rect x="28.0" y="234.0" width="254.0" height="42.0" rx="8" fill="#257de0" stroke="#257de0" stroke-width="1.4" ></rect>
+<text x="42.0" y="260.0" font-size="13.5" fill="#ffffff" text-anchor="start" font-weight="700" >Layout and schedule</text>
+<text x="330.0" y="260.0" font-size="13" fill="#191919" text-anchor="start" >CUTLASS, CuTe, FlyDSL</text>
+<text x="610.0" y="260.0" font-size="13" fill="#555555" text-anchor="start" >Also where every number lies</text>
+<rect x="28.0" y="284.0" width="280.0" height="42.0" rx="8" fill="#257de0" stroke="#257de0" stroke-width="1.4" ></rect>
+<text x="42.0" y="310.0" font-size="13.5" fill="#ffffff" text-anchor="start" font-weight="700" >Every thread</text>
+<text x="330.0" y="310.0" font-size="13" fill="#191919" text-anchor="start" >CUDA C++, HIP, Metal</text>
+<text x="610.0" y="310.0" font-size="13" fill="#555555" text-anchor="start" >Everything</text>
+<text x="330.0" y="78.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Languages</text>
+<text x="610.0" y="78.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What you decide yourself</text>
+<text x="28.0" y="360.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: documentation of the languages, December 2026; our grouping. Length of the blue bar: how much you must write, not to scale.</text>
+</svg>

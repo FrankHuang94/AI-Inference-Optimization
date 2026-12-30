@@ -4,7 +4,7 @@
 
 A visual, sourced knowledge base. Software comes first: techniques, engines, frameworks and the companies built on them. Chips appear only where they change the software.
 
-> **Status, 30 December 2026: Parts 0, 1 and 2 are written, with one sample page each for Parts 3 and 4.** The rest is planned. See [progress](PROGRESS.md) and the [full contents](docs/README.md).
+> **Status, 30 December 2026: Parts 0 to 3 are written, with one sample page for Part 4.** The rest is planned. See [progress](PROGRESS.md) and the [full contents](docs/README.md).
 
 ## Start here
 
@@ -49,6 +49,22 @@ A visual, sourced knowledge base. Software comes first: techniques, engines, fra
 | [The cache layer](docs/part-3-frameworks/deep-dives/3.06-cache-layer.md) | Why is naming a piece of memory harder than moving it? |
 | [llama.cpp](docs/part-3-frameworks/deep-dives/3.07-llama-cpp-local.md) | How does one free program run models on almost any machine? |
 | [Build a tiny engine](docs/part-3-frameworks/3.17-tiny-engine.md) | What does each idea do when you switch it on, in about 500 lines? |
+| [Compilers](docs/part-3-frameworks/layers/3.08-compilers.md) | Why do the large engines turn away from their compilers? |
+| [Kernels and kernel languages](docs/part-3-frameworks/layers/3.09-kernels.md) | Who writes the innermost programs, and what happens now that machines write them? |
+| [Optimization toolkits](docs/part-3-frameworks/layers/3.10-toolkits.md) | Which free tools shrink a model, and what do they cost in quality and money? |
+| [Orchestration and routing](docs/part-3-frameworks/layers/3.11-orchestration-routing.md) | What happens between "add a server" and the first answer? |
+| [Structured output and agent runtimes](docs/part-3-frameworks/layers/3.12-structured-output-runtimes.md) | Where does an agent's request spend its time when the model is not writing? |
+| [Media frameworks](docs/part-3-frameworks/layers/3.13-media-frameworks.md) | Why do pictures, video and voice need other engines? |
+| [One framework, many chips](docs/part-3-frameworks/layers/3.14-one-framework-many-chips.md) | What does "vLLM runs on chip X" really promise? |
+| [Framework comparison](docs/part-3-frameworks/3.15-comparison-guide.md) | Which engine fits which job, and what do the famous speed claims prove? |
+| [Measuring and debugging performance](docs/part-3-frameworks/3.16-measuring-performance.md) | How can a ruler be wrong, and how do you notice? |
+| [Hardware in one short chapter](docs/part-3-frameworks/3.18-hardware.md) | What must the software do differently for each kind of chip, and why are chips now paired? |
+| [Case: vLLM's redesign](docs/part-3-frameworks/case-studies/01-vllm-history.md) | How do you change the engine while everybody is driving? |
+| [Case: SGLang's language](docs/part-3-frameworks/case-studies/02-sglang-history.md) | What do you keep when you give up your own invention? |
+| [Case: the end of TGI](docs/part-3-frameworks/case-studies/03-tgi-maintenance.md) | What did a license protect, and what did it miss? |
+| [Case: NVIDIA opens its software](docs/part-3-frameworks/case-studies/04-nvidia-opens-software.md) | Why would the richest chip maker feed its engine's rivals? |
+| [Case: a new model on release day](docs/part-3-frameworks/case-studies/05-day-zero-support.md) | How long is it from "supported" to "correct"? |
+| [Case: AMD's software gap](docs/part-3-frameworks/case-studies/06-rocm-amd.md) | Why does the gap open again with every new model? |
 | [Baseten](docs/part-4-companies/deep-dives/baseten.md) | What does an inference company priced at $26B to $30B own that a rival could not copy? |
 
 ## The stories: twelve ideas that made inference cheap
@@ -107,7 +123,7 @@ Revenue always states its type, date and speaker. Reported deals are not called 
 | 0 | Start here | 3 of 3 | 5,500 |
 | 1 | Foundations | 5 of 5 | 9,500 |
 | 2 | Optimization techniques ★ | 40 of 40 | 81,700 |
-| 3 | Frameworks and software systems ★ | 9 of 25 | 60,000 |
+| 3 | Frameworks and software systems ★ | 25 of 25 | 60,000 |
 | 4 | Company landscape ★ | 1 of 35 | 66,100 |
 | 5 | Economics | 0 of 6 | 7,800 |
 | 6 | Synthesis | 0 of 5 | 7,000 |
@@ -130,7 +146,7 @@ Download a page and open it in a browser. All of them work offline.
 - [technique-stacking calculator](docs/interactive/technique-stacking-calculator.html)
 - [breakthrough timeline](docs/interactive/breakthrough-timeline.html)
 
-Eight small [labs](labs) in Python run on a laptop CPU. The [tiny engine](labs/tiny-engine/README.md) runs a real open model. Seven others take seconds and check the same formulas: [roofline](labs/roofline/README.md), [KV cache](labs/kv-cache/README.md), [batching](labs/batching/README.md), [prefix cache](labs/prefix-cache/README.md), [speculative decoding](labs/speculative-decoding/README.md), [prefill and decode split](labs/prefill-decode-split/README.md) and [technique stacking](labs/technique-stacking/README.md).
+Ten small [labs](labs) in Python run on a laptop CPU. The [tiny engine](labs/tiny-engine/README.md) runs a real open model. Seven others take seconds and check the same formulas: [roofline](labs/roofline/README.md), [KV cache](labs/kv-cache/README.md), [batching](labs/batching/README.md), [prefix cache](labs/prefix-cache/README.md), [speculative decoding](labs/speculative-decoding/README.md), [prefill and decode split](labs/prefill-decode-split/README.md) and [technique stacking](labs/technique-stacking/README.md). The [load test lab](labs/load-test/README.md) shows how a tester hides a queue. The [compiler lab](labs/compiler-fusion/README.md) needs JAX and shows what a compiler joins.
 
 ## The data
 

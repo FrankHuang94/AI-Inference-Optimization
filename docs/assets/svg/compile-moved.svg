@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 404" width="960" height="404" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The compiler did not disappear. It moved inside the kernels</title>
+<desc id="d">Left: by the plan of 2023 to 2025 a compiler recorded and translated the whole model. Right: at the end of 2026 the engine calls finished kernels, and small compilers build each kernel.</desc>
+<defs></defs>
+<rect width="960" height="404" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The compiler did not disappear. It moved inside the kernels</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >How a large language model reaches the chip</text>
+<text x="28.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >The plan of 2023 to 2025</text>
+<rect x="28.0" y="110.0" width="432.0" height="172.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="2" ></rect>
+<text x="244.0" y="132.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the compiler sees the whole model</text>
+<rect x="44.0" y="148.0" width="94.0" height="52.0" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="91.0" y="178.1" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >read</text>
+<rect x="146.0" y="148.0" width="94.0" height="52.0" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="193.0" y="178.1" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >scale</text>
+<rect x="248.0" y="148.0" width="94.0" height="52.0" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="295.0" y="178.1" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >attend</text>
+<rect x="350.0" y="148.0" width="94.0" height="52.0" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="397.0" y="178.1" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >add</text>
+<rect x="44.0" y="212.0" width="94.0" height="52.0" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="91.0" y="242.1" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >scale</text>
+<rect x="146.0" y="212.0" width="94.0" height="52.0" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="193.0" y="242.1" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >expand</text>
+<rect x="248.0" y="212.0" width="94.0" height="52.0" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="295.0" y="242.1" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >bend</text>
+<rect x="350.0" y="212.0" width="94.0" height="52.0" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="397.0" y="242.1" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >add</text>
+<rect x="28.0" y="314.0" width="432.0" height="50.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" ></rect>
+<text x="244.0" y="334.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >✕ One change of the model, and the translation starts</text>
+<text x="244.0" y="351.8" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >anew</text>
+<text x="500.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >What the engines do at the end of 2026</text>
+<rect x="500.0" y="110.0" width="432.0" height="172.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="716.0" y="132.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the engine calls finished kernels</text>
+<rect x="514.0" y="154.0" width="130.0" height="112.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="579.0" y="197.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >attention</text>
+<text x="579.0" y="215.9" font-size="11.5" fill="#555555" text-anchor="middle" >written by people</text>
+<text x="579.0" y="231.0" font-size="11.5" fill="#555555" text-anchor="middle" >or machines</text>
+<text x="579.0" y="258.0" font-size="10.5" fill="#555555" text-anchor="middle" >own small compiler</text>
+<rect x="651.0" y="154.0" width="130.0" height="112.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="716.0" y="197.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >experts</text>
+<text x="716.0" y="215.9" font-size="11.5" fill="#555555" text-anchor="middle" >written by people</text>
+<text x="716.0" y="231.0" font-size="11.5" fill="#555555" text-anchor="middle" >or machines</text>
+<text x="716.0" y="258.0" font-size="10.5" fill="#555555" text-anchor="middle" >own small compiler</text>
+<rect x="788.0" y="154.0" width="130.0" height="112.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="853.0" y="204.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >scale and add</text>
+<text x="853.0" y="223.5" font-size="11.5" fill="#555555" text-anchor="middle" >one joined kernel</text>
+<text x="853.0" y="258.0" font-size="10.5" fill="#555555" text-anchor="middle" >own small compiler</text>
+<rect x="500.0" y="332.0" width="432.0" height="32.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="716.0" y="352.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >✓ Each kernel is built once and used by many models</text>
+<path d="M480.0,80.0 L480.0,360.0" fill="none" stroke="#e4e6ea" stroke-width="1.5" stroke-linejoin="round" />
+<text x="28.0" y="392.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: our drawing after vLLM, SGLang and TensorRT-LLM source code and posts, December 2026. Simplified.</text>
+</svg>

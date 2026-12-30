@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 268" width="960" height="268" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Eight steps to support a model</title>
+<desc id="d">1. Read the files: settings, weights in their format; 2. Build the layers: attention, experts, memory; 3. Write fast kernels: one set for each chip maker; 4. Teach the memory: a new kind of note; 5. Prompt in, answer out: a program of its own; 6. Test: against the maker&#x27;s own code; 7. Pack containers: one for each chip; 8. Measure quality: against the maker&#x27;s service</desc>
+<defs></defs>
+<rect width="960" height="268" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >What &quot;support&quot; means</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Eight steps for an engine team, most of them before the release day</text>
+<rect x="28.0" y="80.0" width="214.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="42.0" y="107.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >1. Read the files</text>
+<text x="42.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >settings, weights in their format</text>
+<rect x="258.0" y="80.0" width="214.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="272.0" y="107.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >2. Build the layers</text>
+<text x="272.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >attention, experts, memory</text>
+<rect x="488.0" y="80.0" width="214.0" height="66.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="502.0" y="107.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >3. Write fast kernels</text>
+<text x="502.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >one set for each chip maker</text>
+<rect x="718.0" y="80.0" width="214.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="732.0" y="107.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >4. Teach the memory</text>
+<text x="732.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >a new kind of note</text>
+<rect x="28.0" y="160.0" width="214.0" height="66.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="42.0" y="187.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >5. Prompt in, answer out</text>
+<text x="42.0" y="209.0" font-size="12.5" fill="#555555" text-anchor="start" >a program of its own</text>
+<rect x="258.0" y="160.0" width="214.0" height="66.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="272.0" y="187.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >6. Test</text>
+<text x="272.0" y="209.0" font-size="12.5" fill="#555555" text-anchor="start" >against the maker&#x27;s own code</text>
+<rect x="488.0" y="160.0" width="214.0" height="66.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="502.0" y="187.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >7. Pack containers</text>
+<text x="502.0" y="209.0" font-size="12.5" fill="#555555" text-anchor="start" >one for each chip</text>
+<rect x="718.0" y="160.0" width="214.0" height="66.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="732.0" y="187.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >8. Measure quality</text>
+<text x="732.0" y="209.0" font-size="12.5" fill="#555555" text-anchor="start" >against the maker&#x27;s service</text>
+<text x="28.0" y="256.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: vLLM&#x27;s first support for Kimi K3, July 2026; the division is ours.</text>
+</svg>

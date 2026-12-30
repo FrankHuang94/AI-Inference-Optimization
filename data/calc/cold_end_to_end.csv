@@ -1,0 +1,7 @@
+source,setup,node_s,image_s,engine_and_weights_s,other_s,total_s,note
+"Anyscale, Oct 2024 (typical, middle of a range)","Llama 3 70B, 4 L40S",75,270,270,,615,node 1 to 1.5 min; image 4 to 5; weights 4 to 5
+"Microsoft, Apr 2026","Llama 3.1 8B, vLLM, 1 A100",,140.8,176.0,,317.2,node excluded; startup includes weights and compiling
+"Microsoft, Apr 2026","Llama 3.1 8B 4-bit, llama.cpp, 1 A100",,88.3,50.4,,138.8,node excluded; weights load at the first request
+"Feedly, Sep 2026, before","3.8 GiB model, vLLM, chip not stated",,600,321,,921,"pod scheduled to ready; image over 20 GB, about 10 minutes"
+"Feedly, Sep 2026, after streaming the image",same,,,,,499,
+"Feedly, Sep 2026, after all changes",same,,,,,350,

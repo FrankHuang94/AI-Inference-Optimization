@@ -10,7 +10,7 @@ A visual, sourced knowledge base on how AI inference is made faster and cheaper,
 
 ## Before writing any page
 
-1. Load the matching skill in `.claude/skills/`: `write-technique-card`, `write-framework-deep-dive`, `write-breakthrough-story`, `write-case-study`, `write-company-profile`.
+1. Load the matching skill in `.claude/skills/`: `write-technique-card`, `write-framework-deep-dive`, `write-layer-chapter`, `write-breakthrough-story`, `write-case-study`, `write-company-profile`.
 2. Read one finished page of the same type (list below) to match quality and voice.
 3. Search live. Open primary sources. Read the framework's docs **and code at the pinned commit**.
 4. Put the numbers in `data/` first, then write from the data.
@@ -21,6 +21,7 @@ A visual, sourced knowledge base on how AI inference is made faster and cheaper,
 | Case study | `docs/part-2-techniques/case-studies/02-deepseek-inference-system.md` |
 | Breakthrough story | `docs/part-2-techniques/breakthroughs/02-continuous-batching.md` |
 | Framework deep dive | `docs/part-3-frameworks/deep-dives/3.01-vllm.md` |
+| Layer chapter (not one of the approved samples) | `docs/part-3-frameworks/layers/3.14-one-framework-many-chips.md` |
 | Company deep dive | `docs/part-4-companies/deep-dives/baseten.md` |
 
 ## Voice
@@ -114,4 +115,16 @@ This repo was written by Claude, made by Anthropic, a large inference user that 
 - **Read the author list before calling a test independent or outside.** Session 6 had printed two tests as neutral that came from authors with a rival system or from the maker of the tool.
 - **A series compared by its first and last day rests on two runs.** Give the middle of three days at each end as well.
 - **A corrected sentence is a new sentence.** Nine of 73 corrections in Session 6 were wrong again. Check the new wording at the source, not only the old one.
+- **One address of a benchmark can return two models.** InferenceX's address for GLM-5.2 also holds GLM-5.3. Read the name in each row.
+- **Give each script its own prefix for picture names.** In Session 7 a new picture overwrote an older one. `make visuals-check` now stops this.
+- **Read the result of the tests before you commit, and check that a failing test really stops `make`.** Until Session 7 a pipe in the Makefile hid failures.
+- **When a claim has no newer figure, print the date beside it.** NVIDIA's last software figure is two years old.
+- **Compare two curves at the same speed for each user, and take the best public run of each rival, whatever its engine or date.** "The best result at this speed or faster" is a different speed for each side. In Session 7 that shortcut, and a rival run picked without a reason, had flattered a chip on three pages. InferenceX's own calculator reads all runs at one speed (`scripts/calc/pairing.py`, `cloud_chips.py`).
+- **Before you print one middle, look for two groups inside.** "vLLM and SGLang differ by 1.2 times" hid 1.5 on one server and 1.15 on a split.
+- **When a few long jobs carry the sum, give the typical case as well.** Tools take 60% of an agent's hours and almost nothing of its typical request.
+- **Read release dates from the package index, not from a tag.** One vLLM tag had been moved by three weeks.
+- **Every count needs its rule beside it:** which folders, which dates, which words. Three counts of one thing had three rules.
+- **Before you explain a difference between two results, look at the date and the model on both sides.** Trainium3 did not fall behind through its price. Its rival had new runs with a newer model.
+- **List what you left out.** A count such as "seven of thirteen" needs the rule and the cases that did not fit it.
+- **"Public" has two meanings.** A result can be public while the software behind it is not. Check the image name.
 - Add lasting feedback here after each review.

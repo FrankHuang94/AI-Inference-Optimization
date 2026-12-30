@@ -1,0 +1,67 @@
+chip,plugin,feature,state,own_words,source
+NVIDIA GPU,"vLLM 0.36.0, main code",prefix,full,✅ Full compatibility,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/docs/features/README.md
+NVIDIA GPU,"vLLM 0.36.0, main code",guess,full,✅,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/docs/features/README.md
+NVIDIA GPU,"vLLM 0.36.0, main code",split,full,several transfer plug-ins documented,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/docs/features/README.md
+NVIDIA GPU,"vLLM 0.36.0, main code",experts,full,own kernels,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/docs/features/README.md
+NVIDIA GPU,"vLLM 0.36.0, main code",4bit,full,NVFP4 kernels and units,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/docs/features/README.md
+NVIDIA GPU,"vLLM 0.36.0, main code",structured,full,✅ default,https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/docs/features/README.md
+Huawei Ascend,vllm-ascend 0.35.0rc2,prefix,full,Functional,https://github.com/vllm-project/vllm-ascend/blob/1a362d60227e697c28fd72467549adb497275036/docs/source/user_guide/support_matrix/supported_features.md
+Huawei Ascend,vllm-ascend 0.35.0rc2,guess,full,"Functional; ""Basic support""",https://github.com/vllm-project/vllm-ascend/blob/1a362d60227e697c28fd72467549adb497275036/docs/source/user_guide/support_matrix/supported_features.md
+Huawei Ascend,vllm-ascend 0.35.0rc2,split,full,Functional,https://github.com/vllm-project/vllm-ascend/blob/1a362d60227e697c28fd72467549adb497275036/docs/source/user_guide/support_matrix/supported_features.md
+Huawei Ascend,vllm-ascend 0.35.0rc2,experts,full,Functional,https://github.com/vllm-project/vllm-ascend/blob/1a362d60227e697c28fd72467549adb497275036/docs/source/user_guide/support_matrix/supported_features.md
+Huawei Ascend,vllm-ascend 0.35.0rc2,4bit,part,"""validated model and hardware combinations""; the stable 0.30 page lists only 8-bit",https://github.com/vllm-project/vllm-ascend/blob/1a362d60227e697c28fd72467549adb497275036/docs/source/user_guide/support_matrix/supported_features.md
+Huawei Ascend,vllm-ascend 0.35.0rc2,structured,full,Functional,https://github.com/vllm-project/vllm-ascend/blob/1a362d60227e697c28fd72467549adb497275036/docs/source/user_guide/support_matrix/supported_features.md
+"Google TPU, PyTorch path",vllm-torchtpu 0.34.0,prefix,full,"CI: Qwen3.5, Kimi-K3",https://github.com/vllm-project/vllm-torchtpu/blob/e2d75710bd656d915f34696c7f89e4df2f04237f/docs/user_guide/supported_models.md
+"Google TPU, PyTorch path",vllm-torchtpu 0.34.0,guess,full,CI,https://github.com/vllm-project/vllm-torchtpu/blob/e2d75710bd656d915f34696c7f89e4df2f04237f/docs/user_guide/supported_models.md
+"Google TPU, PyTorch path",vllm-torchtpu 0.34.0,split,full,CI: Qwen3.5,https://github.com/vllm-project/vllm-torchtpu/blob/e2d75710bd656d915f34696c7f89e4df2f04237f/docs/user_guide/supported_models.md
+"Google TPU, PyTorch path",vllm-torchtpu 0.34.0,experts,full,CI,https://github.com/vllm-project/vllm-torchtpu/blob/e2d75710bd656d915f34696c7f89e4df2f04237f/docs/user_guide/supported_models.md
+"Google TPU, PyTorch path",vllm-torchtpu 0.34.0,4bit,part,CI: NVFP4 on one model; the chip has no 4-bit units,https://github.com/vllm-project/vllm-torchtpu/blob/e2d75710bd656d915f34696c7f89e4df2f04237f/docs/user_guide/supported_models.md
+"Google TPU, PyTorch path",vllm-torchtpu 0.34.0,structured,part,"Tests only, no serving run in CI",https://github.com/vllm-project/vllm-torchtpu/blob/e2d75710bd656d915f34696c7f89e4df2f04237f/docs/user_guide/supported_models.md
+"Google TPU, JAX path",tpu-inference 0.35.0,prefix,full,Passing,https://github.com/vllm-project/tpu-inference/blob/d655e48352391bbcc44406334b258ba4686c510b/README.md
+"Google TPU, JAX path",tpu-inference 0.35.0,guess,full,Passing,https://github.com/vllm-project/tpu-inference/blob/d655e48352391bbcc44406334b258ba4686c510b/README.md
+"Google TPU, JAX path",tpu-inference 0.35.0,split,full,Passing,https://github.com/vllm-project/tpu-inference/blob/d655e48352391bbcc44406334b258ba4686c510b/README.md
+"Google TPU, JAX path",tpu-inference 0.35.0,experts,part,"Passing on one host, Untested on several",https://github.com/vllm-project/tpu-inference/blob/d655e48352391bbcc44406334b258ba4686c510b/README.md
+"Google TPU, JAX path",tpu-inference 0.35.0,4bit,untested,Untested,https://github.com/vllm-project/tpu-inference/blob/d655e48352391bbcc44406334b258ba4686c510b/README.md
+"Google TPU, JAX path",tpu-inference 0.35.0,structured,untested,Untested,https://github.com/vllm-project/tpu-inference/blob/d655e48352391bbcc44406334b258ba4686c510b/README.md
+"AWS Trainium, vLLM",vllm-neuron 0.32.0.1.4.0,prefix,full,"✅ ""for at least one model""",https://github.com/vllm-project/vllm-neuron/blob/b102b26f22ce396ccdd07612f71ebbc68cd831cc/README.md
+"AWS Trainium, vLLM",vllm-neuron 0.32.0.1.4.0,guess,full,"✅ EAGLE3, MTP",https://github.com/vllm-project/vllm-neuron/blob/b102b26f22ce396ccdd07612f71ebbc68cd831cc/README.md
+"AWS Trainium, vLLM",vllm-neuron 0.32.0.1.4.0,split,full,✅,https://github.com/vllm-project/vllm-neuron/blob/b102b26f22ce396ccdd07612f71ebbc68cd831cc/README.md
+"AWS Trainium, vLLM",vllm-neuron 0.32.0.1.4.0,experts,part,"✅, but GPT-OSS is the only expert model in the tested list",https://github.com/vllm-project/vllm-neuron/blob/b102b26f22ce396ccdd07612f71ebbc68cd831cc/README.md
+"AWS Trainium, vLLM",vllm-neuron 0.32.0.1.4.0,4bit,part,"MXFP4, GPT-OSS on Trainium3 only",https://github.com/vllm-project/vllm-neuron/blob/b102b26f22ce396ccdd07612f71ebbc68cd831cc/README.md
+"AWS Trainium, vLLM",vllm-neuron 0.32.0.1.4.0,structured,full,✅,https://github.com/vllm-project/vllm-neuron/blob/b102b26f22ce396ccdd07612f71ebbc68cd831cc/README.md
+"AWS Trainium, SGLang",sglang-neuron 0.2.0,prefix,part,"tested on 6 of 8 models, refused on 2 without a special tree",https://github.com/sgl-project/sglang-neuron/blob/67e85823762ed9a80ccfed19e8f5e28cdddb620f/docs/guides/feature-model-compatibility.md
+"AWS Trainium, SGLang",sglang-neuron 0.2.0,guess,part,"tested on 2 of 8, refused on 6",https://github.com/sgl-project/sglang-neuron/blob/67e85823762ed9a80ccfed19e8f5e28cdddb620f/docs/guides/feature-model-compatibility.md
+"AWS Trainium, SGLang",sglang-neuron 0.2.0,split,full,tested on 8 of 8,https://github.com/sgl-project/sglang-neuron/blob/67e85823762ed9a80ccfed19e8f5e28cdddb620f/docs/guides/feature-model-compatibility.md
+"AWS Trainium, SGLang",sglang-neuron 0.2.0,experts,part,"tested on 5, refused on 3 (two have no experts)",https://github.com/sgl-project/sglang-neuron/blob/67e85823762ed9a80ccfed19e8f5e28cdddb620f/docs/guides/feature-model-compatibility.md
+"AWS Trainium, SGLang",sglang-neuron 0.2.0,4bit,part,3 of 8 models,https://github.com/sgl-project/sglang-neuron/blob/67e85823762ed9a80ccfed19e8f5e28cdddb620f/docs/guides/feature-model-compatibility.md
+"AWS Trainium, SGLang",sglang-neuron 0.2.0,structured,part,"served on 5, refused on 3; no model marked tested on hardware",https://github.com/sgl-project/sglang-neuron/blob/67e85823762ed9a80ccfed19e8f5e28cdddb620f/docs/guides/feature-model-compatibility.md
+Intel Gaudi 3,vllm-gaudi 0.33.0,prefix,full,enabled by default,https://github.com/vllm-project/vllm-gaudi/blob/2b1728d5e789cefc52a5e4529c0f3b3c39975f36/docs/features/supported_features.md
+Intel Gaudi 3,vllm-gaudi 0.33.0,guess,part,"""experimental speculative decoding""",https://github.com/vllm-project/vllm-gaudi/blob/2b1728d5e789cefc52a5e4529c0f3b3c39975f36/docs/features/supported_features.md
+Intel Gaudi 3,vllm-gaudi 0.33.0,split,part,"""planned"" on this page; release notes describe a transfer plug",https://github.com/vllm-project/vllm-gaudi/blob/2b1728d5e789cefc52a5e4529c0f3b3c39975f36/docs/features/supported_features.md
+Intel Gaudi 3,vllm-gaudi 0.33.0,experts,part,models listed; no word on spreading experts,https://github.com/vllm-project/vllm-gaudi/blob/2b1728d5e789cefc52a5e4529c0f3b3c39975f36/docs/features/supported_features.md
+Intel Gaudi 3,vllm-gaudi 0.33.0,4bit,part,"AWQ, GPTQ; the chip works in 8 or 16 bits",https://github.com/vllm-project/vllm-gaudi/blob/2b1728d5e789cefc52a5e4529c0f3b3c39975f36/docs/features/supported_features.md
+Intel Gaudi 3,vllm-gaudi 0.33.0,structured,part,"yes, but not with asynchronous planning",https://github.com/vllm-project/vllm-gaudi/blob/2b1728d5e789cefc52a5e4529c0f3b3c39975f36/docs/features/supported_features.md
+IBM Spyre,vllm-spyre 2.6.3,prefix,full,Fully operational,https://github.com/vllm-project/vllm-spyre/blob/3ae51c61ba2ed37c12cc0b9163cad04ea5fc0fa9/docs/user_guide/supported_features.md
+IBM Spyre,vllm-spyre 2.6.3,guess,no,Not planned or deprecated,https://github.com/vllm-project/vllm-spyre/blob/3ae51c61ba2ed37c12cc0b9163cad04ea5fc0fa9/docs/user_guide/supported_features.md
+IBM Spyre,vllm-spyre 2.6.3,split,no,Not planned or deprecated,https://github.com/vllm-project/vllm-spyre/blob/3ae51c61ba2ed37c12cc0b9163cad04ea5fc0fa9/docs/user_guide/supported_features.md
+IBM Spyre,vllm-spyre 2.6.3,experts,no,Not planned or deprecated,https://github.com/vllm-project/vllm-spyre/blob/3ae51c61ba2ed37c12cc0b9163cad04ea5fc0fa9/docs/user_guide/supported_features.md
+IBM Spyre,vllm-spyre 2.6.3,4bit,part,Experimental support,https://github.com/vllm-project/vllm-spyre/blob/3ae51c61ba2ed37c12cc0b9163cad04ea5fc0fa9/docs/user_guide/supported_features.md
+IBM Spyre,vllm-spyre 2.6.3,structured,full,Fully operational,https://github.com/vllm-project/vllm-spyre/blob/3ae51c61ba2ed37c12cc0b9163cad04ea5fc0fa9/docs/user_guide/supported_features.md
+Qualcomm Cloud AI 100,vllm-qaic 1.23.4,prefix,no,Planned,https://github.com/qualcomm/vllm-qaic/blob/589c6b053f2c729bf6682c98a79f3b0c59bc398d/docs/docs/user_guide/features/index.md
+Qualcomm Cloud AI 100,vllm-qaic 1.23.4,guess,part,"Supported in the compiled mode only; the README of the same tag says ""not yet ported""",https://github.com/qualcomm/vllm-qaic/blob/589c6b053f2c729bf6682c98a79f3b0c59bc398d/docs/docs/user_guide/features/index.md
+Qualcomm Cloud AI 100,vllm-qaic 1.23.4,split,part,Supported in the compiled mode only,https://github.com/qualcomm/vllm-qaic/blob/589c6b053f2c729bf6682c98a79f3b0c59bc398d/docs/docs/user_guide/features/index.md
+Qualcomm Cloud AI 100,vllm-qaic 1.23.4,experts,part,"three expert families listed; the attention form of DeepSeek is ""Planned""",https://github.com/qualcomm/vllm-qaic/blob/589c6b053f2c729bf6682c98a79f3b0c59bc398d/docs/docs/user_guide/features/index.md
+Qualcomm Cloud AI 100,vllm-qaic 1.23.4,4bit,no,6-bit format (mxfp6); no 4-bit row,https://github.com/qualcomm/vllm-qaic/blob/589c6b053f2c729bf6682c98a79f3b0c59bc398d/docs/docs/user_guide/features/index.md
+Qualcomm Cloud AI 100,vllm-qaic 1.23.4,structured,untested,not in the table; the main branch says it works without on-chip sampling,https://github.com/qualcomm/vllm-qaic/blob/589c6b053f2c729bf6682c98a79f3b0c59bc398d/docs/docs/user_guide/features/index.md
+Apple M series,vllm-metal 0.36.0.post1,prefix,full,enabled by default where supported,https://github.com/vllm-project/vllm-metal/blob/b2d2108b85f3d3ebd7b867d872069ba83ef87c9c/docs/supported_models.md
+Apple M series,vllm-metal 0.36.0.post1,guess,full,"supported, one Mac",https://github.com/vllm-project/vllm-metal/blob/b2d2108b85f3d3ebd7b867d872069ba83ef87c9c/docs/supported_models.md
+Apple M series,vllm-metal 0.36.0.post1,split,no,no page found,https://github.com/vllm-project/vllm-metal/blob/b2d2108b85f3d3ebd7b867d872069ba83ef87c9c/docs/supported_models.md
+Apple M series,vllm-metal 0.36.0.post1,experts,part,"✅ or experimental, by model",https://github.com/vllm-project/vllm-metal/blob/b2d2108b85f3d3ebd7b867d872069ba83ef87c9c/docs/supported_models.md
+Apple M series,vllm-metal 0.36.0.post1,4bit,full,"4-bit MLX, AWQ and GGUF files",https://github.com/vllm-project/vllm-metal/blob/b2d2108b85f3d3ebd7b867d872069ba83ef87c9c/docs/supported_models.md
+Apple M series,vllm-metal 0.36.0.post1,structured,full,code and docs,https://github.com/vllm-project/vllm-metal/blob/b2d2108b85f3d3ebd7b867d872069ba83ef87c9c/docs/supported_models.md
+Tenstorrent,vllm-tt-plugin for 0.33.0,prefix,part,only for models that declare it,https://github.com/tenstorrent/vllm-tt-plugin/blob/da43a34d121a029fd3e7f968b9c48917eecc6d73/README.md
+Tenstorrent,vllm-tt-plugin for 0.33.0,guess,part,"""adapter and request limits""",https://github.com/tenstorrent/vllm-tt-plugin/blob/da43a34d121a029fd3e7f968b9c48917eecc6d73/README.md
+Tenstorrent,vllm-tt-plugin for 0.33.0,split,part,"""experimental""",https://github.com/tenstorrent/vllm-tt-plugin/blob/da43a34d121a029fd3e7f968b9c48917eecc6d73/README.md
+Tenstorrent,vllm-tt-plugin for 0.33.0,experts,part,"GPT-OSS and DeepSeek V3, by hand-written models",https://github.com/tenstorrent/vllm-tt-plugin/blob/da43a34d121a029fd3e7f968b9c48917eecc6d73/README.md
+Tenstorrent,vllm-tt-plugin for 0.33.0,4bit,part,4-bit block format for notes,https://github.com/tenstorrent/vllm-tt-plugin/blob/da43a34d121a029fd3e7f968b9c48917eecc6d73/README.md
+Tenstorrent,vllm-tt-plugin for 0.33.0,structured,full,on the chip or on the processor,https://github.com/tenstorrent/vllm-tt-plugin/blob/da43a34d121a029fd3e7f968b9c48917eecc6d73/README.md

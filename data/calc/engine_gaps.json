@@ -1,0 +1,171 @@
+{
+ "gaps": {
+  "SGLang or vLLM, one server": {
+   "pairs": 20,
+   "ratios": [
+    0.877,
+    0.427,
+    0.819,
+    0.378,
+    0.393,
+    0.892,
+    1.114,
+    1.473,
+    1.014,
+    1.162,
+    1.62,
+    0.959,
+    0.38,
+    0.225,
+    1.517,
+    0.55,
+    1.24,
+    0.737,
+    0.532,
+    1.746
+   ],
+   "typical_gap": 1.5,
+   "middle": 0.88,
+   "over_1_5": 10
+  },
+  "SGLang or vLLM, split": {
+   "pairs": 11,
+   "ratios": [
+    1.107,
+    1.169,
+    1.146,
+    1.054,
+    1.23,
+    1.033,
+    0.64,
+    0.78,
+    1.16,
+    1.037,
+    1.117
+   ],
+   "typical_gap": 1.15,
+   "middle": 1.11,
+   "over_1_5": 1
+  },
+  "TensorRT-LLM or a rival": {
+   "pairs": 16,
+   "ratios": [
+    1.76,
+    1.51,
+    1.45,
+    1.36,
+    1.01,
+    0.87,
+    1.16,
+    1.13,
+    0.67,
+    0.57,
+    1.76,
+    0.857,
+    0.25,
+    0.37,
+    1.36,
+    0.66
+   ],
+   "typical_gap": 1.47,
+   "middle": 1.07,
+   "over_1_5": 7
+  },
+  "The same engine, 7 to 14 months later": {
+   "pairs": 18,
+   "ratios": [
+    1.738,
+    0.694,
+    1.644,
+    1.536,
+    1.112,
+    1.194,
+    0.347,
+    0.948,
+    1.487,
+    1.518,
+    1.254,
+    1.525,
+    1.29,
+    1.954,
+    2.058,
+    1.525,
+    1.431,
+    1.253
+   ],
+   "typical_gap": 1.5,
+   "middle": 1.46,
+   "over_1_5": 9
+  },
+  "Split with Dynamo or one server, slowest users": {
+   "pairs": 8,
+   "ratios": [
+    1.49,
+    1.57,
+    1.39,
+    1.58,
+    1.22,
+    2.14,
+    2.57,
+    1.57
+   ],
+   "typical_gap": 1.57,
+   "middle": 1.57,
+   "over_1_5": 5
+  },
+  "Split with Dynamo or one server, fastest users": {
+   "pairs": 8,
+   "ratios": [
+    0.52,
+    0.54,
+    0.68,
+    0.31,
+    0.63,
+    0.25,
+    0.16,
+    1.67
+   ],
+   "typical_gap": 1.89,
+   "middle": 0.53,
+   "over_1_5": 7
+  }
+ },
+ "flips": [
+  {
+   "change": "The model",
+   "also": "the guesser and the date, too",
+   "who": "TensorRT-LLM against SGLang, coding sessions, GB300",
+   "a": "GLM-5.3",
+   "ra": 1.76,
+   "b": "DeepSeek V4 Pro",
+   "rb": 0.25
+  },
+  {
+   "change": "The chip",
+   "also": "",
+   "who": "TensorRT-LLM against vLLM, gpt-oss-120b, 8,192 in",
+   "a": "B200",
+   "ra": 1.13,
+   "b": "H200",
+   "rb": 0.57
+  },
+  {
+   "change": "The layout",
+   "also": "the version and the store, too",
+   "who": "SGLang against vLLM, DeepSeek V4.1 Flash, GB300",
+   "a": "split over a rack",
+   "ra": 1.146,
+   "b": "one server",
+   "rb": 0.378
+  },
+  {
+   "change": "The speed for each user",
+   "also": "",
+   "who": "SGLang against vLLM, DeepSeek V4 Pro, GB200, split",
+   "a": "135 tokens a second",
+   "ra": 1.778,
+   "b": "87 a second",
+   "rb": 0.493
+  }
+ ]
+}

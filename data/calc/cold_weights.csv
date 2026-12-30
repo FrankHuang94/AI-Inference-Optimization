@@ -1,0 +1,4 @@
+setup,weights_before_s,weights_after_s,start_before_s,start_after_weights_s,start_after_weights_and_kernels_s
+"DeepSeek-V4-Pro, vLLM 0.23.0, 8 B200 (ModelExpress README)",70,11,481,420,104
+"gpt-oss-120b, 2 H200, InfiniBand (llm-d guide)",30.3,0.93,,181,156
+"gpt-oss-120b, 2 H200, GKE A3 Ultra (llm-d guide)",21.5,0.7,,148,134

@@ -1,0 +1,35 @@
+{
+ "jax": "0.12.2",
+ "date": "2026-12-30",
+ "machine": "4 processor cores, no GPU",
+ "whole block": {
+  "steps_before": 120,
+  "programs_after": 23,
+  "step_by_step_ms": 41.28,
+  "compiled_ms": 21.59,
+  "times_as_fast": 1.88,
+  "lowest": 1.68,
+  "highest": 2.22,
+  "handed_to_a_library": true
+ },
+ "small steps": {
+  "steps_before": 37,
+  "programs_after": 7,
+  "step_by_step_ms": 2.82,
+  "compiled_ms": 0.56,
+  "times_as_fast": 5.31,
+  "lowest": 4.34,
+  "highest": 5.83,
+  "handed_to_a_library": true
+ },
+ "large multiplications": {
+  "steps_before": 3,
+  "programs_after": 3,
+  "step_by_step_ms": 6.37,
+  "compiled_ms": 5.11,
+  "times_as_fast": 1.19,
+  "lowest": 1.14,
+  "highest": 1.31,
+  "handed_to_a_library": true
+ }
+}

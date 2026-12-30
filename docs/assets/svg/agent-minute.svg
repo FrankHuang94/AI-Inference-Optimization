@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 432" width="960" height="432" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Where the time of an agent request goes</title>
+<desc id="d">On one scale. The average request takes 258 seconds: the model 106, tools 154. The request in the middle takes 38.3 seconds: the model 28.8, tools 0.3.</desc>
+<defs></defs>
+<rect width="960" height="432" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >A few long jobs turn the picture around</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >One request to a coding agent, from question to answer. Both bars have the same scale</text>
+<text x="28.0" y="88.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >The average request: 4.3 minutes</text>
+<rect x="28.0" y="98.0" width="365.7" height="50.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="211.8" y="129.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >The model writes: 106 s</text>
+<rect x="395.7" y="98.0" width="536.3" height="50.0" rx="5" fill="#555555" stroke="none" stroke-width="1.5" ></rect>
+<text x="663.8" y="129.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700" >Tools run: 154 s</text>
+<rect x="395.7" y="154.0" width="4.6" height="12.0" rx="0" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="407.7" y="165.0" font-size="12.5" fill="#555555" text-anchor="start" >opening one rented room: about 1 second</text>
+<text x="28.0" y="200.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >The request in the middle: 38 seconds</text>
+<rect x="28.0" y="210.0" width="100.1" height="50.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="129.1" y="210.0" width="2.0" height="50.0" rx="0" fill="#555555" stroke="none" stroke-width="1.5" ></rect>
+<text x="142.1" y="231.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >The model writes for 29 s, tools run for 0.3 s</text>
+<text x="142.1" y="250.0" font-size="12.5" fill="#555555" text-anchor="start" >Three separate middles; they need not belong to one request</text>
+<text x="28.0" y="300.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Share of the tools in twelve measurements</text>
+<path d="M28.0,338.0 L932.0,338.0" fill="none" stroke="#e4e6ea" stroke-width="3" stroke-linejoin="round" />
+<circle cx="122.9" cy="338.0" r="8" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="245.0" cy="338.0" r="8" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="254.0" cy="338.0" r="8" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="344.4" cy="338.0" r="8" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="371.5" cy="338.0" r="8" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="380.6" cy="338.0" r="8" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="389.6" cy="338.0" r="8" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="423.0" cy="338.0" r="8" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="568.6" cy="338.0" r="8" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="588.5" cy="338.0" r="8" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="660.8" cy="338.0" r="8" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="841.6" cy="338.0" r="8" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<path d="M122.9,348.0 L122.9,358.0" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-linejoin="round" />
+<text x="122.9" y="374.0" font-size="12.5" fill="#555555" text-anchor="middle" >web search 10.5%</text>
+<path d="M385.1,348.0 L385.1,358.0" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-linejoin="round" />
+<text x="385.1" y="374.0" font-size="12.5" fill="#555555" text-anchor="middle" >middle 39.5%</text>
+<path d="M568.6,348.0 L568.6,358.0" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-linejoin="round" />
+<text x="568.6" y="374.0" font-size="12.5" fill="#555555" text-anchor="middle" >this study 59.8%</text>
+<path d="M841.6,348.0 L841.6,358.0" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-linejoin="round" />
+<text x="841.6" y="374.0" font-size="12.5" fill="#555555" text-anchor="middle" >research with experiments 90%</text>
+<text x="28.0" y="420.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: TraceLab, 43 developers with Claude Code and Codex, June 2026, and five other studies; data/calc/tool_share.csv. They do not all measure the same thing.</text>
+</svg>
