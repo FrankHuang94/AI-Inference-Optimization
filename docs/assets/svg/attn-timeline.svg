@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 389" width="960" height="389" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">A few early ideas, then a new design every few months</title>
+<desc id="d">Timeline of efficient attention from 2019 to December 2026.</desc>
+<defs></defs>
+<rect width="960" height="389" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >A few early ideas, then a new design every few months</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: paper. Green: open model or engine. Red: a retreat. Orange: a price.</text>
+<path d="M34.0,92.0 L34.0,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >23 Apr 2019</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >OpenAI: look at a chosen part of the past</text>
+<circle cx="34.0" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >6 Nov 2019</text>
+<text x="50.0" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Google: all heads share one set of notes</text>
+<circle cx="34.0" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >29 Jun 2020</text>
+<text x="50.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Linear attention: a memory of fixed size</text>
+<circle cx="34.0" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >22 May 2023</text>
+<text x="50.0" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >Google: groups of heads share</text>
+<circle cx="34.0" cy="277.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >18 Jul 2023</text>
+<text x="50.0" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >Llama 2 makes shared notes normal</text>
+<path d="M335.3,92.0 L335.3,315.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >7 May 2024</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >DeepSeek-V2: one compressed note</text>
+<circle cx="335.3" cy="137.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >14 Jan 2025</text>
+<text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >MiniMax ships linear attention at full size</text>
+<circle cx="335.3" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >16 Feb 2025</text>
+<text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >DeepSeek and Moonshot: learn what to</text>
+<text x="351.3" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >look at</text>
+<circle cx="335.3" cy="247.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="252.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >29 Sep 2025</text>
+<text x="351.3" y="269.0" font-size="12.5" fill="#555555" text-anchor="start" >DeepSeek&#x27;s sparse attention, and a price</text>
+<text x="351.3" y="285.5" font-size="12.5" fill="#555555" text-anchor="start" >cut</text>
+<circle cx="335.3" cy="310.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="315.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >29 Oct 2025</text>
+<text x="351.3" y="332.0" font-size="12.5" fill="#555555" text-anchor="start" >MiniMax goes back to full attention</text>
+<path d="M636.7,92.0 L636.7,298.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >24 Apr 2026</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >DeepSeek V4: one entry for 4 or 128</text>
+<text x="652.7" y="129.5" font-size="12.5" fill="#555555" text-anchor="start" >tokens</text>
+<circle cx="636.7" cy="154.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="159.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >11 Jun 2026</text>
+<text x="652.7" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >MiniMax returns to sparse attention</text>
+<circle cx="636.7" cy="200.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="205.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >27 Jul 2026</text>
+<text x="652.7" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >Kimi K3: three linear layers in four</text>
+<circle cx="636.7" cy="247.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="252.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >10 Sep 2026</text>
+<text x="652.7" y="269.0" font-size="12.5" fill="#555555" text-anchor="start" >DeepSeek V4.1: 890 bytes a token</text>
+<circle cx="636.7" cy="293.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="298.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >3 Dec 2026</text>
+<text x="652.7" y="315.5" font-size="12.5" fill="#555555" text-anchor="start" >Qwen4: linear layers plus selection</text>
+<text x="28.0" y="377.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv; papers, model releases and price pages, 2019 to 2026.</text>
+</svg>

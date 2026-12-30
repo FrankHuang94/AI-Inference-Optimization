@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 406" width="960" height="406" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">From saving memory to a format that chips compute in</title>
+<desc id="d">Timeline of quantization from Google&#x27;s integer inference in 2017 to December 2026.</desc>
+<defs></defs>
+<rect width="960" height="406" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >From saving memory to a format that chips compute in</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: technical step. Green: released model or code. Red: a problem admitted or a retreat.</text>
+<path d="M34.0,92.0 L34.0,315.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >15 Dec 2017</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Google: whole-number models with one</text>
+<text x="50.0" y="129.5" font-size="12.5" fill="#555555" text-anchor="start" >scale each</text>
+<circle cx="34.0" cy="154.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="159.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >14 May 2021</text>
+<text x="50.0" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >Researchers find a few extreme channels in</text>
+<text x="50.0" y="192.5" font-size="12.5" fill="#555555" text-anchor="start" >BERT</text>
+<circle cx="34.0" cy="217.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="222.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >15 Aug 2022</text>
+<text x="50.0" y="239.0" font-size="12.5" fill="#555555" text-anchor="start" >LLM.int8(): the extremes are systematic</text>
+<circle cx="34.0" cy="263.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="268.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >5 Oct 2022</text>
+<text x="50.0" y="285.5" font-size="12.5" fill="#555555" text-anchor="start" >GLM-130B runs in 4 bits on gaming cards</text>
+<circle cx="34.0" cy="310.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="315.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >31 Oct 2022</text>
+<text x="50.0" y="332.0" font-size="12.5" fill="#555555" text-anchor="start" >GPTQ: 4 bits for models in general</text>
+<path d="M335.3,92.0 L335.3,331.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >18 Nov 2022</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >SmoothQuant: 8-bit arithmetic without</text>
+<text x="351.3" y="129.5" font-size="12.5" fill="#555555" text-anchor="start" >retraining</text>
+<circle cx="335.3" cy="154.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="159.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >16 Feb 2023</text>
+<text x="351.3" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >Microsoft and Meta: a scale for each small</text>
+<text x="351.3" y="192.5" font-size="12.5" fill="#555555" text-anchor="start" >block</text>
+<circle cx="335.3" cy="217.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="222.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >10 Mar 2023</text>
+<text x="351.3" y="239.0" font-size="12.5" fill="#555555" text-anchor="start" >llama.cpp: 4 bits on a laptop</text>
+<circle cx="335.3" cy="263.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="268.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >7 Sep 2023</text>
+<text x="351.3" y="285.5" font-size="12.5" fill="#555555" text-anchor="start" >Seven companies agree on a block</text>
+<text x="351.3" y="302.0" font-size="12.5" fill="#555555" text-anchor="start" >standard</text>
+<circle cx="335.3" cy="326.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="331.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >7 Feb 2025</text>
+<text x="351.3" y="348.5" font-size="12.5" fill="#555555" text-anchor="start" >NVFP4 reaches TensorRT-LLM, then vLLM</text>
+<path d="M636.7,92.0 L636.7,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >5 Aug 2025</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >OpenAI ships gpt-oss in 4 bits only</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Nov 2025</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Moonshot trains Kimi K2 Thinking for 4 bits</text>
+<circle cx="636.7" cy="184.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >13 Jul 2026</text>
+<text x="652.7" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >A coding service withdraws a 4-bit model</text>
+<circle cx="636.7" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >22 Sep 2026</text>
+<text x="652.7" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >One format to read, another to write</text>
+<circle cx="636.7" cy="277.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >16 Nov 2026</text>
+<text x="652.7" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >vLLM adds 3-bit weights for NVIDIA&#x27;s Rubin</text>
+<text x="28.0" y="394.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv; papers, release notes and company posts, 2017 to 2026.</text>
+</svg>

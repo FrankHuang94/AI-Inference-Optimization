@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 414" width="960" height="414" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Notes move down as a user goes quiet and come back up on return</title>
+<desc id="d">Four levels of memory. As user B pauses, B&#x27;s notes move from the chip to processor memory and then to disk. When B returns the notes are copied back to the chip.</desc>
+<defs></defs>
+<rect width="960" height="414" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Notes sink while a user is quiet and rise when they return</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each block is one user&#x27;s notes</text>
+<g opacity="1"><animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" values="1;0;0;0;0;0" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333"/>
+<rect x="28.0" y="82.0" width="904.0" height="52.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="44.0" y="104.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Chip memory</text>
+<text x="44.0" y="122.0" font-size="12" fill="#555555" text-anchor="start" >fastest, dearest, tens to hundreds of GB</text>
+<rect x="440.0" y="91.0" width="118.0" height="34.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="499.0" y="113.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user A</text>
+<rect x="570.0" y="91.0" width="118.0" height="34.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="629.0" y="113.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user B</text>
+<rect x="28.0" y="144.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="166.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Processor memory</text>
+<text x="44.0" y="184.0" font-size="12" fill="#555555" text-anchor="start" >larger and cheaper; a few tens of GB a second</text>
+<rect x="28.0" y="206.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="228.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Local disk</text>
+<text x="44.0" y="246.0" font-size="12" fill="#555555" text-anchor="start" >slower again, terabytes</text>
+<rect x="28.0" y="268.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="290.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Network storage</text>
+<text x="44.0" y="308.0" font-size="12" fill="#555555" text-anchor="start" >shared by all machines</text>
+<rect x="28.0" y="338.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="360.0" font-size="14" fill="#191919" text-anchor="start" >Two users are active. Their notes are on the chip.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" values="0;1;0;0;0;0" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333"/>
+<rect x="28.0" y="82.0" width="904.0" height="52.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="44.0" y="104.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Chip memory</text>
+<text x="44.0" y="122.0" font-size="12" fill="#555555" text-anchor="start" >fastest, dearest, tens to hundreds of GB</text>
+<rect x="440.0" y="91.0" width="118.0" height="34.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="499.0" y="113.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user A</text>
+<rect x="28.0" y="144.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="166.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Processor memory</text>
+<text x="44.0" y="184.0" font-size="12" fill="#555555" text-anchor="start" >larger and cheaper; a few tens of GB a second</text>
+<rect x="440.0" y="153.0" width="118.0" height="34.0" rx="6" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="499.0" y="175.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user B</text>
+<rect x="28.0" y="206.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="228.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Local disk</text>
+<text x="44.0" y="246.0" font-size="12" fill="#555555" text-anchor="start" >slower again, terabytes</text>
+<rect x="28.0" y="268.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="290.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Network storage</text>
+<text x="44.0" y="308.0" font-size="12" fill="#555555" text-anchor="start" >shared by all machines</text>
+<rect x="28.0" y="338.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="360.0" font-size="14" fill="#191919" text-anchor="start" >B pauses. B&#x27;s notes move to processor memory, and the seat is free.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" values="0;0;1;0;0;0" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333"/>
+<rect x="28.0" y="82.0" width="904.0" height="52.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="44.0" y="104.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Chip memory</text>
+<text x="44.0" y="122.0" font-size="12" fill="#555555" text-anchor="start" >fastest, dearest, tens to hundreds of GB</text>
+<rect x="440.0" y="91.0" width="118.0" height="34.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="499.0" y="113.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user A</text>
+<rect x="570.0" y="91.0" width="118.0" height="34.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="629.0" y="113.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user C</text>
+<rect x="28.0" y="144.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="166.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Processor memory</text>
+<text x="44.0" y="184.0" font-size="12" fill="#555555" text-anchor="start" >larger and cheaper; a few tens of GB a second</text>
+<rect x="440.0" y="153.0" width="118.0" height="34.0" rx="6" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="499.0" y="175.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user B</text>
+<rect x="28.0" y="206.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="228.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Local disk</text>
+<text x="44.0" y="246.0" font-size="12" fill="#555555" text-anchor="start" >slower again, terabytes</text>
+<rect x="28.0" y="268.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="290.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Network storage</text>
+<text x="44.0" y="308.0" font-size="12" fill="#555555" text-anchor="start" >shared by all machines</text>
+<rect x="28.0" y="338.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="360.0" font-size="14" fill="#191919" text-anchor="start" >C takes the free seat.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" values="0;0;0;1;0;0" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333"/>
+<rect x="28.0" y="82.0" width="904.0" height="52.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="44.0" y="104.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Chip memory</text>
+<text x="44.0" y="122.0" font-size="12" fill="#555555" text-anchor="start" >fastest, dearest, tens to hundreds of GB</text>
+<rect x="440.0" y="91.0" width="118.0" height="34.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="499.0" y="113.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user A</text>
+<rect x="570.0" y="91.0" width="118.0" height="34.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="629.0" y="113.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user C</text>
+<rect x="28.0" y="144.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="166.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Processor memory</text>
+<text x="44.0" y="184.0" font-size="12" fill="#555555" text-anchor="start" >larger and cheaper; a few tens of GB a second</text>
+<rect x="28.0" y="206.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="228.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Local disk</text>
+<text x="44.0" y="246.0" font-size="12" fill="#555555" text-anchor="start" >slower again, terabytes</text>
+<rect x="440.0" y="215.0" width="118.0" height="34.0" rx="6" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="499.0" y="237.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user B</text>
+<rect x="28.0" y="268.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="290.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Network storage</text>
+<text x="44.0" y="308.0" font-size="12" fill="#555555" text-anchor="start" >shared by all machines</text>
+<rect x="28.0" y="338.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="360.0" font-size="14" fill="#191919" text-anchor="start" >B is still away. The notes move down to disk.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" values="0;0;0;0;1;0" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333"/>
+<rect x="28.0" y="82.0" width="904.0" height="52.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="44.0" y="104.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Chip memory</text>
+<text x="44.0" y="122.0" font-size="12" fill="#555555" text-anchor="start" >fastest, dearest, tens to hundreds of GB</text>
+<rect x="440.0" y="91.0" width="118.0" height="34.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="499.0" y="113.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user A</text>
+<rect x="570.0" y="91.0" width="118.0" height="34.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="629.0" y="113.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user C</text>
+<rect x="28.0" y="144.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="166.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Processor memory</text>
+<text x="44.0" y="184.0" font-size="12" fill="#555555" text-anchor="start" >larger and cheaper; a few tens of GB a second</text>
+<rect x="28.0" y="206.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="228.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Local disk</text>
+<text x="44.0" y="246.0" font-size="12" fill="#555555" text-anchor="start" >slower again, terabytes</text>
+<rect x="440.0" y="215.0" width="118.0" height="34.0" rx="6" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="499.0" y="237.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user B</text>
+<rect x="28.0" y="268.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="290.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Network storage</text>
+<text x="44.0" y="308.0" font-size="12" fill="#555555" text-anchor="start" >shared by all machines</text>
+<rect x="440.0" y="277.0" width="118.0" height="34.0" rx="6" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="499.0" y="299.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user A</text>
+<rect x="28.0" y="338.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="360.0" font-size="14" fill="#191919" text-anchor="start" >A copy of A&#x27;s notes goes to shared storage, for other machines.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" values="0;0;0;0;0;1" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333"/>
+<rect x="28.0" y="82.0" width="904.0" height="52.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="44.0" y="104.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Chip memory</text>
+<text x="44.0" y="122.0" font-size="12" fill="#555555" text-anchor="start" >fastest, dearest, tens to hundreds of GB</text>
+<rect x="440.0" y="91.0" width="118.0" height="34.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="499.0" y="113.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user C</text>
+<rect x="570.0" y="91.0" width="118.0" height="34.0" rx="6" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="629.0" y="113.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user B</text>
+<rect x="28.0" y="144.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="166.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Processor memory</text>
+<text x="44.0" y="184.0" font-size="12" fill="#555555" text-anchor="start" >larger and cheaper; a few tens of GB a second</text>
+<rect x="440.0" y="153.0" width="118.0" height="34.0" rx="6" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="499.0" y="175.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user A</text>
+<rect x="28.0" y="206.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="228.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Local disk</text>
+<text x="44.0" y="246.0" font-size="12" fill="#555555" text-anchor="start" >slower again, terabytes</text>
+<rect x="28.0" y="268.0" width="904.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="44.0" y="290.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Network storage</text>
+<text x="44.0" y="308.0" font-size="12" fill="#555555" text-anchor="start" >shared by all machines</text>
+<rect x="440.0" y="277.0" width="118.0" height="34.0" rx="6" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="499.0" y="299.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >user A</text>
+<rect x="28.0" y="338.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="360.0" font-size="14" fill="#191919" text-anchor="start" >B returns. The notes are copied up, and nothing is read again.</text>
+</g>
+<text x="28.0" y="402.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic of the tiers offered by vLLM, SGLang HiCache, LMCache and Mooncake, December 2026.</text>
+</svg>

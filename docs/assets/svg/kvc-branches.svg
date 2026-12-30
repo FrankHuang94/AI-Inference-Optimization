@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Five ways to shrink a finished cache, and what became of them</title>
+<desc id="d">Five branches: fewer bits, dropping tokens, merging, compressing only while stored, and summarizing the history. Fewer bits is standard. Dropping tokens stayed mostly in papers.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="372" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Five ways to shrink a finished cache, and what became of them</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Search of the engines&#x27; code at the pinned versions, December 2026</text>
+<rect x="28.0" y="82.0" width="168.0" height="40.0" rx="8" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="112.0" y="107.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >Fewer bits</text>
+<path d="M112.0,124.0 L112.0,140.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="28.0" y="142.0" width="168.0" height="66.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="112.0" y="161.2" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Examples</text>
+<text x="112.0" y="180.4" font-size="12" fill="#555555" text-anchor="middle" >FlexGen, KIVI, FP8,</text>
+<text x="112.0" y="196.2" font-size="12" fill="#555555" text-anchor="middle" >NVFP4</text>
+<path d="M112.0,210.0 L112.0,226.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="28.0" y="228.0" width="168.0" height="78.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.8" ></rect>
+<text x="112.0" y="256.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >✓ standard</text>
+<text x="112.0" y="278.0" font-size="12" fill="#555555" text-anchor="middle" >In all four main engines</text>
+<rect x="212.0" y="82.0" width="168.0" height="40.0" rx="8" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="296.0" y="107.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >Fewer tokens</text>
+<path d="M296.0,124.0 L296.0,140.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="212.0" y="142.0" width="168.0" height="66.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="296.0" y="169.1" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Examples</text>
+<text x="296.0" y="188.3" font-size="12" fill="#555555" text-anchor="middle" >H2O, SnapKV, KVzip</text>
+<path d="M296.0,210.0 L296.0,226.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="212.0" y="228.0" width="168.0" height="78.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.8" ></rect>
+<text x="296.0" y="256.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >✕ mostly papers</text>
+<text x="296.0" y="278.0" font-size="12" fill="#555555" text-anchor="middle" >Two opt-in methods in one</text>
+<text x="296.0" y="293.8" font-size="12" fill="#555555" text-anchor="middle" >engine</text>
+<rect x="396.0" y="82.0" width="168.0" height="40.0" rx="8" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="480.0" y="107.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >Merge, low rank</text>
+<path d="M480.0,124.0 L480.0,140.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="396.0" y="142.0" width="168.0" height="66.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="480.0" y="169.1" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Examples</text>
+<text x="480.0" y="188.3" font-size="12" fill="#555555" text-anchor="middle" >GEAR</text>
+<path d="M480.0,210.0 L480.0,226.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="396.0" y="228.0" width="168.0" height="78.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.8" ></rect>
+<text x="480.0" y="256.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >✕ mostly papers</text>
+<text x="480.0" y="278.0" font-size="12" fill="#555555" text-anchor="middle" >In none</text>
+<rect x="580.0" y="82.0" width="168.0" height="40.0" rx="8" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="664.0" y="107.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >Only while stored</text>
+<path d="M664.0,124.0 L664.0,140.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="580.0" y="142.0" width="168.0" height="66.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="664.0" y="169.1" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Examples</text>
+<text x="664.0" y="188.3" font-size="12" fill="#555555" text-anchor="middle" >CacheGen, LMCache</text>
+<path d="M664.0,210.0 L664.0,226.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="580.0" y="228.0" width="168.0" height="78.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.8" ></rect>
+<text x="664.0" y="256.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >in use, off by default</text>
+<text x="664.0" y="278.0" font-size="12" fill="#555555" text-anchor="middle" >Optional, for disks and</text>
+<text x="664.0" y="293.8" font-size="12" fill="#555555" text-anchor="middle" >links</text>
+<rect x="764.0" y="82.0" width="168.0" height="40.0" rx="8" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="848.0" y="107.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >Summarize the text</text>
+<path d="M848.0,124.0 L848.0,140.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="764.0" y="142.0" width="168.0" height="66.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="848.0" y="169.1" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Examples</text>
+<text x="848.0" y="188.3" font-size="12" fill="#555555" text-anchor="middle" >Done by the application</text>
+<path d="M848.0,210.0 L848.0,226.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="764.0" y="228.0" width="168.0" height="78.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.8" ></rect>
+<text x="848.0" y="256.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >in use</text>
+<text x="848.0" y="278.0" font-size="12" fill="#555555" text-anchor="middle" >Common; breaks reuse</text>
+<text x="28.0" y="360.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: text search of vLLM 0.36.0, SGLang 1.0.1, TensorRT-LLM 1.3, llama.cpp and LMCache; rows c24 in data/framework_features.csv.</text>
+</svg>

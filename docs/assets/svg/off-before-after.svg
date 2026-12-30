@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 396" width="960" height="396" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">A user pauses: notes thrown away, or moved to slower memory</title>
+<desc id="d">Before: when the chip needs room, the notes of a waiting user are dropped, and the whole conversation is read again when the user returns. After: the notes move to processor memory or disk and are copied back.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="396" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >A pause no longer means starting over</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >What happens to one user&#x27;s notes while the user thinks, runs a test or has lunch</text>
+<text x="28.0" y="86.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Before: notes live only in the chip&#x27;s memory</text>
+<rect x="28.0" y="100.0" width="190.0" height="64.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="123.0" y="126.1" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >User active</text>
+<text x="123.0" y="146.1" font-size="12.5" fill="#555555" text-anchor="middle" >notes on the chip</text>
+<path d="M220.0,132.0 L262.0,132.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="264.0" y="100.0" width="260.0" height="64.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.6" stroke-dasharray="5 4" ></rect>
+<text x="394.0" y="126.1" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >User pauses</text>
+<text x="394.0" y="146.1" font-size="12.5" fill="#555555" text-anchor="middle" >✕ notes dropped to make room</text>
+<path d="M526.0,132.0 L568.0,132.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="570.0" y="100.0" width="200.0" height="64.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="670.0" y="126.1" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >User returns</text>
+<text x="670.0" y="146.1" font-size="12.5" fill="#555555" text-anchor="middle" >everything is read again</text>
+<path d="M772.0,132.0 L802.0,132.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="804.0" y="100.0" width="128.0" height="64.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="868.0" y="126.1" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Next word</text>
+<text x="868.0" y="146.1" font-size="12.5" fill="#555555" text-anchor="middle" >late</text>
+<text x="28.0" y="232.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >After: notes move down to slower, cheaper memory</text>
+<rect x="28.0" y="246.0" width="190.0" height="64.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="123.0" y="272.1" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >User active</text>
+<text x="123.0" y="292.1" font-size="12.5" fill="#555555" text-anchor="middle" >notes on the chip</text>
+<path d="M220.0,278.0 L262.0,278.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="264.0" y="246.0" width="260.0" height="64.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="394.0" y="264.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >User pauses</text>
+<text x="394.0" y="284.0" font-size="12" fill="#555555" text-anchor="middle" >notes copied to processor memory, disk</text>
+<text x="394.0" y="299.8" font-size="12" fill="#555555" text-anchor="middle" >or network storage</text>
+<path d="M526.0,278.0 L568.0,278.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="570.0" y="246.0" width="200.0" height="64.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="670.0" y="272.1" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >User returns</text>
+<text x="670.0" y="292.1" font-size="12.5" fill="#555555" text-anchor="middle" >notes copied back</text>
+<path d="M772.0,278.0 L802.0,278.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="804.0" y="246.0" width="128.0" height="64.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="868.0" y="272.1" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Next word</text>
+<text x="868.0" y="292.1" font-size="12.5" fill="#555555" text-anchor="middle" >sooner</text>
+<text x="28.0" y="384.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic, December 2026. Copying back wins only if the link is fast enough for the size of the notes.</text>
+</svg>

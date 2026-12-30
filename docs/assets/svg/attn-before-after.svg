@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 392" width="960" height="392" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Four ways to store what attention needs</title>
+<desc id="d">Eight reading heads. In the original design each head has its own notes. In grouped-query attention four heads share one set. In multi-query attention all eight share one. In latent attention one small compressed note is stored, and the unpacking is folded into each question.</desc>
+<defs><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker></defs>
+<rect width="960" height="392" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Fewer notes for the same number of readers</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >One layer, one token. Blue: heads that look things up. Aqua: notes kept in memory.</text>
+<rect x="28.0" y="80.0" width="211.0" height="246.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="133.5" y="104.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Every head keeps its own</text>
+<text x="133.5" y="122.0" font-size="12" fill="#555555" text-anchor="middle" >original design, 2017</text>
+<circle cx="50.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="74.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="98.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="122.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="146.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="170.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="194.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="218.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<path d="M50.0,167.0 L50.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M74.0,167.0 L74.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M98.0,167.0 L98.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M122.0,167.0 L122.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M146.0,167.0 L146.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M170.0,167.0 L170.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M194.0,167.0 L194.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M218.0,167.0 L218.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="41.0" y="216.0" width="18.0" height="42.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="65.0" y="216.0" width="18.0" height="42.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="89.0" y="216.0" width="18.0" height="42.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="113.0" y="216.0" width="18.0" height="42.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="137.0" y="216.0" width="18.0" height="42.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="161.0" y="216.0" width="18.0" height="42.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="185.0" y="216.0" width="18.0" height="42.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="209.0" y="216.0" width="18.0" height="42.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="133.5" y="284.0" font-size="14.5" fill="#191919" text-anchor="middle" font-weight="700" >8 notes</text>
+<text x="133.5" y="306.0" font-size="12" fill="#555555" text-anchor="middle" >largest cache</text>
+<rect x="259.0" y="80.0" width="211.0" height="246.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="364.5" y="104.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Groups share</text>
+<text x="364.5" y="122.0" font-size="12" fill="#555555" text-anchor="middle" >grouped-query, 2023</text>
+<circle cx="281.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="305.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="329.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="353.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="377.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="401.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="425.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="449.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<path d="M281.0,167.0 L323.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M305.0,167.0 L323.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M329.0,167.0 L323.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M353.0,167.0 L323.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M377.0,167.0 L407.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M401.0,167.0 L407.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M425.0,167.0 L407.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M449.0,167.0 L407.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="308.0" y="216.0" width="30.0" height="42.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="392.0" y="216.0" width="30.0" height="42.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="364.5" y="284.0" font-size="14.5" fill="#191919" text-anchor="middle" font-weight="700" >2 notes</text>
+<text x="364.5" y="306.0" font-size="12" fill="#555555" text-anchor="middle" >every new model in 2023</text>
+<rect x="490.0" y="80.0" width="211.0" height="246.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="595.5" y="104.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >All share one</text>
+<text x="595.5" y="122.0" font-size="12" fill="#555555" text-anchor="middle" >multi-query, 2019</text>
+<circle cx="512.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="536.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="560.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="584.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="608.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="632.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="656.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="680.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<path d="M512.0,167.0 L596.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M536.0,167.0 L596.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M560.0,167.0 L596.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M584.0,167.0 L596.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M608.0,167.0 L596.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M632.0,167.0 L596.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M656.0,167.0 L596.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M680.0,167.0 L596.0,214.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="581.0" y="216.0" width="30.0" height="42.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="595.5" y="284.0" font-size="14.5" fill="#191919" text-anchor="middle" font-weight="700" >1 note</text>
+<text x="595.5" y="306.0" font-size="12" fill="#555555" text-anchor="middle" >small, some quality lost</text>
+<rect x="721.0" y="80.0" width="211.0" height="246.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="826.5" y="104.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >One compressed note</text>
+<text x="826.5" y="122.0" font-size="12" fill="#555555" text-anchor="middle" >latent, 2024</text>
+<circle cx="743.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="767.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="791.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="815.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="839.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="863.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="887.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="911.0" cy="156.0" r="9" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<path d="M743.0,167.0 L743.0,184.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M767.0,167.0 L767.0,184.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M791.0,167.0 L791.0,184.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M815.0,167.0 L815.0,184.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M839.0,167.0 L839.0,184.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M863.0,167.0 L863.0,184.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M887.0,167.0 L887.0,184.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<path d="M911.0,167.0 L911.0,184.0" fill="none" stroke="#a9a9a9" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="735.0" y="186.0" width="183.0" height="24.0" rx="4" fill="#ffffff" stroke="#257de0" stroke-width="1.4" stroke-dasharray="4 3" ></rect>
+<text x="826.5" y="203.0" font-size="10.8" fill="#555555" text-anchor="middle" >unpacking folded into the question</text>
+<path d="M826.5,228.0 L826.5,213.0" fill="none" stroke="#257de0" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a257de0)" />
+<rect x="805.5" y="232.0" width="42.0" height="26.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="826.5" y="284.0" font-size="14.5" fill="#191919" text-anchor="middle" font-weight="700" >1 small note</text>
+<text x="826.5" y="306.0" font-size="12" fill="#555555" text-anchor="middle" >costs extra arithmetic</text>
+<text x="28.0" y="352.0" font-size="13" fill="#555555" text-anchor="start" >Real models have more heads and dozens of layers. The ratio is what matters.</text>
+<text x="28.0" y="380.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic after arXiv 1911.02150 (2019), 2305.13245 (2023) and 2405.04434 (2024).</text>
+</svg>

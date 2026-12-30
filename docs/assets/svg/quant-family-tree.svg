@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 418" width="960" height="418" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Family tree of quantization</title>
+<desc id="d">Five branches: scale tricks after training, rotation, small blocks with their own scale, training for low bits, and codebooks. Each lists its steps in time.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="418" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Five answers to one problem: a few numbers are far larger than the rest</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Read each column downward in time</text>
+<rect x="330.0" y="74.0" width="300.0" height="46.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="480.0" y="91.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >A few channels carry giant values</text>
+<text x="480.0" y="110.9" font-size="12" fill="#555555" text-anchor="middle" >2021 to 2022</text>
+<path d="M480,122 C480,150 112,140 112,164" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="28.0" y="166.0" width="168.0" height="34.0" rx="8" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="112.0" y="188.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Protect or smooth them</text>
+<rect x="28.0" y="212.0" width="168.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="112.0" y="231.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >LLM.int8()</text>
+<text x="112.0" y="250.0" font-size="11" fill="#555555" text-anchor="middle" >2022: keep them in 16 bits</text>
+<rect x="28.0" y="270.0" width="168.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="112.0" y="289.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >SmoothQuant, AWQ</text>
+<text x="112.0" y="308.0" font-size="11" fill="#555555" text-anchor="middle" >2022, 2023: rescale</text>
+<rect x="28.0" y="328.0" width="168.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="112.0" y="347.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Standard for 8 bits</text>
+<text x="112.0" y="366.0" font-size="11" fill="#555555" text-anchor="middle" >in every engine</text>
+<path d="M480,122 C480,150 296,140 296,164" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="212.0" y="166.0" width="168.0" height="34.0" rx="8" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="296.0" y="188.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Rotate them away</text>
+<rect x="212.0" y="212.0" width="168.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="296.0" y="231.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >QuIP</text>
+<text x="296.0" y="250.0" font-size="11" fill="#555555" text-anchor="middle" >2023</text>
+<rect x="212.0" y="270.0" width="168.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="296.0" y="289.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >QuaRot, SpinQuant</text>
+<text x="296.0" y="308.0" font-size="11" fill="#555555" text-anchor="middle" >2024</text>
+<rect x="212.0" y="328.0" width="168.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="296.0" y="347.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >In vLLM</text>
+<text x="296.0" y="366.0" font-size="11" fill="#555555" text-anchor="middle" >November 2026</text>
+<path d="M480,122 C480,150 480,140 480,164" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="396.0" y="166.0" width="168.0" height="34.0" rx="8" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="480.0" y="188.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >A scale for each block</text>
+<rect x="396.0" y="212.0" width="168.0" height="50.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="480.0" y="231.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Shared exponents</text>
+<text x="480.0" y="250.0" font-size="11" fill="#555555" text-anchor="middle" >2023, Microsoft and Meta</text>
+<rect x="396.0" y="270.0" width="168.0" height="50.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="480.0" y="289.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >MX standard</text>
+<text x="480.0" y="308.0" font-size="11" fill="#555555" text-anchor="middle" >2023, blocks of 32</text>
+<rect x="396.0" y="328.0" width="168.0" height="50.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="480.0" y="347.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >NVFP4</text>
+<text x="480.0" y="366.0" font-size="11" fill="#555555" text-anchor="middle" >2025, blocks of 16</text>
+<path d="M480,122 C480,150 664,140 664,164" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="580.0" y="166.0" width="168.0" height="34.0" rx="8" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="664.0" y="188.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Train for few bits</text>
+<rect x="580.0" y="212.0" width="168.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="664.0" y="231.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Google, phones</text>
+<text x="664.0" y="250.0" font-size="11" fill="#555555" text-anchor="middle" >2017</text>
+<rect x="580.0" y="270.0" width="168.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="664.0" y="289.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Gemma 3</text>
+<text x="664.0" y="308.0" font-size="11" fill="#555555" text-anchor="middle" >April 2025</text>
+<rect x="580.0" y="328.0" width="168.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="664.0" y="347.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Kimi K2 Thinking, K3</text>
+<text x="664.0" y="366.0" font-size="11" fill="#555555" text-anchor="middle" >2025, 2026</text>
+<path d="M480,122 C480,150 848,140 848,164" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="764.0" y="166.0" width="168.0" height="34.0" rx="8" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="848.0" y="188.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Look up in a codebook</text>
+<rect x="764.0" y="212.0" width="168.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="848.0" y="231.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >AQLM</text>
+<text x="848.0" y="250.0" font-size="11" fill="#555555" text-anchor="middle" >2024; dropped 2025</text>
+<rect x="764.0" y="270.0" width="168.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="848.0" y="289.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Rubin&#x27;s 3-bit units</text>
+<text x="848.0" y="308.0" font-size="11" fill="#555555" text-anchor="middle" >2026</text>
+<rect x="764.0" y="328.0" width="168.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.6" ></rect>
+<text x="848.0" y="347.8" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >In vLLM</text>
+<text x="848.0" y="366.0" font-size="11" fill="#555555" text-anchor="middle" >November 2026</text>
+<text x="28.0" y="406.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv and release notes, 2017 to 2026. Blue: the branch that chips now build in.</text>
+</svg>

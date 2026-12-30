@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Attention as separate steps and as one fused program</title>
+<desc id="d">Before: four separate programs each read their input from slow memory and write a large table back. After: one program works tile by tile inside fast on-chip memory, and reads and writes slow memory once.</desc>
+<defs><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker></defs>
+<rect width="960" height="400" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Almost the same arithmetic, far fewer trips to slow memory</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >One attention step for a prompt, drawn two ways</text>
+<text x="28.0" y="96.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Before: four small programs, each hands a big table to the next through slow memory</text>
+<rect x="28.0" y="108.0" width="190.0" height="52.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="123.0" y="128.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Multiply</text>
+<text x="123.0" y="147.9" font-size="12" fill="#555555" text-anchor="middle" >compare all pairs</text>
+<path d="M178,162 L178,182" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a00b894)" />
+<path d="M290,184 L290,164" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a00b894)" />
+<rect x="260.0" y="108.0" width="190.0" height="52.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="355.0" y="128.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Mask</text>
+<text x="355.0" y="147.9" font-size="12" fill="#555555" text-anchor="middle" >hide later tokens</text>
+<path d="M410,162 L410,182" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a00b894)" />
+<path d="M522,184 L522,164" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a00b894)" />
+<rect x="492.0" y="108.0" width="190.0" height="52.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="587.0" y="128.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Softmax</text>
+<text x="587.0" y="147.9" font-size="12" fill="#555555" text-anchor="middle" >turn scores into shares</text>
+<path d="M642,162 L642,182" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a00b894)" />
+<path d="M754,184 L754,164" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a00b894)" />
+<rect x="724.0" y="108.0" width="190.0" height="52.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="819.0" y="128.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Multiply</text>
+<text x="819.0" y="147.9" font-size="12" fill="#555555" text-anchor="middle" >mix the values</text>
+<rect x="28.0" y="184.0" width="886.0" height="26.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="471.0" y="202.0" font-size="12.5" fill="#191919" text-anchor="middle" >slow memory (HBM): the full table of scores is written and read again at each arrow</text>
+<text x="28.0" y="248.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >After: one fused program (the idea of FlashAttention)</text>
+<rect x="260.0" y="260.0" width="422.0" height="62.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="471.0" y="285.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >One program, tile by tile</text>
+<text x="471.0" y="305.4" font-size="12.5" fill="#555555" text-anchor="middle" >each small tile stays in fast on-chip memory until it is finished</text>
+<path d="M200,338 C200,291 230,291 257,291" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a00b894)" />
+<path d="M684,291 C720,291 742,300 742,336" fill="none" stroke="#00b894" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a00b894)" />
+<text x="150.0" y="300.0" font-size="12.5" fill="#555555" text-anchor="middle" >read once</text>
+<text x="800.0" y="300.0" font-size="12.5" fill="#555555" text-anchor="middle" >write once</text>
+<rect x="28.0" y="338.0" width="886.0" height="26.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="471.0" y="356.0" font-size="12.5" fill="#191919" text-anchor="middle" >slow memory (HBM): the full table of scores is never stored</text>
+<text x="28.0" y="388.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic of the method in Dao et al. (arXiv 2205.14135, 27 May 2022).</text>
+</svg>

@@ -85,9 +85,12 @@ Finished work belongs on `main`. If a session can push only to another branch, o
 
 This repo was written by Claude, made by Anthropic, a large inference user that appears in it. Treat Anthropic like any other company, and keep the note in the README.
 
-## Lessons from the owner's reviews
+## Lessons from reviews
 
 - **Session 1 (29 December 2026): the four samples are approved as the pattern.** Copy their depth, tone, grading and picture density. No changes were asked for.
 - Strict grading stays, even when it leaves most company claims at D.
 - Charts read results with `K.bench(id)` or `K.rows(file)`. A number typed into a chart script is a bug unless it is a labeled model.
+- **Never type a link, a version number or a unit from memory.** Copy it from the row in `data/`. In Session 3 several typed from memory were wrong.
+- **"Since version" means the tagged code, not the release title.** A feature can be supported in one version and become the default two versions later. Check the default in the code at both tags.
+- When two cards touch the same fact, compare them before the review.
 - Add lasting feedback here after each review.

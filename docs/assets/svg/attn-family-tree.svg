@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Four ways to spend less on attention</title>
+<desc id="d">Four branches: smaller entries, fewer entries, fewer layers that keep notes, and reading only a chosen part. The first three shrink storage, the last shrinks reading.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Three branches store less. The fourth reads less</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Read each column downward in time. Leading models of 2026 combine two or three.</text>
+<rect x="28.0" y="78.0" width="211.0" height="36.0" rx="8" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="133.0" y="101.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Smaller notes</text>
+<rect x="28.0" y="130.0" width="211.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="133.5" y="157.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Share among heads</text>
+<text x="133.5" y="176.9" font-size="12" fill="#555555" text-anchor="middle" >2019, 2023: MQA, GQA</text>
+<rect x="28.0" y="214.0" width="211.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="133.5" y="241.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Compress each note</text>
+<text x="133.5" y="260.9" font-size="12" fill="#555555" text-anchor="middle" >2024: DeepSeek-V2 (MLA)</text>
+<path d="M133.0,197.0 L133.0,213.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="28.0" y="298.0" width="211.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="133.5" y="325.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Wider single head</text>
+<text x="133.5" y="344.9" font-size="12" fill="#555555" text-anchor="middle" >2026: Mistral 5, MiniMax M4</text>
+<path d="M133.0,281.0 L133.0,297.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="259.0" y="78.0" width="211.0" height="36.0" rx="8" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="364.0" y="101.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Fewer notes</text>
+<rect x="259.0" y="130.0" width="211.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="364.5" y="157.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Keep a recent window</text>
+<text x="364.5" y="176.9" font-size="12" fill="#555555" text-anchor="middle" >2020: Longformer</text>
+<rect x="259.0" y="214.0" width="211.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="364.5" y="233.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >One note for 4 or 128</text>
+<text x="364.5" y="249.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >tokens</text>
+<text x="364.5" y="269.4" font-size="12" fill="#555555" text-anchor="middle" >April 2026: DeepSeek V4</text>
+<path d="M364.0,197.0 L364.0,213.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="259.0" y="298.0" width="211.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="364.5" y="325.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >One note for 1 or 2 tokens</text>
+<text x="364.5" y="344.9" font-size="12" fill="#555555" text-anchor="middle" >Sept 2026: V4.1, in 4 layers</text>
+<path d="M364.0,281.0 L364.0,297.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="490.0" y="78.0" width="211.0" height="36.0" rx="8" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="595.0" y="101.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Fewer layers with notes</text>
+<rect x="490.0" y="130.0" width="211.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="595.5" y="157.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Share across layers</text>
+<text x="595.5" y="176.9" font-size="12" fill="#555555" text-anchor="middle" >2024: YOCO, CLA</text>
+<rect x="490.0" y="214.0" width="211.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="595.5" y="241.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Mostly linear layers</text>
+<text x="595.5" y="260.9" font-size="12" fill="#555555" text-anchor="middle" >2025: Qwen3-Next, Kimi Linear</text>
+<path d="M595.0,197.0 L595.0,213.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="490.0" y="298.0" width="211.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="595.5" y="325.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Three in four</text>
+<text x="595.5" y="344.9" font-size="12" fill="#555555" text-anchor="middle" >2026: Kimi K3, Qwen4</text>
+<path d="M595.0,281.0 L595.0,297.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="721.0" y="78.0" width="211.0" height="36.0" rx="8" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="826.0" y="101.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Read only a part</text>
+<rect x="721.0" y="130.0" width="211.0" height="66.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="826.5" y="157.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Fixed patterns</text>
+<text x="826.5" y="176.9" font-size="12" fill="#555555" text-anchor="middle" >2019: Sparse Transformers</text>
+<rect x="721.0" y="214.0" width="211.0" height="66.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="826.5" y="241.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Learned in training</text>
+<text x="826.5" y="260.9" font-size="12" fill="#555555" text-anchor="middle" >2025: NSA, MoBA</text>
+<path d="M826.0,197.0 L826.0,213.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="721.0" y="298.0" width="211.0" height="66.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="826.5" y="325.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Learned selection</text>
+<text x="826.5" y="344.9" font-size="12" fill="#555555" text-anchor="middle" >2025: DSA; now in 14 of 20</text>
+<path d="M826.0,281.0 L826.0,297.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="28.0" y="408.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: papers and model configuration files, 2019 to 2026, in data/milestones.csv and data/attention_designs.csv.</text>
+</svg>

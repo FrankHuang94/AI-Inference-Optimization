@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prefill and decode split simulator</title>
+<style>
+/*BASE*/
+</style>
+</head>
+<body>
+<main>
+<h1>Should reading and writing run on different machines?</h1>
+<p class="sub">Two fleets of the same size do the same work. In one, every machine reads prompts and writes answers. In the other, some machines only read and the rest only write. Both must give each user the speed you choose.</p>
+<div class="presets" role="group" aria-label="Example settings">
+<button data-p="8000,0,1000,40,16,2,400">Chat, long prompt</button><button data-p="16000,0,250,80,16,2,400">Summaries at high speed</button><button data-p="2000,98000,500,40,16,2,400">Agent, history cached</button><button data-p="8000,0,1000,40,2,2,400">Only two machines</button><button data-p="16000,64000,250,60,16,2,25">Slow link</button>
+</div>
+<div class="controls">
+<label>New prompt text, tokens <output id="on"></output><input id="n" type="range" min="8" max="17" step="0.25"><small>What must really be read.</small></label>
+<label>Cached prompt text, tokens <output id="oc"></output><input id="c" type="range" min="0" max="200000" step="2000"><small>Not read again, but it must be moved.</small></label>
+<label>Answer, tokens <output id="oa"></output><input id="a" type="range" min="5" max="12" step="0.25"><small>Doubles with every four notches.</small></label>
+<label>Speed for each user <output id="os"></output><input id="s" type="range" min="10" max="125" step="5"><small>Tokens a second, promised to everyone.</small></label>
+<label>Machines <output id="om"></output><input id="m" type="range" min="2" max="64" step="1"><small>Four chips each.</small></label>
+<label>First word within <output id="of"></output><input id="f" type="range" min="0.5" max="10" step="0.5"><small>Average wait, split fleet.</small></label>
+<label>Link between machines <output id="ol"></output><input id="l" type="range" min="10" max="800" step="10"><small>Gigabits a second.</small></label>
+</div>
+<div class="tiles" aria-live="polite">
+<div class="tile"><b id="t1"></b><span>the work of the mixed fleet, with the best split</span></div>
+<div class="tile"><b id="t2"></b><span>readers and writers in the best split</span></div>
+<div class="tile"><b id="t3"></b><span>to move one conversation's notes</span></div>
+<div class="tile"><b id="t4"></b><span>freeze for writers in the mixed fleet, if 8,192 prompt tokens are read in one step</span></div>
+</div>
+<p class="verdict" id="v"></p>
+<div class="charts">
+<figure><h2>Output at each promised speed</h2><svg id="c1" viewBox="0 0 460 300" role="img" aria-label="Answer tokens a second for each machine against speed for each user, mixed and split"></svg><figcaption>Solid: best split. Dotted: mixed fleet. Answer tokens a second for each machine.</figcaption></figure>
+<figure><h2>Every way to divide the fleet</h2><svg id="c2" viewBox="0 0 460 300" role="img" aria-label="Output against the share of machines that read"></svg><figcaption>The dashed line is the mixed fleet. A wrong ratio wastes machines on one side.</figcaption></figure>
+</div>
+<details><summary>The model, and what it leaves out</summary>
+<p>One machine is four NVIDIA H200 chips running MiniMax-M2.5 in 8-bit on vLLM 0.22.0. Each step takes 5.75 ms, plus 1.5 ms times the square root of the seats, plus the time to read everyone's notes at the data-sheet bandwidth. Reading keeps a chip busy for 19 millionths of a second for each token, after a delay of 0.08 s that does not occupy it.</p>
+<p><b>How far to trust it.</b> The first two numbers were fitted to 18 public runs by InferenceX of machines that do both jobs, so the close match there (within 6% for long prompts, 14% for short ones, one odd run aside) is a fit and not a test. The split side was fitted to nothing. A public test of the same model on six to fourteen newer B200 chips gained up to 29% at middle speeds and lost beyond about 65 tokens a second. Set three machines and an 8,000-token prompt to see the same shape here, with a smaller gain. See <code>labs/prefill-decode-split</code>.</p>
+<p>Left out, in favor of splitting: each half could use its own chip, layout or number format, and that is where the largest published gains come from. Left out, against it: failures during the hand-over, and traffic that shifts faster than machines can change jobs. Also left out: uneven prompt lengths, one shared waiting line for all readers, and any limit on the first word in the mixed fleet.</p></details>
+</main>
+<script>
+// Same rules as labs/prefill-decode-split/lab.py; tests/test_cards.py compares the two.
+const FIXED=5.75,SEAT=1.5,KV=2*62*8*128*2,BANDWIDTH=4*4.8e12,START=.0825,READ=1.933e-5;
+const stepMs=(seats,context,fresh=0)=>FIXED+SEAT*Math.sqrt(seats)+seats*context*KV/BANDWIDTH*1e3+seats*fresh*READ*1e3;
+function seatsAt(limit,context,fresh=0,most=512){if(stepMs(1,context,fresh)>limit)return 0;let lo=1,hi=most;if(stepMs(hi,context,fresh)<=limit)return hi;for(let i=0;i<50;i++){const mid=(lo+hi)/2;if(stepMs(mid,context,fresh)<=limit)lo=mid;else hi=mid}return lo}
+const waitS=(load,service)=>load>=1?Infinity:load*service/(2*(1-load));
+function fleet(machines,fresh,cached,answer,speed,firstLimit=2,link=400){const ms=1000/speed,context=fresh+cached+answer/2,busy=fresh*READ,read=START+busy,mixed=machines*seatsAt(ms,context,fresh/answer)/(ms/1e3),each=seatsAt(ms,context)/(ms/1e3),move=(fresh+cached)*KV*8/(link*1e9);
+let best={tokens:0,readers:0,writers:0,first:Infinity,move};const splits=[];for(let p=1;p<machines;p++){const d=machines-p,slack=firstLimit-read-move,load=slack<=0?0:2*slack/(busy+2*slack),req=Math.min(p*load/busy,d*each/answer),out={tokens:req*answer,readers:p,writers:d,move,first:req?read+move+waitS(req*busy/p,busy):Infinity};splits.push(out);if(out.tokens>best.tokens)best=out}
+return{mixed,split:best,gain:mixed?best.tokens/mixed:(best.tokens?Infinity:0),splits}}
+if(typeof module!=='undefined')module.exports={stepMs,seatsAt,waitS,fleet};
+if(typeof document!=='undefined'){
+/*LIB*/
+const S={n:8000,c:0,a:1000,s:40,m:16,f:2,l:400},ORDER=['n','c','a','s','m','f','l'],LOG={n:1,a:1};
+const round=v=>{const p=10**Math.max(0,Math.floor(Math.log10(v))-1);return Math.round(v/p)*p};
+const span=s=>s===Infinity?'too slow':s>=1?fmt(s,1)+' s':fmt(s*1e3)+' ms';
+function draw(){for(const q in S)$(q).value=LOG[q]?Math.log2(S[q]):S[q];$('on').value=fmt(S.n);$('oc').value=fmt(S.c);$('oa').value=fmt(S.a);$('os').value=S.s;$('om').value=S.m;$('of').value=S.f+' s';$('ol').value=S.l;
+const at=sp=>fleet(S.m,S.n,S.c,S.a,sp,S.f,S.l),r=at(S.s),b=r.split,cut=S.f-START-S.n*READ-b.move<=0;
+$('t1').textContent=r.gain===Infinity?'only split':r.gain?r.gain.toFixed(2)+'×':'none';$('t2').textContent=b.readers?`${b.readers} : ${b.writers}`:'none';$('t3').textContent=span(b.move);$('t4').textContent=span(Math.min(8192,S.n)*READ);
+$('v').textContent=cut?`A split fleet cannot give a first word within ${S.f} s: reading takes ${span(START+S.n*READ)} and moving the notes ${span(b.move)}.`:!b.tokens&&!r.mixed?'Neither fleet can write this fast with notes this long. Lower the speed or shorten the prompt.':r.gain===Infinity?'Only machines that never read can hold this speed.':r.gain>=1.05?`Splitting gives ${Math.round((r.gain-1)*100)}% more output. The writers are never interrupted, so each can seat more users at the same speed.`:r.gain<=.95?`Splitting loses ${Math.round((1-r.gain)*100)}% of the output. ${S.m<8?'With so few machines, no division fits the work.':S.n/S.a<8?'There is so little new text that even one reader is too many.':'Whole machines cannot be divided closely enough for this work.'}`:'About equal output. The split fleet still writes more evenly, because nobody’s prompt interrupts anybody’s answer.';
+const xs=[];for(let q=10;q<=125;q+=5)xs.push([q,at(q)]);const top=Math.max(1,...xs.map(q=>Math.max(q[1].mixed,q[1].split.tokens)))/S.m*1.08;
+plot('c1',{x:{min:10,max:125,ticks:[10,40,70,100,125],f:v=>v,label:'Tokens a second for each user'},y:{min:0,max:top,ticks:[0,top/2,top],f:v=>fmt(round(v||0)||0)},lines:[{pts:xs.map(q=>[q[0],q[1].split.tokens/S.m]),c:'memory'},{pts:xs.map(q=>[q[0],q[1].mixed/S.m]),c:'ink2',dash:1}],dots:[{x:S.s,y:b.tokens/S.m,c:'memory'},{x:S.s,y:r.mixed/S.m,c:'ink2'}]});
+const y2=Math.max(r.mixed,b.tokens,1)*1.12,one=r.splits.map(q=>[q.readers/S.m,q.tokens]);
+plot('c2',{x:{min:0,max:1,ticks:[0,.25,.5,.75,1],f:v=>v*100+'%',label:'Share of machines that read'},y:{min:0,max:y2,ticks:[0,y2/2,y2],f:v=>fmt(round(v||0)||0)},lines:[{pts:[[0,r.mixed],[1,r.mixed]],c:'ink2',dash:1},{pts:one.length>1?one:[one[0],one[0]],c:'memory'}],dots:b.readers?[{x:b.readers/S.m,y:b.tokens,c:'memory',t:`${b.readers} read, ${b.writers} write`,left:b.readers/S.m>.5}]:[]})}
+for(const q of ORDER)$(q).addEventListener('input',e=>{S[q]=LOG[q]?round(2**+e.target.value):+e.target.value;draw()});
+document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{b.dataset.p.split(',').map(Number).forEach((v,i)=>S[ORDER[i]]=v);draw()}));draw()}
+</script>
+</body>
+</html>

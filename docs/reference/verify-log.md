@@ -2,6 +2,62 @@
 
 What we could not confirm, what conflicts, and what could not be opened. Newest session first.
 
+## Session 3, 30 December 2026
+
+### Claims used on a page with a caution
+
+| Page | Claim | Problem | How the page handles it |
+|---|---|---|---|
+| 1.2, 2.1 | Recorded launches save 21% of a step | One paper, one user, 7-billion-weight model on an H100; the gain falls to 3% on a slower chip | Conditions given |
+| 2.2 | 93.3% smaller notes in DeepSeek-V2 | The split into 82% design and the rest from 6-bit storage is our arithmetic | Stated as ours |
+| 2.2 | 14 of the 20 most used open models use learned selection | One week on one marketplace; configuration files read by us | Population stated |
+| 2.2 | V4.1 rebuilds the last 128 tokens approximately | The maker says quality is barely affected and gives no number | Stated |
+| 2.3 | Savings of one agent task | Our calculation at list prices for one recorded session | `scripts/calc/agent_session.py` |
+| 2.4 | Conversations that fit at each number format | An upper bound: working memory is ignored | Stated |
+| 2.4 | 0.84 times in a burst with a 4-bit cache | Read off the study's chart | Grade C |
+| 2.4 | Cloudflare's 41% | Number of chips, engine version and text lengths not stated | Grade D |
+| 2.5 | Load or read again | One link speed for each tier; real links are shared | Stated |
+| 2.6 | What short tests hide | Matched pairs differ in model and format | Each row keeps its own conditions |
+| 2.8 | Where splitting wins or loses | Our model has two constants fitted to 18 public runs of machines that do both jobs. The split side was only compared with one public test on other chips: same shape, smaller gain | Labeled as a model; both shown in one chart |
+| 2.1 | One user's 6.75 times with recording and compiling on | GitHub refused the direct check; read through a summary tool | `[VERIFY]` on the page |
+| 2.5 | Offloading gains of 1.32, 4.33 and 5.59 | Single runs. A newer engine build without the tier beat the older build with it at 32 agents | Stated |
+
+### `[VERIFY]` later
+
+- LMCache with hybrid models on vLLM 0.36.0. Its documentation covers one platform only.
+- Whether llama.cpp stored compressed latent notes in its first DeepSeek-V2 release.
+- The list of models that CacheGen was tested on.
+- A Bloomberg report that memory-chip shares recovered after the TurboQuant post (search snippet only, not used).
+- The Marin project's report behind the 6.75 times on card 2.1.
+- Whether 900 GB/s for NVIDIA's processor-to-GPU link counts one direction or both.
+
+### Conflicts between sources
+
+- **vLLM on hybrid models:** `docs/usage/v1_guide.md` says prompt reuse is not supported. The code and another page say that it is. The option came in 0.26.0 and became the default in 0.28.0. The tagged code settles it.
+- **vLLM's fingerprint:** the documentation says SHA-256 since 0.11. The tagged code has it as the default in 0.10.2.
+- **Kimi Linear's speed at a million tokens:** about 6 times in the abstract, 2.2 measured with one user in the same paper.
+- **Multi-step questions with learned selection:** better than full attention in DeepSeek's 2025 test, slightly worse in Z.ai's and MiniMax's of 2026.
+- **Four-bit cache on hard reasoning:** from 40 points lost (SGLang's documentation, one model) to within 2 points (AMD). Formats and models differ.
+- **NVIDIA's "about 50%" smaller cache:** 44% by the format, 1.7 times the capacity in one user's test.
+- **Do fewer bits make reasoning longer?** One paper says no for 8 bits and for 4-bit weights, and yes at 3 bits. Another finds 4% to 14% more tokens with 4-bit weights.
+- **vLLM's first NVFP4 version:** the notes of 0.7.3 list it; the loader first has it at 0.8.0. We use 0.8.0.
+- **SGLang 1.0.0:** 30 November in the repository, 1 December on PyPI, 4 December on the release mirror.
+- **InferenceX divides output by writing GPUs only** in split runs. Our `curves.csv` divides by all GPUs, so that split and unsplit rows compare.
+- **Rule of thumb for splitting:** NVIDIA's guide favors shared machines between 2:1 and 10:1 input to output. An InferenceX test at 8:1 favors the split.
+
+### Could not open
+
+Character.AI's June 2024 post in full, Perplexity's article on splitting, Oracle's blog, TrendForce, Intel's newsroom, OpenReview, most github.com pages (tagged code and a mirror of the release notes were used), and one gated model configuration.
+
+### Not found after a search
+
+- An outside test of a leading model with only its attention changed.
+- A quality figure for DeepSeek's 4-bit cache, or evidence that Google serves with TurboQuant.
+- An independent test of a disk tier or of a commercial storage product for notes.
+- A controlled test of 8 against 4 bits on live agent traffic.
+- A price that any provider charges for splitting reading from writing.
+- An independent test of cached-input speed at API sellers.
+
 ## Session 2, 29 December 2026
 
 ### Claims used on a page with a caution

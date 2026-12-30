@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prefix-cache simulator</title>
+<style>
+:root{color-scheme:light;--bg:#fff;--panel:#f5f6f8;--ink:#191919;--ink2:#555;--line:#d9dce1;--grid:#e4e6ea;
+--compute:#257de0;--memory:#00b894;--network:#6a4ce2;--money:#f47230;--draft:#f2a600;--good:#008a17;--bad:#ec4647;--wait:#a9a9a9}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#191919;--panel:#242424;--ink:#efefef;--ink2:#b5b5b5;--line:#444;--grid:#333;
+--compute:#338ced;--memory:#00a888;--network:#8d74f0;--money:#ef7a3f;--draft:#d28e05;--good:#0aac23;--bad:#eb6263;--wait:#8a8a8a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:24px 20px 60px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px}h2{font-size:18px;margin:0 0 4px}
+p{margin:0 0 12px;max-width:72ch}.sub{color:var(--ink2)}a{color:var(--compute)}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+button,select,input[type=search]{font:inherit;font-size:14px;padding:7px 13px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);max-width:100%}
+button{cursor:pointer}button:hover{border-color:var(--compute)}button[aria-pressed=true]{background:var(--compute);border-color:var(--compute);color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--compute);outline-offset:2px}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:14px 22px;background:var(--panel);padding:16px 18px;border-radius:12px}
+label{display:block;font-size:14px;font-weight:600}label output{float:right;font-variant-numeric:tabular-nums}label select{width:100%;margin-top:4px}
+input[type=range]{width:100%;accent-color:var(--compute);margin:6px 0 2px}small{color:var(--ink2);display:block;font-size:12.5px;line-height:1.35;font-weight:400}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:18px 0}
+.tile{border:1px solid var(--line);border-radius:12px;padding:12px 14px}.tile b{display:block;font-size:28px;line-height:1.2;font-variant-numeric:tabular-nums}.tile span{font-size:13px;color:var(--ink2)}
+.verdict{border-left:4px solid var(--compute);padding:8px 14px;background:var(--panel);border-radius:0 8px 8px 0;margin:0 0 20px}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+figure{margin:0}figcaption{font-size:13px;color:var(--ink2)}svg{width:100%;height:auto;display:block}.scroll{overflow-x:auto;padding:4px 0 8px}
+table{border-collapse:collapse;font-size:14px;width:100%;font-variant-numeric:tabular-nums}td,th{padding:4px 8px;border-bottom:1px solid var(--grid);text-align:right}th:first-child,td:first-child{text-align:left}
+details{margin-top:18px}summary{cursor:pointer;font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--ink2);margin:6px 0}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+</style>
+</head>
+<body>
+<main>
+<h1>Prefix-cache simulator: how much is read twice?</h1>
+<p class="sub">An agent sends its whole history again at every step. A server that kept its notes reads only what is new. Change the users, the memory and the habits, and watch how much must be read again.</p>
+<div class="presets" role="group" aria-label="Example settings">
+<button data-p="8,20,2,40,22,0,0,6,0">Coding agents, enough memory</button><button data-p="32,20,2,40,20,0,0,6,0">Too many agents</button><button data-p="8,20,2,40,22,0,1,6,0">A clock in the first line</button><button data-p="8,20,2,40,22,0,0,9,300">Users who take breaks</button><button data-p="48,8,1,4,20,0,0,6,0">Short chats, long instructions</button>
+</div>
+<div class="controls">
+<label>Users at once <output id="ou"></output><input id="u" type="range" min="1" max="64" step="1"><small>Each runs one session after another.</small></label>
+<label>Shared opening, tokens <output id="oh"></output><input id="h" type="range" min="0" max="40" step="1"><small>Instructions and tools that every session starts with.</small></label>
+<label>New text at each step, tokens <output id="og"></output><input id="g" type="range" min="1" max="8" step="1"><small>The last answer plus files and tool results.</small></label>
+<label>Steps in a session <output id="os"></output><input id="s" type="range" min="2" max="80" step="1"><small>Each step sends everything so far.</small></label>
+<label>Memory for notes, tokens <output id="oc"></output><input id="c" type="range" min="15" max="24" step="0.5"><small>Doubles with every two notches.</small></label>
+<label>Average pause between steps <output id="op"></output><input id="p" type="range" min="2" max="12" step="0.5"><small>Uneven pauses, unless you choose rotation.</small></label>
+<label>Order of return <select id="r"><option value="0">Uneven pauses</option><option value="1">Strict rotation</option></select><small>Rotation is the worst case for this rule.</small></label>
+<label>Notes expire after <select id="t"><option value="0">Never</option><option value="300">5 minutes unused</option><option value="3600">1 hour unused</option></select><small>Sellers of cached input set such limits.</small></label>
+<label>First line of the prompt <select id="b"><option value="0">Always the same</option><option value="1">Changes every time</option></select><small>For example, the current time.</small></label>
+</div>
+<div class="tiles" aria-live="polite">
+<div class="tile"><b id="t1"></b><span>of the input comes from the cache</span></div>
+<div class="tile"><b id="t2"></b><span>new tokens to read for each request</span></div>
+<div class="tile"><b id="t3"></b><span>the reading that unlimited memory would need</span></div>
+<div class="tile"><b id="t4"></b><span>of the full input bill, if cached tokens cost a tenth</span></div>
+</div>
+<p class="verdict" id="v"></p>
+<div class="key"><span><i style="background:var(--memory)"></i>found in the cache</span><span><i style="background:var(--compute)"></i>read again or for the first time</span></div>
+<h2>Seventy requests from the middle of the run</h2><div class="scroll" id="bars"></div>
+<div class="charts">
+<figure><h2>Reuse against memory</h2><svg id="c1" viewBox="0 0 460 300" role="img" aria-label="Share of input reused against memory for notes"></svg><figcaption>Your setting is the dot. Each mark on the scale is eight times the last.</figcaption></figure>
+<figure><h2>New reading against memory</h2><svg id="c2" viewBox="0 0 460 300" role="img" aria-label="New tokens for each request against memory for notes"></svg><figcaption>The same runs, seen as work. Small falls in reuse are large rises here.</figcaption></figure>
+</div>
+<details><summary>The model, and what it leaves out</summary>
+<p>Notes are kept in blocks of 1,024 tokens. A request reuses every block from its start up to the first one that is missing. When memory is full, the block unused for longest goes first, and a session loses its end before its beginning. vLLM and SGLang follow the same idea with smaller blocks. The lab in <code>labs/prefix-cache</code> checks the simulation against a formula for unlimited memory, and the two agree exactly.</p>
+<p>Left out: requests that overlap in time, several machines, copies of notes in slower memory (card 2.5), and the time to read. The session shape is a choice, not a measurement; page 1.5 has measured ones.</p></details>
+</main>
+<script>
+// Same rules as labs/prefix-cache/lab.py; tests/test_cards.py compares the two.
+const BLOCK=1024;
+const random=(s=11)=>()=>{s=(s*1664525+1013904223)%4294967296;return s/4294967296};
+function simulate(users,shared,growth,steps,capacity,o={}){const{pause=60,ttl=0,breaks=false,regular=false,sessions=3,seed=11,trace=0,from=0}=o,rnd=random(seed),cache=new Map();
+const clock=Array.from({length:users},(_,u)=>[pause*(regular?u/users:rnd()),u,0]),room=Math.floor(capacity/BLOCK),common=Math.floor(shared/BLOCK),log=[];let read=0,reused=0,requests=0;
+while(clock.length){let i=0;for(let j=1;j<clock.length;j++)if(clock[j][0]<clock[i][0]||(clock[j][0]===clock[i][0]&&clock[j][1]<clock[i][1]))i=j;
+const[now,u,done]=clock[i],session=Math.floor(done/steps),step=done%steps+1,total=shared+step*growth,n=Math.floor(total/BLOCK),base=(breaks?1e6+requests:u*sessions+session+1)*4096,key=b=>breaks||b>=common?base+b:b;      // one number for each block; under 4,096 blocks in a session
+let hit=0;while(hit<n){const k=key(hit);if(!cache.has(k)||(ttl&&now-cache.get(k)>ttl))break;hit++}
+for(let b=n-1;b>=0;b--){const k=key(b);cache.delete(k);cache.set(k,now)}
+while(cache.size>room)cache.delete(cache.keys().next().value);
+read+=total;reused+=hit*BLOCK;requests++;if(requests>from&&log.length<trace)log.push([u,step,total,hit*BLOCK]);
+if(done+1===steps*sessions)clock.splice(i,1);else clock[i]=[now+pause*(regular?1:-Math.log(1-rnd())),u,done+1]}
+return{reuse:reused/read,input:read/requests,new:(read-reused)/requests,requests,trace:log}}
+if(typeof module!=='undefined')module.exports={simulate};
+if(typeof document!=='undefined'){
+const $=i=>document.getElementById(i),col=v=>`var(--${v})`,esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=(x,d=0)=>x.toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:0});
+const sig=x=>x>=100?fmt(x):x>=10?fmt(x,1):x>=1?fmt(x,2):x>=.01?fmt(x,3):x.toExponential(1);
+/* A small line chart. o = {x:{min,max,log,ticks,f,label}, y:{...}, lines:[{pts,c,dash,label}], dots:[{x,y,c,t,left}], v:[{x,t}], areas:[{x0,x1,c}]} */
+function plot(id,o){const W=460,H=300,L=54,R=446,T=14,B=246;const sc=(a,p,q)=>v=>{const k=a.log?Math.log10(v/a.min)/Math.log10(a.max/a.min):(v-a.min)/(a.max-a.min);return p+Math.max(-.02,Math.min(1.02,k))*(q-p)};
+const x=sc(o.x,L,R),y=sc(o.y,B,T);let h='';(o.areas||[]).forEach(a=>h+=`<rect x="${x(a.x0)}" y="${T}" width="${x(a.x1)-x(a.x0)}" height="${B-T}" fill="${col(a.c)}" opacity=".1"/>`);
+o.y.ticks.forEach(v=>h+=`<line x1="${L}" x2="${R}" y1="${y(v)}" y2="${y(v)}" stroke="${col('grid')}"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" font-size="11.5" fill="${col('ink2')}">${o.y.f(v)}</text>`);
+o.x.ticks.forEach(v=>h+=`<text x="${x(v)}" y="${B+17}" text-anchor="middle" font-size="11.5" fill="${col('ink2')}">${o.x.f(v)}</text>`);
+h+=`<text x="${(L+R)/2}" y="${B+38}" text-anchor="middle" font-size="12.5" fill="${col('ink2')}">${o.x.label}</text>`;
+(o.v||[]).forEach(q=>h+=`<line x1="${x(q.x)}" x2="${x(q.x)}" y1="${T}" y2="${B}" stroke="${col('ink2')}" stroke-width="1.5" stroke-dasharray="6 4"/><text x="${x(q.x)+(q.left?-6:6)}" y="${T+12}" text-anchor="${q.left?'end':'start'}" font-size="11.5" fill="${col('ink2')}">${q.t}</text>`);
+o.lines.forEach(s=>{h+=`<path d="${s.pts.map((p,i)=>(i?'L':'M')+x(p[0]).toFixed(1)+','+y(p[1]).toFixed(1)).join('')}" fill="none" stroke="${col(s.c)}" stroke-width="2.2" ${s.dash?'stroke-dasharray="3 5" stroke-linecap="round"':''}/>`;
+if(s.label){const e=s.at||s.pts[s.pts.length-1];h+=`<text x="${x(e[0])+(s.dx||0)}" y="${y(e[1])+(s.dy||-8)}" text-anchor="${s.anchor||'end'}" font-size="12" fill="${col('ink')}">${s.label}</text>`}});
+(o.dots||[]).forEach(d=>h+=`<circle cx="${x(d.x)}" cy="${y(d.y)}" r="6" fill="${col(d.c)}" stroke="${col('bg')}" stroke-width="2"/>`+(d.t?`<text x="${x(d.x)+(d.left?-10:10)}" y="${y(d.y)+(d.dy||-9)}" text-anchor="${d.left?'end':'start'}" font-size="12.5" font-weight="700" fill="${col('ink')}">${d.t}</text>`:''));
+$(id).innerHTML=h}
+const S={u:8,h:20,g:2,s:40,c:22,r:0,b:0,p:6,t:0},ORDER=['u','h','g','s','c','r','b','p','t'];
+const K=v=>v<512?'0':v>=2**20?fmt(v/2**20,1)+'M':fmt(v/1024)+'K',span=s=>s<90?fmt(s)+' s':fmt(s/60)+' min';
+function bars(rows){const W=Math.max(700,rows.length*14+60),H=190,max=Math.max(...rows.map(r=>r[2]));let h=`<svg viewBox="0 0 ${W} ${H}" style="width:${W}px;max-width:none" role="img" aria-label="Tokens in each request, cached and new">`;
+[0,.5,1].forEach(q=>{const y=160-140*q;h+=`<line x1="46" x2="${W-8}" y1="${y}" y2="${y}" stroke="${col('grid')}"/><text x="40" y="${y+4}" text-anchor="end" font-size="11" fill="${col('ink2')}">${K(max*q)}</text>`});
+rows.forEach((r,i)=>{const x=50+i*14,a=140*r[3]/max,b=140*(r[2]-r[3])/max;h+=`<rect x="${x}" y="${160-a}" width="11" height="${a}" fill="${col('memory')}"/><rect x="${x}" y="${160-a-b}" width="11" height="${b}" fill="${col('compute')}"/>`});
+$('bars').innerHTML=h+`<text x="50" y="180" font-size="11.5" fill="${col('ink2')}">requests in order of arrival, all users together</text></svg>`}
+function draw(){for(const q in S)$(q).value=S[q];const shared=S.h*1024,grow=S.g*1024,cap=2**S.c,pause=2**S.p,o={pause,ttl:S.t,breaks:!!S.b,regular:!!S.r};
+$('ou').value=S.u;$('oh').value=K(shared);$('og').value=K(grow);$('os').value=S.s;$('oc').value=K(cap);$('op').value=span(pause);
+const r=simulate(S.u,shared,grow,S.s,cap,{...o,trace:70,from:S.u*S.s}),ideal=simulate(S.u,shared,grow,S.s,2**40,{pause,regular:!!S.r}),xs=[];for(let c=15;c<=24;c+=.5)xs.push([2**c,c===S.c||S.b?r:simulate(S.u,shared,grow,S.s,2**c,o)]);
+const more=r.new/ideal.new;$('t1').textContent=Math.round(r.reuse*100)+'%';$('t2').textContent=fmt(Math.round(r.new/100)*100);$('t3').textContent=more.toFixed(1)+'×';$('t4').textContent=Math.round((1-.9*r.reuse)*100)+'%';
+const need=shared+S.u*grow*S.s/2,late=Math.round(100*(S.r?+(pause>S.t):Math.exp(-S.t/pause)));
+$('v').textContent=S.b?'A changing first line makes every request look new. Nothing is reused, however much memory there is. Move anything that changes to the end of the prompt.':more<1.15?'Memory is not the limit here. Each request reads little more than its own new text.':S.t&&simulate(S.u,shared,grow,S.s,2**40,o).new/ideal.new>1.15?`About ${late<1?'1 in 100 pauses is':late+'% of pauses are'} longer than the ${S.t/60}-minute limit. Each time, the notes have expired and the whole history is read again.`:need>cap?`These users need about ${K(need)} tokens of notes at a time, and ${K(cap)} fit. Many returning users find part of their history gone.`:`On average these users need about ${K(need)} tokens of notes, and ${K(cap)} fit. At busy moments they need more, so some returning users find part of their history gone.`;
+bars(r.trace);const X={min:2**15,max:2**24,log:1,ticks:[2**15,2**18,2**21,2**24],f:K,label:'Memory for notes, tokens'},top=Math.max(...xs.map(q=>q[1].new))*1.1;
+plot('c1',{x:X,y:{min:0,max:1,ticks:[0,.25,.5,.75,1],f:v=>v*100+'%'},lines:[{pts:xs.map(q=>[q[0],q[1].reuse]),c:'memory'}],dots:[{x:cap,y:r.reuse,c:'memory',t:Math.round(r.reuse*100)+'%',left:S.c>21,dy:20}]});
+plot('c2',{x:X,y:{min:0,max:top,ticks:[0,top/2,top],f:v=>K(v)},lines:[{pts:xs.map(q=>[q[0],q[1].new]),c:'compute'}],dots:[{x:cap,y:r.new,c:'compute',t:K(r.new),left:S.c>21}]})}
+for(const q of ORDER)$(q).addEventListener('input',e=>{S[q]=+e.target.value;draw()});
+document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{b.dataset.p.split(',').map(Number).forEach((v,i)=>S[ORDER[i]]=v);draw()}));draw()}
+</script>
+</body>
+</html>

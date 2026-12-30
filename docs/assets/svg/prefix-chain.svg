@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Notes depend only on what came before them</title>
+<desc id="d">Two rows of six blocks. In the first, new text is added at the end and five of six blocks are reused. In the second, one word changes in block two, and every block from there on is read again, although blocks three to six hold the same words.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="330" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The notes for a block depend on everything before it, and on nothing after it</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each box is a block of text. The number under it is its fingerprint, made from its own words and the fingerprint before it.</text>
+<text x="28.0" y="92.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Add to the end: only the new block is read</text>
+<rect x="28.0" y="104.0" width="140.0" height="44.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="98.0" y="131.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >instructions</text>
+<text x="98.0" y="166.0" font-size="12" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >7f3a</text>
+<rect x="180.0" y="104.0" width="140.0" height="44.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="250.0" y="131.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >tools</text>
+<text x="250.0" y="166.0" font-size="12" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >c210</text>
+<path d="M169.0,126.0 L178.0,126.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="332.0" y="104.0" width="140.0" height="44.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="402.0" y="131.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >file A</text>
+<text x="402.0" y="166.0" font-size="12" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >09be</text>
+<path d="M321.0,126.0 L330.0,126.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="484.0" y="104.0" width="140.0" height="44.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="554.0" y="131.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >question 1</text>
+<text x="554.0" y="166.0" font-size="12" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >5d47</text>
+<path d="M473.0,126.0 L482.0,126.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="636.0" y="104.0" width="140.0" height="44.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="706.0" y="131.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >answer 1</text>
+<text x="706.0" y="166.0" font-size="12" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >e8c1</text>
+<path d="M625.0,126.0 L634.0,126.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="788.0" y="104.0" width="140.0" height="44.0" rx="8" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="858.0" y="131.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >question 2</text>
+<text x="858.0" y="166.0" font-size="12" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >41aa</text>
+<path d="M777.0,126.0 L786.0,126.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="28.0" y="200.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Change one word near the start: everything after it is read again</text>
+<rect x="28.0" y="212.0" width="140.0" height="44.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="98.0" y="239.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >instructions</text>
+<text x="98.0" y="274.0" font-size="12" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >7f3a</text>
+<rect x="180.0" y="212.0" width="140.0" height="44.0" rx="8" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="250.0" y="239.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >tools, edited</text>
+<text x="250.0" y="274.0" font-size="12" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >b95e</text>
+<path d="M169.0,234.0 L178.0,234.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="332.0" y="212.0" width="140.0" height="44.0" rx="8" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="402.0" y="239.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >file A</text>
+<text x="402.0" y="274.0" font-size="12" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >2c08</text>
+<path d="M321.0,234.0 L330.0,234.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="484.0" y="212.0" width="140.0" height="44.0" rx="8" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="554.0" y="239.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >question 1</text>
+<text x="554.0" y="274.0" font-size="12" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >f7d3</text>
+<path d="M473.0,234.0 L482.0,234.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="636.0" y="212.0" width="140.0" height="44.0" rx="8" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="706.0" y="239.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >answer 1</text>
+<text x="706.0" y="274.0" font-size="12" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >60ab</text>
+<path d="M625.0,234.0 L634.0,234.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="788.0" y="212.0" width="140.0" height="44.0" rx="8" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="858.0" y="239.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >question 2</text>
+<text x="858.0" y="274.0" font-size="12" fill="#555555" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >9e1c</text>
+<path d="M777.0,234.0 L786.0,234.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="700.0" y="290.0" width="12.0" height="12.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="718.0" y="300.0" font-size="12.5" fill="#555555" text-anchor="start" >found</text>
+<rect x="772.0" y="290.0" width="12.0" height="12.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="790.0" y="300.0" font-size="12.5" fill="#555555" text-anchor="start" >read again</text>
+<text x="28.0" y="318.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic of block fingerprints in vLLM 0.36.0 (kv_cache_utils.py). Fingerprints are made up.</text>
+</svg>

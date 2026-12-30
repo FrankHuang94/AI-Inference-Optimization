@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The same model in 16, 8 and 4 bits</title>
+<desc id="d">A model of 70 billion weights takes 140 gigabytes in 16-bit, 70 in 8-bit and about 39 in 4-bit with scales. Fewer chips can hold it and each step reads less memory.</desc>
+<defs></defs>
+<rect width="960" height="380" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Fewer bits: less to store, and less to read for every token</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >A model of 70 billion weights. Bar length is memory.</text>
+<text x="28.0" y="114.0" font-size="16" fill="#191919" text-anchor="start" font-weight="700" >16 bits</text>
+<text x="28.0" y="134.0" font-size="12" fill="#555555" text-anchor="start" >65,536 possible values</text>
+<rect x="190.0" y="92.0" width="560.0" height="46.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="92.0" width="560.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="202.0" y="120.0" font-size="15" fill="#ffffff" text-anchor="start" font-weight="700" >140 GB</text>
+<text x="766.0" y="112.0" font-size="12.5" fill="#555555" text-anchor="start" >two 80 GB chips</text>
+<text x="28.0" y="192.0" font-size="16" fill="#191919" text-anchor="start" font-weight="700" >8 bits</text>
+<text x="28.0" y="212.0" font-size="12" fill="#555555" text-anchor="start" >256 possible values</text>
+<rect x="190.0" y="170.0" width="560.0" height="46.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="170.0" width="280.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="202.0" y="198.0" font-size="15" fill="#ffffff" text-anchor="start" font-weight="700" >70 GB</text>
+<text x="766.0" y="190.0" font-size="12.5" fill="#555555" text-anchor="start" >one 80 GB chip, almost no</text>
+<text x="766.0" y="206.5" font-size="12.5" fill="#555555" text-anchor="start" >room for notes</text>
+<text x="28.0" y="270.0" font-size="16" fill="#191919" text-anchor="start" font-weight="700" >4 bits</text>
+<text x="28.0" y="290.0" font-size="12" fill="#555555" text-anchor="start" >16 possible values</text>
+<rect x="190.0" y="248.0" width="560.0" height="46.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="248.0" width="157.6" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="202.0" y="276.0" font-size="15" fill="#ffffff" text-anchor="start" font-weight="700" >39.4 GB</text>
+<text x="766.0" y="268.0" font-size="12.5" fill="#555555" text-anchor="start" >one 80 GB chip, half of it free</text>
+<text x="28.0" y="340.0" font-size="13" fill="#555555" text-anchor="start" >The 4-bit figure includes a small scale for each block of 16 numbers, as in NVFP4: 4.5 bits for each weight.</text>
+<text x="28.0" y="368.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: arithmetic, 70 billion × bits ÷ 8. H100 memory from NVIDIA&#x27;s data sheet. December 2026.</text>
+</svg>

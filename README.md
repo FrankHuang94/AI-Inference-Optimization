@@ -23,7 +23,14 @@ A visual, sourced knowledge base. Software comes first: techniques, engines, fra
 | Page | What it answers |
 |---|---|
 | [How inference got fast](docs/part-2-techniques/2.00-history.md) | Which breakthroughs changed the field, and who earned the money? |
+| [Kernels and compilers](docs/part-2-techniques/cards/2.01-kernels-compilers-graph.md) | Why does the same chip run the same model several times faster with other software? |
+| [Efficient attention](docs/part-2-techniques/cards/2.02-efficient-attention.md) | How did the notes a model keeps shrink a hundredfold in two years? |
+| [Prefix caching](docs/part-2-techniques/cards/2.03-prefix-caching.md) | Why does one agent task cost 27 cents to read, and the same task $2.76? |
+| [KV cache compression](docs/part-2-techniques/cards/2.04-kv-cache-compression.md) | Which way of shrinking the notes do servers really use? |
+| [KV cache offloading](docs/part-2-techniques/cards/2.05-kv-cache-offloading.md) | When is it faster to fetch old notes than to read the text again? |
+| [Quantization](docs/part-2-techniques/cards/2.06-quantization.md) | What do fewer bits save, and what do short tests hide? |
 | [Speculative decoding](docs/part-2-techniques/cards/2.07-speculative-decoding.md) | How can a model write several words in the time of one, and when does that backfire? |
+| [Splitting prefill from decode](docs/part-2-techniques/cards/2.08-prefill-decode-split.md) | Should reading and writing run on different machines? |
 | [DeepSeek's inference system](docs/part-2-techniques/case-studies/02-deepseek-inference-system.md) | Does the famous 545% margin hold up when you redo the arithmetic? |
 | [vLLM](docs/part-3-frameworks/deep-dives/3.01-vllm.md) | How is the most widely used open engine built, and who really controls it? |
 | [Baseten](docs/part-4-companies/deep-dives/baseten.md) | What does an inference company priced at $26B to $30B own that a rival could not copy? |
@@ -49,7 +56,7 @@ Revenue always states its type, date and speaker. Reported deals are not called 
 |---|---|---|---|
 | 0 | Start here | 3 of 3 | 5,500 |
 | 1 | Foundations | 5 of 5 | 9,500 |
-| 2 | Optimization techniques ★ | 3 of 40 | 81,700 |
+| 2 | Optimization techniques ★ | 10 of 40 | 81,700 |
 | 3 | Frameworks and software systems ★ | 1 of 25 | 60,000 |
 | 4 | Company landscape ★ | 1 of 35 | 66,100 |
 | 5 | Economics | 0 of 6 | 7,800 |

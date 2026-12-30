@@ -89,7 +89,7 @@ pages:
   path: docs/part-2-techniques/cards/2.01-kernels-compilers-graph.md
   target_words: 2800
   session: 3
-  status: planned
+  status: final
 - id: '2.2'
   part: 2
   type: technique_card
@@ -97,7 +97,7 @@ pages:
   path: docs/part-2-techniques/cards/2.02-efficient-attention.md
   target_words: 2800
   session: 3
-  status: planned
+  status: final
 - id: '2.3'
   part: 2
   type: technique_card
@@ -105,7 +105,7 @@ pages:
   path: docs/part-2-techniques/cards/2.03-prefix-caching.md
   target_words: 2800
   session: 3
-  status: planned
+  status: final
 - id: '2.4'
   part: 2
   type: technique_card
@@ -113,7 +113,7 @@ pages:
   path: docs/part-2-techniques/cards/2.04-kv-cache-compression.md
   target_words: 2800
   session: 3
-  status: planned
+  status: final
 - id: '2.5'
   part: 2
   type: technique_card
@@ -121,7 +121,7 @@ pages:
   path: docs/part-2-techniques/cards/2.05-kv-cache-offloading.md
   target_words: 2800
   session: 3
-  status: planned
+  status: final
 - id: '2.6'
   part: 2
   type: technique_card
@@ -129,7 +129,7 @@ pages:
   path: docs/part-2-techniques/cards/2.06-quantization.md
   target_words: 2800
   session: 3
-  status: planned
+  status: final
 - id: '2.7'
   part: 2
   type: technique_card
@@ -145,7 +145,7 @@ pages:
   path: docs/part-2-techniques/cards/2.08-prefill-decode-split.md
   target_words: 2800
   session: 3
-  status: planned
+  status: final
 - id: '2.9'
   part: 2
   type: technique_card
