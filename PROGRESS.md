@@ -13,8 +13,8 @@
 | **1** | Foundation and four sample pages | Done; approved by the owner on 29 December 2026 |
 | **2** | Feedback; Parts 0 and 1; audit; 2.0 history | Done |
 | **3** | Cards 2.1 to 2.6, and 2.8 | Done; merged on 30 December 2026 |
-| **4** | Cards 2.9 to 2.16, and 2.17 | Done |
-| 5 | Breakthrough stories; remaining 2.19 cases; review Part 2 | Not started |
+| **4** | Cards 2.9 to 2.16, and 2.17 | Done; merged on 30 December 2026 |
+| **5** | Breakthrough stories; remaining 2.19 cases; review Part 2 | In progress |
 | 6 | 3.0; 3.2 to 3.7; 3.17 tiny engine | Not started |
 | 7 | 3.8 to 3.16; 3.18; 3.19; review Part 3 | Not started |
 | 8 | Company database; 4.0; 4.1; first eight deep dives | Not started |

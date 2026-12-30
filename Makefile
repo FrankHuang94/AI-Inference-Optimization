@@ -1,5 +1,5 @@
 PY ?= python3
-VIZ := $(filter-out scripts/viz/svgkit.py scripts/viz/chartkit.py scripts/viz/palette.py scripts/viz/timeline.py,$(wildcard scripts/viz/*.py))
+VIZ := $(filter-out scripts/viz/svgkit.py scripts/viz/chartkit.py scripts/viz/palette.py scripts/viz/timeline.py scripts/viz/story_kit.py,$(wildcard scripts/viz/*.py))
 
 .PHONY: setup check data pages links nav-check audit audit-check interactive-check offline mermaid tests visuals-check visuals interactive calc nav labs check-external
 
