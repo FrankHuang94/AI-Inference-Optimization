@@ -8,7 +8,7 @@
 - **The language showed the team a pattern that few engines used fully:** programs repeat the same text all the time. The engine learned to keep the notes.
 - **Then the language was no longer needed.** The engine found repeated text by itself, for every client.
 - Reports by users already named the server's start command more often than the language, 89 against 30. That is a weak sign, and we say why.
-- The best-known test of the new server had the famous idea switched off. And its "3.1 times" is the best of 24 results; the middle is 1.7.
+- The team's own test of the new server had the famous idea switched off. And its "3.1 times" is the best of 24 results; the middle is 1.7.
 
 What SGLang is today stands on [page 3.2](../deep-dives/3.02-sglang.md). This page follows one decision.
 
@@ -18,7 +18,7 @@ A group of researchers at Stanford, Berkeley and Shanghai wrote programs that us
 
 ## The constraint
 
-Most engines of 2023 read every prompt from the start. A few reused text for a single user, or when it was declared in advance ([card 2.3](../../part-2-techniques/cards/2.03-prefix-caching.md) lists them). For a chat that was fine. For these programs most of the work was repetition.
+Most engines of 2023 read every prompt from the start. A few reused text for a single user, or when it was declared in advance, and TensorRT-LLM offered it as an option since December 2023 ([card 2.3](../../part-2-techniques/cards/2.03-prefix-caching.md) lists them). For a chat that was fine. For these programs most of the work was repetition.
 
 The team also had a second problem that it could not know yet. A new language must be learned. Every program in it is a bet on the people who maintain it.
 
@@ -85,7 +85,7 @@ At the same time the work on the engine exploded, from 30 changes in June 2024 t
 
 ![Bars. Before 19 July 2024 30 reports name the language and 89 the server. Since then 26 and 3,603.](../../assets/charts/lang-questions.svg)
 
-**Figure 4. Reports name the server, before and after.** Source: search of GitHub issues, 30 December 2026.
+**Figure 4. Reports name the server, before and after.** Each half has its own scale. Source: search of GitHub issues, 30 December 2026.
 
 **This is a weak sign, for three reasons.** Programs in the language need the server, too, so a report that names the server is no vote against the language. Two days before the turn the project got a form for reports that asks for the start command. And the search misses programs that call the language by a shorter name.
 

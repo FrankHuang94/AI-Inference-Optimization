@@ -89,14 +89,14 @@ def people():
 
 
 def march():
-    s = SVG(960, 316, "Four weeks in March 2025", "1 March: DeepSeek shows its split system. 18 March: vLLM 0.8 turns on its second engine, and NVIDIA launches Dynamo. 22 March: TensorRT-LLM is opened. 27 March: SGLang no longer needs vLLM.")
+    s = SVG(960, 316, "Four weeks in March 2025", "1 March: DeepSeek shows its split system. 18 March: vLLM 0.8 turns on its second engine, and NVIDIA launches Dynamo. 22 March: NVIDIA declares TensorRT-LLM fully open; the code had come on 11 March. 27 March: SGLang no longer needs vLLM.")
     s.heading("Four weeks in March 2025", "Five events that turned engines into systems"); x0, w = 60, 27.4
     s.line(x0, 176, x0 + 30.5 * w, 176, C.INK2, 2)
     for d in range(1, 32):
         x = x0 + (d - 1) * w; s.line(x, 171, x, 181, C.INK3, 1)
         if d in (1, 8, 15, 22, 29):
             s.text(x, 198, f"{d} March" if d == 1 else str(d), 12, C.INK2, anchor="middle")
-    for d, bx, y, h, b, c in ((1, 28, 84, "DeepSeek", "shows how it splits reading from writing over hundreds of chips", C.GOOD), (18, 330, 84, "vLLM 0.8", "second engine, reuse and pieces on by default", C.COMPUTE), (18, 400, 218, "NVIDIA Dynamo", "a layer above the engines", C.COMPUTE), (22, 580, 84, "TensorRT-LLM", "opened, and developed in public", C.GOOD), (27, 690, 218, "SGLang", "no longer needs vLLM on NVIDIA chips", C.COMPUTE)):
+    for d, bx, y, h, b, c in ((1, 28, 84, "DeepSeek", "shows how it splits reading from writing over hundreds of chips", C.GOOD), (18, 330, 84, "vLLM 0.8", "second engine, reuse and pieces on by default", C.COMPUTE), (18, 400, 218, "NVIDIA Dynamo", "a layer above the engines", C.COMPUTE), (22, 580, 84, "TensorRT-LLM", "declared fully open; the code came on 11 March", C.GOOD), (27, 690, 218, "SGLang", "no longer needs vLLM on NVIDIA chips", C.COMPUTE)):
         x = x0 + (d - 1) * w; s.box(bx, y - 2, 230, 62, h, b, c, size=13.5, body_size=12); s.circle(x, 176, 6, c); s.line(x, 168 if y < 176 else 184, min(max(x, bx + 14), bx + 216), y + 60 if y < 176 else y - 3, c, 1.6)
     s.source("Source: data/milestones.csv: DeepSeek's repository, package index, NVIDIA's launch post, READMEs of TensorRT-LLM and SGLang."); s.save("svg/era-march.svg")
 

@@ -5,11 +5,11 @@
 ## The short version
 
 - When a new open model appears, vLLM and SGLang often run it the same day. **"Day 0" means a special container, not a release.**
-- For ten models the main code of vLLM followed after 2 days in the middle, SGLang after 7.5. A stable release took 18 in both.
+- For ten models the main code of vLLM followed after 3 days in the middle, SGLang after 7.5. A stable release took 16 days with vLLM and 18 with SGLang.
 - **The first support is not yet correct support.** The last repair that changes answers reached a stable release after 55 days with vLLM and 56 with SGLang, in the middle of six models.
 - **The work depends on what is new in the model.** Qwen3.5 needed 1,500 new lines in vLLM, Kimi K3 needed 38,700 and Kimi K3.1 Pro 41,000. About half of those are kernels.
 - **A maker's own code can be wrong, too.** One error in DeepSeek's demo code sat in three engines for weeks.
-- *Conflict note.* Claude, made by Anthropic, is named as a co-author of SGLang's first support for DeepSeek V4 and Kimi K3 and of llama.cpp's for Kimi K3. Claude also wrote this page.
+- *Conflict note.* Claude, made by Anthropic, is named as a co-author of nine of the 47 changes that brought first support: in vLLM for DeepSeek V4.1, Kimi K3.1 Pro and Ergo, in SGLang for DeepSeek V4, Kimi K3, DeepSeek V4.1 and Muse Spark, in llama.cpp for Kimi K3, and in MLX-LM for MiniMax M3. Claude also wrote this page.
 
 ## The organization and its workload
 
@@ -29,11 +29,11 @@ The date is set by the maker, and the design may change until the last moment.
 
 **Figure 1. "Supported" is eight jobs.** Source: vLLM's first support for Kimi K3, July 2026; the division is ours.
 
-**How much it is depends on one question: are the parts known?** Qwen3.5 was built from parts that vLLM had, and needed 1,500 lines. DeepSeek V4.1 needed 4,000, and nearly all of them are tests. Kimi K3 brought a new kind of attention and needed 25 times as much as Qwen3.5.
+**How much it is depends on one question: are the parts known?** Qwen3.5 was built from parts that vLLM had, and needed 1,500 lines. DeepSeek V4.1 needed 4,000, and nearly all of them are tests. Kimi K3 brought a new kind of attention and needed 26 times as much as Qwen3.5.
 
 ![Stacked bars for ten models by month. New lines in vLLM: gpt-oss 1,896, DeepSeek V3.2 3,918, Qwen3.5 1,501, DeepSeek V4 16,313, MiniMax M3 14,746, Kimi K3 38,722, DeepSeek V4.1 3,996, Muse Spark 7,369, Kimi K3.1 Pro 41,020, Ergo 6,840.](../../assets/charts/zero-lines.svg)
 
-**Figure 2. New ideas in a model become kernels in the engine, and tests.** Source: vLLM git history, 2025 and 2026, our count.
+**Figure 2. New ideas in a model become kernels in the engine, and tests.** For Kimi K3.1 Pro only the first three of six parts are counted. Source: vLLM git history, 2025 and 2026, our count.
 
 **Step 5 is the one that outsiders miss.** A chat is turned into one long text with special marks before the model sees it, and the answer must be cut apart again. DeepSeek V4 and Kimi K3 ship a program for this and no simple template. With an older Kimi model on vLLM only 218 tool calls worked, against 1,286 on the maker's own service. All of the arithmetic was right. The format was not.
 
@@ -50,9 +50,9 @@ The date is set by the maker, and the design may change until the last moment.
 
 ## Results
 
-![Table of days from release to main code for ten models and five engines. vLLM lies between 7 days before and 11 after, with 2 in the middle. SGLang 7.5, llama.cpp 10.5, MLX-LM 19 of seven models, TensorRT-LLM 22.](../../assets/svg/zero-table.svg)
+![Table of days from release to main code for ten models and five engines. vLLM lies between 7 days before and 11 after, with 3 in the middle. SGLang 7.5, llama.cpp 10.5, MLX-LM 19 of seven models, TensorRT-LLM 22.](../../assets/svg/zero-table.svg)
 
-**Figure 3. The big engines are quick with everything, the small ones with the simple models.** Source: git histories, 30 December 2026, our count.
+**Figure 3. The big engines are quick with everything, the small ones with the simple models.** Source: git histories, 30 December 2026, our count. All days are counted in UTC.
 
 **What a day-0 container is.** On 27 July 2026 Kimi K3's files appeared on Hugging Face at 13:31 UTC. The containers of vLLM and SGLang were uploaded between 15:16 and 15:18. The changes entered the main code 3 and 8 days later, and a stable release after 14 and 12.
 
@@ -62,14 +62,14 @@ The date is set by the maker, and the design may change until the last moment.
 
 | What was measured | Conditions | Result | Grade |
 |---|---|---|---|
-| Speed later against day 0 | [InferenceX](https://inferencex.semianalysis.com), DeepSeek V4 Pro on B200, SGLang, 8,192 tokens in and 1,024 out, no guessing ahead, 10 to 30 tokens a second for each user | **3.2 to 5.1 times the output** after 68 days. Measured from day 2, 3.6 times at 20 tokens a second | B |
-| The same with vLLM | From day 3 to day 132 | 2.0 to 2.4 times | B |
+| Speed later against day 0 | [InferenceX](https://inferencex.semianalysis.com), DeepSeek V4 Pro on B200, SGLang, 8,192 tokens in and 1,024 out, no guessing ahead, 10 to 30 tokens a second for each user | **3.2 to 5.8 times the output** after 68 days. Measured from day 2, 2.1 to 3.7 times | B |
+| The same with vLLM | From day 3 to day 132 | 2.0 to 2.6 times | B |
 | Quality on day 0 | [vLLM's post](https://vllm.ai/blog/2026-07-27-k3), Kimi K3 | Four scores, without the maker's values beside them | C |
 | Quality later, version not stated | [Moonshot's own list](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), read on 30 December | vLLM and SGLang within 0.02 of the maker's service in four tests | C |
 
 ## Checking the arithmetic
 
-![Two lines. vLLM: main code after 2 days, stable release after 18, a stable release with the last repair after 55. SGLang: 7.5, 18 and 56.](../../assets/charts/zero-ladder.svg)
+![Two lines. vLLM: main code after 3 days, stable release after 16, a stable release with the last repair after 55. SGLang: 7.5, 18 and 56.](../../assets/charts/zero-ladder.svg)
 
 **Figure 5. The last step takes longest and is announced by nobody.** Source: git histories, 2025 and 2026, our reading.
 
@@ -124,7 +124,7 @@ The nearest semiconductor comparison is a new product at a foundry. If it uses c
 
 - [2.9 Expert models](../../part-2-techniques/cards/2.09-moe-serving.md) and [2.15 Fixed formats and agents](../../part-2-techniques/cards/2.15-structured-output-agents.md)
 - [3.1 vLLM](../deep-dives/3.01-vllm.md) and [3.2 SGLang](../deep-dives/3.02-sglang.md)
-- [Case 3.19.6: AMD closes the gap](06-rocm-amd.md)
+- [Case 3.19.6: AMD's software gap](06-rocm-amd.md)
 
 ## Sources
 

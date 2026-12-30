@@ -32,7 +32,7 @@ And there was a second limit that nobody named at the time. **83% of all 1,450 c
 
 **Third change: rebuild.** Version 2 brought recorded launches, version 2.3 switched on the memory for known text, and version 3 of December 2024 came with a famous claim, which is taken apart below. All of it was the work of a few people, who also had to add every new model. In January 2025 TGI was to become a shell around the engines of others. The part for vLLM never got beyond a side branch.
 
-**Fourth change: move into the rivals.** Since version 0.7.2 of February 2025 vLLM can run compatible models with the code from Hugging Face's library. That made the library useful in every engine.
+**Fourth change: move into the rivals.** Since version 0.7.2 of February 2025 vLLM can run compatible models with the code from Hugging Face's library. That made the library useful in the engine that had overtaken TGI. SGLang falls back on [the same code](https://github.com/sgl-project/sglang/blob/48602b700b00aab999a28a1925c8012bec4c604a/python/sglang/srt/arg_groups/fields/model.py#L155-L169).
 
 ![Two bars for 2025. One engineer of Hugging Face made 359 changes to vLLM. Everybody together made 256 to TGI.](../../assets/charts/tgi-moved.svg)
 
@@ -64,10 +64,10 @@ Under the license between nobody and nine outsiders a month worked on TGI. After
 | Test | Conditions | Result for TGI | Grade |
 |---|---|---|---|
 | [Hugging Face, TGI 3](https://github.com/huggingface/text-generation-inference/blob/v3.0.0/docs/source/conceptual/chunking.md) | Twelve pairs, Llama 3.1, L4 and H100; version of vLLM not stated | 0.97 to 13.75 times faster than vLLM, **1.12 in the middle** | D |
-| Study of November 2025 | TGI 2.3 against vLLM 0.6.1 | vLLM had 2.1 to 3.7 times the output. TGI was quicker with the first word at low load | C |
-| InferenceBench, 2026 | TGI 3.3.6 against vLLM 0.11, both after tuning, one old 7B model | TGI won one test of four, the one with 64 users: 89.0 against 46.7 times plain PyTorch. Over all four vLLM led, 11.5 against 9.7 | B |
+| [Study of November 2025](https://arxiv.org/abs/2511.17593) | TGI 2.3 against vLLM 0.6.1 | vLLM had 2.1 to 3.7 times the output. TGI was quicker with the first word at low load | C |
+| [InferenceBench](https://arxiv.org/html/2607.20468), 2026 | TGI 3.3.6 against vLLM 0.11, both after tuning, one old 7B model | TGI won two tests of four: with 64 users 89.0 against 46.7 times plain PyTorch, and with four users and mixed goals 6.1 against 5.7, which is within the error. Over all four vLLM led, 11.5 against 9.7 | B |
 
-**We cannot say that TGI died of slowness, and we cannot rule it out.** It was close to vLLM in its maker's own table. In both outside tests it was behind, except with 64 users. In our reading what it lacked most was breadth. In the summer of 2024 vLLM had five to fourteen times as many active people, and many of them brought a chip, a model or a feature that their own employer needed.
+**We cannot say that TGI died of slowness, and we cannot rule it out.** It was close to vLLM in its maker's own table. In both outside tests it was behind overall. It led with 64 users and, narrowly, in one mixed test. In our reading what it lacked most was breadth. In the summer of 2024 vLLM had five to fourteen times as many active people, and many of them brought a chip, a model or a feature that their own employer needed.
 
 ## Checking the arithmetic
 

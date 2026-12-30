@@ -61,7 +61,7 @@ LARGER = ("Fly.io Sprites 1", "Sail")
 
 def rooms():
     q = sorted(EK.calc("sandboxes.csv"), key=lambda r: float(r["build_job_s"])); fig, axs = __import__("matplotlib.pyplot", fromlist=["x"]).subplots(1, 2, figsize=(9.6, 5.0), sharey=True, gridspec_kw=dict(width_ratios=[1, 1.5], wspace=.08)); fig.subplots_adjust(top=.76, bottom=.12, left=.17, right=.95)
-    fig.text(.03, 1 - .32 / 5, "Ten of eleven rooms open in under a second. The work takes minutes", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 5, "Eleven sellers, middle values in seconds. Two processors and 4 GB, except the two marked *", fontsize=10.5, color=C.INK2, va="center")
+    fig.text(.03, 1 - .32 / 5, "Ten of eleven rooms open in under a second. The work takes 48 to 132", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 5, "Eleven sellers, middle values in seconds. Two processors and 4 GB, except the two marked *", fontsize=10.5, color=C.INK2, va="center")
     for ax, k, t, c in ((axs[0], "start_median_s", "Opening the room", C.WAIT), (axs[1], "build_job_s", "One build job inside", C.COMPUTE)):
         for i, r in enumerate(q[::-1]):
             v = float(r[k]); ax.barh(i, v, height=.62, color=c); ax.text(v + (.12 if k.startswith("start") else 2), i, f"{v:.2f}" if k.startswith("start") else f"{v:.0f}", va="center", fontsize=10, fontweight="bold")

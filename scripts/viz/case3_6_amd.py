@@ -9,31 +9,31 @@ from svgkit import SVG
 R = {k: EK.calc(f"amd_{k}.csv") for k in ("catchup", "tests", "days90", "median", "first_last", "rack")}
 
 
-NAMES = {"DeepSeek-V4-Pro": "DeepSeek V4", "GLM-5": "GLM-5", "Qwen3.5-397B": "Qwen3.5", "MiniMax-M3": "MiniMax M3", "MiniMax-M2.5": "MiniMax M2.5", "DeepSeek-V4.1-Flash": "DeepSeek V4.1", "MiniMax-M3.1-Flash": "MiniMax M3.1", "Muse Spark Open": "Muse Spark", "Qwen3.8-Flash-Next": "Qwen3.8", "Ergo": "Ergo"}
-MONTHS = {"DeepSeek-V4-Pro": "April", "GLM-5": "February", "Qwen3.5-397B": "February", "MiniMax-M3": "June", "MiniMax-M2.5": "February", "DeepSeek-V4.1-Flash": "September", "MiniMax-M3.1-Flash": "October", "Muse Spark Open": "October", "Qwen3.8-Flash-Next": "August", "Ergo": "December"}
+NAMES = {"DeepSeek-V4-Pro": "DeepSeek V4", "GLM-5": "GLM-5", "Qwen3.5-397B": "Qwen3.5", "MiniMax-M3": "MiniMax M3", "MiniMax-M2.5": "MiniMax M2.5", "DeepSeek-V4.1-Flash": "DeepSeek V4.1", "MiniMax-M3.1-Flash": "MiniMax M3.1", "Muse Spark Open": "Muse Spark", "Qwen3.8-Flash-Next": "Qwen3.8", "Ergo": "Ergo", "GLM-5.2": "GLM-5.2"}
+MONTHS = {"DeepSeek-V4-Pro": "April", "GLM-5": "February", "Qwen3.5-397B": "February", "MiniMax-M3": "June", "MiniMax-M2.5": "February", "DeepSeek-V4.1-Flash": "September", "MiniMax-M3.1-Flash": "October", "Muse Spark Open": "October", "Qwen3.8-Flash-Next": "August", "Ergo": "December", "GLM-5.2": "June"}
 ENGINE = {"sglang": "SGLang", "vllm": "vLLM"}
 
 
 def restart():
     plt = __import__("matplotlib.pyplot", fromlist=["x"]); fig, axs = plt.subplots(1, 2, figsize=(9.6, 4.9), sharey=True, gridspec_kw=dict(wspace=.08)); fig.subplots_adjust(top=.76, bottom=.12, left=.08, right=.97); say = []
-    fig.text(.03, 1 - .32 / 4.9, "The gap opens with every new model. In seven of thirteen cases it closed", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 4.9, "Work of an MI355X divided by that of a B200, same engine, by days after the model's release", fontsize=10.5, color=C.INK2, va="center")
+    fig.text(.03, 1 - .32 / 4.9, "The gap opens with every new model. In seven of fourteen cases it closed", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 4.9, "Work of an MI355X divided by that of a B200, same engine, by days after the model's release", fontsize=10.5, color=C.INK2, va="center")
     T = {("Ergo", "vllm"): (24, 2.09, "left"), ("MiniMax-M3.1-Flash", "vllm"): (24, 1.92, "left"), ("Muse Spark Open", "sglang"): (73, 1.72, "left"), ("DeepSeek-V4.1-Flash", "vllm"): (105, .80, "left"), ("DeepSeek-V4.1-Flash", "sglang"): (96, 1.03, "left"), ("DeepSeek-V4-Pro", "sglang"): (28, .28, "left"), ("Qwen3.8-Flash-Next", "sglang"): (105, 1.19, "left"),
-         ("GLM-5", "sglang"): (99, .90, "left"), ("DeepSeek-V4-Pro", "vllm"): (142, .47, "left"), ("Qwen3.5-397B", "sglang"): (168, .93, "left"), ("MiniMax-M3", "vllm"): (2, .86, "left"), ("MiniMax-M2.5", "vllm"): (92, .27, "left"), ("MiniMax-M3.1-Flash", "sglang"): (76, .12, "left")}
+         ("GLM-5", "sglang"): (99, .90, "left"), ("DeepSeek-V4-Pro", "vllm"): (142, .47, "left"), ("Qwen3.5-397B", "sglang"): (168, .93, "left"), ("MiniMax-M3", "vllm"): (2, .86, "left"), ("MiniMax-M2.5", "vllm"): (92, .27, "left"), ("MiniMax-M3.1-Flash", "sglang"): (76, .12, "left"), ("GLM-5.2", "sglang"): (157, .71, "left")}
     for r in R["days90"]:
         m, e = r["model"], r["engine"]; ok = r["day_90pct"].isdigit(); ax = axs[0 if ok else 1]; q = sorted((int(x["days_after_release"]), float(x["ratio"])) for x in R["catchup"] if x["model"] == m and x["engine"] == e)
         ax.plot([a for a, _ in q], [b for _, b in q], color=C.COMPUTE if ok else C.INK2, lw=2, marker="o", ms=4, alpha=.85); x, y, h = T[m, e]
         if (m, e) in (("MiniMax-M2.5", "vllm"), ("MiniMax-M3.1-Flash", "sglang")):
             k = (88, .635) if e == "vllm" else (59, .54); ax.plot([k[0], x + 8], [k[1], y + .06], color=C.INK3, lw=.9)
         both = sum(t["model"] == m for t in R["days90"]) > 1; ax.text(x, y, NAMES[m] + (f", {ENGINE[e]}" if both else ""), color=C.INK, fontsize=9.5, ha=h, va="center"); say.append(f"{NAMES[m]}, {ENGINE[e]}: " + ", ".join(f"day {a} {b:.2f}" for a, b in q))
-    for ax, t, w, k in ((axs[0], "Reached nine tenths: 7", 170, (0, 30, 60, 90)), (axs[1], "Never did while they were tested: 6", 228, (0, 60, 120, 180))):
+    for ax, t, w, k in ((axs[0], "Reached nine tenths: 7", 170, (0, 30, 60, 90)), (axs[1], "Never did while they were tested: 7", 228, (0, 60, 120, 180))):
         ax.axhline(1, color=C.INK2, lw=1.4); ax.set_xlim(-3, w); ax.set_ylim(0, 2.3); ax.set_yticks([0, .5, 1, 1.5, 2], ["0", "0.5×", "1×", "1.5×", "2×"]); ax.set_xticks(k, ["release"] + [f"day {d}" for d in k[1:]]); ax.set_title(t, fontsize=11.5, loc="left", fontweight="bold")
-    K.save(fig, "charts/amdgap-restart.svg", "Source: InferenceX, 2026, middle of the speeds that both chips reach, our reading, grade B; data/calc/amd_catchup.csv. Older models at fixed lengths, those since August with coding agents. Kimi K2.5 is left out: its B200 results jump.", "The gap by days after release", "; ".join(say))
+    K.save(fig, "charts/amdgap-restart.svg", "Source: InferenceX, 2026, middle of the speeds that both chips reach, our reading, grade B; data/calc/amd_catchup.csv. Older models at fixed lengths, those since August with coding agents. Left out: Kimi K2.5, whose B200 results jump, and GLM-5.3-Flash, first tested in 4 bits on day 116.", "The gap by days after release", "; ".join(say))
 
 
 def ninety():
-    q = sorted(R["days90"], key=lambda r: (not r["day_90pct"].isdigit(), -int(r["day_90pct"]) if r["day_90pct"].isdigit() else 0)); n = sum(r["day_90pct"].isdigit() for r in q); assert (n, len(q)) == (7, 13)
+    q = sorted(R["days90"], key=lambda r: (not r["day_90pct"].isdigit(), -int(r["day_90pct"]) if r["day_90pct"].isdigit() else 0)); n = sum(r["day_90pct"].isdigit() for r in q); assert (n, len(q)) == (7, 14)
     order = list(MONTHS); mon = ["February", "April", "June", "August", "September", "October", "December"]; q.sort(key=lambda r: (not r["day_90pct"].isdigit(), mon.index(MONTHS[r["model"]]), r["engine"] != "sglang"))
-    fig, ax = K.figure("52 days in April, 15 in December, and six cases that never got there", "Days until an MI355X did nine tenths of the work of a B200, by month of the model's release in 2026", h=5.5, left=.33, bottom=.09, top=.86, right=.95)
+    fig, ax = K.figure("52 days in April, 15 in December, and seven cases that never got there", "Days until an MI355X did nine tenths of the work of a B200, by month of the model's release in 2026", h=5.5, left=.33, bottom=.09, top=.86, right=.95)
     for i, r in enumerate(q[::-1]):
         if r["day_90pct"].isdigit():
             d = int(r["day_90pct"]); ax.barh(i, d, height=.6, color=C.COMPUTE); ax.text(d + .8, i, str(d) + (", first test on day 66" if d == 69 else ""), va="center", fontweight="bold", fontsize=11.5)
@@ -45,7 +45,7 @@ def ninety():
 
 def december():
     a = {n: sorted(float(r["last_mid"]) for r in R["first_last"] if r["amd"] == "mi355x" and r["nvidia"] == n and r["last_month"] == "2026-12") for n in ("b200", "b300")}; a.update({n: sorted(float(r["ratio_per_chip"]) for r in R["rack"] if r["amd"] == "mi355x" and r["nvidia"] == n and r["place"] == "50%") for n in ("gb200", "gb300", "vr200")})
-    T = [("b200", "a server with B200\n(chip of 2024)"), ("b300", "a server with B300\n(chip of 2025)"), ("gb200", "a rack with GB200\n(2024)"), ("gb300", "a rack with GB300\n(2025)"), ("vr200", "a rack with Rubin\n(2026)")]; fig, ax = K.figure("The answer depends on NVIDIA's year", "Work of an MI355X divided by that of one of NVIDIA's chips in", h=5.0, left=.2, bottom=.12, top=.82, right=.95); say = []
+    T = [("b200", "a server with B200\n(chip of 2024)"), ("b300", "a server with B300\n(chip of 2025)"), ("gb200", "a rack with GB200\n(2024)"), ("gb300", "a rack with GB300\n(2025)"), ("vr200", "a rack with Rubin\n(2026, preview)")]; fig, ax = K.figure("The answer depends on NVIDIA's year", "Work of an MI355X divided by that of one of NVIDIA's chips in", h=5.0, left=.2, bottom=.12, top=.82, right=.95); say = []
     for i, (k, n) in enumerate(T[::-1]):
         v = a[k]; m = st.median(v); ax.scatter(v, [i + (.09 if j % 2 else -.09) for j in range(len(v))], s=62, color=C.COMPUTE, alpha=.5, edgecolors="none"); ax.plot([m, m], [i - .27, i + .27], color=C.INK, lw=3); ax.text(m + (.02 if m < .2 else -.02), i + .29, f"{m + 1e-9:.2f}×", ha="left" if m < .2 else "right", fontweight="bold", fontsize=12); say.append(f"{n.replace(chr(10), ' ')}: {v[0]:.2f} to {v[-1]:.2f}, middle {m + 1e-9:.2f}, {len(v)} pairs")
     ax.axvline(1, color=C.INK2, lw=1.4); ax.set_yticks(range(len(T)), [n for _, n in T[::-1]]); ax.set_xlim(0, 2.3); ax.set_ylim(-.5, len(T) - .3); ax.set_xticks([0, .5, 1, 1.5, 2], ["0", "0.5×", "1× equal", "1.5×", "2×"]); ax.grid(axis="y", visible=False)

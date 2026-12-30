@@ -119,10 +119,12 @@ This repo was written by Claude, made by Anthropic, a large inference user that 
 - **Give each script its own prefix for picture names.** In Session 7 a new picture overwrote an older one. `make visuals-check` now stops this.
 - **Read the result of the tests before you commit, and check that a failing test really stops `make`.** Until Session 7 a pipe in the Makefile hid failures.
 - **When a claim has no newer figure, print the date beside it.** NVIDIA's last software figure is two years old.
-- **Compare two curves at the same speed for each user, on a line between their points.** "The best result at this speed or faster" is a different speed for each side. In Session 7 it had flattered a chip on three pages. `scripts/calc/pairing.py` and `cloud_chips.py` show how.
+- **Compare two curves at the same speed for each user, and take the best public run of each rival, whatever its engine or date.** "The best result at this speed or faster" is a different speed for each side. In Session 7 that shortcut, and a rival run picked without a reason, had flattered a chip on three pages. InferenceX's own calculator reads all runs at one speed (`scripts/calc/pairing.py`, `cloud_chips.py`).
 - **Before you print one middle, look for two groups inside.** "vLLM and SGLang differ by 1.2 times" hid 1.5 on one server and 1.15 on a split.
 - **When a few long jobs carry the sum, give the typical case as well.** Tools take 60% of an agent's hours and almost nothing of its typical request.
 - **Read release dates from the package index, not from a tag.** One vLLM tag had been moved by three weeks.
 - **Every count needs its rule beside it:** which folders, which dates, which words. Three counts of one thing had three rules.
 - **Before you explain a difference between two results, look at the date and the model on both sides.** Trainium3 did not fall behind through its price. Its rival had new runs with a newer model.
+- **List what you left out.** A count such as "seven of thirteen" needs the rule and the cases that did not fit it.
+- **"Public" has two meanings.** A result can be public while the software behind it is not. Check the image name.
 - Add lasting feedback here after each review.

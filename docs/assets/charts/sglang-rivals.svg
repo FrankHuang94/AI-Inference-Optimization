@@ -3,7 +3,7 @@
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="662.4pt" viewBox="0 0 691.2 662.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
 <title>SGLang against vLLM</title>
-<desc>Ergo on gb200, one server: 0.31, 0.225, 0.144; DeepSeek-V4.1-Flash on gb300, one server: 0.532, 0.378, 0.488; MiniMax-M3.1-Flash on mi355x, one server: 0.624, 0.38, 0.191; DeepSeek-V4.1-Flash on h200, one server: 0.399, 0.393, 0.229; DeepSeek-V4.1-Flash on b300, one server: 0.596, 0.427, 0.294; DeepSeek-V4-Pro on b300, one server: 0.493, 0.532, 0.414; Kimi-K3.1-Pro on b300, one server: 0.67, 0.55, 0.53; DeepSeek-V4-Pro on b200, one server: 0.614, 0.737, 0.73; DeepSeek-V4.1-Flash on gb200, one server: 0.774, 0.819, 0.591; DeepSeek-V4.1-Flash on b200, one server: 0.595, 0.877, 0.761; DeepSeek-V4.1-Flash on mi355x, one server: 0.318, 0.892, 0.456; MiniMax-M3.1-Flash on gb300, one server: 1.323, 0.959, 1.176; MiniMax-M3.1-Flash on b200, one server: 1.001, 1.014, 1.086; DeepSeek-V4.1-Flash on rtx6000pro, one server: 0.975, 1.114, 0.891; MiniMax-M3.1-Flash on b300, one server: 1.139, 1.162, 1.057; Kimi-K3.1-Pro on mi355x, one server: 1.13, 1.21, 1.25; DeepSeek-V4.1-Flash on tpuv7, one server: 0.878, 1.473, 1.654; GLM-5.4 on b300, one server: 0.918, 1.517, 2.072; MiniMax-M3.1-Flash on gb200, one server: 2.069, 1.62, 1.199; DeepSeek-V4-Pro on mi355x, one server: 2.239, 1.746, 1.361; Kimi-K3.1-Pro on b300, split: 0.58, 0.64, 0.49; Kimi-K3.1-Pro on gb300, split: 1.0, 0.78, 0.84; MiniMax-M3.1-Flash on gb300, split: 1.067, 1.033, 0.917; DeepSeek-V4-Pro on gb200, split: 0.493, 1.037, 1.778; MiniMax-M3.1-Flash on b300, split: 1.028, 1.054, 0.923; DeepSeek-V4.1-Flash on b300, split: 1.074, 1.107, 1.7; DeepSeek-V4-Pro on gb300, split: 0.96, 1.117, 1.911; DeepSeek-V4.1-Flash on gb300, split: 1.115, 1.146, 1.321; Kimi-K3.1-Pro on vr200, split: 0.87, 1.16, 1.28; DeepSeek-V4.1-Flash on gb200, split: 1.187, 1.169, 1.178; MiniMax-M3.1-Flash on gb200, split: 1.125, 1.23, 1.159</desc>
+<desc>Ergo on gb200, one server: 0.31, 0.225, 0.144; DeepSeek-V4.1-Flash on gb300, one server: 0.532, 0.378, 0.488; MiniMax-M3.1-Flash on mi355x, one server: 0.624, 0.38, 0.191; DeepSeek-V4.1-Flash on h200, one server: 0.399, 0.393, 0.229; DeepSeek-V4.1-Flash on b300, one server: 0.596, 0.427, 0.294; DeepSeek-V4-Pro on b300, one server: 0.493, 0.532, 0.414; Kimi-K3.1-Pro on b300, one server: 0.67, 0.55, 0.53; DeepSeek-V4-Pro on b200, one server: 0.614, 0.737, 0.73; DeepSeek-V4.1-Flash on gb200, one server: 0.774, 0.819, 0.591; DeepSeek-V4.1-Flash on b200, one server: 0.595, 0.877, 0.761; DeepSeek-V4.1-Flash on mi355x, one server: 0.318, 0.892, 0.456; MiniMax-M3.1-Flash on gb300, one server: 1.323, 0.959, 1.176; MiniMax-M3.1-Flash on b200, one server: 1.001, 1.014, 1.086; DeepSeek-V4.1-Flash on rtx6000pro, one server: 0.975, 1.114, 0.891; MiniMax-M3.1-Flash on b300, one server: 1.139, 1.162, 1.057; Kimi-K3.1-Pro on mi355x, one server: 1.13, 1.24, 1.47; DeepSeek-V4.1-Flash on tpuv7, one server: 0.878, 1.473, 1.654; GLM-5.4 on b300, one server: 0.918, 1.517, 2.072; MiniMax-M3.1-Flash on gb200, one server: 2.069, 1.62, 1.199; DeepSeek-V4-Pro on mi355x, one server: 2.239, 1.746, 1.361; Kimi-K3.1-Pro on b300, split: 0.58, 0.64, 0.49; Kimi-K3.1-Pro on gb300, split: 1.0, 0.78, 0.84; MiniMax-M3.1-Flash on gb300, split: 1.067, 1.033, 0.917; DeepSeek-V4-Pro on gb200, split: 0.493, 1.037, 1.778; MiniMax-M3.1-Flash on b300, split: 1.028, 1.054, 0.923; DeepSeek-V4.1-Flash on b300, split: 1.074, 1.107, 1.7; DeepSeek-V4-Pro on gb300, split: 0.96, 1.117, 1.911; DeepSeek-V4.1-Flash on gb300, split: 1.115, 1.146, 1.321; Kimi-K3.1-Pro on vr200, split: 0.87, 1.16, 1.28; DeepSeek-V4.1-Flash on gb200, split: 1.187, 1.169, 1.178; MiniMax-M3.1-Flash on gb200, split: 1.125, 1.23, 1.159</desc>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -2039,7 +2039,7 @@ L 515.277549 358.128
    </g>
    <g id="line2d_55">
     <path d="M 511.420953 341.259429
-L 525.359365 341.259429
+L 547.748848 341.259429
 " clip-path="url(#p66c60cbf0d)" style="fill: none; stroke: #e3effc; stroke-width: 8; stroke-linecap: round"/>
    </g>
    <g id="line2d_56">
@@ -3104,36 +3104,36 @@ C 508.871444 341.935566 509.140076 342.584103 509.618178 343.062204
 C 510.096279 343.540306 510.744815 343.808938 511.420953 343.808938
 z
 " clip-path="url(#p66c60cbf0d)" style="fill: #257de0; stroke: #ffffff"/>
-    <path d="M 520.867737 346.132826
-C 522.160177 346.132826 523.399856 345.619334 524.313749 344.705441
-C 525.227643 343.791548 525.741134 342.551869 525.741134 341.259429
-C 525.741134 339.966989 525.227643 338.727309 524.313749 337.813416
-C 523.399856 336.899523 522.160177 336.386031 520.867737 336.386031
-C 519.575297 336.386031 518.335618 336.899523 517.421725 337.813416
-C 516.507832 338.727309 515.99434 339.966989 515.99434 341.259429
-C 515.99434 342.551869 516.507832 343.791548 517.421725 344.705441
-C 518.335618 345.619334 519.575297 346.132826 520.867737 346.132826
+    <path d="M 524.250079 346.132826
+C 525.542519 346.132826 526.782198 345.619334 527.696091 344.705441
+C 528.609984 343.791548 529.123476 342.551869 529.123476 341.259429
+C 529.123476 339.966989 528.609984 338.727309 527.696091 337.813416
+C 526.782198 336.899523 525.542519 336.386031 524.250079 336.386031
+C 522.957639 336.386031 521.71796 336.899523 520.804066 337.813416
+C 519.890173 338.727309 519.376681 339.966989 519.376681 341.259429
+C 519.376681 342.551869 519.890173 343.791548 520.804066 344.705441
+C 521.71796 345.619334 522.957639 346.132826 524.250079 346.132826
 z
 " clip-path="url(#p66c60cbf0d)" style="fill: #257de0; stroke: #ffffff"/>
-    <path d="M 525.359365 343.808938
-C 526.035503 343.808938 526.684039 343.540306 527.16214 343.062204
-C 527.640242 342.584103 527.908874 341.935566 527.908874 341.259429
-C 527.908874 340.583291 527.640242 339.934755 527.16214 339.456653
-C 526.684039 338.978551 526.035503 338.709919 525.359365 338.709919
-C 524.683227 338.709919 524.034691 338.978551 523.556589 339.456653
-C 523.078487 339.934755 522.809855 340.583291 522.809855 341.259429
-C 522.809855 341.935566 523.078487 342.584103 523.556589 343.062204
-C 524.034691 343.540306 524.683227 343.808938 525.359365 343.808938
+    <path d="M 547.748848 343.808938
+C 548.424986 343.808938 549.073522 343.540306 549.551624 343.062204
+C 550.029726 342.584103 550.298358 341.935566 550.298358 341.259429
+C 550.298358 340.583291 550.029726 339.934755 549.551624 339.456653
+C 549.073522 338.978551 548.424986 338.709919 547.748848 338.709919
+C 547.07271 338.709919 546.424174 338.978551 545.946073 339.456653
+C 545.467971 339.934755 545.199338 340.583291 545.199338 341.259429
+C 545.199338 341.935566 545.467971 342.584103 545.946073 343.062204
+C 546.424174 343.540306 547.07271 343.808938 547.748848 343.808938
 z
 " clip-path="url(#p66c60cbf0d)" style="fill: #257de0; stroke: #ffffff"/>
    </g>
    <g id="text_51">
-    <!-- 1.21× -->
-    <g style="fill: #191919" transform="translate(535.988098 343.727202) scale(0.095 -0.095)">
+    <!-- 1.24× -->
+    <g style="fill: #191919" transform="translate(558.377581 343.727202) scale(0.095 -0.095)">
      <use xlink:href="#DejaVuSans-Bold-14"/>
      <use xlink:href="#DejaVuSans-Bold-11" transform="translate(69.578125 0)"/>
      <use xlink:href="#DejaVuSans-Bold-15" transform="translate(107.5625 0)"/>
-     <use xlink:href="#DejaVuSans-Bold-14" transform="translate(177.140625 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-17" transform="translate(177.140625 0)"/>
      <use xlink:href="#DejaVuSans-Bold-99" transform="translate(246.71875 0)"/>
     </g>
    </g>

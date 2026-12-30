@@ -8,6 +8,10 @@ TGI as installed,default,3.3,1.14,1.37,41.94,1.8
 "vLLM, SMAC",search,11.53,4.37,15.23,46.7,5.69
 "TGI, random search",search,9.71,3.98,4.2,89.0,5.97
 "SGLang, random search",search,9.46,5.02,11.91,31.95,4.2
+"SGLang, TPE",search,9.64,5.06,10.73,32.92,4.84
+"SGLang, SMAC",search,8.97,4.94,9.27,33.05,4.28
+"TGI, TPE",search,9.43,3.93,4.31,77.33,6.03
+"TGI, SMAC",search,9.63,3.95,4.16,85.84,6.10
 best AI agent (Claude Sonnet 4.6),agent,8.08,3.47,12.03,33.93,3.01
 second agent (GLM-5),agent,6.2,3.44,4.45,26.36,3.66
 weakest agent (Claude Haiku 4.5),agent,1.24,0.77,1.0,3.11,1.0

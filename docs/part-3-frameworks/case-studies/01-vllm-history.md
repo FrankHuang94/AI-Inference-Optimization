@@ -8,7 +8,7 @@
 - **The method:** build the new part beside the old one, make it the default, and let a function send back everyone who still needs a missing feature. Then delete the old one.
 - Each round took about a year: 347 and 360 days.
 - **The price was features.** One of them, guessing with a small model, was missing from every new version for 188 days.
-- The gain in speed was smaller than the headlines. An outside test found 1.08 times between the last version with the old engine as default and the first with the new one.
+- The gain in speed was smaller than the headlines. An outside test found 1.08 times between version 0.7.0, which still started the old engine, and 0.8.0, the first with the new one as default.
 
 The history of the project is on [page 3.0](../3.00-history.md), and the engine itself on [page 3.1](../deep-dives/3.01-vllm.md). This page takes one decision apart.
 
@@ -92,7 +92,7 @@ The function did two jobs. It protected users, and it was the team's list of wor
 | [Two outside authors](https://sanchitahuja.com/blog/2026/vllm-change-log/) | Version 0.7 against 0.8, 7 billion weights, one A100. They tested releases, not the switch; all other changes are inside the number | **1.08**. The authors call it a plateau | C |
 | [One user in the forum](https://discuss.vllm.ai/t/v1-has-lower-end-to-end-performance-than-v0-num-scheduler-steps-8/795) | Old engine *with* that option, on A100 | The new one was 5% to 10% slower. A developer replied that on newer chips he saw this only with one request at a time | E |
 | New model runner | GLM-4.7 on four GB200 | 6.3% less time for each token | D |
-| [A user of the new runner](https://github.com/vllm-project/vllm/issues/57680) | Inside an encrypted virtual machine, one H100 | **0.28**: 362 tokens a second in place of 1,295 | D |
+| [A user of the new runner](https://github.com/vllm-project/vllm/issues/57680) | Inside an encrypted virtual machine, one H100 | **0.28**: 362 tokens a second in place of 1,295 with an older version. With the old runner of the same version 1,254, so 0.29 | D |
 
 ![Bars. The headline 1.7, the same post at equal waiting time 1.43, an outside test of releases 1.08. The Rust web server 5.16 times against four old processes and 1.06 against 32. The new runner on an encrypted machine 0.28.](../../assets/charts/rew-claims.svg)
 

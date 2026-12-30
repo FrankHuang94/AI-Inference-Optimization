@@ -26,7 +26,7 @@ def work():
     q = EK.calc("sglang_language_commits.csv"); H = {}
     for r in q:
         y, m = r["month"].split("-"); k = f"{y}\n{'first' if int(m) < 7 else 'second'} half"; a, b = H.get(k, (0, 0)); H[k] = (a + int(r["language_commits"]), b + int(r["engine_commits"]))
-    H = dict(list(H.items())[:6]); fig, ax = K.figure("The work moved first", "Changes to the code that touch the language, as a share of both parts", h=3.9, left=.07, bottom=.2, top=.77, right=.96)
+    H = dict(list(H.items())[:6]); fig, ax = K.figure("The work moved to the server", "Changes to the code that touch the language, as a share of both parts", h=3.9, left=.07, bottom=.2, top=.77, right=.96)
     for i, (k, (a, b)) in enumerate(H.items()):
         v = 100 * a / (a + b); ax.bar(i, v, width=.56, color=C.NETWORK); ax.text(i, v + .8, f"{v:.1f}%", ha="center", fontweight="bold", fontsize=11.5); ax.text(i, -6.4 if False else v + 4.2, f"{a} of {a + b:,}", ha="center", fontsize=10, color=C.INK2)
     ax.set_xticks(range(len(H)), list(H), fontsize=10); ax.set_ylim(0, 42); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
@@ -45,7 +45,7 @@ def questions():
 
 
 def dots():
-    q = EK.calc("sglang_july24.csv"); fig, ax = K.figure("\"Up to 3.1 times\" is one dot of 24", "Output of SGLang divided by a rival's, in the best-known test of the new server, July 2024", h=3.4, left=.22, bottom=.2, top=.74, right=.95); say = []
+    q = EK.calc("sglang_july24.csv"); fig, ax = K.figure("\"Up to 3.1 times\" is one dot of 24", "Output of SGLang divided by a rival's, in the team's own test of the new server, July 2024", h=3.4, left=.22, bottom=.2, top=.74, right=.95); say = []
     for i, (k, n, c) in enumerate((("trtllm_height", "against\nTensorRT-LLM", C.INK2), ("vllm_height", "against vLLM\nwith default settings", C.COMPUTE))):
         v = sorted(float(r["sglang_height"]) / float(r[k]) for r in q if r[k]); m = st.median(v); ax.scatter(v, [i + (.09 if j % 2 else -.09) for j in range(len(v))], s=50, color=c, alpha=.5, edgecolors="none"); ax.plot([m, m], [i - .28, i + .28], color=C.INK, lw=3); ax.text(m, i + .32, f"middle {m:.2f}×", ha="center", va="bottom", fontweight="bold", fontsize=11); say.append(f"{n.replace(chr(10), ' ')}: {v[0]:.2f} to {v[-1]:.2f}, middle {m:.2f}, {len(v)} pairs")
         if i:

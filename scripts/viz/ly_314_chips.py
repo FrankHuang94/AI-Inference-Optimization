@@ -5,6 +5,7 @@ import statistics as st
 import sys
 from pathlib import Path
 
+import matplotlib.pyplot as plt
 import palette as C
 import chartkit as K
 import engine_kit as EK
@@ -47,7 +48,7 @@ LOOK = {"full": ("yes", C.INK, "#ffffff"), "part": ("partly", C.TINT[C.INK], C.I
 def holes():
     q = EK.calc("chip_features.csv"); chips = list(dict.fromkeys(r["chip"] for r in q)); g = {(r["chip"], r["feature"]): r["state"] for r in q}; x0, w, h, y0 = 260, 112, 28, 104
     n = {k: sum(g[c, f] == k for c in chips[1:] for f, _ in F) for k in LOOK}
-    s = SVG(960, y0 + len(chips) * (h + 5) + 66, "Six features on eleven kinds of chip", "; ".join(f"{c}: " + ", ".join(f"{t} {LOOK[g[c, f]][0]}" for f, t in F) for c in chips))
+    s = SVG(960, y0 + len(chips) * (h + 5) + 66, "Six features in eleven rows: NVIDIA and eight other chips", "; ".join(f"{c}: " + ", ".join(f"{t} {LOOK[g[c, f]][0]}" for f, t in F) for c in chips))
     s.heading("\"Runs on\" has holes", f"Six features in the makers' own words. Without NVIDIA: {n['full']} full, {n['part']} partly, {n['no']} no, {n['untested']} untested")
     for i, (_, t) in enumerate(F):
         s.text(x0 + i * w + w / 2 - 3, 92, t, 12.5, bold=True, anchor="middle")
@@ -59,16 +60,19 @@ def holes():
 
 
 def results():
-    R = [("Google TPU v7,\nGLM-5.2", "GLM-5.2", "tpuv7"), ("Google TPU v7,\nKimi K3.1 Pro", "Kimi K3.1 Pro", "tpuv7"), ("Amazon Trainium3,\nGLM-5.3", "GLM-5.3", "trn3")]; fig, ax = K.figure("The TPU leads on one model and trails on another. Trainium3 trails", "Work of one chip divided by that of one GB300 at the same speed for each user, coding sessions. One dot for each speed", h=3.7, left=.2, bottom=.18, top=.78, right=.95); say = []
-    for i, (n, m, c) in enumerate(R[::-1]):
-        q = cloud_chips.against_gb300(m, c); v = [r for _, r in q]; mid = st.median(v)
-        for s, r in q:
-            ax.plot(r, i, "o", ms=11, color=C.COMPUTE if r > 1 else C.INK3, alpha=.75, mec="white")
-        for s, r in (min(q, key=lambda t: t[1]), max(q, key=lambda t: t[1])):
-            ax.text(r, i + .22, f"{r:.2f}×\nat {s:.0f}", ha="center", va="bottom", fontsize=9.5, fontweight="bold")
-        say.append(f"{n.replace(chr(10), ' ')}: " + ", ".join(f"{r:.2f} at {s:.0f} tokens a second" for s, r in q))
-    ax.axvline(1, color=C.INK2, lw=1.5); ax.set_xscale("log"); ax.set_xlim(.12, 6); ax.set_ylim(-.5, 2.9); ax.set_xticks([.25, .5, 1, 2, 4], ["0.25×", "0.5×", "1× GB300", "2×", "4×"]); ax.xaxis.minorticks_off(); ax.set_yticks(range(3), [n for n, _, _ in R[::-1]]); ax.grid(axis="y", visible=False)
-    K.save(fig, "charts/chips-results.svg", "Source: InferenceX, December 2026, grade B; data/calc/cloud_chip_points.csv, read on straight lines. GB300 with public engines; its runs are 5 to 8 weeks older in the first row and 12 to 15 days newer in the last. Not a comparison of price.", "Two chips against GB300", "; ".join(say))
+    R = [("TPU v7, GLM-5.2, 18 Dec\nagainst runs of Oct and Nov", cloud_chips.OLD, C.INK3), ("The same TPU runs\nagainst runs of 16 and 19 Dec", cloud_chips.NEW, C.COMPUTE), ("TPU v7, Kimi K3.1 Pro, 4 Dec\nagainst runs of 16 and 21 Dec", cloud_chips.KIMI, C.COMPUTE),
+         ("Trainium3, GLM-5.3, 25 Nov\nagainst runs of Oct and Nov", cloud_chips.TRN_OLD, C.INK3), ("Trainium3, GLM-5.3, 4 Dec\nagainst runs of 16 and 19 Dec", cloud_chips.TRN, C.COMPUTE)]
+    fig, axs = plt.subplots(1, 2, figsize=(9.6, 5.2), sharey=True); fig.subplots_adjust(top=.78, bottom=.17, left=.25, right=.97, wspace=.06); say = []
+    fig.text(.03, 1 - .32 / 5.2, "Against new runs of NVIDIA's rack both cloud chips fall back", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 5.2, "Work divided by that of one GB300, coding sessions. One dot for each speed from 100 to 450 tokens a second for one user", fontsize=10.5, color=C.INK2, va="center")
+    for ax, dollar, t in ((axs[0], False, "For each chip"), (axs[1], True, "For each dollar of the site's estimate")):
+        for i, (n, c, col) in enumerate(R[::-1]):
+            v = [r for _, r in cloud_chips.against_gb300(c, dollar)]; ax.plot(v, [i] * len(v), "o", ms=9, color=col, alpha=.7, mec="white")
+            for x, side in ((min(v), "right"), (max(v), "left")):
+                ax.text(x * (.88 if side == "right" else 1.14), i, f"{x:.2f}" if x < 1 else f"{x:.1f}", ha=side, va="center", fontsize=10, fontweight="bold")
+            say.append(f"{n.replace(chr(10), ' ')}, {t.lower()}: {min(v):.2f} to {max(v):.2f}")
+        ax.axvline(1, color=C.INK2, lw=1.5, zorder=0); ax.set_xscale("log"); ax.set_xlim(.085, 16); ax.set_ylim(-.5, 4.5); ax.set_xticks([.25, .5, 1, 2, 4, 8], ["0.25×", "0.5×", "1×", "2×", "4×", "8×"]); ax.xaxis.minorticks_off(); ax.grid(axis="y", visible=False); ax.set_title(t, fontsize=11, loc="left", fontweight="bold")
+    axs[0].set_yticks(range(5), [n for n, _, _ in R[::-1]], fontsize=10)
+    K.save(fig, "charts/chips-results.svg", "Source: InferenceX's own calculator, read on 30 December 2026, grade B; data/calc/cloud_chips_at_speed.csv. Gray: the rival's runs were three to eight weeks older. The GB300 with the best public engine at each speed. Costs are the site's estimate: $1.21 an hour for a TPU v7, $1.05 for Trainium3, $2.31 for a GB300.", "Cloud chips against GB300", "; ".join(say))
 
 
 if __name__ == "__main__":

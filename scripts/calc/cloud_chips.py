@@ -1,55 +1,31 @@
 """Chapter 3.14: Google's TPU v7 and Amazon's Trainium3 against NVIDIA's GB300 at equal speed for each user.
 
-data/calc/cloud_chip_points.csv holds public results of InferenceX: recorded coding sessions, 4-bit weights, the speed that nine of ten users reach, all tokens a second for each chip.
-Each point of the cloud chip that no other of its points beats is compared with the best public GB300 curve at the same speed, on straight lines between its points.
-Below the slowest GB300 point we take that point, because a server that is faster for each user also satisfies a slower one.
-data/calc/trainium_by_day.csv holds what the site's own calculator said on 25 November and on 30 December 2026.
+data/calc/cloud_chips_at_speed.csv holds what InferenceX's own calculator says at fixed speeds from 100 to 450 tokens a second: recorded coding sessions, 4-bit weights, the speed that
+nine of ten users reach, all tokens a second for each chip, and the site's estimate of what a chip costs its owner in an hour. Read on 30 December 2026.
+For the GB300 we took the best public run at each speed, whatever the engine. Kernels written by GPT-Ada, which nobody else has, are left out.
+The site draws a curve through its results. Between two results the value is an estimate.
 """
 import csv
 import statistics
-from collections import defaultdict
 from pathlib import Path
 
-from amd_gap import at, edge
-
 DATA = Path(__file__).resolve().parents[2] / "data/calc"
+OLD, NEW, KIMI, TRN, TRN_OLD = ("TPU v7, GLM-5.2, against runs of October and November", "TPU v7, GLM-5.2, against runs of December with GLM-5.3", "TPU v7, Kimi K3.1 Pro", "Trainium3, GLM-5.3",
+                                "Trainium3, first runs, against runs of October and November with GLM-5.2")
 
 
-def curves(model):
-    g = defaultdict(list)
-    with (DATA / "cloud_chip_points.csv").open(encoding="utf-8") as f:
+def against_gb300(comparison, dollar=False, up_to=999):
+    """[(speed, ratio)]: work of one cloud chip divided by the work of one GB300, for each chip or for each dollar of the site's estimate"""
+    q = []
+    with (DATA / "cloud_chips_at_speed.csv").open(encoding="utf-8") as f:
         for r in csv.DictReader(f):
-            if r["model"] == model:
-                g[r["chip"], r["software"], r["run"]].append((float(r["speed_p90"]), float(r["tokens_s_per_chip"])))
-    return {k: edge(v) for k, v in g.items()}
-
-
-def rival(c, speed):
-    best = 0
-    for (chip, _, _), p in c.items():
-        if chip == "gb300" and speed <= p[-1][0]:
-            best = max(best, p[0][1] if speed < p[0][0] else at(p, speed))
-    return best
-
-
-def against_gb300(model, chip):
-    """[(speed, ratio)] for each outer point of the cloud chip that a GB300 run also reaches"""
-    c = curves(model); mine = next(p for (n, _, _), p in c.items() if n == chip)
-    return [(s, w / rival(c, s)) for s, w in mine if rival(c, s)]
-
-
-def by_day(day, dollar):
-    """Trainium3 divided by the better GB300 run, by speed, for each chip or for each dollar of the site's cost estimate"""
-    g = defaultdict(dict)
-    with (DATA / "trainium_by_day.csv").open(encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            if r["day"].startswith(day):
-                v = float(r["tokens_s_per_chip"]) / (float(r["cost_usd_per_chip_hour"]) if dollar else 1); k = g[int(r["speed_per_user"])]; k[r["chip"]] = max(v, k.get(r["chip"], 0))
-    return {s: k["Trainium3"] / k["GB300"] for s, k in g.items() if "GB300" in k}
+            if r["comparison"] == comparison and int(r["speed_per_user"]) <= up_to:
+                a, b = (float(r[k + "_tokens_s"]) / (float(r[k + "_usd_per_hour"]) if dollar else 1) for k in ("chip", "gb300")); q.append((int(r["speed_per_user"]), a / b))
+    return q
 
 
 if __name__ == "__main__":
-    for m, c in (("GLM-5.2", "tpuv7"), ("Kimi K3.1 Pro", "tpuv7"), ("GLM-5.3", "trn3")):
-        q = against_gb300(m, c); print(m, c, [(s, round(r, 2)) for s, r in q], "middle", round(statistics.median(r for _, r in q), 2))
-    for d in ("2026-11-25", "latest"):
-        print(d, {s: (round(by_day(d, False)[s], 2), round(r, 2)) for s, r in by_day(d, True).items()})
+    for c in (OLD, NEW, KIMI, TRN_OLD, TRN):
+        for d in (False, True):
+            v = [r for _, r in against_gb300(c, d)]; print(f"{c}, {'dollar' if d else 'chip'}: {min(v):.2f} to {max(v):.2f}, middle {statistics.median(v):.2f}")
+    print("up to 250:", [round(r, 2) for _, r in against_gb300(OLD, up_to=250)], [round(r, 2) for _, r in against_gb300(OLD, True, 250)])

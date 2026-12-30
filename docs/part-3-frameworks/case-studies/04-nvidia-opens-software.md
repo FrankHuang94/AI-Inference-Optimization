@@ -72,7 +72,7 @@ The notes of version 2.0.1 name a design rule, "one-container, one-backend". The
 | Is Dynamo used? | Three large clouds offer or document it, and three sellers say that they use it ([page 3.4](../deep-dives/3.04-nvidia-dynamo.md)). We found no revenue figure | Yes, how much is not known | C |
 | Does the software earn money? | $1.5 billion a year in November 2024. We found no newer figure in six later calls | Little | C |
 
-**Opening the engine did not save the engine.** It may not have been meant to.
+**We see no sign that opening the engine won users back.** It may not have been meant to.
 
 ## Checking the arithmetic
 
@@ -103,7 +103,7 @@ The clearest public sentence about the logic concerns models and not engines. In
 
 ## What others could and could not copy
 
-**AMD can, and does.** In vLLM it has more people than NVIDIA, 165 names against 131 in half a year ([page 3.1](../deep-dives/3.01-vllm.md)). How it goes is in [case 3.19.6](06-rocm-amd.md).
+**AMD can, and does.** In vLLM it has more people than NVIDIA, 165 names against 131 in half a year (`data/calc/vllm_community.csv`). How it goes is in [case 3.19.6](06-rocm-amd.md).
 
 **A cloud can do it in part.** Google and Amazon give away the software for their own chips, because it helps them to rent those chips. But few people outside can buy the chips, so the gift reaches fewer programs.
 

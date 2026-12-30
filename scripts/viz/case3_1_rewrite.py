@@ -58,7 +58,7 @@ def back():
 def claims():
     g = lambda i: float(next(r for r in K.rows("benchmarks.csv") if r["benchmark_id"] == i)["gain_x"]); a, b = K.bench("f30-bm-vllmver-070"), K.bench("f30-bm-vllmver-080"); headline = 1.7     # "up to 1.7x", title of the post of 27 January 2025
     R = [("Headline of the first new engine", headline, C.INK3, "\"up to\""), ("The same post, at equal waiting time", g("c319-1-bm-v1-8b"), C.COMPUTE, "8 billion weights; 1.23 to 1.66 for others"), ("Outside test of two releases", round(b / a, 2), C.GOOD, "7 billion weights, one A100"), ("Rust web server against 4 old processes", g("c319-1-bm-rust-pre"), C.INK3, ""), ("The same against 32 old processes", round(837.0 / 785.98, 2), C.COMPUTE, ""), ("New runner on an encrypted machine", g("c319-1-bm-user-mrv2cc"), C.BAD, "slower")]
-    fig, ax = K.figure("Every headline shrinks in another test", "Times as fast as the part it replaced", h=4.3, left=.36, bottom=.07, top=.82, right=.95)
+    fig, ax = K.figure("Every headline shrinks when the test or the rival changes", "Times as fast as the part it replaced", h=4.3, left=.36, bottom=.07, top=.82, right=.95)
     for i, (n, v, c, t) in enumerate(R[::-1]):
         ax.barh(i, v, height=.58, color=c); ax.text(v + .07, i, f"{v:g}×" + (f"  {t}" if t else ""), va="center", fontweight="bold", fontsize=10.5)
     ax.axvline(1, color=C.INK2, lw=1.4); ax.set_yticks(range(len(R)), [n for n, *_ in R[::-1]], fontsize=10.5); ax.set_xlim(0, 6.6); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)

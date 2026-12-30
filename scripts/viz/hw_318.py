@@ -65,12 +65,12 @@ def table():
 
 def pairs():
     O = ["B200 alone", "MI355X servers", "B200 reads, SN50 writes", "B300 servers", "GB300 rack", "Rubin rack"]; plt = __import__("matplotlib.pyplot", fromlist=["x"]); fig, axs = plt.subplots(1, 2, figsize=(9.6, 4.3), gridspec_kw=dict(wspace=.12)); fig.subplots_adjust(top=.74, bottom=.09, left=.25, right=.95); say = []
-    fig.text(.03, 1 - .32 / 4.3, "The pair beats its own readers and loses to both racks", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 4.3, "Kimi K3.1 Pro with coding agents, all tokens a second for each chip, readers and writers counted", fontsize=10.5, color=C.INK2, va="center")
-    for ax, (sp, work, _) in zip(axs, pairing.points(pairing.PAIR)):
+    fig.text(.03, 1 - .32 / 4.3, "For each chip the pair beats its own readers and loses to both racks", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 4.3, "Kimi K3.1 Pro with coding agents, all tokens a second for each chip, readers and writers counted", fontsize=10.5, color=C.INK2, va="center")
+    for ax, (sp, _, _) in zip(axs, pairing.points(pairing.PAIR)):
         for i, n in enumerate(O[::-1]):
-            v = work if n == pairing.PAIR else pairing.at_speed(n, sp); ax.barh(i, v, height=.6, color=C.COMPUTE if n == pairing.PAIR else C.INK3); ax.text(v + 1800, i, f"{v:,.0f}", va="center", fontweight="bold", fontsize=11.5); say.append(f"{sp:.0f} tokens a second, {n}: {v:,.0f}")
+            v = pairing.best(n, sp)[0]; ax.barh(i, v, height=.6, color=C.COMPUTE if n == pairing.PAIR else C.INK3); ax.text(v + 1800, i, f"{v:,.0f}", va="center", fontweight="bold", fontsize=11.5); say.append(f"{sp:.0f} tokens a second, {n}: {v:,.0f}")
         ax.set_xlim(0, 152000); ax.set_xticks([]); ax.set_yticks(range(len(O)), O[::-1] if ax is axs[0] else [""] * len(O)); ax.grid(False); ax.spines["bottom"].set_visible(False); ax.set_title(f"At {sp:.0f} tokens a second for one user", fontsize=11, loc="left", fontweight="bold")
-    K.save(fig, "charts/hw-pairs.svg", "Source: InferenceX, December 2026, grade B; data/calc/mixed_pairs.csv. Rivals read from straight lines between public results. The pair was handed in by SambaNova as a preview.", "A mixed pair against other systems", "; ".join(say))
+    K.save(fig, "charts/hw-pairs.svg", "Source: InferenceX's own calculator, December 2026, grade B; data/calc/mixed_pairs_at_speed.csv. For each rival the best public run at this speed. The pair was handed in by SambaNova as a preview.", "A mixed pair against other systems", "; ".join(say))
 
 
 def timeline():

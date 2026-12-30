@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 508" width="960" height="508" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
 <title id="t">Days until the main code of an engine ran a new model</title>
-<desc id="d">gpt-oss-120b: vLLM 0, SGLang 0, llama.cpp 0, MLX-LM 0, TensorRT-LLM 2; DeepSeek-V3.2-Exp: vLLM 1, SGLang 7, llama.cpp 242, MLX-LM 65, TensorRT-LLM 25; Qwen3.5-397B (hybrid): vLLM -7, SGLang -6, llama.cpp -6, MLX-LM -4, TensorRT-LLM 32; DeepSeek-V4: vLLM 2, SGLang 13, llama.cpp 66, MLX-LM not there, TensorRT-LLM 65; MiniMax-M3: vLLM 4, SGLang 29, llama.cpp 44, MLX-LM 103, TensorRT-LLM 7; Kimi K3 (hybrid): vLLM 3, SGLang 8, llama.cpp 19, MLX-LM 36, TensorRT-LLM 10; DeepSeek-V4.1-Flash: vLLM 1, SGLang 8, llama.cpp 45, MLX-LM 19, TensorRT-LLM 31; Muse Spark Open: vLLM 11, SGLang 3, llama.cpp 0, MLX-LM 0, TensorRT-LLM 15; Kimi K3.1 Pro (hybrid): vLLM 5, SGLang 1, llama.cpp 2, MLX-LM not there, TensorRT-LLM 24; Ergo: vLLM 2, SGLang 10, llama.cpp 1, MLX-LM not there, TensorRT-LLM 20</desc>
+<desc id="d">gpt-oss-120b: vLLM 1, SGLang 0, llama.cpp 0, MLX-LM 0, TensorRT-LLM 2; DeepSeek-V3.2-Exp: vLLM 1, SGLang 7, llama.cpp 242, MLX-LM 65, TensorRT-LLM 25; Qwen3.5-397B (hybrid): vLLM -7, SGLang -7, llama.cpp -6, MLX-LM -4, TensorRT-LLM 32; DeepSeek-V4: vLLM 3, SGLang 14, llama.cpp 66, MLX-LM not there, TensorRT-LLM 65; MiniMax-M3: vLLM 3, SGLang 29, llama.cpp 44, MLX-LM 102, TensorRT-LLM 7; Kimi K3 (hybrid): vLLM 3, SGLang 8, llama.cpp 19, MLX-LM 36, TensorRT-LLM 10; DeepSeek-V4.1-Flash: vLLM 1, SGLang 8, llama.cpp 45, MLX-LM 19, TensorRT-LLM 31; Muse Spark Open: vLLM 11, SGLang 3, llama.cpp 0, MLX-LM 0, TensorRT-LLM 15; Kimi K3.1 Pro (hybrid): vLLM 5, SGLang 0, llama.cpp 2, MLX-LM not there, TensorRT-LLM 24; Ergo: vLLM 3, SGLang 10, llama.cpp 1, MLX-LM not there, TensorRT-LLM 20</desc>
 <defs></defs>
 <rect width="960" height="508" fill="#ffffff"/>
-<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Two days here, two hundred there</text>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Three days here, two hundred there</text>
 <text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Days from a model&#x27;s release until the main code of each engine could run it</text>
 <text x="350.0" y="90.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >vLLM</text>
 <text x="480.0" y="90.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >SGLang</text>
@@ -12,7 +12,7 @@
 <text x="870.0" y="90.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >TensorRT-LLM</text>
 <text x="28.0" y="121.0" font-size="13" fill="#191919" text-anchor="start" >gpt-oss-120b</text>
 <rect x="290.0" y="100.0" width="122.0" height="30.0" rx="4" fill="#dcf0df" stroke="none" stroke-width="1" ></rect>
-<text x="351.0" y="120.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >0</text>
+<text x="351.0" y="120.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >1</text>
 <rect x="420.0" y="100.0" width="122.0" height="30.0" rx="4" fill="#dcf0df" stroke="none" stroke-width="1" ></rect>
 <text x="481.0" y="120.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >0</text>
 <rect x="550.0" y="100.0" width="122.0" height="30.0" rx="4" fill="#dcf0df" stroke="none" stroke-width="1" ></rect>
@@ -36,7 +36,7 @@
 <rect x="290.0" y="168.0" width="122.0" height="30.0" rx="4" fill="#dcf0df" stroke="none" stroke-width="1" ></rect>
 <text x="351.0" y="188.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >7 before</text>
 <rect x="420.0" y="168.0" width="122.0" height="30.0" rx="4" fill="#dcf0df" stroke="none" stroke-width="1" ></rect>
-<text x="481.0" y="188.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >6 before</text>
+<text x="481.0" y="188.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >7 before</text>
 <rect x="550.0" y="168.0" width="122.0" height="30.0" rx="4" fill="#dcf0df" stroke="none" stroke-width="1" ></rect>
 <text x="611.0" y="188.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >6 before</text>
 <rect x="680.0" y="168.0" width="122.0" height="30.0" rx="4" fill="#dcf0df" stroke="none" stroke-width="1" ></rect>
@@ -45,9 +45,9 @@
 <text x="871.0" y="188.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >32</text>
 <text x="28.0" y="223.0" font-size="13" fill="#191919" text-anchor="start" >DeepSeek V4</text>
 <rect x="290.0" y="202.0" width="122.0" height="30.0" rx="4" fill="#dcf0df" stroke="none" stroke-width="1" ></rect>
-<text x="351.0" y="222.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >2</text>
+<text x="351.0" y="222.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >3</text>
 <rect x="420.0" y="202.0" width="122.0" height="30.0" rx="4" fill="#fdf1d3" stroke="none" stroke-width="1" ></rect>
-<text x="481.0" y="222.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >13</text>
+<text x="481.0" y="222.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >14</text>
 <rect x="550.0" y="202.0" width="122.0" height="30.0" rx="4" fill="#fce1e1" stroke="none" stroke-width="1" ></rect>
 <text x="611.0" y="222.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >66</text>
 <rect x="680.0" y="202.0" width="122.0" height="30.0" rx="4" fill="#ffffff" stroke="#a9a9a9" stroke-width="1" stroke-dasharray="4 3" ></rect>
@@ -55,14 +55,14 @@
 <rect x="810.0" y="202.0" width="122.0" height="30.0" rx="4" fill="#fce1e1" stroke="none" stroke-width="1" ></rect>
 <text x="871.0" y="222.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >65</text>
 <text x="28.0" y="257.0" font-size="13" fill="#191919" text-anchor="start" >MiniMax-M3</text>
-<rect x="290.0" y="236.0" width="122.0" height="30.0" rx="4" fill="#fdf1d3" stroke="none" stroke-width="1" ></rect>
-<text x="351.0" y="256.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >4</text>
+<rect x="290.0" y="236.0" width="122.0" height="30.0" rx="4" fill="#dcf0df" stroke="none" stroke-width="1" ></rect>
+<text x="351.0" y="256.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >3</text>
 <rect x="420.0" y="236.0" width="122.0" height="30.0" rx="4" fill="#fce1e1" stroke="none" stroke-width="1" ></rect>
 <text x="481.0" y="256.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >29</text>
 <rect x="550.0" y="236.0" width="122.0" height="30.0" rx="4" fill="#fce1e1" stroke="none" stroke-width="1" ></rect>
 <text x="611.0" y="256.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >44</text>
 <rect x="680.0" y="236.0" width="122.0" height="30.0" rx="4" fill="#fce1e1" stroke="none" stroke-width="1" ></rect>
-<text x="741.0" y="256.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >103</text>
+<text x="741.0" y="256.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >102</text>
 <rect x="810.0" y="236.0" width="122.0" height="30.0" rx="4" fill="#fdf1d3" stroke="none" stroke-width="1" ></rect>
 <text x="871.0" y="256.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >7</text>
 <text x="28.0" y="291.0" font-size="13" fill="#191919" text-anchor="start" >Kimi K3</text>
@@ -102,7 +102,7 @@
 <rect x="290.0" y="372.0" width="122.0" height="30.0" rx="4" fill="#fdf1d3" stroke="none" stroke-width="1" ></rect>
 <text x="351.0" y="392.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >5</text>
 <rect x="420.0" y="372.0" width="122.0" height="30.0" rx="4" fill="#dcf0df" stroke="none" stroke-width="1" ></rect>
-<text x="481.0" y="392.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >1</text>
+<text x="481.0" y="392.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >0</text>
 <rect x="550.0" y="372.0" width="122.0" height="30.0" rx="4" fill="#dcf0df" stroke="none" stroke-width="1" ></rect>
 <text x="611.0" y="392.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >2</text>
 <rect x="680.0" y="372.0" width="122.0" height="30.0" rx="4" fill="#ffffff" stroke="#a9a9a9" stroke-width="1" stroke-dasharray="4 3" ></rect>
@@ -111,7 +111,7 @@
 <text x="871.0" y="392.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >24</text>
 <text x="28.0" y="427.0" font-size="13" fill="#191919" text-anchor="start" >Ergo</text>
 <rect x="290.0" y="406.0" width="122.0" height="30.0" rx="4" fill="#dcf0df" stroke="none" stroke-width="1" ></rect>
-<text x="351.0" y="426.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >2</text>
+<text x="351.0" y="426.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >3</text>
 <rect x="420.0" y="406.0" width="122.0" height="30.0" rx="4" fill="#fdf1d3" stroke="none" stroke-width="1" ></rect>
 <text x="481.0" y="426.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >10</text>
 <rect x="550.0" y="406.0" width="122.0" height="30.0" rx="4" fill="#dcf0df" stroke="none" stroke-width="1" ></rect>
@@ -121,7 +121,7 @@
 <rect x="810.0" y="406.0" width="122.0" height="30.0" rx="4" fill="#fdf1d3" stroke="none" stroke-width="1" ></rect>
 <text x="871.0" y="426.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >20</text>
 <text x="28.0" y="463.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Middle</text>
-<text x="351.0" y="463.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >2</text>
+<text x="351.0" y="463.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >3</text>
 <text x="481.0" y="463.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >7.5</text>
 <text x="611.0" y="463.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >10.5</text>
 <text x="741.0" y="463.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >19 (7 models)</text>

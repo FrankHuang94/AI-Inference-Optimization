@@ -19,11 +19,11 @@ Covers the layer chapters (3.8 to 3.14), the comparison (3.15), measuring (3.16)
 | 3.12 | Tools take 60% of an agent's time | True for the sum of all hours in one study, 44% in another. In a typical request it is the reverse | All three stand in the short version |
 | 3.12 | Eleven sandboxes compared | Two of them were larger than the rest | Marked in the picture and the table |
 | 3.13 | Speeds of media engines | Every number comes from a project, a chip maker or a rival | Said on the page, grades C and D |
-| 3.14 | Trainium3 was 2.28 times better for each dollar in November and is about half as good in December | NVIDIA's side got new runs with a newer model; costs are the tester's estimate | Both days stand in the table with the reason |
+| 3.14 | TPU v7 and Trainium3 against a GB300 | The verdict turns with the date of the rival's runs; costs are the tester's estimate; values between two results are the site's curve | Old and new rival runs stand side by side, for each chip and for each dollar |
 | 3.15 | Which engine is faster | The mix of tests changes with the date; best public pairs only | All pairs are drawn, with the middle |
 | 3.16 | 91 public results with a faulty ruler | Read from public logs. The tester was repaired; the wrong results are still in the public history | Dates and rows are named; none is used in the book |
-| 3.18 | A mixed pair against its rivals | Handed in by the seller, marked as preview, no recipe; rivals read from straight lines | Six cautions beside the table; grade B |
-| 3.18 | Nearly 17 million tokens a second for each megawatt of a mixed pair | Quoted in a release; rests on 470 W for each writing chip. InferenceX lists 1,018 W and 8.7 million | Both stand on the page; grade D and B |
+| 3.18 | A mixed pair against its rivals | Handed in by the seller, marked as preview, no recipe; rivals read from the site's curve. For the GB300 the two nearest results lie far apart | Six cautions beside the table, and a second reading of the rack; grade B |
+| 3.18 | Nearly 17 million tokens a second for each megawatt of a mixed pair | Quoted in a release; rests on 470 W for each writing chip. InferenceX lists 1,018 W and 8.7 million, and 3.7 million at the higher speed | Both stand on the page; grade D and B |
 | 3.18 | NVIDIA's reading chip is back | One analyst | Grade E |
 | 3.19.1 | 71,012 lines removed | Counts titles that name the old engine | "About 71,000" |
 | 3.19.2 | xAI left SGLang | Press reports of a post that we could not open | Grade E |
@@ -32,6 +32,7 @@ Covers the layer chapters (3.8 to 3.14), the comparison (3.15), measuring (3.16)
 | 3.19.4 | Software at $1.5 billion a year | November 2024; nothing newer in six later calls | The date stands beside it |
 | 3.19.4 | Motives | Most were never stated | A picture keeps stated and guessed reasons apart |
 | 3.19.5 | Days to the "last repair" | Found by reading titles; not proof that no other exists | Three limits on the page; grade C |
+| 3.19.6 | 0.07 against NVIDIA's rack of 2026 | A preview; for seven of nine models the software has no public address | Said in the short version, the table and the picture |
 | 3.19.6 | Ratios between AMD and NVIDIA | The mix of tests changed within the year; AMD's early software was not public | Read at equal speed from all public points (`data/calc/amd_curves.csv`); same-test lines are shown apart |
 | 3.19.6 | 127 programs moved by agents | AMD's own count | "AMD's count" |
 
@@ -52,7 +53,7 @@ GitHub's web pages (issues and pull requests were read as commit messages, a few
 
 ### Not found
 
-A reason for the end of SGLang's language, for the opening of NVIDIA's engine, or for the choice of vLLM in NIM. Anybody who paid for TGI's license. Any price for a mixed pair. A neutral test of media engines, of sandboxes, of cold starts, or of the shrinking tools against each other. A public vLLM plug-in for MTIA, Maia, SN50, Cerebras, LPX or Etched. Any public inference result for the MI455X. The length of early access before a model's release.
+A reason for the end of SGLang's language, for the opening of NVIDIA's engine, or for the choice of vLLM in NIM. Anybody who paid for TGI's license. A seller's price for a mixed pair (InferenceX publishes its own cost estimate). A neutral test of media engines, of sandboxes, of cold starts, or of the shrinking tools against each other. A public vLLM plug-in for MTIA, Maia, SN50, Cerebras, LPX or Etched. Any public inference result for the MI455X. The length of early access before a model's release.
 
 ## Session 6, 30 December 2026
 

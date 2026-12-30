@@ -78,16 +78,19 @@ def scores():
 
 
 def tuning():
-    q = {r["method"]: r for r in EK.calc("inferencebench_search.csv")}; R = [("vLLM as installed", "vLLM as installed", C.INK3), ("vLLM, random search", "vLLM, tried at random", C.COMPUTE), ("vLLM, SMAC", "vLLM, best search", C.COMPUTE), ("TGI as installed", "TGI as installed", C.INK3), ("TGI, random search", "TGI, tried at random", C.COMPUTE), ("best AI agent (Claude Sonnet 4.6)", "Best AI agent", C.INK)]
-    fig, axs = plt.subplots(1, 2, figsize=(9.6, 4.5), sharey=True); fig.subplots_adjust(top=.74, bottom=.1, left=.22, right=.96, wspace=.12)
-    fig.text(.03, 1 - .32 / 4.5, "Tuning helps a few users. For a full server it depends on the engine", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 4.5, "Times as fast as plain PyTorch, Mistral 7B on one H100, two hours for each search", fontsize=10.5, color=C.INK2, va="center")
+    q = EK.calc("inferencebench_search.csv"); by = {r["method"]: r for r in q}; R = []
+    for e in ("vLLM", "SGLang", "TGI"):                      # the best of the three searches, separately for each of the two tests
+        tried = [r for r in q if r["method"].startswith(e + ",")]; R += [(f"{e} as installed", by[f"{e} as installed"], C.INK3), (f"{e}, best of 3 searches", {k: max(float(r[k]) for r in tried) for k in ("writing", "throughput")}, C.COMPUTE)]
+    R.append(("Best AI agent", by["best AI agent (Claude Sonnet 4.6)"], C.INK))
+    fig, axs = plt.subplots(1, 2, figsize=(9.6, 4.9), sharey=True); fig.subplots_adjust(top=.76, bottom=.1, left=.24, right=.96, wspace=.12)
+    fig.text(.03, 1 - .32 / 4.9, "Tuning helps a few users. For a full server the defaults are hard to beat", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 4.9, "Times as fast as plain PyTorch, Mistral 7B on one H100, two hours for each search", fontsize=10.5, color=C.INK2, va="center")
     for ax, k, t in ((axs[0], "writing", "Speed of writing, one user"), (axs[1], "throughput", "Total work, 64 users")):
-        m = max(float(q[r[0]][k]) for r in R)
-        for i, (r, n, c) in enumerate(R[::-1]):
-            v = float(q[r][k]); ax.barh(i, v, height=.6, color=c); ax.text(v + m * .02, i, f"{v + 1e-9:.1f}×", va="center", fontweight="bold", fontsize=11)
+        m = max(float(r[k]) for _, r, _ in R)
+        for i, (n, r, c) in enumerate(R[::-1]):
+            v = float(r[k]); ax.barh(i, v, height=.6, color=c); ax.text(v + m * .02, i, f"{v + 1e-9:.1f}×", va="center", fontweight="bold", fontsize=11)
         ax.set_title(t, fontsize=11, loc="left", fontweight="bold"); ax.set_xlim(0, m * 1.2); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
-    axs[0].set_yticks(range(len(R)), [n for _, n, _ in R[::-1]])
-    K.save(fig, "charts/kit-tuning.svg", "Source: InferenceBench, May 2026, grade B; data/calc/inferencebench_search.csv. The best agent was built on Claude Sonnet 4.6, by Anthropic.", "Search against the default", "; ".join(f"{n}: writing {q[r]['writing']}, total work {q[r]['throughput']}" for r, n, _ in R))
+    axs[0].set_yticks(range(len(R)), [n for n, _, _ in R[::-1]])
+    K.save(fig, "charts/kit-tuning.svg", "Source: InferenceBench, May 2026, grade B; data/calc/inferencebench_search.csv. The best agent was built on Claude Sonnet 4.6, by Anthropic.", "Search against the default", "; ".join(f"{n}: writing {float(r['writing']):.1f}, total work {float(r['throughput']):.1f}" for n, r, _ in R))
 
 
 if __name__ == "__main__":

@@ -30,7 +30,7 @@ def lanes():
 
 def table():
     M = list(dict.fromkeys(r["model"] for r in DAYS)); s = SVG(960, 108 + len(M) * 34 + 60, "Days until the main code of an engine ran a new model", "; ".join(f"{m}: " + ", ".join(f"{e} {day(m, e, 'days_to_main') if day(m, e, 'days_to_main') is not None else 'not there'}" for e in ENG) for m in M))
-    s.heading("Two days here, two hundred there", "Days from a model's release until the main code of each engine could run it"); X = lambda j: 290 + j * 130
+    s.heading("Three days here, two hundred there", "Days from a model's release until the main code of each engine could run it"); X = lambda j: 290 + j * 130
     for j, e in enumerate(ENG):
         s.text(X(j) + 60, 90, e, 13.5, bold=True, anchor="middle")
     for i, m in enumerate(M):
