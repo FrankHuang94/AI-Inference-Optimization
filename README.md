@@ -49,7 +49,7 @@ Revenue always states its type, date and speaker. Reported deals are not called 
 |---|---|---|---|
 | 0 | Start here | 3 of 3 | 5,500 |
 | 1 | Foundations | 5 of 5 | 9,500 |
-| 2 | Optimization techniques ★ | 6 of 40 | 81,700 |
+| 2 | Optimization techniques ★ | 7 of 40 | 81,700 |
 | 3 | Frameworks and software systems ★ | 1 of 25 | 60,000 |
 | 4 | Company landscape ★ | 1 of 35 | 66,100 |
 | 5 | Economics | 0 of 6 | 7,800 |

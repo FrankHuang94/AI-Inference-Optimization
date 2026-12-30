@@ -31,6 +31,7 @@ Dates are ISO: `2026-12-29`, or `2026-12` or `2026` when the source gives no mor
 | `prices.csv`, `gpu_prices.csv` | one price on one day | list price, not a negotiated price |
 | `case_studies.csv` | a case | must have a primary source |
 | `hardware_generations.csv` | one chip | dense arithmetic only; vendors often print figures "with sparsity", which double it |
+| `precision_labels.csv` | an open model on OpenRouter | how many hosts state 4, 8 or 16 bits, and how many say nothing |
 | `models.csv` | an open model | cache size for each token, computed from the published configuration; `simple_formula` says whether the textbook formula holds |
 | `curves.csv` | one measured point on a speed-against-throughput curve | total tokens include input, and cached input for agent runs |
 | `workloads.csv` | one measured fact about traffic | median and mean differ widely; `population` says whose traffic |

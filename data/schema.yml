@@ -169,6 +169,18 @@ files:
       link_gb_s: {type: num}
       power_w: {type: num}
       software_consequence: {}
+  precision_labels.csv:            # what the hosts of one open model say about their number format
+    min_rows: 10
+    key: label_id
+    columns:
+      label_id: {req: true}
+      model: {req: true}
+      hosts: {req: true, type: num}
+      only_4bit: {type: num}
+      only_8bit: {type: num}
+      only_16bit: {type: num}
+      several: {type: num}
+      not_stated: {type: num}
   models.csv:
     min_rows: 10
     key: model_id

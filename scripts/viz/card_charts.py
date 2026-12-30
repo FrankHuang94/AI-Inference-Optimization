@@ -20,6 +20,13 @@ def day(i):
     return date(*(p + [1, 1])[:3])
 
 
+def vllm_day(version):
+    """Release date of a vLLM version, from data/calc/vllm_releases.csv."""
+    import csv
+    r = [q for q in csv.DictReader((K.ROOT / "data/calc/vllm_releases.csv").open()) if q["version"] == version][0]
+    return date.fromisoformat(r["date"][:10])
+
+
 def evidence(rel, title, sub, groups, source, left=.38, h=None, xmax=None, unit="×", base=1.0, alt="", log=False):
     """groups: [(group label, [(benchmark id, name)])]. Each dot is gain_x, with its evidence grade inside. Red means worse than the baseline."""
     items = [(g, i, n) for g, xs in groups for i, n in xs]
@@ -28,7 +35,7 @@ def evidence(rel, title, sub, groups, source, left=.38, h=None, xmax=None, unit=
     fig, ax = K.figure(title, sub, h=h, left=left, bottom=.75 / h, right=.95, top=1 - .95 / h)
     m = xmax or max(v) * (1.6 if log else 1.18)
     n = len(items)
-    past = lambda x: x * 1.16 if log else x + m * .028
+    past = lambda x: x * (m * 1.4 / min(v)) ** .032 if log else x + m * .028
     for k, ((g, i, name), x) in enumerate(zip(items, v)):
         y = n - 1 - k
         ax.plot([base, x], [y, y], color=C.GRID, lw=3, zorder=1, solid_capstyle="butt")
