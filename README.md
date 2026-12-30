@@ -49,6 +49,22 @@ A visual, sourced knowledge base. Software comes first: techniques, engines, fra
 | [The cache layer](docs/part-3-frameworks/deep-dives/3.06-cache-layer.md) | Why is naming a piece of memory harder than moving it? |
 | [llama.cpp](docs/part-3-frameworks/deep-dives/3.07-llama-cpp-local.md) | How does one free program run models on almost any machine? |
 | [Build a tiny engine](docs/part-3-frameworks/3.17-tiny-engine.md) | What does each idea do when you switch it on, in about 500 lines? |
+| [Compilers](docs/part-3-frameworks/layers/3.08-compilers.md) | Why did three engines give up their compilers within ten weeks? |
+| [Kernels and kernel languages](docs/part-3-frameworks/layers/3.09-kernels.md) | Who writes the innermost programs, and what happens now that machines write them? |
+| [Optimization toolkits](docs/part-3-frameworks/layers/3.10-toolkits.md) | Which free tools shrink a model, and what do they cost in quality and money? |
+| [Orchestration and routing](docs/part-3-frameworks/layers/3.11-orchestration-routing.md) | What happens between "add a server" and the first answer? |
+| [Structured output and agent runtimes](docs/part-3-frameworks/layers/3.12-structured-output-runtimes.md) | Where does an agent's request spend its time when the model is not writing? |
+| [Media frameworks](docs/part-3-frameworks/layers/3.13-media-frameworks.md) | Why do pictures, video and voice need other engines? |
+| [One framework, many chips](docs/part-3-frameworks/layers/3.14-one-framework-many-chips.md) | What does "vLLM runs on chip X" really promise? |
+| [Framework comparison](docs/part-3-frameworks/3.15-comparison-guide.md) | Which engine fits which job, and what do the famous speed claims prove? |
+| [Measuring and debugging performance](docs/part-3-frameworks/3.16-measuring-performance.md) | How can a ruler be wrong, and how do you notice? |
+| [Hardware in one short chapter](docs/part-3-frameworks/3.18-hardware.md) | What must the software do differently for each kind of chip, and why are chips now paired? |
+| [Case: vLLM's redesign](docs/part-3-frameworks/case-studies/01-vllm-history.md) | How do you change the engine while everybody is driving? |
+| [Case: SGLang's language](docs/part-3-frameworks/case-studies/02-sglang-history.md) | What do you keep when you give up your own invention? |
+| [Case: the end of TGI](docs/part-3-frameworks/case-studies/03-tgi-maintenance.md) | What did a license protect, and what did it miss? |
+| [Case: NVIDIA opens its software](docs/part-3-frameworks/case-studies/04-nvidia-opens-software.md) | Why would the richest chip maker feed its engine's rivals? |
+| [Case: a new model on release day](docs/part-3-frameworks/case-studies/05-day-zero-support.md) | How long is it from "supported" to "correct"? |
+| [Case: AMD's software gap](docs/part-3-frameworks/case-studies/06-rocm-amd.md) | Why does the gap open again with every new model? |
 | [Baseten](docs/part-4-companies/deep-dives/baseten.md) | What does an inference company priced at $26B to $30B own that a rival could not copy? |
 
 ## The stories: twelve ideas that made inference cheap
