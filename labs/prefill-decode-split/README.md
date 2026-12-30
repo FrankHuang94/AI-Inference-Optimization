@@ -23,7 +23,7 @@ Only the first two numbers are fitted. The size of the notes comes from the mode
 
 1. On identical machines, splitting gains little at slow speeds and more at high ones.
 2. When most of the prompt is cached, splitting loses, because there is little left to read.
-3. Small fleets lose, because no whole number of readers fits.
+3. Small fleets lose at high speeds, because a whole machine must read even when there is little to read. An [independent test](https://inferencex.semianalysis.com) with six chips shows the same shape: a gain at middle speeds and a loss at the top.
 
 ## What it simplifies
 

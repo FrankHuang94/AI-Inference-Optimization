@@ -101,7 +101,7 @@ CASES = [("Chat, long prompt", 8000, 0, 1000, 40), ("Summary, short answer", 160
 
 
 def main():
-    out = {"calibration": measured(), "cases": [], "speeds": [], "fleet_size": []}
+    out = {"calibration": measured(), "cases": [], "speeds": [], "by_size": [], "fleet_size": []}
     print("1. One machine: model against measurement (milliseconds for each token)")
     for q in out["calibration"]:
         print(f"   {q['prompt']:>5} tokens in, {q['users']:>3} users: measured {q['measured_ms']:5.1f}, model {q['model_ms']:5.1f} ({q['error']:+.0%})")
@@ -120,7 +120,12 @@ def main():
         r = fleet(48, 16000, 0, 250, sp)
         out["speeds"].append(dict(speed=sp, gain=r["gain"], mixed=r["mixed"] / 48, split=r["split"]["tokens"] / 48, readers=r["split"]["readers"]))
         print(f"   {sp:>3} tokens a second: {r['gain']:.2f} times, {r['split']['readers']} readers to {r['split']['writers']} writers")
-    print("5. The same chat work on fleets of different size")
+    print("5. Chat with long prompts, at different promised speeds, on small and large fleets")
+    for m in (3, 12, 48):
+        row = [dict(speed=sp, gain=fleet(m, 7373, 0, 922, sp)["gain"]) for sp in range(25, 121, 5)]
+        out["by_size"].append(dict(machines=m, points=row))
+        print(f"   {m:>2} machines: " + ", ".join(f"{q['speed']}: {q['gain']:.2f}" for q in row if q["speed"] in (25, 50, 75, 100, 120)))
+    print("6. The same chat work on fleets of different size")
     for m in (2, 3, 4, 6, 8, 16, 32):
         r = fleet(m, 8000, 0, 1000, 40)
         out["fleet_size"].append(dict(machines=m, gain=r["gain"], readers=r["split"]["readers"], writers=r["split"]["writers"]))

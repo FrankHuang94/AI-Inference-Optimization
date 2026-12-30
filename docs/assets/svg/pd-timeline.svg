@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 373" width="960" height="373" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">From one clause in a paper to machines built for each half</title>
+<desc id="d">Timeline of splitting prefill from decode, from Google in November 2022 to December 2026.</desc>
+<defs></defs>
+<rect width="960" height="373" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >From one clause in a paper to machines built for each half</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: technical step. Green: released code or production use. Red: a warning or something shelved. Violet: a deal between companies.</text>
+<path d="M34.0,92.0 L34.0,298.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >9 Nov 2022</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Google names the idea in one clause</text>
+<circle cx="34.0" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >31 Aug 2023</text>
+<text x="50.0" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Sarathi: the milder rival, reading in chunks</text>
+<circle cx="34.0" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >30 Nov 2023</text>
+<text x="50.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Splitwise: the first full design</text>
+<circle cx="34.0" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >18 Jan 2024</text>
+<text x="50.0" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >DistServe adds a measure: requests served</text>
+<text x="50.0" y="269.0" font-size="12.5" fill="#555555" text-anchor="start" >on time</text>
+<circle cx="34.0" cy="293.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="298.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >24 Jun 2024</text>
+<text x="50.0" y="315.5" font-size="12.5" fill="#555555" text-anchor="start" >Mooncake: Kimi runs this way</text>
+<path d="M335.3,92.0 L335.3,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >17 Dec 2024</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >vLLM ships it as an experiment</text>
+<circle cx="335.3" cy="137.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >1 Mar 2025</text>
+<text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >DeepSeek publishes its split service</text>
+<circle cx="335.3" cy="184.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >18 Mar 2025</text>
+<text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA launches Dynamo</text>
+<circle cx="335.3" cy="230.5" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >5 Jun 2025</text>
+<text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA paper: not a universal solution</text>
+<circle cx="335.3" cy="277.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >9 Sep 2025</text>
+<text x="351.3" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA announces a chip only for reading,</text>
+<text x="351.3" y="315.5" font-size="12.5" fill="#555555" text-anchor="start" >later shelved</text>
+<path d="M636.7,92.0 L636.7,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >24 Dec 2025</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA licenses Groq&#x27;s technology</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >18 May 2026</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Meta: about 30% less capacity needed</text>
+<circle cx="636.7" cy="184.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >19 Sep 2026</text>
+<text x="652.7" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Dynamo decides for each request</text>
+<circle cx="636.7" cy="230.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >17 Nov 2026</text>
+<text x="652.7" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >Cerebras writes, AMD reads, in production</text>
+<circle cx="636.7" cy="277.0" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >1 Dec 2026</text>
+<text x="652.7" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA and Cerebras pair their systems</text>
+<text x="28.0" y="361.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv; papers, tagged code and company posts, 2022 to 2026.</text>
+</svg>

@@ -58,7 +58,7 @@ def animation():
             if drop and (a < i):
                 have.discard(drop)
         hit, new, drop, msg = frames[i]
-        for k in have:
+        for k in sorted(have):
             if k in parent:
                 (x1, y1, _), (x2, y2, _) = pos[parent[k]], pos[k]
                 s.path(f"M{x1 + 160},{y1 + 24} C{x1 + 176},{y1 + 24} {x2 - 18},{y2 + 24} {x2 - 2},{y2 + 24}", C.WAIT, 1.8)

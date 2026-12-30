@@ -73,6 +73,11 @@ def save(fig, rel, source, title, desc):
     src.set_text("\n".join(lines + [line]))
     rd = RendererSVG(W, H, io.StringIO())    # measure the shapes that are saved. Screen text is a few percent wider on some machines
     fig.draw(rd)
+    top = src.get_window_extent(rd).y1       # a long source line must not touch the axis label: lift the plot by the missing points
+    low = [ax.xaxis.label.get_window_extent(rd).y0 for ax in fig.axes if ax.get_xlabel()]
+    if low and min(low) < top + 3:
+        fig.subplots_adjust(bottom=fig.subplotpars.bottom + (top + 3 - min(low)) / H)
+        fig.draw(rd)
     fig_level = {id(t) for t in fig.texts}
     boxes, hidden, ticks = [], set(), set()
     for ax in fig.axes:                      # ticks beyond the axis limits exist as objects but are not drawn

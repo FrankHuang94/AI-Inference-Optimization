@@ -31,7 +31,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 2. Optimization techniques
 
-7 of 40 pages written.
+8 of 40 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
@@ -43,7 +43,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 2.5 | [KV cache offloading and storage tiers](../docs/part-2-techniques/cards/2.05-kv-cache-offloading.md) | draft | 3 |
 | 2.6 | [Quantization and number formats](../docs/part-2-techniques/cards/2.06-quantization.md) | draft | 3 |
 | 2.7 | [Speculative decoding and multi-token prediction](../docs/part-2-techniques/cards/2.07-speculative-decoding.md) | finished | 1 |
-| 2.8 | Splitting prefill from decode | planned | 3 |
+| 2.8 | [Splitting prefill from decode](../docs/part-2-techniques/cards/2.08-prefill-decode-split.md) | draft | 3 |
 | 2.9 | Serving mixture-of-experts models | planned | 4 |
 | 2.10 | Parallelism and rack-scale serving | planned | 4 |
 | 2.11 | Scheduling and cache-aware routing | planned | 4 |
