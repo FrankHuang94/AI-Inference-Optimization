@@ -1,10 +1,11 @@
-"""Entry, exit and money by year, by group and by founding period, counted from data/companies.csv, funding.csv and deals.csv.
+"""Entry, exit and money by year, by kind and by founding period, counted from data/companies.csv, funding.csv and data/calc/company_life.csv.
 
     python scripts/calc/industry.py       # prints the tables and writes data/calc/industry_*.csv
 
-Rules. Only companies that sell software or services are counted, chip makers apart. "Left" means bought, team hired away, or closed, in the year of
-`ended`. Large firms founded before 2010 are left out of entry and exit, because inference is a small part of them. Money: announced or closed rounds
-of equity with a published amount; loans are left out. Talks that the press reported are not counted. The file misses older and undisclosed rounds, so every sum is "at least".
+Rules. Every company has a kind in company_life.csv. Entry and exit count only the kind "inference software or service": firms whose main business is
+to run, speed up or route models that others made. Model makers, chip makers, GPU clouds and large, older or general firms are left out. "Left" means
+sold, closed, or team hired away, in the year of `ended`. Money: announced or closed rounds of equity with a published amount. Left out: loans, sales of old
+shares, parts of a round that has its own row, and talks that the press reported. We looked for companies that ended, so the counts are no survival rate, and every sum of money is "at least".
 """
 import csv
 from collections import defaultdict
@@ -12,7 +13,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 GONE = ("acquired", "license_and_hire", "closed")
-PERIODS = [("to 2017", 2010, 2017), ("2018 to 2020", 2018, 2020), ("2021 to 2022", 2021, 2022), ("2023 to 2024", 2023, 2024), ("2025 to 2026", 2025, 2026)]
+KIND = "inference software or service"
+PERIODS = [("to 2017", 2010, 2017), ("2018 to 2020", 2018, 2020), ("2021 to 2022", 2021, 2022), ("2023 to 2024", 2023, 2024), ("2025 to 2026", 2025, 2026), ("not known", 0, 0)]
 
 
 def rows(name):
@@ -20,22 +22,27 @@ def rows(name):
         return list(csv.DictReader(f))
 
 
-year = lambda d: int(d[:4]) if d else None
-soft = lambda c: c["software_or_services"] == "yes" and c["group"] != "chip_maker"
-young = lambda c: soft(c) and year(c["founded"]) and year(c["founded"]) >= 2010
+year = lambda d: int(d[:4]) if d else 0
+KINDS = {r["company_id"]: r["kind"] for r in rows("calc/company_life.csv")}
+ours = lambda: [c for c in rows("companies.csv") if KINDS[c["company_id"]] == KIND]
+
+
+def new_money(r):
+    """A round that counts: published amount, closed or announced, no loan, no sale of old shares, not a part of another row."""
+    n, t = r["notes"].lower(), r["round"].lower()
+    return r["status"] != "reported" and r["amount_usd_m"] and "debt" not in t and "sale of" not in t and "do not sum" not in n and "do not add" not in n
 
 
 def by_year():
-    cs = [c for c in rows("companies.csv") if young(c)]
-    out = []
-    for y in range(2014, 2027):
-        got = [c for c in cs if year(c["founded"]) <= y]; off = [c for c in got if c["status"] in GONE and year(c["ended"]) and year(c["ended"]) <= y]
-        out.append(dict(year=y, founded=sum(year(c["founded"]) == y for c in cs), left=sum(c["status"] in GONE and year(c["ended"]) == y for c in cs), at_work=len(got) - len(off)))
+    cs = ours(); out = []
+    for y in range(2013, 2027):
+        z = [c for c in cs if c["status"] in GONE and year(c["ended"]) == y]; got = [c for c in cs if 0 < year(c["founded"]) <= y]; off = [c for c in got if c["status"] in GONE and 0 < year(c["ended"]) <= y]
+        out.append(dict(year=y, founded=sum(year(c["founded"]) == y for c in cs), left=len(z), sold=sum(c["status"] == "acquired" for c in z), closed=sum(c["status"] == "closed" for c in z), team_hired_away=sum(c["status"] == "license_and_hire" for c in z), at_work=len(got) - len(off)))
     return out
 
 
 def fates():
-    cs = [c for c in rows("companies.csv") if young(c)]; out = []
+    cs = ours(); out = []
     for name, a, b in PERIODS:
         z = [c for c in cs if a <= year(c["founded"]) <= b]; n = lambda *s: sum(c["status"] in s for c in z)
         out.append(dict(founded=name, companies=len(z), independent=n("independent", "public"), part_or_agreed=n("subsidiary", "acquisition_pending"), bought=n("acquired", "license_and_hire"), closed=n("closed")))
@@ -43,18 +50,25 @@ def fates():
 
 
 def money():
-    g = {c["company_id"]: c for c in rows("companies.csv")}; t = defaultdict(float); n = defaultdict(int)
+    t = defaultdict(float); n = defaultdict(int)
     for r in rows("funding.csv"):
-        c = g[r["company_id"]]
-        if r["status"] != "reported" and r["amount_usd_m"] and "debt" not in r["round"].lower():
-            k = (year(r["date"]), "chip makers" if c["group"] == "chip_maker" else "AI labs" if c["group"] == "ai_lab" else "software and services"); t[k] += float(r["amount_usd_m"]); n[k] += 1
+        if new_money(r):
+            k = (year(r["date"]), KINDS[r["company_id"]]); t[k] += float(r["amount_usd_m"]); n[k] += 1
     return [dict(year=y, kind=k, amount_usd_m=round(t[y, k], 1), rounds=n[y, k]) for y, k in sorted(t)]
+
+
+def top_2026():
+    t = defaultdict(float); name = {c["company_id"]: c["name"] for c in rows("companies.csv")}
+    for r in rows("funding.csv"):
+        if r["date"][:4] == "2026" and new_money(r) and KINDS[r["company_id"]] == KIND:
+            t[r["company_id"]] += float(r["amount_usd_m"])
+    s = sum(t.values()); return [dict(company=name[k], amount_usd_m=round(v, 1), share_pct=round(100 * v / s, 1)) for k, v in sorted(t.items(), key=lambda q: -q[1])[:12]]
 
 
 def groups():
     f = defaultdict(list)
     for r in rows("funding.csv"):
-        if r["status"] != "reported" and "debt" not in r["round"].lower():
+        if new_money(r):
             f[r["company_id"]].append(r)
     out = []
     for g in dict.fromkeys(c["group"] for c in rows("companies.csv")):
@@ -66,7 +80,7 @@ def groups():
 
 
 if __name__ == "__main__":
-    for name, t in (("industry_by_year", by_year()), ("industry_fates", fates()), ("industry_money", money()), ("industry_groups", groups())):
+    for name, t in (("industry_by_year", by_year()), ("industry_fates", fates()), ("industry_money", money()), ("industry_top_2026", top_2026()), ("industry_groups", groups())):
         with (ROOT / "data/calc" / f"{name}.csv").open("w", newline="") as f:
             w = csv.DictWriter(f, t[0].keys(), lineterminator="\n"); w.writeheader(); w.writerows(t)
         print(f"\n{name}"); [print("  ", " | ".join(str(v) for v in r.values())) for r in t]

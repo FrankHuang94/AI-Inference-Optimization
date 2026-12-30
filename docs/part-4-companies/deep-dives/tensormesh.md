@@ -91,7 +91,7 @@ We found no outside test of the paid software.
 
 ![Bar chart of the gain by allowed waiting time: 4.5 times for half a second, 3.7 for 2 seconds, 2.2 for 5, 1.4 for 10, and 1.10 if waiting does not matter.](../../assets/charts/tensormesh-limits.svg)
 
-**Figure 6. The gain depends on how long a user may wait.** Source: records of Momento and Tensormesh, our count, grade C.
+**Figure 6. The gain depends on how long a user may wait.** Source: records of Momento and Tensormesh, November 2026, our count, grade C.
 
 **Checking the arithmetic.** The [post](https://tensormesh.ai/blog/cacheblend-valkey-agent-swarms/) says 3.4 times. That is one round of five, and it is right. Over all rounds the middle is 3.7. Both hold for answers that start within 2 seconds. Counting every answer, the chips did 1.10 times the work.
 
