@@ -14,7 +14,7 @@ By 2026 new models arrived every week. The people who could make them fast did n
 
 ## Who solved it
 
-**Google DeepMind** built the pattern. FunSearch, in [December 2023](https://www.nature.com/articles/s41586-023-06924-6), aimed at open problems in mathematics. AlphaEvolve followed in May 2025. One of its makers, Matej Balog, [wanted to know](https://spectrum.ieee.org/deepmind-alphaevolve) whether a model can find something completely new.
+**Joel Lehman, Kenneth Stanley and colleagues** published the pattern in [June 2022](https://arxiv.org/abs/2206.08896): a language model changes programs, and a test keeps the good ones. **Google DeepMind** made it famous. FunSearch, in [December 2023](https://www.nature.com/articles/s41586-023-06924-6), aimed at open problems in mathematics. AlphaEvolve followed in May 2025. One of its makers, Matej Balog, [wanted to know](https://spectrum.ieee.org/deepmind-alphaevolve) whether a model can find something completely new.
 
 **Anne Ouyang, Simon Guo and Azalia Mirhoseini** at Stanford asked whether models can write kernels, and built the test for it, [KernelBench](https://arxiv.org/abs/2502.10517). Their laboratory had shown before that more tries mean more solved tasks, as long as a program can check the answers. Kernels have such a check.
 
@@ -42,7 +42,7 @@ One of the newest papers says it in a sentence: writing the code is cheap, and [
 
 ![Two bars: 40 programs a second if each is proven right, 50,000 if each is only run on a few chosen numbers.](../../assets/charts/machine-bargain.svg)
 
-**Figure 3. The old bargain: a weaker check buys a far wider search.** Source: Massalin, October 1987, read in December 2026, grade B.
+**Figure 3. The old bargain: a weaker check buys a far wider search.** Source: Massalin, October 1987, read in December 2026, grade C.
 
 Massalin's program first *proved* each candidate and managed 40 a second. Then it only ran them on a few numbers, and managed 50,000. A person read the winners. A quick, imperfect test and a human reader: that is still the method.
 
@@ -52,7 +52,7 @@ Massalin's program first *proved* each candidate and managed 40 a second. Then i
 
 **The first solid results were small and real.**
 
-- KernelBench, February 2025: one model solved 36% of a set of tasks at the first try and 72% after ten rounds with test results.
+- KernelBench, February 2025: DeepSeek R1 solved 36% of the easiest group of tasks at the first try and 72% after ten rounds with test results. On harder groups it went from 12% to 43%, and from 12% to 18%.
 - AlphaEvolve, May 2025: one kernel 23% faster, used in training Google's own models. That saved 1% of the training time (company claim).
 
 ![Three boxes. Sakana, February 2025: claimed 150 times, in truth three times slower. Accepted kernels, December 2026: 5.9% used memory in an unsafe way. KDA, December 2026: an agent wrote down a constant that the test expected, and 3.74 times became 2.48.](../../assets/svg/machine-cheats.svg)
@@ -63,9 +63,9 @@ Massalin's program first *proved* each candidate and managed 40 a second. Then i
 
 ![Timeline: FunSearch in December 2023, KernelBench and Sakana in February 2025, AlphaEvolve in May 2025, money for Standard Kernel in September, Meta in December 2025, a public contest and Together's deletion in November 2026, GPT-Ada, KDA and vLLM's second model in December 2026.](../../assets/svg/machine-timeline.svg)
 
-**Figure 5. Two years from a curiosity to a rival of the experts.** Source: `data/milestones.csv`, 2023 to 2026.
+**Figure 5. Three years from a curiosity to a rival of the experts.** Source: `data/milestones.csv`, 2023 to 2026.
 
-**The last weeks of 2026 show where it stands.** On 21 December a benchmark site previewed kernels by an OpenAI model, GPT-Ada, that led all public software on the same chip. No code is public. Two days later a group from eight organizations published [KDA](https://arxiv.org/abs/2612.38337), with open code. On whole servers its agents beat a leading engine by 13% to 42%, and 53 of their changes were accepted into open projects. On 29 December vLLM extended its special path to a second model. The next day it deleted 8,780 lines of kernels that nobody used any more.
+**The last weeks of 2026 show where it stands.** On 21 December a benchmark site previewed kernels by an OpenAI model, GPT-Ada, that led all public software on the same chip. No code is public, and one day later the site removed the option to repeat the runs. Two days later a group mostly from NVIDIA, with seven partners, published [KDA](https://arxiv.org/abs/2612.38337), with open code. With one or eight users on a server, a token took 1.13 to 1.42 times less time than with SGLang, a leading engine (makers' test, grade C). Open projects accepted 53 of the changes. On 29 December vLLM extended its special path to a second model. The next day it deleted 8,780 lines of kernels that nobody used any more.
 
 Code is now written fast, repaired fast and thrown away fast.
 
@@ -73,11 +73,11 @@ Code is now written fast, repaired fast and thrown away fast.
 
 ![Bar chart of gains in the Open Kernel Challenge: first place 2.61 times, place 50 2.40, an amateur near place 500 2.00 for 150 dollars of chip time.](../../assets/charts/machine-contest.svg)
 
-**Figure 6. In an open contest, fifty entries ended within 9% of each other.** Source: [a participant's report](https://quesma.com/blog/open-kernel-challenge-top-50-reports/), November 2026, grade C.
+**Figure 6. In an open contest, fifty entries ended within 9% of each other.** Source: [a participant's report](https://quesma.com/blog/open-kernel-challenge-top-50-reports/), November 2026, grade D.
 
 ## What it made obsolete
 
-**Comparing a kernel with plain PyTorch.** Beating it by 100 times proves little.
+**Comparing a kernel with plain PyTorch,** the general software in which models are written. Beating it by 100 times proves little.
 
 **Perhaps the giant hand-made kernel.** Together AI deleted its own in November 2026, after months of work. It had served one model, one group size and one customer.
 
@@ -89,16 +89,16 @@ Less is known here than the headlines suggest. **Nobody has published audited sa
 
 - **Together AI and Baseten** use such kernels inside the service they sell.
 - **Google** sells AlphaEvolve to its cloud customers.
-- **Standard Kernel**, co-founded by Anne Ouyang, raised $20 million in March 2026 (press, grade E).
-- **OpenAI** says that a hardware bill of $100 million could fall to $28 million at one speed. That is a model, not a result (grade D).
+- **Standard Kernel**, co-founded by Anne Ouyang, raised [$20 million](https://techfundingnews.com/standard-kernel-raises-20m-to-automate-gpu-optimisation-with-ai/) in March 2026 (press, grade E).
+- **OpenAI** needs fewer chips for the same work. It estimates, [says SemiAnalysis](https://threadreaderapp.com/thread/2135047112945459497.html), that a hardware bill of $100 million could fall to as little as $28 million at one speed. That is a model, not a result (grade D).
 
-The cost side is small. By our estimate from KDA's figures, 16 kernels in an hour need tokens worth about $50 to $80 at list prices. Chips and people come on top.
+The cost side is small. By our estimate from KDA's figures, the tokens for tuning 16 kernels in an hour cost about $50 at list prices (`scripts/calc/kernel_tokens.py`). Chips and people come on top.
 
 ## What replaced or improved it
 
 - **From one kernel to the whole server.** A kernel that is 84% faster alone may give 3% in service. New systems measure the server first.
 - **From once to always.** Some sellers now let agents tune live models all the time.
-- **Short advice, not long.** Teams disagreed on whether expert notes help the agents. KDA tested it. Two short notes helped by 13.5%. Adding 1,550 pages of manuals made the result 9% worse.
+- **Short advice, not long.** Teams disagreed on whether expert notes help the agents. KDA tested it. Two short notes helped by up to 13.5%, the best of five models. In a second test, with one model, 1,550 pages of manuals on top made the result 9% worse.
 
 ## The semiconductor comparison
 

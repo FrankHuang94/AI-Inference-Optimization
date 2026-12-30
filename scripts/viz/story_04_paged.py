@@ -28,7 +28,7 @@ def before_after():
 
 
 def numbers():
-    it = [("Hugging Face's basic code, June 2023: \"24×\"", 24, C.DRAFT), ("TGI, the best open server that day", 2.5, C.COMPUTE), ("The paper, best of six tests, rebuilt Orca", 2.33, C.COMPUTE), ("The paper, middle of six tests", 1.6, C.COMPUTE), ("The paper, weakest of six tests", 1.05, C.COMPUTE)]
+    it = [("Hugging Face's basic code, June 2023: \"24×\"", 24, C.COMPUTE), ("TGI, the best open server that day", 2.5, C.COMPUTE), ("The paper, best of six tests, rebuilt Orca", 2.33, C.COMPUTE), ("The paper, middle of six tests", 1.6, C.COMPUTE), ("The paper, weakest of six tests", 1.05, C.COMPUTE)]
     CC.hbars("charts/paged-numbers.svg", "24 times, against code that was not built for serving", "Gain in requests served, by the rival", it, "Source: vLLM launch post, 20 June 2023, grade D; PagedAttention paper, 12 September 2023, grade C, against its best rebuilt version of Orca.", fmt="{:.3g}×", left=.42)
 
 
@@ -47,7 +47,7 @@ def spread():
 
 
 def survive():
-    steps("svg/paged-survive.svg", "The kernel is gone. The idea runs under every other kernel", "What became of the parts of the 2023 paper", "Five boxes: block table and allocator alive; own attention kernel deleted July 2026; copying to ordinary memory removed; shared branches moved out of the core; reserving for the longest answer gone everywhere.",
+    steps("svg/paged-survive.svg", "The kernel is gone. The idea runs under every other kernel", "What became of the parts of the 2023 paper", "Four boxes: block table and allocator alive; own attention kernel deleted July 2026; copying to ordinary memory removed; shared branches moved out of the core.",
           [("Table of blocks", "alive: every kernel in vLLM uses it", C.GOOD), ("Own kernel", "deleted in July 2026; other kernels learned to read blocks", C.BAD), ("Swapping notes to ordinary memory", "removed; reading again is simpler", C.BAD), ("Sharing notes between branches", "moved out of the core; prefix caching took over", C.WAIT)],
           "Source: vLLM code and documentation at v0.24.0, v0.25.0 and v0.36.0.", h=250, arrows=False)
 

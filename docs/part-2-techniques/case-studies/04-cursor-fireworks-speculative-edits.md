@@ -6,11 +6,9 @@
 
 - In May 2024 the code editor Cursor needed a model to rewrite a whole file whenever a small part changed. It did so at about **1,000 tokens a second**, 13 times as fast as the same model without the trick.
 - The trick: most of a changed file is the old file. So let the old file be the guess, and check it in long pieces.
-- **The numbers rebuild.** They also tell us something the company did not say: at least 92% of each file must have been copied.
+- **The numbers rebuild.** They also suggest something the company did not say. On average at least 92% of the tokens were copied, if checking a piece takes as long as writing one token.
 - The method was not new. The same loop had been published in 2021, for correcting grammar.
-- **A year later it was hardly needed.** Better models learned to write only the changed lines. OpenAI shuts down its version of the trick in January 2027.
-
-This is a complete life cycle in under three years: a need, a record, copies, and an end.
+- **A year later Cursor needed it less.** Better models learned to write only the changed lines. Others still sell the trick. OpenAI ends its version in January 2027, together with the last models that support it.
 
 ## The organization and its workload
 
@@ -78,7 +76,7 @@ Chips, number format and load are not stated. That makes all four grade D.
 
 **The ratios hold.** They come from one post, so this is consistency, not proof.
 
-**What 13 times demands.** Suppose that checking a long piece takes as long as writing one token. Then each run must yield 12.9 tokens on average. So at most 1 ÷ 12.9 = 7.8% of the tokens can have been written singly. **At least 92% were copied.** Cursor never published this share.
+**What 13 times demands.** Suppose that checking a long piece takes as long as writing one token. Then each run must yield 12.9 tokens on average. So at most 1 ÷ 12.9 = 7.8% of the tokens can have been written singly. **On average at least 92% were copied.** Cursor never published this share.
 
 ![Bar chart of the speed-up by the share of new text: 35 times at 0%, 21 at 2%, 13 at 5%, 7.9 at 10%, 3.7 at 25%, 1.9 at 50%, 1 at 100%.](../../assets/charts/edit-changed.svg)
 
@@ -90,9 +88,9 @@ This is the input that carries the result. With a tenth of the file new, the gai
 
 ![Two bars of tokens a second: 74 by the formula for eight A100 chips, 77 for the version without the trick.](../../assets/charts/edit-baseline.svg)
 
-**Figure 4. The slow version was not a weak rival.** Source: Cursor, July 2023 and May 2024.
+**Figure 4. The slow version matches an older server.** Source: Cursor, July 2023 and May 2024.
 
-The two agree within 3%. So the starting point was a normal speed for a normal server. This does not prove which chips were used, and it says nothing about the 13.
+The two agree within 3%. But the formula was measured on two chips and only projected to eight. For eight H100 chips, the usual server of May 2024, it gives 124. So the baseline was normal for an older server. We cannot tell whether a newer one would have been faster.
 
 **Could it have been raw power?** No. Writing 1,000 tokens a second one at a time would need the full memory speed of some 40 H100 chips for one user.
 
@@ -106,23 +104,23 @@ The two agree within 3%. So the starting point was a normal speed for a normal s
 
 ## What others could and could not copy
 
-**It was copied at once.** Fireworks opened its interface six weeks later. OpenAI offered *Predicted Outputs* in November 2024. It charges for wrong guesses. Zed, another editor, and two young companies, Relace and Morph, built their own. The open engines have a cousin of the method that copies from the prompt.
+**It was copied at once.** Fireworks opened a simpler form six weeks later. By its description the server copied up to the first difference and then wrote normally. OpenAI offered *Predicted Outputs* in November 2024. It charges for wrong guesses. Zed, another editor, and two young companies, Relace and Morph, built their own. The open engines have a cousin of the method that copies from the prompt.
 
-**What could not be copied** was the data: real edits from an editor in daily use, to train a model that copies without mistakes.
+**Harder to copy,** by our reading, was the data: real edits from an editor in daily use, to train a model that copies without mistakes. Relace [solved it](https://relace.ai/blog/relace-apply-3) by working with companies that build apps from prompts. In October 2025 it claimed over 10,000 tokens a second (company claim, grade D).
 
 **Then the need shrank.**
 
 ![Timeline: the loop for grammar in June 2021, Cursor in May 2024, Fireworks in June, OpenAI in November 2024, Zed in February 2025, GPT-4.1 in April 2025, Cursor's search and replace in May 2025, the purchase by SpaceX in August 2026, OpenAI's end notice in October 2026.](../../assets/svg/edit-life.svg)
 
-**Figure 5. Invented, famous, copied, and no longer needed.** Source: `data/milestones.csv`, 2021 to 2026.
+**Figure 5. Invented, famous, copied, and less needed.** Source: `data/milestones.csv`, 2021 to 2026.
 
-In April 2025 OpenAI trained GPT-4.1 to write only changed lines. In May, a year and a day after the famous post, Cursor added a [search-and-replace tool](https://cursor.com/changelog/0-50) and called it nearly twice as fast on a sample file. In April 2026 it wrote that each model now gets the editing format it was trained on. OpenAI will close the last models with Predicted Outputs on 14 January 2027.
+In April 2025 OpenAI released GPT-4.1, trained to write only changed lines. The same post still recommended Predicted Outputs for full rewrites. In May, a year and a day after the famous post, Cursor added a [search-and-replace tool](https://cursor.com/changelog/0-50) and called it nearly twice as fast on a sample file. It came first to Anthropic's models. In April 2026 it wrote that each model now gets the editing format it was trained on. OpenAI will close the last models with Predicted Outputs on 14 January 2027.
 
 We could not confirm whether Cursor still runs the merging model. The last proof is from July 2025. Its own newer models use ordinary speculation.
 
 ## The lesson
 
-The cheapest guesser is the document you already have. And a record speed can solve a problem that better training removes a year later. Before paying for speed, ask what share of the output is new.
+The cheapest guesser is the document you already have. And a record speed can solve a problem that better training makes smaller a year later. Before paying for speed, ask what share of the output is new.
 
 The nearest semiconductor comparison is a chip revision that changes only the metal layers. Most masks are reused, so it is quick and cheap. The gain dies as more layers change. The comparison breaks on checking. Reused masks are trusted. Here every copied word is still verified.
 

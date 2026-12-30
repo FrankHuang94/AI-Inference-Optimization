@@ -4,11 +4,11 @@
 
 > **In one sentence:** in 2024 models learned to think before they answer, in 2025 they learned to act, and each step moved the bottleneck of serving to the other side.
 
-> Anthropic, which made the author of this page, sells one of the products in this story.
+> Anthropic, which made the author of this page, sells products and models that appear in this story. The agent traffic in Figure 4 is from its Claude Code.
 
 ## The problem before
 
-A chat model answered at once. In Microsoft's traffic of 2023, the middle reply had 129 tokens. How good the reply was had been settled on the day the model was trained. The only way to better answers was a bigger model.
+A chat model answered at once. In Microsoft's traffic of 2023, the middle reply had 129 tokens. How good the reply was had been settled on the day the model was trained. The usual way to better answers was a bigger model.
 
 And bigger models did not reason much better. On a mathematics contest for schools, GPT-4o solved **12%** of the problems.
 
@@ -34,9 +34,9 @@ The second insight belongs to agents. **A model need not know. It can look.** It
 
 **On the models of the day it did harm.** The 2022 paper reports that writing out steps made most models with fewer than 10 billion weights worse. The gain came only near 100 billion. Few people could try such a model.
 
-**The published tests were discouraging.** Five weeks before o1, a Google paper noted that earlier work had mostly found [negative results](https://arxiv.org/abs/2408.03314).
+**The published tests were discouraging.** Five weeks before o1, a paper from Berkeley and Google DeepMind noted that earlier work had mostly found [negative results](https://arxiv.org/abs/2408.03314).
 
-**One try was the habit.** Users and developers asked once and took what came.
+**One try was the habit,** in our reading. Users and developers asked once and took what came.
 
 **Even inside OpenAI it was disputed.** Noam Brown, who had built poker programs that think before each move, [says](https://www.latent.space/p/noam-brown) that there were clear signs of life in late 2023. Putting resources there was controversial.
 
@@ -48,15 +48,15 @@ The second insight belongs to agents. **A model need not know. It can look.** It
 
 The leap from 12% to 74% changed the field. OpenAI did not say how many hidden tokens it took, how long, or what it cost. The last 19 points needed a thousand tries.
 
-**The limits were printed five weeks earlier.** The Google paper found that more thinking can beat a model 14 times larger, on easy and medium questions. On the hardest it helped little. And a busy service that writes very much is often better off with the bigger model.
+**The limits were printed five weeks earlier.** The paper by Snell and colleagues found that more thinking can beat a model 14 times larger, on easy and medium questions. On the hardest it helped little. And a busy service that writes very much is often better off with the bigger model.
 
-**DeepSeek showed the recipe.** Its R1 of [January 2025](https://arxiv.org/abs/2501.12948) grew from 16% to 78% on the same contest while it was trained, and its answers grew longer without being asked. The weights were free.
+**DeepSeek showed the recipe.** Its trial model R1-Zero, of [January 2025](https://arxiv.org/abs/2501.12948v1), grew from 16% to 71% on the same contest while it was trained. A later version of the paper prints 78%. Its answers grew longer without being asked. The weights were free.
 
 ## How it spread
 
 ![Timeline: scratchpads in November 2021, chain of thought in January 2022, ReAct in October 2022, SWE-agent in May 2024, o1 in September 2024, Alibaba's QwQ in November 2024, R1 and NVIDIA's fall in January 2025, Claude Code in February 2025, Codex CLI in April 2025, agents passing people on OpenRouter in February 2026.](../../assets/svg/think-timeline.svg)
 
-**Figure 3. From a prompt trick to most of the traffic.** Source: `data/milestones.csv`, 2021 to 2026.
+**Figure 3. Four years from a prompt trick to most of the tokens on one marketplace.** Source: `data/milestones.csv`, 2021 to 2026.
 
 **Alibaba was first with open weights**, 53 days before R1. R1 got the headlines. On 27 January 2025 NVIDIA lost 17% of its value in one day, about $590 billion.
 
@@ -68,9 +68,9 @@ The figure that frightened investors was a training cost of $5.6 million. It is 
 
 ![Two bar charts for each call. Tokens read: chat 1,020, reasoning 3,680, agents 142,016. Tokens written: chat 129, reasoning 1,666, agents 444.](../../assets/charts/think-lengths.svg)
 
-**Figure 4. Reasoning made answers long. Agents made prompts long.** Source: three traffic studies, 2023 to 2026, in `data/workloads.csv`.
+**Figure 4. Reasoning made answers long. Agents made prompts long.** Source: three traffic studies, 2023 to 2026, in `data/workloads.csv`. The agent figure is the highest of five studies. The largest one, of GitHub Copilot, found 68,000 in and 247 out.
 
-First, *writing* became the problem. A reasoning model writes ten times as much as a chat model. Then agents cut the long answer into many short ones, with a tool call between them. Each call sends the whole history again. So the problem went back to *reading*, and to storing what was read.
+First, *writing* became the problem. In these two studies a reasoning model writes about 13 times as much as a chat model. Then agents cut the long answer into many short ones, with a tool call between them. Each call sends the whole history again. So the problem went back to *reading*, and to storing what was read.
 
 ## What it made obsolete
 
@@ -78,7 +78,7 @@ First, *writing* became the problem. A reasoning model writes ten times as much 
 
 **Figure 5. Some techniques became vital, and some lost their point.** Source: cards 2.3, 2.7, 2.11 and 2.12; SWE-agent, May 2024.
 
-**Fetching the right files in advance** was the standard way to give a model code. It solved 3.8% of real software bugs. The same model with a workbench solved 12.5%.
+**Fetching the right files in advance** was the standard way to give a model code. With GPT-4 Turbo it solved 1.3% of [real software bugs](https://arxiv.org/abs/2405.15793), and 12.5% with a workbench. With Claude 3 Opus, a model by Anthropic, the figures were 3.8% and 10.5%. The workbench cost more for each bug.
 
 **Sizing a service by the average chat** is over as well.
 
@@ -94,11 +94,11 @@ OpenAI charged $60 for a million tokens of o1, and the hidden thoughts counted. 
 
 **NVIDIA** turned the shock into an argument. Seven weeks after its worst day, its chief said that the world needs "easily 100 times more" computing than expected. The sum given with it was 10 times the tokens at 10 times the speed. It is a seller's round number (grade D).
 
-**The makers of coding tools** followed with the fastest growth. These are run rates, one month times twelve, by the companies' own word. Nobody earned directly from chain of thought. It was a paper.
+**The makers of coding tools** followed with the fastest growth. [Claude Code](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation) and [Cursor](https://cursor.com/blog/series-d) give run rates, that is, a short period scaled up to a year, by the companies' own word. Nobody earned directly from chain of thought. It was a paper.
 
 ## What replaced or improved it
 
-- **Thinking by the dose.** Buyers now choose an effort level. For one model of December 2026, the first word of the answer comes after 10 seconds at low effort and after 163 at the highest.
+- **Thinking by the dose.** Buyers now choose an effort level. For Claude Opus 5.6, made by Anthropic, the first word of the answer came after 10 seconds at low effort and after 163 at the highest ([independent test](https://artificialanalysis.ai/models/claude-opus-5-6), 29 December 2026).
 - **Agents as the main case.** They make 79% of the tokens on one large marketplace.
 - **Scheduling whole sessions.** Engines now begin to plan for the pause while a tool runs.
 

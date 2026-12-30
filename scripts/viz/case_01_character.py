@@ -40,7 +40,7 @@ def size():
 
 def cost():
     a = T.HISTORY * .25e-6 + 140 * 1.25e-6; b = T.HISTORY * (.95 * .03e-6 + .05 * .30e-6) + 140 * 1.25e-6; r = a / b
-    CC.hbars("charts/char-cost.svg", "Most of the lead over rivals could be bought two months later", "How many times cheaper than a rival's service, by our model", [("June 2024: rivals charged full price for old text", 13.5, C.MONEY), ("August 2024: with the first cached prices", 13.5 / r, C.GOOD)], "Source: the claim is the company's, June 2024, grade D. The second bar is our model with Claude 3 Haiku's prices of August 2024 and 95% found in the cache.", fmt="{:.1f}×", left=.42, h=2.7)
+    CC.hbars("charts/char-cost.svg", "Most of the lead over rivals could be bought two months later", "How many times cheaper than a rival's service, by our model", [("June 2024: rivals charged full price for old text", 13.5, C.MONEY), ("August 2024: with Anthropic's cached prices", 13.5 / r, C.GOOD)], "Source: the claim is the company's, June 2024, grade D. The second bar is our model with Claude 3 Haiku's prices of August 2024 and 95% found in the cache.", fmt="{:.1f}×", left=.42, h=2.7)
 
 
 def bill():
@@ -48,7 +48,7 @@ def bill():
     for i, (n, (r, c)) in enumerate(T.SWORN.items()):
         ax.bar(i - .19, r, width=.34, color=C.GOOD); ax.bar(i + .19, c, width=.34, color=C.MONEY); ax.text(i - .19, r + .25, f"{r:.1f}", ha="center", fontweight="bold"); ax.text(i + .19, c + .25, f"{c:.1f}", ha="center", fontweight="bold"); say.append(f"{n}: revenue {r:.1f}, compute {c:.1f}")
     ax.set_xticks(range(3), ("Second half of 2024", "2025", "August 2026")); ax.set_ylim(0, 16); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
-    fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=l) for c, l in ((C.GOOD, "revenue"), (C.MONEY, "computing, training included"))], loc="upper left", bbox_to_anchor=(.02, .85), ncols=2, fontsize=10)
+    fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=l) for c, l in ((C.GOOD, "revenue"), (C.MONEY, "computing"))], loc="upper left", bbox_to_anchor=(.02, .85), ncols=2, fontsize=10)
     K.save(fig, "charts/char-bill.svg", "Source: sworn declaration of the chief executive, 13 October 2026, grade A. Revenue of 2024 is the average of the year; computing of 2026 is the average of January to August.", "Revenue and computing", "; ".join(say))
 
 

@@ -46,7 +46,7 @@ def goals():
 
 def refused():
     near_misses("svg/split-refused.svg", "The rival was simpler, and it came first", "Why open engines waited", "Table: chunked reading 2023, Splitwise February 2024, vLLM July 2024 and January 2025, DeepSeek March 2025.",
-                [("Aug 2023", "Sarathi: cut the prompt into slices", "Answers go on between two slices", "Needs no second machine. Engines took it at once"), ("Feb 2024", "Splitwise authors offer code to vLLM", "A working split", "Never merged. The offer lay open for ten months"), ("July 2024", "vLLM's plan for the year", "Lists the split as an open proposal", "Behind faster kernels and scheduling"), ("March 2025", "DeepSeek shows its service", "Separate groups of machines, with numbers for a full day", "Proof at a scale that nobody could ignore")],
+                [("Aug 2023", "Sarathi: cut the prompt into slices", "Answers go on between two slices", "Needs no second machine. In one engine after two months, in vLLM after eight"), ("Feb 2024", "Splitwise authors offer code to vLLM", "A working split", "Never merged. The offer lay open for ten months"), ("July 2024", "vLLM's plan for the year", "Lists the split as an open proposal", "Behind faster kernels and scheduling"), ("March 2025", "DeepSeek shows its service", "Separate groups of machines, with numbers for a full day", "Proof at a scale that nobody could ignore")],
                 "Source: code history, project posts and papers, rows b08 and c28 in data/milestones.csv. The last column is our reading.")
 
 
@@ -59,7 +59,7 @@ def spread():
 
 def money():
     steps("svg/split-money.svg", "The chip sellers earned, and the inventors did not", "Who gained from two kinds of machine", "Three boxes: NVIDIA, Cerebras, the authors.",
-          [("NVIDIA", "paid $17 billion for Groq's license and people, and sells its chip as the writing half", C.MONEY), ("Cerebras", "sells its chips as the writing half beside other makers' chips", C.MONEY), ("The authors", "no company and no license found; DistServe's first author now signs DeepSeek's papers", C.GOOD)],
+          [("NVIDIA", "agreed to pay $17 billion for Groq's license and people, and sells its chip as the writing half", C.MONEY), ("Cerebras", "sells its chips as the writing half beside other makers' chips", C.MONEY), ("The authors", "no company and no license found; DistServe's first author now signs DeepSeek's papers", C.GOOD)],
           "Source: filings and company posts, 2025 and 2026, in data/deals.csv; author lists on arXiv.", h=236, arrows=False)
 
 

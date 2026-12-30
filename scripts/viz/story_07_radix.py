@@ -26,7 +26,7 @@ def before_after():
 
 
 def misses():
-    near_misses("svg/radix-near-misses.svg", "Four forms in seven months, and one of them asked for nothing", "Reuse of notes between requests, before and with SGLang", "Table: llama.cpp June 2023, vLLM September 2023, Prompt Cache November 2023, Pensieve December 2023, SGLang December 2023.",
+    near_misses("svg/radix-near-misses.svg", "Five systems in seven months, and the last found every match by itself", "Reuse of notes between requests, before and with SGLang", "Table: llama.cpp June 2023, vLLM September 2023, Prompt Cache November 2023, Pensieve December 2023, SGLang December 2023.",
                 [("June 2023", "llama.cpp", "Skips the part that equals the last prompt", "One user at a time"), ("Sept 2023", "PagedAttention paper", "Shares an opening that the operator declares", "Drops the notes between turns of a chat, to save room"), ("Nov 2023", "Prompt Cache, Yale", "Reuses marked pieces anywhere in a prompt", "The caller marks them, and answers can change"), ("9 Dec 2023", "Pensieve, New York", "Keeps a conversation in chip and ordinary memory", "One conversation at a time"), ("12 Dec 2023", "SGLang, Stanford and Berkeley", "A tree of everything read so far", "Finds the match by itself and drops the oldest when room is short")],
                 "Source: first versions and code history, rows c23-ms in data/milestones.csv. The last column is our reading.")
 
@@ -50,7 +50,7 @@ def prices():
             ax.barh(i, 100 * v, height=.52, color=C.MONEY)
         ax.text((100 * v if v else 0) + 1.2, i, (f"{100 * v:.0f}%   " if v else "") + t, va="center", fontsize=10.3); say.append(f"{n}: {100 * v:.0f}% {t}" if v else f"{n}: {t}")
     ax.set_yticks(range(5), [p[0] for p in P[::-1]]); ax.set_xlim(0, 135); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
-    K.save(fig, "charts/radix-prices.svg", "Source: price notes of the five sellers, 2024, in data/prices.csv. Google's from a same-day post by a developer, grade E.", "Launch prices for cached input", "; ".join(say[::-1]))
+    K.save(fig, "charts/radix-prices.svg", "Source: price notes of the five sellers, 2024, in data/prices.csv. Google's as announced in May, from a developer's same-day post, grade E.", "Launch prices for cached input", "; ".join(say[::-1]))
 
 
 def spread():

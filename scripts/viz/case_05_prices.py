@@ -37,7 +37,7 @@ def effective():
         for j, q in enumerate(y):
             ax.bar(j + (k - 1) * .26, q, width=.24, color=c); ax.text(j + (k - 1) * .26, q + .04, f"{q:.2f}", ha="center", fontsize=10, fontweight="bold")
         say.append(f"{n}: " + ", ".join(f"{q:.2f}" for q in y))
-    ax.set_xticks(range(4), ("nothing found", "half", "84%, a good agent", "95%, a very good one")); ax.set_ylim(0, 2.8); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
+    ax.set_xticks(range(4), ("nothing found", "half", "84%, the average\nagent session", "95%, all agent text")); ax.set_ylim(0, 2.8); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=f"{n} (list {float(T.P[T.MENU[n][0]]['input_usd_per_mtok']):.2f})") for n, c in zip(pick, col)], loc="upper left", bbox_to_anchor=(.02, .85), ncols=3, fontsize=10)
     K.save(fig, "charts/price-effective.svg", "Source: scripts/calc/cache_prices.py with list prices of 29 December 2026. All new text is stored where storing has a price.", "Dollars for a million input tokens", "; ".join(say))
 

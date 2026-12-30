@@ -4,8 +4,8 @@
 
 ## The short version
 
-- Superhuman, the company behind Grammarly, moved its busiest model from its own vLLM servers to an engine run by Databricks. Half of the traffic moved within a month.
-- **It did not move for speed.** It moved for capacity and to stop running servers. Faster was not on its list of demands.
+- Superhuman, the company behind Grammarly, moved its busiest model from its own vLLM servers to an engine run by Databricks. The plan was to move half of the traffic within four weeks. By June 2026 the new engine carried over 80%.
+- **More speed was not on its list of demands.** It wanted capacity, fewer servers to run, and one platform for data, training and serving.
 - Two different engines gave different answers to about 6% of the same requests. One engine against itself differed in 0.3%.
 - Four things went wrong, and **the customer found all four**.
 - Less than a year later the model also ran on vLLM again, at another supplier. The engine changed. The company's own gateway did not. That is the lesson.
@@ -14,7 +14,7 @@
 
 Grammarly underlines mistakes while people type. Nobody asks for it, so the model runs all the time. The company states [40 million daily users](https://blog.superhuman.com/scaling-gec-inference/) and about 100 billion requests a week.
 
-The model is small, a Llama with one to four billion weights, trained further on corrections. A request has about 50 tokens in and 50 out. At the peak there are [over 200,000 requests a second](https://www.databricks.com/blog/how-superhuman-and-databricks-built-200k-qps-inference-platform-together), and the whole answer must arrive within a second in 99 of 100 cases.
+The model is small, a Llama with one to four billion weights, trained further on corrections. A request has about 50 tokens in and 50 out. At the peak there are [over 200,000 requests a second](https://www.databricks.com/blog/how-superhuman-and-databricks-built-200k-qps-inference-platform-together), by one source, and the whole answer must arrive within a second in 99 of 100 cases.
 
 This is the opposite of [agent traffic](06-coding-agent-traffic.md). There is no long prompt and hardly anything to reuse. There is a flood of tiny, equal requests.
 
@@ -22,7 +22,7 @@ This is the opposite of [agent traffic](06-coding-agent-traffic.md). There is no
 
 The team had built its own servers. It chose vLLM because nothing else ["matched vLLM's serving efficiency"](https://blog.superhuman.com/scaling-gec-inference/). It had already switched on 8-bit numbers and a form of guessing ahead.
 
-The trouble was elsewhere. All chips sat in one region of one cloud, and sometimes there were none to rent. Each new model took months of tuning. The engineers wanted to stop planning capacity.
+The trouble was elsewhere. All chips sat in one region of one cloud, and sometimes there were none to rent. Each new model took months of tuning. The engineers wanted to stop planning capacity. The first reason on their slide was broader: a "unified data platform", with data, training and serving in one place. The supplier's post adds that the old chips, NVIDIA's L40S, were at their limit.
 
 So a new supplier had to pass four tests: the same answers, a comparable cost, the promised delay, and good support. The [slide with these tests](https://microsites.databricks.com/sites/default/files/dais/2026/D26B2924.pdf) does not mention more speed.
 
@@ -46,9 +46,9 @@ So a new supplier had to pass four tests: the same answers, a comparable cost, t
 
 This table is the best idea in the case. Without the diagonal, 94% looks alarming. With it, the team could see the normal level of noise, and then judge the other 6%. The speaker said that most of those were other valid corrections. [Case 2.19.10](10-same-model-different-answers.md) explains why even one engine varies.
 
-![Line chart of the share of traffic on the new engine: 10% by 21 November 2025, a pause over Thanksgiving, 20% by 5 December, 50% by mid December, then a pause over the holidays.](../../assets/charts/move-rollout.svg)
+![Line chart of the planned share of traffic on the new engine: 10% by 21 November 2025, a pause over Thanksgiving, 20% by 5 December, 50% by mid December, then a pause over the holidays.](../../assets/charts/move-rollout.svg)
 
-**Figure 3. Half of the traffic in four weeks, with two pauses.** Source: talk slides, June 2026, read by eye.
+**Figure 3. The plan: half of the traffic in four weeks, with two pauses.** Source: project plan on a talk slide, June 2026, read by eye. The plan does not show whether each date was kept.
 
 ## Techniques used
 
@@ -65,17 +65,17 @@ This table is the best idea in the case. Without the diagonal, 94% looks alarmin
 |---|---|---|
 | Over 80% of the service on the new engine, 99.99% available | June 2026, the user's own slides | C |
 | 60% more requests for each H100, from 750 to 1,200 a second | About 50 tokens in and out, 8 bits; load, version and starting point not explained | D |
-| Wait for the first word halved | After one change to automatic scaling, read by eye | D |
+| Wait for the first word halved, from about 1.05 to 0.52 seconds, for the slowest one in a hundred | After one change to automatic scaling, read by eye | D |
 | Cost within the expected range | No numbers | D |
 
 **What went wrong**
 
-- **A silent update.** Everything had passed. Then a new container left out the invisible token that marks the start of a text. The model still worked, only worse. "I likes turtles" became "He likes turtles", not "I like turtles". A researcher noticed one morning that the number of suggestions looked odd. The proof was a simple count: 5 tokens in the prompt, not 6.
-- **Scaling by the wrong signal.** The system added chips when many requests were *in progress*. That came too late. It now follows requests a second.
+- **A silent update.** Everything had passed. Then a new *container*, the package in which the software is shipped, left out the invisible token that marks the start of a text. The model still worked, only worse. "I likes turtles" became "He likes turtles", not "I like turtles". A researcher noticed one morning that the number of suggestions looked odd. The proof was a simple count: 5 tokens in the prompt, not 6.
+- **Scaling by the wrong signal.** The system added chips when many requests were *in progress*. That came too late. By the talk it now follows requests a second. The supplier's post of May still describes the old signal.
 - **The login service.** At 5% of the target all was well. Above that, checking who was calling took longer than the model. The supplier's charts looked perfect, because the model was fast.
 - **The rehearsal failed first.** The supplier's ticket system had no category for this kind of service.
 
-Each time, the gateway moved the traffic back while people looked for the fault.
+At least twice the gateway moved the traffic back while people looked for the fault.
 
 ## Checking the arithmetic
 
@@ -85,9 +85,9 @@ Each time, the gateway moved the traffic back while people looked for the fault.
 
 **Figure 4. The famous 60% is not a gain over the old engine.** Source: Databricks and Superhuman, May 2026, grade D; `scripts/calc/engine_move.py`.
 
-The start of 750 is on the *new* engine. The old one ran on another chip, and already used 8-bit numbers. So nothing here compares the two engines. If the new one had beaten vLLM by 60%, someone would have said so.
+The start of 750 is on the *new* engine. The old one ran on another chip, and already used 8-bit numbers. So nothing here compares the two engines. No source claims a gain over vLLM.
 
-**The volumes do not fit each other.** 100 billion requests a week is 165,000 a second on average. That is 83% of the stated peak. Yet the curve on one slide has an average of about 38% of its peak. Probably the 100 billion counts more than this one service. The sources do not say.
+**The volumes do not fit each other.** 100 billion requests a week is 165,000 a second on average. That is 83% of the stated peak. Yet the curve on one slide has an average of about 38% of its peak. The sources also differ on what they count. The joint post gives the 200,000 for this model. The slides and the [session page](https://www.databricks.com/dataaisummit/session/running-llama-scale-production-inference-databricks-model-serving) give it for all of the team's models. In a later talk the 100 billion stands for the whole company.
 
 **Is 6% a lot?** Two engines differ about 22 times as often as one engine differs from itself. There is a second, separate figure. At its next supplier the same team accepted [about 2%](https://www.coreweave.com/resources/videos/how-grammarly-scales-real-time-inference-with-vllm-on-coreweave), where vLLM ran on both sides.
 
@@ -107,13 +107,13 @@ Four of the five sources are hosted by sellers. The customer's own post confirms
 
 **Could not copy:** engineers of a supplier on call, and enough traffic to make an engine team tune for one model. The service is also unusually simple. All requests are short and alike, so counting them is enough to plan capacity.
 
-**The twist.** By October 2026 the same engineer, Christoph Stuber, reported the model at [100,000 requests a second on vLLM](https://www.coreweave.com/resources/videos/how-grammarly-scales-real-time-inference-with-vllm-on-coreweave), run by CoreWeave on reserved chips. The reasons given were more than one cloud, and control over the version. The talk does not mention Databricks.
+**The twist.** By October 2026 the same engineer, Christoph Stuber, reported the model at [100,000 requests a second on vLLM](https://www.coreweave.com/resources/videos/how-grammarly-scales-real-time-inference-with-vllm-on-coreweave), run by CoreWeave on reserved chips. The reasons given were a shortage of chips, more than one cloud, and price. The company's own vLLM servers kept running beside it. The talk does not mention Databricks.
 
 ![Four boxes: own framework, own vLLM servers, Databricks' engine from November 2025, vLLM at CoreWeave by October 2026.](../../assets/svg/move-engines.svg)
 
 **Figure 5. The engine changed three times. The door stayed.** Source: Superhuman, June to October 2026.
 
-**Others moved for similar reasons.** Meta compared its in-house engine with [vLLM](https://pytorch.org/blog/disaggregated-inference-at-scale-with-pytorch-vllm/) in September 2025 and found vLLM ahead after two months of joint work (grade C, charts without printed values). [Card 2.1](../cards/2.01-kernels-compilers-graph.md) tells how Cloudflare went the other way, from vLLM to its own engine, and then stopped developing it.
+**Others changed for other reasons.** Meta wanted speed. It compared its in-house engine with [vLLM](https://pytorch.org/blog/disaggregated-inference-at-scale-with-pytorch-vllm/) in September 2025 and found vLLM ahead after two months of joint work (grade C, charts without printed values). [Card 2.1](../cards/2.01-kernels-compilers-graph.md) tells how Cloudflare went the other way, from vLLM to its own engine, and then stopped developing it.
 
 ## The lesson
 

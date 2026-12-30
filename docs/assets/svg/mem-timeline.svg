@@ -15,26 +15,26 @@
 <circle cx="34.0" cy="184.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="50.0" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >5 Apr 2022</text>
 <text x="50.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >PaLM, 540 billion weights</text>
-<circle cx="34.0" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
-<text x="50.0" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >22 May 2023</text>
-<text x="50.0" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >Google: a set for each group</text>
+<circle cx="34.0" cy="230.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >4 May 2023</text>
+<text x="50.0" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >StarCoder, open, 15.5 billion weights</text>
 <path d="M335.3,92.0 L335.3,235.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
-<circle cx="335.3" cy="91.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
-<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >25 May 2023</text>
-<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Falcon, first large open model</text>
+<circle cx="335.3" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >22 May 2023</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Google: a set for each group</text>
 <circle cx="335.3" cy="137.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
-<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >18 Jul 2023</text>
-<text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Llama 2 uses groups</text>
-<circle cx="335.3" cy="184.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
-<text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >6 May 2024</text>
-<text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >DeepSeek-V2 on sale</text>
-<circle cx="335.3" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
-<text x="351.3" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >7 May 2024</text>
-<text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >Its paper: compressed notes</text>
+<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >25 May 2023</text>
+<text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Falcon, open, 40 billion weights</text>
+<circle cx="335.3" cy="184.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >18 Jul 2023</text>
+<text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Llama 2 uses groups</text>
+<circle cx="335.3" cy="230.5" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >6 May 2024</text>
+<text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >DeepSeek-V2 on sale</text>
 <path d="M636.7,92.0 L636.7,235.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
-<circle cx="636.7" cy="91.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
-<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >21 May 2024</text>
-<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Alibaba cuts a price by 97%</text>
+<circle cx="636.7" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >7 May 2024</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >DeepSeek-V2 paper: compressed notes</text>
 <circle cx="636.7" cy="137.5" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >2 Aug 2024</text>
 <text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Reused text at a tenth of the price</text>

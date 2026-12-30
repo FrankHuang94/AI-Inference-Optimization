@@ -3,7 +3,7 @@
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="360pt" viewBox="0 0 691.2 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
 <title>Output against speed for two versions of vLLM</title>
-<desc>At 256 users 3,148 against 4,056. At 30 tokens a second for each user about 1,775 against 5,855.</desc>
+<desc>At 256 users 3,148 against 4,056. At 30 tokens a second for each user about 1,837 against 5,820.</desc>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -1516,11 +1516,11 @@ z
      <use xlink:href="#DejaVuSans-Bold-4b" transform="translate(878.265625 0)"/>
      <use xlink:href="#DejaVuSans-Bold-1d" transform="translate(949.453125 0)"/>
     </g>
-    <!-- 3.3× the output -->
+    <!-- 3.2× the output -->
     <g style="fill: #191919" transform="translate(425.7792 182.097087) scale(0.105 -0.105)">
      <use xlink:href="#DejaVuSans-Bold-16"/>
      <use xlink:href="#DejaVuSans-Bold-11" transform="translate(69.578125 0)"/>
-     <use xlink:href="#DejaVuSans-Bold-16" transform="translate(107.5625 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-15" transform="translate(107.5625 0)"/>
      <use xlink:href="#DejaVuSans-Bold-99" transform="translate(177.140625 0)"/>
      <use xlink:href="#DejaVuSans-Bold-3" transform="translate(260.9375 0)"/>
      <use xlink:href="#DejaVuSans-Bold-57" transform="translate(295.75 0)"/>
@@ -1537,7 +1537,7 @@ z
    </g>
   </g>
   <g id="text_20">
-   <!-- The same two tests say 1.3 times, or 3.3 times -->
+   <!-- The same two tests say 1.3 times, or 3.2 times -->
    <g style="fill: #191919" transform="translate(20.736 26.807168) scale(0.145 -0.145)">
     <defs>
      <path id="DejaVuSans-Bold-37" d="M 31 4666
@@ -1678,7 +1678,7 @@ z
     <use xlink:href="#DejaVuSans-Bold-3" transform="translate(2077.171875 0)"/>
     <use xlink:href="#DejaVuSans-Bold-16" transform="translate(2111.984375 0)"/>
     <use xlink:href="#DejaVuSans-Bold-11" transform="translate(2181.5625 0)"/>
-    <use xlink:href="#DejaVuSans-Bold-16" transform="translate(2219.546875 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-15" transform="translate(2219.546875 0)"/>
     <use xlink:href="#DejaVuSans-Bold-3" transform="translate(2289.125 0)"/>
     <use xlink:href="#DejaVuSans-Bold-57" transform="translate(2323.9375 0)"/>
     <use xlink:href="#DejaVuSans-Bold-4c" transform="translate(2371.734375 0)"/>

@@ -51,8 +51,8 @@ class TestCaseStudies(unittest.TestCase):
         self.assertEqual([round(x / sum(a.bill(a.J["policy"]["observed"])), 2) for x in a.bill(a.J["policy"]["observed"])], [.46, .40, .14]); self.has("06", "291 tokens", "**8.5 times less**", "another 22%", "56% of the new reading", "**$1,436**")
 
     def test_rack(self):
-        self.assertEqual(round(rack.rack_step(45), 1), 7.8); self.assertLess(rack.rack_step(90), 1); self.assertEqual([round(b / a, 2) for _, a, b in rack.CREDIT], [7.84, 3.95, 1.13])
-        w = [p[1] for p in rack.PATH]; self.assertEqual([round(b / a, 2) for a, b in zip(w, w[1:])], [5.20, 2.18, 1.25, 1.20, 1.47]); self.has("07", "7.8 times", "shrink to 1.1", "25 times")
+        self.assertEqual(round(rack.rack_step(45), 1), 7.8); self.assertLess(rack.rack_step(90), 1); self.assertEqual([round(b / a, 2) for _, a, b in rack.CREDIT], [7.84, 3.95, 1.77, 1.13])
+        w = [p[1] for p in rack.PATH]; self.assertEqual([round(b / a, 2) for a, b in zip(w, w[1:])], [5.20, 2.18, 1.25, 1.20, 1.47]); self.has("07", "7.8 times", "gives 5.2 × 2.18 = 11 times", "it is 1.1", "25 times")
 
     def test_migration(self):
         self.assertEqual((move.AFTER / move.BEFORE, round(move.FP8 * move.FEEDING, 2)), (1.6, 1.56)); self.assertEqual(round(move.REQUESTS_WEEK / move.WEEK / 1000), 165); self.has("08", "about 6%", "0.3%", "100 billion requests a week")

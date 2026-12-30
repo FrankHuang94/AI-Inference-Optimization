@@ -2,7 +2,7 @@
 
 **Type:** breakthrough story 2.18.4 · **Checked:** 2026-12-30 · **Mechanism:** [vLLM deep dive](../../part-3-frameworks/deep-dives/3.01-vllm.md) · **Reading time:** 6 minutes
 
-> **In one sentence:** in 2023 a Berkeley team managed a model's notes the way an operating system manages memory, and the demo that shamed them grew into the most used open engine.
+> **In one sentence:** in 2023 a Berkeley team managed a model's notes the way an operating system manages memory, and what began after an embarrassing demo became the most used open engine.
 
 ## The problem before
 
@@ -46,7 +46,9 @@ Blocks are handed out only as an answer grows. So more requests fit, and more re
 
 **"Up to 24 times"** is from the [launch post](https://vllm.ai/blog/2023-06-20-vllm). The rival was Hugging Face's basic library, with requests in fixed groups. So the figure contains continuous batching, which vLLM did not invent. Against TGI, the best open server of that day, the same post gives **2.2 to 2.5 times**.
 
-**"2 to 4 times"** is from the paper. Orca's code was not public. The authors wrote three versions of it. The strongest was told the length of every answer in advance, which no real system can know. Against that one the gain is 1.05 to 2.3 times, **1.6 in the middle** of six tests. The weakest case had short texts and plenty of memory. Where nothing is short, paging gives nothing.
+**"2 to 4 times"** is from the paper. Orca's code was not public. The authors wrote three versions of it. The strongest was told the length of every answer in advance, which no real system can know. Against that one the gain is 1.05 to 2.3 times, **1.6 in the middle** of six tests. The weakest case had short texts and plenty of memory. Where memory is plentiful, paging gives nothing.
+
+Both posts and papers used older open models. The launch post tested 7 billion weights on one A10G chip and 13 billion on one A100. The paper went up to 175 billion on eight A100.
 
 A test by the company Anyscale two days after the launch agrees with the smaller figures: 2.0 to 2.9 times against TGI on the same chip. It is not fully independent, because one of the paper's authors co-founded that company.
 
@@ -62,11 +64,11 @@ Eleven days after the launch, Hugging Face built it into its own server. NVIDIA 
 
 ## What it made obsolete
 
-**Reserving room for the longest answer.** No main engine does it any more.
+**One unbroken stretch for the longest answer.** The main engines all hand out small blocks now. NVIDIA's still keeps enough blocks back for each request's [maximum](https://github.com/NVIDIA/TensorRT-LLM/blob/c66df86d8aab46949d25e072edce20a541f7aea6/tensorrt_llm/llmapi/llm_args.py), unless told otherwise.
 
 ## Who made money
 
-For three years, hardly anyone at the project. The first money was a grant from the investor a16z in August 2023, explicitly not an investment. In May 2025 the code went to a foundation, so no company owns it. Red Hat bought Neural Magic, a company with many vLLM developers, in January 2025.
+For three years, hardly anyone at the project. The first money was a grant from the investor a16z in August 2023, explicitly not an investment. The code began its move to a foundation in July 2024 and joined the PyTorch Foundation in May 2025, so no company owns it. Red Hat bought Neural Magic, a company with many vLLM developers, in January 2025.
 
 In January 2026 several creators founded **Inferact** and raised $150 million, with a16z among the leaders. [Page 3.1](../../part-3-frameworks/deep-dives/3.01-vllm.md) tells who controls the project today.
 
@@ -78,7 +80,7 @@ In January 2026 several creators founded **Inferact** and raised $150 million, w
 
 On 2 July 2026 the project merged a change named "Delete PagedAttention". It removed 1,472 lines. The [design page](https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/docs/design/paged_attention.md) now opens with the words "This is a historical document".
 
-What went was the project's own kernel. [FlashAttention](03-flashattention.md) and NVIDIA's library had learned to read blocks, and they were faster. What stayed is the table of blocks. It is the part that mattered.
+What went was the project's own *kernel*, the small program that does the attention step on the chip. [FlashAttention](03-flashattention.md) and NVIDIA's library had learned to read blocks, and they were faster. What stayed is the table of blocks. It is the part that mattered.
 
 Two rivals tested the idea itself.
 

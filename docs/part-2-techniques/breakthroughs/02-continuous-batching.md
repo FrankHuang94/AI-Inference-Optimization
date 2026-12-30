@@ -2,7 +2,7 @@
 
 **Type:** breakthrough story 2.18.2 · **Checked:** 2026-12-30 · **Mechanism:** [page 1.4](../../part-1-foundations/1.4-batching-speed-cost.md) and [card 2.11](../cards/2.11-scheduling-routing.md) · **Reading time:** 6 minutes
 
-> **In one sentence:** in July 2022 a Korean team let requests join and leave a machine after every single word, and most of the waste in serving text disappeared.
+> **In one sentence:** in July 2022 a Korean team let requests join and leave a machine after every single word, and the waste of empty seats disappeared.
 
 ## The problem before
 
@@ -10,13 +10,13 @@ A chip is efficient only when it serves many requests together. So servers colle
 
 Answers in text have different lengths. A request that needs ten words sat in the same group as one that needed five hundred. It was finished, and could not leave. New requests stood outside until the slowest was done.
 
-The numbers were poor. In one test a model the size of GPT-3 ran on 16 A100 chips. The best software then in use handled **one request every five seconds**.
+The numbers were poor. In one test a model the size of GPT-3 ran on 16 A100 chips. At a limit of 0.19 seconds for each word, the best software then in use handled **one request every five seconds**.
 
 ## Who solved it
 
 The system is called **Orca**. Its [paper](https://www.usenix.org/system/files/osdi22-yu.pdf) of July 2022 is by Gyeong-In Yu, Joo Seong Jeong, Geon-Woo Kim, Soojeong Kim and Byung-Gon Chun. They worked at Seoul National University and at **FriendliAI**, a company that Chun, a professor there, had founded in 2021.
 
-Chun later said that there was no ["single 'eureka' moment"](https://cerebralvalley.beehiiv.com/p/friendliai-the-inference-engine-behind-vllm). The same interview says that the paper led to the company. The records show the other order. The company, its first funding and its patent application all date from 2021.
+In a 2026 [interview](https://cerebralvalley.beehiiv.com/p/friendliai-the-inference-engine-behind-vllm) Chun says that the paper's success led to the company. The records show the other order. The company, its first funding and its patent application all date from 2021.
 
 ## The insight
 
@@ -46,19 +46,19 @@ We found no product that used BatchMaker.
 
 ![Bars of requests a second: the old system 0.18, Orca without groups 0.52, with groups of 8 3.0, of 16 4.9, of 32 6.8.](../../assets/charts/orca-steps.svg)
 
-**Figure 3. What is inside the famous 36.9 times.** Source: Orca, July 2022, read from its figure, grade B.
+**Figure 3. What is inside the famous 36.9 times.** Source: Orca, July 2022, read from its figure, grade C.
 
-Most retellings say that the rival ran fixed groups. At this point it ran **no groups at all**. Its best setting was one request at a time, because the delay limit was strict and its memory was reserved in advance.
+The rival could form groups of up to eight. At this point it ran **no groups at all**. Its best setting was one request at a time. The paper explains why: in a bigger group, requests of different lengths held each other up. That is the very waste that Orca removed.
 
-About 2.9 times came from keeping two servers busy that share one model. About 13 times came from serving more requests in each step.
+About 2.9 times came before any grouping. Keeping both servers busy gives at most 2 times, and Orca's own engine was up to 1.5 times as fast. About 13 times came from serving more requests in each step.
 
-![Bar chart of gains: 42 times with 341 billion weights, 36.9 with 175 billion, 13.4 with 101 billion, 7.1 when every answer has the same length, 2.2 in another team's copy.](../../assets/charts/orca-sizes.svg)
+![Bar chart of gains: 42 times with 341 billion weights, 36.9 with 175 billion, 13.4 with 101 billion, 7.1 when every answer has the same length. Another team's copies: 8.3 with known lengths, 2.2 with room for the longest answer.](../../assets/charts/orca-sizes.svg)
 
-**Figure 4. From 42 times down to 2, by model, by load and by tester.** Source: Orca, July 2022, grade B; PagedAttention paper, September 2023, grade C.
+**Figure 4. From 42 times down to 2, by model, by load and by tester.** Source: Orca, July 2022, and PagedAttention paper, September 2023, both grade C.
 
 - **Smaller models gain less.** With 101 billion weights the gain is 13 times. When few people use it, the old system was faster.
 - **Equal answers gain less.** Then nobody has to leave early.
-- **A second team found 2.2 times** in the middle of six tests, with its own copy of Orca. That copy reserved memory for the longest possible answer. So good scheduling is worth little while memory is wasted. The [next story](04-pagedattention.md) starts there.
+- **A second team rebuilt Orca in three versions.** The one that knew every length in advance gained about 8 times, in the middle of six tests. The one that reserved memory for the longest possible answer gained 2.2. So good scheduling is worth little while memory is wasted. The [story of PagedAttention](04-pagedattention.md) starts there.
 
 ## How it spread
 
@@ -82,7 +82,7 @@ In June 2023 the company Anyscale wrote of ["23x throughput"](https://www.anysca
 
 FriendliAI sells access to models and has raised about $26 million. In August 2025 it had 25 to 30 large customers and no profit yet (press, grade E). The companies behind vLLM and SGLang raised $250 million together. Both engines use the method.
 
-**There was a fight over it.** FriendliAI holds a US patent on adding and removing requests between steps. In July 2023 it sued Hugging Face. A year later Hugging Face asked the patent office to cancel the patent. In its filing it pointed to an older work, BatchMaker. In January 2025 both sides ended the case on secret terms. The patent office closed its own case without a decision. So nobody has tested the patent, and it is still in force. We found no other lawsuit and no public license.
+**There was a fight over it.** FriendliAI holds a US patent on adding and removing requests between steps. In July 2023 it sued Hugging Face. A year later Hugging Face asked the patent office to cancel the patent. The first older work in its filing is listed only as "Gao". We take that to be the BatchMaker paper, whose first author is Pin Gao. In January 2025 both sides ended the case on secret terms. The patent office closed its own case without a decision. So nobody has tested the patent, and it is still in force. We found no other lawsuit and no public license.
 
 ## What replaced or improved it
 

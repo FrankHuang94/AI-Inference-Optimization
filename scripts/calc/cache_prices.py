@@ -25,8 +25,8 @@ def reads(write, read):
     return (write - 1) / (1 - read)
 
 
-def machine(tokens):
-    return CHIP_HOUR / (tokens * 3600 / 1e6)
+def machine(tokens, hour=CHIP_HOUR):
+    return hour / (tokens * 3600 / 1e6)
 
 
 if __name__ == "__main__":
@@ -37,4 +37,7 @@ if __name__ == "__main__":
     for n, w, r in PLANS:
         print(n, round(reads(w, r), 2))
     for n, t, p in HOST:
-        print(n, f"machine ${machine(t):.4f} a million, asked ${p}, {p / machine(t):.1f} times")
+        print(n, f"machine ${machine(t):.4f} a million, asked ${p}, {p / machine(t):.1f} times; at $15.79 an hour ${machine(t, 15.79):.4f}")
+    a, b = .015 / 69_120, .20 / 16_896      # cached price of a million tokens, divided by gigabytes at one byte for each stored number; data/attention_designs.csv
+    print(f"for each gigabyte: MiniMax M3.1 Flash ${1000 * a:.5f}, Kimi K3.1 Pro ${1000 * b:.4f}, {b / a:.0f} times apart")
+    print("one hour against five minutes, both stored: a longer pause must be survived", round((2 - 1.25) / (1.25 - .05), 2), "times")

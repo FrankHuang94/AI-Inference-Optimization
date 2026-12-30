@@ -73,7 +73,7 @@ Who found it, why others had missed it, and who earned the money.
 | [Prompt caching prices](docs/part-2-techniques/case-studies/05-prompt-caching-pricing.md) | Why can the seller with the lower list price cost more? |
 | [Coding-agent traffic](docs/part-2-techniques/case-studies/06-coding-agent-traffic.md) | What did 52 people's agents really send? |
 | [vLLM and SGLang on a rack](docs/part-2-techniques/case-studies/07-rack-scale-vllm-sglang.md) | Which step of a 25-fold gain is the rack? |
-| [Moving to another engine](docs/part-2-techniques/case-studies/08-engine-migration.md) | How do you swap the engine under 100 billion requests a week? |
+| [Moving to another engine](docs/part-2-techniques/case-studies/08-engine-migration.md) | How do you swap the engine under a busy service? |
 | [When optimization goes wrong](docs/part-2-techniques/case-studies/09-when-optimization-goes-wrong.md) | How did three bugs stay hidden for weeks? |
 | [Same model, different answers](docs/part-2-techniques/case-studies/10-same-model-different-answers.md) | Do two sellers of one model sell the same thing? |
 

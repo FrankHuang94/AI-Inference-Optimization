@@ -2,21 +2,21 @@
 
 **Type:** breakthrough story 2.18.8 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.8](../cards/2.08-prefill-decode-split.md) · **Reading time:** 6 minutes
 
-> **In one sentence:** a study of electricity showed that a model does two very different jobs, and three years later chips are sold for only one of them.
+> **In one sentence:** two teams gave the two jobs of a model to different machines, and three years later chips are sold for only one of them.
 
 ## The problem before
 
 A model first *reads* a prompt, then *writes* an answer. Engineers call the two jobs *prefill* and *decode*. Reading needs arithmetic. Writing needs fast memory. One machine did both in turn, and each job disturbed the other. While it read one long prompt, everybody else's answer stood still.
 
-It was also a waste of money. The H100 had 3.4 times the arithmetic of the chip before it, but only 1.6 times the memory speed and no more memory. Operators bought the new chip for writing, which used little of what was new.
+It was also a waste of money. NVIDIA's H100 had 3.4 times the arithmetic of the chip before it, the A100, but only 1.6 times the memory speed and no more memory. Operators bought the new chip for writing, which used little of what was new.
 
-One test put a number on the harm. A chip that did both jobs handled 1.6 requests a second within its time limits. The two jobs apart would have allowed about twice as many.
+One test put a number on the harm. A chip that did both jobs handled 1.6 requests a second within its time limits. By the paper's own calculation, the two jobs apart would have allowed about twice as many (grade C).
 
 ## Who solved it
 
 **Splitwise**, November 2023. Pratyush Patel of the University of Washington did part of the work as an intern at Microsoft, with Esha Choukse, Íñigo Goiri, Ricardo Bianchini and others there.
 
-**DistServe**, January 2024. Yinmin Zhong and colleagues at Peking University, with Hao Zhang's group at the University of California in San Diego.
+**DistServe**, January 2024. Yinmin Zhong and colleagues at Peking University and the company StepFun, with Hao Zhang's group at the University of California in San Diego.
 
 They came from different sides. Splitwise asked about *cost*: which chip for which job? DistServe asked about *promises*: how many users get their answer in time? Google had mentioned the idea in one clause of a paper in [November 2022](https://arxiv.org/abs/2211.05102).
 
@@ -40,19 +40,19 @@ This time the idea was not missed. It was turned down.
 
 **The code was offered and left lying.** In February 2024 the Splitwise authors handed their code to vLLM. It was never merged. vLLM released its own version in December, ten months later, and marked it as an experiment.
 
-**There was a cheaper cure.** *Chunking* cuts a long prompt into slices and lets others write in between. It needs no second machine. Engines took it at once. In January 2025 vLLM even rebuilt its scheduler so that it no longer distinguished the two jobs at all.
+**There was a cheaper cure.** *Chunking* cuts a long prompt into slices and lets others write in between. It needs no second machine. One engine had it after two months. vLLM offered it after eight, still before its own split. In January 2025 vLLM even rebuilt its scheduler so that it no longer distinguished the two jobs at all.
 
 **It asked for a rebuild.** DistServe's authors [remember](https://haoailab.com/blogs/distserve-retro/) much resistance in the open-source community, and little adoption in 2024.
 
 ## The original result
 
-Two numbers are quoted everywhere: **7.4 times** more requests, or limits **12.6 times** tighter. Both are correct, and both sit at the edge.
+Two numbers are quoted everywhere: **7.4 times** more requests, or limits **12.6 times** tighter. Both are correct, and both sit at the edge. They come from the version of June 2024. The [first version](https://arxiv.org/abs/2401.09670v1), in January, said 4.5 and 10.2 times, and compared only with vLLM.
 
-![Line chart of the share of requests on time against load. DistServe stays at 100% up to 1.5 requests a second. The rival with chunked reading starts at 91% and falls. At a goal of 90% the gain is 7.3 times, at 85% it is 2.1 times.](../../assets/charts/split-goals.svg)
+![Line chart of the share of requests on time against load. DistServe stays at 100% up to 1.5 requests a second. The rival with chunked reading starts at 91% and falls. At a goal of 90% the gain is 7.3 times by our reading, 7.4 in the paper. At 85% it is 2.1 times.](../../assets/charts/split-goals.svg)
 
 **Figure 3. 7.4 times at a goal of 90%, and 2.1 times at 85%.** Source: DistServe, OSDI 2024, read from its figure, grade C.
 
-**The 7.4 hangs on one line.** The goal was that 90% of requests arrive on time. The rival missed it by three points at most loads, so its score was almost zero. Lower the goal to 85%, and the gain is 2.1 times. The other three comparisons with chunking gave **1.6 to 1.8**.
+**The 7.4 hangs on one line.** The goal was that 90% of requests arrive on time. Between half a request and one request a second the rival missed it by three points. So it passed only at the lowest load. Lower the goal to 85%, and the gain is 2.1 times. At a stricter goal of 99% the paper reports 1.3 to 8 times. The other three comparisons with chunking at 90% gave **1.6 to 1.8** (grade C).
 
 **The 12.6 is against a system without chunking**, which passed only at the loosest limit that was tried. Against one with chunking it is 2.6.
 
@@ -74,11 +74,11 @@ After that the people moved, too. Since December 2025, DistServe's first author 
 
 ## Who made money
 
-![Three boxes. NVIDIA paid 17 billion dollars for Groq's license and people and sells its chip as the writing half. Cerebras sells its chips as the writing half. The authors: no company and no license found.](../../assets/svg/split-money.svg)
+![Three boxes. NVIDIA agreed to pay 17 billion dollars for Groq's license and people and sells its chip as the writing half. Cerebras sells its chips as the writing half. The authors: no company and no license found.](../../assets/svg/split-money.svg)
 
 **Figure 5. The chip sellers earned, and the inventors did not.** Source: filings and company posts, 2025 and 2026, in `data/deals.csv`.
 
-NVIDIA's path shows how fast it moved. In September 2025 it announced a chip only for *reading*, Rubin CPX. In December it paid $17 billion for a license and the people of Groq, whose chips are good at *writing*. By March 2026 it showed the writing chip in its plans and had put the reading chip on hold. In August an analyst reported that it was back, with other memory (press, grade E).
+NVIDIA's path shows how fast it moved. In September 2025 it announced a chip only for *reading*, Rubin CPX. In December it agreed to pay $17 billion for a license and the people of Groq, whose chips are good at *writing*. By March 2026 it showed the writing chip in its plans and had put the reading chip on hold. In August an analyst reported that it was back, with other memory (press, grade E).
 
 No price list shows the split as a line of its own.
 

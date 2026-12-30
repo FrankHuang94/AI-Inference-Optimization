@@ -44,7 +44,7 @@ def ideas():
 
 def spread():
     P, E, M, X = C.COMPUTE, C.GOOD, C.MONEY, C.BAD
-    column_timeline("svg/guess-timeline.svg", "Four quiet years, then every engine in eighteen months", "Blue: paper. Green: software or product. Orange: money.", "Timeline from November 2018 to December 2026.",
+    column_timeline("svg/guess-timeline.svg", "Four quiet years, then most engines within about two years", "Blue: paper. Green: software or product. Orange: money.", "Timeline from November 2018 to December 2026.",
                     [("ms-sd-stern18", "Check several words at once", P), ("ms-sd-sad21", "Copy the input as the guess", P), ("ms-sd-gad22", "A separate small guesser", P), ("ms-sd-lev22", "Google: the exact rule", P), ("ms-sd-chen23", "DeepMind: the same rule", P), ("ms-sd-hf23", "Hugging Face", E),
                      ("b05-ms-together23", "Together AI sells it", M), ("ms-sd-vllm24", "vLLM", E), ("ms-sd-google24", "Google: in AI Overviews", E), ("ms-sd-dsv3-24", "DeepSeek V3 ships with a guesser", E), ("b05-ms-inco26", "Inco AI raises $45 million", M)],
                     "Source: data/milestones.csv: papers, tagged code and company posts, 2018 to 2026.")
@@ -52,7 +52,7 @@ def spread():
 
 def money():
     steps("svg/guess-money.svg", "The authors of the idea are not the ones who earned from it", "Who gained from guessing ahead", "Four boxes: Google saved machines; Together AI cut its price; Inco AI raised 45 million dollars; sellers charge more for fast tiers.",
-          [("Google", "saves machines in Search; the amount is not public", C.GOOD), ("Together AI", "co-authors of Medusa; cut large models to $0.90 in November 2023", C.MONEY), ("Inco AI", "founded by the DFlash team; $45 million seed in December 2026", C.MONEY), ("Fast tiers", "sellers ask up to ten times the price for more speed", C.MONEY)],
+          [("Google", "saves machines in Search; the amount is not public", C.GOOD), ("Together AI", "co-authors of Medusa; cut large models to $0.90 in November 2023", C.MONEY), ("Inco AI", "founded by the DFlash team; $45 million seed in December 2026", C.MONEY), ("Fast tiers", "Xiaomi asks ten times its normal price, others two to four", C.MONEY)],
           "Source: company posts, 2023 to 2026, grade D; card 2.7 for the price of fast tiers.", h=236, arrows=False)
 
 

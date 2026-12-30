@@ -44,7 +44,7 @@ def path():
 
 def ladder():
     v = T.READ[45]; names = ("H200 server", "B200 server", "GB200 rack,\nsplit, experts\nspread", "The same,\n4 bits", "GB300 rack,\n4 bits")
-    fig, ax = K.figure("An outside test finds the opposite: the rack was the largest step", "All tokens a second for each chip at 45 tokens a second for each user. DeepSeek R1, SGLang, 1,024 in and out", h=4.6, left=.05, bottom=.2, right=.97, top=.80)
+    fig, ax = K.figure("In an outside test, rack and spread experts together were the largest step", "All tokens a second for each chip at 45 tokens a second for each user. DeepSeek R1, SGLang, 1,024 in and out", h=4.6, left=.05, bottom=.2, right=.97, top=.80)
     for i, (n, x) in enumerate(zip(names, v)):
         ax.bar(i, x, width=.62, color=C.GOOD if i == 2 else C.COMPUTE if i else C.WAIT); ax.text(i, x + 150, f"{x:,}", ha="center", fontweight="bold")
         if i:
@@ -64,18 +64,18 @@ def speeds():
 
 
 def credit():
-    CC.hbars("charts/rack-credit.svg", "And on what the server was already doing", "Gain of the rack at 45 tokens a second for each user", [(n, b / a, c) for (n, a, b), c in zip(T.CREDIT, (C.GOOD, C.GOOD, C.WAIT))], f"Source: {IX}, grade B. First two: SGLang. Third: TensorRT-LLM on both sides.", fmt="{:.1f}×", left=.38, h=3.1)
+    CC.hbars("charts/rack-credit.svg", "And on the engine, and on what the server was already doing", "Gain of the rack at 45 tokens a second for each user", [(n, b / a, c) for (n, a, b), c in zip(T.CREDIT, (C.GOOD, C.GOOD, C.COMPUTE, C.COMPUTE))], f"Source: {IX}, grade B. Green: SGLang. Blue: TensorRT-LLM on both sides.", fmt="{:.1f}×", left=.42, h=3.6)
 
 
 def curves():
     R = lambda c: sorted((float(r["speed_per_user_tps"]), float(r["total_tps_per_gpu"]), int(r["concurrency"])) for r in T.C if r["curve_id"] == c)
-    fig, ax = K.figure("The same two tests say 1.3 times, or 3.3 times", "vLLM on a GB200 rack, DeepSeek V4 Pro. Version 0.20.0 of April against 0.25.1 of July 2026, same layouts", h=5.0, left=.1, bottom=.17, right=.96, top=.80)
+    fig, ax = K.figure("The same two tests say 1.3 times, or 3.2 times", "vLLM on a GB200 rack, DeepSeek V4 Pro. Version 0.20.0 of April against 0.25.1 of July 2026, same layouts", h=5.0, left=.1, bottom=.17, right=.96, top=.80)
     for c, col, n in (("e07-cv-v4-gb200-v020", C.WAIT, "0.20.0"), ("e07-cv-v4-gb200-v025", C.COMPUTE, "0.25.1")):
         q = [p for p in R(c) if p[0] < 50]; ax.plot([p[0] for p in q], [p[1] for p in q], "-o", color=col, lw=2.2, ms=7); ax.text(q[-1][0] + .5, q[-1][1] + 160, n, color=C.INK2, fontsize=11)
     ax.annotate("", (32.6, 4056), (24.3, 3148), arrowprops=dict(arrowstyle="->", color=C.INK, lw=1.8)); ax.text(24.2, 2450, "256 users:\n1.3× the output", ha="right", fontsize=10.5, fontweight="bold")
-    ax.annotate("", (30, 5700), (30, 1870), arrowprops=dict(arrowstyle="->", color=C.GOOD, lw=2)); ax.text(33.4, 5300, "30 tokens/s each:\n3.3× the output", fontsize=10.5, fontweight="bold")
+    ax.annotate("", (30, 5700), (30, 1870), arrowprops=dict(arrowstyle="->", color=C.GOOD, lw=2)); ax.text(33.4, 5300, "30 tokens/s each:\n3.2× the output", fontsize=10.5, fontweight="bold")
     ax.set_xlabel("tokens a second for each user"); ax.set_ylabel("tokens a second for each chip"); ax.set_xlim(13, 47); ax.set_ylim(0, 10300); ax.yaxis.set_major_formatter(lambda q, _: f"{q:,.0f}")
-    K.save(fig, "charts/rack-curves.svg", "Source: InferenceX, 30 April and 30 July 2026, grade A. 8,192 tokens in, 1,024 out, 4 bits, no speculation. The one-user points lie outside the picture.", "Output against speed for two versions of vLLM", "At 256 users 3,148 against 4,056. At 30 tokens a second for each user about 1,775 against 5,855.")
+    K.save(fig, "charts/rack-curves.svg", "Source: InferenceX, 30 April and 30 July 2026, grade A. 8,192 tokens in, 1,024 out, 4 bits, no speculation. The one-user points lie outside the picture.", "Output against speed for two versions of vLLM", "At 256 users 3,148 against 4,056. At 30 tokens a second for each user about 1,837 against 5,820.")
 
 
 if __name__ == "__main__":

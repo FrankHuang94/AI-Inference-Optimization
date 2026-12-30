@@ -36,14 +36,14 @@ def steps_inside():
     fig, ax = K.figure("What is inside the famous 36.9 times", "Requests a second at the same delay for each word. Model of 175 billion weights on 16 chips", h=4.3, left=.05, bottom=.19, right=.97, top=.80)
     for i, x in enumerate(v):
         ax.bar(i, x, width=.6, color=C.WAIT if i == 0 else C.COMPUTE); ax.text(i, x + .14, f"{x:.1f}" if x > 1 else f"{x:.2f}", ha="center", fontweight="bold")
-    ax.text(.5, 1.5, "2.9 times: both\nservers kept busy", ha="center", fontsize=10.3, color=C.INK2); ax.text(2.2, 6.1, "13 times: more requests\nshare each step", ha="center", fontsize=10.3, color=C.INK2)
+    ax.text(.5, 1.5, "2.9 times: both servers\nbusy, faster engine", ha="center", fontsize=10.3, color=C.INK2); ax.text(2.2, 6.1, "13 times: more requests\nshare each step", ha="center", fontsize=10.3, color=C.INK2)
     ax.set_xticks(range(5), n); ax.set_ylim(0, 7.8); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
-    K.save(fig, "charts/orca-steps.svg", "Source: Orca, OSDI 2022, figure 10b, read from the figure, grade B; row b02-bm-orca-steps. The old system did best with one request at a time.", "Requests a second", "; ".join(f"{a.replace(chr(10), ' ')}: {b}" for a, b in zip(n, v)))
+    K.save(fig, "charts/orca-steps.svg", "Source: Orca, OSDI 2022, figure 10b, read from the figure, grade C; row b02-bm-orca-steps. The old system did best with one request at a time.", "Requests a second", "; ".join(f"{a.replace(chr(10), ' ')}: {b}" for a, b in zip(n, v)))
 
 
 def sizes():
-    it = [("341 billion weights, 32 chips", K.bench("b02-bm-orca-341b", "gain_x"), C.COMPUTE), ("175 billion, 16 chips: the famous one", 36.9, C.DRAFT), ("101 billion, 8 chips", K.bench("b02-bm-orca-101b", "gain_x"), C.COMPUTE), ("175 billion, every answer the same length", K.bench("b02-bm-orca-even32", "gain_x"), C.COMPUTE), ("Another team's copy, middle of six tests", 2.2, C.GOOD)]
-    CC.hbars("charts/orca-sizes.svg", "From 42 times down to 2, by model, by load and by tester", "Gain in requests a second over NVIDIA's FasterTransformer", it, "Source: Orca, July 2022, figures 10 and 11, grade B; PagedAttention paper, September 2023, grade C (green), whose copy reserved memory for the longest answer.", fmt="{:.3g}×", left=.41)
+    it = [("341 billion weights, 32 chips", K.bench("b02-bm-orca-341b", "gain_x"), C.COMPUTE), ("175 billion, 16 chips: the famous one", 36.9, C.COMPUTE), ("101 billion, 8 chips", K.bench("b02-bm-orca-101b", "gain_x"), C.COMPUTE), ("175 billion, every answer the same length", K.bench("b02-bm-orca-even32", "gain_x"), C.COMPUTE), ("Another team's copy that knows each length", 8.3, C.GOOD), ("Its copy with room for the longest answer", 2.2, C.GOOD)]
+    CC.hbars("charts/orca-sizes.svg", "From 42 times down to 2, by model, by load and by tester", "Gain in requests a second over NVIDIA's FasterTransformer", it, "Source: Orca, July 2022, figures 10 and 11; PagedAttention paper, September 2023, figure 12 (green, middle of six tests). All grade C.", fmt="{:.3g}×", left=.41)
 
 
 def spread():

@@ -60,7 +60,7 @@ This one had a history. In December 2024 engineers had met a related fault and a
 | Below 0.0004% | Requests on Google Vertex | C |
 | Not told | Share of requests hit by bugs 2 and 3 | |
 
-Two of these figures are often mixed up in reports. The 0.0004% is Google's platform alone. On Amazon's the peak was about 450 times higher.
+Two of these figures are often mixed up in reports. The 0.0004% is Google's platform alone. On Amazon's the peak was at least 450 times higher.
 
 **Why did the tests miss it?** The review gives its own reasons. Its tests did not capture the damage, partly because Claude often recovers from a single slip. Privacy rules limit when engineers may read conversations. And the symptoms differed between platforms, so they looked like random noise.
 
@@ -70,7 +70,7 @@ Two of these figures are often mixed up in reports. The 0.0004% is Google's plat
 
 **The 30% cannot be checked.** It counts users over a period without dates, while the 16% counts requests in one hour. Neither can be derived from the other.
 
-**But a model shows something surprising.** Without sticky routing, every request is a new draw. At 0.8% wrong, 30% of users would meet the fault after only 44 requests. An agent makes that many in a day. So 30% is not high. It is *low*, and stickiness is the likely reason.
+**But a model shows something surprising.** Without sticky routing, every request is a new draw. At 0.8% wrong, 30% of users would meet the fault after only 44 requests. An agent makes that many in a day. So 30% is not high. It is *low*. Stickiness is one likely reason. Another is that the bug hit only Sonnet 4, and many used other models. Our model assumes 840 requests for each user in 30 days.
 
 ![Two pairs of bars from a model. If each request can go anywhere, 100% of users meet a bad answer, 12 each. If a session stays on its server, 26% do, with 46 bad answers each.](../../assets/charts/bugs-users.svg)
 
@@ -100,17 +100,17 @@ Even at 16%, a test sees the fault only if it goes through the real router. The 
 
 By then outsiders were measuring. A site called [MarginLab](https://marginlab.ai/methodology/) gives the same 50 coding tasks to the tool each day.
 
-![Bar chart of tasks solved. Before 4 March 2026 56.0%, from 4 March to 7 April with two admitted faults 56.2%, from 21 April to 22 May 65.4%, from 23 to 27 May 51.2%.](../../assets/charts/bugs-outside.svg)
+![Bar chart of tasks solved. Before 4 March 2026 56.0%, from 4 March to 7 April with two admitted faults 56.2%, from 21 April to 22 May with a newer model 65.4%, from 23 to 27 May 51.2%.](../../assets/charts/bugs-outside.svg)
 
-**Figure 5. The daily test missed the admitted faults and found one that nobody explained.** Source: MarginLab, 2026, grade B; pooled by us. The drop in May is 14.2 points, plus or minus 6.8.
+**Figure 5. The daily test saw nothing during two admitted faults, and later a drop that nobody explained.** Source: MarginLab, 2026, grade B; pooled by us. The drop in May is 14.2 points, plus or minus 6.8.
 
-The faulty cache rule needed an hour's pause, and this test never pauses. The drop in May may lie in the model, the tool or the test machine. We found no explanation.
+From 17 April it ran a newer model, so the last two bars cannot be compared with the first two. The faulty cache rule needed an hour's pause, and this test never pauses. The other fault was a lower default for thinking. We do not know whether this test used the default. The drop in May may lie in the model, the tool or the test machine. We found no explanation.
 
 **Other companies tell the same kind of story.**
 
 ![Table of three public reviews. OpenAI, February 2024: nonsense for about 16 hours, share not told. OpenAI Codex, October 2025: language switches in under 0.25% of sessions. Z.ai, April 2026: garbled answers in about 0.1% of requests, below 0.03% after a fix.](../../assets/svg/bugs-others.svg)
 
-**Figure 6. A class of failure.** Source: [OpenAI](https://status.openai.com/incidents/ssg8fh7sfyz3), February 2024; OpenAI's public report on Codex, October 2025; [Z.ai](https://z.ai/blog/scaling-pain), April 2026. Grade C.
+**Figure 6. A class of failure.** Source: [OpenAI](https://status.openai.com/incidents/ssg8fh7sfyz3), February 2024; OpenAI's public report on Codex, October 2025; [Z.ai](https://z.ai/blog/scaling-pain), April 2026. Grade C for the accounts, D for the shares.
 
 Z.ai's account is the most useful, because it gives a rate before and after. Single tests, repeated hundreds of times, showed nothing. Only a replay of real traffic at full load did. A 2026 [study](https://arxiv.org/html/2606.04594) collected 70 silent errors in vLLM and SGLang. In 44% of them the only symptom was a lower test score.
 
@@ -124,7 +124,7 @@ Z.ai's account is the most useful, because it gives a rate before and after. Sin
 
 ## The lesson
 
-Speed work fails quietly. A crash shows itself. A slightly worse answer does not, and an average hides it. Complaints were right in August 2025 while the tests saw nothing. In November 2026 there was another wave of complaints, and a careful [outside test](https://github.com/ninjahawk/livenerf) found no change. Neither signal is enough alone.
+Speed work fails quietly. A crash shows itself. A slightly worse answer does not, and an average hides it. Complaints were right in August 2025 while the tests saw nothing. In November 2026 there was another wave of complaints. A small [outside test](https://github.com/ninjahawk/livenerf), run by one person, found no change. It would miss a loss of less than about 7 points. Neither signal is enough alone.
 
 The nearest semiconductor comparison is a fault that passes wafer test and shows only at one corner of voltage and temperature. Removing the old workaround was like removing a guard band. The comparison breaks on place. A faulty chip stays faulty for its owner, while a user here can be moved to a good server without noticing.
 

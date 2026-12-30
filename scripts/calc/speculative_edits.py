@@ -27,4 +27,5 @@ if __name__ == "__main__":
     print(f"at most {OFF / ON:.1%} of the tokens can have been written singly")
     for c in (0, .02, .05, .1, .25, .5, 1):
         print(f"{c:.0%} changed: {rewrite(c):.1f} times")
+    print("8 H100 chips by the same formula, 3.35 against 2.0 TB/s:", round(server(8, useful=1.3e12 * 3.35 / 2.0), 0))
     print("2 chips:", round(server(2), 1), "tokens/s (measured 19.1); 8 chips:", round(server(8), 1), "; baseline of 2024:", round(OFF / CHARS, 1))

@@ -15,7 +15,7 @@ def loop():
     s = SVG(960, 372, "How a coding agent uses the cache", "The agent's program on a laptop sends the whole history with every call. The seller keeps notes on it for a limited time. If the next call comes soon, only the new part is read. If the person takes a long break, everything is read again.")
     s.heading("Every call sends the whole history. A clock decides what it costs", "One session of a coding agent. Middle values of 665,000 calls")
     s.box(28, 104, 196, 92, "Agent on a laptop", "runs a tool, adds the result, calls again", C.INK, size=14, body_size=12.5); s.box(28, 232, 196, 70, "Person", "reads, thinks, has coffee", C.INK, size=14, body_size=12.5)
-    s.box(420, 104, 220, 92, "The seller's model", "132,000 tokens in, of which 1,045 are new; 249 out", C.COMPUTE, size=14, body_size=12.5); s.box(712, 104, 220, 92, "Stored notes", "thrown away after 5 or 30 minutes without use", C.MEMORY, size=14, body_size=12.5)
+    s.box(420, 104, 220, 92, "The seller's model", "132,000 tokens in, of which 1,045 are new; 249 out", C.COMPUTE, size=14, body_size=12.5); s.box(712, 104, 220, 92, "Stored notes", "thrown away after a while, often 5 or 30 minutes", C.MEMORY, size=14, body_size=12.5)
     s.line(226, 134, 417, 134, arrow=True); s.line(417, 168, 226, 168, arrow=True); s.line(642, 150, 709, 150, C.MEMORY, 2.4, arrow=True); s.line(126, 230, 126, 199, arrow=True)
     s.text(322, 124, "whole history", 12.5, C.INK2, anchor="middle"); s.text(322, 186, "a few words", 12.5, C.INK2, anchor="middle")
     s.box(420, 232, 246, 70, "A tool answers", "next call after 1.1 seconds: the notes are there", C.GOOD, size=13.5, body_size=12.5); s.box(686, 232, 246, 70, "A person returns", "after 2 minutes, or after 20: the notes may be gone", C.BAD, size=13.5, body_size=12.5)
@@ -50,19 +50,19 @@ def cliff():
 
 def bills():
     k = ("1 minute", "5 minutes", "observed", "30 minutes", "1 hour", "never expires"); it = [("No cache", T.NONE, C.WAIT)] + [(T.NAMES[q], T.policy(q), C.GOOD if q == "observed" else C.MONEY) for q in k]
-    CC.hbars("charts/traffic-bills.svg", "What the lifetime of the notes is worth", "Dollars for all 8,041 sessions at list prices of December 2026, by how long the notes live", it, "Source: scripts/calc/agent_traffic.py, a replay of TraceLab v0.0.2. $2.00 for a million new tokens, $0.10 cached, $2.50 to store ($4.00 for an hour), $10.00 written.", fmt=r"\${:,.0f}", left=.27)
+    CC.hbars("charts/traffic-bills.svg", "What the lifetime of the notes is worth", "Dollars for all 8,041 sessions, as if every call used a model at $2.00. By how long the notes live", it, "Source: scripts/calc/agent_traffic.py, a replay of TraceLab v0.0.2. $2.00 for a million new tokens, $0.10 cached, $2.50 to store ($4.00 for an hour), $10.00 written.", fmt=r"\${:,.0f}", left=.27)
 
 
 def parts():
-    S = [("A tenth, early 2026", .1), ("A twentieth, December 2026", .05), ("A fortieth, the newest models", .025)]; fig, ax = K.figure("Cheaper reuse made the misses the expensive part", "What the bill is made of, by the price of a cached token against a new one", h=3.8, left=.29, bottom=.12, right=.96, top=.73); say = []
+    S = [("Models in the trace: a tenth", None), ("Newer models: a twentieth", .05), ("Claude Fable 5.2: a fortieth", .025)]; fig, ax = K.figure("Cheaper reuse made the misses the expensive part", "What the bill is made of, by the price of a cached token against a new one", h=3.8, left=.29, bottom=.12, right=.96, top=.73); say = []
     for i, (n, c) in enumerate(S[::-1]):
-        b = T.bill(T.J["policy"]["observed"], T.NEW * c); t = sum(b); u = 0
+        b = T.bill(T.J["policy"]["observed"], T.NEW * c) if c else T.own_prices()[1]; t = sum(b); u = 0
         for v, col, tc in zip(b, (C.COMPUTE, C.MEMORY, C.MONEY), ("white", C.INK, C.INK)):
             ax.barh(i, 100 * v / t, left=u, height=.56, color=col); ax.text(u + 50 * v / t, i, f"{100 * v / t:.0f}%", ha="center", va="center", color=tc, fontweight="bold"); u += 100 * v / t
         say.append(f"{n}: new {b[0] / t:.0%}, cached {b[1] / t:.0%}, written {b[2] / t:.0%}")
     ax.set_yticks(range(3), [q[0] for q in S[::-1]]); ax.set_xticks([]); ax.grid(False); ax.set_xlim(0, 100); ax.spines["bottom"].set_visible(False)
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=l) for c, l in ((C.COMPUTE, "new text"), (C.MEMORY, "cached text"), (C.MONEY, "written text"))], loc="upper left", bbox_to_anchor=(.02, .825), ncols=3, fontsize=10)
-    K.save(fig, "charts/traffic-parts.svg", "Source: scripts/calc/agent_traffic.py, December 2026: TraceLab's token counts at list prices; writing at $10.00 throughout.", "Parts of the bill", "; ".join(say[::-1]))
+    K.save(fig, "charts/traffic-parts.svg", "Source: scripts/calc/agent_traffic.py, December 2026: TraceLab's token counts at list prices. The first bar uses the price of each model that was really used.", "Parts of the bill", "; ".join(say[::-1]))
 
 
 if __name__ == "__main__":

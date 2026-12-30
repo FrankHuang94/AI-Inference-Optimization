@@ -2,11 +2,11 @@
 
 **Type:** breakthrough story 2.18.3 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.1](../cards/2.01-kernels-compilers-graph.md) · **Reading time:** 6 minutes
 
-> **In one sentence:** in May 2022 two doctoral students stopped trying to calculate less, moved less data instead, and made attention several times faster without changing its answer.
+> **In one sentence:** in May 2022 a team around two doctoral students moved less data instead of calculating less, and made attention several times faster without changing its answer.
 
 ## The problem before
 
-*Attention* compares every word of a text with every other. For 1,024 words that is a table of a million scores for each head. A chip can calculate them quickly. But it wrote the table to its large memory and read it back, again and again. One step moved **40 GB** in this way.
+*Attention* compares every word of a text with every other. For 1,024 words that is a table of a million scores for each head. A chip can calculate them quickly. But it wrote the table to its large memory and read it back, again and again. One training step for 64 such texts, with 16 heads each, moved **40 GB** in this way. The new method moved 4.4.
 
 An NVIDIA A100 has two kinds of memory. The large one moves 1.5 TB a second. A tiny one on the chip itself moves 19 TB. The usual software used the slow one.
 
@@ -20,23 +20,23 @@ They had tried the other way first. Seven months earlier, three of the five publ
 
 ![Before: the chip writes a full table of scores to its large memory and reads it back several times. After: it works tile by tile in a tiny fast memory and never writes the table.](../../assets/svg/flash-before-after.svg)
 
-**Figure 1. The same arithmetic, with far less carrying.** Source: FlashAttention paper, May 2022, simplified.
+**Figure 1. The same answer, with far less carrying.** Source: FlashAttention paper, May 2022, simplified.
 
 **Count the bytes that move, not the sums.** Cut the table into tiles that fit into the tiny memory. Finish one tile, keep a short running result, throw the tile away. The full table is never written down. The method even does slightly *more* arithmetic.
 
 ## Why others had missed it
 
-![Table. Dozens of papers on shortcuts from 2019 to 2022. NVIDIA's joined kernel of April 2021 stopped at 512 tokens. Scatterbrain of October 2021 was still an approximation. Google's low-memory attention of December 2021 was not written for the tiny memory. FlashAttention joined the pieces.](../../assets/svg/flash-near-misses.svg)
+![Table. Dozens of papers on shortcuts from 2019 to 2022. NVIDIA's trick of May 2018 works through a row of scores piece by piece. NVIDIA's joined kernel of April 2021 stopped at 512 tokens. Scatterbrain of October 2021 was still an approximation. Google's low-memory attention of December 2021 was not written for the tiny memory. FlashAttention joined the pieces.](../../assets/svg/flash-near-misses.svg)
 
 **Figure 2. Two camps, each with half of the answer.** Source: papers and code, 2019 to 2022; the reading is ours.
 
 **The AI side counted calculations.** The paper says that earlier work focused on them and tended to ignore the cost of memory. The warning was already in print. A Google [survey](https://arxiv.org/abs/2009.06732) had said that many "efficient" models can be slower on the clock.
 
-**The systems side stopped one step short.** Engineers knew how to join several steps into one program. But one step in attention needs a whole row of scores, and there most of them gave up. Dao says so plainly: "a lot of the ideas were already there".
+**The systems side stopped one step short.** Engineers knew how to join several steps into one *kernel*, a small program that runs on the chip. But one step in attention needs a whole row of scores, and there most of them gave up. The key was four years old. In May 2018 two NVIDIA engineers, Maxim Milakov and Natalia Gimelshein, had shown how to [work through a row piece by piece](https://arxiv.org/abs/1805.02867). Dao says plainly that "a lot of the ideas were already there".
 
 **The tools hid it.** PyTorch gave its users no say over which memory was used.
 
-The popular version of this story says that shortcuts were always slower. They were not. In the paper's own test, one shortcut was 2.5 times faster than plain attention, and FlashAttention 2.4 times. The shortcut lost quality. FlashAttention did not.
+Shortcuts were not always slower or worse. In the paper's own test, one was 2.5 times faster than plain attention and lost quality. Another was 2.3 times faster and lost none. FlashAttention was 2.4 times faster with the exact answer. The authors' own shortcut, built on top of it, reached 2.8.
 
 ## The original result
 
@@ -46,7 +46,7 @@ The popular version of this story says that shortcuts were always slower. They w
 
 All five are right, and they answer different questions. The 7.6 is one step of the work. The 3.5 is a whole training run against ordinary code. Against NVIDIA's best code it is 1.7. A year later the PyTorch team measured [1.27](https://pytorch.org/blog/accelerating-large-language-models/).
 
-**All of these are about training.** For reading a prompt the gain was 2 to 3.4 times. For *writing* an answer, one token at a time, the first version did not apply at all. Older chips gained less, too. The method lives from the tiny memory, and theirs is smaller.
+**All of these are about training.** The nearest thing to reading a prompt is the attention step alone, run forward. There the gain was 2 to 3.4 times. The paper did not time a whole prompt. For *writing* an answer, one token at a time, the first version did not apply at all. An older and smaller chip, the T4, gained less. The method lives from the tiny memory, and the T4 has little of it.
 
 ## How it spread
 
@@ -56,17 +56,17 @@ All five are right, and they answer different questions. The 7.6 is one step of 
 
 Dao had told an advisor that the code would matter more than the paper. People could install it on the first day. A month later the press reported that a graduate student had trimmed about a tenth off a cloud company's best training time in MLPerf, the industry benchmark. By November NVIDIA used a kernel modeled on it in its own record run. In March 2023 PyTorch 2.0 included it for everyone.
 
-OpenAI names it in the report on its open model of August 2025. By then hardly anyone trained a language model without it.
+OpenAI names it in the report on its open model of August 2025.
 
 **One famous engine went back and forth.** vLLM's code history shows it. The project added FlashAttention on 1 March 2023. On 5 May it changed to a library from Meta, and shipped its first version in June without FlashAttention. We found no stated reason. The install notes had warned that it could take ten minutes. It returned in version 0.4, in March 2024.
 
 ![Bar chart of the time of vLLM's own writing kernel against FlashAttention-2 in six cases: 1.5, 1.4, 2.4, 2.5, 2.5 and 2.8 times as long.](../../assets/charts/flash-writing.svg)
 
-**Figure 5. What it cost vLLM to do without it.** Source: [Microsoft Research India](https://arxiv.org/abs/2405.04437), May 2024, grade C.
+**Figure 5. What it cost vLLM to do without it.** Source: [Microsoft Research India](https://arxiv.org/abs/2405.04437), version of January 2025, grade C.
 
 ## What it made obsolete
 
-**Most approximate attention.** Long texts no longer needed a shortcut. ChatGLM2, in June 2023, thanked FlashAttention for going from 2,000 to 32,000 tokens.
+**Most approximate attention, for about three years.** Texts of 32,000 tokens no longer needed a shortcut. Texts of a million tokens brought a new kind back in 2025 ([card 2.2](../cards/2.02-efficient-attention.md)). ChatGLM2, in June 2023, thanked FlashAttention for going from 2,000 to 32,000 tokens.
 
 **vLLM's own first kernel**, called PagedAttention, was deleted in July 2026. [That story](04-pagedattention.md) tells why its *idea* survives.
 

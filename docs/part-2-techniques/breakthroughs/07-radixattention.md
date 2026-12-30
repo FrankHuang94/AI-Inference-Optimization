@@ -16,7 +16,7 @@ The most telling sentence stands in the PagedAttention paper of September 2023, 
 
 Sheng came from another field, the checking of programs by proof. In early 2023 Sheng had led FlexGen, which ran a giant model on a single small chip by moving its parts to ordinary memory and disk. In a 2026 [interview](https://www.36kr.com/p/3926152549029761) Sheng calls FlexGen the first study and SGLang a kind of closing work (our translation).
 
-They were not trying to make chat cheaper. They were building a *language* for programs that call a model many times. Such programs repeat themselves constantly. The reuse turned up while they built the engine for it, they [wrote](https://www.lmsys.org/blog/2024-01-17-sglang/).
+Cheaper chat was not the stated aim. They were building a *language* for programs that call a model many times. Such programs repeat themselves constantly. The reuse turned up while they built the engine for it, they [wrote](https://www.lmsys.org/blog/2024-01-17-sglang/).
 
 ## The insight
 
@@ -30,7 +30,7 @@ They were not trying to make chat cheaper. They were building a *language* for p
 
 ![Table. llama.cpp in June 2023 served one user. The PagedAttention paper of September 2023 shared only declared openings. Prompt Cache of November 2023 needed marks. Pensieve of 9 December 2023 kept one conversation. SGLang of 12 December 2023 found every match by itself.](../../assets/svg/radix-near-misses.svg)
 
-**Figure 2. Four forms in seven months, and one of them asked for nothing.** Source: first versions and code history, 2023; the reading is ours.
+**Figure 2. Five systems in seven months. Only the last found every match without being told.** Source: first versions and code history, 2023; the reading is ours.
 
 **Others asked the caller to help.** One system wanted the operator to name the shared text. Another wanted marks in the prompt. Each request for help is a reason not to use it.
 
@@ -42,13 +42,14 @@ They were not trying to make chat cheaper. They were building a *language* for p
 
 **Figure 3. "Up to 6.4 times" is the good end of eleven tests.** Source: SGLang, version of June 2024, read from its figure, grade C.
 
-Three conditions go with it.
+Four conditions go with it.
 
+- **The model was small:** 7 billion weights on one A10G chip.
 - **The rival was an older vLLM**, 0.2.5. The authors chose it openly, because newer versions had begun to include the idea.
 - **Not all of the gain is reuse.** The paper names two more causes: calls that run side by side, and forced text for fixed formats.
 - **The 6.4 is a multiple-choice test**, with worked examples in front and one token as the answer. With long answers the gain was 1%. There is little to reuse when nearly all the time goes into writing.
 
-In live use at Chatbot Arena, 74% of the input of one model was found in the tree.
+In live use at Chatbot Arena, 52% of the input of one model and 74% of another was found in the tree, at low traffic.
 
 ## How it spread
 
@@ -60,7 +61,7 @@ In live use at Chatbot Arena, 74% of the input of one model was found in the tre
 
 **On price lists** it went even faster.
 
-![Bar chart of launch prices for text seen before. Google 50% plus rent for storage. Moonshot by time and by call. DeepSeek 10%, automatic. Anthropic 10%, with 1.25 times for writing. OpenAI 50%, automatic.](../../assets/charts/radix-prices.svg)
+![Bar chart of launch prices for text seen before. Google 50% as announced, plus rent for storage. Moonshot by time and by call. DeepSeek 10%, automatic. Anthropic 10%, with 1.25 times for writing. OpenAI 50%, automatic.](../../assets/charts/radix-prices.svg)
 
 **Figure 5. Five sellers in twenty weeks, with five different ideas of a price.** Source: price notes of 2024, in `data/prices.csv`.
 
@@ -85,9 +86,9 @@ It changed how people write prompts, too. Fixed text goes first, and anything th
 - **Room outside the chip.** Notes now go to ordinary memory and to disks, so they live for hours and not for minutes ([card 2.5](../cards/2.05-kv-cache-offloading.md)).
 - **Routers that know who holds what** ([card 2.11](../cards/2.11-scheduling-routing.md)).
 - **Saved states** for new models whose notes cannot be cut back to an earlier point.
-- **Walls between customers.** A shared tree can reveal, by its speed, what others have asked. In 2025 a Stanford team found shared trees at 7 of 17 sellers ([card 2.3](../cards/2.03-prefix-caching.md)).
+- **Walls between customers.** A shared tree can reveal, by its speed, what others have asked. In 2025 a Stanford team published a test that found caches shared between customers at 7 of 17 sellers ([card 2.3](../cards/2.03-prefix-caching.md)).
 
-One detail of the paper did not hold. It reports that a tree beats a simple table. An independent test of 2026 found that both serve the same share of the input. The keeping mattered, not the tree.
+One detail is open. The paper reports that a tree beats a simple table. A [test of 2026](https://arxiv.org/abs/2609.19657) with two other engines, vLLM and TensorRT-LLM, found the same share of reused text while everything fitted in memory, and 47% against 53% when it did not (grade C). SGLang was not in it.
 
 ## The semiconductor comparison
 

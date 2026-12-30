@@ -11,7 +11,7 @@ from timeline import column_timeline
 
 def before_after():
     def left(s, x, y):
-        s.box(x, y + 6, 130, 62, "The chip", "computes", C.COMPUTE, size=13.5, body_size=12); s.box(x + 262, y + 6, 170, 62, "Large memory", "40 GB, 1.5 TB a second", C.MEMORY, size=13.5, body_size=12)
+        s.box(x, y + 6, 130, 62, "The chip", "computes", C.COMPUTE, size=13.5, body_size=12); s.box(x + 262, y + 6, 170, 62, "Large memory", "1.5 TB a second", C.MEMORY, size=13.5, body_size=12)
         for i, t in enumerate(("write the whole table", "read it back, write again", "read it back once more")):
             s.line(x + 134, y + 20 + i * 18, x + 258, y + 20 + i * 18, C.BAD, 2, arrow=True)
         s.text(x, y + 98, "1,024 words make a table of a million scores for each", 12.5, C.INK2); s.text(x, y + 115, "head. It goes out to the large memory and back.", 12.5, C.INK2)
@@ -20,13 +20,13 @@ def before_after():
         s.box(x, y + 6, 130, 62, "The chip", "computes", C.COMPUTE, size=13.5, body_size=12); s.box(x + 148, y + 6, 126, 62, "Tiny memory", "19 TB a second", C.GOOD, size=13.5, body_size=12); s.box(x + 306, y + 6, 126, 62, "Large memory", "", C.MEMORY, size=13.5, body_size=12)
         s.line(x + 276, y + 37, x + 303, y + 37, C.INK2, 1.4, "4 3")
         s.text(x, y + 98, "The table is worked off in small tiles. Each tile fits into", 12.5, C.INK2); s.text(x, y + 115, "the tiny memory. The full table is never written down.", 12.5, C.INK2)
-    two_panels("svg/flash-before-after.svg", "The same arithmetic, with far less carrying", "One attention step on an NVIDIA A100", "Before: the chip writes a full table of scores to its large memory and reads it back several times. After: it works tile by tile in a tiny, fast memory and never writes the table.",
+    two_panels("svg/flash-before-after.svg", "The same answer, with far less carrying", "One attention step on an NVIDIA A100", "Before: the chip writes a full table of scores to its large memory and reads it back several times. After: it works tile by tile in a tiny, fast memory and never writes the table.",
                ("Before: write down every step", left, "The chip waits for its memory", C.BAD), ("After: tile by tile", right, "The same answer with less traffic", C.GOOD), "Source: Dao and others, arXiv 2205.14135, May 2022, simplified. More arithmetic is done in total, not less.", h=330)
 
 
 def misses():
     near_misses("svg/flash-near-misses.svg", "Two camps, each with half of the answer", "What people tried before May 2022", "Table: approximations from 2019, NVIDIA's joined kernel of 2021, Google's low-memory form, and FlashAttention.",
-                [("2019 to 2022", "Dozens of papers on shortcuts", "Fewer calculations, by skipping pairs of words", "Many ran no faster, and answers changed"), ("April 2021", "NVIDIA, joined kernel", "All of attention in one program for the chip", "Stopped at 512 tokens; kept the table for training"), ("Oct 2021", "Scatterbrain, Stanford", "Three of the later authors mix two shortcuts", "Still an approximation"),
+                [("May 2018", "NVIDIA, two engineers", "A row of scores worked through piece by piece", "Not used for attention in tiles"), ("2019 to 2022", "Dozens of papers on shortcuts", "Fewer calculations, by skipping pairs of words", "Many ran no faster, and answers changed"), ("April 2021", "NVIDIA, joined kernel", "All of attention in one program for the chip", "Stopped at 512 tokens; kept the table for training"), ("Oct 2021", "Scatterbrain, Stanford", "Three of the later authors mix two shortcuts", "Still an approximation"),
                  ("Dec 2021", "Google, low-memory attention", "No full table is needed", "Not written for the chip's tiny memory"), ("May 2022", "FlashAttention, Stanford and Buffalo", "Joined kernel plus tiles, exact, for long texts and training", "Code on the first day")],
                 "Source: papers and code history in data/milestones.csv; the paper's own list of earlier work. The last column is our reading.")
 
@@ -45,8 +45,8 @@ def spread():
 
 
 def writing():
-    b = [("Llama 7B shape, 16 texts", "llama16"), ("Llama 7B shape, 32 texts", "llama32"), ("Yi 34B, 12 texts", "yi34b12"), ("Yi 34B, 16 texts", "yi34b16"), ("Yi 6B, 32 texts", "yi6b32"), ("Yi 6B, 16 texts", "yi6b16")]
-    CC.hbars("charts/flash-writing.svg", "What it cost vLLM to do without it", "Time of vLLM's own kernel for writing, against FlashAttention-2", [(n, K.bench("b03-bm-vatt-" + i, "gain_x"), C.BAD) for n, i in b], "Source: Microsoft Research India, arXiv 2405.04437, table 7, grade C: NVIDIA A100. Middle of the six: 2.4 times.", fmt="{:.1f}× as long", left=.27)
+    b = [("Llama 3 8B, 16 texts", "llama16"), ("Llama 3 8B, 32 texts", "llama32"), ("Yi 34B, 12 texts", "yi34b12"), ("Yi 34B, 16 texts", "yi34b16"), ("Yi 6B, 32 texts", "yi6b32"), ("Yi 6B, 16 texts", "yi6b16")]
+    CC.hbars("charts/flash-writing.svg", "What it cost vLLM to do without it", "Time of vLLM's own kernel for writing, against FlashAttention-2", [(n, K.bench("b03-bm-vatt-" + i, "gain_x"), C.BAD) for n, i in b], "Source: Microsoft Research India, arXiv 2405.04437, version of January 2025, table 7, grade C: NVIDIA A100. Middle of the six: 2.4 times.", fmt="{:.1f}× as long", left=.27)
 
 
 def money():

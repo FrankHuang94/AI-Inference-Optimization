@@ -2,7 +2,7 @@
 
 **Type:** breakthrough story 2.18.1 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.2](../cards/2.02-efficient-attention.md) · **Reading time:** 6 minutes
 
-> **In one sentence:** a model writes slowly because it must reread its notes for every word, and two ideas, five years apart, made those notes a hundred times smaller.
+> **In one sentence:** a model writes slowly because it must reread its notes for every word. Sharing the notes, then compressing them, then storing them in only a few layers made them a hundred times smaller.
 
 ## The problem before
 
@@ -32,7 +32,7 @@ In 2019 one test showed the price. A small translation model needed **222 millis
 
 ## Why others had missed it
 
-The paper was public. For 27 months we find no large model that used it. There are four reasons, all with evidence.
+The paper was public. For 27 months we find no large model that used it. Nobody wrote down why. Later papers and code show four obstacles. That they explain the delay is our reading.
 
 **With short texts it hardly matters.** Google's own engineers wrote in [2022](https://arxiv.org/abs/2211.05102) that the gain did not show in one benchmark because the texts were too short.
 
@@ -44,11 +44,11 @@ The paper was public. For 27 months we find no large model that used it. There a
 
 **Nobody agreed on the loss of quality.**
 
-![Pairs of bars for four tests. Google 2019: 28.4 and 28.5. AlphaCode 2022: 17 and 17.3. Meta 2023: 28 and 26.5. DeepSeek 2024: 45.2 and 37.9.](../../assets/charts/mem-quality.svg)
+![Pairs of bars for four tests. Google 2019: 27.7 and 27.5. AlphaCode 2022: 17 and 17.3. Meta 2023: 28 and 26.5. DeepSeek 2024: 45.2 and 37.9.](../../assets/charts/mem-quality.svg)
 
 **Figure 3. Four makers, four answers.** Source: four papers, 2019 to 2024, grade C.
 
-Our reading: the harder the test and the smaller the shared set, the larger the loss.
+Google's first test found a small loss, AlphaCode none, Meta a clear one and DeepSeek a large one. Our reading: the harder the test and the smaller the shared set, the larger the loss.
 
 **The software was not ready.** In July 2023 Fireworks, a seller of model access, wrote that fast versions were ["hard to find"](https://fireworks.ai/blog/multi-query-attention-is-all-you-need) in public engines. The code confirms it. vLLM 0.3, of January 2024, still copied shared notes out to all heads before it read a prompt.
 
@@ -56,7 +56,7 @@ Our reading: the harder the test and the smaller the shared set, the larger the 
 
 | Number | What it is | Grade |
 |---|---|---|
-| **12 times** faster writing, 2019 | A small model, 1,024 texts at once, one Google chip. For the whole job 9 times | C |
+| **12 times** faster writing, 2019 | A small model, 1,024 texts at once, one Google TPU v2 board with 8 cores. For the whole job 9 times | C |
 | **12.8 times**, AlphaCode, 2022 | A code model that tried up to a million programs for each problem | C |
 | **93% less cache**, DeepSeek-V2, 2024 | Against its previous large model. Compression gave 82%, storing in 6 bits the rest | C |
 
@@ -68,7 +68,7 @@ A warning about the last one. It is often quoted as the effect of latent attenti
 
 **Figure 4. Ignored for two years, common in four, squeezed again in 2024.** Source: `data/milestones.csv`, 2019 to 2026.
 
-Popular accounts say that Falcon was first, in May 2023. AlphaCode and PaLM came more than a year earlier. Falcon was the first *large open* model that we found.
+DeepMind's AlphaCode and Google's PaLM used it in early 2022. Open models followed in 2023: SantaCoder in January, [StarCoder](https://huggingface.co/blog/starcoder) with 15.5 billion weights on 4 May, and Falcon with 40 billion three weeks later.
 
 **Where did it appear first?** Where writing was the whole cost. DeepMind's AlphaCode drew huge numbers of programs and kept the best. A model that writes a million drafts feels every millisecond.
 
@@ -80,7 +80,7 @@ A full set of notes for each head. Epoch AI counted [open models](../cards/2.02-
 
 Nobody sold the idea. We found no license fee and no company built on it. **Buyers gained**, through prices.
 
-DeepSeek-V2 went on sale in May 2024 at 1 yuan for a million tokens in and 2 yuan out. Fifteen days later Alibaba cut one price [by 97%](https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray) (press, grade E). Many accounts credit latent attention for this price war. The founder's own words are more general: costs had fallen while the company explored new designs. V2 also had experts, 8-bit weights and small notes, all at once.
+DeepSeek-V2 went on sale in May 2024 at 1 yuan for a million tokens in and 2 yuan out. Fifteen days later Alibaba cut one price [by 97%](https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray) (press, grade E). Many accounts credit latent attention for this price war. The founder's own words are more general: costs had fallen while the company explored new designs. V2 also had [experts](10-giant-moe.md), blocks of which each token uses only a few, and 8-bit weights, all at once.
 
 **The clean link came in August 2024.** DeepSeek cut the price of text it had seen before from $0.14 to $0.014. Its [page](https://api-docs.deepseek.com/news/news0802/) gives the reason by name: ["the MLA architecture in DeepSeek V2"](https://api-docs.deepseek.com/news/news0802/). Small notes can be kept on cheap disks.
 
@@ -90,9 +90,11 @@ Shazeer's path crossed large sums, but not because of this paper. The company th
 
 ![Bar chart of numbers stored for each token: Llama 3.1 70B 163,840, DeepSeek-V2 34,560, DeepSeek V4.1 Flash 1,600.](../../assets/charts/mem-sizes.svg)
 
-**Figure 5. A hundredfold in two years.** Source: published model settings, 2024 to 2026.
+**Figure 5. A hundredfold in two years, most of it from storing notes in 4 layers of 40.** Source: published model settings, 2024 to 2026.
 
-**Reading only what matters.** The newest designs add a second idea: look up a chosen part of the notes, not all of them. None of the 20 most used open models of December 2026 uses latent attention alone. Several keep it as the storage under such a selection.
+The first step in this picture is compression: 4.7 times. The second is a third idea. DeepSeek V4.1 Flash keeps growing notes in only 4 of its 40 layers. Each request also needs a fixed amount of short-range notes, which the picture leaves out.
+
+**Reading only what matters.** The newest designs add one more idea: look up a chosen part of the notes, not all of them. None of the 20 most used open models of December 2026 uses latent attention alone. Several keep it as the storage under such a selection.
 
 **The first idea came back.** DeepSeek V4, Mistral 5 and MiniMax M4 again use one shared set, but a wider one. MiniMax found that one head of 256 numbers does as well as two of 128. The 2019 design had been right, and too narrow.
 

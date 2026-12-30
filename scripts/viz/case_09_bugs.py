@@ -71,7 +71,7 @@ def blind():
 def outside():
     b = lambda k: K.bench("e09-bm-ml-" + k); p2 = Q.MAY[0][0] / Q.MAY[0][1] * 100
     P = [("Before\n4 March", b("before"), Q.SPRING[0][1], C.WAIT), ("4 March to 7 April\ntwo admitted faults", b("lowered"), Q.SPRING[1][1], C.WAIT), ("21 April\nto 22 May", p2, Q.MAY[0][1], C.WAIT), ("23 to 27 May\nnobody explained it", b("may"), Q.MAY[1][1], C.BAD)]
-    fig, ax = K.figure("An outside daily test missed the admitted faults and found an unexplained one", "Share of coding tasks solved by Claude Code, 2026. Lines: 95% range", h=4.3, left=.07, bottom=.2, right=.97, top=.77)
+    fig, ax = K.figure("The daily test saw nothing in two faults, then an unexplained drop", "Share of coding tasks solved by Claude Code, 2026. Lines: 95% range", h=4.3, left=.07, bottom=.2, right=.97, top=.77)
     for i, (n, v, m, c) in enumerate(P):
         x = i + (.35 if i > 1 else 0); e = 196 * (v / 100 * (1 - v / 100) / m) ** .5
         ax.bar(x, v, width=.6, color=c); ax.plot([x, x], [v - e, v + e], color=C.INK, lw=1.6); ax.text(x + .07, v + e + 1.5, f"{v:.1f}%", ha="center", fontweight="bold")

@@ -28,7 +28,7 @@ def design():
 
 
 def simulated():
-    fig, ax = K.figure("The famous 525% is one of four results, and the best one", "More requests inside the time limits, by length of prompt. Simulated prompts, model with random weights", h=4.0, left=.05, bottom=.17, right=.97, top=.78); say = []
+    fig, ax = K.figure("The famous 525% is one of four results, and the best one", "More requests inside the time limits, by length of prompt. Simulated prompts, dummy model", h=4.0, left=.05, bottom=.17, right=.97, top=.78); say = []
     for i, (n, (m, v, f)) in enumerate(T.SIMULATED.items()):
         g = 100 * (m / v - 1); ax.bar(i, g, width=.58, color=C.COMPUTE); ax.text(i, g + 12, f"+{g:.0f}%", ha="center", fontweight="bold"); say.append(f"{n},000 tokens: +{g:.0f}%")
     ax.set_xticks(range(4), [f"{n},000 tokens" for n in T.SIMULATED]); ax.set_ylim(0, 620); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
@@ -42,7 +42,7 @@ def limits():
         ax.bar(i - .19, v, width=.34, color=C.WAIT); ax.bar(i + .19, m, width=.34, color=C.GOOD); ax.text(i - .19, v + 2, f"{v:.0f}%", ha="center"); ax.text(i + .19, m + 2, f"{m:.0f}%", ha="center", fontweight="bold"); say.append(f"{n} ms: {v}% and {m}%")
     ax.set_xticks(range(4), [f"{n} ms" for n in T.IN_TIME]); ax.set_ylim(0, 114); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=l) for c, l in ((C.WAIT, "vLLM 0.5.1"), (C.GOOD, "Mooncake"))], loc="upper left", bbox_to_anchor=(.02, .85), ncols=2, fontsize=10)
-    K.save(fig, "charts/moon-limits.svg", "Source: Mooncake, FAST 2025, figure 1, grade C: 16 servers on each side, real arrival times, model with random weights.", "Share of requests inside the limit", "; ".join(say))
+    K.save(fig, "charts/moon-limits.svg", "Source: Mooncake, FAST 2025, figure 1, grade C: 16 servers on each side, real arrival times, dummy model.", "Share of requests inside the limit", "; ".join(say))
 
 
 def pool():
@@ -57,7 +57,7 @@ def pool():
 
 def traffic():
     t = R["chat"]["traffic"]; x = list(range(len(t))); y = [100 * v for v in t.values()]
-    fig, ax = K.figure("Faster servers made the cache worse", "Share of the input found in the same store as each server handles more requests. Our model with the chat trace", h=4.0, left=.08, bottom=.19, right=.95, top=.80)
+    fig, ax = K.figure("In our model, faster servers find less in the same store", "Share of the input found in the same store as each server handles more requests. Our model with the chat trace", h=4.0, left=.08, bottom=.19, right=.95, top=.80)
     ax.plot(x, y, "-o", color=C.MEMORY, lw=2.6, ms=8)
     for a, b in zip(x, y):
         ax.text(a, b + 2.4, f"{b:.0f}%", ha="center", fontweight="bold")

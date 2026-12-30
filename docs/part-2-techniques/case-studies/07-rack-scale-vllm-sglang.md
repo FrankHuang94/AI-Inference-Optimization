@@ -4,15 +4,15 @@
 
 ## The short version
 
-- In eighteen months, SGLang reported gains of 2.7, 4.8 and 25 times on NVIDIA's racks. vLLM reported 4.6, 7.9 and 58. All the headline ratios rebuild from published numbers.
+- In eighteen months, SGLang reported gains of 2.7, 4.8 and 25 times on NVIDIA's racks. vLLM reported 4.6, 7.9 and 58. The first five of these six ratios rebuild from published numbers. The 58 compares NVIDIA's next rack with an old result. Against vLLM's own newer one we get 8.4 ([page 3.1](../../part-3-frameworks/deep-dives/3.01-vllm.md)).
 - None of them says what the *rack* gave. Each mixes a faster chip, smaller numbers, new code and a new way to share the work.
-- **Taken apart, the answer changes with the speed.** In SGLang's own test, with slow users, the rack added nothing beyond a faster, larger chip. In an outside test with faster users, it was the largest step: 7.8 times.
-- **The answer also changes with the rival.** Against servers that already use every trick, those 7.8 times shrink to 1.1.
+- **Taken apart, the answer depends on where you cut.** SGLang had already spread the model over 72 chips in ordinary servers. After that the rack added nothing visible beyond a faster, larger chip. An outside test has no such step. There the rack step gives 7.8 times, and it contains the split and the spreading, too.
+- **It also changes with the speed and the rival.** In the outside test the step falls from 7.8 times at 45 tokens a second to less than 1 at 90. Against servers that already use every trick, with another engine, it is 1.1.
 - So "what does a rack give?" has no answer without two more facts: the speed that was promised, and what the servers were doing before.
 
 ## The organization and its workload
 
-Two open projects tell this story. SGLang came out of the LMSYS community and is now backed by the company RadixArk. vLLM's posts come from engineers at Meta, NVIDIA and Inferact. **NVIDIA staff appear among the authors or in the thanks of every post.** The maker of the rack had a part in every number from the projects.
+Two open projects tell this story. SGLang came out of the LMSYS community and is now backed by the company RadixArk. vLLM's posts come from engineers at Meta, NVIDIA and Inferact. **NVIDIA staff appear among the authors or in the thanks of every post about a rack.** The maker had a part in those numbers.
 
 The model is DeepSeek R1 at first, and later its successors. It is an *expert model*: each token uses only a few of many blocks of weights ([card 2.9](../cards/2.09-moe-serving.md)).
 
@@ -37,7 +37,7 @@ A chip that writes must fetch the experts from its memory in every step. With fe
 Three things are easy to miss.
 
 - **The first step, 5.2 times, happened on the old chip.** It came from splitting reading from writing and spreading the experts over 72 chips in ordinary servers.
-- **At equal numbers of users the rack gave about 2 times.** Its chip has memory that is 2.4 times as fast. So the network added nothing visible here.
+- **At equal numbers of users the rack gave about 2 times.** Its chip has memory that is 2.4 times as fast. By our reading the network added nothing visible here. SGLang's post counts it among the reasons, without a separate number.
 - **The path is about more users, not faster answers.** Output rose 25 times, users for each chip 22 times, and the speed for each user 1.14 times. Everyone still read along at about 10 tokens a second.
 
 **vLLM** took a shorter road. On the older H200 it went from about 1,500 to 2,200 tokens a second with [code and wide groups](https://vllm.ai/blog/2025-12-17-large-scale-serving). Its [first result on the new chip](https://vllm.ai/blog/2026-02-03-dsr1-gb200-part1) was 10,108, or 4.6 times more. That test used only 8 writing chips, not a rack. At SGLang's text lengths it reached 84% of SGLang's figure with 48. **At slow speeds a small group is enough.**
@@ -60,7 +60,9 @@ Three things are easy to miss.
 
 ![Bars of all tokens a second for each chip: H200 server 271, B200 server 491, GB200 rack 3,850, the same in 4 bits 6,712, GB300 rack 6,951. Steps 1.8, 7.8, 1.7 and 1.0 times.](../../assets/charts/rack-ladder.svg)
 
-**Figure 3. Here the rack was the largest step.** Source: InferenceX, January and February 2026, grades A and B.
+**Figure 3. Here the rack step was the largest, because it also contains the split and the spreading.** Source: InferenceX, January and February 2026, grades A and B.
+
+**Counted the same way, the two ladders nearly agree.** For chip, split, spreading and rack together SGLang's path gives 5.2 × 2.18 = 11 times, and the outside test 1.8 × 7.8 = 14.
 
 The product is 25.6. SGLang and NVIDIA [published "25x"](https://www.lmsys.org/blog/2026-02-20-gb300-inferencex) from the same data. That number sits at the top of the range. At 60 tokens a second the whole ladder gives 20, and at 75 only 6.
 
@@ -68,32 +70,33 @@ The product is 25.6. SGLang and NVIDIA [published "25x"](https://www.lmsys.org/b
 
 **Figure 4. The gain depends on the speed that was promised.** Source: InferenceX, January to March 2026, grade B.
 
-![Bars for the gain of the rack at 45 tokens a second: 7.8 times against servers in 8 bits, 3.9 against servers in 4 bits, 1.1 against servers in 4 bits that also guess ahead.](../../assets/charts/rack-credit.svg)
+![Bars for the gain of the rack at 45 tokens a second: 7.8 times against servers in 8 bits, 3.9 against servers in 4 bits, both with SGLang. With TensorRT-LLM 1.8 in 4 bits, and 1.1 when both sides also guess ahead.](../../assets/charts/rack-credit.svg)
 
-**Figure 5. It also depends on what the server was already doing.** Source: InferenceX, January to March 2026, grade B.
+**Figure 5. It also depends on the engine, and on what the server was already doing.** Source: InferenceX, January to March 2026, grade B.
 
-This corrects an impression from [card 2.10](../cards/2.10-parallelism-rack-scale.md). There, SGLang's 4.8 times came apart into a faster chip, better code and smaller numbers, with nothing left for the network. That is right for slow users. It is not a rule.
+This corrects an impression from [card 2.10](../cards/2.10-parallelism-rack-scale.md). There, SGLang's 4.8 times came apart into a faster chip, better code and smaller numbers, with nothing left for the network. That is right for slow users, and for a path on which the experts had been spread before. It is not a rule.
 
 | Claim | Conditions | Rebuilt | Grade |
 |---|---|---|---|
 | 4.8×, SGLang, September 2025 | GB200 against H100, 2,000 in, 100 out, about 10 tokens/s for each user, writing chips only | 4.81 | D |
-| 25×, SGLang and NVIDIA, February 2026 | GB300 against H200, 1,024 in and out, 45 tokens/s | 25.6 | D; data A and B |
+| 25×, SGLang and NVIDIA, February 2026 | GB300 against H200, 1,024 in and out, 50 tokens/s by the post's text | 25.8 at 50, 25.6 at 45 | D; data A and B |
 | 4.6×, vLLM, February 2026 | 8 GB200 chips against H200 | 4.59 | D |
-| 7.9×, vLLM, October 2026 | GB300 rack against one server, coding sessions | 7.91 | C |
+| 58×, vLLM, November 2026 | Vera Rubin rack against an October result on a GB300 rack, 387 tokens/s | Not rebuilt; 8.4 against a newer run | D |
+| 7.9×, vLLM, October 2026 | GB300 rack against one server, coding sessions; engine version not stated | 7.91 | D |
 
-vLLM's 7.9 even undersells itself. It compares the rack with a slower point of the server's curve. But the post's own table also shows a cost. The slowest tenth of users waited 8 seconds for the first word, against 0.3 on the server.
+vLLM's 7.9 compares the rack with a slower point of the server's curve. At equal speed the same comparison gives 10. But the server code moved fast. Against vLLM's server result of November the rack gives 3.4 times. The post's own table also shows a cost. The slowest tenth of users waited 8 seconds for the first word, against 0.3 on the server.
 
 ## Checking the arithmetic
 
-**All four rebuild. That proves little.** A chain of steps along one path always multiplies to its end point, because each step is divided by the one before. It becomes evidence only when single steps are measured apart and still fit. We found one such case. Three reading kernels, added one at a time, gave 1.199 × 1.028 × 1.156 = **1.425**, exactly as published.
+**Most rebuild. That proves little.** A chain of steps along one path always multiplies to its end point, because each step is divided by the one before. It becomes evidence only when single steps are measured apart and still fit. We found one such case. Three reading kernels, added one at a time, gave 1.199 × 1.028 × 1.156 = **1.425**, exactly as published.
 
-**The same tests can say 1.3 or 3.3.** InferenceX ran two versions of vLLM, three months apart, on the same rack with the same layouts.
+**The same tests can say 1.3 or 3.2.** InferenceX ran two versions of vLLM, three months apart, on the same rack with the same layouts.
 
-![Two falling curves of output against speed for vLLM 0.20.0 and 0.25.1. At 256 users output rises 1.3 times. At 30 tokens a second for each user it rises 3.3 times.](../../assets/charts/rack-curves.svg)
+![Two falling curves of output against speed for vLLM 0.20.0 and 0.25.1. At 256 users output rises 1.3 times. At 30 tokens a second for each user it rises 3.2 times.](../../assets/charts/rack-curves.svg)
 
 **Figure 6. Equal users or equal speed: two right answers.** Source: InferenceX, April and July 2026, grade A.
 
-At equal users the new version makes 4% to 33% more. At equal speed it makes 3.3 times as much, because the curve is steep there. The new version also *lengthened* the wait for the first word at every load tested.
+At equal users the new version makes 4% to 35% more. At equal speed it makes 3.2 times as much, because the curve is steep there. The new version also *lengthened* the wait for the first word at every load tested.
 
 **A second trap is which chips are counted.** SGLang and vLLM divide by the writing chips. With 2,000 tokens in and 100 out, one writer needs about ten readers beside it. For the whole system the gain over H100 is about 4, not 4.8.
 
@@ -131,5 +134,5 @@ The nearest semiconductor comparison is a new process node, where engineers spli
 - [D] SGLang (2025-05-05, 2025-06-16, 2025-09-25). <https://www.lmsys.org/blog/2025-09-25-gb200-part-2/>
 - [D] SGLang and NVIDIA (2026-02-20). <https://www.lmsys.org/blog/2026-02-20-gb300-inferencex>
 - [D] vLLM (2025-12-17 and 2026-02-03). <https://vllm.ai/blog/2026-02-03-dsr1-gb200-part1>
-- [C] vLLM (2026-10-23). <https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep>
+- [D] vLLM (2026-10-23). <https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep>
 - [A, B] InferenceX (2025-09 to 2026-11). Rows `e07-cv-…` in `data/curves.csv`; arithmetic in `scripts/calc/rack_ladder.py`

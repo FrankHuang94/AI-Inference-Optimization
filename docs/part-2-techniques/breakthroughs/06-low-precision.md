@@ -6,7 +6,7 @@
 
 ## The problem before
 
-In 2022 the largest open models had 175 billion weights. Stored in 16 bits, that is about 350 GB. The largest AI chip then had 80. A machine that could run such a model cost ["$150,000"](https://digital.lib.washington.edu/researchworks/bitstreams/63e54e0c-bcaa-42e8-b164-5a8e4db7a715/download) or more, one researcher wrote later.
+In 2022 the largest open models had 175 billion *weights*, the numbers that a model has learned. Stored in 16 bits, that is about 350 GB. NVIDIA's largest chip then had 80. Even a model with 70 billion weights needed servers that ["start at $150,000"](https://digital.lib.washington.edu/researchworks/bitstreams/63e54e0c-bcaa-42e8-b164-5a8e4db7a715/download), one researcher wrote in 2024.
 
 Everyone knew that fewer bits would help. For small models it worked. For the giants it failed badly. A 175-billion model that answered 72% of a set of tests in 16 bits answered **32%** in plain 8 bits, close to guessing.
 
@@ -20,7 +20,7 @@ Everyone knew that fewer bits would help. For small models it worked. For the gi
 
 **Hobbyists.** Georgi Gerganov put [llama.cpp](https://changelog.com/podcast/532) online on 10 March 2023. The first note said that it "was hacked in an evening". The goal was to run a model in 4 bits on a MacBook.
 
-**Chip makers.** IBM, Graphcore, and then NVIDIA with Arm and Intel proposed an 8-bit number with a floating point. NVIDIA built it into the H100, announced in March 2022.
+**Chip makers.** IBM had proposed an 8-bit number with a floating point, one that can stand for very large and very small values. NVIDIA announced the H100 with such numbers in March 2022. Later that year Graphcore published its own version, and NVIDIA, Arm and Intel a joint one.
 
 ## The insight
 
@@ -28,7 +28,7 @@ Everyone knew that fewer bits would help. For small models it worked. For the gi
 
 **Figure 2. A few giant values ruined the scale for all the others.** Source: LLM.int8(), August 2022, simplified.
 
-Eight bits give 256 steps. The largest value sets how far apart the steps are. Large models hide a few values that are far bigger than the rest. With them on the scale, everything else falls on two or three steps.
+Eight bits give 256 steps. The largest value sets how far apart the steps are. While a large model reads, a few of the values it works out are far bigger than the rest. With them on the scale, everything else falls on two or three steps.
 
 **So deal with the giants separately.** LLM.int8() keeps them in 16 bits. SmoothQuant moves them into the weights beforehand. AWQ finds the 1% of weights that matter most and protects them.
 
@@ -36,11 +36,11 @@ The later step to 4 bits uses the same thought in another form. **Give each smal
 
 ## Why others had missed it
 
-**The models were too small.** The LLM.int8() paper says that earlier methods had been studied on models below 350 million weights. The giants become regular only near 6.7 *billion*. Nobody could see the problem on a small model.
+**The models were too small.** The LLM.int8() paper says that earlier methods had been studied on models below 350 million weights. The giants become regular only near 6.7 *billion*. On small models it did little harm.
 
 One team had come close. In May 2021 [BERT Busters](../cards/2.06-quantization.md) found that a handful of channels with extreme values carry a language model. It was about damage, not about saving memory.
 
-**And the topic was dull.** Dettmers [describes](https://timdettmers.com/2022/08/17/llm-int8-and-emergent-features/) testing two ways to present the work at a conference. Quantization was like printers: "Nobody cares about printers." The odd giants made people listen.
+**And the topic seemed dull,** in the view of one author. Dettmers [describes](https://timdettmers.com/2022/08/17/llm-int8-and-emergent-features/) testing two ways to present the work at a conference. Quantization was like printers: "Nobody cares about printers." The odd giants made people listen.
 
 ## The original result
 
@@ -90,7 +90,7 @@ GPTQ and AWQ live on for older chips and home use. None of the ten 4-bit models 
 
 **The companies beside the papers were sold.** Alistarh's name on the GPTQ paper already carries a second address, Neural Magic. Red Hat bought it in January 2025 and gave no price. An author of AWQ helped to found Eigen AI. [Nebius](https://nebius.com/newsroom/nebius-agrees-to-acquire-eigen-ai-strengthening-nebius-token-factory-as-a-frontier-inference-platform) announced its purchase at about $643 million, and shows $331 million in its accounts.
 
-**The free tools stayed free.** Dettmers' library is installed about four million times a month. We found no income from it.
+**The free tools stayed free.** Dettmers' library is downloaded about four million times a month, much of it by machines. We found no income from it.
 
 ## What replaced or improved it
 

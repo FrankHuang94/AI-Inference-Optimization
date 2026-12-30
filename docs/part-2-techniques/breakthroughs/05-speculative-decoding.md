@@ -42,7 +42,7 @@ They had it in their hands.
 
 **Figure 3. Five years early: how often the paper of 2018 was cited.** Source: `data/citations.csv`, read in December 2026.
 
-**Google did not know its own paper.** The first version of the 2022 work names only the grammar paper. The 2018 work from Google Brain is missing. It was added in the second version, in May 2023.
+**Google's second paper did not cite its first.** The first version of the 2022 work names only the grammar paper. The 2018 work from Google Brain is missing. It was added in the second version, in May 2023.
 
 **It asked for a sacrifice.** In 2018 the speed needed a retrained model and cost some quality. With the model left alone, each run kept fewer than two words on average.
 
@@ -54,15 +54,15 @@ Our reading, not proven: in 2018 models were small. The pain was small, too.
 
 ## The original result
 
-Google's test used a model with 11 billion weights on one chip, for one user. The six settings gave **1.7 to 3.4 times**. DeepMind's, with 70 billion weights on 16 chips, gave 1.9 to 2.5 times. Both are grade C, because conditions are missing.
+Google's test used a model with 11 billion weights on one chip, for one user. Twelve settings gave **1.4 to 3.4 times**. When the model always took its top word, it was 1.7 to 3.4. When it chose by odds, the case that needs the new rule, it was 1.4 to 2.6. DeepMind's, with 70 billion weights on 16 chips, gave 1.9 to 2.5 times. Both are grade C, because conditions are missing.
 
-The catch was printed in the same paper. The method does [not help](https://arxiv.org/abs/2211.17192) when no spare computing power is available. A busy server has none. An outside test at 128 users found 1.2 times.
+The catch was printed in the same paper. The method does [not help](https://arxiv.org/abs/2211.17192) when no spare computing power is available. A busy server has none. An outside test of a newer kind of guesser, with 128 requests at once on one H100, found 1.2 times ([card 2.7](../cards/2.07-speculative-decoding.md), grade A).
 
 ## How it spread
 
 ![Timeline: 2018 paper, grammar in June 2021, a separate guesser in March 2022, Google in November 2022, DeepMind in February 2023, Hugging Face in May 2023, Together AI in November 2023, vLLM in April 2024, Google's AI Overviews and DeepSeek V3 in December 2024, and Inco AI's money in December 2026.](../../assets/svg/guess-timeline.svg)
 
-**Figure 4. Four quiet years, then every engine in eighteen months.** Source: `data/milestones.csv`, 2018 to 2026.
+**Figure 4. Four quiet years, then most engines within about two years.** Source: `data/milestones.csv`, 2018 to 2026.
 
 **Which product had it first?** Nobody can say. In December 2024 Google wrote that it had used it in a number of products, without dates. The first dated service that we found and that names its method is Together AI's, in November 2023.
 
@@ -76,11 +76,11 @@ The catch was printed in the same paper. The method does [not help](https://arxi
 
 ## Who made money
 
-![Four boxes. Google saves machines, amount not public. Together AI, co-authors of Medusa, cut large models to 0.90 dollars in November 2023. Inco AI, founded by the DFlash team, raised a 45 million dollar seed in December 2026. Sellers ask up to ten times the price for fast tiers.](../../assets/svg/guess-money.svg)
+![Four boxes. Google saves machines, amount not public. Together AI, co-authors of Medusa, cut large models to 0.90 dollars in November 2023. Inco AI, founded by the DFlash team, raised a 45 million dollar seed in December 2026. Xiaomi asks ten times its normal price for a fast tier, others two to four.](../../assets/svg/guess-money.svg)
 
 **Figure 5. The authors of the idea are not the ones who earned from it.** Source: company posts, 2023 to 2026, grade D.
 
-We found no sign that any author of the papers from 2018 to 2022 earned directly from the idea. The clearest business today is the **fast tier**. Some sellers ask up to ten times the normal price for more speed, and guessing ahead is part of how they deliver it.
+We found no sign that any author of the papers from 2018 to 2022 earned directly from the idea. The clearest business today is the **fast tier**. Xiaomi asks ten times its normal price for its fast version, and says that an earlier one used guessing. OpenAI, Anthropic, Moonshot and Fireworks ask two to four times. Their price pages do not say how they reach the speed.
 
 ## What replaced or improved it
 

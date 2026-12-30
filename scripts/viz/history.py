@@ -153,7 +153,7 @@ def cache_price():
 
 LAG = [("Latent attention", "h-mla24", "h-mla24", "DeepSeek-V2", 1), ("Sparse attention", "h-dsa25", "h-dsa25", "DeepSeek-V3.2-Exp", 1), ("Automatic prefix reuse", "h-radixattention23", "h-sglang24", "SGLang", 1), ("Grouped-query attention", "h-gqa23", "h-llama2-23", "Llama 2", 0),
        ("Chunked reading", "h-sarathi23", "h-mii23", "DeepSpeed-MII", 0), ("Guessing ahead, exact", "ms-sd-lev22", "ms-sd-hf23", "Transformers", 0), ("Continuous batching", "h-orca22", "h-tgitag23", "TGI", 0), ("Guessing by load", "ms-sd-smartspec24", "V28", "vLLM", 2),
-       ("Reading apart from writing", "h-pope22", "c28-ms-vllm-pd24", "vLLM", 0), ("Shared keys (multi-query)", "h-mqa19", "h-falcon23", "Falcon", 0)]
+       ("Reading apart from writing", "h-pope22", "c28-ms-vllm-pd24", "vLLM", 0), ("Shared keys (multi-query)", "h-mqa19", "b01-ms-santacoder23", "SantaCoder", 0)]
 
 
 def lag():
@@ -162,7 +162,7 @@ def lag():
     ms = {m["milestone_id"]: m["date"] for m in K.rows("milestones.csv")} | {"V28": "2026-08-26"}      # vLLM 0.28.0 on PyPI, see data/calc/vllm_releases.csv
     assert any(r["version"].startswith("0.28.0") and r["date"].startswith("2026-08-26") for r in csv.DictReader((K.ROOT / "data/calc/vllm_releases.csv").open()))
     v = [(n, (dt.date.fromisoformat(ms[b]) - dt.date.fromisoformat(ms[a])).days / 30.44, w, own) for n, a, b, w, own in LAG]; v.sort(key=lambda q: -q[1])
-    fig, ax = K.figure("From paper to open code: anything from the same day to 43 months", "Months from the first paper found to the first tagged open release or open model found", h=5.4, left=.28, bottom=.14, right=.95, top=.79)
+    fig, ax = K.figure("From paper to open code: anything from the same day to 38 months", "Months from the first paper found to the first tagged open release or open model found", h=5.4, left=.28, bottom=.14, right=.95, top=.79)
     for i, (n, x, w, own) in enumerate(v[::-1]):
         ax.barh(i, max(x, .25), height=.56, color=(C.INK2, C.GOOD, C.TINT[C.GOOD])[own], edgecolor=C.GOOD if own else C.INK2, lw=1); ax.text(x + .8, i, f"{x:.0f}, {w}", va="center", fontweight="bold", fontsize=10.5)
     ax.set_yticks(range(len(v)), [q[0] for q in v[::-1]]); ax.set_xlim(0, 54); ax.grid(axis="y", visible=False)

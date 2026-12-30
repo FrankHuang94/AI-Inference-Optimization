@@ -43,7 +43,7 @@ def lengths():
 
 def spread():
     P, E, M, X = C.COMPUTE, C.GOOD, C.MONEY, C.BAD
-    column_timeline("svg/think-timeline.svg", "Three years from a prompt trick to most of the traffic", "Blue: paper. Green: product or open model. Orange: money.", "Timeline from November 2021 to February 2026.",
+    column_timeline("svg/think-timeline.svg", "Four years from a prompt trick to most of the tokens on one marketplace", "Blue: paper. Green: product or open model. Orange: money.", "Timeline from November 2021 to February 2026.",
                     [("b11-ms-scratchpad21", "Scratchpads", P), ("b11-ms-cot22", "Chain of thought", P), ("b11-ms-react22", "ReAct: think and act in turn", P), ("b11-ms-sweagent24", "SWE-agent repairs software", P), ("b11-ms-snell24", "When thinking beats size", P), ("h-o1-24", "OpenAI o1", E),
                      ("b11-ms-qwq24", "Alibaba QwQ, open weights", E), ("h-r1-25", "DeepSeek R1, open weights", E), ("b11-ms-crash25", "NVIDIA loses 17% in a day", M), ("h-claudecode25", "Claude Code", E), ("b11-ms-codexcli25", "OpenAI Codex CLI", E), ("h-agentcross26", "Agents pass people on OpenRouter", E)],
                     "Source: data/milestones.csv: papers, launches and market data, 2021 to 2026.")
@@ -51,7 +51,7 @@ def spread():
 
 def winners():
     near_misses("svg/think-winners.svg", "Some techniques became vital, and some lost their point", "What long thoughts and loops changed for the software that serves models", "Table: prefix caching gained most; speculation gained with long answers; routing by cache gained for agents and not for long answers; switching models in a session lost; fetching files in advance lost; tests with random text lost.",
-                [("Gained most", "Prefix caching", "Each call repeats the whole history", "Agents' share from the cache: 55% to 91% in 2026"), ("Gained", "Guessing ahead", "Long answers are slow to write", "Built into DeepSeek V3 and most models since"), ("Depends", "Routing by cache", "Helps loops, not long answers", "The same router: 1.33 times, and 0.95 at worst"), ("Lost", "Switching models in a session", "The new model has no notes", "8% found after a switch, against 55%"), ("Lost", "Fetching files in advance", "An agent looks for itself", "3.8% against 12.5% of real bugs solved"), ("Lost", "Tests with random text", "They hide reuse", "InferenceX added recorded sessions in 2026")],
+                [("Gained most", "Prefix caching", "Each call repeats the whole history", "Agents' share from the cache: 55% to 91% in 2026"), ("Gained", "Guessing ahead", "Long answers are slow to write", "Built into DeepSeek V3 and most models since"), ("Depends", "Routing by cache", "Helps loops, not long answers", "In the middle 1.33 times for loops, 1.04 for long answers"), ("Lost", "Switching models in a session", "The new model has no notes", "8% found after a switch, against 55%"), ("Lost", "Fetching files in advance", "An agent looks for itself", "1.3% against 12.5% of real bugs solved, same model"), ("Lost", "Tests with random text", "They hide reuse", "InferenceX added recorded sessions in 2026")],
                 "Source: cards 2.3, 2.7, 2.11 and 2.12; SWE-agent, May 2024; data/workloads.csv.", heads=("Verdict", "Technique", "Why", "One number"), cols=(108, 210, 262, 324), last=False)
 
 

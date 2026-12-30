@@ -11,7 +11,7 @@ PATH = [("H100, every layer cut over 16 chips", 536, 64, "2025-05-05"), ("H100, 
 # InferenceX's own readings, smoothed between its points, February 2026: H200 server in 8 bits, best B200 server setup in 8 bits, rack in 8 bits, rack in 4 bits, GB300 rack in 4 bits
 READ = {45: (271, 491, 3850, 6712, 6951), 50: (259, 467, 3373, 5658, 6670), 60: (235, 407, 1659, 4210, 4616), 75: (176, 272, 333, 920, 1043), 90: (94, 190, 117, 440, 445)}
 SPEEDS = tuple(READ)
-CREDIT = [("Servers in 8 bits", 491, 3850), ("Servers already in 4 bits", 1701, 6712), ("Servers in 4 bits that also guess ahead", 10854, 12224)]      # at 45 tokens/s; the last row is TensorRT-LLM on both sides
+CREDIT = [("SGLang, servers in 8 bits", 491, 3850), ("SGLang, servers in 4 bits", 1701, 6712), ("TensorRT-LLM, both in 4 bits", 5902, 10450), ("TensorRT-LLM, both also guess ahead", 10854, 12224)]      # at 45 tokens/s; the third row by a straight line between points, rows c210-cv-r1-b200-none and -gb200-none in data/curves.csv
 
 
 def at(curve, speed):

@@ -23,7 +23,7 @@ def before_after():
             for k in range(per):
                 s.circle(a + 8 + (k % 5) * 7.6, b + 9 + (k // 5) * 8, 2.6, C.GOOD)
         s.text(x, y + 142, label, 12.5, C.INK2, maxw=432)
-    two_panels("svg/experts-before-after.svg", "Do not fit the model to the server. Let all users meet at the same experts", "Each blue box is one expert. Green dots are tokens that it handles in one step", "Before: on one server with few users each expert gets one token in a step. After: with experts spread over many servers and all users together, each expert gets hundreds.",
+    two_panels("svg/experts-before-after.svg", "Do not fit the model to the server. Let all users meet at the same experts", "Each blue box is one expert. Green dots are the tokens it gets in one step; on the right one dot stands for about ten", "Before: on one server with few users each expert gets one token in a step. After: with experts spread over many servers and all users together, each expert gets hundreds.",
                ("Before: one server, 32 tokens in a step", lambda s, x, y: crowd(s, x, y + 8, 16, 1, 0, "All 256 experts must be fetched from memory. Each one works on about one token."), "Much fetching, little work", C.BAD),
                ("After: many servers as one, 8,192 tokens", lambda s, x, y: crowd(s, x, y + 8, 16, 25, 0, "Each chip holds only a few experts. Each expert gets about 256 tokens."), "One fetch serves hundreds of tokens", C.GOOD), "Source: schematic, this repo; numbers for DeepSeek V3, 256 experts in a layer, 8 used for each token.", h=370)
 
@@ -37,7 +37,7 @@ def tokens():
 
 
 def misses():
-    near_misses("svg/experts-near-misses.svg", "The cure was printed in 2017. Serving had no use for it for eight years", "Who had the idea, and what they wrote about using it", "Table: Google 2017, GLaM 2021, Switch, DeepSpeed-MoE 2022, vLLM December 2023, DeepSeek 2025.",
+    near_misses("svg/experts-near-misses.svg", "The cure was printed in 2017. No public service showed it at work for eight years", "Who had the idea, and what they wrote about using it", "Table: Google 2017, GLaM 2021, Switch, DeepSpeed-MoE 2022, vLLM December 2023, DeepSeek 2025.",
                 [("Jan 2017", "Google, Shazeer and others", "Names the problem of the shrinking batch and pools tokens in training", "Written text comes one token at a time"), ("Jan 2021", "Google, Switch", "One expert for each token", "Advises to shrink the model before use"), ("Dec 2021", "Google, GLaM", "Serving with experts over many devices", "Costs more when the traffic is low"),
                  ("Jan 2022", "Microsoft, DeepSpeed-MoE", "Shows that output for each chip can rise with more chips. Code opened in ten weeks", "Hardly any large open expert model to serve"), ("Dec 2023", "vLLM", "Puts whole experts on different chips for Mixtral", "Runs every token through every expert; dropped after seven weeks"), ("March 2025", "DeepSeek", "Shows 144 chips writing as one, in a live service", "A model, the traffic and the code together")],
                 "Source: papers and tagged code in data/milestones.csv, rows b10 and c29. The last column is our reading.")
@@ -52,12 +52,12 @@ def spread():
 
 
 def misjudged():
-    CC.hbars("charts/experts-misjudged.svg", "A specialist was thirty times too low", "Written tokens a second for one server with eight H800", [("A seller's estimate, February 2025", 289, C.BAD), ("DeepSeek's average day, March 2025", 8575, C.GOOD)], "Source: press reports on Luchen's founder, grade E; DeepSeek Day 6, grade C, all servers counted. Our division of daily totals.", fmt="{:,.0f}", left=.36, h=2.6)
+    CC.hbars("charts/experts-misjudged.svg", "A specialist was thirty times too low", "Written tokens a second for one server with eight H800", [("A seller's estimate, February 2025", 100e9 / 4000 / 86400, C.BAD), ("DeepSeek's average day, March 2025", 168e9 / 226.75 / 86400, C.GOOD)], "Source: press reports on Luchen's founder, grade E; DeepSeek Day 6, grade C. Our division: 100 billion tokens on 4,000 servers; 168 billion on 226.75.", fmt="{:,.0f}", left=.36, h=2.6)
 
 
 def money():
-    steps("svg/experts-money.svg", "Buyers gained first, the chip maker most", "Who gained from expert models that run over many machines", "Four boxes: buyers, NVIDIA, inference clouds, one seller that left.",
-          [("Buyers", "within two weeks of DeepSeek-V2, rivals cut prices by up to 97%", C.GOOD), ("NVIDIA", "sells 72-chip racks with expert models as the reason", C.MONEY), ("Inference clouds", "SiliconFlow's visits rose 30-fold with R1. It still lost money in 2025", C.MONEY), ("One seller", "Luchen ended its DeepSeek service on the day the margin was published", C.BAD)],
+    steps("svg/experts-money.svg", "Buyers gained first. How much NVIDIA gained is not public", "Who gained from expert models", "Three boxes: buyers, NVIDIA, one seller that left.",
+          [("Buyers", "fifteen days after DeepSeek-V2 went on sale, a rival cut one price by 97%", C.GOOD), ("NVIDIA", "sells 72-chip racks with expert models as the reason", C.MONEY), ("One seller", "Luchen ended its DeepSeek service on the day the margin was published", C.BAD)],
           "Source: press and company statements, May 2024 to December 2025, grades D and E.", h=236, arrows=False)
 
 

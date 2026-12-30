@@ -7,7 +7,7 @@
 ## The short version
 
 - In 2024 five sellers began to charge less for text that their model had read before. At the end of 2026 a cached token costs **between 2% and about 50% of a new one**. One seller, Cerebras, gives no discount.
-- The discount has turned into a storage product. Reading old text got cheaper. **Storing it now costs extra** at OpenAI and Anthropic, and soon at Google.
+- The discount has turned into a storage product. Reading old text got cheaper. **Storing it costs extra** at Anthropic since 2024, at OpenAI since July 2026, and at Google from January 2027.
 - Storing for a few minutes pays after one reuse. Storing for an hour or more needs two.
 - **List prices no longer rank the sellers.** At 95% reuse, a model with a list price of $1.40 costs more for its input than one with $2.00.
 - By our estimate, the cached line alone would pay for the chips at full load, for the open models where it can be checked.
@@ -30,7 +30,7 @@ A price can solve this. It tells customers what reuse is worth, and it makes the
 
 **Step 2, 2025: longer life.** Anthropic added an hour. OpenAI allowed up to 24.
 
-**Step 3, 2026: a lower price for reading, and a price for storing.**
+**Step 3, 2026: a lower price for reading, and at more sellers a price for storing.**
 
 ![Three boxes for a million input tokens: new 2.00 dollars, new and stored 2.50, seen before 0.10.](../../assets/svg/price-three.svg)
 
@@ -42,7 +42,7 @@ OpenAI shows all three steps on one page.
 
 **Figure 2. At OpenAI the discount doubled, and the free ride ended.** Source: OpenAI, 2024 to 2026, in `data/prices.csv`.
 
-What does the fee buy? A promise. With it OpenAI guaranteed a life of at least 30 minutes. Before, a hit was a matter of luck.
+What does the fee buy? A promise. With it OpenAI guaranteed the lower price for at least 30 minutes. Before, a hit was a matter of luck. Moonshot charges only for the longer hour. On older models Google rents out the store by the hour.
 
 **The menu at the end of 2026**
 
@@ -63,7 +63,7 @@ What does the fee buy? A promise. With it OpenAI guaranteed a life of at least 3
 | Technique | Role here |
 |---|---|
 | [2.3 Prefix caching](../cards/2.03-prefix-caching.md) | What is being sold |
-| [2.2 Efficient attention](../cards/2.02-efficient-attention.md) | Small notes make 2% possible |
+| [2.2 Efficient attention](../cards/2.02-efficient-attention.md) | Small notes make a very low price easier |
 | [2.5 Offloading](../cards/2.05-kv-cache-offloading.md) | Cheap drives make long life possible |
 | [2.11 Routing](../cards/2.11-scheduling-routing.md) | A promise of a hit needs the right server |
 
@@ -97,9 +97,9 @@ In whole numbers that is one reuse for a few minutes, and two for an hour or mor
 
 **Figure 5. At full load, cached tokens alone would pay for the chips.** Source: our estimate, December 2026, grade E.
 
-**The input that carries this is the chip, always busy, at $4.52 an hour.** At a managed price of $15.79 the first model would lose money on the cached line. Idle time, staff and research are left out.
+**The input that carries this is the chip, always busy, at $4.52 an hour.** That is a three-year contract price for NVIDIA's B300. Three of the four tests ran on GB300 racks, which cost more. At a managed GB300 price of $15.79 both DeepSeek models would lose money on the cached line at off-peak prices. Idle time, staff and research are left out.
 
-**The price does not follow the size of the notes.** For each gigabyte of notes, sellers ask between $0.0002 and $0.012. That is 54 times apart. They set a share of their input price, not a cost.
+**The price does not follow the size of the notes.** For each gigabyte of notes MiniMax asks $0.00022 with its M3.1 Flash, and Moonshot $0.0118 with Kimi K3.1 Pro. That is about 55 times apart, if every number takes one byte. They set a share of their input price, not a cost.
 
 For *closed* models none of this can be checked. No maker says how large its notes are.
 
@@ -107,19 +107,19 @@ For *closed* models none of this can be checked. No maker says how large its not
 
 - Hit rates by seller, and how many stored texts are never read again.
 - The size of the notes of any closed model.
-- Why storing costs 1.25 times at nearly every seller.
+- Why storing costs exactly 1.25 times at Anthropic, at OpenAI and, from January, at Google.
 - Any outside test of whether the promised lifetimes are kept.
 
 ## What others could and could not copy
 
-**The discount was copied in weeks.** The rest was not. A price of 2% needs small notes. A long life needs cheap storage. A promise needs a router that finds the right server.
+**The discount was copied in weeks.** The rest was not. A price of 2% is easier with small notes, but nothing forces a seller to pass the saving on. A long life needs cheap storage. A promise needs a router that finds the right server.
 
-**A price can also change under the customer.** Four events of 2026:
+**Costs can also change under the customer.** Four events of 2026:
 
-- **March.** Claude Code moved many calls from the one-hour store to the five-minute one, without notice. A user found it in the logs and [reported](https://github.com/anthropics/claude-code/issues/46829) 26% higher costs in March. Anthropic answered that the change was meant to make the tool cheaper, because many calls are used only once. Both can be right. An hour needs two reuses.
+- **March.** Claude Code moved many calls from the one-hour store to the five-minute one, without notice. A user found it in the logs and [reported](https://github.com/anthropics/claude-code/issues/46829) 26% higher costs in March. Anthropic answered that the change was meant to make the tool cheaper, because many calls are used only once. Both can be right. Against the five-minute store, the hour pays as soon as the text comes back once after a longer pause. For a call that is used only once it never pays.
 - **March.** A Google customer with an empty list of stores was billed for storage. We checked the sum: 3.4 million token-hours at $4.50 are $15.38, exactly the bill. The cause was never explained (user report, grade E).
 - **July.** OpenAI began to charge for storing. One team saw its reuse fall to almost nothing, until it moved the changing text out of its long instructions.
-- **August.** A new Grok model kept its list price and asked $0.50 for cached text. The model before it asks $0.30 today. For an agent with 95% reuse, that is 49% more for input.
+- **August.** A new Grok model kept the list price of the one before and asked $0.50 for cached text. The older model asks $0.30 today, though its price may have been cut later. For an agent with 95% reuse, that is 49% more for input.
 
 ## The lesson
 

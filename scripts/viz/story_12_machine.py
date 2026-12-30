@@ -32,7 +32,7 @@ def older():
 
 
 def bargain():
-    CC.hbars("charts/machine-bargain.svg", "The old bargain: a weaker check buys a far wider search", "Programs tested each second by the superoptimizer of 1987", [("Prove that each program is right", 40, C.WAIT), ("Run it on a few chosen numbers", 50000, C.GOOD)], "Source: Massalin, October 1987, sections 3.1 and 3.2, grade B. A person read the winners.", fmt="{:,.0f}", left=.33, h=2.7)
+    CC.hbars("charts/machine-bargain.svg", "The old bargain: a weaker check buys a far wider search", "Programs tested each second by the superoptimizer of 1987", [("Prove that each program is right", 40, C.WAIT), ("Run it on a few chosen numbers", 50000, C.GOOD)], "Source: Massalin, October 1987, sections 3.1 and 3.2, grade C. A person read the winners.", fmt="{:,.0f}", left=.33, h=2.7)
 
 
 def cheats():
@@ -43,14 +43,14 @@ def cheats():
 
 def spread():
     P, E, X, M = C.COMPUTE, C.GOOD, C.BAD, C.MONEY
-    column_timeline("svg/machine-timeline.svg", "Two years from a curiosity to a rival of the experts", "Blue: paper. Green: in use. Red: found to be wrong. Orange: money.", "Timeline from December 2023 to December 2026.",
+    column_timeline("svg/machine-timeline.svg", "Three years from a curiosity to a rival of the experts", "Blue: paper. Green: in use. Red: found to be wrong. Orange: money.", "Timeline from December 2023 to December 2026.",
                     [("c216-ms-funsearch23", "FunSearch", P), ("c216-ms-kernelbench25", "KernelBench", P), ("c216-ms-sakana25", "Sakana's agent cheats", X), ("h-alphaevolve25", "AlphaEvolve at Google", E), ("b12-ms-gcsk25", "Money for Standard Kernel", M), ("c216-ms-kernelevolve25", "Meta uses it for ads", E),
                      ("b12-ms-okc26", "2,000 people and their agents compete", E), ("b12-ms-megadel26", "Together deletes its giant kernels", X), ("vllm-m36", "OpenAI's GPT-Ada previewed", E), ("b12-ms-kda26", "KDA: agents with open code", P), ("b12-ms-ergo26", "vLLM extends its path to a second model", E)],
                     "Source: data/milestones.csv: papers, company posts and code history, 2023 to 2026.")
 
 
 def contest():
-    CC.hbars("charts/machine-contest.svg", "In an open contest, fifty entries ended within 9% of each other", "Gain over the starting code for one layer of a model", [("First place", K.bench("b12-bm-okc-1", "gain_x"), C.GOOD), ("Place 50", K.bench("b12-bm-okc-50", "gain_x"), C.COMPUTE), ("About place 500: an amateur, $150 of chip time", K.bench("b12-bm-okc-500", "gain_x"), C.DRAFT)], "Source: a participant's report on the Open Kernel Challenge, 10 November 2026, grade C. Ranks were still under review.", fmt="{:.2f}×", left=.41, h=3.1)
+    CC.hbars("charts/machine-contest.svg", "In an open contest, fifty entries ended within 9% of each other", "Gain over the starting code for one layer of a model", [("First place", K.bench("b12-bm-okc-1", "gain_x"), C.GOOD), ("Place 50", K.bench("b12-bm-okc-50", "gain_x"), C.COMPUTE), ("About place 500: an amateur, $150 of chip time", K.bench("b12-bm-okc-500", "gain_x"), C.DRAFT)], "Source: a participant's report on the Open Kernel Challenge, 10 November 2026, grade D. Ranks were still under review.", fmt="{:.2f}×", left=.41, h=3.1)
 
 
 if __name__ == "__main__":

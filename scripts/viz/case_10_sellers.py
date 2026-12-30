@@ -9,7 +9,7 @@ import same_model as M
 from story_kit import steps
 from svgkit import SVG
 
-EP = "Source: Epoch AI's raw logs, December 2025, grade A; counted by this repo in data/seller_quality.csv."
+EP = "Source: Epoch AI's raw logs, December 2025, grade B; counted by this repo in data/seller_quality.csv."
 
 
 def layers():
@@ -27,7 +27,7 @@ def layers():
 
 def spread():
     r = sorted(M.group("gpt-oss-120b medium"), key=lambda q: float(q["score"])); v = [float(q["score"]) for q in r]; m = sum(v) / len(v); e = 1.96 * .99
-    fig, ax = K.figure("Eighteen endpoints, and no real difference", "gpt-oss-120b at medium effort: percent right on 198 hard science questions, each asked four times", h=6.2, left=.24, bottom=.1, right=.96, top=.84)
+    fig, ax = K.figure("Eighteen endpoints, and no difference that this test can see", "gpt-oss-120b at medium effort: percent right on 198 hard science questions, each asked four times", h=6.2, left=.24, bottom=.1, right=.96, top=.84)
     ax.axvspan(m - e, m + e, color=C.TINT[C.WAIT]); ax.axvline(m, color=C.INK2, lw=1.2, ls=(0, (5, 4)))
     for i, x in enumerate(v):
         ax.scatter(x, i, s=80, color=C.COMPUTE, zorder=3)

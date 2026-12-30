@@ -8,7 +8,7 @@
 
 On 20 March 2024 the chat assistant Kimi was flooded. Business customers got the error ["engine is overloaded"](https://m.cls.cn/detail/1626146), and on the next day the app failed (press, grade E). Moonshot, its maker, could not get more chips quickly.
 
-Much of the work was done twice. A model takes notes while it reads, the [KV cache](../../part-1-foundations/1.3-kv-cache.md). When a user returned with the same long document, those notes would have saved nearly all the reading. But they were gone, or they sat in another server. In one published hour of Kimi's chats, the notes would fill a server's whole memory in **under two minutes**.
+Much of the work was done twice. A model takes notes while it reads, the [KV cache](../../part-1-foundations/1.3-kv-cache.md). When a user returned with the same long document, those notes would have saved nearly all the reading. But they were gone, or they sat in another server. The company published an hour of Kimi's chats, a load for about 16 servers. Its notes would fill the memory of each of them in **about half an hour**. After that, old notes are lost.
 
 ## Who solved it
 
@@ -16,7 +16,7 @@ The [paper](https://arxiv.org/abs/2407.00079) of 24 June 2024 came from Moonshot
 
 The background matters. Zhang's field was not AI. It was [memory shared between computers](https://madsys.cs.tsinghua.edu.cn/author/mingxing-zhang/). To a memory specialist, a room full of servers with idle memory is one large, unused store.
 
-The name is a joke. Moonshot's Chinese name means "dark side of the moon", and a mooncake is what one eats at the moon festival.
+The name plays on the company's own. Moonshot's Chinese name means "dark side of the moon", and a mooncake is what one eats at the moon festival.
 
 ## The insight
 
@@ -42,7 +42,7 @@ Two things follow. The idle memory of all servers becomes *one* store. And the s
 
 ## The original result
 
-The paper's headline was "up to 525%" more requests. That number is simulated, for one length of text. A replay of real arrival times gave **75%** more requests in time. Both used a model with random weights. [Case 2.19.3](../case-studies/03-moonshot-mooncake.md) takes these numbers apart, and tells what went wrong in live use.
+The paper's headline was "up to 525%" more requests. That number is simulated, for one length of text. In a replay of real arrival times about 100% of the requests kept the pace, against 57% with the old engine. That is the published **75%** (both grade C). The tests used a *dummy model*, and the papers do not say what its weights were. [Case 2.19.3](../case-studies/03-moonshot-mooncake.md) takes these numbers apart, and tells what went wrong in live use.
 
 ## How it spread
 
@@ -50,11 +50,11 @@ The paper's headline was "up to 525%" more requests. That number is simulated, f
 
 **Figure 3. Two years from a crowded chat service to a standard part.** Source: `data/milestones.csv`, 2024 to 2026.
 
-The first follower did it another way. Six weeks after the paper, DeepSeek kept every customer's notes on [disks](https://api-docs.deepseek.com/news/news0802/) and charged a tenth for text it had seen. We found no source that links the two.
+The next large service to do something similar took another way. Six weeks after the paper, DeepSeek kept every customer's notes on [disks](https://api-docs.deepseek.com/news/news0802/) and charged a tenth for text it had seen. We found no source that links the two.
 
 The code came in two pieces, the transfer software in November 2024 and the store itself in March 2025. In between, the paper won the best paper award at FAST, a conference on *storage*. SGLang could use a shared store after 14 months, vLLM for good after 23. NVIDIA's cluster software, Dynamo, names Mooncake among the work that informed it.
 
-The developers changed, too. In November 2026 the project's list of maintainers shows two people from Alibaba Cloud and none from Moonshot.
+The developers changed, too. In November 2026 the project [listed four maintainers](https://raw.githubusercontent.com/kvcache-ai/Mooncake/main/MAINTAINERS.md): two from Alibaba Cloud, one author of the paper, and one from Approaching.AI, a company described below. None was from Moonshot.
 
 ## What it made obsolete
 
@@ -64,11 +64,11 @@ It did not remove the habit everywhere. Moonshot's own newest system ties each s
 
 ## Who made money
 
-![Four boxes. Moonshot served more users on the same chips. Approaching.AI, advised by three of the authors, raised over 1 billion yuan. Tensormesh raised 24.5 million dollars. Buyers pay little for cached text.](../../assets/svg/center-money.svg)
+![Four boxes. Moonshot served more users on the same chips. Approaching.AI, which two of the authors helped to start, raised over 1 billion yuan. Tensormesh raised 24.5 million dollars. Buyers pay little for cached text.](../../assets/svg/center-money.svg)
 
-**Figure 4. The idea earned money for its neighbors, not under its own name.** Source: company statements, 2025 and 2026, grade D.
+**Figure 4. The idea earned money through a company that two of its authors helped to start.** Source: company statements, 2025 and 2026, grade D.
 
-Moonshot gained requests, not license fees. The clearest business is **Approaching.AI** in Beijing. Three of the authors advise it. It runs large open models for other companies, and said in [July 2026](https://www.qbitai.com/2026/07/448820.html) that it had raised over 1 billion yuan in six months (company statement, grade D).
+Moonshot gained requests, and from 1 July 2024 it sold cached text to its own customers. We found no license fees. The clearest business is **Approaching.AI** in Beijing. Two of the authors, Mingxing Zhang and Yongwei Wu, [helped to start it](https://www.qbitai.com/2025/02/259227.html). A third, Weimin Zheng, advises it. It runs large open models for other companies, and said in [July 2026](https://www.qbitai.com/2026/07/448820.html) that it had raised over 1 billion yuan in six months (company statement, grade D).
 
 **Tensormesh** grew out of a parallel project in Chicago, LMCache, not out of Mooncake. We found no company that sells Mooncake itself.
 
@@ -78,7 +78,7 @@ Moonshot gained requests, not license fees. The clearest business is **Approachi
 
 **Figure 5. Smaller notes make the great store less urgent.** Source: Mooncake paper; `data/models.csv`, December 2026.
 
-**Model makers shrank the notes.** The notes that once needed 16 servers would fit into one server for Kimi's model of December 2026. DeepSeek's newest go straight to drives, with no layer of ordinary memory between.
+**Model makers shrank the notes.** The growing part of the notes that once needed 16 servers would now fit into one, with Kimi's model of December 2026. But that model also keeps a fixed table for every stored chat. With the tables our estimate is three servers. DeepSeek's newest model sends the lasting part of its notes straight to drives. A short-lived part stays in a [pool of ordinary memory](https://arxiv.org/abs/2609.19969) that all servers share.
 
 **New designs also break the simple rule.** Some models keep a running summary that cannot be cut back to an earlier point ([card 2.2](../cards/2.02-efficient-attention.md)). For those, "same opening, same notes" no longer holds without saved copies.
 

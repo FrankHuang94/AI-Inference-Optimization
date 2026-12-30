@@ -176,7 +176,7 @@ def case():
 
 def adoption():
     m = lambda a, b: (CC.day(b) - CC.day(a)).days / 30.44
-    CC.hbars("charts/attn-adoption.svg", "Three of four designs reached a rival's model within about a year", "Months from the first paper to the first large open model by someone else", [("Shared in groups:\nGoogle to Llama 2", m("h-gqa23", "h-llama2-23"), C.GOOD), ("Learned selection:\nDeepSeek to GLM-5", m("c22-ms-nsa25", "c22-ms-glm5-dsa26"), C.GOOD), ("Latent notes:\nDeepSeek to Kimi K2", m("h-mla24", "c22-ms-kimik2-25"), C.GOOD), ("Shared by all heads:\nGoogle to Falcon", m("h-mqa19", "h-falcon23"), C.GOOD)],
+    CC.hbars("charts/attn-adoption.svg", "Three of four designs reached a rival's model within about a year", "Months from the first paper to the first large open model by someone else", [("Shared in groups:\nGoogle to Llama 2", m("h-gqa23", "h-llama2-23"), C.GOOD), ("Learned selection:\nDeepSeek to GLM-5", m("c22-ms-nsa25", "c22-ms-glm5-dsa26"), C.GOOD), ("Latent notes:\nDeepSeek to Kimi K2", m("h-mla24", "c22-ms-kimik2-25"), C.GOOD), ("Shared by all heads:\nGoogle to StarCoder", m("h-mqa19", "b01-ms-starcoder23"), C.GOOD)],
              "Source: data/milestones.csv: papers and model releases, 2019 to 2026.", fmt="{:.0f}", left=.25, h=3.9)
 
 

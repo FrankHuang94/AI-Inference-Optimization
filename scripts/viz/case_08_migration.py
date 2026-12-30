@@ -40,15 +40,15 @@ def equal():
 
 def rollout():
     d = [(date(2025, 11, 17), 0), (date(2025, 11, 21), 10), (date(2025, 12, 1), 10), (date(2025, 12, 5), 20), (date(2025, 12, 13), 50), (date(2026, 1, 4), 50)]; x = [(q[0] - d[0][0]).days for q in d]
-    fig, ax = K.figure("Half of the traffic in four weeks, with two pauses", "Share of the grammar traffic on the new engine", h=4.0, left=.08, bottom=.16, right=.95, top=.80)
+    fig, ax = K.figure("The plan: half of the traffic in four weeks, with two pauses", "Planned share of the grammar traffic on the new engine, from a project plan", h=4.0, left=.08, bottom=.16, right=.95, top=.80)
     ax.plot(x, [q[1] for q in d], color=C.COMPUTE, lw=2.6, marker="o", ms=7)
-    for a, b, y, t in ((5, 13, 58, "pause over\nThanksgiving"), (27, 47, 28, "pause over\nthe holidays")):
+    for a, b, y, t in ((5, 13, 58, "pause over\nThanksgiving"), (33, 48, 28, "pause over\nthe holidays")):
         ax.axvspan(a, b, color=C.TINT[C.WAIT], zorder=0); ax.text((a + b) / 2, y, t, ha="center", fontsize=10, color=C.INK2)
     for a, v, t in ((4, 10, "10%"), (18, 20, "20%"), (26, 50, "50%")):
         ax.text(a, v + 3, t, ha="right", fontweight="bold")
-    ax.text(47, 56, "over 80%\nby June 2026", ha="right", fontsize=10.5, fontweight="bold")
+    ax.text(47, 60, "reported in June 2026:\nover 80%", ha="right", fontsize=10.5, fontweight="bold")
     ax.set_xticks((0, 14, 28, 45), ("17 Nov 2025", "1 Dec", "15 Dec", "1 Jan 2026")); ax.set_ylim(0, 72); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
-    K.save(fig, "charts/move-rollout.svg", SL + ", slide 32, read by eye.", "Share of traffic on the new engine", "10% by 21 November, 20% by 5 December, 50% by mid December, over 80% by June 2026")
+    K.save(fig, "charts/move-rollout.svg", SL + ", slides 32 (the plan) and 34, read by eye.", "Share of traffic on the new engine", "10% by 21 November, 20% by 5 December, 50% by mid December, over 80% by June 2026")
 
 
 def sixty():
