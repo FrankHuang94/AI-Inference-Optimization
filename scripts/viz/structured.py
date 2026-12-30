@@ -34,7 +34,7 @@ def before_after():
 def animation():
     toks = [('{"', 0), ('city', 0), ('": "', 0), ('Par', 1), ('is', 1), ('", "', 0), ('days', 0), ('": ', 0), ('3', 1), ('}', 0)]
     s = SVG(960, 330, "Much of a form is already decided", "A tool call is written piece by piece. Gray pieces are forced by the format, so no choice is needed. Blue pieces are chosen by the model. Of ten pieces, three are real choices.")
-    s.heading("In a tool call, most of the text is not a choice", "Gray: the format allows only one way to go on. Blue: the model decides")
+    s.heading("In a tool call, much of the text is not a choice", "Gray: the format allows only one way to go on. Blue: the model decides")
 
     def draw(i):
         x = 60
@@ -44,7 +44,7 @@ def animation():
         s.text(42, 218, "Forced by the format. Nothing to decide." if not toks[i][1] else "A real choice. The model has to run.", 14)
         s.text(60, 266, f"forced: {i + 1 - f}", 14, bold=True); s.rect(150, 254, 40 * (i + 1 - f) + 1, 16, C.WAIT, r=3); s.text(560, 266, f"chosen: {f}", 14, bold=True); s.rect(660, 254, 40 * f + 1, 16, C.COMPUTE, r=3)
     s.frames(draw, len(toks), 1.0)
-    s.source("Source: schematic, this repo, after the jump-forward idea of SGLang (February 2024). Most engines still run the model for forced pieces; see the card.")
+    s.source("Source: schematic, this repo, after the jump-forward idea of SGLang (February 2024). A short example: in one benchmark of function calls 40% was fixed.")
     s.save("anim/struct-forced.svg")
 
 
@@ -75,7 +75,7 @@ def insight():
         ax.barh(i, b(k) - .003, left=.003, height=.56, color=C.GOOD if b(k) < 1 else C.BAD); ax.text(b(k) * 1.25, i, f"{b(k):.3g} ms", va="center", fontweight="bold", fontsize=10.5)
     ax.set_xscale("log"); ax.set_xlim(.003, 500); ax.axvline(b("model"), color=C.INK2, lw=1.4, ls=(0, (6, 4))); ax.text(b("model") * 1.15, .45, f"the model itself:\n{b('model')} ms", fontsize=10, va="center", color=C.INK2)
     ax.set_yticks(range(4), [q[0] for q in it[::-1]]); ax.set_xticks([.01, .1, 1, 10, 100], ["0.01", "0.1", "1", "10", "100"]); ax.minorticks_off(); ax.grid(axis="y", visible=False)
-    K.save(fig, "charts/struct-insight.svg", "Source: XGrammar (arXiv 2411.15100), tables 2 and 3, grade C: the authors' own test, engine version not stated.", "Time to check one token", "; ".join(f"{n}: {b(k):.3g} ms" for n, k in it) + f"; the model itself: {b('model')} ms")
+    K.save(fig, "charts/struct-insight.svg", "Source: XGrammar (arXiv 2411.15100, version of May 2025), tables 2 and 3, grade C: the authors' own test, engine version not stated.", "Time to check one token", "; ".join(f"{n}: {b(k):.3g} ms" for n, k in it) + f"; the model itself: {b('model')} ms")
 
 
 def worked():
@@ -106,7 +106,7 @@ def quality():
 
 def sellers():
     b = lambda k: K.bench("c215-bm-seller-" + k); it = [("Moonshot itself", b("own"), C.GOOD), ("Best four outside sellers", b("best"), C.GOOD), ("vLLM as downloaded", b("vllm"), C.BAD), ("SGLang as downloaded", b("sglang"), C.BAD), ("Baseten", b("baseten"), C.BAD), ("Together AI", b("together"), C.BAD)]
-    CC.hbars("charts/struct-sellers.svg", "The same weights, and one call in four came out broken", "Share of tool calls that match the form. Kimi K2, 4,000 fixed requests to each seller", it, "Source: Moonshot's K2 Vendor Verifier, test of 15 November 2025, grade B: the model's maker tests its own sellers.", fmt="{:.0f}%", left=.27)
+    CC.hbars("charts/struct-sellers.svg", "The same weights, and one call in four came out broken", "Share of tool calls that match the form. Kimi K2 0905, 4,000 fixed requests to each seller", it, "Source: Moonshot's K2 Vendor Verifier, test of 15 November 2025, grade C: the model's maker tests its own sellers.", fmt="{:.0f}%", left=.27)
 
 
 def scripts():

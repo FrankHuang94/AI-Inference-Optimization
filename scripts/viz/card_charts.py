@@ -56,15 +56,15 @@ def evidence(rel, title, sub, groups, source, left=.38, h=None, xmax=None, unit=
     K.save(fig, rel, source, title, alt or "; ".join(f"{nm}: {x:g}{unit}, grade {bench(i)['evidence']}" for (_, i, nm), x in zip(items, v)))
 
 
-def adoption(rel, title, sub, events, source, xmax=None):
-    """events: [(milestone id, label)], the first is the paper. Prints months after it."""
+def adoption(rel, title, sub, events, source, xmax=None, gone=()):
+    """events: [(milestone id, label)], the first is the paper. Prints months after it. gone: ids of events in which something was dropped; red."""
     d0 = day(events[0][0])
     m = [(day(i) - d0).days / 30.44 for i, _ in events]
     fig, ax = K.figure(title, sub, h=3.9, left=.05, right=.96, bottom=.2, top=.74)
     ax.axhline(0, color=C.WAIT, lw=3, zorder=1)
     for k, ((i, n), x) in enumerate(zip(events, m)):
         up = k % 2 == 0
-        ax.scatter([x], [0], s=130, color=C.GOOD if k else C.COMPUTE, zorder=3, edgecolors="white", linewidths=1.5); ax.plot([x, x], [0, .35 if up else -.35], color=C.WAIT, lw=1, zorder=0)
+        ax.scatter([x], [0], s=130, color=C.BAD if i in gone else C.GOOD if k else C.COMPUTE, zorder=3, edgecolors="white", linewidths=1.5); ax.plot([x, x], [0, .35 if up else -.35], color=C.WAIT, lw=1, zorder=0)
         ax.text(x, .42 if up else -.42, f"{n}\nmonth {x:.0f}", ha="left" if k == 0 else "right" if k == len(events) - 1 else "center", va="bottom" if up else "top", fontsize=10.5)
     w = xmax or max(m)
     ax.set_xlim(-w * .03, w * 1.03); ax.set_ylim(-1.5, 1.5); ax.axis("off")

@@ -67,9 +67,9 @@ def animation():
 
 def timeline():
     P, E, X, O = C.COMPUTE, C.GOOD, C.BAD, C.MONEY
-    column_timeline("svg/route-timeline.svg", "Web servers knew the trick in 2000. Model servers learned it in 2024", "Blue: paper. Green: software. Orange: live service. Red: incident or warning.",
+    column_timeline("svg/route-timeline.svg", "Web servers knew the trick in 1998. Model servers learned it in 2024", "Blue: paper. Green: software. Orange: live service. Red: incident or warning.",
                     "Timeline of request routing from 1997 to December 2026.",
-                    [("c211-ms-hash97", "Consistent hashing", P), ("c211-ms-aron00", "Web servers route by content", P), ("h-orca22", "Orca: a new queue at every step", P), ("c211-ms-preble24", "Preble routes by cache and by queue", P), ("c211-ms-conductor24", "Kimi picks the shortest wait", O),
+                    [("c211-ms-hash97", "Consistent hashing", P), ("c211-ms-lard98", "Web servers route by content", P), ("h-orca22", "Orca: a new queue at every step", P), ("c211-ms-preble24", "Preble routes by cache and by queue", P), ("c211-ms-conductor24", "Kimi picks the shortest wait", O),
                      ("c211-ms-sglrouter24", "SGLang's router, on by default", E), ("c211-ms-dynamo25", "Dynamo listens to the engines", E), ("c211-ms-incident25", "Claude requests stick to a wrong pool", X), ("c211-ms-gaie25", "In Kubernetes' default recipe", E), ("c211-ms-sticky26", "llm-d: one rule instead of four", E),
                      ("c211-ms-cacheroute26", "Meta prints where it loses", P), ("c211-ms-llmd1", "llm-d 1.0", E), ("c211-ms-sglrouter26", "SGLang's new router: cache off", E), ("c211-ms-pilot26", "IBM: 22 million requests a week", O), ("c211-ms-cascade26", "A fleet that stays broken", X)],
                     "Source: data/milestones.csv: papers, tagged code and company posts, 1997 to 2026.")
@@ -79,7 +79,7 @@ def family():
     tree("svg/route-family-tree.svg", "Four questions that a scheduler answers", "Each row is one question. The last box says where it stands in December 2026",
          "Four branches. Which server has the text: common. Which one is free: standard. Who goes first: options in every engine. When to say no: new.",
          [("Who has the text?", [("May 2024", "Preble"), ("Dec 2024", "SGLang"), ("March 2025", "Dynamo"), ("Aug 2026", "llm-d's one rule")], "good", "common, not always on"),
-          ("Who is free?", [("2000", "Web servers"), ("Dec 2026", "ServiceDebt")], "good", "the default everywhere"),
+          ("Who is free?", [("1990s", "Web servers"), ("Dec 2026", "ServiceDebt")], "good", "the default everywhere"),
           ("Who goes first?", [("Oct 2022", "Orca"), ("Dec 2023", "Fair shares"), ("Aug 2024", "Guess the length"), ("June 2026", "UniBoost")], "wait", "first come, first served, unless changed"),
           ("When to say no?", [("June 2024", "Mooncake"), ("Oct 2026", "llm-d 1.0"), ("Nov 2026", "Deadlines")], "new", "new; saves a fleet in trouble")],
          "Source: papers and tagged code in data/milestones.csv and data/framework_features.csv, rows c211.")
@@ -98,14 +98,14 @@ def fleet():
 
 
 def wrong():
-    CC.hbars("charts/route-wrong.svg", "One wrong turn costs an agent eleven times the reading", "Seconds of reading for one step of 86,200 tokens, of which 91% was read before", [("Server that holds the text", T.step_seconds(True), C.GOOD), ("Any other server", T.step_seconds(False), C.BAD)],
+    CC.hbars("charts/route-wrong.svg", "One wrong turn costs an agent eleven times the reading", "Seconds of reading for an average agent request of 86,200 tokens, of which 91% was read before", [("Server that holds the text", T.step_seconds(True), C.GOOD), ("Any other server", T.step_seconds(False), C.BAD)],
              "Source: scripts/calc/routing.py, December 2026, a model from three published numbers: length, reuse, and 24,027 tokens/s for GLM-5.2 on eight B200.", fmt="{:.2f} s", left=.24, h=2.8)
 
 
 def sticky():
     k = ("blind", "stick", "plan"); h = [K.bench("c211-bm-meta-hit-" + v) for v in k]; c = [K.bench("c211-bm-meta-cap-" + v) for v in k]; n = ("Blind", "Always follow\nthe cache", "Cache and load,\nplanned")
     fig, ax = K.plt.subplots(1, 2, figsize=(9.6, 4.3)); fig.subplots_adjust(left=.05, right=.97, top=.7, bottom=.2, wspace=.12)
-    fig.text(.03, .94, "Following the cache alone finds more and serves fewer", fontsize=14.5, fontweight="bold", color=C.INK); fig.text(.03, .875, "Meta's test on 60 H100, Llama 3.3 70B", fontsize=11, color=C.INK2)
+    fig.text(.03, .94, "Following the cache alone finds more and serves no more", fontsize=14.5, fontweight="bold", color=C.INK); fig.text(.03, .875, "Meta's test on 60 H100, Llama 3.3 70B", fontsize=11, color=C.INK2)
     for a, y, t, f, col in ((ax[0], h, "Input found in a cache", "{:.0f}%", [C.WAIT, C.MEMORY, C.MEMORY]), (ax[1], c, "Requests a second, in time", "{:.0f}", [C.WAIT, C.BAD, C.GOOD])):
         a.bar(range(3), y, width=.56, color=col); a.set_title(t, loc="left", fontsize=11.5, fontweight="bold")
         for i, v in enumerate(y): a.text(i, v + max(y) * .02, f.format(v), ha="center", fontweight="bold")
@@ -114,9 +114,9 @@ def sticky():
 
 
 def evidence():
-    CC.evidence("charts/route-evidence.svg", "Large gains with shared text. None without it", "Change against blind routing on the same servers. Letter is the evidence grade.",
-                [("", [("c211-bm-meta-70b", "Capacity: 60 H100, shaped like real traffic"), ("c211-bm-golubev-512", "Output: 8 small GPUs, outside test"), ("c211-bm-llmd-code-60", "Reading: coding, 60 conversations"), ("c211-bm-llmd-b2b-57", "Reading: business openings, 57 requests/s")]),
-                 ("", [("c211-bm-llmd-code-20", "Reading: coding, 20 conversations"), ("c211-bm-llmd-reason-450", "Output: long answers, little shared"), ("c211-bm-debt-e2e", "Whole answer: a hot spot, slowest 5%"), ("c211-bm-meta-70b-sticky", "Capacity: follow the cache only")])],
+    CC.evidence("charts/route-evidence.svg", "Large gains on busy fleets with shared text. Losses elsewhere", "Change against blind routing on the same servers. Letter is the evidence grade.",
+                [("", [("c211-bm-meta-70b", "Capacity: 60 H100, shaped like real traffic"), ("c211-bm-golubev-512", "Output: 8 small GPUs, outside test"), ("c211-bm-llmd-b2b-57", "Reading: business openings, 57 requests/s"), ("c211-bm-llmd-code-mid", "Reading: coding, middle of ten loads")]),
+                 ("", [("c211-bm-llmd-reason-450", "Output: long answers, worst of five loads"), ("c211-bm-debt-e2e", "Whole answer: a hot spot, slowest 5%"), ("c211-bm-meta-70b-sticky", "Capacity: follow the cache only"), ("c211-bm-meta-32b-mid", "Capacity: little shared text")])],
                 "Source: data/benchmarks.csv, 2026. Loads differ; conditions are in the table on the page.", left=.37, log=True)
 
 
@@ -129,7 +129,7 @@ def case():
         x += v
     ax.set_xlim(0, 100); ax.set_yticks([]); ax.set_xticks([]); ax.grid(False); ax.spines[["left", "bottom"]].set_visible(False)
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=f"{n}, {K.bench('c211-bm-pilot-' + k)}%") for n, k, c in p], loc="upper left", bbox_to_anchor=(.02, .78), ncols=4, fontsize=9.5, columnspacing=1.2)
-    K.save(fig, "charts/route-case.svg", "Source: llm-d blog by IBM Research and Red Hat, 9 December 2026, grade C.", "Where the input came from", "; ".join(f"{n}: {K.bench('c211-bm-pilot-' + k)}%" for n, k, _ in p))
+    K.save(fig, "charts/route-case.svg", "Source: llm-d blog by IBM Research and Red Hat, 9 December 2026, grade D: number of chips and engine version not stated.", "Where the input came from", "; ".join(f"{n}: {K.bench('c211-bm-pilot-' + k)}%" for n, k, _ in p))
 
 
 def outage():

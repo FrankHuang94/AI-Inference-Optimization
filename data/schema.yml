@@ -326,6 +326,17 @@ files:
       output_usd_per_mtok: {type: num}
       unit_note: {}
       date: {req: true, type: date}
+  model_teachers.csv:
+    min_rows: 20
+    key: rank
+    columns:
+      rank: {req: true, type: int}
+      model: {req: true}
+      teacher: {req: true, enum: ['yes', family, not_found]}
+      purpose: {}
+      what_it_says: {}
+      pruned: {req: true, enum: ['yes', not_found]}
+      where: {}
   technique_pairs.csv:
     min_rows: 30
     key: pair_id

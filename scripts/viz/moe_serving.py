@@ -127,7 +127,7 @@ def layouts():
 
 def balance():
     g = [8, 16, 32, 64]; b = [K.bench(f"c29-bm-load-plain-{v}") for v in g]
-    fig, ax = K.figure("The wider the group, the more one busy chip holds up the rest", "Work of the busiest chip, where 1 is the average. Real agent traffic, DeepSeek V4.1 Flash", h=4.2, left=.06, bottom=.19, right=.96, top=.76)
+    fig, ax = K.figure("The wider the group, the more one busy chip holds up the rest", "Work of the busiest chip, where 1 is the average. DeepSeek V4.1 Flash, agent benchmark with artificial text", h=4.2, left=.06, bottom=.19, right=.96, top=.76)
     ax.bar(range(4), b, width=.5, color=C.BAD)
     for i, (n, v) in enumerate(zip(g, b)):
         ax.text(i, v + .12, f"{v:.1f}", ha="center", fontweight="bold")
@@ -135,7 +135,7 @@ def balance():
     ax.text(3.45, 1.14, "1.0", ha="right", fontweight="bold")
     ax.set_xticks(range(4), [f"{v} chips" for v in g]); ax.set_ylim(0, 7); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=C.BAD, label="experts in their original order"), K.plt.Line2D([], [], color=C.GOOD, lw=2.5, label="placed by past load, with one spare copy on each chip")], loc="upper left", bbox_to_anchor=(.02, .85), ncols=2, fontsize=10)
-    K.save(fig, "charts/moe-load.svg", "Source: our sums from the expert counts in vLLM 0.36.0, 31 minutes of traffic, December 2026. The plan was made from the same traffic: a best case.", "Load of the busiest chip by group size", "; ".join(f"{n} chips: {v} without copies" for n, v in zip(g, b)) + "; about 1.0 with one spare expert on each chip")
+    K.save(fig, "charts/moe-load.svg", "Source: our sums from the expert counts in vLLM 0.36.0, 31 minutes of InferenceX's AgentX, December 2026. The plan saw the same traffic: a best case.", "Load of the busiest chip by group size", "; ".join(f"{n} chips: {v} without copies" for n, v in zip(g, b)) + "; about 1.0 with one spare expert on each chip")
 
 
 def evidence():
@@ -148,7 +148,7 @@ def evidence():
 def case():
     pts = {k: sorted((float(r["speed_per_user_tps"]), float(r["output_tps_per_gpu"])) for r in K.rows("curves.csv") if r["curve_id"] == f"c29-cv-pplx-gb200-ep{k}") for k in (4, 8, 16)}
     fig, ax = K.figure("At high speed, sixteen chips do what eight cannot", "Output of one chip against the speed that each user gets. Perplexity, Qwen3 235B on GB200", h=4.6, left=.1, bottom=.16, right=.86); say = []
-    for (k, p), c in zip(pts.items(), (C.WAIT, C.MONEY, C.GOOD)):
+    for (k, p), c in zip(pts.items(), ("#a9cdf5", C.COMPUTE, "#0b4a94")):
         ax.plot([q[0] for q in p], [q[1] for q in p], color=c, marker="o", ms=7, mec="white"); ax.text(p[2][0] - 1.5 if k != 16 else p[2][0] + 1.5, p[2][1], f"{k} chips", va="center", ha="right" if k != 16 else "left", fontweight="bold"); say.append(f"{k} chips: " + ", ".join(f"{b:,.0f} at {a:.0f}" for a, b in p))
     ax.axvline(80, color=C.INK2, lw=1.2, ls=(0, (5, 4))); ax.text(81, ax.get_ylim()[1] * .96, "80 tokens/s for each user", fontsize=10.5, va="top"); ax.set_xlabel("Tokens a second for each user"); ax.set_ylabel("Tokens a second per chip"); ax.yaxis.set_major_formatter(lambda v, _: f"{v:,.0f}"); ax.set_ylim(0, None)
     K.save(fig, "charts/moe-case.svg", "Source: Perplexity, 12 May 2026, read from its chart, grade D: load and lengths not stated.", "Output per chip against speed per user, by group size", "; ".join(say))
@@ -157,7 +157,7 @@ def case():
 def together():
     b = lambda i: K.bench(i, "gain_x"); lay, spec, both = b("c29-bm-ix-h200-none-256"), b("c29-bm-ix-combine-spec-tp"), K.bench("c29-bm-ix-combine-spec-ep") / (K.bench("c29-bm-ix-combine-spec-tp") / b("c29-bm-ix-combine-spec-tp"))
     it = [("Spread\nexperts", lay, C.COMPUTE), ("Guessing\nahead", spec, C.BAD), ("Multiplied", lay * spec, "none"), ("Both,\nmeasured", both, C.GOOD)]
-    fig, ax = K.figure("Guessing hurts a split model and helps a spread one", "Output against split experts without guessing. DeepSeek V4 Pro, eight H200, 256 users", h=4.1, left=.08, bottom=.2, right=.96)
+    fig, ax = K.figure("At a full server, guessing hurts a split model and helps a spread one", "Output against split experts without guessing. DeepSeek V4 Pro, eight H200, 256 users", h=4.1, left=.08, bottom=.2, right=.96)
     for i, (n, v, c) in enumerate(it):
         ax.bar(i, v, width=.58, color=c if c != "none" else "white", edgecolor=C.WAIT if c == "none" else "none", ls=(0, (4, 3)) if c == "none" else "-", lw=1.5); ax.text(i, v + .04, f"{v:.2f}×", ha="center", fontweight="bold")
     ax.axhline(1, color=C.INK2, lw=1.3, ls=(0, (6, 4))); ax.set_xticks(range(4), [q[0] for q in it]); ax.set_ylim(0, 1.75); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
@@ -165,8 +165,8 @@ def together():
 
 
 def adoption():
-    CC.adoption("charts/moe-adoption.svg", "Three years to open code. Then every main engine within months", "Months after DeepSpeed-MoE, 14 January 2022",
-                [("c29-dsmoe22", "Paper"), ("c29-lina22", "Copies of\nbusy experts"), ("c29-deepep25", "DeepEP"), ("c29-megamoe26", "One\nprogram"), ("c29-adaptive-eplb26", "Balanced\nwhile writing")], "Source: data/milestones.csv: papers and tagged code, 2022 to 2026.")
+    CC.adoption("charts/moe-adoption.svg", "Open code in ten weeks. The main engines took three years", "Months after DeepSpeed-MoE, 14 January 2022",
+                [("c29-dsmoe22", "Paper"), ("c29-ds061", "Open code,\nDeepSpeed"), ("c29-lina22", "Copies of\nbusy experts"), ("c29-deepep25", "DeepEP"), ("c29-megamoe26", "One\nprogram"), ("c29-adaptive-eplb26", "Balanced\nwhile writing")], "Source: data/milestones.csv: papers and tagged code, 2022 to 2026.")
 
 
 if __name__ == "__main__":

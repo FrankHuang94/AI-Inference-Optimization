@@ -85,7 +85,7 @@ def family():
 
 def insight():
     b = lambda k: K.bench("c212-bm-need-" + k)
-    fig, ax = K.figure("Very few questions need the dearest model, and routers cannot tell which", "Share of questions, in hindsight and as routed. RouterBench, 14,599 questions", h=3.5, left=.3, bottom=.12, right=.95, top=.72)
+    fig, ax = K.figure("Few questions need the dearest model. Given money, routers use it for most", "Share of questions, in hindsight and as routed. RouterBench, 14,599 questions", h=3.5, left=.3, bottom=.12, right=.95, top=.72)
     ax.barh(1, b("need"), height=.5, color=C.GOOD); ax.text(b("need") + 1.5, 1, f"{b('need')}%", va="center", fontweight="bold")
     ax.barh(0, b("high") - b("low"), left=b("low"), height=.5, color=C.BAD); ax.text(b("low") - 1.5, 0, f"{b('low'):.0f}% to {b('high'):.0f}%", va="center", ha="right", fontweight="bold")
     ax.set_yticks([0, 1], ["Sent to it by five routers\nwith a large budget", "Only the dearest\nmodel was right"]); ax.set_xlim(0, 104); ax.set_xticks([]); ax.grid(False); ax.set_ylim(-.6, 1.5); ax.spines["bottom"].set_visible(False)
@@ -115,8 +115,8 @@ def coin():
 
 
 def cache():
-    W = {r["workload_id"]: float(r["value"]) for r in K.rows("workloads.csv") if r["workload_id"] in ("wl-043", "wl-045")}
-    CC.hbars("charts/mroute-cache.svg", "Change the model, and the cache starts from zero", "Share of the prompt found in the cache. GitHub Copilot, one week of June 2026", [("Average call within a session", W["wl-043"], C.MEMORY), ("First call after a change of model", W["wl-045"], C.BAD)], "Source: Microsoft Research, August 2026, grade B: 13.5 million sessions. Rows wl-043 and wl-045 in data/workloads.csv.", fmt="{:.0f}%", left=.32, h=2.9)
+    W = {r["workload_id"]: float(r["value"]) for r in K.rows("workloads.csv") if r["workload_id"] in ("wl-043", "wl-044", "wl-045")}
+    CC.hbars("charts/mroute-cache.svg", "Change the model, and the cache starts from zero", "Share of the prompt found in the cache. GitHub Copilot, one week of June 2026", [("Average call within a session", W["wl-043"], C.MEMORY), ("First call after a pause, same model", W["wl-044"], C.MEMORY), ("First call after a pause, other model", W["wl-045"], C.BAD)], "Source: Microsoft Research, August 2026, grade B: 13.5 million sessions. Rows wl-043 to wl-045 in data/workloads.csv.", fmt="{:.0f}%", left=.32, h=2.9)
 
 
 def case():
@@ -125,9 +125,9 @@ def case():
 
 
 def evidence():
-    CC.evidence("charts/mroute-evidence.svg", "Large savings against always the best, small ones against a simple rule", "Cost against the stated baseline, on a scale that multiplies: right is cheaper. Letter is the evidence grade.",
-                [("", [("c212-bm-frugal-coqa", "FrugalGPT, worst of its three tests, against GPT-3"), ("c212-bm-coderoute", "Best learned router for code, against Opus 4.8"), ("c212-bm-openswe", "LangChain live test, against the dearest model"), ("c212-bm-lrb-best", "Best of ten routers, against GPT-5")]),
-                 ("", [("c212-bm-routellm-ood", "RouteLLM on new questions, against a coin toss"), ("c212-bm-relay-field", "vLLM's router, against a random mix"), ("c212-bm-reroute", "Router under attack"), ("c212-bm-or-deepswe", "OpenRouter Auto Code, against one mid-size model")])],
+    CC.evidence("charts/mroute-evidence.svg", "Large savings against always the best, small ones against a simple rule", "Cost against the stated baseline: right is cheaper. For vLLM's router: tasks solved. Letter is the evidence grade.",
+                [("", [("c212-bm-frugal-coqa", "FrugalGPT, worst of its three tests, against GPT-3"), ("c212-bm-coderoute", "Best learned router for code, against Opus 4.8"), ("c212-bm-openswe", "LangChain live test, against the dearest model"), ("c212-bm-or-terminal", "OpenRouter Auto Code, against Claude Opus 5.5"), ("c212-bm-lrb-best", "Best of six routers, against GPT-5")]),
+                 ("", [("c212-bm-routellm-ood", "RouteLLM on new questions, against a coin toss"), ("c212-bm-relay-field", "vLLM's router, against a random mix"), ("c212-bm-reroute", "Router under attack"), ("c212-bm-or-deepswe", "OpenRouter Auto Code, against GPT-6.1 Sol")])],
                 "Source: data/benchmarks.csv, May 2023 to December 2026. Quality differs between rows; see the table on the page.", left=.45, log=True)
 
 

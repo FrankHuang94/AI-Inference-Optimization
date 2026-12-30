@@ -74,12 +74,12 @@ def timeline():
 
 
 def family():
-    tree("svg/slim-family-tree.svg", "Four ways to make a model smaller, and one that everybody uses", "Each row is one idea. The last box says where it stands in December 2026",
-         "Four branches. Set single weights to zero: removed from vLLM. Cut rows and layers: used at NVIDIA. Delete experts: new. Learn from a teacher: standard.",
+    tree("svg/slim-family-tree.svg", "Four ways to make a model smaller", "Each row is one idea. The last box says where it stands in December 2026",
+         "Four branches. Set single weights to zero: removed from vLLM. Cut rows and layers: used at NVIDIA. Delete experts: new. Learn from a teacher: common, mostly to add skills.",
          [("Zeros", [("1989", "Brain Damage"), ("Jan 2023", "SparseGPT"), ("Dec 2024", "2:4 zeros in vLLM")], "bad", "removed from vLLM in April 2026"),
           ("Rows and layers", [("Oct 2023", "Sheared LLaMA"), ("July 2024", "Minitron")], "wait", "in use at NVIDIA; needs training"),
           ("Whole experts", [("June 2022", "Task pruning"), ("Oct 2025", "REAP"), ("Nov 2026", "MoNe in vLLM")], "new", "new; for models that do not fit"),
-          ("A teacher", [("2006", "Cornell"), ("March 2015", "Distillation"), ("June 2023", "Correct the student"), ("April 2026", "Many teachers")], "good", "in 8 of the top 20 open models, by their makers")],
+          ("A teacher", [("2006", "Cornell"), ("March 2015", "Distillation"), ("June 2023", "Correct the student"), ("April 2026", "Many teachers")], "good", "common, mostly to add skills")],
          "Source: papers and tagged code in data/milestones.csv and data/framework_features.csv, rows c213.")
 
 
@@ -109,7 +109,7 @@ def worked():
         say.append(f"{s}% of experts deleted: {a:.2f} times fewer bytes, {b:.2f} times the speed")
     ax.axhline(1, color=C.INK2, lw=1.3, ls=(0, (6, 4))); ax.set_xticks([0, 1], ["25% of experts deleted", "50% of experts deleted"]); ax.set_ylim(0, 2.2); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, facecolor=c, edgecolor=e, label=l) for c, e, l in ((C.TINT[C.MEMORY], C.MEMORY, "if time followed the bytes"), (C.COMPUTE, C.COMPUTE, "measured"))], loc="upper left", bbox_to_anchor=(.02, .84), ncols=2, fontsize=10)
-    K.save(fig, "charts/slim-worked.svg", "Source: outside test published by vLLM's community, August 2026, grade B: one run, engine version not stated. Rows c213-bm-glm47f in data/benchmarks.csv.", "Bytes saved against speed gained", "; ".join(say))
+    K.save(fig, "charts/slim-worked.svg", "Source: engineers of Red Hat and of the pruning toolkit, August 2026, grade C: one run, engine version not stated. Rows c213-bm-glm47f in data/benchmarks.csv.", "Bytes saved against speed gained", "; ".join(say))
 
 
 def together():
@@ -122,16 +122,16 @@ def together():
 
 
 def evidence():
-    CC.evidence("charts/slim-evidence.svg", "Smaller shapes pay. Zeros hardly do", "Speed against the uncut model on the same chip and engine. Letter is the evidence grade.",
+    CC.evidence("charts/slim-evidence.svg", "Large cuts of shape pay. Small cuts and zeros gain little", "Speed against the uncut model on the same chip and engine. Letter is the evidence grade.",
                 [("", [("c213-bm-nem3nano-prune", "Pruned and taught: Nemotron 3 Nano"), ("c213-bm-glm47f-reap50", "Half of the experts: GLM-4.7-Flash"), ("c213-bm-moonlight-reap50", "Half of the experts: Moonlight"), ("c213-bm-linkedin-pruned", "Rows and layers: LinkedIn's ranker")]),
                  ("", [("c213-bm-wanda-24-own", "Half zeros in a fixed pattern, own test"), ("c213-bm-sheared-wanda24", "Half zeros, tested by a rival"), ("c213-bm-minitron7b", "14% smaller, fewer layers"), ("c213-bm-puzzletron7b", "14% smaller, all layers kept")])],
                 "Source: data/benchmarks.csv, 2023 to 2026. Loads differ; conditions are in the table on the page.", left=.38, xmax=2.3)
 
 
 def count():
-    b = lambda k: K.bench("c213-bm-count-" + k)
-    CC.hbars("charts/slim-count.svg", "The popular models had teachers. None says that it was pruned", "The 20 most used open models, December 2026, by what their makers write", [("Distilled, says the maker", b("yes"), C.GOOD), ("Distilled, says a report on the family", b("family"), C.TINT[C.GOOD]), ("Nothing found", b("none"), C.WAIT), ("Pruned, says the maker", b("pruned"), C.BAD)],
-             "Source: our count of 20 model cards and the reports they cite, 30 December 2026. Silence is not a denial.", fmt="{:.0f}", left=.34)
+    n = [r["teacher"] for r in K.rows("model_teachers.csv")]; b = lambda k: n.count(k) if k != "pruned" else sum(r["pruned"] == "yes" for r in K.rows("model_teachers.csv"))
+    CC.hbars("charts/slim-count.svg", "Teachers are common, mostly to add skills. Nobody reports a cut", "The 20 most used open models, December 2026, by what their makers write", [("Distilled, says the maker", b("yes"), C.GOOD), ("Distilled, says a report on the family", b("family"), C.TINT[C.GOOD]), ("Nothing found", b("not_found"), C.WAIT), ("Pruned, says the maker", b("pruned"), C.BAD)],
+             "Source: our reading of 20 model cards and the reports they cite, 30 December 2026: data/model_teachers.csv. Silence is not a denial.", fmt="{:.0f}", left=.34)
 
 
 def language():
@@ -146,7 +146,7 @@ def case():
 
 def adoption():
     CC.adoption("charts/slim-adoption.svg", "Skipping zeros took 44 months to arrive and 15 to be removed", "Months after NVIDIA described the pattern of two zeros in every four weights, 16 April 2021",
-                [("c213-ms-nm21", "Described"), ("c213-ms-sparsegpt23", "SparseGPT"), ("c213-ms-vllm-24-add", "In vLLM"), ("c213-ms-vllm-24-gone", "Out of vLLM"), ("c213-ms-llmc-sparse-gone26", "Out of the\ntoolkit")], "Source: data/milestones.csv: papers and tagged code, 2021 to 2026.")
+                [("c213-ms-nm21", "Described"), ("c213-ms-sparsegpt23", "SparseGPT"), ("c213-ms-vllm-24-add", "In vLLM"), ("c213-ms-vllm-24-gone", "Out of vLLM"), ("c213-ms-llmc-sparse-gone26", "Out of the\ntoolkit")], "Source: data/milestones.csv: papers and tagged code, 2021 to 2026.", gone=("c213-ms-vllm-24-gone", "c213-ms-llmc-sparse-gone26"))
 
 
 if __name__ == "__main__":

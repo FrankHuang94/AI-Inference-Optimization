@@ -3,7 +3,7 @@
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="341.28pt" viewBox="0 0 691.2 341.28" xmlns="http://www.w3.org/2000/svg" version="1.1">
 <title>From 2.4 times faster to half as fast, for the same guarantee</title>
-<desc>Guidance skips forced text, against no form: 2.42×, grade B; Skipping against not skipping, hard forms: 1.82×, grade B; XGrammar-2 against XGrammar, 128 users: 2.63×, grade C; Forced text as guesses, 64 users: 1.07×, grade C; XGrammar against no form, 16 users: 0.98×, grade C; Strict mode at four sellers: 0.65×, grade D; llama.cpp's grammar of 2024, against no form: 0.51×, grade B</desc>
+<desc>Guidance skips forced text, against no form: 2.42×, grade B; Skipping against not skipping, hard forms: 1.82×, grade B; XGrammar-2 against XGrammar, 128 users: 2.63×, grade C; Forced text as guesses, 64 users: 1.07×, grade C; XGrammar against no form, 16 users: 0.98×, grade C; Strict mode at four sellers: 0.74×, grade D; llama.cpp's grammar of 2024, against no form: 0.51×, grade B</desc>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -1161,7 +1161,7 @@ L 432.279704 208.24
    </g>
    <g id="line2d_19">
     <path d="M 435.39027 238.64
-L 369.063593 238.64
+L 389.029796 238.64
 " clip-path="url(#p85341d8e3c)" style="fill: none; stroke: #e4e6ea; stroke-width: 3"/>
    </g>
    <g id="line2d_20">
@@ -1541,12 +1541,27 @@ z
    </g>
    <g id="PathCollection_6">
     <g clip-path="url(#p85341d8e3c)">
-     <use xlink:href="#mef11b10d48" x="369.063593" y="238.64" style="fill: #ec4647; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#mef11b10d48" x="389.029796" y="238.64" style="fill: #ec4647; stroke: #ffffff; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="text_16">
-    <!-- 0.65× -->
-    <g style="fill: #191919" transform="translate(322.304126 241.367539) scale(0.105 -0.105)">
+    <!-- 0.74× -->
+    <g style="fill: #191919" transform="translate(342.270329 241.367539) scale(0.105 -0.105)">
+     <use xlink:href="#DejaVuSans-Bold-13"/>
+     <use xlink:href="#DejaVuSans-Bold-11" transform="translate(69.578125 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-1a" transform="translate(107.5625 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-17" transform="translate(177.140625 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-99" transform="translate(246.71875 0)"/>
+    </g>
+   </g>
+   <g id="PathCollection_7">
+    <g clip-path="url(#p85341d8e3c)">
+     <use xlink:href="#mef11b10d48" x="331.716923" y="269.04" style="fill: #ec4647; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- 0.51× -->
+    <g style="fill: #191919" transform="translate(284.957456 271.767539) scale(0.105 -0.105)">
      <defs>
       <path id="DejaVuSans-Bold-18" d="M 678 4666
 L 3669 4666
@@ -1574,21 +1589,6 @@ L 678 4666
 z
 " transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#DejaVuSans-Bold-13"/>
-     <use xlink:href="#DejaVuSans-Bold-11" transform="translate(69.578125 0)"/>
-     <use xlink:href="#DejaVuSans-Bold-19" transform="translate(107.5625 0)"/>
-     <use xlink:href="#DejaVuSans-Bold-18" transform="translate(177.140625 0)"/>
-     <use xlink:href="#DejaVuSans-Bold-99" transform="translate(246.71875 0)"/>
-    </g>
-   </g>
-   <g id="PathCollection_7">
-    <g clip-path="url(#p85341d8e3c)">
-     <use xlink:href="#mef11b10d48" x="331.716923" y="269.04" style="fill: #ec4647; stroke: #ffffff; stroke-width: 1.5"/>
-    </g>
-   </g>
-   <g id="text_17">
-    <!-- 0.51× -->
-    <g style="fill: #191919" transform="translate(284.957456 271.767539) scale(0.105 -0.105)">
      <use xlink:href="#DejaVuSans-Bold-13"/>
      <use xlink:href="#DejaVuSans-Bold-11" transform="translate(69.578125 0)"/>
      <use xlink:href="#DejaVuSans-Bold-18" transform="translate(107.5625 0)"/>
@@ -1685,7 +1685,7 @@ z
    </g>
    <g id="text_23">
     <!-- D -->
-    <g style="fill: #ffffff" transform="translate(365.120351 241.107773) scale(0.095 -0.095)">
+    <g style="fill: #ffffff" transform="translate(385.086554 241.107773) scale(0.095 -0.095)">
      <defs>
       <path id="DejaVuSans-Bold-27" d="M 1791 3756
 L 1791 909

@@ -115,21 +115,21 @@ def worked():
 
 
 def evidence():
-    CC.evidence("charts/media-evidence.svg", "Fewer steps win big. Reusing steps works only when there are many", "Speed against the same model without the change. Letter is the evidence grade.",
+    CC.evidence("charts/media-evidence.svg", "Fewer steps win big. Reusing steps mostly needs many of them", "Speed against the same model without the change. Letter is the evidence grade.",
                 [("", [("c214-bm-h3-gb300-fast", "8-step student and sparse attention"), ("c214-bm-teacache-maker", "Reuse steps, 30-step model, makers' test"), ("c214-bm-h3-h200-cache", "Reuse steps, 50-step model"), ("c214-bm-wan-module-cache", "Reuse parts, 50 steps, half the motion")]),
-                 ("", [("c214-bm-teacache-fewstep", "Reuse steps, 4-step model"), ("c214-bm-zimage-cache", "Reuse steps, 9-step model"), ("c214-bm-flux3-batch", "Two pictures at once"), ("c214-bm-svg2-fewstep", "Sparse attention, not trained in, 4 steps")])],
+                 ("", [("c214-bm-teacache-fewstep", "Reuse steps, 4-step model"), ("c214-bm-zimage-edit", "Reuse steps, 9-step model, editing"), ("c214-bm-zimage-cache", "Reuse steps, 9-step model, new pictures"), ("c214-bm-flux3-batch", "Two pictures at once"), ("c214-bm-svg2-fewstep", "Sparse attention, not trained in, 4 steps")])],
                 "Source: data/benchmarks.csv, 2024 to 2026. Models differ; conditions are in the table on the page.", left=.38, log=True)
 
 
 def retest():
     b = lambda k: K.bench("c214-bm-retest-" + k)
-    CC.hbars("charts/media-retest.svg", "At high speed, a clever cache lost to simply doing fewer steps", "Score for matching the prompt, higher is better. FLUX.1 dev", [("All 50 steps, 25.8 s", b("all"), C.WAIT), ("Step cache, fast setting, 6.1 s", b("cache"), C.BAD), ("22% of the steps, no cache, 6.0 s", b("cut"), C.COMPUTE)],
+    CC.hbars("charts/media-retest.svg", "At high speed, a clever cache lost to simply doing fewer steps", "Score that predicts which picture people prefer, higher is better. FLUX.1 dev", [("All 50 steps, 25.8 s", b("all"), C.WAIT), ("Step cache, fast setting, 6.1 s", b("cache"), C.BAD), ("22% of the steps, no cache, 6.0 s", b("cut"), C.COMPUTE)],
              "Source: a re-test by authors of a rival method (arXiv 2508.16211), August 2025, grade C: chip not stated.", fmt="{:.2f}", left=.33, h=3.3)
 
 
 def encoder():
     x = ("4", "9", "27"); y = [K.bench("c214-bm-epd-" + k, "gain_x") for k in x]
-    CC.hbars("charts/media-encoder.svg", "A server only for looking helps small models", "Requests served in time, against one server that does everything. Same chips, picture questions", [(f"Qwen3.5 with {k} billion weights", v, C.GOOD if v >= 1 else C.BAD) for k, v in zip(x, y)],
+    CC.hbars("charts/media-encoder.svg", "A separate program for looking helps small models", "Requests served in time, against one program that does everything. Same chips, picture questions", [(f"Qwen3.5 with {k} billion weights", v, C.GOOD if v >= 1 else C.BAD) for k, v in zip(x, y)],
              "Source: NVIDIA, 9 September 2026, GB200, grade D: engine version not stated.", fmt="{:.2f}×", left=.33, h=3.3)
 
 
@@ -141,8 +141,8 @@ def case():
 
 def hosts():
     b = lambda k: K.bench("c214-bm-aa-h3-" + k)
-    CC.hbars("charts/media-hosts.svg", "One open model, and waits from 4 seconds to 3 minutes", "Seconds for a 5-second clip. MiniMax H3, by seller", [("Nunchux, Turbo version", b("nunchux-turbo"), C.GOOD), ("MachGen", b("machgen"), C.GOOD), ("MiniMax, the maker", b("minimax"), C.WAIT), ("fal, plain version", b("fal"), C.BAD)],
-             "Source: Artificial Analysis, medians of three days, 30 December 2026, grade B: chips not known. Quality of each version is not tested.", fmt="{:.0f} s", left=.26, h=3.6)
+    CC.hbars("charts/media-hosts.svg", "One open model, and waits from 4 seconds to 3 minutes", "Seconds for a 5-second clip. MiniMax H3, by seller", [("Nunchux, Turbo version", b("nunchux-turbo"), C.GOOD), ("MachGen", b("machgen"), C.GOOD), ("MiniMax, the maker", b("minimax"), C.WAIT), ("fal, its H3, listed as shortened", b("fal"), C.BAD)],
+             "Source: Artificial Analysis, medians of three days, 30 December 2026, grade B: chips not known. Nunchux and fal are listed as shortened versions. Quality of each is not tested.", fmt="{:.0f} s", left=.31, h=3.6)
 
 
 def adoption():

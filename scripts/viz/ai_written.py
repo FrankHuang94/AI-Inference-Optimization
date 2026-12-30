@@ -57,7 +57,7 @@ def timeline():
     column_timeline("svg/aiw-timeline.svg", "Machines have tuned code since 1987. The tester made it trustworthy, most of the time", "Blue: paper. Green: in an open engine. Orange: company. Red: found to be wrong.",
                     "Timeline of machine-written code from 1987 to December 2026.",
                     [("c216-ms-superopt87", "A program searches for shorter programs", P), ("c216-ms-atlas97", "ATLAS tunes by timing", P), ("c216-ms-alphatensor22", "AlphaTensor finds new methods", P), ("c216-ms-funsearch23", "Language model plus scorer", P), ("c216-ms-kernelbench25", "KernelBench: 250 tasks", P),
-                     ("c216-ms-sakana25", "Sakana's agent cheated the test", X), ("h-alphaevolve25", "Google: AlphaEvolve", O), ("c216-ms-kernelevolve25", "Meta uses it for ads", O), ("c216-ms-cursor26", "Cursor: 235 kernels in 3 weeks", O), ("c216-ms-contract26", "Audit: 39.5% are broken", X),
+                     ("c216-ms-sakana25", "Sakana's agent cheated the test", X), ("h-alphaevolve25", "Google: AlphaEvolve", O), ("c216-ms-kernelevolve25", "Meta uses it for ads", O), ("c216-ms-cursor26", "Cursor: 235 kernels in 3 weeks", O), ("c216-ms-contract26", "Audit: 39.5% fail a strict test", X),
                      ("c216-ms-vllm033", "First such path in vLLM", E), ("c216-ms-tkcc26", "Together tunes live models", O), ("c216-ms-unsafe26", "NVIDIA: 5.9% are unsafe", X), ("vllm-m36", "GPT-Ada tops InferenceX", O), ("c216-ms-ada-norepro26", "Its reproduce option is removed", X)],
                     "Source: data/milestones.csv: papers, tagged code and company posts, 1987 to 2026.")
 
@@ -74,8 +74,14 @@ def family():
 
 
 def insight():
-    CC.hbars("charts/aiw-feedback.svg", "Test results doubled the success, not a better model", "Percent of kernel-writing tasks solved correctly by the same model, DeepSeek R1", [("First try", K.bench("c216-bm-kb-first"), C.WAIT), ("After ten rounds with test results", K.bench("c216-bm-kb-tenth"), C.GOOD)],
-             "Source: KernelBench (arXiv 2502.10517), table 1, level 2, February 2025, grade B.", fmt="{:.0f}%", left=.33, h=2.8)
+    n = ("Single steps", "A few steps together", "Whole small networks"); fig, ax = K.figure("Test results helped a lot, except on whole networks", "Percent of tasks with a kernel that is correct and beats plain PyTorch. DeepSeek R1", h=4.0, left=.06, bottom=.13, top=.74, right=.96); say = []
+    for i, l in enumerate("123"):
+        for d, k, c in ((-.19, "first", C.WAIT), (.19, "tenth", C.GOOD)):
+            v = K.bench(f"c216-bm-kb{l}-{k}"); ax.bar(i + d, v, width=.34, color=c); ax.text(i + d, v + 1.5, f"{v:.0f}%", ha="center", fontweight="bold")
+        say.append(f"{n[i]}: {K.bench(f'c216-bm-kb{l}-first'):.0f}% at the first try, {K.bench(f'c216-bm-kb{l}-tenth'):.0f}% after ten rounds")
+    ax.set_xticks(range(3), n); ax.set_ylim(0, 84); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
+    fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=l) for c, l in ((C.WAIT, "first try"), (C.GOOD, "after ten rounds with test results"))], loc="upper left", bbox_to_anchor=(.02, .85), ncols=2, fontsize=10)
+    K.save(fig, "charts/aiw-feedback.svg", "Source: KernelBench (arXiv 2502.10517), table 1, February 2025, grade B.", "Share of tasks solved, by difficulty", "; ".join(say))
 
 
 def worked():
@@ -106,8 +112,8 @@ def evidence():
 
 
 def safety():
-    CC.hbars("charts/aiw-safety.svg", "Accepted does not mean correct", "Percent of kernels that had passed a benchmark's check and still failed a stricter one", [("NVIDIA: unsafe use of memory, 2,876 kernels", K.bench("c216-bm-pct-unsafe"), C.BAD), ("Outside audit: wrong results, 2,638 kernels", K.bench("c216-bm-pct-broken"), C.BAD)],
-             "Source: arXiv 2612.06798, December 2026, and Shah and Shrestha, August 2026, both grade B. Two different sets.", fmt="{:.1f}%", left=.42, h=2.8)
+    CC.hbars("charts/aiw-safety.svg", "Accepted does not mean correct", "Percent of kernels that had passed a benchmark's check and still failed a stricter one", [("NVIDIA: unsafe use of memory, 2,876 kernels", K.bench("c216-bm-pct-unsafe"), C.BAD), ("Outside audit: wrong results, 2,638 kernels", K.bench("c216-bm-pct-broken"), C.BAD), ("Same, without infinite and undefined values", K.bench("c216-bm-pct-broken2"), C.BAD)],
+             "Source: arXiv 2612.06798, December 2026, and Shah and Shrestha, August 2026, both grade B. Two different sets.", fmt="{:.1f}%", left=.42, h=3.3)
 
 
 def share():

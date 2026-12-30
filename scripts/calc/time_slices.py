@@ -1,18 +1,24 @@
-"""Sums on page 2.17: where a machine's time goes for one typical request, reading or writing.
+"""Sums on page 2.17: where a machine's time goes for an average request, reading or writing.
 
-Speeds: DeepSeek's live service in February 2025, for each machine of eight H800: reading of text that was not in a cache, and writing at 20 to 22 tokens a second for each user (case study 2). Requests: typical (median) lengths in data/workloads.csv. Newer chips are faster at both, so only the shares matter.
+Speeds: DeepSeek's live service in February 2025, for each machine of eight H800: reading of text that was not in a cache, and writing at 20 to 22 tokens a second for each user (case study 2).
+Requests: AVERAGE lengths, because the cost of a fleet follows averages. They stand in the notes of data/workloads.csv (public Alibaba trace) and in row c29-bm-ix-gb200-dep16-32 (agent benchmark of InferenceX).
+Text found in a cache is counted as free. No figure for reuse was found for reasoning; none is assumed.
 """
-import csv, sys
+import csv, re, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import deepseek_day as D
 
-W = {r["workload_id"]: float(r["value"]) for r in csv.DictReader((Path(__file__).parents[2] / "data/workloads.csv").read_text(encoding="utf-8").splitlines()) if r["workload_id"] in ("wl-007", "wl-008", "wl-010", "wl-076", "wl-077", "wl-093", "wl-094", "wl-098", "wl-029", "wl-030", "wl-043")}
+rows = lambda f: csv.DictReader((Path(__file__).parents[2] / "data" / f).read_text(encoding="utf-8").splitlines())
+W = {r["workload_id"]: r for r in rows("workloads.csv")}
+mean = lambda i: float(re.search(r"mean ([\d,]+)", W[i]["notes"]).group(1).replace(",", ""))
+_agent = next(r for r in rows("benchmarks.csv") if r["benchmark_id"] == "c29-bm-ix-gb200-dep16-32")
+AGENT_IN, AGENT_OUT = (float(re.search(r"mean about ([\d,]+)", _agent[k]).group(1).replace(",", "")) for k in ("input_tokens", "output_tokens"))
 READ = D.PREFILL_TPS * (1 - D.HIT / D.IN)
 WRITE = D.DECODE_TPS
-CASES = [("Chat", W["wl-007"], W["wl-008"], W["wl-010"] / 100), ("Reasoning", W["wl-077"], W["wl-076"], 0), ("Long document", W["wl-093"], W["wl-094"], W["wl-098"] / 100),
-         ("Coding agent, no cache", W["wl-029"], W["wl-030"], 0), ("Coding agent, 90% cached", W["wl-029"], W["wl-030"], W["wl-043"] / 100)]
+CASES = [("Chat", mean("wl-007"), mean("wl-008"), float(W["wl-010"]["value"]) / 100), ("Reasoning", mean("wl-077"), mean("wl-076"), 0), ("Long document", mean("wl-093"), mean("wl-094"), float(W["wl-098"]["value"]) / 100),
+         ("Coding agent, no cache", AGENT_IN, AGENT_OUT, 0), ("Coding agent, 90% cached", AGENT_IN, AGENT_OUT, .90), ("Coding agent, 97% cached", AGENT_IN, AGENT_OUT, .97)]
 
 
 def slices(tokens_in, tokens_out, reused):
@@ -30,6 +36,4 @@ if __name__ == "__main__":
     print(f"one machine reads {READ:,.0f} new tokens a second and writes {WRITE:,}")
     for c in CASES:
         r, w = slices(*c[1:])
-        print(f"{c[0]:<26} in {c[1]:>6,.0f}, out {c[2]:>5,.0f}, reused {c[3]:.0%}: reading {r:7.1f} ms, writing {w:6.1f} ms, reading {r / (r + w):.0%} of the time; twice as fast at writing {gain(c, writing=2):.2f} times, at reading {gain(c, reading=2):.2f}")
-    a, b = sum(slices(*CASES[3][1:])), sum(slices(*CASES[4][1:]))
-    print(f"the cache alone saves the agent {a / b:.1f} times")
+        print(f"{c[0]:<26} in {c[1]:>7,.0f}, out {c[2]:>5,.0f}, reused {c[3]:.0%}: reading {r:7.1f} ms, writing {w:6.1f} ms, together {r + w:7.1f}, reading {r / (r + w):.0%}; writing twice as cheap {1 - 1 / gain(c, writing=2):.0%} less")

@@ -56,9 +56,9 @@ class TestPrintedSums(unittest.TestCase):
 
     def test_stacking_page(self):
         t = (CARDS.parent / "2.17-how-techniques-combine.md").read_text(encoding="utf-8"); c = {q[0]: q for q in slices.CASES}
-        r0, w = slices.slices(*c["Coding agent, no cache"][1:]); r9, _ = slices.slices(*c["Coding agent, 90% cached"][1:])
-        self.assertEqual([round(x) for x in (r0, w, r0 + w, r9, r9 + w, r9 + w / 2, r9 / 2 + w)], [2109, 17, 2126, 211, 228, 219, 122]); self.has(t, "2,109 milliseconds", "9.3 times less", "That is 46% less")
-        self.assertEqual([round(100 * q[0] / sum(q)) for q in (slices.slices(*x[1:]) for x in slices.CASES)], [42, 50, 75, 99, 93])
+        r0, w = slices.slices(*c["Coding agent, no cache"][1:]); r9, r97 = (slices.slices(*c[f"Coding agent, {n}% cached"][1:])[0] for n in (90, 97))
+        self.assertEqual([round(x) for x in (r0, w, r0 + w, r9, r9 + w, r97, r97 + w, r97 + w / 2)], [4528, 70, 4598, 453, 523, 136, 206, 171]); self.has(t, "4,528 milliseconds", "8.8 times less", "22 times less", "That is 17% less")
+        self.assertEqual([round((r0 + w) / x, 1) for x in (r9 + w, r97 + w)], [8.8, 22.4]); self.assertEqual([round(100 * q[0] / sum(q)) for q in (slices.slices(*x[1:]) for x in slices.CASES)], [50, 37, 75, 98, 87, 66])
 
 
 class TestTechniquePairs(unittest.TestCase):
@@ -66,11 +66,11 @@ class TestTechniquePairs(unittest.TestCase):
 
     def test_verdicts_follow_from_the_numbers(self):
         full = [p for p in self.P if p["gain_a"] and p["gain_b"] and p["gain_both"]]
-        self.assertEqual(len(full), 8)
+        self.assertEqual(len(full), 9)
         for p in full:
             a, b, both = float(p["gain_a"]), float(p["gain_b"]), float(p["gain_both"])
-            want = "helps" if both > a * b * 1.02 else "cancels" if both <= max(a, b) else "overlaps"
-            self.assertEqual(p["verdict"], want, p["pair_id"])
+            want = ("helps", "adds") if both > a * b * 1.02 else ("cancels",) if both <= max(a, b) else ("overlaps",)
+            self.assertIn(p["verdict"], want + ("depends",), p["pair_id"])          # "depends": other loads of the same source say something else
 
     def test_page_prints_each_row_and_the_counts(self):
         t = (CARDS.parent / "2.17-how-techniques-combine.md").read_text(encoding="utf-8")

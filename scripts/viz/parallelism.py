@@ -140,8 +140,8 @@ def evidence():
 
 def case():
     b = lambda k: K.bench("c210-bm-blast-" + k)
-    CC.hbars("charts/par-case.svg", "Wider groups serve more users, and lose more of them at once", "Agent sessions that stop if one tray of four chips fails. DeepSeek V4.1 Flash on 32 GB300 chips", [("One group of 16 chips, 7,600 sessions", b("wide"), C.BAD), ("Eight groups of 4 chips, 2,560 sessions", b("narrow"), C.WAIT)],
-             "Source: our reading of two published layouts, InferenceX, December 2026, grade B. Not a measured failure.", fmt="{:,.0f}", left=.4, h=2.8)
+    CC.hbars("charts/par-case.svg", "A wide group loses all its users at once", "Agent sessions that stop if one tray of four chips fails. DeepSeek V4.1 Flash on GB300", [("Writing group of 16 chips", b("wide"), C.BAD), ("One group of 4 chips", b("narrow"), C.WAIT)],
+             "Source: our reading of two results, InferenceX, 23 December and 10 November 2026, grade B. Software differs. Not a measured failure.", fmt="{:,.0f}", left=.27, h=2.8)
 
 
 def steps():
@@ -161,7 +161,7 @@ def cancel():
 
 
 def adoption():
-    CC.adoption("charts/par-adoption.svg", "From paper to vLLM in 55 months. Shared notes took two", "Months after Mesh-TensorFlow, 5 November 2018",
+    CC.adoption("charts/par-adoption.svg", "From paper to vLLM in 55 months", "Months after Mesh-TensorFlow, 5 November 2018",
                 [("c210-ms-meshtf18", "Paper"), ("c210-ms-megatron19", "Megatron-LM,\nopen code"), ("h-dsinference21", "DeepSpeed,\nfor serving"), ("c210-ms-vllm-tp23", "In vLLM"), ("c210-ms-vllm-dcp25", "Shared notes\nin vLLM")], "Source: data/milestones.csv: papers and tagged code, 2018 to 2025.")
 
 

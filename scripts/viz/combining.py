@@ -1,5 +1,6 @@
 """Pictures for page 2.17, how techniques combine."""
 import json
+import math
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -11,7 +12,7 @@ sys.path.insert(0, str(K.ROOT / "scripts/calc"))
 import time_slices as T
 
 NAMES = ["Kernels, compilers", "Efficient attention", "Prefix caching", "Cache compression", "Cache offloading", "Quantization", "Speculation", "Split reading, writing", "Expert serving", "Parallelism, racks", "Routing, scheduling", "Model routing", "Pruning, distillation", "Pictures and video", "Structured output", "AI-written kernels"]
-MARK = {"needs": ("N", C.GOOD, "one needs the other"), "helps": ("+", C.GOOD, "help each other"), "adds": ("=", C.GOOD, "both gains stay"), "overlaps": ("~", C.DRAFT, "overlap: less than the product"), "depends": ("?", C.WAIT, "depends on the case"),
+MARK = {"needs": ("N", C.GOOD, "one needs the other"), "helps": ("+", C.GOOD, "one repairs or feeds the other"), "adds": ("=", C.GOOD, "one still gains on top of the other"), "overlaps": ("~", C.DRAFT, "overlap: less than the product"), "depends": ("?", C.WAIT, "wins or loses, by load or case"),
         "cancels": ("0", C.BAD, "cancel: no better than one alone"), "fights": ("!", C.BAD, "one spoils the other"), "blocked": ("X", C.BAD, "an engine refuses the pair")}
 
 
@@ -43,28 +44,29 @@ def matrix():
 
 
 def scatter():
-    d = json.loads((K.ROOT / "labs/technique-stacking/results.json").read_text()); fig, ax = K.figure("Multiplying two gains is usually too kind", "Each dot: the same chips and software, both techniques switched on, at one speed for each user", h=5.4, left=.09, bottom=.14, top=.8, right=.96)
-    a = [(p["product"], p["both"]) for g in d["grids"] for p in g["points"]]; b = [(p["product"], p["both"]) for g in d["split"] for p in g["points"]]
+    d = json.loads((K.ROOT / "labs/technique-stacking/results.json").read_text()); fig, ax = K.figure("Multiplying two gains is usually too kind", "Each mark: one model on one type of chip, both techniques on, at one speed for each user", h=5.4, left=.09, bottom=.14, top=.8, right=.96)
+    a = [(p["product"], p["both"]) for g in d["grids"] for p in g["points"] if not g["name"].startswith("MiniMax")]; m = [(p["product"], p["both"]) for g in d["grids"] for p in g["points"] if g["name"].startswith("MiniMax")]; b = [(p["product"], p["both"]) for g in d["split"] for p in g["points"]]
     ax.plot([.7, 20], [.7, 20], color=C.INK2, lw=1.4, ls=(0, (6, 4))); ax.text(10.4, 12.6, "both gains\nin full", fontsize=10.5, ha="right", color=C.INK2)
-    ax.scatter(*zip(*a), s=62, color=C.COMPUTE, edgecolors="white", linewidths=1.2, zorder=3); ax.scatter(*zip(*b), s=62, color=C.NETWORK, marker="D", edgecolors="white", linewidths=1.2, zorder=3)
+    ax.scatter(*zip(*a), s=50, facecolors="white", edgecolors=C.COMPUTE, linewidths=1.6, zorder=3); ax.scatter(*zip(*m), s=70, color=C.COMPUTE, edgecolors="white", linewidths=1.2, zorder=4); ax.scatter(*zip(*b), s=62, color=C.NETWORK, marker="D", edgecolors="white", linewidths=1.2, zorder=3)
     ax.set_xscale("log"); ax.set_yscale("log"); t = [1, 2, 5, 10, 20]; ax.set_xticks(t, [f"{v}×" for v in t]); ax.set_yticks(t[:-1] + [15], [f"{v}×" for v in t[:-1]] + ["15×"]); ax.minorticks_off(); ax.set_xlim(.95, 21); ax.set_ylim(.95, 16); ax.set_xlabel("What multiplying the two separate gains would give"); ax.set_ylabel("Measured")
-    fig.legend(handles=[K.plt.Line2D([], [], marker="o", ls="", color=C.COMPUTE, ms=8, label=f"4-bit weights and speculation ({len(a)} readings, {sum(q < p for p, q in a)} below the line)"), K.plt.Line2D([], [], marker="D", ls="", color=C.NETWORK, ms=7, label=f"4-bit weights and split serving ({len(b)}, {sum(q > p for p, q in b)} above)")], loc="upper left", bbox_to_anchor=(.02, .885), ncols=2, fontsize=9.5)
-    K.save(fig, "charts/comb-scatter.svg", "Source: InferenceX, December 2026, grade A; five setups with four models on NVIDIA and AMD chips. labs/technique-stacking.", "Measured gain of a pair against the product of the two gains", f"4-bit weights and speculation: {len(a)} readings, {sum(q < p for p, q in a)} below the product. 4-bit weights and split serving: {len(b)} readings, {sum(q > p for p, q in b)} above the product.")
+    fig.legend(handles=[K.plt.Line2D([], [], marker="o", ls="", color=C.COMPUTE, ms=8, label=f"4-bit and speculation, equal chips ({len(m)}, {sum(q < p for p, q in m)} below)"), K.plt.Line2D([], [], marker="o", ls="", mfc="white", mec=C.COMPUTE, mew=1.6, ms=7, label=f"same, fewer chips for 4-bit ({len(a)}, {sum(q < p for p, q in a)} below)"), K.plt.Line2D([], [], marker="D", ls="", color=C.NETWORK, ms=7, label=f"4-bit and split serving ({len(b)}, {sum(q > p for p, q in b)} above)")], loc="upper left", bbox_to_anchor=(.015, .885), ncols=3, fontsize=9, columnspacing=1, handletextpad=.3)
+    K.save(fig, "charts/comb-scatter.svg", "Source: InferenceX, runs of May to July 2026 with random text, grade A; five setups with four models on NVIDIA and AMD chips. labs/technique-stacking.", "Measured gain of a pair against the product of the two gains", f"4-bit weights and speculation with equal chips: {len(m)} readings, {sum(q < p for p, q in m)} below the product; with fewer chips for 4 bits: {len(a)} readings, {sum(q < p for p, q in a)} below. 4-bit weights and split serving: {len(b)} readings, {sum(q > p for p, q in b)} above the product.")
 
 
 def order():
     d = json.loads((K.ROOT / "labs/technique-stacking/results.json").read_text()); p = min([g for g in d["grids"] if g["name"].startswith("MiniMax") and g["size"] == "8k"][0]["points"], key=lambda q: abs(q["speed"] - 84))
     f, s, b = p["four_bit"], p["second"], p["both"]; fig, ax = K.figure("Whichever comes second looks smaller", f"Output of one chip against the plain setup. MiniMax-M3 on four MI355X, {p['speed']:.0f} tokens/s for each user", h=4.2, left=.25, bottom=.1, top=.74, right=.95)
     for k, (n, x, cx, cy) in enumerate((("Speculation first,\nthen 4-bit weights", s, C.DRAFT, C.COMPUTE), ("4-bit weights first,\nthen speculation", f, C.COMPUTE, C.DRAFT))):
-        ax.barh(k, 1, height=.5, color=C.WAIT); ax.barh(k, x - 1, left=1, height=.5, color=cx); ax.barh(k, b - x, left=x, height=.5, color=cy)
-        ax.text(.5, k, "plain", ha="center", va="center", color="white", fontweight="bold"); ax.text((1 + x) / 2, k, f"{x:.2f}×", ha="center", va="center", color=C.INK if cx == C.DRAFT else "white", fontweight="bold"); ax.text((x + b) / 2, k, f"{b / x:.2f}×", ha="center", va="center", color=C.INK if cy == C.DRAFT else "white", fontweight="bold"); ax.text(b + .05, k, f"{b:.2f}× in all", va="center", fontweight="bold")
-    ax.set_yticks([0, 1], ["Speculation first,\nthen 4-bit weights", "4-bit weights first,\nthen speculation"]); ax.set_xlim(0, 4); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
+        u, w = math.log(x), math.log(b)                 # lengths follow the factors: equal factors, equal lengths
+        ax.barh(k, u, height=.5, color=cx, edgecolor="white", lw=1.5); ax.barh(k, w - u, left=u, height=.5, color=cy, edgecolor="white", lw=1.5)
+        ax.text(u / 2, k, f"{x:.2f}×", ha="center", va="center", color=C.INK if cx == C.DRAFT else "white", fontweight="bold"); ax.text((u + w) / 2, k, f"{b / x:.2f}×", ha="center", va="center", color=C.INK if cy == C.DRAFT else "white", fontweight="bold"); ax.text(w + .02, k, f"{b:.2f}× in all", va="center", fontweight="bold")
+    ax.set_yticks([0, 1], ["Speculation first,\nthen 4-bit weights", "4-bit weights first,\nthen speculation"]); ax.set_xlim(0, 1.42); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=l) for c, l in ((C.COMPUTE, "4-bit weights"), (C.DRAFT, "speculation"))], loc="upper left", bbox_to_anchor=(.02, .845), ncols=2, fontsize=10)
-    K.save(fig, "charts/comb-order.svg", "Source: InferenceX, 8,192 tokens in and 1,024 out, December 2026, grade A. labs/technique-stacking.", "Gain of two techniques in either order", f"4-bit weights first {f:.2f} times, then speculation {b / f:.2f}; speculation first {s:.2f} times, then 4-bit weights {b / s:.2f}; together {b:.2f}")
+    K.save(fig, "charts/comb-order.svg", "Source: InferenceX, 8,192 tokens in and 1,024 out, runs of May to July 2026, grade A. Lengths follow the logarithm of each factor. labs/technique-stacking.", "Gain of two techniques in either order", f"4-bit weights first {f:.2f} times, then speculation {b / f:.2f}; speculation first {s:.2f} times, then 4-bit weights {b / s:.2f}; together {b:.2f}")
 
 
 def slices():
-    fig, ax = K.figure("Find the large slice first", "Machine time for one typical request, in percent", h=4.8, left=.25, bottom=.12, top=.76, right=.96); say = []
+    fig, ax = K.figure("Find the large slice first", "Machine time for an average request, in percent", h=5.2, left=.25, bottom=.12, top=.76, right=.96); say = []
     for k, c in enumerate(T.CASES[::-1]):
         r, w = T.slices(*c[1:]); p = r / (r + w) * 100
         ax.barh(k, p, height=.58, color=C.COMPUTE); ax.barh(k, 100 - p, left=p, height=.58, color=C.MEMORY)
@@ -73,12 +75,12 @@ def slices():
         say.append(f"{c[0]}: reading {p:.0f}%, writing {100 - p:.0f}%")
     ax.set_yticks(range(len(T.CASES)), [c[0] for c in T.CASES[::-1]]); ax.set_xlim(0, 100); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=l) for c, l in ((C.COMPUTE, "reading the prompt"), (C.MEMORY, "writing the answer"))], loc="upper left", bbox_to_anchor=(.02, .86), ncols=2, fontsize=10)
-    K.save(fig, "charts/comb-slices.svg", "Source: scripts/calc/time_slices.py, December 2026, a model: typical lengths from data/workloads.csv, speeds of DeepSeek's service in February 2025 at 20 to 22 tokens/s for each user.", "Share of machine time by workload", "; ".join(say[::-1]))
+    K.save(fig, "charts/comb-slices.svg", "Source: scripts/calc/time_slices.py, December 2026, a model: average lengths from public traces, and speeds of DeepSeek's service in February 2025 at 20 to 22 tokens/s for each user.", "Share of machine time by workload", "; ".join(say[::-1]))
 
 
 def agent():
-    a, b = T.CASES[3], T.CASES[4]; r0, w = T.slices(*a[1:]); r9, _ = T.slices(*b[1:]); rows = [("No cache", r0, w), ("90% found in the cache", r9, w), ("Same, writing twice as cheap", r9, w / 2), ("95% found, writing as before", r9 / 2, w)]
-    fig, ax = K.figure("For an agent, a better cache beats faster writing", "Milliseconds of machine time for one step: 68,000 tokens in, 247 out", h=4.2, left=.3, bottom=.12, top=.75, right=.94); m = 420
+    r0, w = T.slices(*T.CASES[3][1:]); r9, _ = T.slices(*T.CASES[4][1:]); r97, _ = T.slices(*T.CASES[5][1:]); rows = [("No cache", r0, w), ("90% found in the cache", r9, w), ("97% found", r97, w), ("97% found, writing twice as cheap", r97, w / 2)]
+    fig, ax = K.figure("For an agent, first the cache. Then both halves count", f"Milliseconds of machine time for one step: {T.AGENT_IN:,.0f} tokens in, {T.AGENT_OUT:,.0f} out", h=4.2, left=.32, bottom=.12, top=.75, right=.94); m = 760
     for k, (n, r, q) in enumerate(rows[::-1]):
         cut = r + q > m; x = m * .93 if cut else r
         ax.barh(k, x, height=.56, color=C.COMPUTE); ax.barh(k, q, left=x, height=.56, color=C.MEMORY)
@@ -86,7 +88,7 @@ def agent():
         ax.text(x + q + 5, k, f"{r + q:,.0f}", va="center", fontweight="bold")
     ax.set_yticks(range(4), [n for n, _, _ in rows[::-1]]); ax.set_xlim(0, m * 1.1); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=l) for c, l in ((C.COMPUTE, "reading"), (C.MEMORY, "writing"))], loc="upper left", bbox_to_anchor=(.02, .85), ncols=2, fontsize=10)
-    K.save(fig, "charts/comb-agent.svg", "Source: scripts/calc/time_slices.py, December 2026, a model with typical lengths and the speeds of DeepSeek's service in 2025.", "Machine time of one agent step in four cases", "; ".join(f"{n}: {r + q:,.0f} ms" for n, r, q in rows))
+    K.save(fig, "charts/comb-agent.svg", "Source: scripts/calc/time_slices.py, December 2026, a model: average lengths in InferenceX's agent benchmark, speeds of DeepSeek's service in 2025.", "Machine time of one agent step in four cases", "; ".join(f"{n}: {r + q:,.0f} ms" for n, r, q in rows))
 
 
 def path():
