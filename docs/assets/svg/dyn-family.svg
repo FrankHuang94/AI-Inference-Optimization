@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 434" width="960" height="434" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">It thanked its sources by name, and rivals now use its parts</title>
+<desc id="d">Ideas flowing into Dynamo and projects that use its parts.</desc>
+<defs><marker id="aa9a9a9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a9a9a9"/></marker></defs>
+<rect width="960" height="434" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >It thanked its sources by name, and rivals now use its parts</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Left: sources named in its README, code and history. Right: who builds on it</text>
+<rect x="28.0" y="82.0" width="260.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="158.0" y="101.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Triton</text>
+<text x="158.0" y="120.1" font-size="11.5" fill="#555555" text-anchor="middle" >NVIDIA&#x27;s older server for any model</text>
+<path d="M290,107 C340,107 340,231 380,231" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="28.0" y="144.0" width="260.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="158.0" y="163.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >DistServe</text>
+<text x="158.0" y="182.1" font-size="11.5" fill="#555555" text-anchor="middle" >paper on reading apart from writing</text>
+<path d="M290,169 C340,169 340,231 380,231" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="28.0" y="206.0" width="260.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="158.0" y="225.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Mooncake</text>
+<text x="158.0" y="244.1" font-size="11.5" fill="#555555" text-anchor="middle" >Moonshot&#x27;s shared notes</text>
+<path d="M290,231 C340,231 340,231 380,231" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="28.0" y="268.0" width="260.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="158.0" y="287.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >BentoML</text>
+<text x="158.0" y="306.1" font-size="11.5" fill="#555555" text-anchor="middle" >its way to write services, until July 2025</text>
+<path d="M290,293 C340,293 340,231 380,231" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="28.0" y="330.0" width="260.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="158.0" y="349.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >SGLang&#x27;s router</text>
+<text x="158.0" y="368.1" font-size="11.5" fill="#555555" text-anchor="middle" >a rule with two levels</text>
+<path d="M290,355 C340,355 340,231 380,231" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="672.0" y="82.0" width="260.0" height="50.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="802.0" y="101.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >NIXL in vLLM and SGLang</text>
+<text x="802.0" y="120.1" font-size="11.5" fill="#555555" text-anchor="middle" >its library for moving notes</text>
+<path d="M578,231 C620,231 620,107 668,107" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="672.0" y="144.0" width="260.0" height="50.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="802.0" y="163.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >NIXL in llm-d, a rival</text>
+<text x="802.0" y="182.1" font-size="11.5" fill="#555555" text-anchor="middle" >NVIDIA is a member there, too</text>
+<path d="M578,231 C620,231 620,169 668,169" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="672.0" y="206.0" width="260.0" height="50.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="802.0" y="225.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Ray Serve</text>
+<text x="802.0" y="244.1" font-size="11.5" fill="#555555" text-anchor="middle" >Dynamo&#x27;s index and scoring, August 2026</text>
+<path d="M578,231 C620,231 620,231 668,231" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="672.0" y="268.0" width="260.0" height="50.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="802.0" y="287.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Amazon SageMaker</text>
+<text x="802.0" y="306.1" font-size="11.5" fill="#555555" text-anchor="middle" >managed, November 2026</text>
+<path d="M578,231 C620,231 620,293 668,293" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="672.0" y="330.0" width="260.0" height="50.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="802.0" y="349.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >LMCache</text>
+<text x="802.0" y="368.1" font-size="11.5" fill="#555555" text-anchor="middle" >NIXL between machines</text>
+<path d="M578,231 C620,231 620,355 668,355" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="384.0" y="167.0" width="192.0" height="128.0" rx="12" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="480.0" y="203.0" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="700" >Dynamo</text>
+<text x="480.0" y="229.0" font-size="12.5" fill="#ffffff" text-anchor="middle" >its own idea:</text>
+<text x="480.0" y="249.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >price every server in</text>
+<text x="480.0" y="267.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >the same unit</text>
+<text x="28.0" y="422.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: README of version 0.1.0; Dynamo v1.8.0, commit 96860cc (17 December 2026); documentation of the users, 2025 and 2026.</text>
+</svg>
