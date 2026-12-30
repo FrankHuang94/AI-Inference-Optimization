@@ -1,4 +1,4 @@
 claim,headline_x,fair_x,headline_compares,fair_compares,row
 "Coding agents, faster work",2.9,1.33,compares 60 chats with 30,at equal load,c211-bm-llmd-code-mid
-"Split on Amazon, more work",1.7,0.85,eight chips against four,for each chip,f35-bm-aws-pd
+"Split on Amazon, more work",1.7,0.85,a machine with eight chips,"if plain vLLM used four of them, 1.7× if all",f35-bm-aws-pd
 "Forecast of delays, shorter wait",1.76,1.48,against plain Kubernetes,against the best simple rule,f35-bm-pred-e2e

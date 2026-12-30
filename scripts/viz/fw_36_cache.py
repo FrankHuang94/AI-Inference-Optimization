@@ -70,7 +70,7 @@ def store():
         fr.append(({"who": [("asks: " + f["who"], C.INK)] if f["who"] else [("cleaner", C.BAD)], "mem": [(n, col[f["come"].get(n, "")]) for n in f["memory"]], "drop": [(n, C.BAD) for n in f["dropped"]], "disk": [(str(f["disk"]), C.INK)]}, sim.line(f)))
     Stage("anim/layer-store.svg", "The end of a prompt goes first, and the disk only grows", "One LMCache server. Letters are prompts, numbers their pieces of 256 tokens. Memory holds ten", "Flip-book of ten steps of an LMCache server.",
           {"who": ("Now", 28, 104, 1, 1, 130, 44), "disk": ("Pieces on disk", 28, 186, 1, 1, 130, 44), "mem": ("Ordinary memory", 236, 104, 10, 1, 60, 54), "drop": ("Dropped from memory", 236, 196, 3, 1, 60, 44)}, fr,
-          f"Source: simulation in scripts/calc/lmcache_store.py; order of deletion checked against the code of {L}.", 372, secs=2.8, legend=[(C.MEMORY, "found in memory"), (C.INK, "fetched from disk"), (C.COMPUTE, "computed now"), (C.WAIT, "kept, not used")])
+          f"Source: simulation in scripts/calc/lmcache_store.py; order of deletion and lookup after the code of {L}.", 372, secs=2.8, legend=[(C.MEMORY, "found in memory"), (C.INK, "fetched from disk"), (C.COMPUTE, "computed now"), (C.WAIT, "kept, not used")])
 
 
 def finding():
@@ -99,7 +99,7 @@ def finding():
 
 
 def value():
-    fig, ax = K.figure("When notes come back, the gain is large. When little repeats, it costs time", "Time to the first word. Left: long documents asked twice, against reading them again. Right: everyday chats", h=4.4, left=.05, bottom=.225, right=.97, top=.78)
+    fig, ax = K.figure("When notes come back, the gain is large. When little repeats, LMCache is slower", "Time to the first word. Left: long documents asked twice, against reading them again. Right: everyday chats", h=4.4, left=.05, bottom=.225, right=.97, top=.78)
     q = {x["benchmark_id"]: x for x in K.rows("benchmarks.csv")}; a = q["f36-bm-vu-hit"]; lo, hi = (float(v) for v in a["gain_x"].split("-"))
     for x, v, t in ((0, lo, f"{lo:g}× sooner"), (1, hi, f"{hi:g}× sooner")):
         ax.bar(x, v, width=.55, color=C.GOOD); ax.text(x, v + 1, t, ha="center", fontweight="bold")
@@ -115,7 +115,7 @@ def chosen():
     r = {q["store"]: int(q["results"]) for q in calc("cache_backends.csv")}; tot = sum(v for k, v in r.items() if k != "none")
     g = [("Built into SGLang (HiCache)", r["hicache"], C.COMPUTE), ("Built into vLLM", r["vllm-simple"] + r["vllm-native"], C.COMPUTE), ("Mooncake", r["mooncake"], C.MEMORY), ("Built into TensorRT-LLM and others", r["native"], C.COMPUTE), ("Others (Google, AMD, TokenSpeed)", r["raiden"] + r["kvstore"] + r["umbp"] + r["umbp-linker"], C.WAIT), ("LMCache", r["lmcache"], C.MEMORY)]
     assert sum(v for _, v, _ in g) == tot
-    fig, ax = K.figure("Most public tests use what the engine already has", f"{tot} InferenceX results for coding agents that keep notes outside the chip, by store", h=3.9, left=.32, bottom=.13, right=.94, top=.8)
+    fig, ax = K.figure("Tests that keep notes outside the chip mostly use the engine's own store", f"{tot} InferenceX results for coding agents that keep notes outside the chip, by store", h=3.9, left=.32, bottom=.13, right=.94, top=.8)
     for i, (n, v, c) in enumerate(sorted(g, key=lambda q: q[1])):
         ax.barh(i, v, color=c, height=.6); ax.text(v + 4, i, f"{v}  ({100 * v / tot:.0f}%)", va="center", fontweight="bold")
     ax.set_yticks(range(len(g)), [n for n, _, _ in sorted(g, key=lambda q: q[1])]); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False); ax.set_xlim(0, 285)

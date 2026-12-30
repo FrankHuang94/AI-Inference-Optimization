@@ -1,32 +1,32 @@
-model,chip,format,layout,sglang_run,vllm_run,low_speed_tps,low_ratio,middle_speed_tps,middle_ratio,high_speed_tps,high_ratio
-DeepSeek-V4.1-Flash,b200,fp4,one server,2026-12-20,2026-12-17,175.1,0.63,363.4,0.83,551.7,0.82
-DeepSeek-V4.1-Flash,b300,fp4,one server,2026-11-11,2026-11-10,129.2,0.63,382.6,0.43,636.0,0.3
-DeepSeek-V4.1-Flash,gb200,fp4,one server,2026-12-12,2026-11-21,172.6,0.83,368.6,0.66,564.5,0.62
-DeepSeek-V4.1-Flash,gb300,fp4,one server,2026-11-03,2026-11-10,154.4,0.54,468.9,0.38,783.4,0.49
-DeepSeek-V4.1-Flash,h200,fp4,one server,2026-12-07,2026-12-12,120.9,0.4,199.0,0.36,277.2,0.22
-DeepSeek-V4.1-Flash,mi355x,fp4,one server,2026-12-12,2026-12-21,129.0,0.34,416.2,0.86,703.4,0.47
-DeepSeek-V4.1-Flash,rtx6000pro,fp4,one server,2026-12-19,2026-12-19,61.0,0.93,105.6,1.13,150.1,0.92
-DeepSeek-V4.1-Flash,tpuv7,fp4,one server,2026-12-18,2026-12-18,189.9,1.04,517.0,1.92,844.1,1.48
-DeepSeek-V4.1-Flash,b300,fp4,split,2026-12-23,2026-11-17,111.2,1.08,183.9,1.11,256.6,1.62
-DeepSeek-V4.1-Flash,gb200,fp4,split,2026-12-22,2026-11-13,156.5,1.2,230.8,1.17,305.1,1.17
-DeepSeek-V4.1-Flash,gb300,fp4,split,2026-12-23,2026-12-23,156.6,1.12,233.7,1.17,310.8,1.31
-MiniMax-M3.1-Flash,b200,fp4,one server,2026-12-22,2026-12-14,136.5,1.0,294.8,1.01,453.0,1.12
-MiniMax-M3.1-Flash,b300,fp4,one server,2026-12-22,2026-12-23,132.0,1.14,318.9,1.09,505.8,1.08
-MiniMax-M3.1-Flash,gb200,fp4,one server,2026-12-22,2026-12-23,146.1,2.04,312.7,1.61,479.2,1.2
-MiniMax-M3.1-Flash,gb300,fp4,one server,2026-12-22,2026-12-23,151.1,1.32,339.4,0.98,527.6,1.15
-MiniMax-M3.1-Flash,mi355x,fp4,one server,2026-12-22,2026-12-11,112.7,0.62,248.5,0.4,384.4,0.24
-MiniMax-M3.1-Flash,b300,fp4,split,2026-12-25,2026-12-04,237.8,1.04,258.7,1.05,279.7,0.94
-MiniMax-M3.1-Flash,gb200,fp4,split,2026-12-22,2026-12-23,332.3,1.09,354.2,1.18,376.2,1.15
-MiniMax-M3.1-Flash,gb300,fp4,split,2026-12-22,2026-12-23,277.0,1.07,312.6,1.04,348.2,0.93
-Ergo,gb200,fp4,one server,2026-12-13,2026-12-23,78.9,0.31,112.7,0.23,146.6,0.15
-GLM-5.4,b300,fp8,one server,2026-12-24,2026-12-25,59.8,0.92,133.8,1.59,207.7,2.1
-Kimi-K3.1-Pro,b300,fp4,one server,2026-12-23,2026-12-04/2026-12-21,55.1,0.67,135.4,0.55,215.8,0.53
-Kimi-K3.1-Pro,mi355x,fp4,one server,2026-12-24,2026-12-04,58.2,1.13,167.4,1.21,276.7,1.25
-Kimi-K3.1-Pro,b300,fp4,split,2026-11-17,2026-12-04,84.8,0.58,110.5,0.64,136.2,0.49
-Kimi-K3.1-Pro,gb300,fp4,split,2026-12-10,2026-12-06,89.7,1.0,206.9,0.78,324.1,0.84
-Kimi-K3.1-Pro,vr200,fp4,split,2026-12-11,2026-12-07,174.9,0.87,368.2,1.16,561.4,1.28
-DeepSeek-V4-Pro,b200,fp4,one server,2026-09-16,2026-10-29,77.0,0.68,166.9,0.76,256.8,0.71
-DeepSeek-V4-Pro,b300,fp4,one server,2026-09-29,2026-09-28,50.6,0.52,116.5,0.47,182.3,0.39
-DeepSeek-V4-Pro,mi355x,fp4,one server,2026-10-29,2026-10-29,41.1,2.31,132.3,1.89,223.5,1.33
-DeepSeek-V4-Pro,gb200,fp4,split,2026-10-12,2026-10-14,86.6,0.5,110.8,1.04,135.0,1.69
-DeepSeek-V4-Pro,gb300,fp4,split,2026-10-23,2026-10-14,64.7,0.96,96.1,1.15,127.5,1.73
+model,chip,format,layout,sglang_run,vllm_run,low_speed_tps,low_ratio,middle_speed_tps,middle_ratio,high_speed_tps,high_ratio,read_by
+DeepSeek-V4.1-Flash,b200,fp4,one server,2026-12-20,2026-12-17,175.1,0.6,363.4,0.88,551.7,0.76,curves of InferenceX
+DeepSeek-V4.1-Flash,b300,fp4,one server,2026-11-11,2026-11-10,129.2,0.6,382.6,0.43,636.0,0.29,curves of InferenceX
+DeepSeek-V4.1-Flash,gb200,fp4,one server,2026-12-12,2026-11-21,172.6,0.77,368.6,0.82,564.5,0.59,curves of InferenceX
+DeepSeek-V4.1-Flash,gb300,fp4,one server,2026-11-03,2026-11-10,154.4,0.53,468.9,0.38,783.4,0.49,curves of InferenceX
+DeepSeek-V4.1-Flash,h200,fp4,one server,2026-12-07,2026-12-12,120.9,0.4,199.0,0.39,277.2,0.23,curves of InferenceX
+DeepSeek-V4.1-Flash,mi355x,fp4,one server,2026-12-12,2026-12-21,129.0,0.32,416.2,0.89,703.4,0.46,curves of InferenceX
+DeepSeek-V4.1-Flash,rtx6000pro,fp4,one server,2026-12-19,2026-12-19,61.0,0.97,105.6,1.11,150.1,0.89,curves of InferenceX
+DeepSeek-V4.1-Flash,tpuv7,fp4,one server,2026-12-18,2026-12-18,189.9,0.88,517.0,1.47,844.1,1.65,curves of InferenceX
+DeepSeek-V4.1-Flash,b300,fp4,split,2026-12-23,2026-11-17,111.2,1.07,183.9,1.11,256.6,1.7,curves of InferenceX
+DeepSeek-V4.1-Flash,gb200,fp4,split,2026-12-22,2026-11-13,156.5,1.19,230.8,1.17,305.1,1.18,curves of InferenceX
+DeepSeek-V4.1-Flash,gb300,fp4,split,2026-12-23,2026-12-23,156.6,1.11,233.7,1.15,310.8,1.32,curves of InferenceX
+MiniMax-M3.1-Flash,b200,fp4,one server,2026-12-22,2026-12-14,136.5,1.0,294.8,1.01,453.0,1.09,curves of InferenceX
+MiniMax-M3.1-Flash,b300,fp4,one server,2026-12-22,2026-12-23,132.0,1.14,318.9,1.16,505.8,1.06,curves of InferenceX
+MiniMax-M3.1-Flash,gb200,fp4,one server,2026-12-22,2026-12-23,146.1,2.07,312.7,1.62,479.2,1.2,curves of InferenceX
+MiniMax-M3.1-Flash,gb300,fp4,one server,2026-12-22,2026-12-23,151.1,1.32,339.4,0.96,527.6,1.18,curves of InferenceX
+MiniMax-M3.1-Flash,mi355x,fp4,one server,2026-12-22,2026-12-11,112.7,0.62,248.5,0.38,384.4,0.19,curves of InferenceX
+MiniMax-M3.1-Flash,b300,fp4,split,2026-12-25,2026-12-04,237.8,1.03,258.7,1.05,279.7,0.92,curves of InferenceX
+MiniMax-M3.1-Flash,gb200,fp4,split,2026-12-22,2026-12-23,332.3,1.12,354.2,1.23,376.2,1.16,curves of InferenceX
+MiniMax-M3.1-Flash,gb300,fp4,split,2026-12-22,2026-12-23,277.0,1.07,312.6,1.03,348.2,0.92,curves of InferenceX
+Ergo,gb200,fp4,one server,2026-12-13,2026-12-23,78.9,0.31,112.7,0.23,146.6,0.14,curves of InferenceX
+GLM-5.4,b300,fp8,one server,2026-12-24,2026-12-25,59.8,0.92,133.8,1.52,207.7,2.07,curves of InferenceX
+Kimi-K3.1-Pro,b300,fp4,one server,2026-12-23,2026-12-04/2026-12-21,55.1,0.67,135.4,0.55,215.8,0.53,our straight lines between measured points
+Kimi-K3.1-Pro,mi355x,fp4,one server,2026-12-24,2026-12-04,58.2,1.13,167.4,1.21,276.7,1.25,our straight lines between measured points
+Kimi-K3.1-Pro,b300,fp4,split,2026-11-17,2026-12-04,84.8,0.58,110.5,0.64,136.2,0.49,our straight lines between measured points
+Kimi-K3.1-Pro,gb300,fp4,split,2026-12-10,2026-12-06,89.7,1.0,206.9,0.78,324.1,0.84,our straight lines between measured points
+Kimi-K3.1-Pro,vr200,fp4,split,2026-12-11,2026-12-07,174.9,0.87,368.2,1.16,561.4,1.28,our straight lines between measured points
+DeepSeek-V4-Pro,b200,fp4,one server,2026-09-16,2026-10-29,77.0,0.61,166.9,0.74,256.8,0.73,curves of InferenceX
+DeepSeek-V4-Pro,b300,fp4,one server,2026-09-29,2026-09-28,50.6,0.49,116.5,0.53,182.3,0.41,curves of InferenceX
+DeepSeek-V4-Pro,mi355x,fp4,one server,2026-10-29,2026-10-29,41.1,2.24,132.3,1.75,223.5,1.36,curves of InferenceX
+DeepSeek-V4-Pro,gb200,fp4,split,2026-10-12,2026-10-14,86.6,0.49,110.8,1.04,135.0,1.78,curves of InferenceX
+DeepSeek-V4-Pro,gb300,fp4,split,2026-10-23,2026-10-14,64.7,0.96,96.1,1.12,127.5,1.91,curves of InferenceX

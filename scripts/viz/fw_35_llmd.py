@@ -44,7 +44,7 @@ def rule():
     s.line(292, 134, 345, 134, arrow=True); s.line(612, 134, 665, 134, arrow=True)
     s.line(740, 178, 610, 236, C.GOOD, 2.2, arrow=True); s.line(850, 178, 850, 236, C.BAD, 2.2, arrow=True); s.text(646, 200, "no", 13.5, C.INK, True); s.text(862, 212, "yes", 13.5, C.INK, True)
     s.box(348, 240, 290, 64, "Stay with the holders", "of these, the one with the least to read", C.GOOD, size=14, body_size=12.5); s.box(668, 240, 264, 64, "Forget the notes", "of all servers, the one with the least to read", C.BAD, size=14, body_size=12.5)
-    s.text(28, 262, "The number 15,928 was measured for one model", 12.5, C.INK2); s.text(28, 280, "on two H100 chips. For any other pair it is wrong.", 12.5, C.INK2)
+    s.text(28, 252, "The number 15,928 was measured for one model on two H100 chips. For any other pair it must be measured.", 12.5, C.INK2, maxw=290)
     s.source(f"Source: {V}: prefixcacheaffinity/plugin.go lines 143 to 149 and 290 to 333."); s.save("svg/llmd-rule.svg")
 
 
@@ -94,7 +94,7 @@ def tie():
 
 def claims():
     rows = [(q["claim"], float(q["headline_x"]), float(q["fair_x"]), q["headline_compares"], q["fair_compares"]) for q in calc("llmd_claims.csv")]
-    fig, ax = K.figure("Three headline numbers shrink when the comparison is fair", "Gray: the project's headline. Blue: the same test, read at equal terms", h=4.2, left=.29, bottom=.16, right=.96, top=.8)
+    fig, ax = K.figure("Two headlines shrink when the comparison is fair, and a third cannot be checked", "Gray: the project's headline. Blue: the same test, read at equal terms", h=4.2, left=.29, bottom=.16, right=.96, top=.8)
     for i, (n, h, f, a, b) in enumerate(rows[::-1]):
         ax.barh(i + .19, h, height=.34, color=C.WAIT); ax.barh(i - .19, f, height=.34, color=C.COMPUTE); ax.text(h + .04, i + .19, f"{h:.2g}×  {a}", va="center", fontsize=10); ax.text(max(f, 1) + .04, i - .19, f"{f:.2f}×  {b}", va="center", fontsize=10, fontweight="bold")
     ax.axvline(1, color=C.INK2, lw=1.2); ax.set_yticks(range(3), [r[0] for r in rows[::-1]]); ax.set_xticks([]); ax.grid(False); ax.set_xlim(0, 4.4); ax.spines["bottom"].set_visible(False)
@@ -102,8 +102,8 @@ def claims():
 
 
 def people():
-    shares("charts/llmd-people.svg", "Red Hat announced it. IBM, its owner, writes most of what we can identify", "Share of 7,835 commits in twelve months, by employer", [("IBM", 31.1, ""), ("Google", 15.9, ""), ("Red Hat", 11.0, ""), ("DaoCloud", 3.5, ""), ("NVIDIA", .1, "a founding member"), ("Not known", 35.1, "")],
-           "Source: git history of ten llm-d repositories to 30 December 2026, our count; public list of employers of the foundation CNCF. CoreWeave, also a founding member: none found.", left=.14)
+    shares("charts/llmd-people.svg", "Red Hat announced it. IBM, its owner, writes the largest share", "Share of 7,835 commits in twelve months, by employer", [(q["employer"], float(q["share_pct"]), "a founding member" if q["employer"] == "NVIDIA" else "") for q in calc("engine_people.csv") if q["project"] == "llm-d"],
+           "Source: git history of ten llm-d repositories to 30 December 2026, our count; data/calc/engine_people.csv. CoreWeave, also a founding member: none found.", left=.22)
 
 
 if __name__ == "__main__":

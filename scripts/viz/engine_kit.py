@@ -114,12 +114,12 @@ def releases(rel, title, sub, rows, source, big="feature", small="other", h=3.7)
     """rows: [(year, feature releases, other releases)]."""
     fig, ax = K.figure(title, sub, h=h, bottom=.16, left=.06, right=.97, top=.79); top = max(a + b for _, a, b in rows)
     for i, (y, a, b) in enumerate(rows):
-        ax.bar(i, a, width=.44, color=C.INK2); ax.bar(i, b, bottom=a, width=.44, color=C.PANEL, edgecolor=C.INK3, lw=.8)
+        ax.bar(i, a, width=.36, color=C.INK2); ax.bar(i, b, bottom=a, width=.36, color=C.PANEL, edgecolor=C.INK3, lw=.8)
         ax.text(i, a + b + top * .025, str(a + b), ha="center", fontweight="bold")
-        if a >= top * .05:
-            ax.text(i + .25, a / 2, f"{a} {big}", va="center", fontsize=10, color=C.INK2)
+        if a:
+            ax.text(i + .21, max(a / 2, top * .02), f"{a} {big}", va="center", fontsize=10, color=C.INK2)
         if b >= top * .05:
-            ax.text(i + .25, a + b / 2, f"{b} {small}", va="center", fontsize=10, color=C.INK2)
+            ax.text(i + .21, a + b / 2, f"{b} {small}", va="center", fontsize=10, color=C.INK2)
     ax.set_xticks(range(len(rows)), [str(q[0]) for q in rows]); ax.set_ylim(0, top * 1.14); ax.set_xlim(-.4, len(rows) - .3); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
     K.save(fig, rel, source, title, "; ".join(f"{y}: {a} {big}, {b} {small}" for y, a, b in rows))
 

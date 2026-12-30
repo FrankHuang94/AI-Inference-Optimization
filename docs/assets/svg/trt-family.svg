@@ -48,7 +48,7 @@
 <rect x="384.0" y="167.0" width="192.0" height="128.0" rx="12" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
 <text x="480.0" y="203.0" font-size="23.619732604371624" fill="#ffffff" text-anchor="middle" font-weight="700" >TensorRT-LLM</text>
 <text x="480.0" y="229.0" font-size="12.5" fill="#ffffff" text-anchor="middle" >its own idea:</text>
-<text x="480.0" y="249.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >time every kernel on</text>
+<text x="480.0" y="249.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >time many kernels on</text>
 <text x="480.0" y="267.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >the spot</text>
 <text x="28.0" y="422.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: TensorRT-LLM v1.3.0, commit c66df86 (16 November 2026): code and license file; FlashInfer, SGLang and Baseten code, 2023 to 2026.</text>
 </svg>

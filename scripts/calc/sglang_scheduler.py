@@ -2,7 +2,7 @@
 
 Rules, from scheduler.py, prefill_admission.py, prefill_budget.py and schedule_batch.py: a step reads or writes, and reading goes first; a request
 comes in only if its unread text plus its longest allowed answer fits into the free room, minus a bet on what the writers will still need; if the
-bet is lost, the writer with the shortest answer stops and goes to the back of the queue. The bet starts at its floor, as on a busy server.
+bet is lost, the writer with the shortest answer stops, among equals the one with the longest prompt, and goes to the back of the queue. The bet starts at its floor, as on a busy server.
 Left out: overlap (results arrive one step late) and the rounding to pages.
 """
 POOL, READ, FLOOR = 20, 12, .7 * .14
@@ -68,7 +68,8 @@ def simulate(steps=12):
             while len(run) > 1 and len(run) > POOL - used() + sum(not held(p) for p in tree):
                 r = min(run, key=lambda q: (q["out"], -len(prompt(q["name"])))); run.remove(r); r["own"] = r["held"] = 0; wait.append(r)
                 bet = min(1, (sum(q["out"] for q in run) + 2 * len(run)) / (sum(q["most"] for q in run) + 1))
-                note = [f"Memory is full. {r['name']}, with the shortest answer, stops and goes to the back. The bet jumps to {bet:.2f}."]
+                why = "All answers are equally long, so" if all(q["out"] == r["out"] for q in run) else "The shortest answer is that of"
+                note = [f"Memory is full. {why} {r['name']}{', with the longest prompt, leaves' if why[0] == 'A' else '. It leaves'}. The bet jumps to {bet:.2f}."]
             drop(used() + len(run) - POOL)
             for r in run:
                 r["own"] += 1; r["out"] += 1

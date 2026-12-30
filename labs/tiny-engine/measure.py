@@ -61,12 +61,12 @@ def batching(m, w):
 
 
 def pages(m, w):
-    """4. Memory for 512 tokens. A careful server keeps room for 96 tokens of answer. The real answers are far shorter."""
-    def go(reserve):
-        e = T.Engine(m, pages=32, seats=12, reserve=reserve); q = [e.add(w.chat(t), n) for t, n in zip(QUESTIONS, LENGTHS)]
-        s = e.run(); held = [x[2] for x in e.log]
-        return dict(seconds=s, steps=len(e.log), most_at_once=max(x[0] for x in e.log), evicted=e.evicted, tokens_written=sum(len(r.answer) for r in q), pages_held=held, seats=[x[0] for x in e.log])
+    """4. Memory for 512 tokens. A server that does not know the answers must guess how much room to keep. The longest answer here has 36 tokens."""
+    def go(reserve, long=1, pages=32):
+        e = T.Engine(m, pages=pages, seats=12, reserve=reserve); q = [e.add(w.chat(t), n * long) for t, n in zip(QUESTIONS, LENGTHS)]; s = e.run()
+        return dict(seconds=s, steps=len(e.log), most_at_once=max(x[0] for x in e.log), evicted=e.evicted, tokens_read_twice=e.lost, tokens_written=sum(len(r.answer) for r in q), seats=[x[0] for x in e.log])
     out = {n: middle(lambda: go(c)) for n, c in (("one stretch each", 96), ("pages", 0))}
+    out |= {f"stretches with room for {c}": middle(lambda: go(c), 1) for c in (48, 36)} | {"pages, long answers in little memory": middle(lambda: go(0, 3, 20), 1)}      # the last run must send somebody away
     out["seconds for one step"] = {}                                       # the price of paging: notes that do not lie in a row must be collected first
     for n, order in (("pages in a row", 1), ("pages scattered", -1)):
         memory = T.Memory(m, 80); table = sorted(memory.take(64))[::order]; m.run([([5] * 1000, 0, table)], memory); s = []
@@ -78,11 +78,12 @@ def pages(m, w):
 
 def reuse(m, w):
     """5. Six customers ask a question under the same store rules."""
-    def go(on):
-        e = T.Engine(m, reuse=on, seats=1); q = [e.add(w.chat(t, RULES), 8) for t in QUESTIONS[:6]]; s = e.run()
+    def go(on, seats=1):
+        e = T.Engine(m, reuse=on, seats=seats); q = [e.add(w.chat(t, RULES), 8) for t in QUESTIONS[:6]]; s = e.run()
         return dict(seconds=s, prompt_tokens=[r.prompt for r in q], reused=[r.reused for r in q], tokens_run=sum(x[1] for x in e.log), answers=[r.answer for r in q])
     out = {n: middle(lambda: go(c)) for n, c in (("read again", False), ("reuse", True))}
     out["same answers"] = sum(a == b for a, b in zip(out["read again"].pop("answers"), out["reuse"].pop("answers")))
+    out["reuse, but all six at once"] = {k: v for k, v in middle(lambda: go(True, 6), 1).items() if k != "answers"}                                 # nobody has read the rules yet
     return out
 
 

@@ -359,7 +359,7 @@ class Engine:
         self.reserve, self.budget, self.guesser, self.end = reserve, budget, guesser, end
         self.waiting, self.running, self.finished = deque(), [], []
         self.log = []                                                      # one line for each step: seats taken, tokens, pages in use
-        self.evicted = 0
+        self.evicted, self.lost = 0, 0                                     # requests sent away, and tokens that had to be read twice
 
     def add(self, tokens, limit=64, template=None):
         r = Request(len(self.waiting) + len(self.running) + len(self.finished), list(tokens), limit, template, prompt=len(tokens))
@@ -377,7 +377,7 @@ class Engine:
                 return True
             last = self.running[-1]
             self.running.pop(); self.memory.give_back(last.table)
-            last.table, last.done = [], 0                                  # its notes are lost; its text is not
+            self.lost += last.done; last.table, last.done = [], 0          # its notes are lost; its text is not
             self.waiting.appendleft(last); self.evicted += 1
             if last is r:
                 return False
@@ -399,7 +399,8 @@ class Engine:
             else:
                 r.table = self.memory.find(r.tokens)
                 r.done = len(r.table) * PAGE; r.reused = max(r.reused, r.done)
-                if self.memory.room() < -(-len(r.tokens) // PAGE) - len(r.table) + len(self.running):      # leave a page for each neighbor
+                promised = sum(max(0, -(-len(q.tokens) // PAGE) - len(q.table)) for q in self.running)      # pages that others will take in this very step
+                if self.memory.room() < -(-len(r.tokens) // PAGE) - len(r.table) + promised + len(self.running):      # and a spare page for each neighbor
                     self.memory.give_back(r.table); r.table, r.done = [], 0
                     if not self.running:
                         raise MemoryError("this request can never fit")

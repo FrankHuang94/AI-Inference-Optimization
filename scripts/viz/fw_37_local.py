@@ -95,7 +95,10 @@ def simulate():
                 n = min(left, s["todo"]); plan.append((s, n)); left -= n
         full = sum(s["tok"] for s in slots) + sum(n for _, n in plan) > CELLS
         if full:
-            note = ["No free cell, and nobody is idle. In v1.2.0 both running requests fail. A later build pauses D instead."]
+            room = CELLS - sum(s["tok"] for s in slots)                    # the server tries smaller and smaller batches, so the last cells are still filled
+            for s, n in plan:
+                k = min(n, room); s["tok"] += k; room -= k
+            note = ["The last free cells are filled, and nobody is idle. In v1.2.0 both running requests fail. A later build pauses D."]
         else:
             for s, n in plan:
                 s["tok"] += n; s["last"] = t
@@ -122,12 +125,12 @@ def slots():
 
 
 def backends():
-    r = calc("llamacpp_backends.csv"); top = [(q["backend"], int(q["lines"]) / 1000, C.NETWORK if "Qualcomm" in q["backend"] else C.INK2) for q in r]
+    r = calc("llamacpp_backends.csv"); top = [(q["backend"], int(q["lines"]) / 1000, C.COMPUTE if "Qualcomm" in q["backend"] else C.INK2) for q in r]
     CC.hbars("charts/local-backends.svg", "Phones cost more code than data center chips", "Thousand lines of code for each family of chips, comments and blank lines included", sorted(top, key=lambda q: -q[1]), f"Source: count in {V}, December 2026; data/calc/llamacpp_backends.csv. Eight smaller back ends are left out. More lines do not mean more speed.", fmt="{:.0f}", left=.30)
 
 
 def users():
-    P = [("RTX 4090, 24 GB", 1), ("L40S, 48 GB", 3), ("RTX 5090, 32 GB", 5)]; fig, ax = K.figure("Level for one user, and far behind for 32 when there is room", "Output of llama.cpp divided by vLLM's on the same card. One is a tie", h=4.0, left=.05, bottom=.15, right=.97, top=.73); say = []
+    P = [("RTX 4090, 24 GB", 1), ("L40S, 48 GB", 3), ("RTX 5090, 32 GB", 5)]; fig, ax = K.figure("Close for one user, and far behind for 32 when there is room", "Output of llama.cpp divided by vLLM's on the same card. One is a tie", h=4.0, left=.05, bottom=.15, right=.97, top=.73); say = []
     for i, (n, k) in enumerate(P):
         for d, j, c in ((-.19, k, C.WAIT), (.19, k + 1, C.COMPUTE)):
             v = K.bench(f"f37-bm-{j:02d}", "gain_x"); ax.bar(i + d, v, width=.34, color=c); ax.text(i + d, v - .1, f"{v:.2f}×", ha="center", fontweight="bold", color=C.INK if c == C.WAIT else "white"); say.append(f"{n}, {'one user' if d < 0 else '32 users'}: {v:.2f}")

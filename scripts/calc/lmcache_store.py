@@ -1,8 +1,8 @@
 """Deep dive 3.6: ten steps of one LMCache 0.6.0 server. Memory holds 10 pieces of 256 tokens; the disk gets a copy of every piece and never deletes.
 
 Rules, from lru.py lines 82 to 92 and eviction_controller.py lines 160 to 189 at the pinned commit: pieces are listed in reverse, so the end of a
-prompt is thrown away before its start; once a second a cleaner looks, and at 80% or more it drops a fifth of the entries. A full pool skips new
-pieces instead of making room. The order was compared with the real class (tests/test_frameworks.py holds its output).
+prompt is thrown away before its start; a request looks up all of its pieces (prefetch_controller.py, _lock_l1_keys), not only the unbroken start; once a second a cleaner looks, and at 80% or more it drops a fifth of the entries. A full pool skips new
+pieces instead of making room. The order of deletion was compared with the real class for the first eight steps.
 """
 ROOM, FULL, BITE = 10, .8, .2
 ASKS = (("A", 4), ("B", 3), ("A", 5), ("C", 3), ("B", 4), ("A", 6))
@@ -18,17 +18,17 @@ def simulate():
         return kept, new[len(kept):]
 
     for who, pieces in ASKS:
-        names = [f"{who}{i}" for i in range(1, pieces + 1)]; near = 0
-        while near < pieces and names[near] in order:
-            near += 1
-        far = near
-        while far < pieces and names[far] in disk and names[far] not in order:
-            far += 1
-        for n in reversed(names[:near]):
+        names = [f"{who}{i}" for i in range(1, pieces + 1)]; hit = 0                       # every piece is looked up, and memory and disk are counted together
+        while hit < pieces and (names[hit] in order or names[hit] in disk):
+            hit += 1
+        near = [n for n in names[:hit] if n in order]
+        for n in reversed(near):
             order.remove(n); order.append(n)
-        fetched, _ = put(names[near:far]); hit = near + len(fetched); fresh, skipped = put(names[hit:])
-        come = {**{n: "memory" for n in names[:near]}, **{n: "disk" for n in fetched}, **{n: "new" for n in fresh}}
-        frames.append(dict(who=who, act="asks", pieces=pieces, near=near, fetched=len(fetched), fresh=pieces - hit, skipped=len(skipped), memory=sorted(order), come=come, disk=len(disk), dropped=[]))
+        fetched, _ = put([n for n in names[:hit] if n not in near])                                  # a piece on disk without room in memory must be computed
+        hit = next((i for i, n in enumerate(names[:hit]) if n not in order), hit); near = [n for n in near if n in names[:hit]]
+        fresh, skipped = put(names[hit:])
+        come = {**{n: "memory" for n in near}, **{n: "disk" for n in fetched}, **{n: "new" for n in fresh}}
+        frames.append(dict(who=who, act="asks", pieces=pieces, near=len(near), fetched=len(fetched), fresh=pieces - hit, skipped=len(skipped), memory=sorted(order), come=come, disk=len(disk), dropped=[]))
         if len(order) >= FULL * ROOM:
             drop = order[:max(1, int(len(order) * BITE))]; del order[:len(drop)]
             frames.append(dict(who="", act="cleans", memory=sorted(order), come={}, disk=len(disk), dropped=drop))

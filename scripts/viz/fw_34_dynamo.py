@@ -27,7 +27,7 @@ def family():
              [("Triton", "NVIDIA's older server for any model"), ("DistServe", "paper on reading apart from writing"), ("Mooncake", "Moonshot's shared notes"), ("BentoML", "its way to write services, until July 2025"), ("SGLang's router", "a rule with two levels")],
              "Dynamo", "price every server in the same unit",
              [("NIXL in vLLM and SGLang", "its library for moving notes"), ("NIXL in llm-d, a rival", "NVIDIA is a member there, too"), ("Ray Serve", "Dynamo's index and scoring, August 2026"), ("Amazon SageMaker", "managed, November 2026"), ("LMCache", "NIXL between machines")],
-             f"Source: README of version 0.1.0; {V}; documentation of the users, 2025 and 2026.")
+             f"Source: architecture page of version 0.1.0; {V}; documentation of the users, 2025 and 2026.")
 
 
 def architecture():
@@ -97,20 +97,20 @@ def gains():
         near = abs((date.fromisoformat(r["dynamo_run"]) - date.fromisoformat(r["plain_run"])).days) <= 8
         if r["what_differs"] == "split + Dynamo vs plain" and near and r["tokens_in"] != "1024":
             g[(r["model"], r["chip"])].append((float(r["speed_per_user_tps"]), float(r["ratio"])))
-    fig, ax = K.figure("The split pays when many share a chip, and costs when each wants speed", "Work per chip with Dynamo and a split, divided by the plain engine on the same chip", h=4.9, left=.105, bottom=.17, right=.79, top=.82); say = []
-    col = [C.COMPUTE, C.MEMORY, C.NETWORK, C.MONEY, C.INK2, C.GOOD]; ends = []
-    for ((m, h), v), c in zip(sorted(g.items()), col):
-        v.sort(); ax.plot([a for a, _ in v], [b for _, b in v], color=c, lw=2.2, marker="o", ms=6, mec="white"); ends.append([v[-1][1], v[-1][0], f"{m.replace('-Pro', ' Pro').replace('MiniMax-M', 'MiniMax M').replace('Kimi-K', 'Kimi K')}, {h.upper()}"]); say.append(f"{m} on {h}: " + ", ".join(f"{b} at {a:.0f}" for a, b in v))
+    fig, ax = K.figure("The split pays when many share a chip, and costs when each wants speed", "Work per chip with Dynamo and a split, divided by the plain engine on the same chip. Blue: coding sessions. Gray: plain text", h=4.9, left=.105, bottom=.17, right=.79, top=.82); say = []
+    ends = []
+    for (m, h), v in sorted(g.items()):
+        c = C.COMPUTE if m == "Kimi-K3.1-Pro" else C.INK3; v.sort(); ax.plot([a for a, _ in v], [b for _, b in v], color=c, lw=2.2, marker="o", ms=6, mec="white"); ends.append([v[-1][1], v[-1][0], f"{m.replace('-Pro', ' Pro').replace('MiniMax-M', 'MiniMax M').replace('Kimi-K', 'Kimi K')}, {h.upper()}"]); say.append(f"{m} on {h}: " + ", ".join(f"{b} at {a:.0f}" for a, b in v))
     ax.axhline(1, color=C.INK2, lw=1.4); ax.set_ylim(0, 2.75); ax.set_xlim(0, 310); ax.set_yticks([.5, 1, 1.5, 2, 2.5], ["0.5×", "1×, equal", "1.5×", "2×", "2.5×"]); ax.set_xlabel("Speed for each user, tokens a second")
     ends.sort(); y = -1
     for r, x, t in ends:
         y = max(r - .03, y + .17); ax.annotate(t, (x, r), xytext=(318, y), fontsize=9.6, color=C.INK2, annotation_clip=False, va="center", arrowprops=dict(arrowstyle="-", color=C.GRID, lw=1))
-    K.save(fig, "charts/dyn-gains.svg", "Source: InferenceX, June to December 2026; data/calc/dynamo_vs_plain.csv: every pair with 8,192 tokens in or coding sessions and runs at most 8 days apart. Kimi K3.1 Pro: coding sessions with guessing on. Ratios are ours.", "Dynamo with a split against the plain engine", "; ".join(say))
+    K.save(fig, "charts/dyn-gains.svg", "Source: InferenceX, June to December 2026; data/calc/dynamo_vs_plain.csv: every pair with a split and 8,192 tokens in or coding sessions, runs at most 8 days apart. Builds can differ. Kimi K3.1 Pro: coding sessions with guessing on. Ratios are ours.", "Dynamo with a split against the plain engine", "; ".join(say))
 
 
 def people():
-    shares("charts/dyn-people.svg", "NVIDIA writes most of it and decides all of it", "Share of 3,183 commits in the last six months, by employer", [("NVIDIA", 73, "at least"), ("Other known companies", 9, "DaoCloud, Intel, CoreWeave, Datadog, Amazon"), ("Not known", 18, "")],
-           "Source: git history to 28 December 2026, our count. A name counts for NVIDIA if any of its commits carries an NVIDIA address.", left=.22)
+    shares("charts/dyn-people.svg", "NVIDIA writes most of it and decides all of it", "Share of 3,183 commits in the last six months, by employer", [(q["employer"], float(q["share_pct"]), {"NVIDIA": "at least", "Other known companies": "DaoCloud, Intel, CoreWeave, Datadog, Amazon"}.get(q["employer"], "")) for q in calc("engine_people.csv") if q["project"] == "dynamo"],
+           "Source: git history to 30 December 2026, our count without merge commits and robots; data/calc/engine_people.csv. A name counts for NVIDIA if one of its author or sign-off lines carries an NVIDIA address.", left=.22)
 
 
 if __name__ == "__main__":

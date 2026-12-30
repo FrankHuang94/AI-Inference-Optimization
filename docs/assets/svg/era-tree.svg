@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 512" width="960" height="512" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
 <title id="t">Who borrowed from whom, and when</title>
-<desc id="d">Seven projects as horizontal lines from their start. Thirteen numbered arrows lead from the source to the borrower. vLLM and SGLang are the source of five each.</desc>
+<desc id="d">Seven projects as horizontal lines from their start. Fifteen numbered arrows lead from the source to the borrower. vLLM is the source of six, SGLang of five, DeepSeek of three.</desc>
 <defs><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker><marker id="a6a4ce2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker></defs>
 <rect width="960" height="512" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Most borrowed from vLLM first, and later from SGLang</text>
-<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each line is a project, from its first commit. Each arrow runs from the source to the borrower. Numbers: table below</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each line is a project, from its first public sign. Each arrow runs from the source to the borrower. Numbers: table below</text>
 <path d="M220.1,84.0 L220.1,432.0" fill="none" stroke="#e4e6ea" stroke-width="1.2" stroke-linejoin="round" />
 <text x="224.1" y="96.0" font-size="12" fill="#555555" text-anchor="start" >2023</text>
 <path d="M394.9,84.0 L394.9,432.0" fill="none" stroke="#e4e6ea" stroke-width="1.2" stroke-linejoin="round" />
@@ -47,26 +47,26 @@
 <path d="M444.8,177.0 L444.8,310.0" fill="none" stroke="#257de0" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a257de0)" />
 <circle cx="444.8" cy="171.0" r="9.5" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
 <text x="444.8" y="175.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >4</text>
-<path d="M582.7,214.0 L582.7,179.0" fill="none" stroke="#6a4ce2" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
-<circle cx="582.7" cy="220.0" r="9.5" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></circle>
-<text x="582.7" y="224.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >5</text>
+<path d="M593.7,214.0 L593.7,179.0" fill="none" stroke="#6a4ce2" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<circle cx="593.7" cy="220.0" r="9.5" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></circle>
+<text x="593.7" y="224.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >5</text>
 <path d="M606.7,177.0 L606.7,359.0" fill="none" stroke="#6a4ce2" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
 <circle cx="606.7" cy="171.0" r="9.5" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></circle>
 <text x="606.7" y="175.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >6</text>
 <path d="M629.7,312.0 L629.7,228.0" fill="none" stroke="#6a4ce2" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
 <circle cx="629.7" cy="318.0" r="9.5" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></circle>
 <text x="629.7" y="322.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >7</text>
-<path d="M652.7,324.0 L652.7,408.0" fill="none" stroke="#6a4ce2" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
-<circle cx="652.7" cy="318.0" r="9.5" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></circle>
-<text x="652.7" y="322.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >8</text>
-<path d="M670.2,214.0 L670.2,179.0" fill="none" stroke="#257de0" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a257de0)" />
-<circle cx="670.2" cy="220.0" r="9.5" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
-<text x="670.2" y="224.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >9</text>
-<path d="M697.7,226.0 L697.7,261.0" fill="none" stroke="#6a4ce2" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
-<circle cx="697.7" cy="220.0" r="9.5" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></circle>
-<text x="697.7" y="224.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >10</text>
-<path d="M809.8,214.0 L809.8,179.0" fill="none" stroke="#257de0" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a257de0)" />
-<circle cx="809.8" cy="220.0" r="9.5" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<path d="M648.7,324.0 L648.7,408.0" fill="none" stroke="#6a4ce2" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<circle cx="648.7" cy="318.0" r="9.5" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></circle>
+<text x="648.7" y="322.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >8</text>
+<path d="M683.2,214.0 L683.2,179.0" fill="none" stroke="#257de0" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a257de0)" />
+<circle cx="683.2" cy="220.0" r="9.5" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<text x="683.2" y="224.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >9</text>
+<path d="M573.2,226.0 L573.2,261.0" fill="none" stroke="#6a4ce2" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<circle cx="573.2" cy="220.0" r="9.5" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></circle>
+<text x="573.2" y="224.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >10</text>
+<path d="M809.8,214.0 L809.8,179.0" fill="none" stroke="#6a4ce2" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<circle cx="809.8" cy="220.0" r="9.5" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></circle>
 <text x="809.8" y="224.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >11</text>
 <path d="M853.4,226.0 L853.4,261.0" fill="none" stroke="#257de0" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a257de0)" />
 <circle cx="853.4" cy="220.0" r="9.5" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
@@ -74,6 +74,12 @@
 <path d="M885.0,177.0 L885.0,310.0" fill="none" stroke="#6a4ce2" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
 <circle cx="885.0" cy="171.0" r="9.5" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></circle>
 <text x="885.0" y="175.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >13</text>
+<path d="M676.6,312.0 L676.6,179.0" fill="none" stroke="#257de0" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a257de0)" />
+<circle cx="676.6" cy="318.0" r="9.5" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<text x="676.6" y="322.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >14</text>
+<path d="M344.3,177.0 L344.3,261.0" fill="none" stroke="#6a4ce2" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<circle cx="344.3" cy="171.0" r="9.5" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></circle>
+<text x="344.3" y="175.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >15</text>
 <rect x="28.0" y="452.0" width="12.0" height="12.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
 <text x="46.0" y="462.0" font-size="12.5" fill="#555555" text-anchor="start" >code or an installed package</text>
 <rect x="238.2" y="452.0" width="12.0" height="12.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>

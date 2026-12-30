@@ -30,7 +30,7 @@ def language():
 
 
 def family():
-    borrowed("svg/sglang-family.svg", "It borrowed widely, gave back one large idea, and says so in the code", "Left: what came in. Right: who took from it. The code itself names its origins", "Ideas and code flowing into and out of SGLang.",
+    borrowed("svg/sglang-family.svg", "It borrowed widely, gave kernels back, and says so in the code", "Left: what came in. Right: who took from it. The code itself names its origins", "Ideas and code flowing into and out of SGLang.",
              [("vLLM", "237 files name it as their origin"), ("Guidance and LMQL", "languages for prompts, 2022 and 2023"), ("NanoFlow", "overlapping processor and chip, 2024"), ("DeepSeek", "transfer and balancing of experts, 2025"), ("FastVideo", "192 files, for pictures and video")],
              "SGLang", "one tree of notes for all users",
              [("vLLM", "65 files name SGLang as origin"), ("TensorRT-LLM", "43 files name it as origin"), ("slime, Miles, vime", "programs that train models by trial"), ("SGL-JAX and SGLang-Neuron", "versions for Google and Amazon chips"), ("Shepherd Model Gateway", "grew out of its old router")],
@@ -39,10 +39,10 @@ def family():
 
 def architecture():
     bands("svg/sglang-architecture.svg", "Every chip has its own planner, and they all decide the same", "What runs when one SGLang server starts on two chips", "Bands: the main process with web server and text to tokens; one scheduler process for each chip with tree, allocator, model runner and kernels; and a process that turns numbers into text.",
-          [("Main process", "Python", C.INK, [("Web server", "OpenAI-style requests"), ("Chat template", "and settings"), ("Text to tokens", "and later: streams the answer")], "tokens, sent to the first scheduler", "text"),
+          [("Main process", "Python", C.INK, [("Web server", "OpenAI-style requests"), ("Chat template", "and settings"), ("Text to tokens", "and later: streams the answer")], "tokens, sent to the first scheduler", ""),
            ("Scheduler 0", "one process for each chip", C.COMPUTE, [("Endless loop", "choose a step, start it, book the last one"), ("Tree of notes", "in Rust; finds the longest known opening"), ("Allocator", "hands out memory"), ("Runner and kernels", "in the same process")], "the same requests, passed on", ""),
-           ("Scheduler 1", "makes the same decisions in step", C.COMPUTE, [("Endless loop", ""), ("Tree of notes", ""), ("Allocator", ""), ("Runner and kernels", "talks to chip 0 in every layer")], "scheduler 0 sends the new tokens", ""),
-           ("Detokenizer", "own process", C.INK, [("Numbers to text", "word by word, back to the main process")])],
+           ("Scheduler 1", "makes the same decisions in step", C.COMPUTE, [("Endless loop", ""), ("Tree of notes", ""), ("Allocator", ""), ("Runner and kernels", "talks to chip 0 in every layer")], "new tokens, from scheduler 0", ""),
+           ("Detokenizer", "own process", C.INK, [("Numbers to text", "word by word; sends the text to the main process")])],
           f"Source: {V}: srt/engine.py, managers/scheduler.py, scheduler_components/request_receiver.py. In vLLM one planner sends its plan to all chips.", left=168, gap=40)
 
 
@@ -112,16 +112,17 @@ def machines():
 
 
 def rivals():
-    r = calc("sglang_vllm_pairs.csv"); NAME = {"DeepSeek-V4.1-Flash": "DeepSeek V4.1 Flash", "MiniMax-M3.1-Flash": "MiniMax M3.1", "DeepSeek-V4-Pro": "DeepSeek V4 Pro", "Kimi-K3.1-Pro": "Kimi K3.1 Pro"}
-    pick = [("DeepSeek-V4.1-Flash", "gb300", "split"), ("DeepSeek-V4.1-Flash", "gb200", "split"), ("MiniMax-M3.1-Flash", "gb200", "split"), ("Kimi-K3.1-Pro", "gb300", "split"), ("GLM-5.4", "b300", "one server"), ("MiniMax-M3.1-Flash", "b300", "one server"), ("DeepSeek-V4-Pro", "mi355x", "one server"), ("DeepSeek-V4.1-Flash", "gb300", "one server"), ("DeepSeek-V4.1-Flash", "h200", "one server"), ("Kimi-K3.1-Pro", "b300", "one server"), ("MiniMax-M3.1-Flash", "mi355x", "one server")]
-    fig, ax = K.figure("No winner, but a pattern: vLLM on one server, SGLang with the split", "SGLang's output divided by vLLM's on the same chip, at the low, middle and high end of the shared range of speeds", h=5.8, left=.31, bottom=.12, right=.96, top=.83); say = []
-    for i, (m, h, l) in enumerate(pick[::-1]):
-        q = next(x for x in r if (x["model"], x["chip"], x["layout"]) == (m, h, l)); v = [float(q[k]) for k in ("low_ratio", "middle_ratio", "high_ratio")]
-        ax.plot([min(v), max(v)], [i, i], color=C.TINT[C.COMPUTE], lw=10, solid_capstyle="round", zorder=1); ax.scatter(v, [i] * 3, s=(40, 130, 40), color=C.COMPUTE if v[1] >= 1 else C.INK3, zorder=3, edgecolors="white", linewidths=1.2); ax.text(max(v) * 1.09, i, f"{v[1]:.2f}×", va="center", fontweight="bold", fontsize=10.5)
-        say.append(f"{m} on {h}, {l}: {v[0]}, {v[1]}, {v[2]}")
-    ax.axvline(1, color=C.INK2, lw=1.5); ax.axhline(6.5, color=C.GRID, lw=1.4); ax.set_xscale("log"); ax.set_xlim(.16, 3.6); ax.set_xticks((.25, .5, 1, 2), ("0.25×", "0.5×", "1× equal", "2×")); ax.minorticks_off(); ax.grid(axis="y", visible=False)
-    ax.set_yticks(range(len(pick)), [f"{NAME.get(m, m)}, {h.upper()}{', split' if l == 'split' else ''}" for m, h, l in pick[::-1]], fontsize=10); ax.set_ylim(-.7, len(pick) - .3)
-    K.save(fig, "charts/sglang-rivals.svg", "Source: InferenceX, recorded coding sessions, September to December 2026, 11 of 31 pairs; data/calc/sglang_vllm_pairs.csv. Large dot: middle. Dates and recipes differ, so treat gaps under 10% as ties.", "SGLang against vLLM", "; ".join(say))
+    NAME = {"DeepSeek-V4.1-Flash": "DeepSeek V4.1 Flash", "MiniMax-M3.1-Flash": "MiniMax M3.1", "DeepSeek-V4-Pro": "DeepSeek V4 Pro", "Kimi-K3.1-Pro": "Kimi K3.1 Pro"}; r = calc("sglang_vllm_pairs.csv"); mid = lambda q: float(q["middle_ratio"])
+    rows = sorted((q for q in r if q["layout"] == "split"), key=mid, reverse=True) + sorted((q for q in r if q["layout"] != "split"), key=mid, reverse=True); n = sum(q["layout"] == "split" for q in r)
+    fig, ax = K.figure("No winner, but a pattern: vLLM on one server, SGLang with the split", "SGLang's output divided by vLLM's on the same chip, at the low, middle and high end of the shared speeds. All 31 pairs", h=9.2, left=.3, bottom=.085, right=.96, top=.905); say = []
+    for i, q in enumerate(rows[::-1]):
+        v = [float(q[k]) for k in ("low_ratio", "middle_ratio", "high_ratio")]; c = C.COMPUTE if v[1] > 1.05 else C.INK3
+        ax.plot([min(v), max(v)], [i, i], color=C.TINT[C.COMPUTE], lw=8, solid_capstyle="round", zorder=1); ax.scatter(v, [i] * 3, s=(26, 95, 26), color=c, zorder=3, edgecolors="white", linewidths=1); ax.text(1.05 if .66 < max(v) < 1.03 else max(v) * 1.08, i, f"{v[1]:.2f}×", va="center", fontweight="bold", fontsize=9.5)
+        say.append(f"{q['model']} on {q['chip']}, {q['layout']}: {v[0]}, {v[1]}, {v[2]}")
+    ax.axvline(1, color=C.INK2, lw=1.4); ax.axhline(len(rows) - n - .5, color=C.INK3, lw=1.2); ax.set_xscale("log"); ax.set_xlim(.125, 3.4); ax.set_xticks((.25, .5, 1, 2), ("0.25×", "0.5×", "1× equal", "2×")); ax.minorticks_off(); ax.grid(axis="y", visible=False)
+    ax.set_yticks(range(len(rows)), [f"{NAME.get(q['model'], q['model'])}, {q['chip'].upper().replace('RTX6000PRO', 'RTX 6000 Pro')}" for q in rows[::-1]], fontsize=9); ax.set_ylim(-.7, len(rows) + .5)
+    ax.text(.13, len(rows) - .25, "reading split from writing", fontsize=10, fontweight="bold", color=C.INK2); ax.text(.13, len(rows) - n - 1.25, "one server", fontsize=10, fontweight="bold", color=C.INK2)
+    K.save(fig, "charts/sglang-rivals.svg", "Source: InferenceX, recorded coding sessions, September to December 2026; data/calc/sglang_vllm_pairs.csv. Large dot: middle. Read from the curves of InferenceX, for Kimi from our straight lines. Dates and recipes differ inside a pair, so treat gaps under 5% as ties.", "SGLang against vLLM", "; ".join(say))
 
 
 def training():

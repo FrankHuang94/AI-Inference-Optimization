@@ -574,7 +574,7 @@
 <rect x="358.0" y="156.0" width="26.0" height="46.0" rx="6" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
 <text x="371.0" y="183.7" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
 <rect x="390.0" y="156.0" width="26.0" height="46.0" rx="6" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
-<text x="403.0" y="183.7" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D</text>
+<text x="403.0" y="183.7" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
 <rect x="422.0" y="156.0" width="26.0" height="46.0" rx="6" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
 <text x="435.0" y="183.7" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D</text>
 <rect x="454.0" y="156.0" width="26.0" height="46.0" rx="6" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
@@ -587,6 +587,14 @@
 <text x="563.0" y="183.7" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D</text>
 <rect x="582.0" y="156.0" width="26.0" height="46.0" rx="6" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
 <text x="595.0" y="183.7" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D</text>
+<rect x="614.0" y="156.0" width="26.0" height="46.0" rx="6" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
+<text x="627.0" y="183.7" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D</text>
+<rect x="646.0" y="156.0" width="26.0" height="46.0" rx="6" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
+<text x="659.0" y="183.7" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D</text>
+<rect x="678.0" y="156.0" width="26.0" height="46.0" rx="6" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
+<text x="691.0" y="183.7" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D</text>
+<rect x="710.0" y="156.0" width="26.0" height="46.0" rx="6" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
+<text x="723.0" y="183.7" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >D</text>
 <rect x="28.0" y="104.0" width="150.0" height="34.0" rx="6" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
 <text x="103.0" y="125.7" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >A: writing</text>
 <rect x="28.0" y="144.0" width="150.0" height="34.0" rx="6" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
@@ -596,7 +604,7 @@
 <rect x="780.0" y="144.0" width="152.0" height="34.0" rx="6" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
 <text x="856.0" y="165.7" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >C: 10 tokens</text>
 <rect x="28.0" y="260.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
-<text x="42.0" y="282.0" font-size="13.5" fill="#191919" text-anchor="start" >No free cell, and nobody is idle. In v1.2.0 both running requests fail. A later build pauses D instead.</text>
+<text x="42.0" y="282.0" font-size="13.5" fill="#191919" text-anchor="start" >The last free cells are filled, and nobody is idle. In v1.2.0 both running requests fail. A later build pauses D.</text>
 </g>
 <text x="28.0" y="318.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: simulation in scripts/viz/fw_37_local.py after server-context.cpp and server-slot-sched.cpp in llama.cpp v1.2.0, commit 7b923e6 (16 December 2026).</text>
 </svg>

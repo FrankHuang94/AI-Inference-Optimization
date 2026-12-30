@@ -3,8 +3,8 @@
 <desc id="d">In 2023 the engine built one file for one chip before it could start. In 2026 it loads the model and lets several programs race on the chip for each kind of step. The fastest is used.</desc>
 <defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
 <rect width="960" height="414" fill="#ffffff"/>
-<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >First a compiler chose the kernels. Now they race at every start</text>
-<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Nobody predicts which program is fastest. The engine tries them</text>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >First a compiler chose the kernels. Now many of them race at every start</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >For multiplications and expert layers the engine tries the candidates. Attention follows written rules</text>
 <text x="28.0" y="136.0" font-size="17" fill="#191919" text-anchor="start" font-weight="700" >2023</text>
 <rect x="102.0" y="100.0" width="259.3" height="64.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
 <text x="231.7" y="118.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Build</text>

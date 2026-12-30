@@ -1,6 +1,6 @@
 # Lab: a tiny inference engine
 
-An engine for language models in one file of about 500 lines, with no library except numpy. It runs a real open model on one processor core. Each idea of a modern engine is a switch, so you can turn it on and measure what it does.
+An engine for language models in one file of about 500 lines. It needs numpy for the arithmetic and `tokenizers` to turn text into tokens. It runs a real open model on one processor core. Each idea of a modern engine is a switch, so you can turn it on and measure what it does.
 
 ```bash
 pip install numpy tokenizers
@@ -28,7 +28,7 @@ Supports page [3.17](../../docs/part-3-frameworks/3.17-tiny-engine.md), which ex
 
 ## Checked against
 
-- **A standard library.** The scores of this model code were compared with those of Hugging Face's `transformers` for both model sizes. The largest difference was 0.00008, and 60 tokens of greedy text were identical. That check needs PyTorch and is not part of the repo's tests.
+- **A standard library.** The scores of this model code were compared with those of Hugging Face's `transformers` for both model sizes. The largest difference was 0.0001, and 60 tokens of greedy text were identical. That check needs PyTorch and is not part of the repo's tests.
 - **Itself.** `tests/test_tiny_engine.py` runs without a download, on a model with random weights. Every switch must leave the answers unchanged, and pages, seats and guesses must add up.
 
 ## What it simplifies
@@ -37,7 +37,7 @@ Supports page [3.17](../../docs/part-3-frameworks/3.17-tiny-engine.md), which ex
 |---|---|
 | Always the likeliest token | Tokens are drawn by chance |
 | One processor core | Thousands of units in a chip, with kernels made for them |
-| A step with more users costs almost as much more | On a chip, a step with 32 users costs little more than one with a single user |
+| A step with four users costs 2.7 times as much as one with a single user | On a chip, a step with 32 users costs little more than one with a single user |
 | Requests are known from the start | They arrive at any moment, and answers are streamed |
 | One machine | Models cut over chips, reading split from writing, routers |
 | Greedy text for a small model | The small model writes simple text and makes mistakes |

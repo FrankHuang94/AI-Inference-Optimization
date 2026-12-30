@@ -28,10 +28,10 @@ def text(name):
 
 class Simulations(unittest.TestCase):
     def test_lmcache_deletes_in_the_order_of_the_real_class(self):
-        """The dropped pieces and the final state come from a run of LMCache 0.6.0's own LRUEvictionPolicy on 30 December 2026."""
+        """The first eight steps equal a run of LMCache 0.6.0's own LRUEvictionPolicy on 30 December 2026. The last two follow its lookup of all pieces."""
         f = lmcache_store.simulate()
-        self.assertEqual([q["dropped"] for q in f if q["act"] == "cleans"], [["B3"], ["B2", "B1"], ["A4", "A3"], ["A5", "C3"]])
-        self.assertEqual((f[-1]["memory"], f[-1]["disk"]), (["A1", "A2", "A3", "A4", "B1", "B2", "C1", "C2"], 11))
+        self.assertEqual([q["dropped"] for q in f if q["act"] == "cleans"], [["B3"], ["B2", "B1"], ["A4", "A3"], ["C3", "C2"]])
+        self.assertEqual((f[-1]["memory"], f[-1]["disk"]), (["A1", "A2", "A3", "A4", "A5", "B1", "B2", "C1"], 11))
 
     def test_memory_is_never_overfilled(self):
         for q in sglang_scheduler.simulate(16):
@@ -44,7 +44,7 @@ class Simulations(unittest.TestCase):
     def test_sglang_reads_first_and_bets(self):
         f = sglang_scheduler.simulate(16)
         self.assertEqual([q["act"] for q in f[:5]], ["reads"] * 4 + ["writes"])            # readers push the writers aside
-        self.assertEqual((f[0]["bet"], f[6]["bet"], f[6]["waiting"]), (.1, .77, ["A"]))    # the bet is lost at step 7, and A has the shortest answer
+        self.assertEqual((f[0]["bet"], f[6]["bet"], f[6]["waiting"]), (.1, .77, ["A"]))    # the bet is lost at step 7; all answers are equally long, and A has the longest prompt
         self.assertIn("finds 7 in the tree", f[11]["note"])
 
     def test_every_request_gets_its_answer(self):
@@ -69,7 +69,7 @@ class Printed(unittest.TestCase):
             v = [float(q[k]) for q in r if q["layout"] == lay for k in ("low_ratio", "middle_ratio", "high_ratio")]
             n[lay] = (len(v), sum(x > 1.05 for x in v), sum(.95 <= x <= 1.05 for x in v), sum(x < .95 for x in v))
         self.assertEqual(n, {"one server": (60, 20, 4, 36), "split": (33, 18, 6, 9)})
-        self.assertIn("Ahead in 20 of 60 readings, level in 4, behind in 36", t); self.assertIn("Ahead in 18, level in 6, behind in 9", t)
+        self.assertTrue("Ahead by more than 5% in 20 of 60 readings, level in 4, behind in 36" in t and "Ahead in 18, level in 6, behind in 9" in t, "page 3.2 prints other counts")
 
     def test_cache_stores(self):
         r = {q["store"]: int(q["results"]) for q in rows("cache_backends.csv")}; t = text("deep-dives/3.06-cache-layer.md")
@@ -89,8 +89,13 @@ class Printed(unittest.TestCase):
         r = json.loads((ROOT / "labs/tiny-engine/results.json").read_text()); t = text("3.17-tiny-engine.md"); a, b = r["remember"]["read everything again"]["tokens_run"], r["remember"]["keep notes"]["tokens_run"]
         g, c = r["batching"]["group"]["steps"], r["batching"]["continuous"]["steps"]
         for s in (f"from {a:,} to {b}", f"{g} steps took", f"and {c} steps took", f"{round(100 * (1 - c / g))}% fewer steps", f"{r['reuse']['reuse']['tokens_run']} tokens are read or written in place of {r['reuse']['read again']['tokens_run']:,}",
-                  f"{r['guess']['copy a text']['guess']['kept']} of {r['guess']['copy a text']['guess']['guessed']} guessed tokens", "8 of 8 readable, 5 of 8 exact", "1 of 8 readable, none exact", "8 of 8 exact, in 23 steps and not 61"):
-            self.assertIn(s, t)
+                  f"{r['guess']['copy a text']['guess']['kept']} of {r['guess']['copy a text']['guess']['guessed']} guessed tokens", "8 of 8 readable, 5 of 8 exact", "1 of 8 readable, none exact", "8 of 8 exact, in 23 steps"):
+            self.assertTrue(s in t, s)
+        for k, w in (("group", "78 steps took {:.1f} seconds"), ("continuous", "46 steps took {:.1f}")):
+            self.assertTrue(w.format(r["batching"][k]["seconds"]) in t, w)
+        self.assertTrue("falls from {:.1f} to {:.1f} seconds".format(r["reuse"]["read again"]["seconds"], r["reuse"]["reuse"]["seconds"]) in t)
+        p = r["pages"]; self.assertEqual([(p[k]["steps"], p[k]["most_at_once"], p[k]["evicted"], p[k]["tokens_read_twice"]) for k in ("one stretch each", "stretches with room for 48", "stretches with room for 36", "pages", "pages, long answers in little memory")], [(61, 3, 0, 0), (42, 5, 0, 0), (36, 6, 0, 0), (36, 8, 0, 0), (150, 5, 1, 80)])
+        self.assertEqual(r["reuse"]["reuse, but all six at once"]["tokens_run"], r["reuse"]["read again"]["tokens_run"])
         q = r["template"]; self.assertEqual([(q[a][b]["readable"], q[a][b]["exact"], q[a][b]["steps"]) for a in ("short question", "all rules stated") for b in ("free", "with a template")], [(8, 5, 30), (8, 8, 25), (1, 0, 61), (8, 8, 23)])
         for q in (r["remember"]["same answer"], r["guess"]["copy a text"]["same answer"], r["helper"]["same answer"], r["batching"]["same answers"] == 12, r["reuse"]["same answers"] == 6):
             self.assertTrue(q)

@@ -29,12 +29,12 @@ def timeline():
 
 
 def family():
-    s = SVG(960, 430, "Ideas vLLM borrowed and ideas it gave away", "vLLM took iteration-level batching from Orca, paging from operating systems, chunked prefill from Sarathi, prefix reuse from SGLang and disaggregation from DistServe and Splitwise. Others took paged memory from vLLM.")
-    s.heading("vLLM invented one big idea and absorbed the rest", "Left: ideas that came in, with the first paper. Right: who built on vLLM or its idea.")
+    s = SVG(960, 430, "Ideas vLLM borrowed and ideas it gave away", "vLLM took iteration-level batching from Orca, paging from operating systems, chunked prefill from Sarathi, Prefix reuse was published first by SGLang and disaggregation by DistServe and Splitwise; no proof of a direct line was found. Others took paged memory from vLLM.")
+    s.heading("vLLM invented one big idea. The others were published first by somebody else", "Left: ideas and their first paper. Dashed: no proof of a direct line. Right: who built on vLLM or its idea.")
     for i, (t, b) in enumerate([("Batching step by step", "Orca, 2022"), ("Memory paging", "classic operating systems"), ("Cutting prompts into chunks", "Sarathi, 2023"), ("Reusing shared openings", "SGLang, December 2023"), ("Splitting prefill from decode", "Splitwise and DistServe, 2023 to 2024")]):
         y = 82 + i * 62
         s.box(28, y, 260, 50, t, b, C.INK2, size=13, body_size=12, fill=C.PANEL)
-        s.path(f"M290,{y + 25} C340,{y + 25} 340,232 380,232", C.WAIT, 1.8, arrow=True)
+        s.path(f"M290,{y + 25} C340,{y + 25} 340,232 380,232", C.WAIT, 1.8, "5 4" if i in (3, 4) else "", arrow=True)
     s.rect(384, 156, 192, 152, C.COMPUTE, r=12); s.text(480, 200, "vLLM", 26, "#ffffff", True, "middle"); s.text(480, 228, "its own idea:", 13, "#ffffff", anchor="middle"); s.text(480, 248, "PagedAttention,", 14, "#ffffff", True, "middle"); s.text(480, 266, "2023", 14, "#ffffff", True, "middle")
     for i, (t, b) in enumerate([("DeepSeek's private engine", "grew from an early vLLM fork"), ("llm-d and NVIDIA Dynamo", "cluster software that runs vLLM"), ("Red Hat AI Inference Server", "commercial, supported vLLM"), ("Inferact", "company founded by maintainers"), ("Paged memory in other engines", "TensorRT-LLM, SGLang, FlashMLA")]):
         y = 82 + i * 62

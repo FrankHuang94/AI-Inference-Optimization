@@ -16,7 +16,7 @@ V = "TensorRT-LLM v1.3.0, commit c66df86 (16 November 2026)"
 
 def timeline():
     P, G, X = C.COMPUTE, C.GOOD, C.BAD
-    column_timeline("svg/trt-timeline.svg", "The compiler in its name is gone", "Blue: code. Green: opened to others. Red: dropped, or a security problem.", "Timeline of TensorRT-LLM from 2016 to 2026.",
+    column_timeline("svg/trt-timeline.svg", "The compiler in its name is gone", "Blue: code. Green: opened to others. Red: a complaint, something dropped, or a security problem.", "Timeline of TensorRT-LLM from 2016 to 2026.",
                     [("h-tensorrt16", "TensorRT, a compiler for NVIDIA's chips", P), ("h-fastertransformer19", "FasterTransformer, a box of fast kernels", P), ("h-trtllm23", "TensorRT-LLM joins the two", P), ("f33-ms-reuse23", "Reuses notes of earlier requests", P), ("f33-ms-builder24", "Baseten sells relief from the build step", X), ("f33-ms-pytorch25", "A second way, on PyTorch", P),
                      ("f33-ms-open25", "Development moves into the open", G), ("f33-ms-flashinfer25", "Its best kernels also go to rivals", G), ("f33-ms-default25", "Version 1.0: PyTorch is the default", P), ("f33-ms-nim26", "NVIDIA's paid package drops the engine", X), ("f33-ms-removed26", "The compiler path is deleted", X), ("f33-ms-cves26", "Twelve security notices on one day", X), ("f33-ms-licence26", "Version 1.3, read here", P)],
                     "Source: data/milestones.csv: git history, package index, NVIDIA posts and documentation, 2016 to 2026.")
@@ -25,7 +25,7 @@ def timeline():
 def family():
     borrowed("svg/trt-family.svg", "NVIDIA's own tools went in, and its rivals got the kernels", "Left: what it grew from. Right: who uses its parts", "Ideas flowing into TensorRT-LLM and projects that use its parts.",
              [("FasterTransformer", "NVIDIA's kernels, 2019"), ("TensorRT", "NVIDIA's compiler, 2016"), ("SGLang and NanoFlow", "overlapping processor and chip"), ("DeepSeek", "kernels for expert models"), ("Baseten", "finding repeated text for guesses")],
-             "TensorRT-LLM", "time every kernel on the spot",
+             "TensorRT-LLM", "time many kernels on the spot",
              [("FlashInfer", "NVIDIA's kernels for everybody"), ("vLLM", "takes them through FlashInfer"), ("SGLang", "default attention on a B200"), ("NVIDIA Dynamo", "one of its engines"), ("Baseten", "both of its engine lines")],
              f"Source: {V}: code and license file; FlashInfer, SGLang and Baseten code, 2023 to 2026.")
 
@@ -33,14 +33,14 @@ def family():
 def architecture():
     bands("svg/trt-architecture.svg", "Every chip runs the same loop, and the closed part is at the bottom", "One server with the newer cache manager. Every process below the queue exists once for each chip", "Bands: web process; worker with loop, scheduler, cache manager and model runner; open and closed kernels.",
           [("Web process", "Python", C.INK, [("trtllm-serve", "OpenAI-style requests"), ("Text to tokens", "and back"), ("Proxy", "puts requests on a queue")], "tokens", "new tokens"),
-           ("Worker", "one process for each chip", C.COMPUTE, [("Endless loop", "all chips make the same plan"), ("Scheduler", "who runs in this step"), ("Cache manager", "blocks in a tree, chip and ordinary memory"), ("Model runner", "PyTorch, replays recorded steps")], "a launch, by the winner of the race", ""),
+           ("Worker", "one process for each chip", C.COMPUTE, [("Endless loop", "all chips make the same plan"), ("Scheduler", "who runs in this step"), ("Cache manager", "blocks in a tree, chip and ordinary memory"), ("Model runner", "PyTorch, replays recorded steps")], "a launch, chosen by rule or by race", ""),
            ("Kernels", "C++ and CUDA", C.MEMORY, [("Open", "504,000 lines with the runtime, Apache 2.0"), ("Closed", "9,330 compiled programs under NVIDIA's own license")])],
           f"Source: {V}: source code and license files, counted by us.", left=150, gap=42)
 
 
 def race():
     s = SVG(960, 414, "From a compiler to a race", "In 2023 the engine built one file for one chip before it could start. In 2026 it loads the model and lets several programs race on the chip for each kind of step. The fastest is used.")
-    s.heading("First a compiler chose the kernels. Now they race at every start", "Nobody predicts which program is fastest. The engine tries them")
+    s.heading("First a compiler chose the kernels. Now many of them race at every start", "For multiplications and expert layers the engine tries the candidates. Attention follows written rules")
     for y, yr, steps in ((104, "2023", (("Build", "minutes to hours, on the same kind of chip", C.WAIT), ("One file", "for one chip and one size", C.INK), ("Run", "", C.GOOD))), (190, "2026", (("Load", "the model as published", C.INK), ("Race", "each candidate is timed on this chip", C.COMPUTE), ("Record", "the steps that repeat", C.INK), ("Run", "", C.GOOD)))):
         s.text(28, y + 32, yr, 17, bold=True); n = len(steps); w = (830 - (n - 1) * 26) / n
         for i, (h, b, c) in enumerate(steps):
@@ -54,7 +54,7 @@ def race():
 
 
 def kernels():
-    r = calc("trt_kernels.csv"); fig, ax = K.figure("NVIDIA ships ever more ready-made programs with its engine", "Compiled programs for single jobs on single chips, in each release", h=4, left=.05, bottom=.16, right=.97, top=.8)
+    r = calc("trt_kernels.csv"); fig, ax = K.figure("The number of ready-made programs rose fifty-fold, with a dip on the way", "Compiled programs for single jobs on single chips, in each release", h=4, left=.05, bottom=.16, right=.97, top=.8)
     for i, q in enumerate(r):
         v = int(q["compiled_programs"]); ax.bar(i, v, width=.62, color=C.COMPUTE); ax.text(i, v + 160, f"{v:,}", ha="center", fontweight="bold", fontsize=10)
     ax.set_xticks(range(len(r)), [q["version"][1:] for q in r]); ax.set_ylim(0, 10400); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
@@ -90,7 +90,7 @@ def evidence():
         g[(q["test"], q["trt_series"], q["rival_series"], q["rival_date"])].append((float(q["speed_per_user"]), float(q["ratio"])))
     pick = [("GLM-5.2, agent traces", "gb300", "sglang", "2026-12-16", "GLM-5.2, coding, GB300"), ("Kimi-K2.5, 8k", "gb200", "vllm", "", "Kimi K2.5, GB200"), ("DeepSeek-R1, 8k in, 1k out, one", "b200", "sglang", "", "DeepSeek R1, B200"), ("MiniMax-M3, agent traces, preview", "vr200", "vllm", "", "MiniMax M3, coding, Vera Rubin"), ("gpt-oss-120b, 8k", "b200", "vllm", "", "gpt-oss-120b, long prompts, B200"),
             ("DeepSeek-V4-Pro, 8k in, 1k out, split, MTP", "gb300", "sglang", "", "DeepSeek V4 Pro, GB300"), ("gpt-oss-120b, 1k", "b200", "vllm", "", "gpt-oss-120b, short prompts, B200"), ("MiniMax-M3, agent traces", "b200", "vllm", "", "MiniMax M3, coding, B200"), ("gpt-oss-120b, 8k", "h200", "vllm", "", "gpt-oss-120b, long prompts, H200"), ("DeepSeek-V4-Pro, agent traces", "gb300", "", "2026-10-23", "DeepSeek V4 Pro, coding, GB300")]
-    fig, ax = K.figure("It leads on models that NVIDIA tuned, and lags on others", "Work per chip divided by the best open rival's, at every shared speed. Large dot: middle reading", h=5.6, left=.31, bottom=.12, right=.95, top=.83); say = []
+    fig, ax = K.figure("It leads on some models, and loses badly on others", "Work per chip divided by the best open rival's, at every shared speed. Large dot: middle reading", h=5.6, left=.31, bottom=.12, right=.95, top=.83); say = []
     for i, (t, h, rv, d, lab) in enumerate(pick[::-1]):
         k = next(k for k in g if k[0].startswith(t) and k[1].startswith(h) and rv in k[2] and (not d or k[3] == d) and not (t == "MiniMax-M3, agent traces" and "preview" in k[0])); v = [r for _, r in sorted(g[k])]; m = statistics.median(v); c = C.COMPUTE if m >= 1 else C.INK3
         ax.plot([max(min(v), .1), max(v)], [i, i], color=C.TINT[C.COMPUTE], lw=10, solid_capstyle="round", zorder=1); ax.scatter([max(x, .1) for x in v], [i] * len(v), s=26, color=c, zorder=3, edgecolors="white", linewidths=.9); ax.scatter([m], [i], s=130, color=c, zorder=4, edgecolors="white", linewidths=1.2)

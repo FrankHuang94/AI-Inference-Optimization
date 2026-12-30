@@ -19,7 +19,7 @@ def parts():
     s = SVG(960, 366, "The five parts of the tiny engine", "The engine plans each step and uses four parts: the model, the memory, the guessers and the template. Each box names the number of lines and the matching part in vLLM.")
     s.heading(f"Five parts, {tot} lines", "Each part has a counterpart in a real engine. Lines include the comments")
     s.box(28, 150, 250, 118, "THE ENGINE", f"{size['THE ENGINE']} lines. Who runs in this step, and how many tokens each may have", C.INK, size=15, body_size=12.5); s.text(153, 288, "in vLLM: the scheduler", 12.5, C.INK2, anchor="middle")
-    for i, (n, b, v, c) in enumerate((("THE MODEL", "layers, attention, scores", "model runner and kernels", C.COMPUTE), ("THE MEMORY", "pages of 16 tokens, names, forgetting", "KV cache manager", C.MEMORY), ("THE GUESSERS", "copy, or ask a small model", "speculative decoding", C.DRAFT), ("THE TEMPLATE", "which tokens fit the form", "structured output", C.NETWORK))):
+    for i, (n, b, v, c) in enumerate((("THE MODEL", "layers, attention, scores", "model runner and kernels", C.COMPUTE), ("THE MEMORY", "pages of 16 tokens, names, forgetting", "KV cache manager", C.MEMORY), ("THE GUESSERS", "copy, or ask a small model", "speculative decoding", C.DRAFT), ("THE TEMPLATE", "which tokens fit the form", "structured output", C.INK))):
         y = 82 + i * 62; s.box(410, y, 300, 52, n, f"{size[n]} lines: {b}", c, size=13.5, body_size=12); s.path(f"M280,209 C340,209 350,{y + 26} 406,{y + 26}", C.INK2, 1.8, arrow=True); s.text(726, y + 31, "in vLLM: " + v, 12.5, C.INK2)
     s.source("Source: labs/tiny-engine/tiny_engine.py, December 2026. The rest is start, dictionary and command line."); s.save("svg/tiny-parts.svg")
 
@@ -45,11 +45,11 @@ def seats():
 
 
 def pages():
-    q = R["pages"]; a, b = q["one stretch each"], q["pages"]; fig, ax = K.figure(f"Pages let {b['most_at_once']} requests in where stretches allow {a['most_at_once']}", "Requests with a seat, step by step. Memory for 512 tokens, twelve questions", h=3.9, left=.07, bottom=.2, right=.96, top=.79)
+    q = R["pages"]; a, b = q["one stretch each"], q["pages"]; fig, ax = K.figure(f"Pages let {b['most_at_once']} requests in where generous stretches allow {a['most_at_once']}", "Requests with a seat, step by step. Memory for 512 tokens, twelve questions", h=3.9, left=.07, bottom=.2, right=.96, top=.79)
     for v, c, n in ((a, C.WAIT, "one stretch each"), (b, C.GOOD, "pages")):
         ax.step(range(len(v["seats"]) + 1), [*v["seats"], 0], where="post", color=c, lw=2.6); i = len(v["seats"]); ax.text(i - .5, 1.6 if n == "pages" else 3.5, f"{n}: {i} steps, {v['seconds']:.1f} s", fontweight="bold", ha="right" if n != "pages" else "left", color=C.INK) if n != "pages" else ax.text(8, b["most_at_once"] + .35, f"{n}: {i} steps, {v['seconds']:.1f} s", fontweight="bold")
-    ax.set_ylim(0, 12); ax.set_xlim(0, len(a["seats"]) + 2); ax.set_xlabel("Step"); ax.set_yticks([0, 3, 6, 9, 12])
-    K.save(fig, "charts/tiny-pages.svg", SRC + " Stretches keep room for 96 tokens of answer.", "Requests at once with stretches and pages", f"stretches: at most {a['most_at_once']} at once, {a['steps']} steps; pages: {b['most_at_once']}, {b['steps']} steps, {b['evicted']} sent away and brought back")
+    ax.set_ylim(0, 10); ax.set_xlim(0, len(a["seats"]) + 2); ax.set_xlabel("Step"); ax.set_yticks([0, 3, 6, 9])
+    K.save(fig, "charts/tiny-pages.svg", SRC + " Stretches keep room for 96 tokens of answer; the longest answer has 36.", "Requests at once with stretches and pages", f"stretches: at most {a['most_at_once']} at once, {a['steps']} steps; pages: {b['most_at_once']}, {b['steps']} steps, {b['evicted']} sent away and brought back")
 
 
 def budget():
