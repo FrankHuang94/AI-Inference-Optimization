@@ -3,7 +3,7 @@
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="266.4pt" viewBox="0 0 691.2 266.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
 <title>One to two and a half years from paper to standard</title>
-<desc>4-bit weights: GPTQ to vLLM: 14; 8-bit arithmetic: LLM.int8() to vLLM: 20; 4-bit blocks: first paper to TensorRT-LLM: 24; 4-bit blocks: to a model that ships only so: 30</desc>
+<desc>4-bit weights: GPTQ to vLLM: 14; 8-bit arithmetic: LLM.int8() to vLLM: 20; 4-bit blocks: first paper to TensorRT-LLM: 23; 4-bit blocks: to a model that ships only so: 30</desc>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -949,8 +949,8 @@ z
    </g>
    <g id="patch_4">
     <path d="M 207.36 181.89873
-L 502.762974 181.89873
-L 502.762974 158.038903
+L 499.489811 181.89873
+L 499.489811 158.038903
 L 207.36 158.038903
 z
 " clip-path="url(#pd07947f8ff)" style="fill: #008a17"/>
@@ -1039,8 +1039,8 @@ z
     </g>
    </g>
    <g id="text_6">
-    <!-- 24 -->
-    <g style="fill: #191919" transform="translate(508.07139 172.696356) scale(0.105 -0.105)">
+    <!-- 23 -->
+    <g style="fill: #191919" transform="translate(504.798227 172.696356) scale(0.105 -0.105)">
      <defs>
       <path id="DejaVuSans-Bold-15" d="M 1844 884
 L 3897 884
@@ -1064,28 +1064,9 @@ Q 3472 2313 2841 1759
 L 1844 884
 z
 " transform="scale(0.015625)"/>
-      <path id="DejaVuSans-Bold-17" d="M 2356 3675
-L 1038 1722
-L 2356 1722
-L 2356 3675
-z
-M 2156 4666
-L 3494 4666
-L 3494 1722
-L 4159 1722
-L 4159 850
-L 3494 850
-L 3494 0
-L 2356 0
-L 2356 850
-L 288 850
-L 288 1881
-L 2156 4666
-z
-" transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#DejaVuSans-Bold-15"/>
-     <use xlink:href="#DejaVuSans-Bold-17" transform="translate(69.578125 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-16" transform="translate(69.578125 0)"/>
     </g>
    </g>
    <g id="text_7">
@@ -1111,6 +1092,25 @@ L 4013 831
 L 4013 0
 L 750 0
 L 750 831
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-Bold-17" d="M 2356 3675
+L 1038 1722
+L 2356 1722
+L 2356 3675
+z
+M 2156 4666
+L 3494 4666
+L 3494 1722
+L 4159 1722
+L 4159 850
+L 3494 850
+L 3494 0
+L 2356 0
+L 2356 850
+L 288 850
+L 288 1881
+L 2156 4666
 z
 " transform="scale(0.015625)"/>
      </defs>

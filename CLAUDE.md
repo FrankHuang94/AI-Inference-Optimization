@@ -107,4 +107,8 @@ This repo was written by Claude, made by Anthropic, a large inference user that 
 - **A reason for what people did or missed is our reading unless they said it.** Say so in the sentence.
 - **Show the whole table.** If a paper prints twelve settings, do not print the best six.
 - **Have the fixes checked, too.** Nine of the 62 fixes of Session 4 were incomplete or wrong.
+- **Mark a picture as viewed only after opening its final form.** In Session 6 a helper script marked redrawn pictures on its own. Registering and viewing are two separate steps.
+- **When a test says "failed", read the failures.** The tiny engine's form test counted a capital letter as an error that the question had never ruled out.
+- **Two counts of the same thing that disagree are a finding.** Open the items one by one before printing either number.
+- **Check every link into source code by script:** the file must exist at the pinned commit, and the line must show what the page says.
 - Add lasting feedback here after each review.
