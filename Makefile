@@ -1,3 +1,5 @@
+SHELL := /bin/bash
+.SHELLFLAGS := -o pipefail -c
 PY ?= python3
 VIZ := $(filter-out scripts/viz/svgkit.py scripts/viz/chartkit.py scripts/viz/palette.py scripts/viz/timeline.py scripts/viz/story_kit.py scripts/viz/engine_kit.py,$(wildcard scripts/viz/*.py))
 

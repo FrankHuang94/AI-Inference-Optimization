@@ -34,7 +34,7 @@ def architecture():
     bands("svg/dyn-architecture.svg", "Dynamo is everything around the engine, and nothing inside it", "One model on several servers, with reading split from writing", "Bands: frontend with router; readers and writers with engines; transfer of notes; planner and Kubernetes.",
           [("Frontend", "Rust", C.INK, [("Web server", "text to tokens happens here"), ("Router", "picks the server"), ("Index", "which server holds which opening"), ("Restart", "after a crash. Off by default")], "tokens, over TCP", "tokens and reports"),
            ("Workers", "Python or Rust beside the engine", C.COMPUTE, [("Readers", "vLLM, SGLang or TensorRT-LLM"), ("NIXL", "moves the notes over the network"), ("Writers", "the same engines")], "load and queue lengths", "more or fewer servers"),
-           ("Control", "Python and Go", C.NETWORK, [("Planner", "how many readers and writers?"), ("Operator and Grove", "start all parts of a server together, on Kubernetes"), ("AISimulate", "suggests a layout before you rent chips")])],
+           ("Control", "Python and Go", C.NETWORK, [("Planner", "how many readers and writers?"), ("Operator and Grove", "start all parts of a server together, on Kubernetes"), ("AISim", "suggests a layout before you rent chips")])],
           f"Source: {V}: architecture pages and source code. Batching, memory and kernels stay with the engine.", left=176, gap=42)
 
 
