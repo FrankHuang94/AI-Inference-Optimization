@@ -41,6 +41,20 @@ class TestPrefixCache(unittest.TestCase):
             self.assertAlmostEqual(got, prefix.simulate(a, b, c, d, e, **o)["reuse"], places=12)
 
 
+class TestCacheFormats(unittest.TestCase):
+    def test_sizes_match_published_capacity(self):
+        """vLLM's study of May 2026 reports 2.0 times for 8 bits and up to 3.4 times for its 4-bit format."""
+        import sys
+        sys.path.insert(0, str(ROOT / "scripts/calc"))
+        import kv_formats as f
+        b = {r["benchmark_id"]: r for r in rows("benchmarks.csv")}
+        gain = lambda x: f.token_bytes("16-bit") / f.token_bytes(x)
+        self.assertEqual(f.token_bytes("16-bit"), 327_680)
+        self.assertAlmostEqual(gain("FP8"), float(b["c24-bm-cap-fp8"]["gain_x"]), places=1)
+        self.assertAlmostEqual(gain("TurboQuant 4-bit"), float(b["c24-bm-cap-tq4"]["gain_x"]), delta=.06)
+        self.assertEqual([f.users(x) for x in f.FORMATS], [46, 93, 166, 156, 195, 249])
+
+
 class TestSplit(unittest.TestCase):
     def test_model_reproduces_public_measurements(self):
         m = split.measured()

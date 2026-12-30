@@ -73,8 +73,9 @@ def save(fig, rel, source, title, desc):
     src.set_text("\n".join(lines + [line]))
     rd = RendererSVG(W, H, io.StringIO())    # measure the shapes that are saved. Screen text is a few percent wider on some machines
     fig.draw(rd)
-    top = src.get_window_extent(rd).y1       # a long source line must not touch the axis label: lift the plot by the missing points
+    top = src.get_window_extent(rd).y1       # a long source line must not touch the axis label or the tick labels: lift the plot by the missing points
     low = [ax.xaxis.label.get_window_extent(rd).y0 for ax in fig.axes if ax.get_xlabel()]
+    low += [t.get_window_extent(rd).y0 + 2 for ax in fig.axes for t in ax.get_xticklabels() if ax.axison and t.get_visible() and t.get_text().strip()]
     if low and min(low) < top + 3:
         fig.subplots_adjust(bottom=fig.subplotpars.bottom + (top + 3 - min(low)) / H)
         fig.draw(rd)

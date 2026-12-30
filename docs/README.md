@@ -31,7 +31,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 2. Optimization techniques
 
-9 of 40 pages written.
+10 of 40 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
@@ -39,7 +39,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 2.1 | [Kernels, compilers and graph optimization](../docs/part-2-techniques/cards/2.01-kernels-compilers-graph.md) | draft | 3 |
 | 2.2 | [Efficient attention designs](../docs/part-2-techniques/cards/2.02-efficient-attention.md) | draft | 3 |
 | 2.3 | [Prefix caching and cache reuse](../docs/part-2-techniques/cards/2.03-prefix-caching.md) | draft | 3 |
-| 2.4 | KV cache compression | planned | 3 |
+| 2.4 | [KV cache compression](../docs/part-2-techniques/cards/2.04-kv-cache-compression.md) | draft | 3 |
 | 2.5 | [KV cache offloading and storage tiers](../docs/part-2-techniques/cards/2.05-kv-cache-offloading.md) | draft | 3 |
 | 2.6 | [Quantization and number formats](../docs/part-2-techniques/cards/2.06-quantization.md) | draft | 3 |
 | 2.7 | [Speculative decoding and multi-token prediction](../docs/part-2-techniques/cards/2.07-speculative-decoding.md) | finished | 1 |
