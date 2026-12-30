@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 568" width="960" height="568" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Five kinds of media software</title>
+<desc id="d">Five rows. For a person: ComfyUI. For a program: Diffusers. For a service: SGLang Diffusion, vLLM-Omni, TensorRT-LLM and xDiT. For speech: whisper.cpp, faster-whisper and the text engines. For voice calls: LiveKit Agents and Pipecat.</desc>
+<defs></defs>
+<rect width="960" height="568" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Five kinds of media software</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each row serves another user</text>
+<rect x="28.0" y="80.0" width="904.0" height="76.8" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="42.0" y="114.9" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >For a person</text>
+<text x="42.0" y="133.1" font-size="12" fill="#555555" text-anchor="start" >pictures, clips</text>
+<rect x="206.0" y="90.0" width="714.0" height="56.8" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="563.0" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >ComfyUI</text>
+<text x="563.0" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >connect blocks, press run</text>
+<rect x="28.0" y="170.8" width="904.0" height="76.8" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="42.0" y="205.8" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >For a program</text>
+<text x="42.0" y="223.9" font-size="12" fill="#555555" text-anchor="start" >pictures, clips</text>
+<rect x="206.0" y="180.8" width="714.0" height="56.8" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="563.0" y="203.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Diffusers</text>
+<text x="563.0" y="223.2" font-size="12" fill="#555555" text-anchor="middle" >one readable recipe for each model. The engines read its files</text>
+<rect x="28.0" y="261.7" width="904.0" height="76.8" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="42.0" y="296.6" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >For a service</text>
+<text x="42.0" y="314.7" font-size="12" fill="#555555" text-anchor="start" >pictures, clips</text>
+<rect x="206.0" y="271.7" width="169.5" height="56.8" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="290.8" y="294.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >SGLang Diffusion</text>
+<text x="290.8" y="314.0" font-size="12" fill="#555555" text-anchor="middle" >part of a text engine</text>
+<rect x="387.5" y="271.7" width="169.5" height="56.8" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="472.2" y="294.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >vLLM-Omni</text>
+<text x="472.2" y="314.0" font-size="12" fill="#555555" text-anchor="middle" >stages in a chain</text>
+<rect x="569.0" y="271.7" width="169.5" height="56.8" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="653.8" y="294.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >TensorRT-LLM</text>
+<text x="653.8" y="314.0" font-size="12" fill="#555555" text-anchor="middle" >NVIDIA only, beta</text>
+<rect x="750.5" y="271.7" width="169.5" height="56.8" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="835.2" y="294.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >xDiT, LightX2V</text>
+<text x="835.2" y="314.0" font-size="12" fill="#555555" text-anchor="middle" >split one job</text>
+<rect x="28.0" y="352.5" width="904.0" height="76.8" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="42.0" y="379.4" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >For speech</text>
+<text x="42.0" y="397.6" font-size="12" fill="#555555" text-anchor="start" >sound to text, text to</text>
+<text x="42.0" y="413.4" font-size="12" fill="#555555" text-anchor="start" >sound</text>
+<rect x="206.0" y="362.5" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="321.0" y="385.4" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >whisper.cpp</text>
+<text x="321.0" y="404.9" font-size="12" fill="#555555" text-anchor="middle" >any computer</text>
+<rect x="448.0" y="362.5" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="563.0" y="385.4" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >faster-whisper</text>
+<text x="563.0" y="404.9" font-size="12" fill="#555555" text-anchor="middle" >small servers</text>
+<rect x="690.0" y="362.5" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="805.0" y="385.4" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >vLLM, SGLang</text>
+<text x="805.0" y="404.9" font-size="12" fill="#555555" text-anchor="middle" >speech as one more model</text>
+<rect x="28.0" y="443.4" width="904.0" height="76.8" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="42.0" y="478.3" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >For voice calls</text>
+<text x="42.0" y="496.4" font-size="12" fill="#555555" text-anchor="start" >runs no model itself</text>
+<rect x="206.0" y="453.4" width="351.0" height="56.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="381.5" y="476.2" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >LiveKit Agents</text>
+<text x="381.5" y="495.7" font-size="12" fill="#555555" text-anchor="middle" >95 add-on packages</text>
+<rect x="569.0" y="453.4" width="351.0" height="56.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="744.5" y="476.2" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Pipecat</text>
+<text x="744.5" y="495.7" font-size="12" fill="#555555" text-anchor="middle" >63 service folders</text>
+<text x="28.0" y="556.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: source code at the versions in the table of players, December 2026.</text>
+</svg>

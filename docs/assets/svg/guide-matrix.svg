@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 673" width="960" height="673" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">What six systems offer</title>
+<desc id="d">Kernels and compilers: vLLM on, SGLang on, TensorRT-LLM on, llama.cpp on, Dynamo engine, llm-d engine; Efficient attention: vLLM by model, SGLang by model, TensorRT-LLM by model, llama.cpp by model, Dynamo engine, llm-d engine; Prefix caching: vLLM on, SGLang on, TensorRT-LLM on, llama.cpp on, Dynamo switch, llm-d on; Smaller notes (KV compression): vLLM switch, SGLang switch, TensorRT-LLM by model, llama.cpp switch, Dynamo engine, llm-d engine; Notes in cheaper memory: vLLM switch, SGLang switch, TensorRT-LLM on, llama.cpp on, Dynamo early, llm-d switch; Quantized weights: vLLM by model, SGLang by model, TensorRT-LLM by model, llama.cpp by model, Dynamo engine, llm-d engine; Guessing ahead: vLLM switch, SGLang switch, TensorRT-LLM switch, llama.cpp switch, Dynamo engine, llm-d engine; Reading split from writing: vLLM early, SGLang switch, TensorRT-LLM early, llama.cpp no, Dynamo switch, llm-d switch; Spread expert models: vLLM switch, SGLang switch, TensorRT-LLM switch, llama.cpp no, Dynamo engine, llm-d switch; Several chips for one model: vLLM switch, SGLang switch, TensorRT-LLM switch, llama.cpp on, Dynamo switch, llm-d switch; Queue or routing: vLLM on, SGLang on, TensorRT-LLM on, llama.cpp on, Dynamo switch, llm-d on; Choosing among models: vLLM no, SGLang no, TensorRT-LLM no, llama.cpp switch, Dynamo no, llm-d switch; Making a model smaller: vLLM no, SGLang no, TensorRT-LLM no, llama.cpp switch, Dynamo no, llm-d no; Pictures and sound: vLLM switch, SGLang switch, TensorRT-LLM early, llama.cpp early, Dynamo switch, llm-d early; Fixed formats and tool calls: vLLM on, SGLang on, TensorRT-LLM switch, llama.cpp on, Dynamo switch, llm-d switch</desc>
+<defs></defs>
+<rect width="960" height="673" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The engines offer nearly the same. They differ in what is switched on</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Fifteen techniques at the versions read for pages 3.1 to 3.7</text>
+<text x="514.0" y="88.0" font-size="12.5" fill="#555555" text-anchor="middle" >engines</text>
+<text x="812.0" y="88.0" font-size="12.5" fill="#555555" text-anchor="middle" >conductors</text>
+<text x="368.0" y="110.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >vLLM</text>
+<text x="466.0" y="110.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >SGLang</text>
+<text x="564.0" y="110.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >TensorRT-LLM</text>
+<text x="662.0" y="110.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >llama.cpp</text>
+<text x="760.0" y="110.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Dynamo</text>
+<text x="858.0" y="110.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >llm-d</text>
+<text x="28.0" y="140.0" font-size="13" fill="#191919" text-anchor="start" >2.1  Kernels and compilers</text>
+<rect x="322.0" y="122.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="368.0" y="140.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="420.0" y="122.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="466.0" y="140.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="518.0" y="122.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="564.0" y="140.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="616.0" y="122.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="662.0" y="140.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="714.0" y="122.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="760.0" y="140.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >engine</text>
+<rect x="812.0" y="122.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="858.0" y="140.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >engine</text>
+<text x="28.0" y="171.0" font-size="13" fill="#191919" text-anchor="start" >2.2  Efficient attention</text>
+<rect x="322.0" y="153.0" width="92.0" height="27.0" rx="5" fill="#555555" stroke="none" stroke-width="1.1" ></rect>
+<text x="368.0" y="171.0" font-size="12" fill="#ffffff" text-anchor="middle" >by model</text>
+<rect x="420.0" y="153.0" width="92.0" height="27.0" rx="5" fill="#555555" stroke="none" stroke-width="1.1" ></rect>
+<text x="466.0" y="171.0" font-size="12" fill="#ffffff" text-anchor="middle" >by model</text>
+<rect x="518.0" y="153.0" width="92.0" height="27.0" rx="5" fill="#555555" stroke="none" stroke-width="1.1" ></rect>
+<text x="564.0" y="171.0" font-size="12" fill="#ffffff" text-anchor="middle" >by model</text>
+<rect x="616.0" y="153.0" width="92.0" height="27.0" rx="5" fill="#555555" stroke="none" stroke-width="1.1" ></rect>
+<text x="662.0" y="171.0" font-size="12" fill="#ffffff" text-anchor="middle" >by model</text>
+<rect x="714.0" y="153.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="760.0" y="171.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >engine</text>
+<rect x="812.0" y="153.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="858.0" y="171.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >engine</text>
+<text x="28.0" y="202.0" font-size="13" fill="#191919" text-anchor="start" >2.3  Prefix caching</text>
+<rect x="322.0" y="184.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="368.0" y="202.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="420.0" y="184.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="466.0" y="202.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="518.0" y="184.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="564.0" y="202.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="616.0" y="184.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="662.0" y="202.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="714.0" y="184.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="760.0" y="202.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="812.0" y="184.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="858.0" y="202.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<text x="28.0" y="233.0" font-size="13" fill="#191919" text-anchor="start" >2.4  Smaller notes (KV compression)</text>
+<rect x="322.0" y="215.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="368.0" y="233.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="420.0" y="215.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="466.0" y="233.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="518.0" y="215.0" width="92.0" height="27.0" rx="5" fill="#555555" stroke="none" stroke-width="1.1" ></rect>
+<text x="564.0" y="233.0" font-size="12" fill="#ffffff" text-anchor="middle" >by model</text>
+<rect x="616.0" y="215.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="662.0" y="233.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="714.0" y="215.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="760.0" y="233.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >engine</text>
+<rect x="812.0" y="215.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="858.0" y="233.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >engine</text>
+<text x="28.0" y="264.0" font-size="13" fill="#191919" text-anchor="start" >2.5  Notes in cheaper memory</text>
+<rect x="322.0" y="246.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="368.0" y="264.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="420.0" y="246.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="466.0" y="264.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="518.0" y="246.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="564.0" y="264.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="616.0" y="246.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="662.0" y="264.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="714.0" y="246.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<text x="760.0" y="264.0" font-size="12" fill="#191919" text-anchor="middle" >early</text>
+<rect x="812.0" y="246.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="858.0" y="264.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<text x="28.0" y="295.0" font-size="13" fill="#191919" text-anchor="start" >2.6  Quantized weights</text>
+<rect x="322.0" y="277.0" width="92.0" height="27.0" rx="5" fill="#555555" stroke="none" stroke-width="1.1" ></rect>
+<text x="368.0" y="295.0" font-size="12" fill="#ffffff" text-anchor="middle" >by model</text>
+<rect x="420.0" y="277.0" width="92.0" height="27.0" rx="5" fill="#555555" stroke="none" stroke-width="1.1" ></rect>
+<text x="466.0" y="295.0" font-size="12" fill="#ffffff" text-anchor="middle" >by model</text>
+<rect x="518.0" y="277.0" width="92.0" height="27.0" rx="5" fill="#555555" stroke="none" stroke-width="1.1" ></rect>
+<text x="564.0" y="295.0" font-size="12" fill="#ffffff" text-anchor="middle" >by model</text>
+<rect x="616.0" y="277.0" width="92.0" height="27.0" rx="5" fill="#555555" stroke="none" stroke-width="1.1" ></rect>
+<text x="662.0" y="295.0" font-size="12" fill="#ffffff" text-anchor="middle" >by model</text>
+<rect x="714.0" y="277.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="760.0" y="295.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >engine</text>
+<rect x="812.0" y="277.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="858.0" y="295.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >engine</text>
+<text x="28.0" y="326.0" font-size="13" fill="#191919" text-anchor="start" >2.7  Guessing ahead</text>
+<rect x="322.0" y="308.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="368.0" y="326.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="420.0" y="308.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="466.0" y="326.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="518.0" y="308.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="564.0" y="326.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="616.0" y="308.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="662.0" y="326.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="714.0" y="308.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="760.0" y="326.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >engine</text>
+<rect x="812.0" y="308.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="858.0" y="326.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >engine</text>
+<text x="28.0" y="357.0" font-size="13" fill="#191919" text-anchor="start" >2.8  Reading split from writing</text>
+<rect x="322.0" y="339.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<text x="368.0" y="357.0" font-size="12" fill="#191919" text-anchor="middle" >early</text>
+<rect x="420.0" y="339.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="466.0" y="357.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="518.0" y="339.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<text x="564.0" y="357.0" font-size="12" fill="#191919" text-anchor="middle" >early</text>
+<rect x="616.0" y="339.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="662.0" y="357.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="714.0" y="339.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="760.0" y="357.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="812.0" y="339.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="858.0" y="357.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<text x="28.0" y="388.0" font-size="13" fill="#191919" text-anchor="start" >2.9  Spread expert models</text>
+<rect x="322.0" y="370.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="368.0" y="388.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="420.0" y="370.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="466.0" y="388.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="518.0" y="370.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="564.0" y="388.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="616.0" y="370.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="662.0" y="388.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="714.0" y="370.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="760.0" y="388.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >engine</text>
+<rect x="812.0" y="370.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="858.0" y="388.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<text x="28.0" y="419.0" font-size="13" fill="#191919" text-anchor="start" >2.10  Several chips for one model</text>
+<rect x="322.0" y="401.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="368.0" y="419.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="420.0" y="401.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="466.0" y="419.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="518.0" y="401.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="564.0" y="419.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="616.0" y="401.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="662.0" y="419.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="714.0" y="401.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="760.0" y="419.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="812.0" y="401.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="858.0" y="419.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<text x="28.0" y="450.0" font-size="13" fill="#191919" text-anchor="start" >2.11  Queue or routing</text>
+<rect x="322.0" y="432.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="368.0" y="450.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="420.0" y="432.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="466.0" y="450.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="518.0" y="432.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="564.0" y="450.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="616.0" y="432.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="662.0" y="450.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="714.0" y="432.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="760.0" y="450.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="812.0" y="432.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="858.0" y="450.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<text x="28.0" y="481.0" font-size="13" fill="#191919" text-anchor="start" >2.12  Choosing among models</text>
+<rect x="322.0" y="463.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="368.0" y="481.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="420.0" y="463.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="466.0" y="481.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="518.0" y="463.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="564.0" y="481.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="616.0" y="463.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="662.0" y="481.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="714.0" y="463.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="760.0" y="481.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="812.0" y="463.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="858.0" y="481.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<text x="28.0" y="512.0" font-size="13" fill="#191919" text-anchor="start" >2.13  Making a model smaller</text>
+<rect x="322.0" y="494.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="368.0" y="512.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="420.0" y="494.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="466.0" y="512.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="518.0" y="494.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="564.0" y="512.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="616.0" y="494.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="662.0" y="512.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="714.0" y="494.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="760.0" y="512.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<rect x="812.0" y="494.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" ></rect>
+<text x="858.0" y="512.0" font-size="12" fill="#8a8a8a" text-anchor="middle" >no</text>
+<text x="28.0" y="543.0" font-size="13" fill="#191919" text-anchor="start" >2.14  Pictures and sound</text>
+<rect x="322.0" y="525.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="368.0" y="543.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="420.0" y="525.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="466.0" y="543.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="518.0" y="525.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<text x="564.0" y="543.0" font-size="12" fill="#191919" text-anchor="middle" >early</text>
+<rect x="616.0" y="525.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<text x="662.0" y="543.0" font-size="12" fill="#191919" text-anchor="middle" >early</text>
+<rect x="714.0" y="525.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="760.0" y="543.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="812.0" y="525.0" width="92.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<text x="858.0" y="543.0" font-size="12" fill="#191919" text-anchor="middle" >early</text>
+<text x="28.0" y="574.0" font-size="13" fill="#191919" text-anchor="start" >2.15  Fixed formats and tool calls</text>
+<rect x="322.0" y="556.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="368.0" y="574.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="420.0" y="556.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="466.0" y="574.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="518.0" y="556.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="564.0" y="574.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="616.0" y="556.0" width="92.0" height="27.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="662.0" y="574.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >on</text>
+<rect x="714.0" y="556.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="760.0" y="574.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<rect x="812.0" y="556.0" width="92.0" height="27.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="858.0" y="574.0" font-size="12" fill="#191919" text-anchor="middle" >switch</text>
+<text x="28.0" y="605.0" font-size="12" fill="#555555" text-anchor="start" >on: works from the start. by model: the model file decides. switch: off until set. early: called experimental, prototype or beta. engine: left to the engine</text>
+<text x="28.0" y="620.8" font-size="12" fill="#555555" text-anchor="start" >below.</text>
+<text x="28.0" y="661.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: support tables of pages 3.1 to 3.5 and 3.7; data/calc/engine_matrix.csv, December 2026.</text>
+</svg>

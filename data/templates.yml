@@ -16,6 +16,16 @@ framework_deep_dive:
              "6. Scheduler, memory manager, model runner and kernels", "7. Several machines", "8. Support table", "9. Chips supported",
              "10. Setup guide", "11. Independent performance evidence", "12. Community health",
              "13. Strengths, weaknesses", "14. Companies", "Related pages", "Sources"]
+layer_chapter:
+  visuals: 5
+  words: [1600, 2600]
+  needs: [timeline, evidence_table]
+  headings: ["The short version", "What this layer does", "How it developed", "The players", "One mechanism, step by step",
+             "What the evidence says", "What the engines use", "When it matters", "Related pages", "Sources"]
+long_page:
+  visuals: 6
+  words: [3000, 4800]
+  headings: ["The short version", "Related pages", "Sources"]
 case_study:
   visuals: 5
   words: [1200, 1900]

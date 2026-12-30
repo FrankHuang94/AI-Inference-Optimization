@@ -90,7 +90,7 @@ for n, (t, s) in enumerate([("Compilers and graph optimization", "compilers"), (
 add("3.15", 3, "page", "Framework comparison and selection guide", d + "3.15-comparison-guide.md", 2500, 7)
 add("3.16", 3, "page", "Measuring and debugging performance", d + "3.16-measuring-performance.md", 2500, 7)
 add("3.17", 3, "page", "Build a tiny inference engine", d + "3.17-tiny-engine.md", 3000, 6)
-add("3.18", 3, "page", "Hardware in one short chapter", d + "3.18-hardware.md", 4000, 7)
+add("3.18", 3, "long_page", "Hardware in one short chapter", d + "3.18-hardware.md", 4000, 7)
 for i, (t, s) in enumerate([("vLLM: from university project to serving engine", "vllm-history"),
                             ("SGLang: from prompt language to serving engine", "sglang-history"),
                             ("Hugging Face TGI: from leader to maintenance mode", "tgi-maintenance"),

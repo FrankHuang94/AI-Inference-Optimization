@@ -1,0 +1,15 @@
+model_and_job,chips,engine,times_as_fast_as_diffusers,source
+"SANA-Video 2B, 480p, 81 frames, 4 steps",1 L20X,vLLM-Omni own pipeline,0.974,vLLM-Omni recipe
+"Qwen-Image 2.1, 50 steps, no compiler",1 H200,vLLM-Omni,1.059,vLLM-Omni recipe
+"Qwen-Image 2.1, 50 steps, default",1 H200,vLLM-Omni,1.281,vLLM-Omni recipe
+"Four picture and video models, average","1 chip, 80 GB, not named",vLLM-Omni,1.26,vLLM-Omni paper
+"MiniMax H3, 50 points",8 B300,vLLM-Omni,1.445,vLLM blog
+"Qwen-Image, 1328x1328, 50 steps",1 MI350X,SGLang,1.527,AMD blog
+"FLUX.1-dev, 50 steps",1 MI350X,SGLang,2.254,AMD blog
+"LingBot-Video MoE, 121 frames, 40 steps",8 H100,SGLang,2.68,SGLang cookbook
+"Qwen-Image-Edit-2511, 50 steps",1 MI350X,SGLang,5.78,AMD blog
+"Z-Image-Turbo, 9 steps",1 MI350X,SGLang,6.29,AMD blog
+"Wan 2.1 I2V 14B 480p, one step",1 H100,xDiT,1.094,LightX2V README
+"Wan 2.1 I2V 14B 480p, one step",1 H100,FastVideo,1.329,LightX2V README
+"Wan 2.1 I2V 14B 480p, one step",1 H100,SGLang,1.594,LightX2V README
+"Wan 2.1 I2V 14B 480p, one step",1 H100,LightX2V,1.886,LightX2V README
