@@ -1,9 +1,10 @@
 """Tests for the labs and browser pages of the technique cards, and for the arithmetic printed on the cards."""
+import json
 import unittest
 
 from test_foundations import ROOT, browser, load, rows
 
-prefix, split = load("prefix-cache"), load("prefill-decode-split")
+prefix, split, stacking = load("prefix-cache"), load("prefill-decode-split"), load("technique-stacking")
 
 
 class TestPrefixCache(unittest.TestCase):
@@ -132,6 +133,35 @@ class TestSplit(unittest.TestCase):
             self.assertAlmostEqual(got["mixed"], want["mixed"], places=6)
             self.assertAlmostEqual(got["split"]["tokens"], want["split"]["tokens"], places=6)
             self.assertEqual(got["split"]["readers"], want["split"]["readers"])
+
+
+class TestStacking(unittest.TestCase):
+    def test_multiplying_usually_overstates(self):
+        miss = [q["miss"] for _, tag, sizes in stacking.GRIDS for z in sizes for q in stacking.grid(tag, z)]
+        self.assertEqual((len(miss), sum(x > 0 for x in miss)), (45, 38))
+        self.assertEqual((round(sorted(miss)[22], 2), round(min(miss), 2), round(max(miss), 2)), (.14, -.24, .51))
+        low = [q["miss"] < 0 for z in ("8k", "1k") for q in stacking.grid("m3", z, "plain-split")]
+        self.assertEqual((sum(low), len(low)), (9, 10))
+
+    def test_constants_come_from_the_fit(self):
+        m, rms = stacking.fit()
+        for k, v in stacking.MACHINE.items():
+            self.assertAlmostEqual(m[k] / v, 1, delta=.02)
+        self.assertLess(rms, .03)
+
+    def test_the_formula_is_no_better_than_multiplying_at_equal_speed(self):
+        q = stacking.predict_pair("m3", (4, 4), stacking.MACHINE)
+        self.assertEqual((round(q["median"], 2), round(q["largest"], 2), round(q["model"], 2), round(q["product"], 2)), (.02, .15, .21, .18))
+        for tag, want in (("glm5b300", (.07, .11, .10, .11)), ("glm5", (.14, .55, .25, .17))):
+            q = stacking.predict_pair(tag, (8, 4), stacking.fit(tag, (8, 4))[0])
+            self.assertEqual(tuple(round(q[k], 2) for k in ("median", "largest", "model", "product")), want)
+
+    def test_browser_page_matches_the_lab(self):
+        for speed, prompt, answer, o in ((60, 7373, 922, dict(q=1, s=1)), (40, 16000, 500, dict(q=1, s=1, h=.8)), (60, 16000, 250, dict(q=1, s=1, n=16)), (120, 7400, 920, dict(s=1, n=2))):
+            got = browser("technique-stacking-calculator.html", f"stack({speed},{prompt},{answer},{json.dumps(o)})")
+            want = stacking.stack(speed, prompt, answer, o.get("h", 0), bool(o.get("q")), bool(o.get("s")), o.get("n", 0))
+            for k in ("product", "together", "base"):
+                self.assertAlmostEqual(got[k], want[k], places=6)
 
 
 if __name__ == "__main__":

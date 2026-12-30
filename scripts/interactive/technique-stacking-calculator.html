@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technique stacking calculator</title>
+<style>
+/*BASE*/
+.bar{display:grid;grid-template-columns:190px 1fr;gap:10px;align-items:center;font-size:14px;margin:7px 0}.bar div{display:flex;align-items:center;gap:8px}.bar i{display:block;height:20px;border-radius:0 4px 4px 0}.bar b{font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<main>
+<h1>Do two speed-ups multiply?</h1>
+<p class="sub">A seller quotes 2 times for one technique and 3 times for another. Together, is that 6? Part one shows public measurements. Part two lets you build a stack and see why the answer is usually no.</p>
+<h2>1. Measured pairs</h2>
+<div class="controls">
+<label>Setup<select id="g"></select><small>Same chips and the same software on both sides, run by InferenceX.</small></label>
+<label>Speed for each user <output id="oi"></output><input id="i" type="range" min="0" max="4" step="1"><small>Tokens a second. Five points from slow to fast.</small></label>
+</div>
+<div class="tiles" aria-live="polite">
+<div class="tile"><b id="m1"></b><span id="n1"></span></div>
+<div class="tile"><b id="m2"></b><span id="n2"></span></div>
+<div class="tile"><b id="m3"></b><span>if you multiply them</span></div>
+<div class="tile"><b id="m4"></b><span>measured with both on</span></div>
+</div>
+<p class="verdict" id="mv"></p>
+<figure><svg id="c1" viewBox="0 0 460 300" style="max-width:620px" role="img" aria-label="Multiplied and measured gains against speed for each user"></svg><figcaption>Solid: measured with both on. Dotted: the two gains multiplied. Work for each chip against the plain setup, at equal speed for each user.</figcaption></figure>
+<h2 style="margin-top:34px">2. Build a stack</h2>
+<p>One machine: four AMD MI355X chips running MiniMax-M3. Each time you add a technique, ask which slice of the time it shrinks.</p>
+<div class="presets" role="group" aria-label="Example settings">
+<button data-p="1,1,0,0,60,7400,920,16">4-bit and speculation</button><button data-p="1,1,80,0,40,16000,500,16">Agent, most text reused</button><button data-p="1,1,0,1,60,16000,250,16">Long texts, split fleet</button><button data-p="1,1,0,1,120,7400,920,2">Split over two machines</button>
+</div>
+<div class="controls">
+<label><input id="q" type="checkbox"> 4-bit weights<small>Less work for each user in a pass (card 2.6).</small></label>
+<label><input id="s" type="checkbox"> Speculation<small>Several tokens from one pass (card 2.7).</small></label>
+<label>Text found in the cache <output id="oh"></output><input id="h" type="range" min="0" max="95" step="5"><small>Not read again (card 2.3).</small></label>
+<label><input id="d" type="checkbox"> Split reading from writing<small>Separate machines (card 2.8).</small></label>
+<label>Speed for each user <output id="ov"></output><input id="v" type="range" min="10" max="140" step="5"><small>Tokens a second, promised to everyone.</small></label>
+<label>Prompt, tokens <output id="op"></output><input id="p" type="range" min="500" max="32000" step="100"></label>
+<label>Answer, tokens <output id="oa"></output><input id="a" type="range" min="100" max="4000" step="20"></label>
+<label>Machines <output id="on"></output><input id="n" type="range" min="2" max="64" step="1"><small>Counts only for the split.</small></label>
+</div>
+<div id="bars" style="margin:18px 0" aria-live="polite"></div>
+<p class="verdict" id="sv"></p>
+<div class="charts">
+<figure><h2>Time for each written token</h2><div id="slices" style="margin-top:8px"></div><figcaption>At the number of users that the plain machine serves at this speed. A technique can only shrink its own slices.</figcaption></figure>
+<figure><h2>The whole range of speeds</h2><svg id="c2" viewBox="0 0 460 300" role="img" aria-label="Multiplied gain and gain together against speed"></svg><figcaption>Solid: together. Dotted: multiplied. From the formula.</figcaption></figure>
+</div>
+<details open><summary>How far to trust part two</summary>
+<p><b>It explains, and it does not predict.</b> Ten constants were fitted to 54 public runs of this one machine: plain, 4-bit, and speculation. For the runs with both, which were left out, it is within a few percent when the number of users is the same (typical error 2%, largest 15%). At equal speed for each user, the way gains are quoted, it misses by 21% on average, and multiplying misses by 18%. On two other setups it does no better. So use it to see why gains overlap, and measure the pair before you buy anything.</p>
+<p>Left out: users who wait for their first word, a guess length that changes with load, the time to find and move notes, and uneven texts. The split fleet uses the best whole-number ratio, with readers at most 90% busy. Reuse and splitting follow from the formula; they were not fitted. See <code>labs/technique-stacking</code>.</p></details>
+</main>
+<script>
+// Same rules as labs/technique-stacking/lab.py; tests/test_cards.py compares the two.
+const M={fixed:4.69,seat:1.70,read:.0127,notes:4.75e-6,handle:.0236,fixed4:4.69,seat4:1.13,read4:.00963,kept:2.68,extra:1.00},BUSY=.9;
+function slices(users,fresh,context,answer,o={}){const f=o.q?M.fixed4:M.fixed,s=o.q?M.seat4:M.seat,r=o.q?M.read4:M.read,k=o.s?M.kept:1;return{fixed:f/k,seat:s*(1+(o.s?M.extra:0))*Math.sqrt(users)/k,notes:users*context*M.notes/k,handle:users*M.handle,read:o.w?0:users*fresh/answer*r}}
+const tokenMs=(...a)=>Object.values(slices(...a)).reduce((x,y)=>x+y,0);
+function usersAt(speed,fresh,context,answer,o,most=2000){const limit=1000/speed;if(tokenMs(1,fresh,context,answer,o)>limit)return 0;let lo=1,hi=most;if(tokenMs(hi,fresh,context,answer,o)<=limit)return hi;for(let i=0;i<50;i++){const m=(lo+hi)/2;if(tokenMs(m,fresh,context,answer,o)<=limit)lo=m;else hi=m}return lo}
+function output(speed,prompt,answer,o={}){const fresh=prompt*(1-(o.h||0)),context=prompt+answer/2;if(!o.n)return usersAt(speed,fresh,context,answer,o)*speed;
+const write=usersAt(speed,fresh,context,answer,{...o,w:1})*speed,read=Math.max(fresh,1)*(o.q?M.read4:M.read)/1000;let best=0;for(let r=1;r<o.n;r++)best=Math.max(best,Math.min(r*BUSY/read*answer,(o.n-r)*write));return best/o.n}
+function stack(speed,prompt,answer,o){const base=output(speed,prompt,answer),alone={};for(const k of ['h','q','s','n'])if(o[k])alone[k]=base?output(speed,prompt,answer,{[k]:o[k]})/base:Infinity;
+return{base,alone,product:Object.values(alone).reduce((x,y)=>x*y,1),together:base?output(speed,prompt,answer,o)/base:Infinity}}
+if(typeof module!=='undefined')module.exports={tokenMs,output,stack};
+if(typeof document!=='undefined'){
+/*LIB*/
+const G=/*GRIDS*/,X=v=>v===Infinity?'only so':v.toFixed(2)+'×',S={q:1,s:1,h:0,d:0,v:60,p:7400,a:920,n:16},ORDER=['q','s','h','d','v','p','a','n'],NAMES={h:'Text reuse alone',q:'4-bit weights alone',s:'Speculation alone',n:'Split fleet alone'};let gi=0,si=3;
+$('g').innerHTML=G.map((g,i)=>`<option value="${i}">${esc(g.name)}, ${g.size==='8k'?'8,000':'1,000'} tokens in: 4-bit with ${g.second}</option>`).join('');
+function part1(){const g=G[gi],q=g.points[si],top=Math.max(...g.points.map(p=>Math.max(p.product,p.both)))*1.1,xs=g.points.map(p=>p.speed);$('i').value=si;$('oi').value=fmt(q.speed);
+$('m1').textContent=X(q.four_bit);$('n1').textContent='4-bit weights alone';$('m2').textContent=X(q.second);$('n2').textContent=g.second+' alone';$('m3').textContent=X(q.product);$('m4').textContent=X(q.both);
+const e=Math.round(q.miss*100);$('mv').textContent=Math.abs(e)<=3?'Here multiplying comes out about right.':e>0?`Multiplying overstates the pair by ${e}%. Each technique alone rescues a machine that can barely hold this speed. Once one has done that, the other has less left to rescue.`:q.second<1?`Multiplying understates the pair by ${-Math.round((q.product/q.both-1)*100)}%. Alone, the split wastes chips at this speed. With 4-bit weights there are more users to fill both sides, so it wastes less.`:`Multiplying understates the pair by ${-Math.round((q.product/q.both-1)*100)}%. Alone, each technique still leaves the other limit in place.`;
+const lo=Math.min(...xs)*.9,hi=Math.max(...xs)*1.04;plot('c1',{x:{min:lo,max:hi,ticks:xs,f:v=>fmt(v),label:'Tokens a second for each user'},y:{min:0,max:top,ticks:[0,top/2,top],f:v=>v?sig(v)+'×':'0'},lines:[{pts:g.points.map(p=>[p.speed,p.both]),c:'compute'},{pts:g.points.map(p=>[p.speed,p.product]),c:'ink2',dash:1}],dots:[{x:q.speed,y:q.both,c:'compute',t:X(q.both),left:si>3,dy:q.product>q.both?(si>3?30:18):-9},{x:q.speed,y:q.product,c:'ink2',t:X(q.product),left:si>0,dy:q.product>q.both?-9:18}]})}
+function opts(){return{h:S.h/100,q:S.q,s:S.s,n:S.d?S.n:0}}
+function part2(){for(const k of ORDER){const e=$(k);if(e.type==='checkbox')e.checked=!!S[k];else e.value=S[k]}$('oh').value=S.h+'%';$('ov').value=S.v;$('op').value=fmt(S.p);$('oa').value=fmt(S.a);$('on').value=S.n;
+const r=stack(S.v,S.p,S.a,opts()),rows=[...Object.entries(r.alone).map(([k,v])=>[NAMES[k],v,'wait']),['Multiplied',r.product,'ink2'],['Together',r.together,'compute']],max=Math.max(1,...rows.map(q=>q[1]===Infinity?1:q[1]));
+$('bars').innerHTML=rows.map(q=>`<div class="bar"><span>${q[0]}</span><div><i style="width:${Math.max(1,78*(q[1]===Infinity?1:q[1])/max)}%;background:${col(q[2])}"></i><b>${X(q[1])}</b></div></div>`).join('');
+const k=Object.keys(r.alone).length,gap=r.product/r.together-1;$('sv').textContent=!r.base?'The plain machine cannot write this fast at all, so there is nothing to compare with.':k<2?'Switch on two techniques or more.':r.together===0?'With this split, no machine can hold the speed.':gap>.03?`Multiplying says ${X(r.product)}. The formula says ${X(r.together)}. The techniques shrink the same slices, so the second one finds less to do.`:gap<-.03?`Multiplying says ${X(r.product)}. The formula says ${X(r.together)}, which is more. Each technique removes a different limit, and the next limit was hiding behind it.`:'Here the two agree. The techniques work on different slices.';
+const u=Math.max(1,usersAt(S.v,S.p,S.p+S.a/2,S.a,{})),A=slices(u,S.p,S.p+S.a/2,S.a,{}),o=opts(),B=slices(u,S.p*(1-o.h),S.p+S.a/2,S.a,{...o,w:!!o.n}),T=Object.values(A).reduce((x,y)=>x+y,0),L={fixed:['Fixed work of a pass','compute'],seat:['Work for each user in a pass','network'],notes:['Reading the notes','memory'],handle:['Handling each token','wait'],read:['Reading new text','money']};
+const strip=(z,t)=>`<div style="font-size:13px;margin:6px 0 3px">${t}: ${fmt(Object.values(z).reduce((x,y)=>x+y,0),1)} ms</div><div style="display:flex;height:26px;gap:2px">${Object.keys(L).map(q=>`<i title="${L[q][0]}: ${fmt(z[q],2)} ms" style="display:block;width:${100*z[q]/T}%;background:${col(L[q][1])};border-radius:3px"></i>`).join('')}</div>`;
+$('slices').innerHTML=strip(A,'Plain')+strip(B,'With your stack')+`<div class="key" style="margin-top:12px">${Object.values(L).map(q=>`<span><i style="background:${col(q[1])}"></i>${q[0]}</span>`).join('')}</div>`;
+const xs=[];for(let v=10;v<=140;v+=5){const z=stack(v,S.p,S.a,opts());if(z.base&&z.together!==Infinity)xs.push([v,z.product,z.together])}const top=Math.max(1.5,...xs.map(q=>Math.max(q[1],q[2])))*1.08;
+plot('c2',{x:{min:10,max:140,ticks:[10,40,70,100,140],f:v=>v,label:'Tokens a second for each user'},y:{min:0,max:top,ticks:[0,top/2,top],f:v=>v?sig(v)+'×':'0'},lines:[{pts:xs.map(q=>[q[0],q[2]]),c:'compute'},{pts:xs.map(q=>[q[0],q[1]]),c:'ink2',dash:1}].filter(l=>l.pts.length),dots:r.base&&r.together!==Infinity?[{x:S.v,y:r.together,c:'compute'},{x:S.v,y:r.product,c:'ink2'}]:[]})}
+$('g').addEventListener('change',e=>{gi=+e.target.value;part1()});$('i').addEventListener('input',e=>{si=+e.target.value;part1()});
+for(const k of ORDER)$(k).addEventListener('input',e=>{S[k]=e.target.type==='checkbox'?+e.target.checked:+e.target.value;part2()});
+document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{b.dataset.p.split(',').map(Number).forEach((v,i)=>S[ORDER[i]]=v);part2()}));part1();part2()}
+</script>
+</body>
+</html>

@@ -55,7 +55,14 @@ def read_time():
     return dict(start=round(t1 - .9 * 1024 * per, 4), per=round(per, 9))
 
 
-DATA = {"READ": read_time, "CURVE": curve, "MODELS": models, "CHIPS": chips, "EVENTS": events}
+def grids():
+    """Measured pairs of techniques, as written by labs/technique-stacking/lab.py."""
+    r = json.loads((ROOT / "labs/technique-stacking/results.json").read_text())
+    cut = lambda ps: [{k: round(v, 4) for k, v in p.items()} for p in ps]
+    return [dict(name=g["name"], size=g["size"], second="speculation", points=cut(g["points"])) for g in r["grids"]] + [dict(name="MiniMax-M3 on MI355X", size=g["size"], second="a split fleet", points=cut(g["points"])) for g in r["split"]]
+
+
+DATA = {"GRIDS": grids, "READ": read_time, "CURVE": curve, "MODELS": models, "CHIPS": chips, "EVENTS": events}
 
 
 def build(p):
