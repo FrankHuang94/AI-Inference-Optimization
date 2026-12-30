@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 402" width="960" height="402" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Two promises to a request that has started</title>
+<desc id="d">Left: each request keeps the memory for its longest possible answer, so nobody is ever paused, and only two fit. Right: each gets only what it needs now, so four fit, and the last may be paused.</desc>
+<defs></defs>
+<rect width="960" height="402" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Keep a table for the longest dinner, or seat everyone and ask the last to wait</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Twenty blocks of memory. Each request has read two blocks and may write up to eight more</text>
+<rect x="28.0" y="80.0" width="438.0" height="252.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="44.0" y="106.0" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Never pause</text>
+<text x="44.0" y="124.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >GUARANTEED_NO_EVICT</text>
+<text x="44.0" y="159.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >A</text>
+<rect x="70.0" y="140.0" width="32.0" height="28.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.1" ></rect>
+<rect x="107.0" y="140.0" width="32.0" height="28.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.1" ></rect>
+<rect x="144.0" y="140.0" width="32.0" height="28.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.1" ></rect>
+<rect x="181.0" y="140.0" width="32.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<rect x="218.0" y="140.0" width="32.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<rect x="255.0" y="140.0" width="32.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<rect x="292.0" y="140.0" width="32.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<rect x="329.0" y="140.0" width="32.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<rect x="366.0" y="140.0" width="32.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<rect x="403.0" y="140.0" width="32.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<text x="44.0" y="199.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >B</text>
+<rect x="70.0" y="180.0" width="32.0" height="28.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.1" ></rect>
+<rect x="107.0" y="180.0" width="32.0" height="28.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.1" ></rect>
+<rect x="144.0" y="180.0" width="32.0" height="28.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.1" ></rect>
+<rect x="181.0" y="180.0" width="32.0" height="28.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.1" ></rect>
+<rect x="218.0" y="180.0" width="32.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<rect x="255.0" y="180.0" width="32.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<rect x="292.0" y="180.0" width="32.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<rect x="329.0" y="180.0" width="32.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<rect x="366.0" y="180.0" width="32.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<rect x="403.0" y="180.0" width="32.0" height="28.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<text x="44.0" y="320.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Two run. Thirteen blocks stand empty, just in case.</text>
+<rect x="494.0" y="80.0" width="438.0" height="252.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="510.0" y="106.0" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Fill the chip</text>
+<text x="510.0" y="124.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >MAX_UTILIZATION</text>
+<text x="510.0" y="159.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >A</text>
+<rect x="536.0" y="140.0" width="32.0" height="28.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.1" ></rect>
+<rect x="573.0" y="140.0" width="32.0" height="28.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.1" ></rect>
+<rect x="610.0" y="140.0" width="32.0" height="28.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.1" ></rect>
+<text x="510.0" y="199.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >B</text>
+<rect x="536.0" y="180.0" width="32.0" height="28.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.1" ></rect>
+<rect x="573.0" y="180.0" width="32.0" height="28.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.1" ></rect>
+<rect x="610.0" y="180.0" width="32.0" height="28.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.1" ></rect>
+<rect x="647.0" y="180.0" width="32.0" height="28.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.1" ></rect>
+<text x="510.0" y="239.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >C</text>
+<rect x="536.0" y="220.0" width="32.0" height="28.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.1" ></rect>
+<rect x="573.0" y="220.0" width="32.0" height="28.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.1" ></rect>
+<rect x="610.0" y="220.0" width="32.0" height="28.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.1" ></rect>
+<rect x="647.0" y="220.0" width="32.0" height="28.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.1" ></rect>
+<rect x="684.0" y="220.0" width="32.0" height="28.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.1" ></rect>
+<text x="510.0" y="279.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >D</text>
+<rect x="536.0" y="260.0" width="32.0" height="28.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.1" ></rect>
+<rect x="573.0" y="260.0" width="32.0" height="28.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.1" ></rect>
+<rect x="610.0" y="260.0" width="32.0" height="28.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.1" ></rect>
+<text x="510.0" y="320.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Four run. If memory ends, the last to start is paused.</text>
+<rect x="28.0" y="342.0" width="12.0" height="12.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="46.0" y="352.0" font-size="12.5" fill="#555555" text-anchor="start" >read</text>
+<rect x="93.1" y="342.0" width="12.0" height="12.0" rx="3" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="111.1" y="352.0" font-size="12.5" fill="#555555" text-anchor="start" >written</text>
+<rect x="173.2" y="342.0" width="12.0" height="12.0" rx="3" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<text x="191.2" y="352.0" font-size="12.5" fill="#555555" text-anchor="start" >dashed: kept free for later</text>
+<text x="28.0" y="390.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: TensorRT-LLM v1.3.0, commit c66df86 (16 November 2026): capacityScheduler.cpp lines 281 to 446, scheduler_v2.py lines 201 to 206. Schematic.</text>
+</svg>

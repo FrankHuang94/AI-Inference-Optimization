@@ -401,7 +401,7 @@ pages:
   path: docs/part-3-frameworks/3.00-history.md
   target_words: 4000
   session: 6
-  status: planned
+  status: draft
 - id: '3.1'
   part: 3
   type: framework_deep_dive
@@ -425,7 +425,7 @@ pages:
   path: docs/part-3-frameworks/deep-dives/3.03-tensorrt-llm.md
   target_words: 3000
   session: 6
-  status: planned
+  status: draft
 - id: '3.4'
   part: 3
   type: framework_deep_dive
@@ -537,7 +537,7 @@ pages:
   path: docs/part-3-frameworks/3.17-tiny-engine.md
   target_words: 3000
   session: 6
-  status: planned
+  status: draft
 - id: '3.18'
   part: 3
   type: page

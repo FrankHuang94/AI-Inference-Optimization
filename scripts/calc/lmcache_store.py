@@ -2,7 +2,7 @@
 
 Rules, from lru.py lines 82 to 92 and eviction_controller.py lines 160 to 189 at the pinned commit: pieces are listed in reverse, so the end of a
 prompt is thrown away before its start; once a second a cleaner looks, and at 80% or more it drops a fifth of the entries. A full pool skips new
-pieces instead of making room. The order was compared with the real class (tests/test_calc_scripts.py holds its output).
+pieces instead of making room. The order was compared with the real class (tests/test_frameworks.py holds its output).
 """
 ROOM, FULL, BITE = 10, .8, .2
 ASKS = (("A", 4), ("B", 3), ("A", 5), ("C", 3), ("B", 4), ("A", 6))

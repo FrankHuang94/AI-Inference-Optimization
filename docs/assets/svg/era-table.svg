@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 437" width="960" height="437" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Each era served a smaller unit of work, and needed a larger machine</title>
+<desc id="d">Table of five eras with the unit of work, who led and what ended the era.</desc>
+<defs></defs>
+<rect width="960" height="437" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Each era served a smaller unit of work, and needed a larger machine</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >The unit that a scheduler decides about</text>
+<text x="38.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >When</text>
+<text x="158.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Unit of work</text>
+<text x="372.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Who led</text>
+<text x="672.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What ended it</text>
+<rect x="28.0" y="108.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" >2016 to 2019</text>
+<text x="158.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >A whole picture</text>
+<text x="372.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Google, NVIDIA, Microsoft, Berkeley</text>
+<text x="672.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Models that answer in many steps and do</text>
+<text x="672.0" y="145.5" font-size="12.5" fill="#555555" text-anchor="start" >not fit on one chip</text>
+<rect x="28.0" y="165.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" >2019 to June</text>
+<text x="38.0" y="202.5" font-size="12.5" fill="#191919" text-anchor="start" >2023</text>
+<text x="158.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >One request, later one token</text>
+<text x="372.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA and Microsoft for speed, Hugging Face</text>
+<text x="372.0" y="202.5" font-size="12.5" fill="#555555" text-anchor="start" >for use</text>
+<text x="672.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >vLLM</text>
+<rect x="28.0" y="222.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" >June 2023 to</text>
+<text x="38.0" y="259.5" font-size="12.5" fill="#191919" text-anchor="start" >March 2025</text>
+<text x="158.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >One token, in blocks of</text>
+<text x="158.0" y="259.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >memory</text>
+<text x="372.0" y="243.0" font-size="12.5" fill="#555555" text-anchor="start" >vLLM in use, two rivals in speed</text>
+<text x="672.0" y="243.0" font-size="12.5" fill="#555555" text-anchor="start" >DeepSeek&#x27;s design and split serving</text>
+<rect x="28.0" y="279.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="300.0" font-size="12.5" fill="#191919" text-anchor="start" >2025</text>
+<text x="158.0" y="300.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >One token between</text>
+<text x="158.0" y="316.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >machines</text>
+<text x="372.0" y="300.0" font-size="12.5" fill="#555555" text-anchor="start" >vLLM and SGLang below, Dynamo and llm-d</text>
+<text x="372.0" y="316.5" font-size="12.5" fill="#555555" text-anchor="start" >above</text>
+<text x="672.0" y="300.0" font-size="12.5" fill="#555555" text-anchor="start" >Overlaps with the next</text>
+<rect x="28.0" y="336.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="357.0" font-size="12.5" fill="#191919" text-anchor="start" >2026</text>
+<text x="158.0" y="357.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >One session of an agent</text>
+<text x="372.0" y="357.0" font-size="12.5" fill="#555555" text-anchor="start" >The same two, now with companies behind</text>
+<text x="372.0" y="373.5" font-size="12.5" fill="#555555" text-anchor="start" >them</text>
+<text x="672.0" y="357.0" font-size="12.5" fill="#555555" text-anchor="start" >Open</text>
+<text x="28.0" y="425.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv. The borders of the eras are our reading.</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 356" width="960" height="356" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The compiler in its name is gone</title>
+<desc id="d">Timeline of TensorRT-LLM from 2016 to 2026.</desc>
+<defs></defs>
+<rect width="960" height="356" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The compiler in its name is gone</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: code. Green: opened to others. Red: dropped, or a security problem.</text>
+<path d="M34.0,92.0 L34.0,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >19 Jun 2016</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >TensorRT, a compiler for NVIDIA&#x27;s chips</text>
+<circle cx="34.0" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Jul 2019</text>
+<text x="50.0" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >FasterTransformer, a box of fast kernels</text>
+<circle cx="34.0" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >9 Sep 2023</text>
+<text x="50.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >TensorRT-LLM joins the two</text>
+<circle cx="34.0" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >20 Dec 2023</text>
+<text x="50.0" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >Reuses notes of earlier requests</text>
+<circle cx="34.0" cy="277.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >1 Aug 2024</text>
+<text x="50.0" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >Baseten sells relief from the build step</text>
+<path d="M335.3,92.0 L335.3,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >30 Jan 2025</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >A second way, on PyTorch</text>
+<circle cx="335.3" cy="137.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >22 Mar 2025</text>
+<text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Development moves into the open</text>
+<circle cx="335.3" cy="184.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >26 May 2025</text>
+<text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Its best kernels also go to rivals</text>
+<circle cx="335.3" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >24 Sep 2025</text>
+<text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >Version 1.0: PyTorch is the default</text>
+<circle cx="335.3" cy="277.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >30 Mar 2026</text>
+<text x="351.3" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA&#x27;s paid package drops the engine</text>
+<path d="M636.7,92.0 L636.7,189.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >14 Jul 2026</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >The compiler path is deleted</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >14 Jul 2026</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Twelve security notices on one day</text>
+<circle cx="636.7" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >20 Nov 2026</text>
+<text x="652.7" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Version 1.3, read here</text>
+<text x="28.0" y="344.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv: git history, package index, NVIDIA posts and documentation, 2016 to 2026.</text>
+</svg>

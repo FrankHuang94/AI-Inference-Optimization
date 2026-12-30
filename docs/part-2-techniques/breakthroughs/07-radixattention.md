@@ -79,7 +79,7 @@ It changed how people write prompts, too. Fixed text goes first, and anything th
 
 **Buyers, above all.** A token seen before costs between 2% and half of the normal price at most sellers today. [Case 2.19.5](../case-studies/05-prompt-caching-pricing.md) does the arithmetic.
 
-**The makers waited two years.** SGLang's code belongs to LMSYS, a nonprofit. Some of its creators founded **RadixArk**, which carries the idea in its name. It raised $100 million at $400 million in May 2026. We found no revenue figure.
+**The makers waited two years.** SGLang is hosted by LMSYS, a nonprofit. Some of its creators founded **RadixArk**, which carries the idea in its name. It raised $100 million at $400 million in May 2026. We found no revenue figure.
 
 ## What replaced or improved it
 
@@ -98,6 +98,7 @@ It breaks on time. Masks last for years. These notes live for minutes, unless so
 
 ## Related pages
 
+- [3.2 SGLang](../../part-3-frameworks/deep-dives/3.02-sglang.md), the engine today
 - [2.3 Prefix caching](../cards/2.03-prefix-caching.md)
 - [Prompt caching at API providers](../case-studies/05-prompt-caching-pricing.md)
 - [PagedAttention and the birth of vLLM](04-pagedattention.md)

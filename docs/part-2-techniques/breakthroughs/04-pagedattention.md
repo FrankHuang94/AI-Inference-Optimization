@@ -64,7 +64,7 @@ Eleven days after the launch, Hugging Face built it into its own server. NVIDIA 
 
 ## What it made obsolete
 
-**One unbroken stretch for the longest answer.** The main engines all hand out small blocks now. NVIDIA's still keeps enough blocks back for each request's [maximum](https://github.com/NVIDIA/TensorRT-LLM/blob/c66df86d8aab46949d25e072edce20a541f7aea6/tensorrt_llm/llmapi/llm_args.py), unless told otherwise.
+**One unbroken stretch for the longest answer.** The main engines all hand out small blocks now. NVIDIA's has a [setting](https://github.com/NVIDIA/TensorRT-LLM/blob/c66df86d8aab46949d25e072edce20a541f7aea6/tensorrt_llm/llmapi/llm_args.py) that still keeps enough blocks back for each request's maximum. Since version 1.3 it [ignores that setting](https://github.com/NVIDIA/TensorRT-LLM/blob/c66df86d8aab46949d25e072edce20a541f7aea6/tensorrt_llm/_torch/pyexecutor/scheduler/scheduler_v2.py#L201-L206) for 30 of 81 kinds of models, among them Llama and DeepSeek.
 
 ## Who made money
 

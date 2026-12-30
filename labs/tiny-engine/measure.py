@@ -123,19 +123,22 @@ def helper(m, w):
 
 
 def template(m, w):
-    """8. Ask for a small form in JSON, with and without a template."""
+    """8. Ask for a small form in JSON, with and without a template. Once with a short question, once with one that states every rule."""
     form = T.Template(['{"place": "', T.TEXT, '", "season": "', ["spring", "summer", "autumn", "winter"], '", "days": ', T.NUMBER, "}"], w.vocabulary(), 2)
+    asks = {"short question": 'Plan a trip to {}. Answer only with JSON with the keys "place", "season" and "days".',
+            "all rules stated": 'Plan a trip to {}. Answer only with JSON with three keys: "place", "season" (one of spring, summer, autumn, winter) and "days" (a whole number).'}
 
-    def go(on):
-        e = T.Engine(m); q = [e.add(w.chat(f'Plan a trip to {p}. Answer only with JSON with the keys "place", "season" and "days".'), 60, form if on else None) for p in PLACES]; s = e.run(); ok = 0
+    def go(ask, on):
+        e = T.Engine(m); q = [e.add(w.chat(ask.format(p)), 60, form if on else None) for p in PLACES]; s = e.run(); readable = exact = 0
         for r in q:
             try:
-                d = json.loads(w.text([t for t in r.answer if t != 2])); ok += set(d) == {"place", "season", "days"} and d["season"] in ("spring", "summer", "autumn", "winter") and isinstance(d["days"], int)
-            except (ValueError, TypeError, KeyError):
-                pass
-        return dict(seconds=s, valid=ok, of=len(q), steps=len(e.log), example=w.text(q[1].answer))
-    go(True)                                                               # the first run works out the masks
-    return {n: middle(lambda: go(c), 1) for n, c in (("free", False), ("with a template", True))} | {"places in the form": len(form.masks)}
+                d = json.loads(w.text([t for t in r.answer if t != 2]))
+            except ValueError:
+                continue
+            readable += 1; exact += isinstance(d, dict) and set(d) == {"place", "season", "days"} and d["season"] in ("spring", "summer", "autumn", "winter") and isinstance(d["days"], int)
+        return dict(seconds=s, readable=readable, exact=exact, of=len(q), steps=len(e.log), example=w.text(q[1].answer))
+    go(asks["short question"], True)                                       # the first run works out the masks
+    return {a: {n: middle(lambda: go(x, c), 1) for n, c in (("free", False), ("with a template", True))} for a, x in asks.items()} | {"places in the form": len(form.masks)}
 
 
 ALL = dict(remember=remember, batching=batching, pages=pages, reuse=reuse, chunks=chunks, guess=guess, helper=helper, template=template)

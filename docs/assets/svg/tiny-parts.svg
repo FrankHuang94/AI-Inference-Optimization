@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 366" width="960" height="366" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The five parts of the tiny engine</title>
+<desc id="d">The engine plans each step and uses four parts: the model, the memory, the guessers and the template. Each box names the number of lines and the matching part in vLLM.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="366" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Five parts, 512 lines</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each part has a counterpart in a real engine. Lines include the comments</text>
+<rect x="28.0" y="150.0" width="250.0" height="118.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="153.0" y="195.4" font-size="15" fill="#191919" text-anchor="middle" font-weight="700" >THE ENGINE</text>
+<text x="153.0" y="215.8" font-size="12.5" fill="#555555" text-anchor="middle" >165 lines. Who runs in this step, and</text>
+<text x="153.0" y="232.2" font-size="12.5" fill="#555555" text-anchor="middle" >how many tokens each may have</text>
+<text x="153.0" y="288.0" font-size="12.5" fill="#555555" text-anchor="middle" >in vLLM: the scheduler</text>
+<rect x="410.0" y="82.0" width="300.0" height="52.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="560.0" y="102.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >THE MODEL</text>
+<text x="560.0" y="121.9" font-size="12" fill="#555555" text-anchor="middle" >100 lines: layers, attention, scores</text>
+<path d="M280,209 C340,209 350,108 406,108" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="726.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >in vLLM: model runner and kernels</text>
+<rect x="410.0" y="144.0" width="300.0" height="52.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="560.0" y="164.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >THE MEMORY</text>
+<text x="560.0" y="183.9" font-size="12" fill="#555555" text-anchor="middle" >95 lines: pages of 16 tokens, names, forgetting</text>
+<path d="M280,209 C340,209 350,170 406,170" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="726.0" y="175.0" font-size="12.5" fill="#555555" text-anchor="start" >in vLLM: KV cache manager</text>
+<rect x="410.0" y="206.0" width="300.0" height="52.0" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
+<text x="560.0" y="226.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >THE GUESSERS</text>
+<text x="560.0" y="245.9" font-size="12" fill="#555555" text-anchor="middle" >40 lines: copy, or ask a small model</text>
+<path d="M280,209 C340,209 350,232 406,232" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="726.0" y="237.0" font-size="12.5" fill="#555555" text-anchor="start" >in vLLM: speculative decoding</text>
+<rect x="410.0" y="268.0" width="300.0" height="52.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="560.0" y="288.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >THE TEMPLATE</text>
+<text x="560.0" y="307.9" font-size="12" fill="#555555" text-anchor="middle" >51 lines: which tokens fit the form</text>
+<path d="M280,209 C340,209 350,294 406,294" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="726.0" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >in vLLM: structured output</text>
+<text x="28.0" y="354.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: labs/tiny-engine/tiny_engine.py, December 2026. The rest is start, dictionary and command line.</text>
+</svg>

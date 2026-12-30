@@ -1,0 +1,22 @@
+project,kind,start,end,status_2026_12,what_ended_or_changed,source_url
+TensorFlow Serving,model server,2016-02-16,,active,"Last release 2.22.0, 2026-12-16",https://research.google/blog/running-your-models-in-production-with-tensorflow-serving/
+Clipper,model server,2016-10-28,2020-07-30,ended,Maintenance notice; called a research artifact,https://github.com/ucbrise/clipper/commit/9f25e3f
+Triton Inference Server,model server,2018-11-12,,active,Called Dynamo-Triton since 2025; for language models NVIDIA points to Dynamo,https://developer.nvidia.com/triton-inference-server
+TorchServe,model server,2020-04-21,2025-02-28,ended,"Limited maintenance: no fixes, no security patches",https://github.com/pytorch/serve/commit/b5871e20
+FasterTransformer,engine,2019-07,2023-10-19,ended,Development moved to TensorRT-LLM,https://raw.githubusercontent.com/NVIDIA/FasterTransformer/main/README.md
+DeepSpeed-MII,engine,2022-10-24,2025-03-25,faded,Last release; no notice found,https://pypi.org/pypi/deepspeed-mii/json
+TGI,engine,2022-10-08,2025-12-11,maintenance,Points users to vLLM and SGLang; last tag 3.3.7 on 2025-12-18,https://raw.githubusercontent.com/huggingface/text-generation-inference/main/README.md
+FlexGen,engine,2023-02-15,2024-10-27,faded,Last commit; renamed FlexLLMGen,https://raw.githubusercontent.com/FMInference/FlexLLMGen/main/README.md
+vLLM,engine,2023-02-09,,active,,https://pypi.org/pypi/vllm/json
+llama.cpp,local engine,2023-03-10,,active,,https://github.com/ggml-org/llama.cpp
+LMDeploy,engine,2023-06-18,,active,"Last release 0.18.0, 2026-09-28; about 14 authors a month",https://pypi.org/pypi/lmdeploy/json
+LightLLM,engine,2023-07-22,,active,"Last tag 1.2.0, 2026-08-10; about 10 authors a month",https://github.com/ModelTC/LightLLM
+TensorRT-LLM (compiled path),engine,2023-09-09,2026-07-19,ended,Removed in 1.3.0; replaced by its PyTorch path,https://nvidia.github.io/TensorRT-LLM/release-notes.html
+TensorRT-LLM (PyTorch path),engine,2025-01-30,,active,Experimental in 0.17.0; normal way since 1.0.0 (2025-09-24),https://raw.githubusercontent.com/NVIDIA/TensorRT-LLM/v0.17.0/docs/source/release-notes.md
+SGLang,engine,2023-10-09,,active,,https://pypi.org/pypi/sglang/json
+DeepSparse,engine,2021-02,2025-06-02,ended,End of life after Red Hat bought Neural Magic,https://raw.githubusercontent.com/neuralmagic/deepsparse/main/README.md
+Mooncake,cluster and cache,2024-06-26,,active,,https://github.com/kvcache-ai/Mooncake
+Dynamo,cluster,2025-03-18,,active,,https://pypi.org/pypi/ai-dynamo/json
+llm-d,cluster,2025-05-20,,active,,https://llm-d.ai/blog/llm-d-announce
+Infire,private engine,2025-08-27,2026-12-11,opened and set aside,Cloudflare will not use it for new models,https://blog.cloudflare.com/open-sourcing-infire
+DeepInfer,private engine,2026-10-20,,opened,Without cache store and split,https://raw.githubusercontent.com/deepseek-ai/DeepInfer/main/README.md

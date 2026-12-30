@@ -1,0 +1,84 @@
+test,trt_series,rival_series,precision,trt_date,rival_date,speed_per_user,trt_total_tokens_per_s_per_chip,rival,ratio
+"Kimi-K2.5, 8k in, 1k out, split, no speculation",gb200_dynamo-trt,gb200_dynamo-vllm,fp4,2026-06-20,2026-06-21,50,13143,7216,1.82
+"Kimi-K2.5, 8k in, 1k out, split, no speculation",gb200_dynamo-trt,gb200_dynamo-vllm,fp4,2026-06-20,2026-06-21,75,6565,2287,2.87
+"Kimi-K2.5, 8k in, 1k out, split, no speculation",gb200_dynamo-trt,gb200_dynamo-vllm,fp4,2026-06-20,2026-06-21,100,1747,1512,1.16
+"Kimi-K2.5, 8k in, 1k out, split, no speculation",gb200_dynamo-trt,gb200_dynamo-vllm,fp4,2026-06-20,2026-06-21,150,558,328,1.7
+"Kimi-K2.5, 8k in, 1k out, split, no speculation",b200_dynamo-trt,b200_dynamo-vllm,fp4,2026-07-22,2026-07-31,25,16138,10713,1.51
+"Kimi-K2.5, 8k in, 1k out, split, no speculation",b200_dynamo-trt,b200_dynamo-vllm,fp4,2026-07-22,2026-07-31,50,8568,4995,1.72
+"Kimi-K2.5, 8k in, 1k out, split, no speculation",b200_dynamo-trt,b200_dynamo-vllm,fp4,2026-07-22,2026-07-31,75,2933,2527,1.16
+"Kimi-K2.5, 8k in, 1k out, split, no speculation",b200_dynamo-trt,b200_dynamo-vllm,fp4,2026-07-22,2026-07-31,100,1827,1508,1.21
+"Kimi-K2.5, 8k in, 1k out, split, no speculation",b200_dynamo-trt,b200_dynamo-vllm,fp4,2026-07-22,2026-07-31,150,559,298,1.88
+"DeepSeek-R1, 8k in, 1k out, split, MTP",b200_dynamo-trt_mtp,b200_dynamo-sglang_mtp,fp8,2026-03-23,2026-03-18,50,4829,3211,1.5
+"DeepSeek-R1, 8k in, 1k out, split, MTP",b200_dynamo-trt_mtp,b200_dynamo-sglang_mtp,fp8,2026-03-23,2026-03-18,75,2524,1735,1.45
+"DeepSeek-R1, 8k in, 1k out, split, MTP",b200_dynamo-trt_mtp,b200_dynamo-sglang_mtp,fp8,2026-03-23,2026-03-18,100,1486,1403,1.06
+"DeepSeek-R1, 8k in, 1k out, split, MTP",b200_dynamo-trt_mtp,b200_dynamo-sglang_mtp,fp8,2026-03-23,2026-03-18,150,855,802,1.07
+"DeepSeek-R1, 8k in, 1k out, split, MTP",b200_dynamo-trt_mtp,b200_dynamo-sglang_mtp,fp8,2026-03-23,2026-03-18,200,437,295,1.48
+"DeepSeek-R1, 8k in, 1k out, one server, MTP",b200_trt_mtp,b200_sglang_mtp,fp8,2026-05-18,2026-05-22,25,3182,2020,1.57
+"DeepSeek-R1, 8k in, 1k out, one server, MTP",b200_trt_mtp,b200_sglang_mtp,fp8,2026-05-18,2026-05-22,50,2391,1558,1.53
+"DeepSeek-R1, 8k in, 1k out, one server, MTP",b200_trt_mtp,b200_sglang_mtp,fp8,2026-05-18,2026-05-22,75,1702,1249,1.36
+"DeepSeek-R1, 8k in, 1k out, one server, MTP",b200_trt_mtp,b200_sglang_mtp,fp8,2026-05-18,2026-05-22,100,1286,1034,1.24
+"DeepSeek-R1, 8k in, 1k out, one server, MTP",b200_trt_mtp,b200_sglang_mtp,fp8,2026-05-18,2026-05-22,150,877,699,1.25
+"DeepSeek-V4-Pro, 8k in, 1k out, split, MTP",gb300_dynamo-trt_mtp,gb300_dynamo-sglang_mtp,fp4,2026-06-15,2026-06-03,50,10069,11291,0.89
+"DeepSeek-V4-Pro, 8k in, 1k out, split, MTP",gb300_dynamo-trt_mtp,gb300_dynamo-sglang_mtp,fp4,2026-06-15,2026-06-03,75,9027,8922,1.01
+"DeepSeek-V4-Pro, 8k in, 1k out, split, MTP",gb300_dynamo-trt_mtp,gb300_dynamo-sglang_mtp,fp4,2026-06-15,2026-06-03,100,6687,5734,1.17
+"DeepSeek-V4-Pro, 8k in, 1k out, split, MTP",gb300_dynamo-trt_mtp,gb300_dynamo-sglang_mtp,fp4,2026-06-15,2026-06-03,150,979,1427,0.69
+"DeepSeek-V4-Pro, 8k in, 1k out, split, MTP",gb300_dynamo-trt_mtp,gb300_dynamo-sglang_mtp,fp4,2026-06-15,2026-06-03,200,429,349,1.23
+"DeepSeek-V4-Pro, 8k in, 1k out, split, no speculation",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-06-15,2026-08-07,25,10942,12645,0.87
+"DeepSeek-V4-Pro, 8k in, 1k out, split, no speculation",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-06-15,2026-08-07,50,3438,3970,0.87
+"DeepSeek-V4-Pro, 8k in, 1k out, split, no speculation",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-06-15,2026-08-07,75,690,1067,0.65
+"DeepSeek-V4-Pro, 8k in, 1k out, split, no speculation",gb300_dynamo-trt,gb300_dynamo-vllm,fp4,2026-06-15,2026-07-06,25,10942,11474,0.95
+"DeepSeek-V4-Pro, 8k in, 1k out, split, no speculation",gb300_dynamo-trt,gb300_dynamo-vllm,fp4,2026-06-15,2026-07-06,50,3438,1793,1.92
+"DeepSeek-V4-Pro, 8k in, 1k out, split, no speculation",gb300_dynamo-trt,gb300_dynamo-vllm,fp4,2026-06-15,2026-07-06,75,690,597,1.16
+"gpt-oss-120b, 8k in, 1k out",b200_trt,b200_vllm,fp4,2026-05-18,2026-05-31,50,47832,44489,1.08
+"gpt-oss-120b, 8k in, 1k out",b200_trt,b200_vllm,fp4,2026-05-18,2026-05-31,75,40155,34672,1.16
+"gpt-oss-120b, 8k in, 1k out",b200_trt,b200_vllm,fp4,2026-05-18,2026-05-31,100,33752,29548,1.14
+"gpt-oss-120b, 8k in, 1k out",b200_trt,b200_vllm,fp4,2026-05-18,2026-05-31,150,23655,20866,1.13
+"gpt-oss-120b, 8k in, 1k out",b200_trt,b200_vllm,fp4,2026-05-18,2026-05-31,200,17165,15470,1.11
+"gpt-oss-120b, 1k in, 1k out",b200_trt,b200_vllm,fp4,2026-05-18,2026-05-31,100,11259,17935,0.63
+"gpt-oss-120b, 1k in, 1k out",b200_trt,b200_vllm,fp4,2026-05-18,2026-05-31,150,7504,11272,0.67
+"gpt-oss-120b, 1k in, 1k out",b200_trt,b200_vllm,fp4,2026-05-18,2026-05-31,200,5182,6727,0.77
+"gpt-oss-120b, 8k in, 1k out",h200_trt,h200_vllm,fp4,2026-05-18,2026-05-30,25,12179,12894,0.94
+"gpt-oss-120b, 8k in, 1k out",h200_trt,h200_vllm,fp4,2026-05-18,2026-05-30,50,6965,9319,0.75
+"gpt-oss-120b, 8k in, 1k out",h200_trt,h200_vllm,fp4,2026-05-18,2026-05-30,75,4249,7422,0.57
+"gpt-oss-120b, 8k in, 1k out",h200_trt,h200_vllm,fp4,2026-05-18,2026-05-30,100,3392,6346,0.53
+"gpt-oss-120b, 8k in, 1k out",h200_trt,h200_vllm,fp4,2026-05-18,2026-05-30,150,1325,4384,0.3
+"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,185,93111,55624,1.67
+"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,200,87449,49666,1.76
+"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,225,62931,40514,1.55
+"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,250,40253,32003,1.26
+"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,300,28568,14718,1.94
+"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,400,10630,5651,1.88
+"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,500,7178,3949,1.82
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-09-03,2026-10-23,60,114332,141877,0.81
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-09-03,2026-10-23,75,93574,132184,0.71
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-09-03,2026-10-23,85,76911,124643,0.62
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-09-03,2026-10-23,100,44832,111505,0.4
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-09-03,2026-10-23,110,25051,101696,0.25
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-09-03,2026-10-23,125,6298,84649,0.07
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-09-03,2026-10-23,140,3304,60193,0.05
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-09-03,2026-10-23,150,2141,42856,0.05
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-09-03,2026-10-23,165,1024,24299,0.04
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-vllm,fp4,2026-09-03,2026-10-14,60,114332,151323,0.76
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-vllm,fp4,2026-09-03,2026-10-14,75,93574,130639,0.72
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-vllm,fp4,2026-09-03,2026-10-14,85,76911,119717,0.64
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-vllm,fp4,2026-09-03,2026-10-14,100,44832,94305,0.48
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-vllm,fp4,2026-09-03,2026-10-14,110,25051,68519,0.37
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-vllm,fp4,2026-09-03,2026-10-14,125,6298,45459,0.14
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-vllm,fp4,2026-09-03,2026-10-14,140,3304,26708,0.12
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-vllm,fp4,2026-09-03,2026-10-14,150,2141,13186,0.16
+"DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-vllm,fp4,2026-09-03,2026-10-14,165,1024,6491,0.16
+"MiniMax-M3, agent traces, preview",vr200_dynamo-trt,vr200_dynamo-vllm,fp4,2026-10-23,2026-10-19,150,161452,158988,1.02
+"MiniMax-M3, agent traces, preview",vr200_dynamo-trt,vr200_dynamo-vllm,fp4,2026-10-23,2026-10-19,200,142441,137570,1.04
+"MiniMax-M3, agent traces, preview",vr200_dynamo-trt,vr200_dynamo-vllm,fp4,2026-10-23,2026-10-19,250,124071,110545,1.12
+"MiniMax-M3, agent traces, preview",vr200_dynamo-trt,vr200_dynamo-vllm,fp4,2026-10-23,2026-10-19,300,106139,83361,1.27
+"MiniMax-M3, agent traces, preview",vr200_dynamo-trt,vr200_dynamo-vllm,fp4,2026-10-23,2026-10-19,350,88417,61148,1.45
+"MiniMax-M3, agent traces, preview",vr200_dynamo-trt,vr200_dynamo-vllm,fp4,2026-10-23,2026-10-19,400,70429,42642,1.65
+"MiniMax-M3, agent traces, preview",vr200_dynamo-trt,vr200_dynamo-vllm,fp4,2026-10-23,2026-10-19,450,49554,28226,1.76
+"MiniMax-M3, agent traces, preview",vr200_dynamo-trt,vr200_dynamo-vllm,fp4,2026-10-23,2026-10-19,500,38433,17201,2.23
+"MiniMax-M3, agent traces",b200_trt,b200_vllm,fp4,2026-09-01,2026-10-23,75,51744,51832,1.0
+"MiniMax-M3, agent traces",b200_trt,b200_vllm,fp4,2026-09-01,2026-10-23,100,46106,47274,0.98
+"MiniMax-M3, agent traces",b200_trt,b200_vllm,fp4,2026-09-01,2026-10-23,150,37017,42249,0.88
+"MiniMax-M3, agent traces",b200_trt,b200_vllm,fp4,2026-09-01,2026-10-23,200,23821,36188,0.66
+"MiniMax-M3, agent traces",b200_trt,b200_vllm,fp4,2026-09-01,2026-10-23,250,17135,31387,0.55
+"MiniMax-M3, agent traces",b200_trt,b200_vllm,fp4,2026-09-01,2026-10-23,300,6760,27700,0.24
+"MiniMax-M3, agent traces",b200_trt,b200_vllm,fp4,2026-09-01,2026-10-23,350,3940,22577,0.17
