@@ -417,7 +417,7 @@ pages:
   path: docs/part-3-frameworks/deep-dives/3.02-sglang.md
   target_words: 3000
   session: 6
-  status: planned
+  status: draft
 - id: '3.3'
   part: 3
   type: framework_deep_dive
@@ -449,7 +449,7 @@ pages:
   path: docs/part-3-frameworks/deep-dives/3.06-cache-layer.md
   target_words: 3000
   session: 6
-  status: planned
+  status: draft
 - id: '3.7'
   part: 3
   type: framework_deep_dive
@@ -457,7 +457,7 @@ pages:
   path: docs/part-3-frameworks/deep-dives/3.07-llama-cpp-local.md
   target_words: 3000
   session: 6
-  status: planned
+  status: draft
 - id: '3.8'
   part: 3
   type: layer_chapter

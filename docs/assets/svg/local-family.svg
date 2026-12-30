@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 434" width="960" height="434" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Its own library underneath, and a crowd of tools on top</title>
+<desc id="d">Ideas and code that flowed into llama.cpp and tools built on it.</desc>
+<defs><marker id="aa9a9a9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a9a9a9"/></marker></defs>
+<rect width="960" height="434" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Its own library underneath, and a crowd of tools on top</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Left: what came in. Right: who builds on it, by their own documentation</text>
+<rect x="28.0" y="113.0" width="260.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="158.0" y="132.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Speech program whisper.cpp</text>
+<text x="158.0" y="151.1" font-size="11.5" fill="#555555" text-anchor="middle" >same author, September 2022: 4-bit blocks</text>
+<path d="M290,138 C340,138 340,231 380,231" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="28.0" y="175.0" width="260.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="158.0" y="194.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Mapping a file into memory</text>
+<text x="158.0" y="213.1" font-size="11.5" fill="#555555" text-anchor="middle" >operating systems; added March 2023</text>
+<path d="M290,200 C340,200 340,231 380,231" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="28.0" y="237.0" width="260.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="158.0" y="256.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Guessing ahead</text>
+<text x="158.0" y="275.1" font-size="11.5" fill="#555555" text-anchor="middle" >EAGLE-3, DFlash and others, from papers</text>
+<path d="M290,262 C340,262 340,231 380,231" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="28.0" y="299.0" width="260.0" height="50.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="158.0" y="318.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Fast processor kernels</text>
+<text x="158.0" y="337.1" font-size="11.5" fill="#555555" text-anchor="middle" >llamafile (Mozilla) and Arm</text>
+<path d="M290,324 C340,324 340,231 380,231" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="672.0" y="82.0" width="260.0" height="50.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="802.0" y="101.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Ollama</text>
+<text x="802.0" y="120.1" font-size="11.5" fill="#555555" text-anchor="middle" >runs its server for GGUF files</text>
+<path d="M578,231 C620,231 620,107 668,107" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="672.0" y="144.0" width="260.0" height="50.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="802.0" y="163.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >LM Studio, Jan, KoboldCpp</text>
+<text x="802.0" y="182.1" font-size="11.5" fill="#555555" text-anchor="middle" >desktop programs</text>
+<path d="M578,231 C620,231 620,169 668,169" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="672.0" y="206.0" width="260.0" height="50.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="802.0" y="225.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Docker, Red Hat, Mozilla</text>
+<text x="802.0" y="244.1" font-size="11.5" fill="#555555" text-anchor="middle" >Model Runner, RamaLama, llamafile</text>
+<path d="M578,231 C620,231 620,231 668,231" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="672.0" y="268.0" width="260.0" height="50.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="802.0" y="287.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Hugging Face endpoints</text>
+<text x="802.0" y="306.1" font-size="11.5" fill="#555555" text-anchor="middle" >for any GGUF model</text>
+<path d="M578,231 C620,231 620,293 668,293" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="672.0" y="330.0" width="260.0" height="50.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="802.0" y="349.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >GGUF, the file format</text>
+<text x="802.0" y="368.1" font-size="11.5" fill="#555555" text-anchor="middle" >read by vLLM, MLX and others</text>
+<path d="M578,231 C620,231 620,355 668,355" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<rect x="384.0" y="167.0" width="192.0" height="128.0" rx="12" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="480.0" y="203.0" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="700" >llama.cpp</text>
+<text x="480.0" y="229.0" font-size="12.5" fill="#ffffff" text-anchor="middle" >its own idea:</text>
+<text x="480.0" y="249.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >the work goes to where</text>
+<text x="480.0" y="267.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >the weights are</text>
+<text x="28.0" y="408.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: llama.cpp v1.2.0, commit 7b923e6 (16 December 2026): README, docs/speculative.md, ggml/src/ggml-cpu; READMEs and documentation of the tools named,</text>
+<text x="28.0" y="422.0" font-size="11" fill="#8a8a8a" text-anchor="start" >December 2026.</text>
+</svg>

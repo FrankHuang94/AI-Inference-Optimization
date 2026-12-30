@@ -9,7 +9,7 @@ import matplotlib
 from common import ROOT, Report
 
 r = Report("visuals")
-HELP = {"svgkit.py", "chartkit.py", "palette.py", "timeline.py", "story_kit.py"}
+HELP = {"svgkit.py", "chartkit.py", "palette.py", "timeline.py", "story_kit.py", "engine_kit.py"}
 scripts = [p for p in sorted((ROOT / "scripts/viz").glob("*.py")) if p.name not in HELP]
 with tempfile.TemporaryDirectory() as tmp:
     env = dict(os.environ, VIZ_OUT=tmp, MPLCONFIGDIR=os.environ.get("MPLCONFIGDIR", tmp + "/mpl"))

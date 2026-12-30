@@ -1,0 +1,12 @@
+store,results,model_counts
+hicache,228,DeepSeek-V4-Pro 43; DeepSeek-V4.1-Flash 33; GLM-5.3 95; GLM-5.4 8; Kimi-K3.1-Pro 49
+kvstore,24,GLM-5.4 1; Kimi-K3.1-Pro 23
+lmcache,13,DeepSeek-V4-Pro 2; Kimi-K3 5; MiniMax-M3 6
+mooncake,128,DeepSeek-V4-Pro 11; DeepSeek-V4.1-Flash 7; GLM-5.3 18; GLM-5.4 16; Kimi-K3 33; Kimi-K3.1-Pro 35; MiniMax-M3 8
+native,62,DeepSeek-V4-Pro 6; DeepSeek-V4.1-Flash 4; GLM-5.3 18; Kimi-K3.1-Pro 6; MiniMax-M3 28
+none,571,DeepSeek-V4-Pro 85; DeepSeek-V4.1-Flash 251; GLM-5.3 48; GLM-5.4 42; Kimi-K3 40; Kimi-K3.1-Pro 41; MiniMax-M3 64
+raiden,25,GLM-5.3 13; Kimi-K3 9; Kimi-K3.1-Pro 3
+umbp,3,Kimi-K3.1-Pro 3
+umbp-linker,8,DeepSeek-V4-Pro 8
+vllm-native,7,GLM-5.3 7
+vllm-simple,160,DeepSeek-V4-Pro 14; DeepSeek-V4.1-Flash 23; GLM-5.4 19; Kimi-K3 27; Kimi-K3.1-Pro 60; MiniMax-M3 17

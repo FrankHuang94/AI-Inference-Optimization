@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 432" width="960" height="432" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Work runs where its weights are</title>
+<desc id="d">Forty layers of a model. The first 28 lie on the graphics chip, the rest in ordinary memory. When one word is written, the last layers run on the processor. When a long prompt is read, the graphics chip borrows those weights and does all the work.</desc>
+<defs></defs>
+<rect width="960" height="432" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Each calculation runs where its weights are, except when a lot is to be read</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >A model that is too large for the graphics chip: 40 layers, of which 28 fit</text>
+<text x="28.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Writing: one token at a time</text>
+<rect x="28.0" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="50.6" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="73.2" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="95.8" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="118.4" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="141.0" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="163.6" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="186.2" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="208.8" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="231.4" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="254.0" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="276.6" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="299.2" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="321.8" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="344.4" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="367.0" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="389.6" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="412.2" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="434.8" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="457.4" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="480.0" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="502.6" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="525.2" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="547.8" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="570.4" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="593.0" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="615.6" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="638.2" y="106.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="660.8" y="106.0" width="19.0" height="44.0" rx="4" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<rect x="683.4" y="106.0" width="19.0" height="44.0" rx="4" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<rect x="706.0" y="106.0" width="19.0" height="44.0" rx="4" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<rect x="728.6" y="106.0" width="19.0" height="44.0" rx="4" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<rect x="751.2" y="106.0" width="19.0" height="44.0" rx="4" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<rect x="773.8" y="106.0" width="19.0" height="44.0" rx="4" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<rect x="796.4" y="106.0" width="19.0" height="44.0" rx="4" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<rect x="819.0" y="106.0" width="19.0" height="44.0" rx="4" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<rect x="841.6" y="106.0" width="19.0" height="44.0" rx="4" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<rect x="864.2" y="106.0" width="19.0" height="44.0" rx="4" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<rect x="886.8" y="106.0" width="19.0" height="44.0" rx="4" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<rect x="909.4" y="106.0" width="19.0" height="44.0" rx="4" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<text x="28.0" y="170.0" font-size="12.5" fill="#555555" text-anchor="start" >weights on the graphics chip</text>
+<text x="660.8" y="170.0" font-size="12.5" fill="#555555" text-anchor="start" >weights in ordinary memory</text>
+<text x="28.0" y="196.0" font-size="13" fill="#191919" text-anchor="start" >The last 12 layers run on the processor. Moving their weights for one token would take longer.</text>
+<text x="28.0" y="238.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Reading: 32 tokens or more at a time</text>
+<rect x="28.0" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="50.6" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="73.2" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="95.8" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="118.4" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="141.0" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="163.6" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="186.2" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="208.8" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="231.4" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="254.0" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="276.6" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="299.2" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="321.8" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="344.4" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="367.0" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="389.6" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="412.2" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="434.8" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="457.4" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="480.0" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="502.6" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="525.2" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="547.8" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="570.4" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="593.0" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="615.6" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="638.2" y="252.0" width="19.0" height="44.0" rx="4" fill="#257de0" stroke="#257de0" stroke-width="1.3" ></rect>
+<rect x="660.8" y="252.0" width="19.0" height="44.0" rx="4" fill="#e3effc" stroke="#257de0" stroke-width="1.3" stroke-dasharray="4 3" ></rect>
+<rect x="683.4" y="252.0" width="19.0" height="44.0" rx="4" fill="#e3effc" stroke="#257de0" stroke-width="1.3" stroke-dasharray="4 3" ></rect>
+<rect x="706.0" y="252.0" width="19.0" height="44.0" rx="4" fill="#e3effc" stroke="#257de0" stroke-width="1.3" stroke-dasharray="4 3" ></rect>
+<rect x="728.6" y="252.0" width="19.0" height="44.0" rx="4" fill="#e3effc" stroke="#257de0" stroke-width="1.3" stroke-dasharray="4 3" ></rect>
+<rect x="751.2" y="252.0" width="19.0" height="44.0" rx="4" fill="#e3effc" stroke="#257de0" stroke-width="1.3" stroke-dasharray="4 3" ></rect>
+<rect x="773.8" y="252.0" width="19.0" height="44.0" rx="4" fill="#e3effc" stroke="#257de0" stroke-width="1.3" stroke-dasharray="4 3" ></rect>
+<rect x="796.4" y="252.0" width="19.0" height="44.0" rx="4" fill="#e3effc" stroke="#257de0" stroke-width="1.3" stroke-dasharray="4 3" ></rect>
+<rect x="819.0" y="252.0" width="19.0" height="44.0" rx="4" fill="#e3effc" stroke="#257de0" stroke-width="1.3" stroke-dasharray="4 3" ></rect>
+<rect x="841.6" y="252.0" width="19.0" height="44.0" rx="4" fill="#e3effc" stroke="#257de0" stroke-width="1.3" stroke-dasharray="4 3" ></rect>
+<rect x="864.2" y="252.0" width="19.0" height="44.0" rx="4" fill="#e3effc" stroke="#257de0" stroke-width="1.3" stroke-dasharray="4 3" ></rect>
+<rect x="886.8" y="252.0" width="19.0" height="44.0" rx="4" fill="#e3effc" stroke="#257de0" stroke-width="1.3" stroke-dasharray="4 3" ></rect>
+<rect x="909.4" y="252.0" width="19.0" height="44.0" rx="4" fill="#e3effc" stroke="#257de0" stroke-width="1.3" stroke-dasharray="4 3" ></rect>
+<text x="28.0" y="316.0" font-size="12.5" fill="#555555" text-anchor="start" >weights on the graphics chip</text>
+<text x="660.8" y="316.0" font-size="12.5" fill="#555555" text-anchor="start" >weights in ordinary memory</text>
+<text x="28.0" y="342.0" font-size="13" fill="#191919" text-anchor="start" >The graphics chip fetches the 12 missing layers for a moment. With so many tokens the trip pays.</text>
+<rect x="28.0" y="362.0" width="12.0" height="12.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="46.0" y="372.0" font-size="12.5" fill="#555555" text-anchor="start" >computed by the graphics chip</text>
+<rect x="251.1" y="362.0" width="12.0" height="12.0" rx="3" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<text x="269.1" y="372.0" font-size="12.5" fill="#555555" text-anchor="start" >computed by the processor</text>
+<text x="28.0" y="406.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: llama.cpp v1.2.0, commit 7b923e6 (16 December 2026): ggml-backend.cpp lines 1427 to 1448, ggml-cuda.cu lines 215 to 217. The number of layers is an</text>
+<text x="28.0" y="420.0" font-size="11" fill="#8a8a8a" text-anchor="start" >example.</text>
+</svg>

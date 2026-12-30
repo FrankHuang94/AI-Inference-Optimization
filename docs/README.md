@@ -78,18 +78,18 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 3. Frameworks and software systems
 
-1 of 25 pages written.
+4 of 25 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
 | 3.0 | How inference software developed | planned | 6 |
 | 3.1 | [vLLM](../docs/part-3-frameworks/deep-dives/3.01-vllm.md) | finished | 1 |
-| 3.2 | SGLang | planned | 6 |
+| 3.2 | [SGLang](../docs/part-3-frameworks/deep-dives/3.02-sglang.md) | draft | 6 |
 | 3.3 | TensorRT-LLM | planned | 6 |
 | 3.4 | NVIDIA Dynamo | planned | 6 |
 | 3.5 | llm-d and Kubernetes-based serving | planned | 6 |
-| 3.6 | The cache layer: LMCache, Mooncake and others | planned | 6 |
-| 3.7 | llama.cpp, ggml and the local stack | planned | 6 |
+| 3.6 | [The cache layer: LMCache, Mooncake and others](../docs/part-3-frameworks/deep-dives/3.06-cache-layer.md) | draft | 6 |
+| 3.7 | [llama.cpp, ggml and the local stack](../docs/part-3-frameworks/deep-dives/3.07-llama-cpp-local.md) | draft | 6 |
 | 3.8 | Compilers and graph optimization | planned | 7 |
 | 3.9 | Kernels and kernel languages | planned | 7 |
 | 3.10 | Optimization toolkits | planned | 7 |

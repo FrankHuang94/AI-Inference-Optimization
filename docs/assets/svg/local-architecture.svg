@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 670" width="960" height="670" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">One program, no Python, and a plug for every chip</title>
+<desc id="d">Bands from top to bottom: web threads, one engine thread, the library with its list of calculations, and the back ends for each chip.</desc>
+<defs><marker id="a6a4ce2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker></defs>
+<rect width="960" height="670" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >One program, no Python, and a plug for every chip</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >What runs when one llama.cpp server starts</text>
+<rect x="28.0" y="80.0" width="904.0" height="92.7" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="42.0" y="122.8" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Web threads</text>
+<text x="42.0" y="141.0" font-size="12" fill="#555555" text-anchor="start" >one for each request</text>
+<rect x="194.0" y="90.0" width="172.5" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="280.2" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >HTTP and chat page</text>
+<text x="280.2" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >OpenAI and Anthropic</text>
+<text x="280.2" y="148.2" font-size="12" fill="#555555" text-anchor="middle" >request formats</text>
+<rect x="378.5" y="90.0" width="172.5" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="464.8" y="120.8" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Template</text>
+<text x="464.8" y="140.3" font-size="12" fill="#555555" text-anchor="middle" >stored in the model file</text>
+<rect x="563.0" y="90.0" width="172.5" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="649.2" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Text to tokens</text>
+<text x="649.2" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >and the grammar for tool</text>
+<text x="649.2" y="148.2" font-size="12" fill="#555555" text-anchor="middle" >calls</text>
+<rect x="747.5" y="90.0" width="172.5" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="833.8" y="120.8" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Queue</text>
+<text x="833.8" y="140.3" font-size="12" fill="#555555" text-anchor="middle" >hands the request over</text>
+<path d="M246.0,174.7 L246.0,216.7" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="258.0" y="200.7" font-size="12.5" fill="#555555" text-anchor="start" >tokens</text>
+<path d="M880.0,216.7 L880.0,174.7" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="868.0" y="200.7" font-size="12.5" fill="#555555" text-anchor="end" >words</text>
+<rect x="28.0" y="218.7" width="904.0" height="108.5" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="42.0" y="261.4" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Engine thread</text>
+<text x="42.0" y="279.6" font-size="12" fill="#555555" text-anchor="start" >a single one, for all</text>
+<text x="42.0" y="295.4" font-size="12" fill="#555555" text-anchor="start" >users</text>
+<rect x="194.0" y="228.7" width="172.5" height="88.5" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="280.2" y="259.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Slots</text>
+<text x="280.2" y="278.9" font-size="12" fill="#555555" text-anchor="middle" >seats for running</text>
+<text x="280.2" y="294.8" font-size="12" fill="#555555" text-anchor="middle" >requests, four by default</text>
+<rect x="378.5" y="228.7" width="172.5" height="88.5" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="464.8" y="251.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Batch</text>
+<text x="464.8" y="271.0" font-size="12" fill="#555555" text-anchor="middle" >writers first, then</text>
+<text x="464.8" y="286.9" font-size="12" fill="#555555" text-anchor="middle" >prompts, up to 2,048</text>
+<text x="464.8" y="302.7" font-size="12" fill="#555555" text-anchor="middle" >tokens</text>
+<rect x="563.0" y="228.7" width="172.5" height="88.5" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="649.2" y="259.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Prompt shelf</text>
+<text x="649.2" y="278.9" font-size="12" fill="#555555" text-anchor="middle" >old chats in ordinary</text>
+<text x="649.2" y="294.8" font-size="12" fill="#555555" text-anchor="middle" >memory, up to 8 GB</text>
+<rect x="747.5" y="228.7" width="172.5" height="88.5" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="833.8" y="267.4" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Choosing words</text>
+<text x="833.8" y="286.9" font-size="12" fill="#555555" text-anchor="middle" >on the processor</text>
+<path d="M246.0,329.2 L246.0,371.2" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="258.0" y="355.2" font-size="12.5" fill="#555555" text-anchor="start" >this step&#x27;s tokens</text>
+<path d="M880.0,371.2 L880.0,329.2" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="868.0" y="355.2" font-size="12.5" fill="#555555" text-anchor="end" >scores</text>
+<rect x="28.0" y="373.2" width="904.0" height="92.7" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="42.0" y="416.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >ggml</text>
+<text x="42.0" y="434.2" font-size="12" fill="#555555" text-anchor="start" >the calculation library</text>
+<rect x="194.0" y="383.2" width="234.0" height="72.7" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="311.0" y="406.1" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >List of calculations</text>
+<text x="311.0" y="425.5" font-size="12" fill="#555555" text-anchor="middle" >built from the model file, reused if its</text>
+<text x="311.0" y="441.4" font-size="12" fill="#555555" text-anchor="middle" >shape is the same</text>
+<rect x="440.0" y="383.2" width="234.0" height="72.7" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="557.0" y="414.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Cache cells</text>
+<text x="557.0" y="433.5" font-size="12" fill="#555555" text-anchor="middle" >one for each token, in any order</text>
+<rect x="686.0" y="383.2" width="234.0" height="72.7" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="803.0" y="406.1" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Splitter</text>
+<text x="803.0" y="425.5" font-size="12" fill="#555555" text-anchor="middle" >cuts the list and gives each piece to</text>
+<text x="803.0" y="441.4" font-size="12" fill="#555555" text-anchor="middle" >a chip</text>
+<path d="M246.0,467.9 L246.0,509.9" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="258.0" y="493.9" font-size="12.5" fill="#555555" text-anchor="start" >pieces of the list</text>
+<path d="M880.0,509.9 L880.0,467.9" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="868.0" y="493.9" font-size="12.5" fill="#555555" text-anchor="end" >results</text>
+<rect x="28.0" y="511.9" width="904.0" height="110.8" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="42.0" y="563.8" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Back ends</text>
+<text x="42.0" y="581.9" font-size="12" fill="#555555" text-anchor="start" >19, chosen at the start</text>
+<rect x="194.0" y="521.9" width="111.0" height="90.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="249.5" y="553.3" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >NVIDIA,</text>
+<text x="249.5" y="570.2" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >AMD</text>
+<text x="249.5" y="589.7" font-size="12" fill="#555555" text-anchor="middle" >CUDA, HIP</text>
+<rect x="317.0" y="521.9" width="111.0" height="90.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="372.5" y="561.8" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Apple</text>
+<text x="372.5" y="581.2" font-size="12" fill="#555555" text-anchor="middle" >Metal</text>
+<rect x="440.0" y="521.9" width="111.0" height="90.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="495.5" y="553.8" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Intel</text>
+<text x="495.5" y="573.3" font-size="12" fill="#555555" text-anchor="middle" >SYCL,</text>
+<text x="495.5" y="589.1" font-size="12" fill="#555555" text-anchor="middle" >OpenVINO</text>
+<rect x="563.0" y="521.9" width="111.0" height="90.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="618.5" y="544.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Any</text>
+<text x="618.5" y="561.8" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >graphics</text>
+<text x="618.5" y="578.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >chip</text>
+<text x="618.5" y="598.1" font-size="12" fill="#555555" text-anchor="middle" >Vulkan</text>
+<rect x="686.0" y="521.9" width="111.0" height="90.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="741.5" y="553.8" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Phones</text>
+<text x="741.5" y="573.3" font-size="12" fill="#555555" text-anchor="middle" >OpenCL,</text>
+<text x="741.5" y="589.1" font-size="12" fill="#555555" text-anchor="middle" >Hexagon</text>
+<rect x="809.0" y="521.9" width="111.0" height="90.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="864.5" y="553.8" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Processor</text>
+<text x="864.5" y="573.3" font-size="12" fill="#555555" text-anchor="middle" >catches</text>
+<text x="864.5" y="589.1" font-size="12" fill="#555555" text-anchor="middle" >everything else</text>
+<text x="28.0" y="658.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: llama.cpp v1.2.0, commit 7b923e6 (16 December 2026): tools/server/README-dev.md, server-context.cpp, ggml/src/ggml-backend.cpp.</text>
+</svg>
