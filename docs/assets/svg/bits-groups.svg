@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 323" width="960" height="323" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Three groups, three motives, one result</title>
+<desc id="d">Table of three groups: academics, hobbyists, chip makers.</desc>
+<defs></defs>
+<rect width="960" height="323" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Three groups, three motives, one result</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Who made small numbers work between 2022 and 2025</text>
+<text x="38.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >When</text>
+<text x="138.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Who</text>
+<text x="398.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What they wanted</text>
+<text x="660.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What they gave</text>
+<rect x="28.0" y="108.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" >2022, 2023</text>
+<text x="138.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Academics: Seattle, Vienna, Zurich,</text>
+<text x="138.0" y="145.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >the Boston area</text>
+<text x="398.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Large models for people without a large</text>
+<text x="398.0" y="145.5" font-size="12.5" fill="#555555" text-anchor="start" >machine</text>
+<text x="660.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >LLM.int8(), GPTQ, SmoothQuant, AWQ,</text>
+<text x="660.0" y="145.5" font-size="12.5" fill="#555555" text-anchor="start" >QLoRA</text>
+<rect x="28.0" y="165.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" >2023</text>
+<text x="138.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Hobbyists: llama.cpp and its users</text>
+<text x="398.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >A chat model on their own laptop</text>
+<text x="660.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >Blocks of 32 values with one scale;</text>
+<text x="660.0" y="202.5" font-size="12.5" fill="#555555" text-anchor="start" >thousands of converted files</text>
+<rect x="28.0" y="222.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" >2022 to 2025</text>
+<text x="138.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Chip makers: NVIDIA, Arm, Intel,</text>
+<text x="138.0" y="259.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >AMD, Microsoft</text>
+<text x="398.0" y="243.0" font-size="12.5" fill="#555555" text-anchor="start" >More speed from the same silicon</text>
+<text x="660.0" y="243.0" font-size="12.5" fill="#555555" text-anchor="start" >FP8 on H100, then 4-bit blocks: MXFP4 and</text>
+<text x="660.0" y="259.5" font-size="12.5" fill="#555555" text-anchor="start" >NVFP4</text>
+<text x="28.0" y="311.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: papers, code history and interviews listed on the page. Grouping by this repo.</text>
+</svg>

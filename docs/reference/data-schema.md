@@ -34,6 +34,7 @@ Dates are ISO: `2026-12-29`, or `2026-12` or `2026` when the source gives no mor
 | `hardware_generations.csv` | one chip | dense arithmetic only; vendors often print figures "with sparsity", which double it |
 | `attention_designs.csv` | one of the 20 most used open models | its attention design and how many numbers it stores for each token |
 | `attention_quality.csv` | a pair of models that differ in their attention | test scores of both |
+| `native_formats.csv` | one of the 20 most used open models | the number format in which its maker ships the experts or main weights; not the format that a host computes in |
 | `seller_quality.csv` | one endpoint of one open model in Epoch AI's test of December 2025 | right answers in percent, counted by us from the raw logs with every refused request as wrong; Epoch's own figure; share of missing answers |
 | `model_teachers.csv` | one of the 20 most used open models | whether its maker says that it learned from a teacher model, and why; `not_found` is not a denial |
 | `precision_labels.csv` | an open model on OpenRouter | how many hosts state 4, 8 or 16 bits, and how many say nothing |

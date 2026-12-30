@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 461" width="960" height="461" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The cure was printed in 2017. Serving had no use for it for eight years</title>
+<desc id="d">Table: Google 2017, GLaM 2021, Switch, DeepSpeed-MoE 2022, vLLM December 2023, DeepSeek 2025.</desc>
+<defs></defs>
+<rect width="960" height="461" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The cure was printed in 2017. Serving had no use for it for eight years</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Who had the idea, and what they wrote about using it</text>
+<text x="38.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >When</text>
+<text x="130.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Who</text>
+<text x="344.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What they had</text>
+<text x="644.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What was missing, or made it work</text>
+<rect x="28.0" y="108.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" >Jan 2017</text>
+<text x="130.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Google, Shazeer and others</text>
+<text x="344.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Names the problem of the shrinking batch and</text>
+<text x="344.0" y="145.5" font-size="12.5" fill="#555555" text-anchor="start" >pools tokens in training</text>
+<text x="644.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Written text comes one token at a time</text>
+<rect x="28.0" y="165.0" width="904.0" height="34.5" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" >Jan 2021</text>
+<text x="130.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Google, Switch</text>
+<text x="344.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >One expert for each token</text>
+<text x="644.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >Advises to shrink the model before use</text>
+<rect x="28.0" y="205.5" width="904.0" height="34.5" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="226.5" font-size="12.5" fill="#191919" text-anchor="start" >Dec 2021</text>
+<text x="130.0" y="226.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Google, GLaM</text>
+<text x="344.0" y="226.5" font-size="12.5" fill="#555555" text-anchor="start" >Serving with experts over many devices</text>
+<text x="644.0" y="226.5" font-size="12.5" fill="#555555" text-anchor="start" >Costs more when the traffic is low</text>
+<rect x="28.0" y="246.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="267.0" font-size="12.5" fill="#191919" text-anchor="start" >Jan 2022</text>
+<text x="130.0" y="267.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Microsoft, DeepSpeed-MoE</text>
+<text x="344.0" y="267.0" font-size="12.5" fill="#555555" text-anchor="start" >Shows that output for each chip can rise with</text>
+<text x="344.0" y="283.5" font-size="12.5" fill="#555555" text-anchor="start" >more chips. Code opened in ten weeks</text>
+<text x="644.0" y="267.0" font-size="12.5" fill="#555555" text-anchor="start" >Hardly any large open expert model to serve</text>
+<rect x="28.0" y="303.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="324.0" font-size="12.5" fill="#191919" text-anchor="start" >Dec 2023</text>
+<text x="130.0" y="324.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >vLLM</text>
+<text x="344.0" y="324.0" font-size="12.5" fill="#555555" text-anchor="start" >Puts whole experts on different chips for</text>
+<text x="344.0" y="340.5" font-size="12.5" fill="#555555" text-anchor="start" >Mixtral</text>
+<text x="644.0" y="324.0" font-size="12.5" fill="#555555" text-anchor="start" >Runs every token through every expert;</text>
+<text x="644.0" y="340.5" font-size="12.5" fill="#555555" text-anchor="start" >dropped after seven weeks</text>
+<rect x="28.0" y="360.0" width="904.0" height="51.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="38.0" y="381.0" font-size="12.5" fill="#191919" text-anchor="start" >March 2025</text>
+<text x="130.0" y="381.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >DeepSeek</text>
+<text x="344.0" y="381.0" font-size="12.5" fill="#191919" text-anchor="start" >Shows 144 chips writing as one, in a live</text>
+<text x="344.0" y="397.5" font-size="12.5" fill="#191919" text-anchor="start" >service</text>
+<text x="644.0" y="381.0" font-size="12.5" fill="#191919" text-anchor="start" >✓ A model, the traffic and the code together</text>
+<text x="28.0" y="449.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: papers and tagged code in data/milestones.csv, rows b10 and c29. The last column is our reading.</text>
+</svg>

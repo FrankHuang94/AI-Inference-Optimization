@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="960" height="310" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">In PyTorch after ten months. In vLLM, out, and in again</title>
+<desc id="d">Timeline of FlashAttention from 2021 to December 2026.</desc>
+<defs></defs>
+<rect width="960" height="310" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >In PyTorch after ten months. In vLLM, out, and in again</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: paper. Green: adopted. Red: dropped. Orange: money.</text>
+<path d="M34.0,92.0 L34.0,235.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >28 Oct 2021</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Authors try an approximation</text>
+<circle cx="34.0" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >27 May 2022</text>
+<text x="50.0" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >FlashAttention</text>
+<circle cx="34.0" cy="184.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >9 Nov 2022</text>
+<text x="50.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA uses the idea in a record run</text>
+<circle cx="34.0" cy="230.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >1 Mar 2023</text>
+<text x="50.0" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >vLLM adopts it</text>
+<path d="M335.3,92.0 L335.3,235.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >15 Mar 2023</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >PyTorch 2.0 includes it</text>
+<circle cx="335.3" cy="137.5" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >5 May 2023</text>
+<text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >vLLM drops it</text>
+<circle cx="335.3" cy="184.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >17 Jul 2023</text>
+<text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Version 2; Dao joins Together AI</text>
+<circle cx="335.3" cy="230.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >29 Mar 2024</text>
+<text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >vLLM takes it back</text>
+<path d="M636.7,92.0 L636.7,235.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >11 Jul 2024</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Version 3, for H100</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >5 Mar 2026</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Version 4, for B200</text>
+<circle cx="636.7" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >24 Sep 2026</text>
+<text x="652.7" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Meta&#x27;s compiler draws level</text>
+<circle cx="636.7" cy="230.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >23 Dec 2026</text>
+<text x="652.7" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >45th test version of number 4</text>
+<text x="28.0" y="298.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv: papers, tagged code, package index and company posts, 2021 to 2026.</text>
+</svg>

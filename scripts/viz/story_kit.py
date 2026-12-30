@@ -15,7 +15,7 @@ def two_panels(rel, title, sub, desc, left, right, source, h=390):
     s.source(source); s.save(rel)
 
 
-def near_misses(rel, title, sub, desc, rows, source, heads=("When", "Who", "What they had", "What was missing"), cols=(92, 214, 300, 298), last=True):
+def near_misses(rel, title, sub, desc, rows, source, heads=("When", "Who", "What they had", "What was missing, or made it work"), cols=(92, 214, 300, 298), last=True):
     """rows of four texts. With last=True the final row is the one that made it, in green; the others are neutral."""
     size = 12.5; xs = [28]
     for w in cols[:-1]:
@@ -34,14 +34,14 @@ def near_misses(rel, title, sub, desc, rows, source, heads=("When", "Who", "What
     s.source(source); s.save(rel)
 
 
-def steps(rel, title, sub, desc, items, source, h=250, note=""):
-    """items: (head, body, color), up to six boxes joined by arrows, read from left to right."""
+def steps(rel, title, sub, desc, items, source, h=250, note="", arrows=True):
+    """items: (head, body, color), up to six boxes, read from left to right. Without arrows they are a list, not a sequence."""
     n = len(items); gap = 22; w = (904 - gap * (n - 1)) / n
     s = SVG(960, h + (22 if note else 0), title, desc); s.heading(title, sub)
     for k, (head, body, c) in enumerate(items):
         x = 28 + k * (w + gap)
         s.box(x, 84, w, h - 124, head, body, c, size=13.5, body_size=12)
-        if k:
+        if k and arrows:
             s.line(x - gap + 2, 84 + (h - 124) / 2, x - 2, 84 + (h - 124) / 2, arrow=True)
     if note:
         s.text(28, h - 18, note, 12.5, C.INK2, maxw=904)

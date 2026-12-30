@@ -107,7 +107,7 @@ Four of the five sources are hosted by sellers. The customer's own post confirms
 
 **Could not copy:** engineers of a supplier on call, and enough traffic to make an engine team tune for one model. The service is also unusually simple. All requests are short and alike, so counting them is enough to plan capacity.
 
-**The twist.** By October 2026 the same engineer reported the model at [100,000 requests a second on vLLM](https://www.coreweave.com/resources/videos/how-grammarly-scales-real-time-inference-with-vllm-on-coreweave), run by CoreWeave on reserved chips. He wanted more than one cloud, and control over the version. He did not mention Databricks.
+**The twist.** By October 2026 the same engineer, Christoph Stuber, reported the model at [100,000 requests a second on vLLM](https://www.coreweave.com/resources/videos/how-grammarly-scales-real-time-inference-with-vllm-on-coreweave), run by CoreWeave on reserved chips. The reasons given were more than one cloud, and control over the version. The talk does not mention Databricks.
 
 ![Four boxes: own framework, own vLLM servers, Databricks' engine from November 2025, vLLM at CoreWeave by October 2026.](../../assets/svg/move-engines.svg)
 

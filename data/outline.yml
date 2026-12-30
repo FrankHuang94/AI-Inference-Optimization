@@ -225,7 +225,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/01-attention-memory.md
   target_words: 1200
   session: 5
-  status: planned
+  status: draft
 - id: 2.18.2
   part: 2
   type: breakthrough
@@ -241,7 +241,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/03-flashattention.md
   target_words: 1200
   session: 5
-  status: planned
+  status: draft
 - id: 2.18.4
   part: 2
   type: breakthrough
@@ -265,7 +265,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/06-low-precision.md
   target_words: 1200
   session: 5
-  status: planned
+  status: draft
 - id: 2.18.7
   part: 2
   type: breakthrough
@@ -289,7 +289,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/09-mooncake.md
   target_words: 1200
   session: 5
-  status: planned
+  status: draft
 - id: 2.18.10
   part: 2
   type: breakthrough
@@ -297,7 +297,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/10-giant-moe.md
   target_words: 1200
   session: 5
-  status: planned
+  status: draft
 - id: 2.18.11
   part: 2
   type: breakthrough
@@ -337,7 +337,7 @@ pages:
   path: docs/part-2-techniques/case-studies/03-moonshot-mooncake.md
   target_words: 1500
   session: 5
-  status: planned
+  status: draft
 - id: 2.19.4
   part: 2
   type: case_study

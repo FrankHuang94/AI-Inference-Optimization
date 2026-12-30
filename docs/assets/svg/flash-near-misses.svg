@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Two camps, each with half of the answer</title>
+<desc id="d">Table: approximations from 2019, NVIDIA&#x27;s joined kernel of 2021, Google&#x27;s low-memory form, and FlashAttention.</desc>
+<defs></defs>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Two camps, each with half of the answer</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >What people tried before May 2022</text>
+<text x="38.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >When</text>
+<text x="130.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Who</text>
+<text x="344.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What they had</text>
+<text x="644.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What was missing, or made it work</text>
+<rect x="28.0" y="108.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" >2019 to</text>
+<text x="38.0" y="145.5" font-size="12.5" fill="#191919" text-anchor="start" >2022</text>
+<text x="130.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Dozens of papers on</text>
+<text x="130.0" y="145.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >shortcuts</text>
+<text x="344.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Fewer calculations, by skipping pairs of words</text>
+<text x="644.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Many ran no faster, and answers changed</text>
+<rect x="28.0" y="165.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" >April 2021</text>
+<text x="130.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >NVIDIA, joined kernel</text>
+<text x="344.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >All of attention in one program for the chip</text>
+<text x="644.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >Stopped at 512 tokens; kept the table for</text>
+<text x="644.0" y="202.5" font-size="12.5" fill="#555555" text-anchor="start" >training</text>
+<rect x="28.0" y="222.0" width="904.0" height="34.5" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" >Oct 2021</text>
+<text x="130.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Scatterbrain, Stanford</text>
+<text x="344.0" y="243.0" font-size="12.5" fill="#555555" text-anchor="start" >Three of the later authors mix two shortcuts</text>
+<text x="644.0" y="243.0" font-size="12.5" fill="#555555" text-anchor="start" >Still an approximation</text>
+<rect x="28.0" y="262.5" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="283.5" font-size="12.5" fill="#191919" text-anchor="start" >Dec 2021</text>
+<text x="130.0" y="283.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Google, low-memory</text>
+<text x="130.0" y="300.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >attention</text>
+<text x="344.0" y="283.5" font-size="12.5" fill="#555555" text-anchor="start" >No full table is needed</text>
+<text x="644.0" y="283.5" font-size="12.5" fill="#555555" text-anchor="start" >Not written for the chip&#x27;s tiny memory</text>
+<rect x="28.0" y="319.5" width="904.0" height="51.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="38.0" y="340.5" font-size="12.5" fill="#191919" text-anchor="start" >May 2022</text>
+<text x="130.0" y="340.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >FlashAttention, Stanford and</text>
+<text x="130.0" y="357.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Buffalo</text>
+<text x="344.0" y="340.5" font-size="12.5" fill="#191919" text-anchor="start" >Joined kernel plus tiles, exact, for long texts</text>
+<text x="344.0" y="357.0" font-size="12.5" fill="#191919" text-anchor="start" >and training</text>
+<text x="644.0" y="340.5" font-size="12.5" fill="#191919" text-anchor="start" >✓ Code on the first day</text>
+<text x="28.0" y="408.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: papers and code history in data/milestones.csv; the paper&#x27;s own list of earlier work. The last column is our reading.</text>
+</svg>

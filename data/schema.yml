@@ -337,6 +337,16 @@ files:
       what_it_says: {}
       pruned: {req: true, enum: ['yes', not_found]}
       where: {}
+  native_formats.csv:
+    min_rows: 20
+    key: rank
+    columns:
+      rank: {req: true, type: int}
+      model: {req: true}
+      weekly_tokens_trillion: {type: num}
+      native_format: {req: true, enum: ['4-bit', '8-bit', '16-bit']}
+      detail: {}
+      released: {type: date}
   seller_quality.csv:
     min_rows: 100
     key: row_id

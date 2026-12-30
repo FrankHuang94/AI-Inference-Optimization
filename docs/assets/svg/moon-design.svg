@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Mooncake: one store of notes, and two groups of servers around it</title>
+<desc id="d">Requests reach the Conductor. It chooses a server that reads and a server that writes. Every server gives its ordinary memory to one shared store of notes. Reading servers fetch old notes from it and add new ones; writing servers take the finished notes.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker><marker id="a6a4ce2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker></defs>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The store is in the middle, and the chips stand around it</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Kimi&#x27;s serving system as described in 2024 and 2025, simplified</text>
+<rect x="28.0" y="104.0" width="150.0" height="86.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="103.0" y="125.8" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Conductor</text>
+<text x="103.0" y="145.4" font-size="12" fill="#555555" text-anchor="middle" >picks the smallest</text>
+<text x="103.0" y="161.2" font-size="12" fill="#555555" text-anchor="middle" >sum of fetching,</text>
+<text x="103.0" y="177.1" font-size="12" fill="#555555" text-anchor="middle" >waiting and reading</text>
+<text x="28.0" y="88.0" font-size="12.5" fill="#555555" text-anchor="start" >requests</text>
+<rect x="258.0" y="92.0" width="268.0" height="110.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="392.0" y="133.4" font-size="15" fill="#191919" text-anchor="middle" font-weight="700" >Servers that read</text>
+<text x="392.0" y="153.8" font-size="12.5" fill="#555555" text-anchor="middle" >eight chips each; take a prompt, fetch its</text>
+<text x="392.0" y="170.2" font-size="12.5" fill="#555555" text-anchor="middle" >old notes, read only what is new</text>
+<rect x="664.0" y="92.0" width="268.0" height="110.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="798.0" y="133.4" font-size="15" fill="#191919" text-anchor="middle" font-weight="700" >Servers that write</text>
+<text x="798.0" y="153.8" font-size="12.5" fill="#555555" text-anchor="middle" >eight chips each; take the finished notes</text>
+<text x="798.0" y="170.2" font-size="12.5" fill="#555555" text-anchor="middle" >and write the answer</text>
+<rect x="258.0" y="258.0" width="674.0" height="96.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.8" ></rect>
+<text x="595.0" y="284.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="700" >One shared store of notes</text>
+<text x="595.0" y="304.0" font-size="12.5" fill="#555555" text-anchor="middle" >built from the ordinary memory of every server, 1 TB each, later with drives</text>
+<rect x="278.0" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<rect x="318.2" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<rect x="358.4" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<rect x="398.6" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<rect x="438.8" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<rect x="479.0" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<rect x="519.2" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<rect x="559.4" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<rect x="599.6" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<rect x="639.8" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<rect x="680.0" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<rect x="720.2" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<rect x="760.4" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<rect x="800.6" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<rect x="840.8" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<rect x="881.0" y="318.0" width="34.0" height="22.0" rx="4" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.1" ></rect>
+<path d="M180.0,147.0 L255.0,147.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<path d="M340.0,256.0 L340.0,205.0" fill="none" stroke="#6a4ce2" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<path d="M444.0,204.0 L444.0,255.0" fill="none" stroke="#6a4ce2" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<path d="M798.0,256.0 L798.0,205.0" fill="none" stroke="#6a4ce2" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="330.0" y="236.0" font-size="12.5" fill="#555555" text-anchor="end" >old notes</text>
+<text x="454.0" y="236.0" font-size="12.5" fill="#555555" text-anchor="start" >new notes</text>
+<text x="808.0" y="236.0" font-size="12.5" fill="#555555" text-anchor="start" >finished notes</text>
+<path d="M103,192 L103,306 L255,306" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#a555555)" />
+<text x="28.0" y="336.0" font-size="12.5" fill="#555555" text-anchor="start" >looks up who holds what</text>
+<text x="28.0" y="408.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Mooncake papers, June 2024 (arXiv 2407.00079) and February 2025 (FAST).</text>
+</svg>
