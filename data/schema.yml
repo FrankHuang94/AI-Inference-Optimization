@@ -326,6 +326,20 @@ files:
       output_usd_per_mtok: {type: num}
       unit_note: {}
       date: {req: true, type: date}
+  technique_pairs.csv:
+    min_rows: 30
+    key: pair_id
+    columns:
+      pair_id: {req: true}
+      technique_a: {req: true, type: techniques}
+      technique_b: {req: true, type: techniques}
+      verdict: {req: true, enum: [needs, helps, adds, overlaps, cancels, fights, blocked, depends]}
+      gain_a: {type: num}
+      gain_b: {type: num}
+      gain_both: {}
+      metric: {}
+      setup: {req: true}
+      source_row: {}
   media_prices.csv:
     min_rows: 0
     key: price_id

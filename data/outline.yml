@@ -212,7 +212,7 @@ pages:
   status: draft
 - id: '2.17'
   part: 2
-  type: page
+  type: synthesis
   title: How techniques combine
   path: docs/part-2-techniques/2.17-how-techniques-combine.md
   target_words: 3000
@@ -225,7 +225,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/01-attention-memory.md
   target_words: 1200
   session: 5
-  status: draft
+  status: planned
 - id: 2.18.2
   part: 2
   type: breakthrough
