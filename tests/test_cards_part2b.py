@@ -61,6 +61,20 @@ class TestPrintedSums(unittest.TestCase):
         self.assertEqual([round((r0 + w) / x, 1) for x in (r9 + w, r97 + w)], [8.8, 22.4]); self.assertEqual([round(100 * q[0] / sum(q)) for q in (slices.slices(*x[1:]) for x in slices.CASES)], [50, 37, 75, 98, 87, 66])
 
 
+class TestCorrectionsAfterReview(unittest.TestCase):
+    """Numbers that the review of 30 December 2026 changed. They must not drift back."""
+
+    def test_routing_middle_of_ten_loads(self):
+        r = sorted([1.29, .91, 1.92, 1.58, 1.29, 2.08, 1.38, 1.13, 1.37, 1.27]); self.assertAlmostEqual((r[4] + r[5]) / 2, v("c211-bm-llmd-code-mid", "gain_x"), places=2)
+
+    def test_strict_mode_is_a_speed_not_a_time(self):
+        self.assertAlmostEqual((1 / 1.30 + 1 / 1.42) / 2, v("c215-bm-15x", "gain_x"), places=2)
+
+    def test_teacher_count_matches_the_page(self):
+        t = next(CARDS.glob("2.13*.md")).read_text(encoding="utf-8"); q = rows("model_teachers.csv"); yes = [r for r in q if r["teacher"] == "yes"]
+        self.assertEqual((len(q), len(yes), sum(r["pruned"] == "yes" for r in q)), (20, 8, 0)); self.assertEqual(sum("merge skills" in r["purpose"] for r in yes), 6); self.assertIn("In at least six of the 8", t)
+
+
 class TestTechniquePairs(unittest.TestCase):
     P = rows("technique_pairs.csv")
 

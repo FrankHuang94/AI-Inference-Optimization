@@ -4,7 +4,7 @@
 
 A visual, sourced knowledge base. Software comes first: techniques, engines, frameworks and the companies built on them. Chips appear only where they change the software.
 
-> **Status, 29 December 2026: Parts 0 and 1, the history and four sample pages are written.** The rest is planned. See [progress](PROGRESS.md) and the [full contents](docs/README.md).
+> **Status, 30 December 2026: Parts 0 and 1, the history, all sixteen technique cards, the page on combining them, and three sample pages are written.** The rest is planned. See [progress](PROGRESS.md) and the [full contents](docs/README.md).
 
 ## Start here
 

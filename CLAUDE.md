@@ -93,4 +93,10 @@ This repo was written by Claude, made by Anthropic, a large inference user that 
 - **Never type a link, a version number or a unit from memory.** Copy it from the row in `data/`. In Session 3 several typed from memory were wrong.
 - **"Since version" means the tagged code, not the release title.** A feature can be supported in one version and become the default two versions later. Check the default in the code at both tags.
 - When two cards touch the same fact, compare them before the review.
+- **Before comparing "on" with "off", check that both runs used the same chips.** In Session 4 most 4-bit runs used half as many.
+- **Say where in the range a number sits.** One load out of ten is not the result. Give the middle and the ends.
+- **Read what the test text is.** Random or artificial text changes cache, expert and guesser results.
+- **Use average lengths for cost sums, not a sample request.**
+- **Reread a quote in its paragraph.** One was used against its author's meaning.
+- **When Anthropic or its models took part in something on the page, say so there.**
 - Add lasting feedback here after each review.

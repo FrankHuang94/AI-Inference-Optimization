@@ -44,15 +44,15 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 2.6 | [Quantization and number formats](../docs/part-2-techniques/cards/2.06-quantization.md) | finished | 3 |
 | 2.7 | [Speculative decoding and multi-token prediction](../docs/part-2-techniques/cards/2.07-speculative-decoding.md) | finished | 1 |
 | 2.8 | [Splitting prefill from decode](../docs/part-2-techniques/cards/2.08-prefill-decode-split.md) | finished | 3 |
-| 2.9 | [Serving mixture-of-experts models](../docs/part-2-techniques/cards/2.09-moe-serving.md) | draft | 4 |
-| 2.10 | [Parallelism and rack-scale serving](../docs/part-2-techniques/cards/2.10-parallelism-rack-scale.md) | draft | 4 |
-| 2.11 | [Scheduling and cache-aware routing](../docs/part-2-techniques/cards/2.11-scheduling-routing.md) | draft | 4 |
-| 2.12 | [Model routing, cascades and smaller models](../docs/part-2-techniques/cards/2.12-model-routing-cascades.md) | draft | 4 |
-| 2.13 | [Pruning, sparsity and distillation](../docs/part-2-techniques/cards/2.13-pruning-sparsity-distillation.md) | draft | 4 |
-| 2.14 | [Multimodal and media generation](../docs/part-2-techniques/cards/2.14-multimodal-media.md) | draft | 4 |
-| 2.15 | [Structured output, tool calls and agent-specific optimization](../docs/part-2-techniques/cards/2.15-structured-output-agents.md) | draft | 4 |
-| 2.16 | [AI-written inference software](../docs/part-2-techniques/cards/2.16-ai-written-inference.md) | draft | 4 |
-| 2.17 | [How techniques combine](../docs/part-2-techniques/2.17-how-techniques-combine.md) | draft | 4 |
+| 2.9 | [Serving mixture-of-experts models](../docs/part-2-techniques/cards/2.09-moe-serving.md) | finished | 4 |
+| 2.10 | [Parallelism and rack-scale serving](../docs/part-2-techniques/cards/2.10-parallelism-rack-scale.md) | finished | 4 |
+| 2.11 | [Scheduling and cache-aware routing](../docs/part-2-techniques/cards/2.11-scheduling-routing.md) | finished | 4 |
+| 2.12 | [Model routing, cascades and smaller models](../docs/part-2-techniques/cards/2.12-model-routing-cascades.md) | finished | 4 |
+| 2.13 | [Pruning, sparsity and distillation](../docs/part-2-techniques/cards/2.13-pruning-sparsity-distillation.md) | finished | 4 |
+| 2.14 | [Multimodal and media generation](../docs/part-2-techniques/cards/2.14-multimodal-media.md) | finished | 4 |
+| 2.15 | [Structured output, tool calls and agent-specific optimization](../docs/part-2-techniques/cards/2.15-structured-output-agents.md) | finished | 4 |
+| 2.16 | [AI-written inference software](../docs/part-2-techniques/cards/2.16-ai-written-inference.md) | finished | 4 |
+| 2.17 | [How techniques combine](../docs/part-2-techniques/2.17-how-techniques-combine.md) | finished | 4 |
 | 2.18.1 | Shrinking attention memory | planned | 5 |
 | 2.18.2 | Continuous batching (Orca) | planned | 5 |
 | 2.18.3 | FlashAttention | planned | 5 |
