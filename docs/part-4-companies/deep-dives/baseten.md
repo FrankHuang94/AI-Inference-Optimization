@@ -137,6 +137,8 @@ Token prices match Fireworks on several models and differ both ways on others. P
 | DeepSeek V4.1 Flash 1214 | $0.25 / $1.00 | $0.15 / $0.60 |
 | gpt-oss-120b | $0.10 / $0.50 | $0.15 / $0.60 |
 
+Fireworks' price page still shows gpt-oss-120b. Its [change log](https://docs.fireworks.ai/updates/changelog) says that the shared service dropped the model on 20 November 2026.
+
 Baseten's fast tiers cost 1.5 to 2 times its standard rate.
 
 ## Revenue

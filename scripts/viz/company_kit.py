@@ -20,7 +20,7 @@ def usd(m):
     return f"${m / 1000:g}B" if m >= 1000 else f"${m:g}M"
 
 
-esc = lambda s: s.replace("$", "\\$")
+esc = lambda s: s.replace("\\$", "$").replace("$", "\\$")      # a bare dollar sign would start a formula
 
 
 def doors(rel, title, sub, items, source, desc=None):
@@ -63,7 +63,7 @@ def stack(rel, title, sub, top, zones, source, desc):
 def rounds(rel, company, title, sub, source, desc, skip=(), low=None, short=None, h=4.9, step=None):
     """Headline value by funding round, from data/funding.csv. A round without a published value shows only its amount. low: {funding_id: value of the cheaper part, in $B}."""
     f = sorted((r for r in K.rows("funding.csv") if r["company_id"] == company and r["funding_id"] not in skip and r["status"] != "reported"), key=lambda r: r["date"])
-    fig, ax = K.figure(title, sub, h=h, bottom=.25); low = low or {}; short = short or {}
+    fig, ax = K.figure(esc(title), esc(sub), h=h, bottom=.25); low = low or {}; short = short or {}
     top = max(float(r["valuation_usd_m"] or 0) for r in f) / 1000
     for i, r in enumerate(f):
         v = float(r["valuation_usd_m"] or 0) / 1000
@@ -86,7 +86,7 @@ def ranks(rel, company, name, title, sub, note=""):
     quick = [r for r in q if r["tier"] != "Standard"]; std = [r for r in q if r["tier"] == "Standard"]
     order = lambda r: (-int(r["endpoints"]), r["model"]); quick.sort(key=order); std.sort(key=order)
     items = quick + ([None] if quick else []) + std; n = len(items)
-    fig, ax = K.figure(title, sub, h=2.0 + .52 * n, left=.33, bottom=.12, right=.95, top=1 - 1.18 / (2.0 + .52 * n)); alts = []; far = max(int(r["endpoints"]) for r in q)
+    fig, ax = K.figure(esc(title), esc(sub), h=2.0 + .52 * n, left=.33, bottom=.12, right=.95, top=1 - 1.18 / (2.0 + .52 * n)); alts = []; far = max(int(r["endpoints"]) for r in q)
     lab = lambda r: r["model"].replace("DeepSeek V4.1 Flash 1214", "DeepSeek V4.1 Flash").replace(" (max)", "") + ("" if r["tier"] == "Standard" else ", " + r["tier"].split(",")[0])
     for i, r in enumerate(items):
         y = n - 1 - i
@@ -108,7 +108,7 @@ def ranks(rel, company, name, title, sub, note=""):
 def advantage(rel, company, name, title):
     a = sorted((r for r in calc("advantage_scores.csv") if r["company_id"] == company), key=lambda r: float(r["score"]))
     assert len(a) == 9, company
-    fig, ax = K.figure(title, "Advantage test, 0 to 5. " + SCALE, h=4.9, left=.33, bottom=.12, right=.95)
+    fig, ax = K.figure(esc(title), "Advantage test, 0 to 5. " + SCALE, h=4.9, left=.33, bottom=.12, right=.95)
     for i, r in enumerate(a):
         v = float(r["score"]); ax.barh(i, v, height=.5, color=C.INK2 if v >= 3 else C.WAIT); ax.text(v + .07, i, f"{v:g}", va="center", fontweight="bold")
     ax.axvline(3, color=C.INK2, lw=1.5, ls=(0, (6, 4))); ax.text(3.06, -.72, "3 = clear, but copyable", fontsize=9.5, color=C.INK2, va="center")
@@ -120,9 +120,9 @@ def gpu_list(rel, company, title, sub, provs, gpus, source, desc, fair=""):
     """GPU-hour list prices, one line for each chip. provs: (provider as in gpu_prices.csv, marker). The company is drawn in orange."""
     p = K.rows("gpu_prices.csv")
     def get(prov, g):
-        z = [float(r["usd_per_gpu_hour"]) for r in p if r["provider"] == prov and r["gpu"].split()[0] == g and not any(k in r["gpu"].lower() + r["terms"].lower() for k in ("spot", "cluster", "reserved", "mig", "gb300"))]
+        z = [float(r["usd_per_gpu_hour"]) for r in p if r["provider"] == prov and g in r["gpu"].split() and not any(k in r["gpu"].lower() + r["terms"].lower() for k in ("spot", "cluster", "reserved", "mig", "old price"))]
         return z[0] if z else None
-    fig, ax = K.figure(title, sub, h=1.9 + .95 * len(gpus), left=.09, right=.96, bottom=.2, top=1 - 1.2 / (1.9 + .95 * len(gpus)))
+    fig, ax = K.figure(esc(title), esc(sub), h=1.9 + .95 * len(gpus), left=.09, right=.96, bottom=.2, top=1 - 1.2 / (1.9 + .95 * len(gpus)))
     seen = set(); hi = 0
     for yi, g in enumerate(reversed(gpus)):
         vals = [(n, m, get(n, g)) for n, m in provs]; ok = [v for *_, v in vals if v]
@@ -142,7 +142,7 @@ def gpu_list(rel, company, title, sub, provs, gpus, source, desc, fair=""):
 def token_list(rel, company, title, sub, models, provs, source, desc, field="output_usd_per_mtok"):
     """List prices of the same open models at several sellers on one day, from data/prices.csv. models: (label, [names used in prices.csv])."""
     p = K.rows("prices.csv"); H = 1.95 + .6 * len(models)
-    fig, ax = K.figure(title, sub, h=H, left=.23, right=.96, bottom=.17, top=1 - 1.2 / H); seen = set()
+    fig, ax = K.figure(esc(title), esc(sub), h=H, left=.23, right=.96, bottom=.17, top=1 - 1.2 / H); seen = set()
     for yi, (lab, names) in enumerate(reversed(models)):
         vals = []
         for n, m in provs:
