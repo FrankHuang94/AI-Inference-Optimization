@@ -326,6 +326,16 @@ files:
       output_usd_per_mtok: {type: num}
       unit_note: {}
       date: {req: true, type: date}
+  media_prices.csv:
+    min_rows: 0
+    key: price_id
+    columns:
+      price_id: {req: true}
+      provider: {req: true}
+      model: {req: true}
+      unit: {req: true}
+      usd: {req: true, type: num}
+      date: {req: true, type: date}
   gpu_prices.csv:
     min_rows: 0
     key: gpu_price_id

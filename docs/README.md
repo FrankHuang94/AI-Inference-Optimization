@@ -31,7 +31,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 2. Optimization techniques
 
-16 of 40 pages written.
+18 of 40 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
@@ -49,9 +49,9 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 2.11 | [Scheduling and cache-aware routing](../docs/part-2-techniques/cards/2.11-scheduling-routing.md) | draft | 4 |
 | 2.12 | [Model routing, cascades and smaller models](../docs/part-2-techniques/cards/2.12-model-routing-cascades.md) | draft | 4 |
 | 2.13 | [Pruning, sparsity and distillation](../docs/part-2-techniques/cards/2.13-pruning-sparsity-distillation.md) | draft | 4 |
-| 2.14 | Multimodal and media generation | planned | 4 |
+| 2.14 | [Multimodal and media generation](../docs/part-2-techniques/cards/2.14-multimodal-media.md) | draft | 4 |
 | 2.15 | [Structured output, tool calls and agent-specific optimization](../docs/part-2-techniques/cards/2.15-structured-output-agents.md) | draft | 4 |
-| 2.16 | AI-written inference software | planned | 4 |
+| 2.16 | [AI-written inference software](../docs/part-2-techniques/cards/2.16-ai-written-inference.md) | draft | 4 |
 | 2.17 | How techniques combine | planned | 4 |
 | 2.18.1 | Shrinking attention memory | planned | 5 |
 | 2.18.2 | Continuous batching (Orca) | planned | 5 |
