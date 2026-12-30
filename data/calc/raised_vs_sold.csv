@@ -1,5 +1,5 @@
 company,what_it_sold,year,raised_usd_m,raised_basis,price_low_usd_m,price_high_usd_m,price_basis,state,price_over_raised_low,price_over_raised_high,row_ref
-MosaicML,training and running of own models,2023,64,"TechCrunch, seen in search results only",1300,1300,"company, including retention",closed,20.3,20.3,h8-deal-databricks-mosaicml23
+MosaicML,training of own models,2023,64,"TechCrunch, seen in search results only",1300,1300,"company, including retention",closed,20.3,20.3,h8-deal-databricks-mosaicml23
 Paperspace,GPU cloud,2023,35,TechCrunch,111,111,company,closed,3.2,3.2,md8-deal-digitalocean-paperspace
 Deci,model shrinking,2024,55.1,company,300,300,press,closing not confirmed,5.4,5.4,deal_nvidia_deci
 OctoAI,"compiler, then hosting",2024,132,press,165,250,press,closed,1.2,1.9,deal_nvidia_octoai
@@ -7,10 +7,10 @@ Run:ai,sharing of GPUs,2024,118,company,700,700,press,closed,5.9,5.9,deal_nvidia
 CentML,compiler and hosting,2025,30.5,our sum of the known rounds,300,400,"press, the higher figure with bonuses",closed,9.8,13.1,deal_nvidia_centml
 Predibase,tuning and hosting,2025,28.5,company,109.1,109.1,filing,closed,3.8,3.8,deal_rubrik_predibase
 Replicate,hosting of open models,2025,57.8,our sum of the known rounds,57.4,57.4,filing,closed,1.0,1.0,deal_cloudflare_replicate
-Clarifai,"model APIs, then scheduling",2026,100,company,97.4,97.4,"filing; license, patents and team only",closed,1.0,1.0,deal_nebius_clarifai
+Clarifai,model APIs,2026,100,company,97.4,97.4,"filing; license, patents and team only",closed,1.0,1.0,deal_nebius_clarifai
 Portkey,gateway,2026,17.7,our sum of the known rounds,117,117,filing,closed,6.6,6.6,l311-deal-panw-portkey
 Modular,compiler and engine,2026,380,company,3100,3100,filing,closed,8.2,8.2,deal_qualcomm_modular
-OpenRouter,one address for all sellers,2026,154,our sum of the known rounds,7500,7500,press,closed,48.7,48.7,deal_stripe_openrouter
+OpenRouter,marketplace,2026,154,our sum of the known rounds,7500,7500,press,closed,48.7,48.7,deal_stripe_openrouter
 Hugging Face,site for open models,2026,398,at least: our sum of the known rounds,11900,11900,filing,"agreed, not closed",29.9,29.9,deal_nvidia_hugging_face
-Applied Compute,tuning and running of open models,2026,510,our sum of the known rounds,4500,4500,filing,"agreed, not closed",8.8,8.8,h8-deal-panw-appliedcompute26
-Decart,software tuned for one maker's chips,2026,453,our sum of the known rounds,7500,7500,press; software and team only,"agreed, not closed",16.6,16.6,h8-deal-amazon-decart26
+Applied Compute,tuning of open models,2026,510,our sum of the known rounds,4500,4500,filing,"agreed, not closed",8.8,8.8,h8-deal-panw-appliedcompute26
+Decart,tuning for one maker's chips,2026,453,our sum of the known rounds,7500,7500,press; software and team only,"agreed, not closed",16.6,16.6,h8-deal-amazon-decart26

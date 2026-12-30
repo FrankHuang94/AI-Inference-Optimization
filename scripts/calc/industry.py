@@ -65,6 +65,34 @@ def top_2026():
     s = sum(t.values()); return [dict(company=name[k], amount_usd_m=round(v, 1), share_pct=round(100 * v / s, 1)) for k, v in sorted(t.items(), key=lambda q: -q[1])[:12]]
 
 
+CHIP = "NVIDIA AMD Intel Qualcomm Xilinx STMicroelectronics d-Matrix Rebellions Groq".split()
+HOST = ["Amazon", "CoreWeave", "Crusoe", "Nebius", "DigitalOcean", "Cloudflare", "Akamai", "OVHcloud", "Baseten", "Fireworks AI", "Together AI", "Modal", "Lightning AI", "Nscale", "Prime Intellect"]
+MODEL = ["OpenAI", "Anthropic", "Mistral AI", "Meta", "Google", "Light Years Beyond"]
+
+
+def side(buyer):
+    b = buyer.split(" (")[0]
+    return "chip maker" if b in CHIP else "cloud or token host" if b in HOST else "phone maker" if b == "Apple" else "model maker" if b in MODEL else "software, data, security or other firm"
+
+
+def buyers():
+    """Who bought, by what was sold and by period, from data/calc/shakeout.csv: sales, teams hired away, mergers, and one closed firm whose rest was bought."""
+    z = [r for r in rows("calc/shakeout.csv") if r["what_happened"] in ("sold", "team hired away", "merged") or (r["what_happened"] == "closed" and r["buyer"])]
+    t = defaultdict(int)
+    for r in z:
+        t[r["wave"], "to 2025" if int(r["year"]) < 2026 else "2026", side(r["buyer"])] += 1
+    return [dict(sold=w, period=p, buyer=b, companies=n) for (w, p, b), n in sorted(t.items())]
+
+
+def ages():
+    """Age of a company in the year in which it left."""
+    out = []
+    for name, a, b in (("2018 to 2022", 2018, 2022), ("2023 to 2024", 2023, 2024), ("2025 to 2026", 2025, 2026)):
+        z = sorted(year(c["ended"]) - year(c["founded"]) for c in ours() if c["status"] in GONE and c["founded"] and a <= year(c["ended"]) <= b)
+        out.append(dict(left=name, companies=len(z), middle_age=z[len(z) // 2], youngest=z[0], oldest=z[-1]))
+    return out
+
+
 def groups():
     f = defaultdict(list)
     for r in rows("funding.csv"):
@@ -80,7 +108,7 @@ def groups():
 
 
 if __name__ == "__main__":
-    for name, t in (("industry_by_year", by_year()), ("industry_fates", fates()), ("industry_money", money()), ("industry_top_2026", top_2026()), ("industry_groups", groups())):
+    for name, t in (("industry_by_year", by_year()), ("industry_fates", fates()), ("industry_money", money()), ("industry_top_2026", top_2026()), ("industry_buyers", buyers()), ("industry_ages", ages()), ("industry_groups", groups())):
         with (ROOT / "data/calc" / f"{name}.csv").open("w", newline="") as f:
             w = csv.DictWriter(f, t[0].keys(), lineterminator="\n"); w.writeheader(); w.writerows(t)
         print(f"\n{name}"); [print("  ", " | ".join(str(v) for v in r.values())) for r in t]
