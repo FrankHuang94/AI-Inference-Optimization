@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">A tree of notes that splits where texts part</title>
+<desc id="d">Three requests share the store rules. Two of them also share a customer&#x27;s history. A new request walks down the tree, follows the rules and the history, and stops where its own question differs. There the branch is split.</desc>
+<defs><marker id="a008a17" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008a17"/></marker><marker id="aa9a9a9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a9a9a9"/></marker><marker id="a257de0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#257de0"/></marker></defs>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Walk down the tree, take what matches, split the branch where it stops</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each box holds the notes for a stretch of text</text>
+<rect x="28.0" y="176.0" width="190.0" height="56.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="123.0" y="198.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Instructions</text>
+<text x="123.0" y="217.6" font-size="12" fill="#555555" text-anchor="middle" >2,000 tokens, shared by all</text>
+<rect x="284.0" y="96.0" width="210.0" height="56.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="389.0" y="118.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Chat of customer 1</text>
+<text x="389.0" y="137.6" font-size="12" fill="#555555" text-anchor="middle" >first part, 600 tokens</text>
+<rect x="560.0" y="72.0" width="180.0" height="56.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="650.0" y="94.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >rest of the old chat</text>
+<text x="650.0" y="113.6" font-size="12" fill="#555555" text-anchor="middle" >300 tokens</text>
+<rect x="560.0" y="142.0" width="180.0" height="56.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="650.0" y="164.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >a new question</text>
+<text x="650.0" y="183.6" font-size="12" fill="#555555" text-anchor="middle" >80 tokens to read</text>
+<rect x="284.0" y="262.0" width="210.0" height="56.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="389.0" y="284.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Chat of customer 2</text>
+<text x="389.0" y="303.6" font-size="12" fill="#555555" text-anchor="middle" >900 tokens</text>
+<path d="M220.0,204.0 L282.0,124.0" fill="none" stroke="#008a17" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<path d="M220.0,204.0 L282.0,290.0" fill="none" stroke="#a9a9a9" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<path d="M496.0,124.0 L558.0,100.0" fill="none" stroke="#a9a9a9" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#aa9a9a9)" />
+<path d="M496.0,124.0 L558.0,170.0" fill="none" stroke="#257de0" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a257de0)" />
+<text x="772.0" y="96.0" font-size="12.5" fill="#555555" text-anchor="start" >stays for others</text>
+<text x="772.0" y="166.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >only this is read</text>
+<path d="M527,60 L527,226" fill="none" stroke="#ec4647" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4" />
+<text x="527.0" y="244.0" font-size="12.5" fill="#555555" text-anchor="middle" >split here</text>
+<rect x="28.0" y="342.0" width="12.0" height="12.0" rx="3" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="46.0" y="352.0" font-size="12.5" fill="#555555" text-anchor="start" >found: 2,600 tokens</text>
+<rect x="185.2" y="342.0" width="12.0" height="12.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="203.2" y="352.0" font-size="12.5" fill="#555555" text-anchor="start" >new</text>
+<rect x="247.7" y="342.0" width="12.0" height="12.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="265.7" y="352.0" font-size="12.5" fill="#555555" text-anchor="start" >kept for others</text>
+<text x="28.0" y="380.0" font-size="13" fill="#191919" text-anchor="start" >If memory runs short, the tip that nobody holds and that was unused for longest is dropped first.</text>
+<text x="28.0" y="408.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: SGLang v1.0.1, commit 48602b7 (18 December 2026): srt/mem_cache/radix_cache.py lines 748 to 763. The lengths are invented.</text>
+</svg>

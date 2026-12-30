@@ -1,0 +1,11 @@
+project,window,commits,employer,share_pct,method
+dynamo,"six months to 30 December 2026",3183,NVIDIA,73.3,"merge commits and robots left out; a name counts for NVIDIA if one of its author, committer or sign-off lines carries an NVIDIA address"
+dynamo,"six months to 30 December 2026",3183,Other known companies,8.6,"DaoCloud, Intel, CoreWeave, Datadog, Amazon and others"
+dynamo,"six months to 30 December 2026",3183,Not known,18.2,private or hidden addresses
+llm-d,"twelve months to 30 December 2026",7835,IBM,31.1,"ten repositories, merge commits, robots and 846 imported commits left out; employer from the public list of the foundation CNCF, address domains and the project's own lists"
+llm-d,"twelve months to 30 December 2026",7835,Google,15.9,
+llm-d,"twelve months to 30 December 2026",7835,Red Hat,11.0,
+llm-d,"twelve months to 30 December 2026",7835,DaoCloud,3.5,
+llm-d,"twelve months to 30 December 2026",7835,Other known companies,3.3,
+llm-d,"twelve months to 30 December 2026",7835,NVIDIA,0.1,seven commits
+llm-d,"twelve months to 30 December 2026",7835,Not known,35.1,

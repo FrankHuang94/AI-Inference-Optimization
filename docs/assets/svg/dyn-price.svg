@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">What a server costs</title>
+<desc id="d">Prices of three servers for one new chat. A holds the opening but is busy. B reads a long document. C is idle and has nothing. C is cheapest.</desc>
+<defs></defs>
+<rect width="960" height="372" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The price of a server: what must be read there, plus what its answers hold</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Chat 5 of the animation: six blocks, of which A already holds four. One unit is one block</text>
+<text x="28.0" y="123.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700" >Server A</text>
+<rect x="120.0" y="98.0" width="58.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="181.0" y="98.0" width="174.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="149.0" y="122.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >4</text>
+<text x="268.0" y="122.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >12</text>
+<text x="366.0" y="123.0" font-size="14.5" fill="#191919" text-anchor="start" >= 16</text>
+<text x="28.0" y="189.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700" >Server B</text>
+<rect x="120.0" y="164.0" width="319.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="442.0" y="164.0" width="319.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="279.5" y="188.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >22</text>
+<text x="601.5" y="188.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >22</text>
+<text x="772.0" y="189.0" font-size="14.5" fill="#191919" text-anchor="start" >= 44</text>
+<text x="28.0" y="255.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700" >Server C</text>
+<rect x="120.0" y="230.0" width="87.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="210.0" y="230.0" width="87.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="163.5" y="254.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >6</text>
+<text x="253.5" y="254.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >6</text>
+<text x="308.0" y="255.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >= 12   lowest price, chosen</text>
+<rect x="28.0" y="302.0" width="12.0" height="12.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="46.0" y="312.0" font-size="12.5" fill="#555555" text-anchor="start" >still to be read there, minus what is found</text>
+<rect x="315.0" y="302.0" width="12.0" height="12.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="333.0" y="312.0" font-size="12.5" fill="#555555" text-anchor="start" >blocks in use by running answers</text>
+<text x="28.0" y="360.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: scripts/calc/dynamo_router.py, with the default weights of Dynamo v1.8.0, commit 96860cc (17 December 2026): scorer.rs lines 123 to 191.</text>
+</svg>

@@ -92,6 +92,7 @@ It breaks in one place. A core cannot recompute what it fails to find. A model c
 
 ## Related pages
 
+- [3.6 The cache layer](../../part-3-frameworks/deep-dives/3.06-cache-layer.md): Mooncake Store and LMCache today
 - [Case: Moonshot and Mooncake](../case-studies/03-moonshot-mooncake.md), with the numbers rebuilt
 - [2.5 KV cache offloading](../cards/2.05-kv-cache-offloading.md)
 - [2.11 Scheduling and cache-aware routing](../cards/2.11-scheduling-routing.md)

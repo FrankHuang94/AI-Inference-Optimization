@@ -100,6 +100,7 @@ It breaks on knowledge. A fab knows how long each wafer needs. Nobody knows how 
 
 ## Related pages
 
+- [3.17 Build a tiny engine](../../part-3-frameworks/3.17-tiny-engine.md): the idea in code, with measured steps
 - [1.4 Batching, speed and cost](../../part-1-foundations/1.4-batching-speed-cost.md)
 - [PagedAttention and the birth of vLLM](04-pagedattention.md)
 - [2.11 Scheduling and cache-aware routing](../cards/2.11-scheduling-routing.md)

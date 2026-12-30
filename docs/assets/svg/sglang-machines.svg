@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 411" width="960" height="411" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Four ways to use many chips</title>
+<desc id="d">Panels: every layer over chips; copies of attention with spread experts; reading apart from writing; whole copies behind a router.</desc>
+<defs><marker id="a6a4ce2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="411" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Four ways to use many chips</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >All are off by default: one server, one chip</text>
+<rect x="28.0" y="76.0" width="214.0" height="295.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="40.0" y="100.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Cut every layer</text>
+<text x="40.0" y="137.0" font-size="12" fill="#555555" text-anchor="start" >--tp-size</text>
+<rect x="40.0" y="151.0" width="42.5" height="104.0" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<rect x="47.0" y="163.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="47.0" y="185.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="47.0" y="207.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="47.0" y="229.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="87.5" y="151.0" width="42.5" height="104.0" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<rect x="94.5" y="163.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="94.5" y="185.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="94.5" y="207.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="94.5" y="229.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="135.0" y="151.0" width="42.5" height="104.0" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<rect x="142.0" y="163.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="142.0" y="185.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="142.0" y="207.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="142.0" y="229.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="182.5" y="151.0" width="42.5" height="104.0" rx="6" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<rect x="189.5" y="163.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="189.5" y="185.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="189.5" y="207.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="189.5" y="229.0" width="28.5" height="15.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="40.0" y="283.0" font-size="12.5" fill="#555555" text-anchor="start" >The model does not fit on one</text>
+<text x="40.0" y="299.5" font-size="12.5" fill="#555555" text-anchor="start" >chip, and the chips share a fast</text>
+<text x="40.0" y="316.0" font-size="12.5" fill="#555555" text-anchor="start" >link.</text>
+<rect x="258.0" y="76.0" width="214.0" height="295.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="270.0" y="100.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Copy attention, spread</text>
+<text x="270.0" y="118.5" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >experts</text>
+<text x="270.0" y="137.0" font-size="12" fill="#555555" text-anchor="start" >--attn-dp-size, --ep-size</text>
+<rect x="270.0" y="151.0" width="42.5" height="48.0" rx="6" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="291.2" y="180.0" font-size="12" fill="#191919" text-anchor="middle" >copy</text>
+<rect x="270.0" y="207.0" width="42.5" height="48.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="291.2" y="236.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >1+</text>
+<rect x="317.5" y="151.0" width="42.5" height="48.0" rx="6" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="338.8" y="180.0" font-size="12" fill="#191919" text-anchor="middle" >copy</text>
+<rect x="317.5" y="207.0" width="42.5" height="48.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="338.8" y="236.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >65+</text>
+<rect x="365.0" y="151.0" width="42.5" height="48.0" rx="6" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="386.2" y="180.0" font-size="12" fill="#191919" text-anchor="middle" >copy</text>
+<rect x="365.0" y="207.0" width="42.5" height="48.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="386.2" y="236.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >129+</text>
+<rect x="412.5" y="151.0" width="42.5" height="48.0" rx="6" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="433.8" y="180.0" font-size="12" fill="#191919" text-anchor="middle" >copy</text>
+<rect x="412.5" y="207.0" width="42.5" height="48.0" rx="6" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="433.8" y="236.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >193+</text>
+<text x="270.0" y="283.0" font-size="12.5" fill="#555555" text-anchor="start" >Very large expert models with</text>
+<text x="270.0" y="299.5" font-size="12.5" fill="#555555" text-anchor="start" >many users.</text>
+<rect x="488.0" y="76.0" width="214.0" height="295.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="500.0" y="100.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Read apart from writing</text>
+<text x="500.0" y="137.0" font-size="12" fill="#555555" text-anchor="start" >--disaggregation-mode</text>
+<rect x="500.0" y="151.0" width="190.0" height="40.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="595.0" y="175.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Reader</text>
+<rect x="500.0" y="209.0" width="190.0" height="48.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="595.0" y="228.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Writer</text>
+<text x="595.0" y="246.3" font-size="11" fill="#555555" text-anchor="middle" >reserves room first</text>
+<path d="M595.0,193.0 L595.0,207.0" fill="none" stroke="#6a4ce2" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="500.0" y="283.0" font-size="12.5" fill="#555555" text-anchor="start" >Long prompts keep interrupting</text>
+<text x="500.0" y="299.5" font-size="12.5" fill="#555555" text-anchor="start" >the answers. The reader</text>
+<text x="500.0" y="316.0" font-size="12.5" fill="#555555" text-anchor="start" >pushes its notes over while it</text>
+<text x="500.0" y="332.5" font-size="12.5" fill="#555555" text-anchor="start" >still reads.</text>
+<rect x="718.0" y="76.0" width="214.0" height="295.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="730.0" y="100.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Whole copies</text>
+<text x="730.0" y="137.0" font-size="12" fill="#555555" text-anchor="start" >a separate program, in Rust</text>
+<rect x="730.0" y="151.0" width="190.0" height="36.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="825.0" y="173.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >sgl-router</text>
+<rect x="730.0" y="213.0" width="57.3" height="42.0" rx="6" fill="#eceef1" stroke="#191919" stroke-width="1.5" ></rect>
+<text x="758.7" y="239.0" font-size="12" fill="#191919" text-anchor="middle" >server</text>
+<path d="M825.0,189.0 L758.7,211.0" fill="none" stroke="#555555" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="793.3" y="213.0" width="57.3" height="42.0" rx="6" fill="#eceef1" stroke="#191919" stroke-width="1.5" ></rect>
+<text x="822.0" y="239.0" font-size="12" fill="#191919" text-anchor="middle" >server</text>
+<path d="M825.0,189.0 L822.0,211.0" fill="none" stroke="#555555" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="856.7" y="213.0" width="57.3" height="42.0" rx="6" fill="#eceef1" stroke="#191919" stroke-width="1.5" ></rect>
+<text x="885.3" y="239.0" font-size="12" fill="#191919" text-anchor="middle" >server</text>
+<path d="M825.0,189.0 L885.3,211.0" fill="none" stroke="#555555" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="730.0" y="283.0" font-size="12.5" fill="#555555" text-anchor="start" >More traffic than one server</text>
+<text x="730.0" y="299.5" font-size="12.5" fill="#555555" text-anchor="start" >can take. The router ignores</text>
+<text x="730.0" y="316.0" font-size="12.5" fill="#555555" text-anchor="start" >the cache unless told</text>
+<text x="730.0" y="332.5" font-size="12.5" fill="#555555" text-anchor="start" >otherwise.</text>
+<text x="28.0" y="399.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: SGLang v1.0.1, commit 48602b7 (18 December 2026): docs/advanced_features, srt/disaggregation; sgl-router 0.1.0, November 2026.</text>
+</svg>

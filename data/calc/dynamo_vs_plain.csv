@@ -1,0 +1,81 @@
+model,chip,format,test,tokens_in,tokens_out,guessing,with_dynamo,split,dynamo_run,plain,plain_run,speed_per_user_tps,dynamo_tokens_per_chip,plain_tokens_per_chip,ratio,what_differs
+MiniMax-M3,b200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-08-04,vllm,2026-08-04,55.1,9918,6644,1.49,split + Dynamo vs plain
+MiniMax-M3,b200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-08-04,vllm,2026-08-04,95.0,5841,3932,1.49,split + Dynamo vs plain
+MiniMax-M3,b200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-08-04,vllm,2026-08-04,134.9,3193,2286,1.4,split + Dynamo vs plain
+MiniMax-M3,b200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-08-04,vllm,2026-08-04,174.7,1009,1222,0.83,split + Dynamo vs plain
+MiniMax-M3,b200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-08-04,vllm,2026-08-04,214.6,298,568,0.52,split + Dynamo vs plain
+MiniMax-M3,b300,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-08-04,vllm,2026-08-04,39.0,13987,8932,1.57,split + Dynamo vs plain
+MiniMax-M3,b300,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-08-04,vllm,2026-08-04,87.7,5392,4605,1.17,split + Dynamo vs plain
+MiniMax-M3,b300,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-08-04,vllm,2026-08-04,136.5,2486,2397,1.04,split + Dynamo vs plain
+MiniMax-M3,b300,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-08-04,vllm,2026-08-04,185.3,1234,1209,1.02,split + Dynamo vs plain
+MiniMax-M3,b300,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-08-04,vllm,2026-08-04,234.0,213,392,0.54,split + Dynamo vs plain
+MiniMax-M2.5,b200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-06-03,vllm,2026-06-04,36.2,20353,14664,1.39,split + Dynamo vs plain
+MiniMax-M2.5,b200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-06-03,vllm,2026-06-04,68.5,12508,9936,1.26,split + Dynamo vs plain
+MiniMax-M2.5,b200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-06-03,vllm,2026-06-04,100.8,7337,6744,1.09,split + Dynamo vs plain
+MiniMax-M2.5,b200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-06-03,vllm,2026-06-04,133.1,3823,4143,0.92,split + Dynamo vs plain
+MiniMax-M2.5,b200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-06-03,vllm,2026-06-04,165.4,1098,1623,0.68,split + Dynamo vs plain
+MiniMax-M2.5,b200,fp4,single_turn,1024,1024,none,dynamo-vllm,True,2026-06-03,vllm,2026-06-04,32.2,17961,11391,1.58,split + Dynamo vs plain
+MiniMax-M2.5,b200,fp4,single_turn,1024,1024,none,dynamo-vllm,True,2026-06-03,vllm,2026-06-04,69.2,7975,6116,1.3,split + Dynamo vs plain
+MiniMax-M2.5,b200,fp4,single_turn,1024,1024,none,dynamo-vllm,True,2026-06-03,vllm,2026-06-04,106.3,3013,2589,1.16,split + Dynamo vs plain
+MiniMax-M2.5,b200,fp4,single_turn,1024,1024,none,dynamo-vllm,True,2026-06-03,vllm,2026-06-04,143.4,1007,1176,0.86,split + Dynamo vs plain
+MiniMax-M2.5,b200,fp4,single_turn,1024,1024,none,dynamo-vllm,True,2026-06-03,vllm,2026-06-04,180.5,152,485,0.31,split + Dynamo vs plain
+MiniMax-M2.5,b300,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-06-03,vllm,2026-06-04,30.0,20982,17170,1.22,split + Dynamo vs plain
+MiniMax-M2.5,b300,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-06-03,vllm,2026-06-04,67.3,13000,10151,1.28,split + Dynamo vs plain
+MiniMax-M2.5,b300,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-06-03,vllm,2026-06-04,104.7,6455,6493,0.99,split + Dynamo vs plain
+MiniMax-M2.5,b300,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-06-03,vllm,2026-06-04,142.0,3202,3233,0.99,split + Dynamo vs plain
+MiniMax-M2.5,b300,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-06-03,vllm,2026-06-04,179.4,664,1053,0.63,split + Dynamo vs plain
+Kimi-K2.5,b200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-07-31,vllm,2026-08-07,21.8,11436,5342,2.14,split + Dynamo vs plain
+Kimi-K2.5,b200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-07-31,vllm,2026-08-07,56.6,3891,3064,1.27,split + Dynamo vs plain
+Kimi-K2.5,b200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-07-31,vllm,2026-08-07,91.4,1895,1766,1.07,split + Dynamo vs plain
+Kimi-K2.5,b200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-07-31,vllm,2026-08-07,126.2,830,895,0.93,split + Dynamo vs plain
+Kimi-K2.5,b200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-07-31,vllm,2026-08-07,161.1,82,331,0.25,split + Dynamo vs plain
+GLM-5,b200,fp8,single_turn,8192,1024,none,dynamo-sglang,True,2026-05-18,sglang,2026-06-12,22.3,3682,1431,2.57,split + Dynamo vs plain
+GLM-5,b200,fp8,single_turn,8192,1024,none,dynamo-sglang,True,2026-05-18,sglang,2026-06-12,33.4,1738,1050,1.66,split + Dynamo vs plain
+GLM-5,b200,fp8,single_turn,8192,1024,none,dynamo-sglang,True,2026-05-18,sglang,2026-06-12,44.4,982,734,1.34,split + Dynamo vs plain
+GLM-5,b200,fp8,single_turn,8192,1024,none,dynamo-sglang,True,2026-05-18,sglang,2026-06-12,55.5,344,499,0.69,split + Dynamo vs plain
+GLM-5,b200,fp8,single_turn,8192,1024,none,dynamo-sglang,True,2026-05-18,sglang,2026-06-12,66.6,53,334,0.16,split + Dynamo vs plain
+Kimi-K3.1-Pro,b300,fp4,agentic_traces,,,mtp,dynamo-vllm,True,2026-12-04,vllm,2026-12-04,50.5,36067,22943,1.57,split + Dynamo vs plain
+Kimi-K3.1-Pro,b300,fp4,agentic_traces,,,mtp,dynamo-vllm,True,2026-12-04,vllm,2026-12-04,112.5,18182,11893,1.53,split + Dynamo vs plain
+Kimi-K3.1-Pro,b300,fp4,agentic_traces,,,mtp,dynamo-vllm,True,2026-12-04,vllm,2026-12-04,174.5,12776,5156,2.48,split + Dynamo vs plain
+Kimi-K3.1-Pro,b300,fp4,agentic_traces,,,mtp,dynamo-vllm,True,2026-12-04,vllm,2026-12-04,236.5,8493,3997,2.13,split + Dynamo vs plain
+Kimi-K3.1-Pro,b300,fp4,agentic_traces,,,mtp,dynamo-vllm,True,2026-12-04,vllm,2026-12-04,298.5,4743,2837,1.67,split + Dynamo vs plain
+DeepSeek-V4.1-Flash,b300,fp4,agentic_traces,,,mtp,dynamo-sglang,,2026-12-23,sglang,2026-11-11,93.0,900187,405236,2.22,Dynamo (both shapes) vs plain
+DeepSeek-V4.1-Flash,b300,fp4,agentic_traces,,,mtp,dynamo-sglang,,2026-12-23,sglang,2026-11-11,243.4,427116,110196,3.88,Dynamo (both shapes) vs plain
+DeepSeek-V4.1-Flash,b300,fp4,agentic_traces,,,mtp,dynamo-sglang,,2026-12-23,sglang,2026-11-11,393.7,51973,39586,1.31,Dynamo (both shapes) vs plain
+DeepSeek-V4.1-Flash,b300,fp4,agentic_traces,,,mtp,dynamo-sglang,,2026-12-23,sglang,2026-11-11,544.1,19602,13778,1.42,Dynamo (both shapes) vs plain
+DeepSeek-V4.1-Flash,b300,fp4,agentic_traces,,,mtp,dynamo-sglang,,2026-12-23,sglang,2026-11-11,694.4,8023,7934,1.01,Dynamo (both shapes) vs plain
+DeepSeek-V4.1-Flash,b200,fp4,agentic_traces,,,mtp,dynamo-sglang,False,2026-12-23,sglang,2026-12-20,204.9,395903,153043,2.59,"layer only, no split"
+DeepSeek-V4.1-Flash,b200,fp4,agentic_traces,,,mtp,dynamo-sglang,False,2026-12-23,sglang,2026-12-20,324.9,133164,69626,1.91,"layer only, no split"
+DeepSeek-V4.1-Flash,b200,fp4,agentic_traces,,,mtp,dynamo-sglang,False,2026-12-23,sglang,2026-12-20,444.9,38111,31745,1.2,"layer only, no split"
+DeepSeek-V4.1-Flash,b200,fp4,agentic_traces,,,mtp,dynamo-sglang,False,2026-12-23,sglang,2026-12-20,564.9,21648,10975,1.97,"layer only, no split"
+DeepSeek-V4.1-Flash,b200,fp4,agentic_traces,,,mtp,dynamo-sglang,False,2026-12-23,sglang,2026-12-20,684.9,11335,7951,1.43,"layer only, no split"
+DeepSeek-V4.1-Flash,gb300,fp4,agentic_traces,,,mtp,dynamo-sglang,False,2026-12-23,sglang,2026-11-03,653.6,62044,9115,6.81,"layer only, no split"
+DeepSeek-V4.1-Flash,gb300,fp4,agentic_traces,,,mtp,dynamo-sglang,False,2026-12-23,sglang,2026-11-03,728.3,40674,8862,4.59,"layer only, no split"
+DeepSeek-V4.1-Flash,gb300,fp4,agentic_traces,,,mtp,dynamo-sglang,False,2026-12-23,sglang,2026-11-03,803.0,19303,8610,2.24,"layer only, no split"
+DeepSeek-V4.1-Flash,gb300,fp4,agentic_traces,,,mtp,dynamo-sglang,False,2026-12-23,sglang,2026-11-03,877.7,16553,8358,1.98,"layer only, no split"
+DeepSeek-V4.1-Flash,gb300,fp4,agentic_traces,,,mtp,dynamo-sglang,False,2026-12-23,sglang,2026-11-03,952.4,14707,8105,1.81,"layer only, no split"
+Kimi-K3.1-Pro,b200,fp4,agentic_traces,,,mtp,dynamo-vllm,False,2026-12-04,vllm,2026-11-06,24.4,11970,9066,1.32,"layer only, no split"
+Kimi-K3.1-Pro,b200,fp4,agentic_traces,,,mtp,dynamo-vllm,False,2026-12-04,vllm,2026-11-06,38.9,10701,6017,1.78,"layer only, no split"
+Kimi-K3.1-Pro,b200,fp4,agentic_traces,,,mtp,dynamo-vllm,False,2026-12-04,vllm,2026-11-06,53.5,8896,3337,2.67,"layer only, no split"
+Kimi-K3.1-Pro,b200,fp4,agentic_traces,,,mtp,dynamo-vllm,False,2026-12-04,vllm,2026-11-06,68.0,7568,1959,3.86,"layer only, no split"
+Kimi-K3.1-Pro,b200,fp4,agentic_traces,,,mtp,dynamo-vllm,False,2026-12-04,vllm,2026-11-06,82.5,6803,1437,4.73,"layer only, no split"
+Qwen-3.5-397B-A17B,b300,fp4,agentic_traces,,,mtp,dynamo-sglang,False,2026-10-14,sglang,2026-11-12,46.9,108893,122765,0.89,"layer only, no split"
+Qwen-3.5-397B-A17B,b300,fp4,agentic_traces,,,mtp,dynamo-sglang,False,2026-10-14,sglang,2026-11-12,168.2,63309,67030,0.94,"layer only, no split"
+Qwen-3.5-397B-A17B,b300,fp4,agentic_traces,,,mtp,dynamo-sglang,False,2026-10-14,sglang,2026-11-12,289.4,41289,39837,1.04,"layer only, no split"
+Qwen-3.5-397B-A17B,b300,fp4,agentic_traces,,,mtp,dynamo-sglang,False,2026-10-14,sglang,2026-11-12,410.7,23828,25784,0.92,"layer only, no split"
+Qwen-3.5-397B-A17B,b300,fp4,agentic_traces,,,mtp,dynamo-sglang,False,2026-10-14,sglang,2026-11-12,531.9,6890,17400,0.4,"layer only, no split"
+DeepSeek-V4-Pro,vr200,fp4,agentic_traces,,,mtp,dynamo-trt,True,2026-10-05,trt,2026-09-10,80.1,285380,205721,1.39,both split; Dynamo vs the engine's own server
+DeepSeek-V4-Pro,vr200,fp4,agentic_traces,,,mtp,dynamo-trt,True,2026-10-05,trt,2026-09-10,129.2,240529,157671,1.53,both split; Dynamo vs the engine's own server
+DeepSeek-V4-Pro,vr200,fp4,agentic_traces,,,mtp,dynamo-trt,True,2026-10-05,trt,2026-09-10,178.2,160257,57687,2.78,both split; Dynamo vs the engine's own server
+DeepSeek-V4-Pro,vr200,fp4,agentic_traces,,,mtp,dynamo-trt,True,2026-10-05,trt,2026-09-10,227.2,18356,8328,2.2,both split; Dynamo vs the engine's own server
+DeepSeek-V4-Pro,vr200,fp4,agentic_traces,,,mtp,dynamo-trt,True,2026-10-05,trt,2026-09-10,276.2,5828,1372,4.25,both split; Dynamo vs the engine's own server
+DeepSeek-V4-Pro,gb200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-07-30,llmd-vllm,2026-08-10,22.4,9393,9155,1.03,"Dynamo vs llm-d, both split"
+DeepSeek-V4-Pro,gb200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-07-30,llmd-vllm,2026-08-10,39.9,2516,3538,0.71,"Dynamo vs llm-d, both split"
+DeepSeek-V4-Pro,gb200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-07-30,llmd-vllm,2026-08-10,57.3,1318,2398,0.55,"Dynamo vs llm-d, both split"
+DeepSeek-V4-Pro,gb200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-07-30,llmd-vllm,2026-08-10,74.8,681,1258,0.54,"Dynamo vs llm-d, both split"
+DeepSeek-V4-Pro,gb200,fp4,single_turn,8192,1024,none,dynamo-vllm,True,2026-07-30,llmd-vllm,2026-08-10,92.2,44,118,0.38,"Dynamo vs llm-d, both split"
+Kimi-K3.1-Pro,gb300,fp4,agentic_traces,,,mtp,dynamo-vllm,,2026-12-06,llmd-vllm,2026-12-16,60.4,57247,47066,1.22,Dynamo vs llm-d
+Kimi-K3.1-Pro,gb300,fp4,agentic_traces,,,mtp,dynamo-vllm,,2026-12-06,llmd-vllm,2026-12-16,187.4,19695,30332,0.65,Dynamo vs llm-d
+Kimi-K3.1-Pro,gb300,fp4,agentic_traces,,,mtp,dynamo-vllm,,2026-12-06,llmd-vllm,2026-12-16,314.3,9129,12701,0.72,Dynamo vs llm-d
+Kimi-K3.1-Pro,gb300,fp4,agentic_traces,,,mtp,dynamo-vllm,,2026-12-06,llmd-vllm,2026-12-16,441.2,4803,5773,0.83,Dynamo vs llm-d
+Kimi-K3.1-Pro,gb300,fp4,agentic_traces,,,mtp,dynamo-vllm,,2026-12-06,llmd-vllm,2026-12-16,568.2,1806,3385,0.53,Dynamo vs llm-d

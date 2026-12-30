@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 587" width="960" height="587" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The proxy asks one question, and the picker answers with an address</title>
+<desc id="d">Bands: proxy; endpoint picker with tokens, map, rule and queue; servers with engines; and the general tools around.</desc>
+<defs><marker id="a6a4ce2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker></defs>
+<rect width="960" height="587" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The proxy asks one question, and the picker answers with an address</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >One model behind llm-d. All of it runs on Kubernetes, unless you list the servers in a file</text>
+<rect x="28.0" y="80.0" width="904.0" height="76.8" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="42.0" y="106.9" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Proxy</text>
+<text x="42.0" y="125.1" font-size="12" fill="#555555" text-anchor="start" >Envoy or a cloud&#x27;s</text>
+<text x="42.0" y="140.9" font-size="12" fill="#555555" text-anchor="start" >gateway</text>
+<rect x="208.0" y="90.0" width="712.0" height="56.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="564.0" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Holds the connection</text>
+<text x="564.0" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >and sends the request to the address that it is told</text>
+<path d="M260.0,158.8 L260.0,194.8" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="272.0" y="181.8" font-size="12.5" fill="#555555" text-anchor="start" >the request, for a decision</text>
+<path d="M880.0,194.8 L880.0,158.8" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="868.0" y="181.8" font-size="12.5" fill="#555555" text-anchor="end" >one header with the address</text>
+<rect x="28.0" y="196.8" width="904.0" height="92.7" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="42.0" y="231.7" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Endpoint picker</text>
+<text x="42.0" y="249.8" font-size="12" fill="#555555" text-anchor="start" >one program, written in</text>
+<text x="42.0" y="265.7" font-size="12" fill="#555555" text-anchor="start" >Go</text>
+<rect x="208.0" y="206.8" width="169.0" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="292.5" y="229.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Count and cut</text>
+<text x="292.5" y="249.2" font-size="12" fill="#555555" text-anchor="middle" >four bytes a token, blocks</text>
+<text x="292.5" y="265.0" font-size="12" fill="#555555" text-anchor="middle" >of 64</text>
+<rect x="389.0" y="206.8" width="169.0" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="473.5" y="229.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Map</text>
+<text x="473.5" y="249.2" font-size="12" fill="#555555" text-anchor="middle" >which server got which</text>
+<text x="473.5" y="265.0" font-size="12" fill="#555555" text-anchor="middle" >text</text>
+<rect x="570.0" y="206.8" width="169.0" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="654.5" y="237.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Rule</text>
+<text x="654.5" y="257.1" font-size="12" fill="#555555" text-anchor="middle" >filter, score, pick</text>
+<rect x="751.0" y="206.8" width="169.0" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="835.5" y="229.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Waiting line</text>
+<text x="835.5" y="249.2" font-size="12" fill="#555555" text-anchor="middle" >by priority and customer.</text>
+<text x="835.5" y="265.0" font-size="12" fill="#555555" text-anchor="middle" >Off by default</text>
+<path d="M260.0,291.5 L260.0,327.5" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="272.0" y="314.5" font-size="12.5" fill="#555555" text-anchor="start" >reads figures 20 times a second</text>
+<path d="M880.0,327.5 L880.0,291.5" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="868.0" y="314.5" font-size="12.5" fill="#555555" text-anchor="end" >the answers pass by here</text>
+<rect x="28.0" y="329.5" width="904.0" height="76.8" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="42.0" y="356.4" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Servers</text>
+<text x="42.0" y="374.6" font-size="12" fill="#555555" text-anchor="start" >vLLM, SGLang or</text>
+<text x="42.0" y="390.4" font-size="12" fill="#555555" text-anchor="start" >TensorRT-LLM</text>
+<rect x="208.0" y="339.5" width="350.0" height="56.8" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="383.0" y="362.4" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Copies of the model</text>
+<text x="383.0" y="381.9" font-size="12" fill="#555555" text-anchor="middle" >each a group of chips</text>
+<rect x="570.0" y="339.5" width="350.0" height="56.8" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="745.0" y="362.4" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Readers and writers</text>
+<text x="745.0" y="381.9" font-size="12" fill="#555555" text-anchor="middle" >if split, with a helper that fetches notes</text>
+<rect x="28.0" y="446.4" width="904.0" height="92.7" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="42.0" y="481.2" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Around it</text>
+<text x="42.0" y="499.3" font-size="12" fill="#555555" text-anchor="start" >general tools, not llm-d&#x27;s</text>
+<text x="42.0" y="515.2" font-size="12" fill="#555555" text-anchor="start" >own</text>
+<rect x="208.0" y="456.4" width="229.3" height="72.7" rx="8" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="322.7" y="487.2" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >KEDA</text>
+<text x="322.7" y="506.6" font-size="12" fill="#555555" text-anchor="middle" >adds and removes copies</text>
+<rect x="449.3" y="456.4" width="229.3" height="72.7" rx="8" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="564.0" y="479.2" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >LeaderWorkerSet</text>
+<text x="564.0" y="498.7" font-size="12" fill="#555555" text-anchor="middle" >starts all machines of one large</text>
+<text x="564.0" y="514.5" font-size="12" fill="#555555" text-anchor="middle" >model together</text>
+<rect x="690.7" y="456.4" width="229.3" height="72.7" rx="8" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="805.3" y="487.2" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Prometheus</text>
+<text x="805.3" y="506.6" font-size="12" fill="#555555" text-anchor="middle" >collects figures</text>
+<text x="28.0" y="575.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: llm-d v1.1.0 (commit 733f17d) and llm-d-router v1.1.0 (commit 16d145f), December 2026: docs/architecture.</text>
+</svg>

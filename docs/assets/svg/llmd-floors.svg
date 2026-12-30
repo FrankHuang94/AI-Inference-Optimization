@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Four floors of a serving system</title>
+<desc id="d">Top: a catalog of models. Second: choosing the server, where llm-d and Dynamo compete. Third: grouping machines. Bottom: the engine.</desc>
+<defs></defs>
+<rect width="960" height="372" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Four floors, and most names compete on only one of them</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Who does what when a company serves models on Kubernetes</text>
+<rect x="28.0" y="84.0" width="904.0" height="56.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.4" ></rect>
+<text x="42.0" y="108.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Catalog of models</text>
+<text x="42.0" y="126.0" font-size="12" fill="#555555" text-anchor="start" >one entry for each model of a company</text>
+<rect x="300.0" y="94.0" width="150.0" height="36.0" rx="6" fill="#ffffff" stroke="#191919" stroke-width="1.3" ></rect>
+<text x="375.0" y="117.0" font-size="12.5" fill="#191919" text-anchor="middle" >KServe</text>
+<rect x="28.0" y="148.0" width="904.0" height="56.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.4" ></rect>
+<text x="42.0" y="172.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Which server?</text>
+<text x="42.0" y="190.0" font-size="12" fill="#555555" text-anchor="start" >the floor of this page</text>
+<rect x="300.0" y="158.0" width="120.0" height="36.0" rx="6" fill="#6a4ce2" stroke="#6a4ce2" stroke-width="1.3" ></rect>
+<text x="360.0" y="181.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >llm-d</text>
+<rect x="426.0" y="158.0" width="120.0" height="36.0" rx="6" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.3" ></rect>
+<text x="486.0" y="181.0" font-size="12.5" fill="#191919" text-anchor="middle" >NVIDIA Dynamo</text>
+<rect x="552.0" y="158.0" width="120.0" height="36.0" rx="6" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.3" ></rect>
+<text x="612.0" y="181.0" font-size="12.5" fill="#191919" text-anchor="middle" >AIBrix</text>
+<rect x="678.0" y="158.0" width="120.0" height="36.0" rx="6" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.3" ></rect>
+<text x="738.0" y="181.0" font-size="12.5" fill="#191919" text-anchor="middle" >Production Stack</text>
+<rect x="804.0" y="158.0" width="120.0" height="36.0" rx="6" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.3" ></rect>
+<text x="864.0" y="181.0" font-size="12.5" fill="#191919" text-anchor="middle" >Ray Serve</text>
+<rect x="28.0" y="212.0" width="904.0" height="56.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="42.0" y="236.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Which machines belong together?</text>
+<text x="42.0" y="254.0" font-size="12" fill="#555555" text-anchor="start" >start, place and restart as one</text>
+<rect x="300.0" y="222.0" width="150.0" height="36.0" rx="6" fill="#ffffff" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="375.0" y="245.0" font-size="12.5" fill="#191919" text-anchor="middle" >LeaderWorkerSet</text>
+<rect x="456.0" y="222.0" width="150.0" height="36.0" rx="6" fill="#ffffff" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="531.0" y="245.0" font-size="12.5" fill="#191919" text-anchor="middle" >Grove</text>
+<rect x="28.0" y="276.0" width="904.0" height="56.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.4" ></rect>
+<text x="42.0" y="300.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >The arithmetic</text>
+<text x="42.0" y="318.0" font-size="12" fill="#555555" text-anchor="start" >engines</text>
+<rect x="300.0" y="286.0" width="150.0" height="36.0" rx="6" fill="#ffffff" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="375.0" y="309.0" font-size="12.5" fill="#191919" text-anchor="middle" >vLLM</text>
+<rect x="456.0" y="286.0" width="150.0" height="36.0" rx="6" fill="#ffffff" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="531.0" y="309.0" font-size="12.5" fill="#191919" text-anchor="middle" >SGLang</text>
+<rect x="612.0" y="286.0" width="150.0" height="36.0" rx="6" fill="#ffffff" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="687.0" y="309.0" font-size="12.5" fill="#191919" text-anchor="middle" >TensorRT-LLM</text>
+<text x="28.0" y="360.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: documentation of the projects, December 2026. Dynamo also reaches one floor up and one down. The floors are our simplification.</text>
+</svg>

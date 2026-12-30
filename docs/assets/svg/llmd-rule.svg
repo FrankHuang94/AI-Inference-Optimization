@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Stay with the holder until it is 18 seconds behind</title>
+<desc id="d">First sort the servers into those that hold at least 80 percent of the text and the rest. Then compare the shortest wait in each group. If the holders are over 18 seconds slower, all servers may bid.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker><marker id="a008a17" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008a17"/></marker><marker id="aec4647" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ec4647"/></marker></defs>
+<rect width="960" height="372" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Stay with the server that knows the text, until it is 18 seconds behind</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >The recommended rule in three questions</text>
+<rect x="28.0" y="92.0" width="262.0" height="84.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="159.0" y="120.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >1. Who holds 80% of the text?</text>
+<text x="159.0" y="140.1" font-size="12.5" fill="#555555" text-anchor="middle" >counted in blocks of 64 tokens from the</text>
+<text x="159.0" y="156.6" font-size="12.5" fill="#555555" text-anchor="middle" >start</text>
+<rect x="348.0" y="92.0" width="262.0" height="84.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="479.0" y="120.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >2. How long is the wait?</text>
+<text x="479.0" y="140.1" font-size="12.5" fill="#555555" text-anchor="middle" >unread tokens there, divided by 15,928</text>
+<text x="479.0" y="156.6" font-size="12.5" fill="#555555" text-anchor="middle" >a second</text>
+<rect x="668.0" y="92.0" width="264.0" height="84.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="800.0" y="119.5" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >3. Over 18 seconds longer than</text>
+<text x="800.0" y="137.1" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >at the others?</text>
+<text x="800.0" y="157.1" font-size="12.5" fill="#555555" text-anchor="middle" >compare the best of both groups</text>
+<path d="M292.0,134.0 L345.0,134.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<path d="M612.0,134.0 L665.0,134.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<path d="M740.0,178.0 L610.0,236.0" fill="none" stroke="#008a17" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<path d="M850.0,178.0 L850.0,236.0" fill="none" stroke="#ec4647" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#aec4647)" />
+<text x="646.0" y="200.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >no</text>
+<text x="862.0" y="212.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >yes</text>
+<rect x="348.0" y="240.0" width="290.0" height="64.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="493.0" y="266.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Stay with the holders</text>
+<text x="493.0" y="286.4" font-size="12.5" fill="#555555" text-anchor="middle" >of these, the one with the least to read</text>
+<rect x="668.0" y="240.0" width="264.0" height="64.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.6" ></rect>
+<text x="800.0" y="258.1" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Forget the notes</text>
+<text x="800.0" y="278.1" font-size="12.5" fill="#555555" text-anchor="middle" >of all servers, the one with the least to</text>
+<text x="800.0" y="294.6" font-size="12.5" fill="#555555" text-anchor="middle" >read</text>
+<text x="28.0" y="252.0" font-size="12.5" fill="#555555" text-anchor="start" >The number 15,928 was measured for one</text>
+<text x="28.0" y="268.5" font-size="12.5" fill="#555555" text-anchor="start" >model on two H100 chips. For any other pair it</text>
+<text x="28.0" y="285.0" font-size="12.5" fill="#555555" text-anchor="start" >must be measured.</text>
+<text x="28.0" y="360.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: llm-d v1.1.0 (commit 733f17d) and llm-d-router v1.1.0 (commit 16d145f), December 2026: prefixcacheaffinity/plugin.go lines 143 to 149 and 290 to 333.</text>
+</svg>

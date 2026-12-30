@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Ten steps of a cache-aware router</title>
+<desc id="d">Three servers. For each new chat the router adds up reading and memory and picks the lowest price.</desc>
+<defs></defs>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Follow the notes, unless their owner is busy</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each new chat is priced on three servers. Blue: to be read. Green: in use. The lowest sum wins</text>
+<rect x="28.0" y="84.0" width="904.0" height="66.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="122.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700" >Server A</text>
+<rect x="28.0" y="160.0" width="904.0" height="66.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="198.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700" >Server B</text>
+<rect x="28.0" y="236.0" width="904.0" height="66.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="274.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700" >Server C</text>
+<rect x="28.0" y="316.0" width="12.0" height="12.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="46.0" y="326.0" font-size="12.5" fill="#555555" text-anchor="start" >still to be read, minus what is found</text>
+<rect x="279.6" y="316.0" width="12.0" height="12.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="297.6" y="326.0" font-size="12.5" fill="#555555" text-anchor="start" >in use by running answers</text>
+<rect x="474.2" y="316.0" width="12.0" height="12.0" rx="3" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="492.2" y="326.0" font-size="12.5" fill="#555555" text-anchor="start" >chosen</text>
+<g opacity="1"><animate attributeName="opacity" calcMode="discrete" dur="28s" repeatCount="indefinite" values="1;0;0;0;0;0;0;0;0;0" keyTimes="0.00000;0.10000;0.20000;0.30000;0.40000;0.50000;0.60000;0.70000;0.80000;0.90000"/>
+<rect x="818.0" y="20.0" width="114.0" height="28.0" rx="14" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="875.0" y="39.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 1 of 10</text>
+<rect x="140.0" y="98.0" width="72.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="215.0" y="98.0" width="72.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="300.0" y="123.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >6 + 6 = 12</text>
+<rect x="836.0" y="101.0" width="82.0" height="32.0" rx="6" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="877.0" y="122.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >chosen</text>
+<rect x="140.0" y="174.0" width="72.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="215.0" y="174.0" width="72.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="300.0" y="199.0" font-size="14" fill="#191919" text-anchor="start" >6 + 6 = 12</text>
+<rect x="140.0" y="250.0" width="72.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="215.0" y="250.0" width="72.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="300.0" y="275.0" font-size="14" fill="#191919" text-anchor="start" >6 + 6 = 12</text>
+<rect x="28.0" y="350.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="372.0" font-size="13.5" fill="#191919" text-anchor="start" >Chat 1 arrives. All servers are empty, so all cost the same. A gets it.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="28s" repeatCount="indefinite" values="0;1;0;0;0;0;0;0;0;0" keyTimes="0.00000;0.10000;0.20000;0.30000;0.40000;0.50000;0.60000;0.70000;0.80000;0.90000"/>
+<rect x="818.0" y="20.0" width="114.0" height="28.0" rx="14" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="875.0" y="39.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 2 of 10</text>
+<rect x="140.0" y="98.0" width="72.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="215.0" y="98.0" width="72.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="140.0" y="174.0" width="72.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="215.0" y="174.0" width="72.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="140.0" y="250.0" width="72.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="215.0" y="250.0" width="72.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="28.0" y="350.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="372.0" font-size="13.5" fill="#191919" text-anchor="start" >Chat 1 has its first word. A reports six stored blocks.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="28s" repeatCount="indefinite" values="0;0;1;0;0;0;0;0;0;0" keyTimes="0.00000;0.10000;0.20000;0.30000;0.40000;0.50000;0.60000;0.70000;0.80000;0.90000"/>
+<rect x="818.0" y="20.0" width="114.0" height="28.0" rx="14" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="875.0" y="39.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 3 of 10</text>
+<rect x="140.0" y="98.0" width="24.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="167.0" y="98.0" width="96.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="276.0" y="123.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >2 + 8 = 10</text>
+<rect x="836.0" y="101.0" width="82.0" height="32.0" rx="6" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="877.0" y="122.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >chosen</text>
+<rect x="140.0" y="174.0" width="72.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="215.0" y="174.0" width="72.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="300.0" y="199.0" font-size="14" fill="#191919" text-anchor="start" >6 + 6 = 12</text>
+<rect x="140.0" y="250.0" width="72.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="215.0" y="250.0" width="72.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="300.0" y="275.0" font-size="14" fill="#191919" text-anchor="start" >6 + 6 = 12</text>
+<rect x="28.0" y="350.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="372.0" font-size="13.5" fill="#191919" text-anchor="start" >Chat 2 opens with the same four blocks. A has them, so A is cheaper.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="28s" repeatCount="indefinite" values="0;0;0;1;0;0;0;0;0;0" keyTimes="0.00000;0.10000;0.20000;0.30000;0.40000;0.50000;0.60000;0.70000;0.80000;0.90000"/>
+<rect x="818.0" y="20.0" width="114.0" height="28.0" rx="14" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="875.0" y="39.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 4 of 10</text>
+<rect x="140.0" y="98.0" width="216.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="359.0" y="98.0" width="288.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="660.0" y="123.0" font-size="14" fill="#191919" text-anchor="start" >18 + 24 = 42</text>
+<rect x="140.0" y="174.0" width="192.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="335.0" y="174.0" width="192.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="540.0" y="199.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >16 + 16 = 32</text>
+<rect x="836.0" y="177.0" width="82.0" height="32.0" rx="6" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="877.0" y="198.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >chosen</text>
+<rect x="140.0" y="250.0" width="192.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="335.0" y="250.0" width="192.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="540.0" y="275.0" font-size="14" fill="#191919" text-anchor="start" >16 + 16 = 32</text>
+<rect x="28.0" y="350.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="372.0" font-size="13.5" fill="#191919" text-anchor="start" >A document of 16 blocks. Nobody knows it, and A is busy. B gets it.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="28s" repeatCount="indefinite" values="0;0;0;0;1;0;0;0;0;0" keyTimes="0.00000;0.10000;0.20000;0.30000;0.40000;0.50000;0.60000;0.70000;0.80000;0.90000"/>
+<rect x="818.0" y="20.0" width="114.0" height="28.0" rx="14" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="875.0" y="39.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 5 of 10</text>
+<rect x="140.0" y="98.0" width="216.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="359.0" y="98.0" width="288.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="140.0" y="174.0" width="192.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="335.0" y="174.0" width="192.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="140.0" y="250.0" width="192.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="335.0" y="250.0" width="192.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="28.0" y="350.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="372.0" font-size="13.5" fill="#191919" text-anchor="start" >Chat 2 has its first word. Chat 1 ends, but its blocks stay on A.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="28s" repeatCount="indefinite" values="0;0;0;0;0;1;0;0;0;0" keyTimes="0.00000;0.10000;0.20000;0.30000;0.40000;0.50000;0.60000;0.70000;0.80000;0.90000"/>
+<rect x="818.0" y="20.0" width="114.0" height="28.0" rx="14" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="875.0" y="39.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 6 of 10</text>
+<rect x="140.0" y="98.0" width="24.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="167.0" y="98.0" width="120.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="300.0" y="123.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >2 + 10 = 12</text>
+<rect x="836.0" y="101.0" width="82.0" height="32.0" rx="6" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="877.0" y="122.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >chosen</text>
+<rect x="140.0" y="174.0" width="288.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="431.0" y="174.0" width="288.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="732.0" y="199.0" font-size="14" fill="#191919" text-anchor="start" >24 + 24 = 48</text>
+<rect x="140.0" y="250.0" width="96.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="239.0" y="250.0" width="96.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="348.0" y="275.0" font-size="14" fill="#191919" text-anchor="start" >8 + 8 = 16</text>
+<rect x="28.0" y="350.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="372.0" font-size="13.5" fill="#191919" text-anchor="start" >Chat 1 comes back, longer. A finds six of its eight blocks.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="28s" repeatCount="indefinite" values="0;0;0;0;0;0;1;0;0;0" keyTimes="0.00000;0.10000;0.20000;0.30000;0.40000;0.50000;0.60000;0.70000;0.80000;0.90000"/>
+<rect x="818.0" y="20.0" width="114.0" height="28.0" rx="14" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="875.0" y="39.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 7 of 10</text>
+<rect x="140.0" y="98.0" width="48.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="191.0" y="98.0" width="144.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="348.0" y="123.0" font-size="14" fill="#191919" text-anchor="start" >4 + 12 = 16</text>
+<rect x="140.0" y="174.0" width="264.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="407.0" y="174.0" width="264.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="684.0" y="199.0" font-size="14" fill="#191919" text-anchor="start" >22 + 22 = 44</text>
+<rect x="140.0" y="250.0" width="72.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="215.0" y="250.0" width="72.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="300.0" y="275.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >6 + 6 = 12</text>
+<rect x="836.0" y="253.0" width="82.0" height="32.0" rx="6" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="877.0" y="274.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >chosen</text>
+<rect x="28.0" y="350.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="372.0" font-size="13.5" fill="#191919" text-anchor="start" >Chat 5 has the same opening, but A is too busy now. C reads it all.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="28s" repeatCount="indefinite" values="0;0;0;0;0;0;0;1;0;0" keyTimes="0.00000;0.10000;0.20000;0.30000;0.40000;0.50000;0.60000;0.70000;0.80000;0.90000"/>
+<rect x="818.0" y="20.0" width="114.0" height="28.0" rx="14" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="875.0" y="39.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 8 of 10</text>
+<rect x="140.0" y="98.0" width="48.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="191.0" y="98.0" width="144.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="140.0" y="174.0" width="264.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="407.0" y="174.0" width="264.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="140.0" y="250.0" width="72.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="215.0" y="250.0" width="72.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="28.0" y="350.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="372.0" font-size="13.5" fill="#191919" text-anchor="start" >All answers are finished. The blocks stay where they are.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="28s" repeatCount="indefinite" values="0;0;0;0;0;0;0;0;1;0" keyTimes="0.00000;0.10000;0.20000;0.30000;0.40000;0.50000;0.60000;0.70000;0.80000;0.90000"/>
+<rect x="818.0" y="20.0" width="114.0" height="28.0" rx="14" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="875.0" y="39.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 9 of 10</text>
+<rect x="140.0" y="98.0" width="48.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="191.0" y="98.0" width="144.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="140.0" y="174.0" width="264.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="407.0" y="174.0" width="264.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="140.0" y="250.0" width="72.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="215.0" y="250.0" width="72.0" height="38.0" rx="5" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="28.0" y="350.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="372.0" font-size="13.5" fill="#191919" text-anchor="start" >A runs short of room. Two blocks of chat 1 move to ordinary memory.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="28s" repeatCount="indefinite" values="0;0;0;0;0;0;0;0;0;1" keyTimes="0.00000;0.10000;0.20000;0.30000;0.40000;0.50000;0.60000;0.70000;0.80000;0.90000"/>
+<rect x="818.0" y="20.0" width="114.0" height="28.0" rx="14" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="875.0" y="39.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >Step 10 of 10</text>
+<rect x="140.0" y="98.0" width="6.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="149.0" y="98.0" width="72.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="234.0" y="123.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >0.5 + 6 = 6.5</text>
+<rect x="836.0" y="101.0" width="82.0" height="32.0" rx="6" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="877.0" y="122.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >chosen</text>
+<rect x="140.0" y="174.0" width="72.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="215.0" y="174.0" width="72.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="300.0" y="199.0" font-size="14" fill="#191919" text-anchor="start" >6 + 6 = 12</text>
+<rect x="140.0" y="250.0" width="24.0" height="38.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="167.0" y="250.0" width="72.0" height="38.0" rx="5" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="252.0" y="275.0" font-size="14" fill="#191919" text-anchor="start" >2 + 6 = 8</text>
+<rect x="28.0" y="350.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="372.0" font-size="13.5" fill="#191919" text-anchor="start" >Chat 1 returns. A block in ordinary memory counts three quarters.</text>
+</g>
+<text x="28.0" y="408.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: simulation in scripts/calc/dynamo_router.py with the default weights of Dynamo v1.8.0, commit 96860cc (17 December 2026). Gray: the last prices, no new chat.</text>
+</svg>

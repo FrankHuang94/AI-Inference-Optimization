@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Four ways to find out who has the notes</title>
+<desc id="d">Panels: ask all neighbors; ask one directory; the router tells; one shared shelf.</desc>
+<defs><marker id="a6a4ce2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker></defs>
+<rect width="960" height="380" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Four ways to find out who has the notes</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Purple: the question. Green: the notes</text>
+<rect x="28.0" y="76.0" width="214.0" height="264.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="40.0" y="100.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Ask every neighbor</text>
+<text x="40.0" y="118.5" font-size="12" fill="#555555" text-anchor="start" >LMCache between machines</text>
+<rect x="95.0" y="132.5" width="80.0" height="32.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="135.0" y="152.4" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >server A</text>
+<rect x="40.0" y="210.5" width="58.3" height="32.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="69.2" y="230.4" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<path d="M135.0,166.5 L69.7,207.5" fill="none" stroke="#6a4ce2" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<rect x="103.3" y="210.5" width="58.3" height="32.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="132.5" y="230.4" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >C</text>
+<path d="M135.0,166.5 L133.0,207.5" fill="none" stroke="#6a4ce2" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<rect x="166.7" y="210.5" width="58.3" height="32.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="195.8" y="230.4" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >D</text>
+<path d="M135.0,166.5 L196.3,207.5" fill="none" stroke="#6a4ce2" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="40.0" y="268.5" font-size="12.5" fill="#555555" text-anchor="start" >Simple, and no center can fail.</text>
+<text x="40.0" y="285.0" font-size="12.5" fill="#555555" text-anchor="start" >More neighbors mean more</text>
+<text x="40.0" y="301.5" font-size="12.5" fill="#555555" text-anchor="start" >questions.</text>
+<rect x="258.0" y="76.0" width="214.0" height="264.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="270.0" y="100.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Ask the directory</text>
+<text x="270.0" y="118.5" font-size="12" fill="#555555" text-anchor="start" >Mooncake, Alibaba&#x27;s Tair</text>
+<rect x="270.0" y="132.5" width="78.0" height="32.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="309.0" y="152.4" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >server A</text>
+<rect x="388.0" y="132.5" width="72.0" height="32.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="424.0" y="152.4" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >master</text>
+<rect x="325.0" y="210.5" width="80.0" height="32.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="365.0" y="230.4" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >server C</text>
+<path d="M348.0,148.5 L385.0,148.5" fill="none" stroke="#6a4ce2" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<path d="M349.0,208.5 L310.0,167.5" fill="none" stroke="#00b894" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#a00b894)" />
+<text x="270.0" y="268.5" font-size="12.5" fill="#555555" text-anchor="start" >One question. If the directory</text>
+<text x="270.0" y="285.0" font-size="12.5" fill="#555555" text-anchor="start" >stops, the whole pool pauses.</text>
+<rect x="488.0" y="76.0" width="214.0" height="264.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="500.0" y="100.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >The router tells you</text>
+<text x="500.0" y="118.5" font-size="12" fill="#555555" text-anchor="start" >NVIDIA&#x27;s KVCR</text>
+<rect x="555.0" y="132.5" width="80.0" height="32.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="595.0" y="152.4" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >router</text>
+<rect x="500.0" y="210.5" width="80.0" height="32.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="540.0" y="230.4" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >server A</text>
+<rect x="610.0" y="210.5" width="80.0" height="32.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="650.0" y="230.4" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >server C</text>
+<path d="M581.0,166.5 L540.0,207.5" fill="none" stroke="#6a4ce2" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<path d="M608.0,226.5 L583.0,226.5" fill="none" stroke="#00b894" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#a00b894)" />
+<text x="500.0" y="268.5" font-size="12.5" fill="#555555" text-anchor="start" >No question at all. It works only</text>
+<text x="500.0" y="285.0" font-size="12.5" fill="#555555" text-anchor="start" >with a router that keeps a list.</text>
+<rect x="718.0" y="76.0" width="214.0" height="264.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="730.0" y="100.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Go to the shared shelf</text>
+<text x="730.0" y="118.5" font-size="12" fill="#555555" text-anchor="start" >DeepSeek with its file system</text>
+<rect x="730.0" y="132.5" width="80.0" height="32.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="770.0" y="152.4" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >server A</text>
+<rect x="840.0" y="132.5" width="80.0" height="32.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="880.0" y="152.4" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >server C</text>
+<rect x="744.0" y="210.5" width="162.0" height="32.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="825.0" y="230.4" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >shared files</text>
+<path d="M790.0,207.5 L770.0,167.5" fill="none" stroke="#00b894" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#a00b894)" />
+<path d="M880.0,166.5 L860.0,207.5" fill="none" stroke="#00b894" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#a00b894)" />
+<text x="730.0" y="268.5" font-size="12.5" fill="#555555" text-anchor="start" >The name is the path. It needs</text>
+<text x="730.0" y="285.0" font-size="12.5" fill="#555555" text-anchor="start" >fast storage and somebody</text>
+<text x="730.0" y="301.5" font-size="12.5" fill="#555555" text-anchor="start" >who cleans up.</text>
+<text x="28.0" y="368.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: code and documentation of LMCache 0.6.0, commit c6a810d, Mooncake v0.3.14, commit e1ea5d3, KVCR 0.2.1 and DeepSeek&#x27;s DeepInfer, December 2026.</text>
+</svg>

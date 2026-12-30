@@ -98,6 +98,7 @@ It breaks on the ratio. In a package it is fixed at design time. Here the mix of
 
 ## Related pages
 
+- [3.4 NVIDIA Dynamo](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md) and [3.5 llm-d](../../part-3-frameworks/deep-dives/3.05-llm-d.md), which run such splits
 - [2.8 Splitting prefill from decode](../cards/2.08-prefill-decode-split.md)
 - [1.1 Prefill and decode](../../part-1-foundations/1.1-prefill-and-decode.md)
 - [The cache as the center of the system](09-mooncake.md)

@@ -3,7 +3,7 @@
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="280.8pt" viewBox="0 0 691.2 280.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
 <title>Four months to the first engine, 22 to vLLM, and still off in most</title>
-<desc>Paper (Pensieve): month 0; TensorRT-LLM: month 4; SGLang: month 14; vLLM; five days later on by default in llama.cpp: month 22; Disk tiers in vLLM: month 30</desc>
+<desc>Paper (Pensieve): month 0; TensorRT-LLM: month 4; SGLang: month 15; vLLM; five days later on by default in llama.cpp: month 22; Disk tiers in vLLM: month 30</desc>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -36,8 +36,8 @@ L 134.594016 166.5144
 " clip-path="url(#p31642ca61e)" style="fill: none; stroke: #a9a9a9; stroke-linecap: round"/>
    </g>
    <g id="line2d_3">
-    <path d="M 334.583105 148.824
-L 334.583105 131.1336
+    <path d="M 350.371718 148.824
+L 350.371718 131.1336
 " clip-path="url(#p31642ca61e)" style="fill: none; stroke: #a9a9a9; stroke-linecap: round"/>
    </g>
    <g id="line2d_4">
@@ -583,12 +583,12 @@ z
    </g>
    <g id="PathCollection_3">
     <g clip-path="url(#p31642ca61e)">
-     <use xlink:href="#m252fabdea2" x="334.583105" y="148.824" style="fill: #008a17; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m252fabdea2" x="350.371718" y="148.824" style="fill: #008a17; stroke: #ffffff; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="text_3">
     <!-- SGLang -->
-    <g style="fill: #191919" transform="translate(314.379629 111.419163) scale(0.105 -0.105)">
+    <g style="fill: #191919" transform="translate(330.168241 111.419163) scale(0.105 -0.105)">
      <defs>
       <path id="DejaVuSans-36" d="M 3425 4513
 L 3425 3897
@@ -688,8 +688,8 @@ z
      <use xlink:href="#DejaVuSans-51" transform="translate(257.96875 0)"/>
      <use xlink:href="#DejaVuSans-4a" transform="translate(321.34375 0)"/>
     </g>
-    <!-- month 14 -->
-    <g style="fill: #191919" transform="translate(309.195254 124.022034) scale(0.105 -0.105)">
+    <!-- month 15 -->
+    <g style="fill: #191919" transform="translate(324.983866 124.022034) scale(0.105 -0.105)">
      <defs>
       <path id="DejaVuSans-14" d="M 794 531
 L 1825 531
@@ -705,6 +705,31 @@ L 794 0
 L 794 531
 z
 " transform="scale(0.015625)"/>
+      <path id="DejaVuSans-18" d="M 691 4666
+L 3169 4666
+L 3169 4134
+L 1269 4134
+L 1269 2991
+Q 1406 3038 1543 3061
+Q 1681 3084 1819 3084
+Q 2600 3084 3056 2656
+Q 3513 2228 3513 1497
+Q 3513 744 3044 326
+Q 2575 -91 1722 -91
+Q 1428 -91 1123 -41
+Q 819 9 494 109
+L 494 744
+Q 775 591 1075 516
+Q 1375 441 1709 441
+Q 2250 441 2565 725
+Q 2881 1009 2881 1497
+Q 2881 1984 2565 2268
+Q 2250 2553 1709 2553
+Q 1456 2553 1204 2497
+Q 953 2441 691 2322
+L 691 4666
+z
+" transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#DejaVuSans-50"/>
      <use xlink:href="#DejaVuSans-52" transform="translate(97.40625 0)"/>
@@ -713,7 +738,7 @@ z
      <use xlink:href="#DejaVuSans-4b" transform="translate(261.171875 0)"/>
      <use xlink:href="#DejaVuSans-3" transform="translate(324.546875 0)"/>
      <use xlink:href="#DejaVuSans-14" transform="translate(356.328125 0)"/>
-     <use xlink:href="#DejaVuSans-17" transform="translate(419.953125 0)"/>
+     <use xlink:href="#DejaVuSans-18" transform="translate(419.953125 0)"/>
     </g>
    </g>
    <g id="PathCollection_4">

@@ -1,0 +1,13 @@
+idea,first_of_three_date,first_of_three,offered_by_all_date,last_to_offer,months_first_to_last,standard_date,last_to_switch_on,months_offered_to_standard,engines_offering_of_5,engines_default_of_5,off_in
+continuous batching,2023-06-20,vLLM,2024-01-16,SGLang,6.9,2024-04-11,TensorRT-LLM,2.8,5,5,
+paged cache,2023-06-20,vLLM,2024-01-16,SGLang,6.9,2024-01-16,SGLang,0.0,4,4,
+automatic prefix reuse,2023-12-20,TensorRT-LLM,2024-03-31,vLLM,3.4,2025-03-18,vLLM,11.6,5,5,
+chunked reading,2024-02-29,TensorRT-LLM,2024-07-30,SGLang,5.0,,,,5,4,TensorRT-LLM
+quantized weights,2023-09-28,vLLM,2024-01-16,SGLang,3.6,2025-01-30,TensorRT-LLM,12.5,5,5,
+guided output,2024-01-16,SGLang,2024-12-24,TensorRT-LLM,11.3,,,,5,4,TensorRT-LLM
+speculative decoding,2024-02-29,TensorRT-LLM,2025-01-05,SGLang,10.2,,,,5,0,vLLM; SGLang; TensorRT-LLM
+overlap of CPU and GPU work,2024-10-19,SGLang,2025-07-25,vLLM,9.2,2026-01-20,vLLM,5.9,3,3,
+split of reading and writing,2024-09-30,TensorRT-LLM,2025-04-15,SGLang,6.5,,,,3,0,vLLM; SGLang; TensorRT-LLM
+cache offload to ordinary memory,2024-04-11,TensorRT-LLM,2025-10-04,vLLM,17.8,,,,4,1,vLLM; SGLang; TensorRT-LLM
+wide expert groups,2023-12-20,TensorRT-LLM,2025-03-18,vLLM,14.9,,,,3,0,vLLM; SGLang; TensorRT-LLM
+reporting the cache to routers,2024-12-04,TensorRT-LLM,2025-05-28,vLLM,5.7,,,,3,0,vLLM; SGLang; TensorRT-LLM

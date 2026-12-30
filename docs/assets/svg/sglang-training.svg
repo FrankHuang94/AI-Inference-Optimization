@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The engine inside a training loop</title>
+<desc id="d">A model writes answers in SGLang. A judge scores them. A training program changes the weights. The new weights go back to SGLang without a restart.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker><marker id="a6a4ce2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker></defs>
+<rect width="960" height="300" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Training by trial: most of the time is spent writing answers</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Why programs that train models contain an inference engine</text>
+<rect x="28.0" y="92.0" width="202.0" height="84.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="129.0" y="120.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >1. Write</text>
+<text x="129.0" y="140.1" font-size="12.5" fill="#555555" text-anchor="middle" >SGLang writes thousands of</text>
+<text x="129.0" y="156.6" font-size="12.5" fill="#555555" text-anchor="middle" >answers</text>
+<rect x="262.0" y="92.0" width="202.0" height="84.0" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
+<text x="363.0" y="120.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >2. Judge</text>
+<text x="363.0" y="140.1" font-size="12.5" fill="#555555" text-anchor="middle" >a program or a model gives</text>
+<text x="363.0" y="156.6" font-size="12.5" fill="#555555" text-anchor="middle" >points</text>
+<path d="M232.0,134.0 L259.0,134.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="496.0" y="92.0" width="202.0" height="84.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="597.0" y="120.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >3. Learn</text>
+<text x="597.0" y="140.1" font-size="12.5" fill="#555555" text-anchor="middle" >the training program changes</text>
+<text x="597.0" y="156.6" font-size="12.5" fill="#555555" text-anchor="middle" >the weights</text>
+<path d="M466.0,134.0 L493.0,134.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="730.0" y="92.0" width="202.0" height="84.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="831.0" y="120.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >4. Swap</text>
+<text x="831.0" y="140.1" font-size="12.5" fill="#555555" text-anchor="middle" >new weights enter the engine</text>
+<text x="831.0" y="156.6" font-size="12.5" fill="#555555" text-anchor="middle" >without a restart</text>
+<path d="M700.0,134.0 L727.0,134.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<path d="M831,178 L831,214 L129,214 L129,179" fill="none" stroke="#6a4ce2" stroke-width="2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="480.0" y="236.0" font-size="13" fill="#555555" text-anchor="middle" >again, thousands of times</text>
+<text x="28.0" y="288.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: SGLang v1.0.1, commit 48602b7 (18 December 2026): docs on reinforcement learning; READMEs of slime, Miles and AReaL, 2025 and 2026. Schematic.</text>
+</svg>

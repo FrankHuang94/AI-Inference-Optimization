@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data/visuals.csv"
 COLS = ["visual_id", "page", "file", "kind", "script", "takeaway", "sources", "as_of", "viewed", "viewed_hash"]
 IMG = re.compile(r"!\[[^\]]*\]\(([^)\s]+)\)|^```mermaid\n.*?^```", re.S | re.M)
-scripts = {p.relative_to(ROOT).as_posix(): p.read_text() for p in (ROOT / "scripts/viz").glob("*.py") if p.name not in ("svgkit.py", "chartkit.py", "palette.py", "timeline.py", "story_kit.py")}
+scripts = {p.relative_to(ROOT).as_posix(): p.read_text() for p in (ROOT / "scripts/viz").glob("*.py") if p.name not in ("svgkit.py", "chartkit.py", "palette.py", "timeline.py", "story_kit.py", "engine_kit.py")}
 
 
 def clean(s):

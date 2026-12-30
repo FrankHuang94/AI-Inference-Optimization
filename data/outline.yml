@@ -401,7 +401,7 @@ pages:
   path: docs/part-3-frameworks/3.00-history.md
   target_words: 4000
   session: 6
-  status: planned
+  status: final
 - id: '3.1'
   part: 3
   type: framework_deep_dive
@@ -417,7 +417,7 @@ pages:
   path: docs/part-3-frameworks/deep-dives/3.02-sglang.md
   target_words: 3000
   session: 6
-  status: planned
+  status: final
 - id: '3.3'
   part: 3
   type: framework_deep_dive
@@ -425,7 +425,7 @@ pages:
   path: docs/part-3-frameworks/deep-dives/3.03-tensorrt-llm.md
   target_words: 3000
   session: 6
-  status: planned
+  status: final
 - id: '3.4'
   part: 3
   type: framework_deep_dive
@@ -433,7 +433,7 @@ pages:
   path: docs/part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md
   target_words: 3000
   session: 6
-  status: planned
+  status: final
 - id: '3.5'
   part: 3
   type: framework_deep_dive
@@ -441,7 +441,7 @@ pages:
   path: docs/part-3-frameworks/deep-dives/3.05-llm-d.md
   target_words: 3000
   session: 6
-  status: planned
+  status: final
 - id: '3.6'
   part: 3
   type: framework_deep_dive
@@ -449,7 +449,7 @@ pages:
   path: docs/part-3-frameworks/deep-dives/3.06-cache-layer.md
   target_words: 3000
   session: 6
-  status: planned
+  status: final
 - id: '3.7'
   part: 3
   type: framework_deep_dive
@@ -457,7 +457,7 @@ pages:
   path: docs/part-3-frameworks/deep-dives/3.07-llama-cpp-local.md
   target_words: 3000
   session: 6
-  status: planned
+  status: final
 - id: '3.8'
   part: 3
   type: layer_chapter
@@ -537,7 +537,7 @@ pages:
   path: docs/part-3-frameworks/3.17-tiny-engine.md
   target_words: 3000
   session: 6
-  status: planned
+  status: final
 - id: '3.18'
   part: 3
   type: page

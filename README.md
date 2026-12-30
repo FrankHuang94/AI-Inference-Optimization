@@ -41,6 +41,14 @@ A visual, sourced knowledge base. Software comes first: techniques, engines, fra
 | [AI-written software](docs/part-2-techniques/cards/2.16-ai-written-inference.md) | Can a model write the code that makes models fast? |
 | [How techniques combine](docs/part-2-techniques/2.17-how-techniques-combine.md) | If one trick gives 2 times and another 3, is that 6? |
 | [vLLM](docs/part-3-frameworks/deep-dives/3.01-vllm.md) | How is the most widely used open engine built, and who really controls it? |
+| [How inference software developed](docs/part-3-frameworks/3.00-history.md) | Which engine took what from which other one, and when did each idea become standard? |
+| [SGLang](docs/part-3-frameworks/deep-dives/3.02-sglang.md) | How did a language for prompts turn into vLLM's closest rival? |
+| [TensorRT-LLM](docs/part-3-frameworks/deep-dives/3.03-tensorrt-llm.md) | Why did NVIDIA's paid product drop NVIDIA's own engine? |
+| [NVIDIA Dynamo](docs/part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md) | What sits above the engine, and why is almost all of it off by default? |
+| [llm-d](docs/part-3-frameworks/deep-dives/3.05-llm-d.md) | How long should a request wait for the server that already knows its text? |
+| [The cache layer](docs/part-3-frameworks/deep-dives/3.06-cache-layer.md) | Why is naming a piece of memory harder than moving it? |
+| [llama.cpp](docs/part-3-frameworks/deep-dives/3.07-llama-cpp-local.md) | How does one free program run models on almost any machine? |
+| [Build a tiny engine](docs/part-3-frameworks/3.17-tiny-engine.md) | What does each idea do when you switch it on, in about 500 lines? |
 | [Baseten](docs/part-4-companies/deep-dives/baseten.md) | What does an inference company priced at $26B to $30B own that a rival could not copy? |
 
 ## The stories: twelve ideas that made inference cheap
@@ -99,7 +107,7 @@ Revenue always states its type, date and speaker. Reported deals are not called 
 | 0 | Start here | 3 of 3 | 5,500 |
 | 1 | Foundations | 5 of 5 | 9,500 |
 | 2 | Optimization techniques ★ | 40 of 40 | 81,700 |
-| 3 | Frameworks and software systems ★ | 1 of 25 | 60,000 |
+| 3 | Frameworks and software systems ★ | 9 of 25 | 60,000 |
 | 4 | Company landscape ★ | 1 of 35 | 66,100 |
 | 5 | Economics | 0 of 6 | 7,800 |
 | 6 | Synthesis | 0 of 5 | 7,000 |
@@ -122,7 +130,7 @@ Download a page and open it in a browser. All of them work offline.
 - [technique-stacking calculator](docs/interactive/technique-stacking-calculator.html)
 - [breakthrough timeline](docs/interactive/breakthrough-timeline.html)
 
-Seven small [labs](labs) in Python run on a laptop CPU in seconds and check the same formulas: [roofline](labs/roofline/README.md), [KV cache](labs/kv-cache/README.md), [batching](labs/batching/README.md), [prefix cache](labs/prefix-cache/README.md), [speculative decoding](labs/speculative-decoding/README.md), [prefill and decode split](labs/prefill-decode-split/README.md) and [technique stacking](labs/technique-stacking/README.md).
+Eight small [labs](labs) in Python run on a laptop CPU. The [tiny engine](labs/tiny-engine/README.md) runs a real open model. Seven others take seconds and check the same formulas: [roofline](labs/roofline/README.md), [KV cache](labs/kv-cache/README.md), [batching](labs/batching/README.md), [prefix cache](labs/prefix-cache/README.md), [speculative decoding](labs/speculative-decoding/README.md), [prefill and decode split](labs/prefill-decode-split/README.md) and [technique stacking](labs/technique-stacking/README.md).
 
 ## The data
 

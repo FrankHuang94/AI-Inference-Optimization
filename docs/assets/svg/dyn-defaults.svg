@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 356" width="960" height="356" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">What is on by default</title>
+<desc id="d">Of seven functions of Dynamo only the frontend is on. Requests are dealt out in turn. Cache-aware routing, reports, split, planner, restart and queueing are off.</desc>
+<defs></defs>
+<rect width="960" height="356" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >With every default on, Dynamo is a fast front desk that deals requests out in turn</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each gain must be switched on</text>
+<rect x="28.0" y="84.0" width="52.0" height="24.0" rx="12" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<circle cx="68.0" cy="96.0" r="9" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<text x="96.0" y="101.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Spread requests over servers, in turn</text>
+<text x="470.0" y="101.0" font-size="13" fill="#555555" text-anchor="start" >on</text>
+<rect x="28.0" y="117.0" width="52.0" height="24.0" rx="12" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<circle cx="40.0" cy="129.0" r="9" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<text x="96.0" y="134.0" font-size="14" fill="#191919" text-anchor="start" >Send a chat to the server that knows it</text>
+<text x="470.0" y="134.0" font-size="13" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >--router-mode kv</text>
+<rect x="28.0" y="150.0" width="52.0" height="24.0" rx="12" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<circle cx="40.0" cy="162.0" r="9" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<text x="96.0" y="167.0" font-size="14" fill="#191919" text-anchor="start" >Let engines report what they hold</text>
+<text x="470.0" y="167.0" font-size="13" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >--kv-events-config on every engine</text>
+<rect x="28.0" y="183.0" width="52.0" height="24.0" rx="12" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<circle cx="40.0" cy="195.0" r="9" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<text x="96.0" y="200.0" font-size="14" fill="#191919" text-anchor="start" >Read and write on different chips</text>
+<text x="470.0" y="200.0" font-size="13" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >--disaggregation-mode</text>
+<rect x="28.0" y="216.0" width="52.0" height="24.0" rx="12" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<circle cx="40.0" cy="228.0" r="9" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<text x="96.0" y="233.0" font-size="14" fill="#191919" text-anchor="start" >Add and remove servers</text>
+<text x="470.0" y="233.0" font-size="13" fill="#555555" text-anchor="start" >deploy the planner</text>
+<rect x="28.0" y="249.0" width="52.0" height="24.0" rx="12" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<circle cx="40.0" cy="261.0" r="9" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<text x="96.0" y="266.0" font-size="14" fill="#191919" text-anchor="start" >Restart an answer after a crash</text>
+<text x="470.0" y="266.0" font-size="13" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >--migration-limit 3</text>
+<rect x="28.0" y="282.0" width="52.0" height="24.0" rx="12" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<circle cx="40.0" cy="294.0" r="9" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<text x="96.0" y="299.0" font-size="14" fill="#191919" text-anchor="start" >Make new requests wait when all are full</text>
+<text x="470.0" y="299.0" font-size="13" fill="#555555" text-anchor="start" >a threshold in the policy file</text>
+<text x="28.0" y="330.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Dynamo v1.8.0, commit 96860cc (17 December 2026): groups/router_args.py line 412, vllm/args.py lines 677 to 698, frontend_args.py line 696, planner</text>
+<text x="28.0" y="344.0" font-size="11" fill="#8a8a8a" text-anchor="start" >configuration.</text>
+</svg>

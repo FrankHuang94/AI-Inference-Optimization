@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 474" width="960" height="474" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Dynamo is everything around the engine, and nothing inside it</title>
+<desc id="d">Bands: frontend with router; readers and writers with engines; transfer of notes; planner and Kubernetes.</desc>
+<defs><marker id="a6a4ce2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker></defs>
+<rect width="960" height="474" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Dynamo is everything around the engine, and nothing inside it</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >One model on several servers, with reading split from writing</text>
+<rect x="28.0" y="80.0" width="904.0" height="92.7" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="42.0" y="122.8" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Frontend</text>
+<text x="42.0" y="141.0" font-size="12" fill="#555555" text-anchor="start" >Rust</text>
+<rect x="212.0" y="90.0" width="168.0" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="296.0" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Web server</text>
+<text x="296.0" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >text to tokens happens</text>
+<text x="296.0" y="148.2" font-size="12" fill="#555555" text-anchor="middle" >here</text>
+<rect x="392.0" y="90.0" width="168.0" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="476.0" y="120.8" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Router</text>
+<text x="476.0" y="140.3" font-size="12" fill="#555555" text-anchor="middle" >picks the server</text>
+<rect x="572.0" y="90.0" width="168.0" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="656.0" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Index</text>
+<text x="656.0" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >which server holds which</text>
+<text x="656.0" y="148.2" font-size="12" fill="#555555" text-anchor="middle" >opening</text>
+<rect x="752.0" y="90.0" width="168.0" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="836.0" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Restart</text>
+<text x="836.0" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >after a crash. Off by</text>
+<text x="836.0" y="148.2" font-size="12" fill="#555555" text-anchor="middle" >default</text>
+<path d="M264.0,174.7 L264.0,212.7" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="276.0" y="198.7" font-size="12.5" fill="#555555" text-anchor="start" >tokens, over TCP</text>
+<path d="M880.0,212.7 L880.0,174.7" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="868.0" y="198.7" font-size="12.5" fill="#555555" text-anchor="end" >tokens and reports</text>
+<rect x="28.0" y="214.7" width="904.0" height="76.8" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="42.0" y="241.6" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Workers</text>
+<text x="42.0" y="259.7" font-size="12" fill="#555555" text-anchor="start" >Python or Rust beside the</text>
+<text x="42.0" y="275.6" font-size="12" fill="#555555" text-anchor="start" >engine</text>
+<rect x="212.0" y="224.7" width="228.0" height="56.8" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="326.0" y="247.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Readers</text>
+<text x="326.0" y="267.0" font-size="12" fill="#555555" text-anchor="middle" >vLLM, SGLang or TensorRT-LLM</text>
+<rect x="452.0" y="224.7" width="228.0" height="56.8" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="566.0" y="247.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >NIXL</text>
+<text x="566.0" y="267.0" font-size="12" fill="#555555" text-anchor="middle" >moves the notes over the network</text>
+<rect x="692.0" y="224.7" width="228.0" height="56.8" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="806.0" y="247.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Writers</text>
+<text x="806.0" y="267.0" font-size="12" fill="#555555" text-anchor="middle" >the same engines</text>
+<path d="M264.0,293.5 L264.0,331.5" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="276.0" y="317.5" font-size="12.5" fill="#555555" text-anchor="start" >load and queue lengths</text>
+<path d="M880.0,331.5 L880.0,293.5" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="868.0" y="317.5" font-size="12.5" fill="#555555" text-anchor="end" >more or fewer servers</text>
+<rect x="28.0" y="333.5" width="904.0" height="92.7" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="42.0" y="376.4" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Control</text>
+<text x="42.0" y="394.5" font-size="12" fill="#555555" text-anchor="start" >Python and Go</text>
+<rect x="212.0" y="343.5" width="228.0" height="72.7" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="326.0" y="374.3" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Planner</text>
+<text x="326.0" y="393.8" font-size="12" fill="#555555" text-anchor="middle" >how many readers and writers?</text>
+<rect x="452.0" y="343.5" width="228.0" height="72.7" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="566.0" y="366.4" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Operator and Grove</text>
+<text x="566.0" y="385.9" font-size="12" fill="#555555" text-anchor="middle" >start all parts of a server together,</text>
+<text x="566.0" y="401.7" font-size="12" fill="#555555" text-anchor="middle" >on Kubernetes</text>
+<rect x="692.0" y="343.5" width="228.0" height="72.7" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="806.0" y="366.4" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >AISimulate</text>
+<text x="806.0" y="385.9" font-size="12" fill="#555555" text-anchor="middle" >suggests a layout before you rent</text>
+<text x="806.0" y="401.7" font-size="12" fill="#555555" text-anchor="middle" >chips</text>
+<text x="28.0" y="462.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Dynamo v1.8.0, commit 96860cc (17 December 2026): architecture pages and source code. Batching, memory and kernels stay with the engine.</text>
+</svg>

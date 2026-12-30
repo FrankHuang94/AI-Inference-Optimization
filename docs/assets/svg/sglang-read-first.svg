@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 366" width="960" height="366" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Two ways to share a chip between readers and writers</title>
+<desc id="d">In SGLang a step reads or writes, so a new prompt stops all writers. In vLLM every step does both: writers get one token each and readers the rest.</desc>
+<defs></defs>
+<rect width="960" height="366" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >SGLang stops the writers for a new prompt. vLLM mixes both in every step</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Eight steps while two long prompts arrive. Default settings, simplified</text>
+<text x="28.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >SGLang: a step reads or writes</text>
+<rect x="28.0" y="104.0" width="107.0" height="50.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="81.0" y="134.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >write</text>
+<rect x="141.0" y="104.0" width="107.0" height="50.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="194.0" y="134.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >write</text>
+<rect x="254.0" y="104.0" width="107.0" height="50.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="307.0" y="134.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >read</text>
+<rect x="367.0" y="104.0" width="107.0" height="50.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="420.0" y="134.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >read</text>
+<rect x="480.0" y="104.0" width="107.0" height="50.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="533.0" y="134.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >write</text>
+<rect x="593.0" y="104.0" width="107.0" height="50.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="646.0" y="134.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >read</text>
+<rect x="706.0" y="104.0" width="107.0" height="50.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="759.0" y="134.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >read</text>
+<rect x="819.0" y="104.0" width="107.0" height="50.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="872.0" y="134.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >write</text>
+<text x="28.0" y="174.0" font-size="13" fill="#555555" text-anchor="start" >Prompts are read sooner. The answers stand still meanwhile.</text>
+<text x="28.0" y="212.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >vLLM: a step does both</text>
+<rect x="28.0" y="224.0" width="107.0" height="20.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="28.0" y="247.0" width="107.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<rect x="141.0" y="224.0" width="107.0" height="20.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="141.0" y="247.0" width="107.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<rect x="254.0" y="224.0" width="107.0" height="20.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="254.0" y="247.0" width="107.0" height="27.0" rx="5" fill="#257de0" stroke="#257de0" stroke-width="1.1" ></rect>
+<rect x="367.0" y="224.0" width="107.0" height="20.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="367.0" y="247.0" width="107.0" height="27.0" rx="5" fill="#257de0" stroke="#257de0" stroke-width="1.1" ></rect>
+<rect x="480.0" y="224.0" width="107.0" height="20.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="480.0" y="247.0" width="107.0" height="27.0" rx="5" fill="#257de0" stroke="#257de0" stroke-width="1.1" ></rect>
+<rect x="593.0" y="224.0" width="107.0" height="20.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="593.0" y="247.0" width="107.0" height="27.0" rx="5" fill="#257de0" stroke="#257de0" stroke-width="1.1" ></rect>
+<rect x="706.0" y="224.0" width="107.0" height="20.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="706.0" y="247.0" width="107.0" height="27.0" rx="5" fill="#257de0" stroke="#257de0" stroke-width="1.1" ></rect>
+<rect x="819.0" y="224.0" width="107.0" height="20.0" rx="5" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<rect x="819.0" y="247.0" width="107.0" height="27.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<text x="28.0" y="294.0" font-size="13" fill="#555555" text-anchor="start" >The answers never stop. Each prompt takes a little longer.</text>
+<rect x="28.0" y="312.0" width="12.0" height="12.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="46.0" y="322.0" font-size="12.5" fill="#555555" text-anchor="start" >reading prompts</text>
+<rect x="164.5" y="312.0" width="12.0" height="12.0" rx="3" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="182.5" y="322.0" font-size="12.5" fill="#555555" text-anchor="start" >writing answers</text>
+<text x="28.0" y="354.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: SGLang v1.0.1, commit 48602b7 (18 December 2026): managers/scheduler.py line 5116; vLLM v0.36.0: v1/core/sched/scheduler.py. Schematic.</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 373" width="960" height="373" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">A language that became an engine, and an engine that became a company</title>
+<desc id="d">Timeline of SGLang from October 2023 to December 2026.</desc>
+<defs></defs>
+<rect width="960" height="373" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >A language that became an engine, and an engine that became a company</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: code. Green: adoption. Red: dropped or broken. Orange: money.</text>
+<path d="M34.0,92.0 L34.0,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >9 Oct 2023</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >First commit, at Stanford and Berkeley</text>
+<circle cx="34.0" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >12 Dec 2023</text>
+<text x="50.0" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Paper: keep all notes in one tree</text>
+<circle cx="34.0" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >17 Jan 2024</text>
+<text x="50.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Public launch, as a language</text>
+<circle cx="34.0" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >25 Jul 2024</text>
+<text x="50.0" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >Now calls itself a serving framework</text>
+<circle cx="34.0" cy="277.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >22 Nov 2024</text>
+<text x="50.0" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >The chip no longer waits for the processor</text>
+<path d="M335.3,92.0 L335.3,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >3 Mar 2025</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >The paper&#x27;s queue order is switched off</text>
+<circle cx="335.3" cy="137.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >5 May 2025</text>
+<text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Rebuilds DeepSeek&#x27;s layout on 96 chips</text>
+<circle cx="335.3" cy="184.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >9 Jul 2025</text>
+<text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >A training program built on SGLang alone</text>
+<circle cx="335.3" cy="230.5" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >5 May 2026</text>
+<text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >RadixArk raises $100 million</text>
+<circle cx="335.3" cy="277.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >17 Aug 2026</text>
+<text x="351.3" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >The language is marked as no longer</text>
+<text x="351.3" y="315.5" font-size="12.5" fill="#555555" text-anchor="start" >maintained</text>
+<path d="M636.7,92.0 L636.7,252.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >28 Sep 2026</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >The tree runs in Rust by default</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >26 Oct 2026</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Cloudflare discloses a leak between</text>
+<text x="652.7" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >customers</text>
+<circle cx="636.7" cy="200.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="205.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >12 Nov 2026</text>
+<text x="652.7" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >A consortium of nine companies</text>
+<circle cx="636.7" cy="247.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="252.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >1 Dec 2026</text>
+<text x="652.7" y="269.0" font-size="12.5" fill="#555555" text-anchor="start" >Version 1.0</text>
+<text x="28.0" y="361.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv: git history, package index, project and company posts, 2023 to 2026.</text>
+</svg>

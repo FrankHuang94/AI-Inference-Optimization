@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 403" width="960" height="403" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">From a server for pictures to a system for agents</title>
+<desc id="d">Timeline of inference software from 2016 to 2026.</desc>
+<defs></defs>
+<rect width="960" height="403" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >From a server for pictures to a system for agents</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: new software. Green: opened or handed on. Red: ended. Orange: money.</text>
+<path d="M34.0,92.0 L34.0,328.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >16 Feb 2016</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >TensorFlow Serving, by Google</text>
+<circle cx="34.0" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >12 Sep 2018</text>
+<text x="50.0" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA&#x27;s Triton, for any model</text>
+<circle cx="34.0" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Jul 2019</text>
+<text x="50.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >FasterTransformer, NVIDIA&#x27;s fast kernels</text>
+<circle cx="34.0" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >8 Oct 2022</text>
+<text x="50.0" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >Hugging Face starts its own server, TGI</text>
+<circle cx="34.0" cy="277.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >12 Oct 2022</text>
+<text x="50.0" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >Hugging Face explains why it built its own</text>
+<circle cx="34.0" cy="323.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="328.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >20 Jun 2023</text>
+<text x="50.0" y="345.5" font-size="12.5" fill="#555555" text-anchor="start" >vLLM</text>
+<path d="M335.3,92.0 L335.3,328.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >28 Jul 2023</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Hugging Face restricts the license of TGI</text>
+<circle cx="335.3" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >9 Sep 2023</text>
+<text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >TensorRT-LLM</text>
+<circle cx="335.3" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >16 Jan 2024</text>
+<text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >SGLang, with vLLM inside</text>
+<circle cx="335.3" cy="230.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >27 Jan 2025</text>
+<text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >vLLM&#x27;s second engine credits five rivals</text>
+<circle cx="335.3" cy="277.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >1 Mar 2025</text>
+<text x="351.3" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >DeepSeek shows its split system</text>
+<circle cx="335.3" cy="323.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="328.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >18 Mar 2025</text>
+<text x="351.3" y="345.5" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA Dynamo</text>
+<path d="M636.7,92.0 L636.7,328.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >22 Mar 2025</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >TensorRT-LLM is opened</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >20 May 2025</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >llm-d</text>
+<circle cx="636.7" cy="184.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >5 May 2026</text>
+<text x="652.7" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >RadixArk raises $100 million</text>
+<circle cx="636.7" cy="230.5" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >14 Jul 2026</text>
+<text x="652.7" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA deletes its compiler path</text>
+<circle cx="636.7" cy="277.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >20 Oct 2026</text>
+<text x="652.7" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >DeepSeek opens its engine</text>
+<circle cx="636.7" cy="323.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="328.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >1 Dec 2026</text>
+<text x="652.7" y="345.5" font-size="12.5" fill="#555555" text-anchor="start" >SGLang 1.0</text>
+<text x="28.0" y="391.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv: git history, package index, project and company posts, 2016 to 2026.</text>
+</svg>

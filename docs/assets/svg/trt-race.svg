@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 414" width="960" height="414" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">From a compiler to a race</title>
+<desc id="d">In 2023 the engine built one file for one chip before it could start. In 2026 it loads the model and lets several programs race on the chip for each kind of step. The fastest is used.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="414" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >First a compiler chose the kernels. Now many of them race at every start</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >For multiplications and expert layers the engine tries the candidates. Attention mostly follows written rules</text>
+<text x="28.0" y="136.0" font-size="17" fill="#191919" text-anchor="start" font-weight="700" >2023</text>
+<rect x="102.0" y="100.0" width="259.3" height="64.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="231.7" y="118.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Build</text>
+<text x="231.7" y="138.0" font-size="12" fill="#555555" text-anchor="middle" >minutes to hours, on the same kind of</text>
+<text x="231.7" y="153.8" font-size="12" fill="#555555" text-anchor="middle" >chip</text>
+<rect x="387.3" y="100.0" width="259.3" height="64.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="517.0" y="126.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >One file</text>
+<text x="517.0" y="145.9" font-size="12" fill="#555555" text-anchor="middle" >for one chip and one size</text>
+<path d="M363.3,132.0 L384.3,132.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="672.7" y="100.0" width="259.3" height="64.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="802.3" y="136.4" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Run</text>
+<path d="M648.7,132.0 L669.7,132.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="28.0" y="222.0" font-size="17" fill="#191919" text-anchor="start" font-weight="700" >2026</text>
+<rect x="102.0" y="186.0" width="188.0" height="64.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="196.0" y="212.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Load</text>
+<text x="196.0" y="231.9" font-size="12" fill="#555555" text-anchor="middle" >the model as published</text>
+<rect x="316.0" y="186.0" width="188.0" height="64.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="410.0" y="204.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Race</text>
+<text x="410.0" y="224.0" font-size="12" fill="#555555" text-anchor="middle" >each candidate is timed on</text>
+<text x="410.0" y="239.8" font-size="12" fill="#555555" text-anchor="middle" >this chip</text>
+<path d="M292.0,218.0 L313.0,218.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="530.0" y="186.0" width="188.0" height="64.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="624.0" y="212.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Record</text>
+<text x="624.0" y="231.9" font-size="12" fill="#555555" text-anchor="middle" >the steps that repeat</text>
+<path d="M506.0,218.0 L527.0,218.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="744.0" y="186.0" width="188.0" height="64.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="838.0" y="222.4" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Run</text>
+<path d="M720.0,218.0 L741.0,218.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="28.0" y="288.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >One race, for one size of one step</text>
+<text x="28.0" y="318.0" font-size="12.5" fill="#555555" text-anchor="start" >program A, setting 1</text>
+<rect x="168.0" y="304.0" width="214.2" height="20.0" rx="4" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<text x="390.2" y="319.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" ></text>
+<text x="484.0" y="318.0" font-size="12.5" fill="#555555" text-anchor="start" >program A, setting 2</text>
+<rect x="624.0" y="304.0" width="156.0" height="20.0" rx="4" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<text x="788.0" y="319.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" ></text>
+<text x="28.0" y="348.0" font-size="12.5" fill="#555555" text-anchor="start" >program B, setting 1</text>
+<rect x="168.0" y="334.0" width="120.6" height="20.0" rx="4" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="296.6" y="349.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >fastest, used from now on</text>
+<text x="484.0" y="348.0" font-size="12.5" fill="#555555" text-anchor="start" >program C</text>
+<rect x="624.0" y="334.0" width="189.8" height="20.0" rx="4" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<text x="821.8" y="349.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" ></text>
+<text x="28.0" y="402.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: TensorRT-LLM v1.3.0, commit c66df86 (16 November 2026): tensorrt_llm/_torch/autotuner.py lines 1455 to 1504. The times are invented.</text>
+</svg>
