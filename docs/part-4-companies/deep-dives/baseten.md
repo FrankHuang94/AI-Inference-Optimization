@@ -59,7 +59,7 @@ Only techniques Baseten has documented appear here.
 | 2.11 Cache-aware routing | Sends a request to the machine that already holds its opening | First word 50% sooner on one coding model ([October 2025](https://www.baseten.co/blog/how-baseten-achieved-2x-faster-inference-with-nvidia-dynamo/)) | D |
 | 2.8 Prefill and decode split | Separate machines for reading and writing | Twice the tokens a second on GLM-5.2 ([June 2026](https://www.baseten.co/blog/how-we-built-the-worlds-fastest-api-for-glm-52/)) | D |
 | 2.6 Quantization | 4-bit formats made in-house | Listed among several changes in the same GLM-5.2 post | D |
-| 2.16 AI-written kernels | Agents write GPU code used in production | Time per image down 42.3% on Qwen-Image and 15.2% on FLUX.2; tokens a second up 5.5% on MiniMax M3 ([August 2026](https://www.baseten.co/blog/agentic-kernels-in-production/)) | D |
+| [2.16 AI-written kernels](../../part-2-techniques/cards/2.16-ai-written-inference.md) | Agents write GPU code used in production | Time for each step of a picture down 42.3% on Qwen-Image and 15.2% on FLUX.2; tokens a second up 5.5% on MiniMax M3 ([August 2026](https://www.baseten.co/blog/agentic-kernels-in-production/)) | D |
 
 Conditions are incomplete for most of these, which is why the grade is D. Baseten does publish limits as well as wins. Its [stack guide](https://www.baseten.co/resources/guide/the-baseten-inference-stack/) says speculation is switched off when servers are busy. Another post says that [EAGLE guessers](https://www.baseten.co/blog/how-to-train-custom-eagle-3-heads-for-speculative-decoding) typically see 1.5 to 2.5 times lower latency in production, against the 4 to 6 times that papers report.
 

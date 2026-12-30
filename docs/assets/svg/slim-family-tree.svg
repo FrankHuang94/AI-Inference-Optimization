@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Four ways to make a model smaller</title>
+<desc id="d">Four branches. Set single weights to zero: removed from vLLM. Cut rows and layers: used at NVIDIA. Delete experts: new. Learn from a teacher: common, mostly to add skills.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Four ways to make a model smaller</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each row is one idea. The last box says where it stands in December 2026</text>
+<rect x="28.0" y="78.0" width="140.0" height="64.0" rx="8" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="98.0" y="115.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >Zeros</text>
+<path d="M171.0,110.0 L184.0,110.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="186.0" y="78.0" width="125.0" height="64.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="248.5" y="104.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Brain Damage</text>
+<text x="248.5" y="123.1" font-size="11.5" fill="#555555" text-anchor="middle" >1989</text>
+<path d="M311.0,110.0 L324.0,110.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="326.0" y="78.0" width="125.0" height="64.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="388.5" y="104.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >SparseGPT</text>
+<text x="388.5" y="123.1" font-size="11.5" fill="#555555" text-anchor="middle" >Jan 2023</text>
+<path d="M451.0,110.0 L464.0,110.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="466.0" y="78.0" width="125.0" height="64.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="528.5" y="96.7" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >2:4 zeros in</text>
+<text x="528.5" y="112.3" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >vLLM</text>
+<text x="528.5" y="131.0" font-size="11.5" fill="#555555" text-anchor="middle" >Dec 2024</text>
+<path d="M593.0,110.0 L760.0,110.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="762.0" y="78.0" width="170.0" height="64.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.6" ></rect>
+<text x="847.0" y="105.4" font-size="12.5" fill="#555555" text-anchor="middle" >✕ removed from vLLM in</text>
+<text x="847.0" y="121.9" font-size="12.5" fill="#555555" text-anchor="middle" >April 2026</text>
+<rect x="28.0" y="156.0" width="140.0" height="64.0" rx="8" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="98.0" y="193.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >Rows and layers</text>
+<path d="M171.0,188.0 L184.0,188.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="186.0" y="156.0" width="125.0" height="64.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="248.5" y="182.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Sheared LLaMA</text>
+<text x="248.5" y="201.1" font-size="11.5" fill="#555555" text-anchor="middle" >Oct 2023</text>
+<path d="M311.0,188.0 L324.0,188.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="326.0" y="156.0" width="125.0" height="64.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="388.5" y="182.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Minitron</text>
+<text x="388.5" y="201.1" font-size="11.5" fill="#555555" text-anchor="middle" >July 2024</text>
+<path d="M453.0,188.0 L760.0,188.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="762.0" y="156.0" width="170.0" height="64.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="847.0" y="183.4" font-size="12.5" fill="#555555" text-anchor="middle" >in use at NVIDIA; needs</text>
+<text x="847.0" y="199.9" font-size="12.5" fill="#555555" text-anchor="middle" >training</text>
+<rect x="28.0" y="234.0" width="140.0" height="64.0" rx="8" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="98.0" y="271.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >Whole experts</text>
+<path d="M171.0,266.0 L184.0,266.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="186.0" y="234.0" width="125.0" height="64.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="248.5" y="260.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Task pruning</text>
+<text x="248.5" y="279.1" font-size="11.5" fill="#555555" text-anchor="middle" >June 2022</text>
+<path d="M311.0,266.0 L324.0,266.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="326.0" y="234.0" width="125.0" height="64.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="388.5" y="260.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >REAP</text>
+<text x="388.5" y="279.1" font-size="11.5" fill="#555555" text-anchor="middle" >Oct 2025</text>
+<path d="M451.0,266.0 L464.0,266.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="466.0" y="234.0" width="125.0" height="64.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="528.5" y="260.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >MoNe in vLLM</text>
+<text x="528.5" y="279.1" font-size="11.5" fill="#555555" text-anchor="middle" >Nov 2026</text>
+<path d="M593.0,266.0 L760.0,266.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="762.0" y="234.0" width="170.0" height="64.0" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
+<text x="847.0" y="261.4" font-size="12.5" fill="#555555" text-anchor="middle" >new; for models that do</text>
+<text x="847.0" y="277.9" font-size="12.5" fill="#555555" text-anchor="middle" >not fit</text>
+<rect x="28.0" y="312.0" width="140.0" height="64.0" rx="8" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="98.0" y="349.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >A teacher</text>
+<path d="M171.0,344.0 L184.0,344.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="186.0" y="312.0" width="125.0" height="64.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="248.5" y="338.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Cornell</text>
+<text x="248.5" y="357.1" font-size="11.5" fill="#555555" text-anchor="middle" >2006</text>
+<path d="M311.0,344.0 L324.0,344.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="326.0" y="312.0" width="125.0" height="64.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="388.5" y="338.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Distillation</text>
+<text x="388.5" y="357.1" font-size="11.5" fill="#555555" text-anchor="middle" >March 2015</text>
+<path d="M451.0,344.0 L464.0,344.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="466.0" y="312.0" width="125.0" height="64.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="528.5" y="330.7" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Correct the</text>
+<text x="528.5" y="346.3" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >student</text>
+<text x="528.5" y="365.0" font-size="11.5" fill="#555555" text-anchor="middle" >June 2023</text>
+<path d="M591.0,344.0 L604.0,344.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="606.0" y="312.0" width="125.0" height="64.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="668.5" y="338.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Many teachers</text>
+<text x="668.5" y="357.1" font-size="11.5" fill="#555555" text-anchor="middle" >April 2026</text>
+<path d="M733.0,344.0 L760.0,344.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="762.0" y="312.0" width="170.0" height="64.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="847.0" y="339.4" font-size="12.5" fill="#555555" text-anchor="middle" >✓ common, mostly to</text>
+<text x="847.0" y="355.9" font-size="12.5" fill="#555555" text-anchor="middle" >add skills</text>
+<text x="28.0" y="408.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: papers and tagged code in data/milestones.csv and data/framework_features.csv, rows c213.</text>
+</svg>

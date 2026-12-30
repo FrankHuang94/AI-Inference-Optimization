@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">A router that takes turns, and a router that knows where the notes are</title>
+<desc id="d">Before: the next step of agent A is sent to server 2 because it is its turn. Its notes are on server 1, so 100,000 tokens are read again. After: the router compares stored notes with waiting lines and sends the step to server 1, where only 2,000 tokens are new.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker><marker id="aec4647" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ec4647"/></marker><marker id="a008a17" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008a17"/></marker></defs>
+<rect width="960" height="390" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The same request, sent to the wrong server and to the right one</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Agent A sends its next step: 98,000 tokens that were seen before, and 2,000 new ones</text>
+<text x="28.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Before: servers take turns</text>
+<rect x="28.0" y="170.0" width="96.0" height="56.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="76.0" y="192.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Agent A</text>
+<text x="76.0" y="211.6" font-size="12" fill="#555555" text-anchor="middle" >next step</text>
+<rect x="154.0" y="170.0" width="80.0" height="56.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="194.0" y="202.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Router</text>
+<path d="M126.0,198.0 L152.0,198.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="264.0" y="110.0" width="196.0" height="52.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="274.0" y="130.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >server 1</text>
+<rect x="274.0" y="137.0" width="42.0" height="19.0" rx="4" fill="#00b894" stroke="#00b894" stroke-width="1.2" ></rect>
+<text x="295.0" y="151.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="320.0" y="137.0" width="42.0" height="19.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.2" ></rect>
+<text x="341.0" y="151.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >D</text>
+<rect x="264.0" y="172.0" width="196.0" height="52.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="274.0" y="192.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >server 2</text>
+<rect x="274.0" y="199.0" width="42.0" height="19.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.2" ></rect>
+<text x="295.0" y="213.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<rect x="320.0" y="199.0" width="42.0" height="19.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.2" ></rect>
+<text x="341.0" y="213.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >E</text>
+<rect x="264.0" y="234.0" width="196.0" height="52.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="274.0" y="254.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >server 3</text>
+<rect x="274.0" y="261.0" width="42.0" height="19.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.2" ></rect>
+<text x="295.0" y="275.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >C</text>
+<rect x="320.0" y="261.0" width="42.0" height="19.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.2" ></rect>
+<text x="341.0" y="275.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >F</text>
+<path d="M236,198 C250,198 242,198 262,198" fill="none" stroke="#ec4647" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#aec4647)" />
+<rect x="28.0" y="306.0" width="432.0" height="34.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" ></rect>
+<text x="244.0" y="328.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >✕ 100,000 tokens to read</text>
+<text x="500.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >After: look for the notes first</text>
+<rect x="500.0" y="170.0" width="96.0" height="56.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="548.0" y="192.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Agent A</text>
+<text x="548.0" y="211.6" font-size="12" fill="#555555" text-anchor="middle" >next step</text>
+<rect x="626.0" y="170.0" width="80.0" height="56.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="666.0" y="202.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Router</text>
+<path d="M598.0,198.0 L624.0,198.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="736.0" y="110.0" width="196.0" height="52.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="746.0" y="130.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >server 1</text>
+<rect x="746.0" y="137.0" width="42.0" height="19.0" rx="4" fill="#00b894" stroke="#00b894" stroke-width="1.2" ></rect>
+<text x="767.0" y="151.0" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >A</text>
+<rect x="792.0" y="137.0" width="42.0" height="19.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.2" ></rect>
+<text x="813.0" y="151.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >D</text>
+<rect x="736.0" y="172.0" width="196.0" height="52.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="746.0" y="192.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >server 2</text>
+<rect x="746.0" y="199.0" width="42.0" height="19.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.2" ></rect>
+<text x="767.0" y="213.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<rect x="792.0" y="199.0" width="42.0" height="19.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.2" ></rect>
+<text x="813.0" y="213.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >E</text>
+<rect x="736.0" y="234.0" width="196.0" height="52.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="746.0" y="254.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >server 3</text>
+<rect x="746.0" y="261.0" width="42.0" height="19.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.2" ></rect>
+<text x="767.0" y="275.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >C</text>
+<rect x="792.0" y="261.0" width="42.0" height="19.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.2" ></rect>
+<text x="813.0" y="275.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >F</text>
+<path d="M708,198 C722,198 714,136 734,136" fill="none" stroke="#008a17" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<rect x="500.0" y="306.0" width="432.0" height="34.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="716.0" y="328.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >✓ 2,000 tokens to read</text>
+<text x="28.0" y="360.0" font-size="12.5" fill="#555555" text-anchor="start" >Green blocks: notes that a server still holds for a conversation.</text>
+<text x="28.0" y="378.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic, this repo, December 2026. Text lengths are illustrative for a coding agent.</text>
+</svg>

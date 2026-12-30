@@ -35,9 +35,9 @@ const when=d=>{const p=d.split('-');return p.length<2?p[0]:(p[2]?+p[2]+' ':'')+M
 const S={q:'',t:'',s:''},has=(e,k)=>(';'+e.q.replace(/\s/g,'')+';').includes(';'+k+';');
 $('q').innerHTML='<option value="">All techniques</option>'+Object.entries(TECH).filter(([k])=>EV.some(e=>has(e,k))).map(([k,n])=>`<option value="${k}">${n} (${EV.filter(e=>has(e,k)).length})</option>`).join('');
 function draw(){const w=S.s.trim().toLowerCase(),l=EV.filter(e=>(!S.q||has(e,S.q))&&(!S.t||e.t===S.t)&&(!w||(e.e+' '+e.o+' '+e.s+' '+e.b).toLowerCase().includes(w)));
-const ys=[...new Set(EV.map(e=>+e.d.slice(0,4)))],a=Math.min(...ys),b=Math.max(...ys),n=b-a+1,bw=920/n,by=y=>l.filter(e=>+e.d.slice(0,4)===y),mx=Math.max(1,...ys.map(y=>EV.filter(e=>+e.d.slice(0,4)===y).length));let h='';
+const yr=e=>Math.max(2015,+e.d.slice(0,4)),ys=[...new Set(EV.map(yr))],a=2015,b=Math.max(...ys),n=b-a+1,bw=920/n,by=y=>l.filter(e=>yr(e)===y),mx=Math.max(1,...ys.map(y=>EV.filter(e=>yr(e)===y).length));let h='';
 for(let y=a;y<=b;y++){const z=by(y);let yy=104;for(const k of['paper','release','product','company','price','chip']){const c=z.filter(e=>e.t===k).length,g=c/mx*86;if(c){h+=`<rect x="${20+(y-a)*bw+bw*.18}" y="${yy-g}" width="${bw*.64}" height="${Math.max(1,g-1)}" fill="${col(C[k])}"/>`;yy-=g}}
-h+=`<text x="${20+(y-a)*bw+bw/2}" y="122" text-anchor="middle" font-size="12" fill="${col('ink2')}">${y}</text>`+(z.length?`<text x="${20+(y-a)*bw+bw/2}" y="${yy-4}" text-anchor="middle" font-size="12" font-weight="700" fill="${col('ink')}">${z.length}</text>`:'')}
+h+=`<text x="${20+(y-a)*bw+bw/2}" y="122" text-anchor="middle" font-size="12" fill="${col('ink2')}">${y===a?'to '+y:y}</text>`+(z.length?`<text x="${20+(y-a)*bw+bw/2}" y="${yy-4}" text-anchor="middle" font-size="12" font-weight="700" fill="${col('ink')}">${z.length}</text>`:'')}
 $('bars').innerHTML=h;$('v').textContent=l.length?`${l.length} events. First: ${l[0].e} (${when(l[0].d)} ${l[0].d.length>4?l[0].d.slice(0,4):''}).`:'Nothing matches. Clear the search or choose another technique.';
 const g={};l.forEach(e=>(g[e.d.slice(0,4)]??=[]).push(e));
 $('list').innerHTML=Object.entries(g).map(([y,z])=>`<div class="year"><b>${y}</b><div>${z.map(e=>`<button class="ev" style="--c:var(--${C[e.t]})" aria-expanded="false" data-i="${esc(e.id)}"><time>${when(e.d)}</time>${esc(e.e)}</button>`).join('')}</div></div>`).join('')}

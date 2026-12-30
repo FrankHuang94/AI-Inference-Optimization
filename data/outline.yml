@@ -153,7 +153,7 @@ pages:
   path: docs/part-2-techniques/cards/2.09-moe-serving.md
   target_words: 2800
   session: 4
-  status: planned
+  status: final
 - id: '2.10'
   part: 2
   type: technique_card
@@ -161,7 +161,7 @@ pages:
   path: docs/part-2-techniques/cards/2.10-parallelism-rack-scale.md
   target_words: 2800
   session: 4
-  status: planned
+  status: final
 - id: '2.11'
   part: 2
   type: technique_card
@@ -169,7 +169,7 @@ pages:
   path: docs/part-2-techniques/cards/2.11-scheduling-routing.md
   target_words: 2800
   session: 4
-  status: planned
+  status: final
 - id: '2.12'
   part: 2
   type: technique_card
@@ -177,7 +177,7 @@ pages:
   path: docs/part-2-techniques/cards/2.12-model-routing-cascades.md
   target_words: 2800
   session: 4
-  status: planned
+  status: final
 - id: '2.13'
   part: 2
   type: technique_card
@@ -185,7 +185,7 @@ pages:
   path: docs/part-2-techniques/cards/2.13-pruning-sparsity-distillation.md
   target_words: 2800
   session: 4
-  status: planned
+  status: final
 - id: '2.14'
   part: 2
   type: technique_card
@@ -193,7 +193,7 @@ pages:
   path: docs/part-2-techniques/cards/2.14-multimodal-media.md
   target_words: 2800
   session: 4
-  status: planned
+  status: final
 - id: '2.15'
   part: 2
   type: technique_card
@@ -201,7 +201,7 @@ pages:
   path: docs/part-2-techniques/cards/2.15-structured-output-agents.md
   target_words: 2800
   session: 4
-  status: planned
+  status: final
 - id: '2.16'
   part: 2
   type: technique_card
@@ -209,15 +209,15 @@ pages:
   path: docs/part-2-techniques/cards/2.16-ai-written-inference.md
   target_words: 2800
   session: 4
-  status: planned
+  status: final
 - id: '2.17'
   part: 2
-  type: page
+  type: synthesis
   title: How techniques combine
   path: docs/part-2-techniques/2.17-how-techniques-combine.md
   target_words: 3000
   session: 4
-  status: planned
+  status: final
 - id: 2.18.1
   part: 2
   type: breakthrough

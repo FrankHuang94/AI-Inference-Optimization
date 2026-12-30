@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">One model for everything, a router, and a cascade</title>
+<desc id="d">Before: all ten questions go to the large model. Router: a small judge reads each question and sends seven to a small model and three to the large one. Cascade: all ten go to the small model first, and three answers that look weak are done again by the large one.</desc>
+<defs></defs>
+<rect width="960" height="400" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Three ways to answer ten questions</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Dots are questions. Orange bars: relative cost, with a small model at a tenth of the price</text>
+<rect x="28.0" y="80.0" width="288.0" height="262.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="172.0" y="104.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Before: large model for all</text>
+<rect x="48.0" y="152.0" width="248.0" height="58.0" rx="8" fill="#257de0" stroke="#257de0" stroke-width="1.4" ></rect>
+<text x="62.0" y="176.0" font-size="13" fill="#ffffff" text-anchor="start" font-weight="700" >large model</text>
+<circle cx="68.0" cy="193.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="89.0" cy="193.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="110.0" cy="193.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="131.0" cy="193.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="152.0" cy="193.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="173.0" cy="193.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="194.0" cy="193.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="215.0" cy="193.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="236.0" cy="193.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="257.0" cy="193.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<rect x="48.0" y="286.0" width="248.0" height="20.0" rx="4" fill="#f47230" stroke="none" stroke-width="1.5" ></rect>
+<text x="48.0" y="328.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >cost 100: 10 large</text>
+<rect x="336.0" y="80.0" width="288.0" height="262.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="480.0" y="104.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Router: choose before answering</text>
+<rect x="356.0" y="122.0" width="248.0" height="58.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.4" ></rect>
+<text x="370.0" y="146.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >small model</text>
+<circle cx="376.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="397.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="418.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="439.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="460.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="481.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="502.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<rect x="356.0" y="196.0" width="248.0" height="58.0" rx="8" fill="#257de0" stroke="#257de0" stroke-width="1.4" ></rect>
+<text x="370.0" y="220.0" font-size="13" fill="#ffffff" text-anchor="start" font-weight="700" >large model</text>
+<circle cx="376.0" cy="237.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="397.0" cy="237.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="418.0" cy="237.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<rect x="356.0" y="286.0" width="91.8" height="20.0" rx="4" fill="#f47230" stroke="none" stroke-width="1.5" ></rect>
+<text x="356.0" y="328.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >cost 37: 3 large + 7 small</text>
+<rect x="644.0" y="80.0" width="288.0" height="262.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="788.0" y="104.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Cascade: try small, then check</text>
+<rect x="664.0" y="122.0" width="248.0" height="58.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.4" ></rect>
+<text x="678.0" y="146.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >small model</text>
+<circle cx="684.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="705.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="726.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="747.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="768.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="789.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="810.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="831.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="852.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="873.0" cy="163.0" r="6" fill="#257de0" stroke="none" stroke-width="1.5" ></circle>
+<rect x="664.0" y="196.0" width="248.0" height="58.0" rx="8" fill="#257de0" stroke="#257de0" stroke-width="1.4" ></rect>
+<text x="678.0" y="220.0" font-size="13" fill="#ffffff" text-anchor="start" font-weight="700" >large model</text>
+<circle cx="684.0" cy="237.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="705.0" cy="237.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="726.0" cy="237.0" r="6" fill="#ffffff" stroke="none" stroke-width="1.5" ></circle>
+<text x="898.0" y="220.0" font-size="12" fill="#ffffff" text-anchor="end" >3 weak answers again</text>
+<rect x="664.0" y="286.0" width="99.2" height="20.0" rx="4" fill="#f47230" stroke="none" stroke-width="1.5" ></rect>
+<text x="664.0" y="328.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >cost 40: 3 large + 10 small</text>
+<text x="28.0" y="366.0" font-size="12.5" fill="#555555" text-anchor="start" >The judge itself costs a little, and it can be wrong. Neither is drawn here.</text>
+<text x="28.0" y="388.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic and sum, this repo: a small model at one tenth of the price of the large one, equal text lengths.</text>
+</svg>

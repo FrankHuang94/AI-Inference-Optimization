@@ -326,6 +326,41 @@ files:
       output_usd_per_mtok: {type: num}
       unit_note: {}
       date: {req: true, type: date}
+  model_teachers.csv:
+    min_rows: 20
+    key: rank
+    columns:
+      rank: {req: true, type: int}
+      model: {req: true}
+      teacher: {req: true, enum: ['yes', family, not_found]}
+      purpose: {}
+      what_it_says: {}
+      pruned: {req: true, enum: ['yes', not_found]}
+      where: {}
+  technique_pairs.csv:
+    min_rows: 30
+    key: pair_id
+    columns:
+      pair_id: {req: true}
+      technique_a: {req: true, type: techniques}
+      technique_b: {req: true, type: techniques}
+      verdict: {req: true, enum: [needs, helps, adds, overlaps, cancels, fights, blocked, depends]}
+      gain_a: {type: num}
+      gain_b: {type: num}
+      gain_both: {}
+      metric: {}
+      setup: {req: true}
+      source_row: {}
+  media_prices.csv:
+    min_rows: 0
+    key: price_id
+    columns:
+      price_id: {req: true}
+      provider: {req: true}
+      model: {req: true}
+      unit: {req: true}
+      usd: {req: true, type: num}
+      date: {req: true, type: date}
   gpu_prices.csv:
     min_rows: 0
     key: gpu_price_id

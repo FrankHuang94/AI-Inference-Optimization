@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technique stacking calculator</title>
+<style>
+:root{color-scheme:light;--bg:#fff;--panel:#f5f6f8;--ink:#191919;--ink2:#555;--line:#d9dce1;--grid:#e4e6ea;
+--compute:#257de0;--memory:#00b894;--network:#6a4ce2;--money:#f47230;--draft:#f2a600;--good:#008a17;--bad:#ec4647;--wait:#a9a9a9}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#191919;--panel:#242424;--ink:#efefef;--ink2:#b5b5b5;--line:#444;--grid:#333;
+--compute:#338ced;--memory:#00a888;--network:#8d74f0;--money:#ef7a3f;--draft:#d28e05;--good:#0aac23;--bad:#eb6263;--wait:#8a8a8a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:24px 20px 60px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px}h2{font-size:18px;margin:0 0 4px}
+p{margin:0 0 12px;max-width:72ch}.sub{color:var(--ink2)}a{color:var(--compute)}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+button,select,input[type=search]{font:inherit;font-size:14px;padding:7px 13px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);max-width:100%}
+button{cursor:pointer}button:hover{border-color:var(--compute)}button[aria-pressed=true]{background:var(--compute);border-color:var(--compute);color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--compute);outline-offset:2px}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:14px 22px;background:var(--panel);padding:16px 18px;border-radius:12px}
+label{display:block;font-size:14px;font-weight:600}label output{float:right;font-variant-numeric:tabular-nums}label select{width:100%;margin-top:4px}
+input[type=range]{width:100%;accent-color:var(--compute);margin:6px 0 2px}small{color:var(--ink2);display:block;font-size:12.5px;line-height:1.35;font-weight:400}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:18px 0}
+.tile{border:1px solid var(--line);border-radius:12px;padding:12px 14px}.tile b{display:block;font-size:28px;line-height:1.2;font-variant-numeric:tabular-nums}.tile span{font-size:13px;color:var(--ink2)}
+.verdict{border-left:4px solid var(--compute);padding:8px 14px;background:var(--panel);border-radius:0 8px 8px 0;margin:0 0 20px}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+figure{margin:0}figcaption{font-size:13px;color:var(--ink2)}svg{width:100%;height:auto;display:block}.scroll{overflow-x:auto;padding:4px 0 8px}
+table{border-collapse:collapse;font-size:14px;width:100%;font-variant-numeric:tabular-nums}td,th{padding:4px 8px;border-bottom:1px solid var(--grid);text-align:right}th:first-child,td:first-child{text-align:left}
+details{margin-top:18px}summary{cursor:pointer;font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--ink2);margin:6px 0}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.bar{display:grid;grid-template-columns:190px 1fr;gap:10px;align-items:center;font-size:14px;margin:7px 0}.bar div{display:flex;align-items:center;gap:8px}.bar i{display:block;height:20px;border-radius:0 4px 4px 0}.bar b{font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<main>
+<h1>Do two speed-ups multiply?</h1>
+<p class="sub">A seller quotes 2 times for one technique and 3 times for another. Together, is that 6? Part one shows public measurements. Part two lets you build a stack and see why the answer is usually no.</p>
+<h2>1. Measured pairs</h2>
+<div class="controls">
+<label>Setup<select id="g"></select><small>Same type of chip and the same software on both sides, run by InferenceX. Except for MiniMax-M3, the 4-bit runs used groups half as wide.</small></label>
+<label>Speed for each user <output id="oi"></output><input id="i" type="range" min="0" max="4" step="1"><small>Tokens a second. Five points from slow to fast.</small></label>
+</div>
+<div class="tiles" aria-live="polite">
+<div class="tile"><b id="m1"></b><span id="n1"></span></div>
+<div class="tile"><b id="m2"></b><span id="n2"></span></div>
+<div class="tile"><b id="m3"></b><span>if you multiply them</span></div>
+<div class="tile"><b id="m4"></b><span>measured with both on</span></div>
+</div>
+<p class="verdict" id="mv"></p>
+<figure><svg id="c1" viewBox="0 0 460 300" style="max-width:620px" role="img" aria-label="Multiplied and measured gains against speed for each user"></svg><figcaption>Solid: measured with both on. Dotted: the two gains multiplied. Work for each chip against the plain setup, at equal speed for each user.</figcaption></figure>
+<h2 style="margin-top:34px">2. Build a stack</h2>
+<p>One machine: four AMD MI355X chips running MiniMax-M3. Each time you add a technique, ask which slice of the time it shrinks.</p>
+<div class="presets" role="group" aria-label="Example settings">
+<button data-p="1,1,0,0,60,7400,920,16">4-bit and speculation</button><button data-p="1,1,80,0,40,16000,500,16">Agent, most text reused</button><button data-p="1,1,0,1,60,16000,250,16">Long texts, split fleet</button><button data-p="1,1,0,1,120,7400,920,2">Split over two machines</button>
+</div>
+<div class="controls">
+<label><input id="q" type="checkbox"> 4-bit weights<small>Less work for each user in a pass (card 2.6).</small></label>
+<label><input id="s" type="checkbox"> Speculation<small>Several tokens from one pass (card 2.7).</small></label>
+<label>Text found in the cache <output id="oh"></output><input id="h" type="range" min="0" max="95" step="5"><small>Not read again (card 2.3).</small></label>
+<label><input id="d" type="checkbox"> Split reading from writing<small>Separate machines (card 2.8).</small></label>
+<label>Speed for each user <output id="ov"></output><input id="v" type="range" min="10" max="140" step="5"><small>Tokens a second, promised to everyone.</small></label>
+<label>Prompt, tokens <output id="op"></output><input id="p" type="range" min="500" max="32000" step="100"></label>
+<label>Answer, tokens <output id="oa"></output><input id="a" type="range" min="100" max="4000" step="20"></label>
+<label>Machines <output id="on"></output><input id="n" type="range" min="2" max="64" step="1"><small>Counts only for the split.</small></label>
+</div>
+<div id="bars" style="margin:18px 0" aria-live="polite"></div>
+<p class="verdict" id="sv"></p>
+<div class="charts">
+<figure><h2>Time for each written token</h2><div id="slices" style="margin-top:8px"></div><figcaption>At the number of users that the plain machine serves at this speed. A technique can only shrink its own slices.</figcaption></figure>
+<figure><h2>The whole range of speeds</h2><svg id="c2" viewBox="0 0 460 300" role="img" aria-label="Multiplied gain and gain together against speed"></svg><figcaption>Solid: together. Dotted: multiplied. From the formula.</figcaption></figure>
+</div>
+<details open><summary>How far to trust part two</summary>
+<p><b>It explains, and it does not predict.</b> Ten constants were fitted to 54 public runs of this one machine: plain, 4-bit, and speculation. For the runs with both, which were left out, it is within a few percent when the number of users is the same (typical error 2%, largest 15%). At equal speed for each user, the way gains are quoted, it misses by 21% on average, and multiplying misses by 18%. On two other setups it does no better. So use it to see why gains overlap, and measure the pair before you buy anything.</p>
+<p>Left out: users who wait for their first word, a guess length that changes with load, the time to find and move notes, and uneven texts. The split fleet uses the best whole-number ratio, with readers at most 90% busy. Reuse and splitting follow from the formula; they were not fitted. See <code>labs/technique-stacking</code>.</p></details>
+</main>
+<script>
+// Same rules as labs/technique-stacking/lab.py; tests/test_cards.py compares the two.
+const M={fixed:4.69,seat:1.70,read:.0127,notes:4.75e-6,handle:.0236,fixed4:4.69,seat4:1.13,read4:.00963,kept:2.68,extra:1.00},BUSY=.9;
+function slices(users,fresh,context,answer,o={}){const f=o.q?M.fixed4:M.fixed,s=o.q?M.seat4:M.seat,r=o.q?M.read4:M.read,k=o.s?M.kept:1;return{fixed:f/k,seat:s*(1+(o.s?M.extra:0))*Math.sqrt(users)/k,notes:users*context*M.notes/k,handle:users*M.handle,read:o.w?0:users*fresh/answer*r}}
+const tokenMs=(...a)=>Object.values(slices(...a)).reduce((x,y)=>x+y,0);
+function usersAt(speed,fresh,context,answer,o,most=2000){const limit=1000/speed;if(tokenMs(1,fresh,context,answer,o)>limit)return 0;let lo=1,hi=most;if(tokenMs(hi,fresh,context,answer,o)<=limit)return hi;for(let i=0;i<50;i++){const m=(lo+hi)/2;if(tokenMs(m,fresh,context,answer,o)<=limit)lo=m;else hi=m}return lo}
+function output(speed,prompt,answer,o={}){const fresh=prompt*(1-(o.h||0)),context=prompt+answer/2;if(!o.n)return usersAt(speed,fresh,context,answer,o)*speed;
+const write=usersAt(speed,fresh,context,answer,{...o,w:1})*speed,read=Math.max(fresh,1)*(o.q?M.read4:M.read)/1000;let best=0;for(let r=1;r<o.n;r++)best=Math.max(best,Math.min(r*BUSY/read*answer,(o.n-r)*write));return best/o.n}
+function stack(speed,prompt,answer,o){const base=output(speed,prompt,answer),alone={};for(const k of ['h','q','s','n'])if(o[k])alone[k]=base?output(speed,prompt,answer,{[k]:o[k]})/base:Infinity;
+return{base,alone,product:Object.values(alone).reduce((x,y)=>x*y,1),together:base?output(speed,prompt,answer,o)/base:Infinity}}
+if(typeof module!=='undefined')module.exports={tokenMs,output,stack};
+if(typeof document!=='undefined'){
+const $=i=>document.getElementById(i),col=v=>`var(--${v})`,esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=(x,d=0)=>x.toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:0});
+const sig=x=>x>=100?fmt(x):x>=10?fmt(x,1):x>=1?fmt(x,2):x>=.01?fmt(x,3):x.toExponential(1);
+/* A small line chart. o = {x:{min,max,log,ticks,f,label}, y:{...}, lines:[{pts,c,dash,label}], dots:[{x,y,c,t,left}], v:[{x,t}], areas:[{x0,x1,c}]} */
+function plot(id,o){const W=460,H=300,L=54,R=446,T=14,B=246;const sc=(a,p,q)=>v=>{const k=a.log?Math.log10(v/a.min)/Math.log10(a.max/a.min):(v-a.min)/(a.max-a.min);return p+Math.max(-.02,Math.min(1.02,k))*(q-p)};
+const x=sc(o.x,L,R),y=sc(o.y,B,T);let h='';(o.areas||[]).forEach(a=>h+=`<rect x="${x(a.x0)}" y="${T}" width="${x(a.x1)-x(a.x0)}" height="${B-T}" fill="${col(a.c)}" opacity=".1"/>`);
+o.y.ticks.forEach(v=>h+=`<line x1="${L}" x2="${R}" y1="${y(v)}" y2="${y(v)}" stroke="${col('grid')}"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" font-size="11.5" fill="${col('ink2')}">${o.y.f(v)}</text>`);
+o.x.ticks.forEach(v=>h+=`<text x="${x(v)}" y="${B+17}" text-anchor="middle" font-size="11.5" fill="${col('ink2')}">${o.x.f(v)}</text>`);
+h+=`<text x="${(L+R)/2}" y="${B+38}" text-anchor="middle" font-size="12.5" fill="${col('ink2')}">${o.x.label}</text>`;
+(o.v||[]).forEach(q=>h+=`<line x1="${x(q.x)}" x2="${x(q.x)}" y1="${T}" y2="${B}" stroke="${col('ink2')}" stroke-width="1.5" stroke-dasharray="6 4"/><text x="${x(q.x)+(q.left?-6:6)}" y="${T+12}" text-anchor="${q.left?'end':'start'}" font-size="11.5" fill="${col('ink2')}">${q.t}</text>`);
+o.lines.forEach(s=>{h+=`<path d="${s.pts.map((p,i)=>(i?'L':'M')+x(p[0]).toFixed(1)+','+y(p[1]).toFixed(1)).join('')}" fill="none" stroke="${col(s.c)}" stroke-width="2.2" ${s.dash?'stroke-dasharray="3 5" stroke-linecap="round"':''}/>`;
+if(s.label){const e=s.at||s.pts[s.pts.length-1];h+=`<text x="${x(e[0])+(s.dx||0)}" y="${y(e[1])+(s.dy||-8)}" text-anchor="${s.anchor||'end'}" font-size="12" fill="${col('ink')}">${s.label}</text>`}});
+(o.dots||[]).forEach(d=>h+=`<circle cx="${x(d.x)}" cy="${y(d.y)}" r="6" fill="${col(d.c)}" stroke="${col('bg')}" stroke-width="2"/>`+(d.t?`<text x="${x(d.x)+(d.left?-10:10)}" y="${y(d.y)+(d.dy||-9)}" text-anchor="${d.left?'end':'start'}" font-size="12.5" font-weight="700" fill="${col('ink')}">${d.t}</text>`:''));
+$(id).innerHTML=h}
+const G=[{"name":"MiniMax-M3 on MI355X","size":"8k","second":"speculation","points":[{"speed":31.998,"four_bit":1.4963,"second":1.3848,"product":2.0721,"both":1.7529,"miss":0.1821},{"speed":57.994,"four_bit":1.7151,"second":1.8203,"product":3.1219,"both":2.474,"miss":0.2619},{"speed":83.99,"four_bit":1.773,"second":2.1916,"product":3.8856,"both":3.2027,"miss":0.2132},{"speed":109.986,"four_bit":1.7515,"second":2.8426,"product":4.9789,"both":4.3106,"miss":0.155},{"speed":135.982,"four_bit":1.7738,"second":4.4496,"product":7.8924,"both":7.1572,"miss":0.1027}]},{"name":"MiniMax-M3 on MI355X","size":"1k","second":"speculation","points":[{"speed":48.769,"four_bit":1.8018,"second":2.0627,"product":3.7165,"both":2.9159,"miss":0.2746},{"speed":71.287,"four_bit":1.9658,"second":2.6846,"product":5.2774,"both":4.0523,"miss":0.3023},{"speed":93.805,"four_bit":1.9926,"second":3.2705,"product":6.5168,"both":5.2973,"miss":0.2302},{"speed":116.323,"four_bit":1.9321,"second":3.9288,"product":7.5909,"both":6.8701,"miss":0.1049},{"speed":138.841,"four_bit":1.8755,"second":5.8434,"product":10.9596,"both":10.9813,"miss":-0.002}]},{"name":"GLM-5 on B200","size":"8k","second":"speculation","points":[{"speed":22.938,"four_bit":2.1303,"second":1.3378,"product":2.8498,"both":2.744,"miss":0.0386},{"speed":33.234,"four_bit":2.2056,"second":1.5602,"product":3.4411,"both":3.3015,"miss":0.0423},{"speed":43.53,"four_bit":2.3752,"second":1.9095,"product":4.5353,"both":3.998,"miss":0.1344},{"speed":53.826,"four_bit":2.5553,"second":2.3859,"product":6.0967,"both":5.0338,"miss":0.2111},{"speed":64.122,"four_bit":2.6996,"second":2.9996,"product":8.0977,"both":6.3976,"miss":0.2657}]},{"name":"GLM-5 on B200","size":"1k","second":"speculation","points":[{"speed":27.58,"four_bit":2.8631,"second":1.0053,"product":2.8782,"both":2.1698,"miss":0.3265},{"speed":38.72,"four_bit":2.4977,"second":1.1573,"product":2.8905,"both":2.7866,"miss":0.0373},{"speed":49.86,"four_bit":2.5212,"second":1.5469,"product":3.9,"both":3.6252,"miss":0.0758},{"speed":61.0,"four_bit":2.7349,"second":2.1047,"product":5.7561,"both":4.7408,"miss":0.2142},{"speed":72.14,"four_bit":3.1123,"second":3.1266,"product":9.7312,"both":7.042,"miss":0.3819}]},{"name":"GLM-5 on B300","size":"8k","second":"speculation","points":[{"speed":14.509,"four_bit":2.8633,"second":1.1513,"product":3.2965,"both":3.2324,"miss":0.0198},{"speed":25.987,"four_bit":2.7755,"second":1.3556,"product":3.7625,"both":3.8173,"miss":-0.0144},{"speed":37.465,"four_bit":2.8631,"second":1.6646,"product":4.766,"both":4.6481,"miss":0.0254},{"speed":48.943,"four_bit":2.9788,"second":2.1348,"product":6.359,"both":5.8108,"miss":0.0943},{"speed":60.421,"four_bit":3.1852,"second":2.7589,"product":8.7875,"both":7.266,"miss":0.2094}]},{"name":"GLM-5 on B300","size":"1k","second":"speculation","points":[{"speed":30.915,"four_bit":3.21,"second":1.766,"product":5.6687,"both":5.11,"miss":0.1093},{"speed":40.705,"four_bit":2.7727,"second":2.0796,"product":5.7661,"both":6.1715,"miss":-0.0657},{"speed":50.495,"four_bit":2.7258,"second":2.5708,"product":7.0075,"both":7.4341,"miss":-0.0574},{"speed":60.285,"four_bit":3.0144,"second":3.604,"product":10.8638,"both":9.6256,"miss":0.1286},{"speed":70.075,"four_bit":3.5015,"second":5.1267,"product":17.9512,"both":13.2256,"miss":0.3573}]},{"name":"DeepSeek-R1 on B200","size":"8k","second":"speculation","points":[{"speed":28.921,"four_bit":2.792,"second":1.2878,"product":3.5955,"both":3.8626,"miss":-0.0692},{"speed":46.823,"four_bit":2.0371,"second":1.3787,"product":2.8086,"both":3.6796,"miss":-0.2367},{"speed":64.725,"four_bit":2.1541,"second":1.5119,"product":3.2567,"both":3.2315,"miss":0.0078},{"speed":82.627,"four_bit":2.6382,"second":1.8405,"product":4.8555,"both":3.6956,"miss":0.3139},{"speed":100.529,"four_bit":3.1007,"second":2.3516,"product":7.2915,"both":4.8435,"miss":0.5054}]},{"name":"DeepSeek-R1 on B200","size":"1k","second":"speculation","points":[{"speed":53.626,"four_bit":2.1018,"second":2.4101,"product":5.0657,"both":6.5973,"miss":-0.2322},{"speed":67.258,"four_bit":2.4555,"second":3.0016,"product":7.3703,"both":6.0461,"miss":0.219},{"speed":80.89,"four_bit":2.7894,"second":3.2239,"product":8.9928,"both":6.9134,"miss":0.3008},{"speed":94.522,"four_bit":3.2843,"second":3.547,"product":11.6494,"both":8.4916,"miss":0.3719},{"speed":108.154,"four_bit":3.1217,"second":3.218,"product":10.0457,"both":8.1881,"miss":0.2269}]},{"name":"Qwen3.5 on B200","size":"1k","second":"speculation","points":[{"speed":87.564,"four_bit":2.1127,"second":3.5055,"product":7.4061,"both":6.3088,"miss":0.1739},{"speed":105.152,"four_bit":2.1081,"second":3.2462,"product":6.8434,"both":5.9781,"miss":0.1447},{"speed":122.74,"four_bit":2.0905,"second":3.4776,"product":7.27,"both":6.5651,"miss":0.1074},{"speed":140.328,"four_bit":2.0724,"second":3.8472,"product":7.9729,"both":7.1869,"miss":0.1094},{"speed":157.916,"four_bit":2.1971,"second":4.7069,"product":10.3413,"both":8.5169,"miss":0.2142}]},{"name":"MiniMax-M3 on MI355X","size":"8k","second":"a split fleet","points":[{"speed":29.96,"four_bit":1.4613,"second":1.3967,"product":2.041,"both":1.8163,"miss":0.1237},{"speed":56.26,"four_bit":1.7191,"second":0.9583,"product":1.6475,"both":2.055,"miss":-0.1983},{"speed":82.56,"four_bit":1.7685,"second":0.7133,"product":1.2614,"both":1.7506,"miss":-0.2794},{"speed":108.86,"four_bit":1.7585,"second":0.6455,"product":1.135,"both":1.5202,"miss":-0.2534},{"speed":135.16,"four_bit":1.7641,"second":0.621,"product":1.0955,"both":1.3227,"miss":-0.1718}]},{"name":"MiniMax-M3 on MI355X","size":"1k","second":"a split fleet","points":[{"speed":55.017,"four_bit":1.8988,"second":0.7176,"product":1.3626,"both":1.78,"miss":-0.2345},{"speed":76.051,"four_bit":1.9245,"second":0.6124,"product":1.1786,"both":1.6409,"miss":-0.2818},{"speed":97.085,"four_bit":2.0197,"second":0.5927,"product":1.197,"both":1.4678,"miss":-0.1845},{"speed":118.119,"four_bit":1.9121,"second":0.5593,"product":1.0695,"both":1.2768,"miss":-0.1624},{"speed":139.153,"four_bit":1.8771,"second":0.5491,"product":1.0308,"both":1.1871,"miss":-0.1317}]}],X=v=>v===Infinity?'only so':v.toFixed(2)+'×',S={q:1,s:1,h:0,d:0,v:60,p:7400,a:920,n:16},ORDER=['q','s','h','d','v','p','a','n'],NAMES={h:'Text reuse alone',q:'4-bit weights alone',s:'Speculation alone',n:'Split fleet alone'};let gi=0,si=3;
+$('g').innerHTML=G.map((g,i)=>`<option value="${i}">${esc(g.name)}, ${g.size==='8k'?'8,000':'1,000'} tokens in: 4-bit with ${g.second}</option>`).join('');
+function part1(){const g=G[gi],q=g.points[si],top=Math.max(...g.points.map(p=>Math.max(p.product,p.both)))*1.1,xs=g.points.map(p=>p.speed);$('i').value=si;$('oi').value=fmt(q.speed);
+$('m1').textContent=X(q.four_bit);$('n1').textContent='4-bit weights alone';$('m2').textContent=X(q.second);$('n2').textContent=g.second+' alone';$('m3').textContent=X(q.product);$('m4').textContent=X(q.both);
+const e=Math.round(q.miss*100);$('mv').textContent=Math.abs(e)<=3?'Here multiplying comes out about right.':e>0?`Multiplying overstates the pair by ${e}%. Each technique alone rescues a machine that can barely hold this speed. Once one has done that, the other has less left to rescue.`:q.second<1?`Multiplying understates the pair by ${-Math.round((q.product/q.both-1)*100)}%. Alone, the split wastes chips at this speed. With 4-bit weights there are more users to fill both sides, so it wastes less.`:`Multiplying understates the pair by ${-Math.round((q.product/q.both-1)*100)}%. Alone, each technique still leaves the other limit in place.`;
+const lo=Math.min(...xs)*.9,hi=Math.max(...xs)*1.04;plot('c1',{x:{min:lo,max:hi,ticks:xs,f:v=>fmt(v),label:'Tokens a second for each user'},y:{min:0,max:top,ticks:[0,top/2,top],f:v=>v?sig(v)+'×':'0'},lines:[{pts:g.points.map(p=>[p.speed,p.both]),c:'compute'},{pts:g.points.map(p=>[p.speed,p.product]),c:'ink2',dash:1}],dots:[{x:q.speed,y:q.both,c:'compute',t:X(q.both),left:si>3,dy:q.product>q.both?(si>3?30:18):-9},{x:q.speed,y:q.product,c:'ink2',t:X(q.product),left:si>0,dy:q.product>q.both?-9:18}]})}
+function opts(){return{h:S.h/100,q:S.q,s:S.s,n:S.d?S.n:0}}
+function part2(){for(const k of ORDER){const e=$(k);if(e.type==='checkbox')e.checked=!!S[k];else e.value=S[k]}$('oh').value=S.h+'%';$('ov').value=S.v;$('op').value=fmt(S.p);$('oa').value=fmt(S.a);$('on').value=S.n;
+const r=stack(S.v,S.p,S.a,opts()),rows=[...Object.entries(r.alone).map(([k,v])=>[NAMES[k],v,'wait']),['Multiplied',r.product,'ink2'],['Together',r.together,'compute']],max=Math.max(1,...rows.map(q=>q[1]===Infinity?1:q[1]));
+$('bars').innerHTML=rows.map(q=>`<div class="bar"><span>${q[0]}</span><div><i style="width:${Math.max(1,78*(q[1]===Infinity?1:q[1])/max)}%;background:${col(q[2])}"></i><b>${X(q[1])}</b></div></div>`).join('');
+const k=Object.keys(r.alone).length,gap=r.product/r.together-1;$('sv').textContent=!r.base?'The plain machine cannot write this fast at all, so there is nothing to compare with.':k<2?'Switch on two techniques or more.':r.together===0?'With this split, no machine can hold the speed.':gap>.03?`Multiplying says ${X(r.product)}. The formula says ${X(r.together)}. The techniques shrink the same slices, so the second one finds less to do.`:gap<-.03?`Multiplying says ${X(r.product)}. The formula says ${X(r.together)}, which is more. Each technique removes a different limit, and the next limit was hiding behind it.`:'Here the two agree. The techniques work on different slices.';
+const u=Math.max(1,usersAt(S.v,S.p,S.p+S.a/2,S.a,{})),A=slices(u,S.p,S.p+S.a/2,S.a,{}),o=opts(),B=slices(u,S.p*(1-o.h),S.p+S.a/2,S.a,{...o,w:!!o.n}),T=Object.values(A).reduce((x,y)=>x+y,0),L={fixed:['Fixed work of a pass','compute'],seat:['Work for each user in a pass','network'],notes:['Reading the notes','memory'],handle:['Handling each token','wait'],read:['Reading new text','money']};
+const strip=(z,t)=>`<div style="font-size:13px;margin:6px 0 3px">${t}: ${fmt(Object.values(z).reduce((x,y)=>x+y,0),1)} ms</div><div style="display:flex;height:26px;gap:2px">${Object.keys(L).map(q=>`<i title="${L[q][0]}: ${fmt(z[q],2)} ms" style="display:block;width:${100*z[q]/T}%;background:${col(L[q][1])};border-radius:3px"></i>`).join('')}</div>`;
+$('slices').innerHTML=strip(A,'Plain')+strip(B,'With your stack')+`<div class="key" style="margin-top:12px">${Object.values(L).map(q=>`<span><i style="background:${col(q[1])}"></i>${q[0]}</span>`).join('')}</div>`;
+const xs=[];for(let v=10;v<=140;v+=5){const z=stack(v,S.p,S.a,opts());if(z.base&&z.together!==Infinity)xs.push([v,z.product,z.together])}const top=Math.max(1.5,...xs.map(q=>Math.max(q[1],q[2])))*1.08;
+plot('c2',{x:{min:10,max:140,ticks:[10,40,70,100,140],f:v=>v,label:'Tokens a second for each user'},y:{min:0,max:top,ticks:[0,top/2,top],f:v=>v?sig(v)+'×':'0'},lines:[{pts:xs.map(q=>[q[0],q[2]]),c:'compute'},{pts:xs.map(q=>[q[0],q[1]]),c:'ink2',dash:1}].filter(l=>l.pts.length),dots:r.base&&r.together!==Infinity?[{x:S.v,y:r.together,c:'compute'},{x:S.v,y:r.product,c:'ink2'}]:[]})}
+$('g').addEventListener('change',e=>{gi=+e.target.value;part1()});$('i').addEventListener('input',e=>{si=+e.target.value;part1()});
+for(const k of ORDER)$(k).addEventListener('input',e=>{S[k]=e.target.type==='checkbox'?+e.target.checked:+e.target.value;part2()});
+document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{b.dataset.p.split(',').map(Number).forEach((v,i)=>S[ORDER[i]]=v);part2()}));part1();part2()}
+</script>
+</body>
+</html>

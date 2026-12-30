@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Experts copied on every chip, and experts spread over all chips</title>
+<desc id="d">Before: four chips each hold all eight experts, so each copy works on one token at a time. After: each chip holds two experts, tokens travel to their expert, and each expert works on four tokens at once.</desc>
+<defs></defs>
+<rect width="960" height="440" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Spread the experts, and each one gets a full plate</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Four chips, eight experts, 32 tokens. Dots are the tokens that one expert works on at once</text>
+<text x="28.0" y="88.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Before: every chip holds all eight experts</text>
+<text x="28.0" y="107.0" font-size="12.5" fill="#555555" text-anchor="start" >Each copy works on one token at a time. Most of the chip&#x27;s speed is wasted.</text>
+<rect x="28.0" y="120.0" width="211.0" height="92.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="38.0" y="138.0" font-size="12" fill="#555555" text-anchor="start" >chip 1</text>
+<rect x="37.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="48.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >1</text>
+<circle cx="48.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="61.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="72.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="72.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="86.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="97.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >3</text>
+<circle cx="97.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="110.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="121.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >4</text>
+<circle cx="121.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="135.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="146.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >5</text>
+<circle cx="146.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="159.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="170.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >6</text>
+<circle cx="170.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="184.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="195.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >7</text>
+<circle cx="195.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="208.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="219.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >8</text>
+<circle cx="219.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="259.0" y="120.0" width="211.0" height="92.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="269.0" y="138.0" font-size="12" fill="#555555" text-anchor="start" >chip 2</text>
+<rect x="268.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="279.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >1</text>
+<circle cx="279.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="292.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="303.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="303.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="317.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="328.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >3</text>
+<circle cx="328.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="341.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="352.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >4</text>
+<circle cx="352.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="366.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="377.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >5</text>
+<circle cx="377.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="390.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="401.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >6</text>
+<circle cx="401.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="415.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="426.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >7</text>
+<circle cx="426.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="439.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="450.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >8</text>
+<circle cx="450.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="490.0" y="120.0" width="211.0" height="92.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="500.0" y="138.0" font-size="12" fill="#555555" text-anchor="start" >chip 3</text>
+<rect x="499.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="510.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >1</text>
+<circle cx="510.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="523.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="534.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="534.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="548.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="559.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >3</text>
+<circle cx="559.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="572.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="583.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >4</text>
+<circle cx="583.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="597.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="608.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >5</text>
+<circle cx="608.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="621.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="632.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >6</text>
+<circle cx="632.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="646.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="657.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >7</text>
+<circle cx="657.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="670.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="681.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >8</text>
+<circle cx="681.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="721.0" y="120.0" width="211.0" height="92.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="731.0" y="138.0" font-size="12" fill="#555555" text-anchor="start" >chip 4</text>
+<rect x="730.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="741.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >1</text>
+<circle cx="741.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="754.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="765.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="765.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="779.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="790.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >3</text>
+<circle cx="790.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="803.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="814.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >4</text>
+<circle cx="814.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="828.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="839.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >5</text>
+<circle cx="839.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="852.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="863.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >6</text>
+<circle cx="863.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="877.0" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="888.0" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >7</text>
+<circle cx="888.0" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="901.5" y="148.0" width="22.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="912.5" y="164.0" font-size="11.5" fill="#191919" text-anchor="middle" font-weight="700" >8</text>
+<circle cx="912.5" cy="186.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<text x="28.0" y="262.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >After: each chip holds two experts</text>
+<text x="28.0" y="281.0" font-size="12.5" fill="#555555" text-anchor="start" >Tokens travel to their expert. Each expert works on four tokens at once, and memory holds one copy instead of four.</text>
+<rect x="28.0" y="294.0" width="211.0" height="92.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="38.0" y="312.0" font-size="12" fill="#555555" text-anchor="start" >chip 1</text>
+<rect x="37.0" y="322.0" width="88.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="81.0" y="338.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 1</text>
+<circle cx="54.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="72.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="90.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="108.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="135.0" y="322.0" width="88.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="179.0" y="338.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 2</text>
+<circle cx="152.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="170.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="188.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="206.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="259.0" y="294.0" width="211.0" height="92.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="269.0" y="312.0" font-size="12" fill="#555555" text-anchor="start" >chip 2</text>
+<rect x="268.0" y="322.0" width="88.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="312.0" y="338.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 3</text>
+<circle cx="285.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="303.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="321.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="339.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="366.0" y="322.0" width="88.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="410.0" y="338.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 4</text>
+<circle cx="383.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="401.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="419.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="437.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="490.0" y="294.0" width="211.0" height="92.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="500.0" y="312.0" font-size="12" fill="#555555" text-anchor="start" >chip 3</text>
+<rect x="499.0" y="322.0" width="88.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="543.0" y="338.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 5</text>
+<circle cx="516.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="534.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="552.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="570.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="597.0" y="322.0" width="88.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="641.0" y="338.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 6</text>
+<circle cx="614.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="632.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="650.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="668.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="721.0" y="294.0" width="211.0" height="92.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="731.0" y="312.0" font-size="12" fill="#555555" text-anchor="start" >chip 4</text>
+<rect x="730.0" y="322.0" width="88.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="774.0" y="338.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 7</text>
+<circle cx="747.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="765.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="783.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="801.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<rect x="828.0" y="322.0" width="88.0" height="54.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="872.0" y="338.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 8</text>
+<circle cx="845.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="863.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="881.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="899.0" cy="360.0" r="5.5" fill="#00b894" stroke="none" stroke-width="1.5" ></circle>
+<path d="M240.0,340.0 L257.0,340.0" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" />
+<path d="M471.0,340.0 L488.0,340.0" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" />
+<path d="M702.0,340.0 L719.0,340.0" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" />
+<rect x="28.0" y="402.0" width="12.0" height="12.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="46.0" y="412.0" font-size="12.5" fill="#555555" text-anchor="start" >expert</text>
+<rect x="104.6" y="402.0" width="12.0" height="12.0" rx="3" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="122.6" y="412.0" font-size="12.5" fill="#555555" text-anchor="start" >token waiting for it</text>
+<rect x="255.0" y="402.0" width="12.0" height="12.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="273.0" y="412.0" font-size="12.5" fill="#555555" text-anchor="start" >fast link that carries tokens</text>
+<text x="28.0" y="428.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic, this repo, after the serving design of DeepSeek (March 2025). Real models use 4 to 16 experts for each token.</text>
+</svg>

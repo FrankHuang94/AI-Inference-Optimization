@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Ten steps from a plain setup to a fully tuned one</title>
+<desc id="d">1. Measure: lengths, reuse, speed target (any); 2. A good engine: its defaults do a lot (2.1); 3. Prefix caching: stable text first (2.3); 4. Smaller numbers: 8 bits, then 4 (2.6); 5. Speculation: watch the peak hour (2.7); 6. Route by cache: from the second server on (2.11, 2.5); 7. Go wider: only for size or speed (2.9, 2.10); 8. Split: for strict pace, large fleets (2.8); 9. A smaller model: cut, teach or route (2.12, 2.13); 10. Own kernels: one large, stable model (2.16)</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="372" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >From a plain setup to a tuned one: stop when the target is met</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Green: almost always worth it. Yellow: test it on your load. Gray: only for some</text>
+<rect x="28.0" y="92.0" width="168.0" height="92.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="42.0" y="116.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >1. Measure</text>
+<text x="42.0" y="138.0" font-size="12" fill="#555555" text-anchor="start" >lengths, reuse, speed</text>
+<text x="42.0" y="153.8" font-size="12" fill="#555555" text-anchor="start" >target</text>
+<text x="182.0" y="174.0" font-size="11.5" fill="#8a8a8a" text-anchor="end" ></text>
+<path d="M197.0,138.0 L210.0,138.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="212.0" y="92.0" width="168.0" height="92.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="226.0" y="116.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >2. A good engine</text>
+<text x="226.0" y="138.0" font-size="12" fill="#555555" text-anchor="start" >its defaults do a lot</text>
+<text x="366.0" y="174.0" font-size="11.5" fill="#8a8a8a" text-anchor="end" >2.1</text>
+<path d="M381.0,138.0 L394.0,138.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="396.0" y="92.0" width="168.0" height="92.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="410.0" y="116.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >3. Prefix caching</text>
+<text x="410.0" y="138.0" font-size="12" fill="#555555" text-anchor="start" >stable text first</text>
+<text x="550.0" y="174.0" font-size="11.5" fill="#8a8a8a" text-anchor="end" >2.3</text>
+<path d="M565.0,138.0 L578.0,138.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="580.0" y="92.0" width="168.0" height="92.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="594.0" y="116.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >4. Smaller numbers</text>
+<text x="594.0" y="138.0" font-size="12" fill="#555555" text-anchor="start" >8 bits, then 4</text>
+<text x="734.0" y="174.0" font-size="11.5" fill="#8a8a8a" text-anchor="end" >2.6</text>
+<path d="M749.0,138.0 L762.0,138.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="764.0" y="92.0" width="168.0" height="92.0" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
+<text x="778.0" y="116.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >5. Speculation</text>
+<text x="778.0" y="138.0" font-size="12" fill="#555555" text-anchor="start" >watch the peak hour</text>
+<text x="918.0" y="174.0" font-size="11.5" fill="#8a8a8a" text-anchor="end" >2.7</text>
+<rect x="28.0" y="214.0" width="168.0" height="92.0" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
+<text x="42.0" y="238.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >6. Route by cache</text>
+<text x="42.0" y="260.0" font-size="12" fill="#555555" text-anchor="start" >from the second server</text>
+<text x="42.0" y="275.8" font-size="12" fill="#555555" text-anchor="start" >on</text>
+<text x="182.0" y="296.0" font-size="11.5" fill="#8a8a8a" text-anchor="end" >2.11, 2.5</text>
+<path d="M197.0,260.0 L210.0,260.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="212.0" y="214.0" width="168.0" height="92.0" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
+<text x="226.0" y="238.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >7. Go wider</text>
+<text x="226.0" y="260.0" font-size="12" fill="#555555" text-anchor="start" >only for size or speed</text>
+<text x="366.0" y="296.0" font-size="11.5" fill="#8a8a8a" text-anchor="end" >2.9, 2.10</text>
+<path d="M381.0,260.0 L394.0,260.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="396.0" y="214.0" width="168.0" height="92.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="410.0" y="238.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >8. Split</text>
+<text x="410.0" y="260.0" font-size="12" fill="#555555" text-anchor="start" >for strict pace, large</text>
+<text x="410.0" y="275.8" font-size="12" fill="#555555" text-anchor="start" >fleets</text>
+<text x="550.0" y="296.0" font-size="11.5" fill="#8a8a8a" text-anchor="end" >2.8</text>
+<path d="M565.0,260.0 L578.0,260.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="580.0" y="214.0" width="168.0" height="92.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="594.0" y="238.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >9. A smaller model</text>
+<text x="594.0" y="260.0" font-size="12" fill="#555555" text-anchor="start" >cut, teach or route</text>
+<text x="734.0" y="296.0" font-size="11.5" fill="#8a8a8a" text-anchor="end" >2.12, 2.13</text>
+<path d="M749.0,260.0 L762.0,260.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="764.0" y="214.0" width="168.0" height="92.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="778.0" y="238.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >10. Own kernels</text>
+<text x="778.0" y="260.0" font-size="12" fill="#555555" text-anchor="start" >one large, stable model</text>
+<text x="918.0" y="296.0" font-size="11.5" fill="#8a8a8a" text-anchor="end" >2.16</text>
+<text x="28.0" y="360.0" font-size="11" fill="#8a8a8a" text-anchor="start" >this repo, from the evidence on cards 2.1 to 2.16, December 2026. Our judgment, not a measurement.</text>
+</svg>

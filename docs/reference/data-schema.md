@@ -25,14 +25,16 @@ Dates are ISO: `2026-12-29`, or `2026-12` or `2026` when the source gives no mor
 | `deals.csv` | a deal | license, license-and-hire and acquisition are different structures |
 | `techniques.csv` | one of the 16 techniques | gain range always with its conditions |
 | `benchmarks.csv` | one measurement | write "not stated" for missing conditions |
+| `technique_pairs.csv` | two techniques used together | `gain_both` is measured, never a product; the verdicts are defined on page 2.17 |
 | `milestones.csv` | a dated event | the source must prove the date |
 | `frameworks.csv` | a framework | `pinned_commit` is the commit all code links use |
 | `framework_features.csv` | one feature in one framework | `since_version` only when a release note or the code history proves it |
-| `prices.csv`, `gpu_prices.csv` | one price on one day | list price, not a negotiated price |
+| `prices.csv`, `gpu_prices.csv`, `media_prices.csv` | one price on one day | list price, not a negotiated price |
 | `case_studies.csv` | a case | must have a primary source |
 | `hardware_generations.csv` | one chip | dense arithmetic only; vendors often print figures "with sparsity", which double it |
 | `attention_designs.csv` | one of the 20 most used open models | its attention design and how many numbers it stores for each token |
 | `attention_quality.csv` | a pair of models that differ in their attention | test scores of both |
+| `model_teachers.csv` | one of the 20 most used open models | whether its maker says that it learned from a teacher model, and why; `not_found` is not a denial |
 | `precision_labels.csv` | an open model on OpenRouter | how many hosts state 4, 8 or 16 bits, and how many say nothing |
 | `models.csv` | an open model | cache size for each token, computed from the published configuration; `simple_formula` says whether the textbook formula holds |
 | `curves.csv` | one measured point on a speed-against-throughput curve | total tokens include input, and cached input for agent runs |

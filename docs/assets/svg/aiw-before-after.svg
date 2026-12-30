@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 404" width="960" height="404" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">An engineer tunes by hand, and a model searches in a loop</title>
+<desc id="d">Before: an engineer writes a kernel, tests it and times it, a few versions a week. After: a model writes many versions, an automatic checker rejects wrong or slow ones, and the best result goes back to the model. A person still sets the test and reviews the result.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker><marker id="a008a17" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008a17"/></marker></defs>
+<rect width="960" height="404" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >From a craft to a search</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >The model is one half of the idea. The other half is a checker that is fast and hard to fool</text>
+<text x="28.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Before: a person tunes by hand</text>
+<rect x="28.0" y="106.0" width="180.0" height="58.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="118.0" y="129.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Engineer writes</text>
+<text x="118.0" y="148.9" font-size="12" fill="#555555" text-anchor="middle" >one version</text>
+<path d="M210.0,135.0 L256.0,135.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="259.0" y="106.0" width="180.0" height="58.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="349.0" y="129.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Runs the tests</text>
+<text x="349.0" y="148.9" font-size="12" fill="#555555" text-anchor="middle" >is it right?</text>
+<path d="M441.0,135.0 L487.0,135.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="490.0" y="106.0" width="180.0" height="58.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="580.0" y="129.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Times it</text>
+<text x="580.0" y="148.9" font-size="12" fill="#555555" text-anchor="middle" >is it fast?</text>
+<path d="M672.0,135.0 L718.0,135.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="721.0" y="106.0" width="180.0" height="58.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="811.0" y="129.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Thinks</text>
+<text x="811.0" y="148.9" font-size="12" fill="#555555" text-anchor="middle" >and tries again</text>
+<path d="M811,166 C811,186 118,186 118,167" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="28.0" y="226.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >After: a model writes, a machine judges</text>
+<rect x="28.0" y="240.0" width="180.0" height="66.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="118.0" y="267.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Person</text>
+<text x="118.0" y="286.9" font-size="12" fill="#555555" text-anchor="middle" >sets the goal and the test</text>
+<path d="M210.0,273.0 L256.0,273.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="259.0" y="240.0" width="180.0" height="66.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="349.0" y="267.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Model writes</text>
+<text x="349.0" y="286.9" font-size="12" fill="#555555" text-anchor="middle" >many versions</text>
+<path d="M441.0,273.0 L487.0,273.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="490.0" y="240.0" width="180.0" height="66.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="580.0" y="267.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Automatic checker</text>
+<text x="580.0" y="286.9" font-size="12" fill="#555555" text-anchor="middle" >right? then: how fast?</text>
+<path d="M672.0,273.0 L718.0,273.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="721.0" y="240.0" width="180.0" height="66.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="811.0" y="267.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Person reviews</text>
+<text x="811.0" y="286.9" font-size="12" fill="#555555" text-anchor="middle" >before it ships</text>
+<path d="M580,308 C580,338 349,338 349,309" fill="none" stroke="#008a17" stroke-width="2" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<text x="464.0" y="350.0" font-size="12.5" fill="#555555" text-anchor="middle" >scores and errors go back, hundreds of times</text>
+<text x="28.0" y="392.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic, this repo, after AlphaEvolve (May 2025) and KernelBench (February 2025).</text>
+</svg>

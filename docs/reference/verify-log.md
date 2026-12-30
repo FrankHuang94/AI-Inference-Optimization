@@ -2,6 +2,53 @@
 
 What we could not confirm, what conflicts, and what could not be opened. Newest session first.
 
+## Session 4, 30 December 2026
+
+### Claims used on a page with a caution
+
+| Page | Claim | Problem | How the page handles it |
+|---|---|---|---|
+| 2.9 | Load of the busiest chip, 1.7 to 6.1 times the average | Our sums from one model and 31 minutes of a benchmark whose text is artificial; the balanced case was planned on the same traffic | Said on the page; "a best case" |
+| 2.9 | One division explains the measured step time | Assumes each expert is fetched once a step at full rated speed; two errors partly cancel | Said below the sum |
+| 2.9, 2.10 | Perplexity's speeds by group size | Read from its charts; load and lengths not stated | Grade D |
+| 2.10 | A rack against servers, 4.39 times at most | The two curves were measured on different days, and the article gives another date | Grade B, both dates in the figure |
+| 2.10 | 7,600 sessions stop with one tray | Our reading of two published results with different software and dates, not a measured failure | "The risk, not a fair race" |
+| 2.10 | Mistral's experience with racks | A listener's notes of a talk | Grade D, stated |
+| 2.11 | Blind routing finds 11% | The room for 19 openings on each server is our fit | "One fitted number" |
+| 2.11 | A wrong turn costs an agent 3.3 seconds | A model that joins three numbers from different sources | "A model" |
+| 2.12 | Losing the cache costs 29% more | A model with list prices; assumes that the small model needs as many steps | "A model" |
+| 2.13 | vLLM 0.36.0 refuses files pruned by toolkit version 0.16.0 | Read from the code, not run | `[VERIFY]` |
+| 2.13 | None of the 20 most used models says that it was pruned | Our reading of model cards and reports; silence is not a denial | One row for each model in `data/model_teachers.csv` |
+| 2.14 | 12.6 and 10.0 seconds for the fast student | The page does not repeat the clip length for these two rows | `[VERIFY]`, with a second pair that states it |
+| 2.14 | fal: under 3 seconds and 35 times | Company claim; steps, chips and format not disclosed | Grade D, checked against an outside timing of the original |
+| 2.16 | Together's gain of 12% to 20% over its own tuned code | Only in press reports, not in its paper | `[VERIFY]` |
+| 2.16 | GPT-Ada, 2 to 6 times on GB300 | Preview; no code, logs or correctness report; the site removed its reproduce option | "Cannot be repeated yet", grade B |
+| 2.16 | 25% to 61% of commits name an AI helper | Counts who says so. TensorRT-LLM tells agents not to | Said in the figure |
+| 2.17 | Share of machine time by workload | Average lengths with one service's speeds from 2025, at a slow pace for each user; no reuse assumed for reasoning | "A model" |
+| 2.17 | 45 readings of 4-bit weights with speculation | In four of five setups the 4-bit runs use half as many chips for each copy | Said before the figure; the clean setup is shown apart |
+| 2.17, 2.9 | Speculation with spread experts, 1.46 times | With speculation alone the server was full, so part of the loss is a queue | Said below the figure |
+
+### Conflicts between sources
+
+- **Gains from balancing experts:** 0.95 to 2.54 times. The largest used a plan made from the test data; the loss had spare copies that cost more than they saved.
+- **Do caches help models with few steps?** On one 9-step model, 1.02 times for new pictures and 3.1 for editing. The makers cannot explain it.
+- **Do wide expert groups work across ordinary servers?** Perplexity: 0.08 to 0.17 times with Qwen3 235B, and level or better with DeepSeek V3. DeepSeek ran 144 chips that way.
+- **Does deleting experts speed up vLLM?** A 2025 paper with 16 prompts at once says hardly; a test with 128 says 1.22 to 1.47 times. Not settled.
+- **Tokens in a 5-second video step:** 19,320 (MLCommons) or about 72,000 (NVIDIA). NVIDIA's fits the larger model.
+- **fal's claim to first place in quality** against the same ranking in December: 13th, level with the original within the error.
+- **Notes from human experts:** they made agents worse at Together and Databricks, and better at Baseten and Meta.
+- **One giant kernel for a whole model:** abandoned at Together, shipped by vLLM and SGLang for AMD chips.
+- **Servers against racks on MiniMax-M3:** SemiAnalysis writes that servers win clearly; its own data shows the newer rack about level.
+- **llm-d's 2.9 times on coding work** compares 60 conversations with 30. At equal load its own table gives 0.91 to 2.08.
+
+### Could not open
+
+Z.ai and Qwen blogs (script-only pages), a Red Hat page on sparse weights (figures not used), OpenReview, several press sites, Baseten's page on multi-node serving, and most github.com web pages.
+
+### Not found
+
+A public failure rate or repair time for a serving rack. A test with blind routing at InferenceX. An independent quality test of each host's fast video model. The compute and correctness tests behind GPT-Ada. A public test of 4-bit weights together with a compressed cache, of prefix caching with speculation, or of speculation with an offloaded cache.
+
 ## Session 3, 30 December 2026
 
 ### Claims used on a page with a caution

@@ -4,7 +4,7 @@
 
 A visual, sourced knowledge base. Software comes first: techniques, engines, frameworks and the companies built on them. Chips appear only where they change the software.
 
-> **Status, 29 December 2026: Parts 0 and 1, the history and four sample pages are written.** The rest is planned. See [progress](PROGRESS.md) and the [full contents](docs/README.md).
+> **Status, 30 December 2026: Parts 0 and 1, the history, all sixteen technique cards, the page on combining them, and three sample pages are written.** The rest is planned. See [progress](PROGRESS.md) and the [full contents](docs/README.md).
 
 ## Start here
 
@@ -31,6 +31,15 @@ A visual, sourced knowledge base. Software comes first: techniques, engines, fra
 | [Quantization](docs/part-2-techniques/cards/2.06-quantization.md) | What do fewer bits save, and what do short tests hide? |
 | [Speculative decoding](docs/part-2-techniques/cards/2.07-speculative-decoding.md) | How can a model write several words in the time of one, and when does that backfire? |
 | [Splitting prefill from decode](docs/part-2-techniques/cards/2.08-prefill-decode-split.md) | Should reading and writing run on different machines? |
+| [Serving expert models](docs/part-2-techniques/cards/2.09-moe-serving.md) | Why do 32 chips sometimes make more, chip for chip, than four? |
+| [Parallelism and racks](docs/part-2-techniques/cards/2.10-parallelism-rack-scale.md) | What does a 72-chip rack buy, and when is it wasted? |
+| [Scheduling and routing](docs/part-2-techniques/cards/2.11-scheduling-routing.md) | How can the same servers do twice the work behind a smarter door? |
+| [Model routing and cascades](docs/part-2-techniques/cards/2.12-model-routing-cascades.md) | Does a small model with a large one behind it really save money? |
+| [Pruning and distillation](docs/part-2-techniques/cards/2.13-pruning-sparsity-distillation.md) | Which parts of a model can be cut, and who repairs it? |
+| [Pictures and video](docs/part-2-techniques/cards/2.14-multimodal-media.md) | Why does one open model take 4 seconds at one seller and 3 minutes at another? |
+| [Structured output and agents](docs/part-2-techniques/cards/2.15-structured-output-agents.md) | Why do the same weights break one tool call in four at some sellers? |
+| [AI-written software](docs/part-2-techniques/cards/2.16-ai-written-inference.md) | Can a model write the code that makes models fast? |
+| [How techniques combine](docs/part-2-techniques/2.17-how-techniques-combine.md) | If one trick gives 2 times and another 3, is that 6? |
 | [DeepSeek's inference system](docs/part-2-techniques/case-studies/02-deepseek-inference-system.md) | Does the famous 545% margin hold up when you redo the arithmetic? |
 | [vLLM](docs/part-3-frameworks/deep-dives/3.01-vllm.md) | How is the most widely used open engine built, and who really controls it? |
 | [Baseten](docs/part-4-companies/deep-dives/baseten.md) | What does an inference company priced at $26B to $30B own that a rival could not copy? |
@@ -56,7 +65,7 @@ Revenue always states its type, date and speaker. Reported deals are not called 
 |---|---|---|---|
 | 0 | Start here | 3 of 3 | 5,500 |
 | 1 | Foundations | 5 of 5 | 9,500 |
-| 2 | Optimization techniques ★ | 10 of 40 | 81,700 |
+| 2 | Optimization techniques ★ | 19 of 40 | 81,700 |
 | 3 | Frameworks and software systems ★ | 1 of 25 | 60,000 |
 | 4 | Company landscape ★ | 1 of 35 | 66,100 |
 | 5 | Economics | 0 of 6 | 7,800 |
@@ -74,10 +83,13 @@ Download a page and open it in a browser. All of them work offline.
 - [roofline explorer](docs/interactive/roofline-explorer.html)
 - [KV cache calculator](docs/interactive/kv-cache-calculator.html)
 - [batching simulator](docs/interactive/batching-simulator.html)
+- [prefix-cache simulator](docs/interactive/prefix-cache-simulator.html)
 - [speculative decoding simulator](docs/interactive/speculative-decoding-simulator.html)
+- [prefill and decode split simulator](docs/interactive/prefill-decode-split-simulator.html)
+- [technique-stacking calculator](docs/interactive/technique-stacking-calculator.html)
 - [breakthrough timeline](docs/interactive/breakthrough-timeline.html)
 
-Four small [labs](labs) in Python run on a laptop CPU in seconds and check the same formulas: [roofline](labs/roofline/README.md), [KV cache](labs/kv-cache/README.md), [batching](labs/batching/README.md) and [speculative decoding](labs/speculative-decoding/README.md).
+Seven small [labs](labs) in Python run on a laptop CPU in seconds and check the same formulas: [roofline](labs/roofline/README.md), [KV cache](labs/kv-cache/README.md), [batching](labs/batching/README.md), [prefix cache](labs/prefix-cache/README.md), [speculative decoding](labs/speculative-decoding/README.md), [prefill and decode split](labs/prefill-decode-split/README.md) and [technique stacking](labs/technique-stacking/README.md).
 
 ## The data
 
