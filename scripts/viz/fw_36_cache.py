@@ -99,7 +99,7 @@ def finding():
 
 
 def value():
-    fig, ax = K.figure("When notes come back, the gain is large. When little repeats, LMCache is slower", "Time to the first word. Left: long documents asked twice, against reading them again. Right: everyday chats", h=4.4, left=.05, bottom=.225, right=.97, top=.78)
+    fig, ax = K.figure("Large gains when notes come back. When little repeats, LMCache is slower", "Time to the first word. Left: long documents asked twice, against reading them again. Right: everyday chats", h=4.4, left=.05, bottom=.225, right=.97, top=.78)
     q = {x["benchmark_id"]: x for x in K.rows("benchmarks.csv")}; a = q["f36-bm-vu-hit"]; lo, hi = (float(v) for v in a["gain_x"].split("-"))
     for x, v, t in ((0, lo, f"{lo:g}× sooner"), (1, hi, f"{hi:g}× sooner")):
         ax.bar(x, v, width=.55, color=C.GOOD); ax.text(x, v + 1, t, ha="center", fontweight="bold")

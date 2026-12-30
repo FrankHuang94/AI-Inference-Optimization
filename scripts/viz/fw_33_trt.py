@@ -40,7 +40,7 @@ def architecture():
 
 def race():
     s = SVG(960, 414, "From a compiler to a race", "In 2023 the engine built one file for one chip before it could start. In 2026 it loads the model and lets several programs race on the chip for each kind of step. The fastest is used.")
-    s.heading("First a compiler chose the kernels. Now many of them race at every start", "For multiplications and expert layers the engine tries the candidates. Attention follows written rules")
+    s.heading("First a compiler chose the kernels. Now many of them race at every start", "For multiplications and expert layers the engine tries the candidates. Attention mostly follows written rules")
     for y, yr, steps in ((104, "2023", (("Build", "minutes to hours, on the same kind of chip", C.WAIT), ("One file", "for one chip and one size", C.INK), ("Run", "", C.GOOD))), (190, "2026", (("Load", "the model as published", C.INK), ("Race", "each candidate is timed on this chip", C.COMPUTE), ("Record", "the steps that repeat", C.INK), ("Run", "", C.GOOD)))):
         s.text(28, y + 32, yr, 17, bold=True); n = len(steps); w = (830 - (n - 1) * 26) / n
         for i, (h, b, c) in enumerate(steps):

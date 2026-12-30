@@ -68,8 +68,8 @@ class Printed(unittest.TestCase):
         for lay in ("one server", "split"):
             v = [float(q[k]) for q in r if q["layout"] == lay for k in ("low_ratio", "middle_ratio", "high_ratio")]
             n[lay] = (len(v), sum(x > 1.05 for x in v), sum(.95 <= x <= 1.05 for x in v), sum(x < .95 for x in v))
-        self.assertEqual(n, {"one server": (60, 20, 4, 36), "split": (33, 18, 6, 9)})
-        self.assertTrue("Ahead by more than 5% in 20 of 60 readings, level in 4, behind in 36" in t and "Ahead in 18, level in 6, behind in 9" in t, "page 3.2 prints other counts")
+        self.assertEqual(n, {"one server": (60, 20, 4, 36), "split": (33, 19, 5, 9)})
+        self.assertTrue("Ahead by more than 5% in 20 of 60 readings, level in 4, behind in 36" in t and "Ahead in 19, level in 5, behind in 9" in t, "page 3.2 prints other counts")
 
     def test_cache_stores(self):
         r = {q["store"]: int(q["results"]) for q in rows("cache_backends.csv")}; t = text("deep-dives/3.06-cache-layer.md")
