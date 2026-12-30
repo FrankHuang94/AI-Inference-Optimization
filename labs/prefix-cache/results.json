@@ -129,5 +129,27 @@
   "bad": 0.0,
   "new_good": 2069.3333333333335,
   "new_bad": 62464.0
- }
+ },
+ "prefixbench": [
+  {
+   "openings": 4,
+   "simulated": 0.888888888888889,
+   "measured": 0.889
+  },
+  {
+   "openings": 16,
+   "simulated": 0.4667455808080808,
+   "measured": 0.466
+  },
+  {
+   "openings": 64,
+   "simulated": 0.12643229166666667,
+   "measured": 0.126
+  },
+  {
+   "openings": 128,
+   "simulated": 0.06460898042929293,
+   "measured": 0.056
+  }
+ ]
 }

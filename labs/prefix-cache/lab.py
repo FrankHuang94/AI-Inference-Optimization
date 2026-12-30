@@ -22,7 +22,7 @@ HERE = Path(__file__).parent
 _s = importlib.util.spec_from_file_location("batching", HERE.parent / "batching/lab.py")
 _b = importlib.util.module_from_spec(_s); _s.loader.exec_module(_b)
 Random = _b.Random
-BLOCK = 1024      # tokens. Engines use smaller blocks (16 by default in vLLM), so they lose less at the edges
+BLOCK = 1024      # tokens. Engines use smaller blocks (64 by default in vLLM 0.36.0), so they lose less at the edges
 
 
 def simulate(users: int, shared: int, growth: int, steps: int, capacity: int, pause: float = 60.0, ttl: float = 0.0,
@@ -74,6 +74,34 @@ def reuse_formula(users: int, shared: int, growth: int, steps: int, sessions: in
     return 1 - new / total
 
 
+def random_openings(openings: int, requests: int, capacity: int, opening: int = 8192, rest: int = 256, answer: int = 128, block: int = 128, seed: int = 1) -> float:
+    """The test in PrefixBench (arXiv 2609.19657), table 3: requests pick one of several long openings at random. Returns the share of input reused.
+
+    The paper does not state `rest` and `answer` for this table. 256 follows from its first result; 128 is our assumption.
+    Blocks of 128 tokens instead of the 16 in the test give the same shares within half a point and run eight times faster.
+    """
+    rnd, cache, room = Random(seed), {}, capacity // block
+    n, extra = opening // block, (rest + answer) // block
+    hits = 0
+    for q in range(requests):
+        o = int(rnd() * openings)
+        hit = 0
+        while hit < n and (o, hit) in cache:
+            hit += 1
+        hits += hit * block
+        for b in range(hit):
+            cache.pop((o, b))                               # in use: cannot be dropped
+        fresh = [(o, b) for b in range(n)] + [(-1 - q, b) for b in range(extra)]
+        while len(cache) + len(fresh) > room:
+            cache.pop(next(iter(cache)))
+        for k in reversed(fresh):
+            cache[k] = q
+    return hits / (requests * (opening + rest))
+
+
+PREFIXBENCH = [(4, 48, .889), (16, 48, .466), (64, 192, .126), (128, 384, .056)]      # openings, requests, share measured on vLLM 0.21
+
+
 def working_set(users: int, shared: int, growth: int, steps: int) -> float:
     """Tokens that must stay in memory for every user to find their notes, halfway through a session."""
     return shared + users * growth * steps / 2
@@ -99,6 +127,12 @@ def main():
     ok, bad = simulate(8, shared, growth, steps, 10 ** 9), simulate(8, shared, growth, steps, 10 ** 9, breaks=True)
     out["breaks"] = dict(good=ok["reuse"], bad=bad["reuse"], new_good=ok["new"], new_bad=bad["new"])
     print(f"3. A changing first line: {ok['new']:,.0f} new tokens for each request become {bad['new']:,.0f}, {bad['new'] / ok['new']:.0f} times more reading")
+    print("4. The dropping rule against a published test: vLLM 0.21, room for 79,280 tokens (PrefixBench, table 3)")
+    out["prefixbench"] = []
+    for n, reqs, seen in PREFIXBENCH:
+        got = sum(random_openings(n, reqs, 79_280, seed=k) for k in range(1, 21)) / 20
+        out["prefixbench"].append(dict(openings=n, simulated=got, measured=seen))
+        print(f"   {n:>3} openings: simulated {got:.1%}, measured {seen:.1%}")
     if not a.quick:
         (HERE / "results.json").write_text(json.dumps(out, indent=1) + "\n")
     return out

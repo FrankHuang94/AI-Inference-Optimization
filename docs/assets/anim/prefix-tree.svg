@@ -11,8 +11,8 @@
 <text x="932.0" y="88.0" font-size="13" fill="#555555" text-anchor="end" >0 of 6 blocks used</text>
 </g>
 <g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.6s" repeatCount="indefinite" values="0;1;0;0;0;0;0" keyTimes="0.00000;0.14286;0.28571;0.42857;0.57143;0.71429;0.85714"/>
-<path d="M410,154 C426,154 422,114 438,114" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
+<path d="M410,154 C426,154 422,114 438,114" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <rect x="60.0" y="190.0" width="160.0" height="48.0" rx="8" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
 <text x="140.0" y="211.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >Instructions</text>
 <text x="140.0" y="228.0" font-size="12" fill="#ffffff" text-anchor="middle" >read now</text>
@@ -27,9 +27,9 @@
 <text x="932.0" y="88.0" font-size="13" fill="#555555" text-anchor="end" >3 of 6 blocks used</text>
 </g>
 <g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.6s" repeatCount="indefinite" values="0;0;1;0;0;0;0" keyTimes="0.00000;0.14286;0.28571;0.42857;0.57143;0.71429;0.85714"/>
+<path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,154 C426,154 422,114 438,114" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,154 C426,154 422,194 438,194" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
-<path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <rect x="60.0" y="190.0" width="160.0" height="48.0" rx="8" fill="#00b894" stroke="#00b894" stroke-width="1.6" ></rect>
 <text x="140.0" y="211.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >Instructions</text>
 <text x="140.0" y="228.0" font-size="12" fill="#ffffff" text-anchor="middle" >✓ found</text>
@@ -46,10 +46,10 @@
 <text x="932.0" y="88.0" font-size="13" fill="#555555" text-anchor="end" >4 of 6 blocks used</text>
 </g>
 <g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.6s" repeatCount="indefinite" values="0;0;0;1;0;0;0" keyTimes="0.00000;0.14286;0.28571;0.42857;0.57143;0.71429;0.85714"/>
-<path d="M220,214 C236,214 232,290 248,290" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
-<path d="M410,154 C426,154 422,114 438,114" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
-<path d="M410,154 C426,154 422,194 438,194" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
+<path d="M410,154 C426,154 422,194 438,194" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
+<path d="M410,154 C426,154 422,114 438,114" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
+<path d="M220,214 C236,214 232,290 248,290" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <rect x="60.0" y="190.0" width="160.0" height="48.0" rx="8" fill="#00b894" stroke="#00b894" stroke-width="1.6" ></rect>
 <text x="140.0" y="211.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >Instructions</text>
 <text x="140.0" y="228.0" font-size="12" fill="#ffffff" text-anchor="middle" >✓ found</text>
@@ -67,11 +67,11 @@
 <text x="932.0" y="88.0" font-size="13" fill="#555555" text-anchor="end" >5 of 6 blocks used</text>
 </g>
 <g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.6s" repeatCount="indefinite" values="0;0;0;0;1;0;0" keyTimes="0.00000;0.14286;0.28571;0.42857;0.57143;0.71429;0.85714"/>
-<path d="M220,214 C236,214 232,290 248,290" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
-<path d="M410,154 C426,154 422,114 438,114" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
+<path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,154 C426,154 422,194 438,194" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,290 C426,290 422,290 438,290" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
-<path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
+<path d="M410,154 C426,154 422,114 438,114" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
+<path d="M220,214 C236,214 232,290 248,290" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <rect x="60.0" y="190.0" width="160.0" height="48.0" rx="8" fill="#00b894" stroke="#00b894" stroke-width="1.6" ></rect>
 <text x="140.0" y="211.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >Instructions</text>
 <text x="140.0" y="228.0" font-size="12" fill="#ffffff" text-anchor="middle" >✓ found</text>
@@ -92,12 +92,12 @@
 <text x="932.0" y="88.0" font-size="13" fill="#555555" text-anchor="end" >6 of 6 blocks used</text>
 </g>
 <g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.6s" repeatCount="indefinite" values="0;0;0;0;0;1;0" keyTimes="0.00000;0.14286;0.28571;0.42857;0.57143;0.71429;0.85714"/>
-<path d="M220,214 C236,214 232,290 248,290" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
-<path d="M410,154 C426,154 422,114 438,114" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
+<path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,154 C426,154 422,194 438,194" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,290 C426,290 422,290 438,290" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
+<path d="M410,154 C426,154 422,114 438,114" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M600,290 C616,290 612,290 628,290" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
-<path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
+<path d="M220,214 C236,214 232,290 248,290" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <rect x="60.0" y="190.0" width="160.0" height="48.0" rx="8" fill="#00b894" stroke="#00b894" stroke-width="1.6" ></rect>
 <text x="140.0" y="211.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >Instructions</text>
 <text x="140.0" y="228.0" font-size="12" fill="#ffffff" text-anchor="middle" >✓ found</text>
@@ -122,11 +122,11 @@
 <text x="932.0" y="88.0" font-size="13" fill="#555555" text-anchor="end" >6 of 6 blocks used</text>
 </g>
 <g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.6s" repeatCount="indefinite" values="0;0;0;0;0;0;1" keyTimes="0.00000;0.14286;0.28571;0.42857;0.57143;0.71429;0.85714"/>
-<path d="M220,214 C236,214 232,290 248,290" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
+<path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,154 C426,154 422,194 438,194" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,290 C426,290 422,290 438,290" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M600,290 C616,290 612,290 628,290" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
-<path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
+<path d="M220,214 C236,214 232,290 248,290" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <rect x="60.0" y="190.0" width="160.0" height="48.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
 <text x="140.0" y="219.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Instructions</text>
 <rect x="250.0" y="130.0" width="160.0" height="48.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>

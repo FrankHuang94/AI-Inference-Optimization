@@ -17,13 +17,14 @@ Supports card [2.3](../../docs/part-2-techniques/cards/2.03-prefix-caching.md). 
 
 ## Checked against
 
-A formula for unlimited memory: everything except each step's own new text is reused, and the shared opening is read once. The simulation agrees exactly.
+- **A formula for unlimited memory:** everything except each step's own new text is reused, and the shared opening is read once. The simulation agrees exactly.
+- **A published test.** [PrefixBench](https://arxiv.org/abs/2609.19657) (September 2026) sent random openings to vLLM with too little memory. It measured reuse of 88.9%, 46.6%, 12.6% and 5.6%. The same dropping rule in this lab lands within three points each time. The paper does not state two lengths, so we assumed them.
 
 ## What it simplifies
 
 | Here | In a real server |
 |---|---|
-| Blocks of 1,024 tokens | 16 tokens by default in vLLM, so less is lost at the edges |
+| Blocks of 1,024 tokens | 64 tokens by default in vLLM 0.36.0, so less is lost at the edges |
 | One machine | Several, so a request can land where its notes are not |
 | Notes live in one kind of memory | They may move to slower memory (card 2.5) |
 | Every session has the same shape | Sessions vary widely (page 1.5) |

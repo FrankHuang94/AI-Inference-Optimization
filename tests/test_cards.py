@@ -1,7 +1,7 @@
 """Tests for the labs and browser pages of the technique cards, and for the arithmetic printed on the cards."""
 import unittest
 
-from test_foundations import browser, load, rows
+from test_foundations import ROOT, browser, load, rows
 
 prefix, split = load("prefix-cache"), load("prefill-decode-split")
 
@@ -19,6 +19,20 @@ class TestPrefixCache(unittest.TestCase):
         cap = int(prefix.working_set(12, 20 * 1024, 2 * 1024, 30))
         a, b = (prefix.simulate(12, 20 * 1024, 2 * 1024, 30, cap, regular=x)["reuse"] for x in (False, True))
         self.assertGreater(a, b + .2)
+
+    def test_dropping_rule_matches_a_published_test(self):
+        """PrefixBench (arXiv 2609.19657), table 3: 88.9%, 46.6%, 12.6% and 5.6% of input reused."""
+        for n, reqs, seen in prefix.PREFIXBENCH:
+            got = sum(prefix.random_openings(n, reqs, 79_280, seed=k) for k in range(1, 21)) / 20
+            self.assertAlmostEqual(got, seen, delta=.03)
+
+    def test_agent_session_on_the_card(self):
+        import sys
+        sys.path.insert(0, str(ROOT / "scripts/calc"))
+        import agent_session as a
+        r = a.run()
+        self.assertEqual((r["sent"], r["distinct"]), (1_105_000, 65_000))
+        self.assertEqual([round(r[k], 2) for k in ("none", "cache", "pause", "clock")], [2.21, .27, .37, 2.76])
 
     def test_browser_page_matches_the_lab(self):
         cases = [(8, 20480, 2048, 20, 2 ** 20, dict(pause=60)), (12, 0, 4096, 10, 2 ** 18, dict(pause=512, ttl=300)), (6, 8192, 1024, 12, 2 ** 17, dict(regular=True)), (4, 8192, 1024, 6, 2 ** 20, dict(breaks=True))]
