@@ -151,17 +151,117 @@ files:
   hardware_generations.csv:
     min_rows: 20
     key: hardware_id
-    columns:
+    columns:                       # one row is one chip; compute figures are dense, in trillions of operations a second
       hardware_id: {req: true}
       name: {req: true}
       vendor: {req: true}
-      date: {type: date}
+      announced: {type: date}
+      shipped: {type: date}
+      status: {req: true, enum: [shipping, announced, shelved, retired]}
       memory_gb: {type: num}
+      memory_type: {}
       bandwidth_tb_s: {type: num}
+      fp16_tflops: {type: num}
+      fp8_tflops: {type: num}
+      fp4_tflops: {type: num}
       number_formats: {}
-      links: {}
+      link: {}
+      link_gb_s: {type: num}
       power_w: {type: num}
-      status: {req: true, enum: [shipping, announced, shelved]}
+      software_consequence: {}
+  models.csv:
+    min_rows: 10
+    key: model_id
+    columns:
+      model_id: {req: true}
+      name: {req: true}
+      maker: {req: true}
+      released: {type: date}
+      total_params_b: {req: true, type: num}
+      active_params_b: {type: num}
+      layers: {type: int}
+      hidden_size: {type: int}
+      attention_heads: {type: int}
+      kv_heads: {type: int}
+      head_dim: {type: int}
+      attention: {req: true}
+      attn_width: {type: num}       # layers x heads x head size, for the roofline model; only where the simple formula holds
+      context_tokens: {type: int}
+      weight_format: {}
+      weights_gb: {type: num}       # size of the published weight files
+      bytes_per_weight: {type: num}
+      license: {}
+      kv_formula: {req: true}
+      kv_bytes_per_token: {req: true, type: num}
+      kv_format: {}
+      kv_fixed_bytes: {type: num}   # cache that each conversation holds whatever its length (hybrid models)
+      kv_bytes_published: {type: num}
+      simple_formula: {req: true, enum: ["yes", "no"]}
+      config_url: {type: url}
+  curves.csv:
+    min_rows: 60
+    key: point_id
+    columns:                       # one row is one measured point on a speed-against-throughput curve
+      point_id: {req: true}
+      curve_id: {req: true}
+      experiment: {req: true}
+      model: {req: true}
+      hardware: {req: true}
+      gpus: {type: num}
+      engine: {}
+      engine_version: {}
+      precision: {}
+      serving_layout: {}
+      workload: {}
+      input_tokens: {}
+      output_tokens: {}
+      concurrency: {}                 # a number, or words when load was offered another way
+      speed_per_user_tps: {type: num}
+      total_tps_per_gpu: {type: num}
+      output_tps_per_gpu: {type: num}
+      ttft_median_s: {type: num}
+      cost_usd_per_mtok_total: {type: num}
+      owning_usd_per_gpu_hour: {type: num}
+      cache_hit_rate: {}
+      result_id: {}
+  workloads.csv:
+    min_rows: 100
+    key: workload_id
+    columns:
+      workload_id: {req: true}
+      workload: {req: true}
+      metric: {req: true}
+      value: {}
+      unit: {}
+      statistic: {}
+      population: {req: true}
+      period: {}
+  audit_pages.csv:
+    min_rows: 100
+    key: page_key
+    common: false
+    columns:
+      page_key: {req: true}
+      repo: {req: true}
+      path: {req: true}
+      verdict: {req: true, enum: ["yes", yes_with_notes, "no"]}
+      read_for: {}
+      do_not_rely_on: {}
+      claims_checked: {}
+  audit_findings.csv:
+    min_rows: 100
+    key: finding_id
+    common: false
+    columns:
+      finding_id: {req: true}
+      repo: {req: true}
+      path: {req: true}
+      section: {}
+      kind: {req: true, enum: [error, outdated, unverified]}
+      severity: {req: true, enum: [high, medium, low]}
+      says: {req: true}
+      correct: {req: true}
+      source_url: {type: url}
   case_studies.csv:
     min_rows: 38
     key: case_id

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 408" width="960" height="408" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">With a KV cache the model reads each token once</title>
+<desc id="d">Without a cache, writing the fourth word means reading all earlier words again. With a cache, only the newest word is read and the rest come from stored keys and values.</desc>
+<defs></defs>
+<rect width="960" height="408" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Without notes, the model rereads everything before each new word</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each row is one step. Blue is arithmetic; aqua is looked up from memory.</text>
+<text x="28.0" y="96.0" font-size="16" fill="#191919" text-anchor="start" font-weight="700" >Without a cache</text>
+<rect x="28.0" y="116.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="53.0" y="135.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >Why</text>
+<rect x="81.0" y="116.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="106.0" y="135.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >is</text>
+<rect x="134.0" y="116.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="159.0" y="135.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >the</text>
+<rect x="187.0" y="116.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="212.0" y="135.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >sky</text>
+<rect x="240.0" y="116.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="265.0" y="135.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >blue?</text>
+<rect x="28.0" y="166.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="53.0" y="185.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >Why</text>
+<rect x="81.0" y="166.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="106.0" y="185.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >is</text>
+<rect x="134.0" y="166.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="159.0" y="185.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >the</text>
+<rect x="187.0" y="166.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="212.0" y="185.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >sky</text>
+<rect x="240.0" y="166.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="265.0" y="185.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >blue?</text>
+<rect x="293.0" y="166.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="318.0" y="185.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >Because</text>
+<rect x="28.0" y="216.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="53.0" y="235.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >Why</text>
+<rect x="81.0" y="216.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="106.0" y="235.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >is</text>
+<rect x="134.0" y="216.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="159.0" y="235.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >the</text>
+<rect x="187.0" y="216.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="212.0" y="235.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >sky</text>
+<rect x="240.0" y="216.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="265.0" y="235.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >blue?</text>
+<rect x="293.0" y="216.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="318.0" y="235.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >Because</text>
+<rect x="346.0" y="216.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="371.0" y="235.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >sunlight</text>
+<rect x="28.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="53.0" y="285.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >Why</text>
+<rect x="81.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="106.0" y="285.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >is</text>
+<rect x="134.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="159.0" y="285.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >the</text>
+<rect x="187.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="212.0" y="285.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >sky</text>
+<rect x="240.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="265.0" y="285.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >blue?</text>
+<rect x="293.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="318.0" y="285.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >Because</text>
+<rect x="346.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="371.0" y="285.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >sunlight</text>
+<rect x="399.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="424.0" y="285.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >scatters</text>
+<rect x="28.0" y="322.0" width="421.0" height="44.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="238.5" y="348.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >26 tokens computed for 4 new words</text>
+<text x="500.0" y="96.0" font-size="16" fill="#191919" text-anchor="start" font-weight="700" >With a KV cache</text>
+<rect x="500.0" y="116.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="525.0" y="135.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >Why</text>
+<rect x="553.0" y="116.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="578.0" y="135.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >is</text>
+<rect x="606.0" y="116.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="631.0" y="135.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >the</text>
+<rect x="659.0" y="116.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="684.0" y="135.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >sky</text>
+<rect x="712.0" y="116.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="737.0" y="135.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >blue?</text>
+<rect x="500.0" y="166.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="525.0" y="185.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >Why</text>
+<rect x="553.0" y="166.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="578.0" y="185.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >is</text>
+<rect x="606.0" y="166.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="631.0" y="185.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >the</text>
+<rect x="659.0" y="166.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="684.0" y="185.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >sky</text>
+<rect x="712.0" y="166.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="737.0" y="185.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >blue?</text>
+<rect x="765.0" y="166.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="790.0" y="185.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >Because</text>
+<rect x="500.0" y="216.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="525.0" y="235.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >Why</text>
+<rect x="553.0" y="216.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="578.0" y="235.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >is</text>
+<rect x="606.0" y="216.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="631.0" y="235.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >the</text>
+<rect x="659.0" y="216.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="684.0" y="235.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >sky</text>
+<rect x="712.0" y="216.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="737.0" y="235.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >blue?</text>
+<rect x="765.0" y="216.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="790.0" y="235.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >Because</text>
+<rect x="818.0" y="216.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="843.0" y="235.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >sunlight</text>
+<rect x="500.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="525.0" y="285.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >Why</text>
+<rect x="553.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="578.0" y="285.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >is</text>
+<rect x="606.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="631.0" y="285.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >the</text>
+<rect x="659.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="684.0" y="285.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >sky</text>
+<rect x="712.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="737.0" y="285.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >blue?</text>
+<rect x="765.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="790.0" y="285.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >Because</text>
+<rect x="818.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="843.0" y="285.0" font-size="9.8" fill="#191919" text-anchor="middle" font-weight="700" >sunlight</text>
+<rect x="871.0" y="266.0" width="50.0" height="30.0" rx="5" fill="#257de0" stroke="none" stroke-width="1.4" ></rect>
+<text x="896.0" y="285.0" font-size="9.8" fill="#ffffff" text-anchor="middle" font-weight="700" >scatters</text>
+<rect x="500.0" y="322.0" width="421.0" height="44.0" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="710.5" y="348.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >8 tokens computed for 4 new words</text>
+<text x="28.0" y="396.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Schematic, December 2026. Words stand in for tokens. The fourth new word comes out of the last row.</text>
+</svg>

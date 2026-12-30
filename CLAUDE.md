@@ -54,8 +54,8 @@ A visual, sourced knowledge base on how AI inference is made faster and cheaper,
 - `data/templates.yml`: required headings, pictures and word range per page type.
 - `data/*.csv`: facts. Schema in `data/schema.yml`, guide in `docs/reference/data-schema.md`.
 - `scripts/viz/<page>.py`: one script per page draws all its pictures. `make visuals` runs them all.
-- `docs/interactive/*.html`: offline pages. `labs/`: CPU labs. `tests/`: tests for labs, simulators and calculations.
-- Links to the earlier repos: `https://github.com/FrankHuang94/<repo>/blob/HEAD/<path>`. **Audit a page before linking it** and log errors in `docs/reference/audit-of-earlier-repos.md`. Never modify those repos.
+- `scripts/interactive/`: sources of the offline pages (shared style, small chart library, data markers). `make interactive` writes `docs/interactive/*.html`; never edit the built files, except the older speculative-decoding simulator. `labs/`: CPU labs. `tests/`: tests for labs, simulators and calculations.
+- Links to the earlier repos: `https://github.com/FrankHuang94/<repo>/blob/HEAD/<path>`. **Check its verdict in `data/audit_pages.csv` before linking it**; audit it first if it has none. Never modify those repos.
 
 ## Commands
 
@@ -64,6 +64,8 @@ make setup            # Python and Node packages for the checks
 make check            # everything that must pass before a push
 make visuals          # redraw every picture
 make nav              # rebuild contents tables from data/outline.yml
+make interactive      # rebuild the offline pages after changing data/ or scripts/interactive
+make audit            # rebuild the audit tables from data/audit_*.csv
 make check-external   # open every outside link (slow, needs the network)
 ```
 
@@ -85,4 +87,7 @@ This repo was written by Claude, made by Anthropic, a large inference user that 
 
 ## Lessons from the owner's reviews
 
-None yet. Add lasting feedback here after each review.
+- **Session 1 (29 December 2026): the four samples are approved as the pattern.** Copy their depth, tone, grading and picture density. No changes were asked for.
+- Strict grading stays, even when it leaves most company claims at D.
+- Charts read results with `K.bench(id)` or `K.rows(file)`. A number typed into a chart script is a bug unless it is a labeled model.
+- Add lasting feedback here after each review.

@@ -4,20 +4,29 @@
 
 A visual, sourced knowledge base. Software comes first: techniques, engines, frameworks and the companies built on them. Chips appear only where they change the software.
 
-> **Status, 29 December 2026: four sample pages are ready for review.** The rest is planned. See [progress](PROGRESS.md) and the [full contents](docs/README.md).
+> **Status, 29 December 2026: Parts 0 and 1, the history and four sample pages are written.** The rest is planned. See [progress](PROGRESS.md) and the [full contents](docs/README.md).
 
-## Start with a sample page
+## Start here
 
 | Page | What it answers |
 |---|---|
+| [The one-page map](docs/part-0-start-here/0.1-one-page-map.md) | What are the parts, and who sits where? |
+| [The life of one request](docs/part-0-start-here/0.2-life-of-one-request.md) | Where do the seconds and the cents go? |
+| [How to read a performance claim](docs/part-0-start-here/0.3-reading-performance-claims.md) | How can the same data show one rack to be 3 times and 81 times faster than another? |
+
+![Animation of static and continuous batching: the same eight requests finish in 16 steps or 12, because continuous batching refills a free seat at once.](docs/assets/anim/batching-seats.svg)
+
+*Why refilling seats matters. From [page 1.4](docs/part-1-foundations/1.4-batching-speed-cost.md).*
+
+## Then go deeper
+
+| Page | What it answers |
+|---|---|
+| [How inference got fast](docs/part-2-techniques/2.00-history.md) | Which breakthroughs changed the field, and who earned the money? |
 | [Speculative decoding](docs/part-2-techniques/cards/2.07-speculative-decoding.md) | How can a model write several words in the time of one, and when does that backfire? |
 | [DeepSeek's inference system](docs/part-2-techniques/case-studies/02-deepseek-inference-system.md) | Does the famous 545% margin hold up when you redo the arithmetic? |
 | [vLLM](docs/part-3-frameworks/deep-dives/3.01-vllm.md) | How is the most widely used open engine built, and who really controls it? |
 | [Baseten](docs/part-4-companies/deep-dives/baseten.md) | What does an inference company priced at $26B to $30B own that a rival could not copy? |
-
-![Animation of speculative decoding: a small model guesses four tokens at a time and a large model checks them in one pass, producing seven tokens in two passes.](docs/assets/anim/speculative-decoding.svg)
-
-*Speculative decoding in two rounds. From [page 2.7](docs/part-2-techniques/cards/2.07-speculative-decoding.md).*
 
 ## How to read a claim
 
@@ -38,9 +47,9 @@ Revenue always states its type, date and speaker. Reported deals are not called 
 <!-- nav:start -->
 | Part | Focus | Pages written | Planned words |
 |---|---|---|---|
-| 0 | Start here | 0 of 3 | 5,500 |
-| 1 | Foundations | 0 of 5 | 9,500 |
-| 2 | Optimization techniques ★ | 2 of 40 | 81,700 |
+| 0 | Start here | 3 of 3 | 5,500 |
+| 1 | Foundations | 5 of 5 | 9,500 |
+| 2 | Optimization techniques ★ | 3 of 40 | 81,700 |
 | 3 | Frameworks and software systems ★ | 1 of 25 | 60,000 |
 | 4 | Company landscape ★ | 1 of 35 | 66,100 |
 | 5 | Economics | 0 of 6 | 7,800 |
@@ -52,8 +61,16 @@ Revenue always states its type, date and speaker. Reported deals are not called 
 
 ## Interactive pages and labs
 
-- [Speculative decoding simulator](docs/interactive/speculative-decoding-simulator.html): download the file and open it in a browser. It works offline.
-- [Speculative decoding lab](labs/speculative-decoding/README.md): runs on a laptop CPU in about 10 seconds.
+Download a page and open it in a browser. All of them work offline.
+
+- [request lifecycle explorer](docs/interactive/request-lifecycle-explorer.html)
+- [roofline explorer](docs/interactive/roofline-explorer.html)
+- [KV cache calculator](docs/interactive/kv-cache-calculator.html)
+- [batching simulator](docs/interactive/batching-simulator.html)
+- [speculative decoding simulator](docs/interactive/speculative-decoding-simulator.html)
+- [breakthrough timeline](docs/interactive/breakthrough-timeline.html)
+
+Four small [labs](labs) in Python run on a laptop CPU in seconds and check the same formulas: [roofline](labs/roofline/README.md), [KV cache](labs/kv-cache/README.md), [batching](labs/batching/README.md) and [speculative decoding](labs/speculative-decoding/README.md).
 
 ## The data
 

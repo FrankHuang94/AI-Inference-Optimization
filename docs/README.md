@@ -2,47 +2,47 @@
 
 All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
-**Interactive pages** (download, then open in a browser): [speculative decoding simulator](interactive/speculative-decoding-simulator.html).
+**Interactive pages** (download, then open in a browser): [request lifecycle explorer](interactive/request-lifecycle-explorer.html) · [roofline explorer](interactive/roofline-explorer.html) · [KV cache calculator](interactive/kv-cache-calculator.html) · [batching simulator](interactive/batching-simulator.html) · [speculative decoding simulator](interactive/speculative-decoding-simulator.html) · [breakthrough timeline](interactive/breakthrough-timeline.html).
 
 **Working references:** [evidence rules](reference/evidence-rules.md) · [visual style](reference/visual-style.md) · [data guide](reference/data-schema.md) · [audit of the earlier repositories](reference/audit-of-earlier-repos.md) · [verification log](reference/verify-log.md)
 
 <!-- nav:start -->
 ### Part 0. Start here
 
-0 of 3 pages written.
+3 of 3 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
-| 0.1 | The one-page map | planned | 2 |
-| 0.2 | The life of one request | planned | 2 |
-| 0.3 | How to read a performance claim | planned | 2 |
+| 0.1 | [The one-page map](../docs/part-0-start-here/0.1-one-page-map.md) | finished | 2 |
+| 0.2 | [The life of one request](../docs/part-0-start-here/0.2-life-of-one-request.md) | finished | 2 |
+| 0.3 | [How to read a performance claim](../docs/part-0-start-here/0.3-reading-performance-claims.md) | finished | 2 |
 
 ### Part 1. Foundations
 
-0 of 5 pages written.
+5 of 5 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
-| 1.1 | Prefill and decode | planned | 2 |
-| 1.2 | Memory, bandwidth and the roofline | planned | 2 |
-| 1.3 | The KV cache | planned | 2 |
-| 1.4 | Batching and the speed-against-cost curve | planned | 2 |
-| 1.5 | Workloads | planned | 2 |
+| 1.1 | [Prefill and decode](../docs/part-1-foundations/1.1-prefill-and-decode.md) | finished | 2 |
+| 1.2 | [Memory, bandwidth and the roofline](../docs/part-1-foundations/1.2-memory-bandwidth-roofline.md) | finished | 2 |
+| 1.3 | [The KV cache](../docs/part-1-foundations/1.3-kv-cache.md) | finished | 2 |
+| 1.4 | [Batching and the speed-against-cost curve](../docs/part-1-foundations/1.4-batching-speed-cost.md) | finished | 2 |
+| 1.5 | [Workloads](../docs/part-1-foundations/1.5-workloads.md) | finished | 2 |
 
 ### Part 2. Optimization techniques
 
-2 of 40 pages written.
+3 of 40 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
-| 2.0 | How inference got fast: a history | planned | 2 |
+| 2.0 | [How inference got fast: a history](../docs/part-2-techniques/2.00-history.md) | finished | 2 |
 | 2.1 | Kernels, compilers and graph optimization | planned | 3 |
 | 2.2 | Efficient attention designs | planned | 3 |
 | 2.3 | Prefix caching and cache reuse | planned | 3 |
 | 2.4 | KV cache compression | planned | 3 |
 | 2.5 | KV cache offloading and storage tiers | planned | 3 |
 | 2.6 | Quantization and number formats | planned | 3 |
-| 2.7 | [Speculative decoding and multi-token prediction](../docs/part-2-techniques/cards/2.07-speculative-decoding.md) | sample, ready for review | 1 |
+| 2.7 | [Speculative decoding and multi-token prediction](../docs/part-2-techniques/cards/2.07-speculative-decoding.md) | finished | 1 |
 | 2.8 | Splitting prefill from decode | planned | 3 |
 | 2.9 | Serving mixture-of-experts models | planned | 4 |
 | 2.10 | Parallelism and rack-scale serving | planned | 4 |
@@ -66,7 +66,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 2.18.11 | Reasoning models and agents | planned | 5 |
 | 2.18.12 | AI systems that write inference code | planned | 5 |
 | 2.19.1 | Character.AI: redesigning the model and cache | planned | 5 |
-| 2.19.2 | [DeepSeek: the V3/R1 inference system](../docs/part-2-techniques/case-studies/02-deepseek-inference-system.md) | sample, ready for review | 1 |
+| 2.19.2 | [DeepSeek: the V3/R1 inference system](../docs/part-2-techniques/case-studies/02-deepseek-inference-system.md) | finished | 1 |
 | 2.19.3 | Moonshot (Kimi): Mooncake | planned | 5 |
 | 2.19.4 | Cursor and Fireworks: speculative edits | planned | 5 |
 | 2.19.5 | Prompt caching at API providers | planned | 5 |
@@ -83,7 +83,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | Page | Title | Status | Session |
 |---|---|---|---|
 | 3.0 | How inference software developed | planned | 6 |
-| 3.1 | [vLLM](../docs/part-3-frameworks/deep-dives/3.01-vllm.md) | sample, ready for review | 1 |
+| 3.1 | [vLLM](../docs/part-3-frameworks/deep-dives/3.01-vllm.md) | finished | 1 |
 | 3.2 | SGLang | planned | 6 |
 | 3.3 | TensorRT-LLM | planned | 6 |
 | 3.4 | NVIDIA Dynamo | planned | 6 |
@@ -117,7 +117,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 4.0 | How the industry formed | planned | 8 |
 | 4.1 | Market map and 12 category briefs | planned | 8 |
 | 4.2 | The company database | planned | 8 |
-| 4.3.1 | [Baseten](../docs/part-4-companies/deep-dives/baseten.md) | sample, ready for review | 1 |
+| 4.3.1 | [Baseten](../docs/part-4-companies/deep-dives/baseten.md) | finished | 1 |
 | 4.3.2 | Fireworks AI | planned | 8 |
 | 4.3.3 | Together AI | planned | 8 |
 | 4.3.4 | Modal | planned | 8 |

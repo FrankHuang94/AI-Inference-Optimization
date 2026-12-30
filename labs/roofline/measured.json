@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-29",
+ "computer": "cloud server, 4 virtual x86 processors, NumPy with OpenBLAS",
+ "matrix": "16,384 x 16,384, 32-bit, 1.07 GB",
+ "rows": [
+  {
+   "vectors": 1,
+   "gops": 20.13177169084627,
+   "weights_gb_s": 40.26354338169254
+  },
+  {
+   "vectors": 2,
+   "gops": 17.036463214794058,
+   "weights_gb_s": 17.036463214794058
+  },
+  {
+   "vectors": 4,
+   "gops": 31.087522807766593,
+   "weights_gb_s": 15.543761403883297
+  },
+  {
+   "vectors": 8,
+   "gops": 60.67453077284837,
+   "weights_gb_s": 15.168632693212093
+  },
+  {
+   "vectors": 16,
+   "gops": 104.72331706083786,
+   "weights_gb_s": 13.090414632604732
+  },
+  {
+   "vectors": 32,
+   "gops": 136.1909009275299,
+   "weights_gb_s": 8.511931307970618
+  },
+  {
+   "vectors": 64,
+   "gops": 203.94481128881702,
+   "weights_gb_s": 6.373275352775532
+  },
+  {
+   "vectors": 128,
+   "gops": 234.4810992883705,
+   "weights_gb_s": 3.663767176380789
+  },
+  {
+   "vectors": 256,
+   "gops": 175.560864049473,
+   "weights_gb_s": 1.3715692503865078
+  }
+ ]
+}

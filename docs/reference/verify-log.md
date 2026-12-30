@@ -2,6 +2,40 @@
 
 What we could not confirm, what conflicts, and what could not be opened. Newest session first.
 
+## Session 2, 29 December 2026
+
+### Claims used on a page with a caution
+
+| Page | Claim | Problem | How the page handles it |
+|---|---|---|---|
+| 0.2 | About 30 ms to tokenize and 1 ms to turn tokens back into text | Our own rough test on one processor thread; we found no published figure for the second | Marked as ours |
+| 0.2 | Time and cost of five kinds of request | A model stretched from one measured machine | Labeled as a model |
+| 0.3 | Ratios at 200, 330, 387 and 500 tokens a second | Our arithmetic from preview data; the site interpolates between points | Grade B, stated |
+| 1.2 | Rubin memory speed, 19.2 TB/s | Another NVIDIA page says 22 | Both given |
+| 1.3 | vLLM reserves 1,697 to 3,004 bytes for each token of DeepSeek V4.1 Flash | Our division of figures in public logs; causes not separated | Grade C, stated |
+| 1.3 | Cache sizes for GLM-5.4, Kimi K3.1 Pro, Qwen3.5 and gpt-oss | Computed from configuration files; no maker publishes them | Stated |
+| 1.5, 2.0 | Agents sent 79% of tokens | One marketplace, its own classifier | Stated |
+| 2.0 | Google priced cached tokens first, on 14 May 2024 | The price rests on a same-day post by a third party | Grade E, stated |
+| 2.0 | Model design made writing 3.5 to 8.6 times cheaper | Company test, read from its chart | Grade C, stated |
+| 2.0 | Rubin CPX, a chip for reading only | Off NVIDIA's 2026 roadmap by press accounts; an NVIDIA vice president said in March 2026 that the idea may return | Quoted through The Register |
+| 2.0 | Who earned the money | The page compares NVIDIA's data center revenue, which mixes training and inference, with run rates that services state themselves. NVIDIA does not publish an inference figure | Both limits stated |
+
+### `[VERIFY]` later
+
+Founding dates of OctoML, Neural Magic, RadixArk and FriendliAI. Who first ran separate reading and writing machines in production. Whether TPU 8i and NVIDIA's Groq 3 rack have shipped. Active parameters of GLM-5.4 (32 or about 42 billion; left empty). Why vLLM reserves two to three times the published cache size.
+
+### Conflicts between sources
+
+- **DistServe's gain:** 4.48 times in the first version, 7.4 in the third, against a different baseline.
+- **Blackwell against H100:** SemiAnalysis simulated about 18 times in 2024 and measured up to 98 in 2026. Page 0.3 prints both.
+- **OpenAI energy:** a 2025 blog post calls 0.34 watt-hours the average; the December 2026 paper gives 0.33 as the median and 2.9 as the average.
+- **GB300's gain in MLPerf 6.0:** 2.7 times in NVIDIA's post, against another company's 8-chip entry; 1.91 like for like.
+- **Stanford's "18 months"** for a 280-fold price fall is 23 months.
+
+### Could not open
+
+Meta's own Llama configuration files (gated; two agreeing copies used), Google's 2024 price page, several SEC and MLCommons pages, and the usual press sites.
+
 ## Session 1, 29 December 2026
 
 ### Claims used on a page with a caution

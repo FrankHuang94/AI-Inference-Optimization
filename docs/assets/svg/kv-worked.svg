@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 456" width="960" height="456" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">KV cache of DeepSeek V4.1 Flash, step by step</title>
+<desc id="d">One stored entry takes 356 bytes. The model stores 2.5 entries for each token, because only 4 of its 40 layers keep a cache and three of them store one entry for two tokens. That gives 890 bytes per token.</desc>
+<defs></defs>
+<rect width="960" height="456" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >One full calculation: why DeepSeek V4.1 Flash needs 890 bytes a token</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Settings from the published configuration file and paper, September 2026</text>
+<text x="28.0" y="94.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Step 1. The size of one entry</text>
+<rect x="28.0" y="108.0" width="160.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="108.0" y="136.3" font-size="15" fill="#191919" text-anchor="middle" font-weight="700" >256 bytes</text>
+<text x="108.0" y="155.7" font-size="11.5" fill="#555555" text-anchor="middle" >512 numbers at 4 bits</text>
+<text x="196.0" y="147.0" font-size="18" fill="#555555" text-anchor="middle" font-weight="700" >+</text>
+<rect x="204.0" y="108.0" width="160.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="284.0" y="128.7" font-size="15" fill="#191919" text-anchor="middle" font-weight="700" >32 bytes</text>
+<text x="284.0" y="148.1" font-size="11.5" fill="#555555" text-anchor="middle" >a scale for every 16</text>
+<text x="284.0" y="163.3" font-size="11.5" fill="#555555" text-anchor="middle" >numbers</text>
+<text x="372.0" y="147.0" font-size="18" fill="#555555" text-anchor="middle" font-weight="700" >+</text>
+<rect x="380.0" y="108.0" width="160.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="460.0" y="128.7" font-size="15" fill="#191919" text-anchor="middle" font-weight="700" >64 bytes</text>
+<text x="460.0" y="148.1" font-size="11.5" fill="#555555" text-anchor="middle" >a 128-number search</text>
+<text x="460.0" y="163.3" font-size="11.5" fill="#555555" text-anchor="middle" >key at 4 bits</text>
+<text x="548.0" y="147.0" font-size="18" fill="#555555" text-anchor="middle" font-weight="700" >+</text>
+<rect x="556.0" y="108.0" width="160.0" height="66.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="636.0" y="128.7" font-size="15" fill="#191919" text-anchor="middle" font-weight="700" >4 bytes</text>
+<text x="636.0" y="148.1" font-size="11.5" fill="#555555" text-anchor="middle" >a scale for every 32</text>
+<text x="636.0" y="163.3" font-size="11.5" fill="#555555" text-anchor="middle" >numbers</text>
+<text x="724.0" y="147.0" font-size="18" fill="#555555" text-anchor="middle" font-weight="700" >=</text>
+<rect x="740.0" y="108.0" width="192.0" height="66.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="836.0" y="136.3" font-size="17" fill="#191919" text-anchor="middle" font-weight="700" >356 bytes</text>
+<text x="836.0" y="157.2" font-size="12.5" fill="#555555" text-anchor="middle" >one entry</text>
+<text x="28.0" y="208.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Step 2. Entries stored for each token</text>
+<rect x="28.0" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="45.4" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="62.8" y="222.0" width="14.0" height="34.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.2" ></rect>
+<rect x="80.2" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="97.6" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="115.0" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="132.4" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="149.8" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="167.2" y="222.0" width="14.0" height="34.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.2" ></rect>
+<rect x="184.6" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="202.0" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="219.4" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="236.8" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="254.2" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="271.6" y="222.0" width="14.0" height="34.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.2" ></rect>
+<rect x="289.0" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="306.4" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="323.8" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="341.2" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="358.6" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="376.0" y="222.0" width="14.0" height="34.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.2" ></rect>
+<rect x="393.4" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="410.8" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="428.2" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="445.6" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="463.0" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="480.4" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="497.8" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="515.2" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="532.6" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="550.0" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="567.4" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="584.8" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="602.2" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="619.6" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="637.0" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="654.4" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="671.8" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="689.2" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<rect x="706.6" y="222.0" width="14.0" height="34.0" rx="3" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.2" ></rect>
+<text x="28.0" y="276.0" font-size="12" fill="#555555" text-anchor="start" >Of 40 layers, only the four colored ones store a lasting cache. Three keep one entry for every two tokens, and the fourth</text>
+<text x="28.0" y="291.8" font-size="12" fill="#555555" text-anchor="start" >keeps one for every token.</text>
+<rect x="740.0" y="216.0" width="192.0" height="66.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="836.0" y="244.3" font-size="17" fill="#191919" text-anchor="middle" font-weight="700" >2.5 entries</text>
+<text x="836.0" y="265.2" font-size="12.5" fill="#555555" text-anchor="middle" >3 × ½ + 1</text>
+<text x="28.0" y="326.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Step 3. Multiply</text>
+<rect x="28.0" y="340.0" width="200.0" height="62.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="128.0" y="366.3" font-size="16" fill="#191919" text-anchor="middle" font-weight="700" >2.5 × 356</text>
+<text x="128.0" y="386.5" font-size="12" fill="#555555" text-anchor="middle" >entries × bytes</text>
+<rect x="262.0" y="340.0" width="200.0" height="62.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="362.0" y="366.3" font-size="16" fill="#191919" text-anchor="middle" font-weight="700" >890 bytes</text>
+<text x="362.0" y="386.5" font-size="12" fill="#555555" text-anchor="middle" >for each token</text>
+<rect x="496.0" y="340.0" width="200.0" height="62.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="596.0" y="366.3" font-size="16" fill="#191919" text-anchor="middle" font-weight="700" >89 MB</text>
+<text x="596.0" y="386.5" font-size="12" fill="#555555" text-anchor="middle" >for 100,000 tokens</text>
+<rect x="732.0" y="340.0" width="200.0" height="62.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="832.0" y="366.3" font-size="16" fill="#191919" text-anchor="middle" font-weight="700" >368 times less</text>
+<text x="832.0" y="386.5" font-size="12" fill="#555555" text-anchor="middle" >than Llama 3.1 70B (32.8 GB)</text>
+<text x="245.0" y="377.0" font-size="17" fill="#555555" text-anchor="middle" font-weight="700" >=</text>
+<text x="479.0" y="377.0" font-size="17" fill="#555555" text-anchor="middle" font-weight="700" >→</text>
+<text x="714.0" y="377.0" font-size="17" fill="#555555" text-anchor="middle" font-weight="700" >→</text>
+<text x="28.0" y="430.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: DeepSeek-V4.1-Flash configuration file and arXiv 2609.19969 (September 2026); arithmetic checked in tests/test_foundations.py. Leaves out a fixed window of 128</text>
+<text x="28.0" y="444.0" font-size="11" fill="#8a8a8a" text-anchor="start" >recent tokens in every layer.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">What each speed measure covers in one answer</title>
+<desc id="d">One request from send to last word: waiting in line, reading the prompt, then writing words one by one. Time to first token covers the wait and the reading. Time per output token is the gap between words. Total time covers everything.</desc>
+<defs></defs>
+<rect width="960" height="380" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Three clocks run on every answer; four other measures come from them</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Time runs from left to right. Lengths are illustrative.</text>
+<rect x="60.0" y="150.0" width="110.0" height="46.0" rx="4" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<text x="115.0" y="178.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >wait in line</text>
+<rect x="173.0" y="150.0" width="170.0" height="46.0" rx="4" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="258.0" y="178.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700" >read the prompt</text>
+<rect x="346.0" y="150.0" width="43.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="392.0" y="150.0" width="43.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="438.0" y="150.0" width="43.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="484.0" y="150.0" width="43.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="530.0" y="150.0" width="43.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="576.0" y="150.0" width="43.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="622.0" y="150.0" width="43.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="668.0" y="150.0" width="43.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="714.0" y="150.0" width="43.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="760.0" y="150.0" width="43.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="806.0" y="150.0" width="43.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<rect x="852.0" y="150.0" width="43.0" height="46.0" rx="4" fill="#00b894" stroke="none" stroke-width="1.5" ></rect>
+<text x="621.0" y="212.0" font-size="12.5" fill="#555555" text-anchor="middle" >write the answer, one token at each step</text>
+<path d="M60,123 L60,133 M60,128 L343,128 M343,123 L343,133" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" />
+<text x="201.5" y="118.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Time to first token</text>
+<path d="M576,123 L576,133 M576,128 L619,128 M619,123 L619,133" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" />
+<text x="597.5" y="118.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Time per output token</text>
+<path d="M60,225 L60,235 M60,230 L896,230 M896,225 L896,235" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" />
+<text x="478.0" y="250.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Total time</text>
+<rect x="60.0" y="276.0" width="196.0" height="62.0" rx="8" fill="#ffffff" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="158.0" y="301.1" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Speed for each user</text>
+<text x="158.0" y="321.1" font-size="12.5" fill="#555555" text-anchor="middle" >1 ÷ time per output token</text>
+<rect x="273.0" y="276.0" width="196.0" height="62.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="371.0" y="301.1" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Throughput</text>
+<text x="371.0" y="321.1" font-size="12.5" fill="#555555" text-anchor="middle" >all users&#x27; tokens each second</text>
+<rect x="486.0" y="276.0" width="196.0" height="62.0" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="584.0" y="301.1" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Cost per token</text>
+<text x="584.0" y="321.1" font-size="12.5" fill="#555555" text-anchor="middle" >chip rent ÷ throughput</text>
+<rect x="699.0" y="276.0" width="197.0" height="62.0" rx="8" fill="#ffffff" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="797.5" y="292.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Goodput</text>
+<text x="797.5" y="312.8" font-size="12.5" fill="#555555" text-anchor="middle" >throughput that met its</text>
+<text x="797.5" y="329.3" font-size="12.5" fill="#555555" text-anchor="middle" >target</text>
+<text x="28.0" y="368.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Schematic. Definitions compared in the table on the page. This repo, December 2026.</text>
+</svg>

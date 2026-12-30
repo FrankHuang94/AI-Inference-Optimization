@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batching simulator</title>
+<style>
+/*BASE*/
+</style>
+</head>
+<body>
+<main>
+<h1>Batching simulator: who sits in the chip's seats?</h1>
+<p class="sub">A chip writes one token for every seated request at each step. Under static batching, everyone waits for the longest answer. Under continuous batching, a free seat is refilled at once. Same requests, same chip, two rules.</p>
+<div class="presets" role="group" aria-label="Example settings">
+<button data-p="8,40,1,0">Mixed answers</button><button data-p="8,40,0,0">All answers the same length</button><button data-p="16,40,1,4">Quiet hour</button><button data-p="32,40,1,0">Large batch</button>
+</div>
+<div class="controls">
+<label>Seats (largest batch) <output id="ob"></output><input id="b" type="range" min="1" max="32" step="1"><small>Limited in practice by memory for each request's cache.</small></label>
+<label>Average answer, tokens <output id="om"></output><input id="m" type="range" min="10" max="100" step="5"><small>In "varied" mode most answers are short and a few are long.</small></label>
+<label>Answer lengths <select id="k"><option value="1">Varied</option><option value="0">All the same</option></select><small>Real chat traffic varies widely.</small></label>
+<label>Gap between arrivals <output id="og"></output><input id="g" type="range" min="0" max="6" step="0.2"><small>In steps. 0 means a full waiting line from the start.</small></label>
+</div>
+<div class="tiles" aria-live="polite">
+<div class="tile"><b id="t1"></b><span>more tokens a second with continuous batching</span></div>
+<div class="tile"><b id="t2"></b><span>useful work, static</span></div>
+<div class="tile"><b id="t3"></b><span>useful work, continuous</span></div>
+<div class="tile"><b id="t4"></b><span>average wait for the first token, static against continuous (steps)</span></div>
+</div>
+<p class="verdict" id="v"></p>
+<div class="key"><span><i style="background:var(--memory)"></i>writing a token</span><span><i style="background:var(--wait)"></i>finished, but the seat is still held</span><span><i style="border:1px dashed var(--line)"></i>empty seat</span></div>
+<h2>Static batching</h2><div class="scroll" id="g1"></div>
+<h2>Continuous batching</h2><div class="scroll" id="g2"></div>
+<details><summary>The model, and what it leaves out</summary>
+<p>Each step costs the same for every seat in use. For varied answers, the useful share under static batching should be the average length ÷ the average of the longest in each batch. The lab in <code>labs/batching</code> checks this simulation against that formula and agrees within 3%.</p>
+<p>Left out: reading prompts, which competes with writing; memory running out as answers grow; and steps that get slower as the batch grows. The grids show the first 160 steps; the tiles use 640 requests.</p></details>
+</main>
+<script>
+// Same rules as labs/batching/lab.py; tests/test_foundations.py compares the two.
+const random=(s=11)=>()=>{s=(s*1664525+1013904223)%4294967296;return s/4294967296};
+const drawLength=(kind,mean,rnd)=>kind==='same'?mean:Math.max(1,Math.ceil(Math.log(1-rnd())/Math.log(1-1/mean)));
+function simulate(policy,slots,lengths,arrivals,fixed,perUser,trace=0){const n=lengths.length;let nxt=0,now=0,run=[],held=0,busy=0,steps=0,ss=0;const first=Array(n).fill(0),done=Array(n).fill(0),tr=[];
+while(nxt<n||run.length){if(!run.length&&nxt<n&&arrivals[nxt]>now)now=arrivals[nxt];
+if(policy==='continuous'||!run.length){while(nxt<n&&run.length<slots&&arrivals[nxt]<=now){run.push([nxt,lengths[nxt],0]);nxt++}held=run.length}
+if(trace&&steps<trace){const used=new Set(run.filter(r=>r[2]).map(r=>r[2]));run.forEach(r=>{if(!r[2]){let q=1;while(used.has(q))q++;r[2]=q;used.add(q)}});tr.push(run.map(r=>[r[2],r[0],r[1]>0]))}
+const cost=policy==='static'?held:run.length;now+=fixed+perUser*cost;steps++;ss+=cost;
+for(const r of run)if(r[1]>0){busy++;r[1]--;if(r[1]===lengths[r[0]]-1)first[r[0]]=now;if(r[1]===0)done[r[0]]=now}
+if(policy==='continuous')run=run.filter(r=>r[1]>0);else if(run.every(r=>r[1]===0))run=[]}
+let w=0,f=0;for(let i=0;i<n;i++){w+=first[i]-arrivals[i];f+=done[i]-arrivals[i]}return{tokens:busy,time:now,steps,useful:busy/ss,throughput:busy/now,first:w/n,finish:f/n,trace:tr}}
+if(typeof module!=='undefined')module.exports={random,drawLength,simulate};
+if(typeof document!=='undefined'){
+/*LIB*/
+const S={b:8,m:40,k:1,g:0};
+function grid(id,r,slots){const N=160,cs=9,rh=Math.max(7,Math.min(16,190/slots)),W=N*cs+40;let h=`<svg viewBox="0 0 ${W} ${slots*rh+22}" style="width:${W}px;max-width:none" role="img" aria-label="Seats over time">`;
+for(let s=1;s<=slots;s++){if(slots<=16||s%4===1)h+=`<text x="26" y="${(s-.3)*rh+1}" text-anchor="end" font-size="${Math.min(11,rh)}" fill="${col('ink2')}">${s}</text>`;h+=`<line x1="32" x2="${W-8}" y1="${s*rh-rh/2+1}" y2="${s*rh-rh/2+1}" stroke="${col('line')}" stroke-dasharray="2 4"/>`}
+r.trace.forEach((row,t)=>row.forEach(([s,q,live])=>h+=`<rect x="${32+t*cs}" y="${(s-1)*rh+1}" width="${cs-1}" height="${rh-2}" fill="${col(live?'memory':'wait')}" opacity="${live?(q%2?1:.62):.8}"/>`));
+for(let t=0;t<=N;t+=20)h+=`<text x="${32+t*cs}" y="${slots*rh+16}" font-size="11" fill="${col('ink2')}">${t?t:'step 0'}</text>`;$(id).innerHTML=h+'</svg>'}
+function draw(){for(const q in S)$(q).value=S[q];$('ob').value=S.b;$('om').value=S.m;$('og').value=S.g?S.g.toFixed(1):'none';
+const rnd=random(5),L=[],A=[];let t=0;for(let i=0;i<640;i++){L.push(drawLength(S.k?'varied':'same',S.m,rnd));A.push(t);t+=S.g?-Math.log(1-rnd())*S.g:0}
+const s=simulate('static',S.b,L,A,1,0,160),c=simulate('continuous',S.b,L,A,1,0,160),g=c.throughput/s.throughput;
+$('t1').textContent=g.toFixed(2)+'×';$('t2').textContent=Math.round(s.useful*100)+'%';$('t3').textContent=Math.round(c.useful*100)+'%';$('t4').textContent=`${fmt(s.first)} / ${fmt(c.first)}`;
+$('v').textContent=g<1.05?(S.k&&S.b>1?'Almost no difference in tokens per second: seats are not scarce here. The waiting time still differs.':(S.g&&s.first>c.first*1.2?`Same tokens a second, because every answer is equally long. But newcomers wait ${fmt(s.first)} steps for a first token instead of ${fmt(c.first)}, since they can take a free seat at once.`:'No difference in speed: with equal answers, everyone finishes together.')):`Refilling seats at once gives ${g.toFixed(1)} times the tokens from the same chip. The gain comes from differences in answer length, and it grows with the batch.`;
+grid('g1',s,S.b);grid('g2',c,S.b)}
+for(const q of['b','m','k','g'])$(q).addEventListener('input',e=>{S[q]=+e.target.value;draw()});
+document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{const p=b.dataset.p.split(',').map(Number);Object.assign(S,{b:p[0],m:p[1],k:p[2],g:p[3]});draw()}));draw()}
+</script>
+</body>
+</html>

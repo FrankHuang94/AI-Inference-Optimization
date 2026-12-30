@@ -9,7 +9,10 @@ from common import FENCE, ROOT, Report, rows, slug
 r = Report("links")
 EXT = "--external" in sys.argv
 LINK = re.compile(r"\[(?:[^\[\]]|\[[^\]]*\])*\]\(([^)\s]+)\)|<(https?://[^>\s]+)>")
-pins = {f["repo_url"].rstrip("/").lower(): f["pinned_commit"] for f in rows("frameworks.csv") if f["pinned_commit"]}
+pins = {}                                # one repository can hold several frameworks, each with its own pinned commit
+for f in rows("frameworks.csv"):
+    if f["pinned_commit"]:
+        pins.setdefault(f["repo_url"].rstrip("/").lower(), set()).add(f["pinned_commit"])
 OLD = ["ai_inference_claude", "vllm_sglang_claude", "model_quantization_claude", "ML_AI_Algorithm_Calude_Sonet_5",
        "datacenter_networking_claude", "nvidia_deep_dive_claude", "custom_asic_claude_opus"]
 files = [p for p in ROOT.rglob("*.md") if ".git" not in p.parts and p.name != "BUILD_SPEC_inference.md" and "node_modules" not in p.parts]
@@ -41,7 +44,7 @@ for f in files:
             if g and g.group(1) in OLD and g.group(2) != "HEAD":
                 r.err(f"{rel}: link earlier repos with /blob/HEAD/: {u}")
             g = re.match(r"(https://github\.com/[^/]+/[^/]+)/(?:blob|tree)/([^/]+)/", u)
-            if g and g.group(1).lower() in pins and g.group(2) != pins[g.group(1).lower()]:
+            if g and g.group(1).lower() in pins and g.group(2) not in pins[g.group(1).lower()]:
                 r.err(f"{rel}: source link is not at the pinned commit: {u}")
         elif u.startswith("mailto:"):
             r.err(f"{rel}: mailto link")

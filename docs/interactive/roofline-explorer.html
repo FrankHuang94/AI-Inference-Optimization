@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roofline explorer</title>
+<style>
+:root{color-scheme:light;--bg:#fff;--panel:#f5f6f8;--ink:#191919;--ink2:#555;--line:#d9dce1;--grid:#e4e6ea;
+--compute:#257de0;--memory:#00b894;--network:#6a4ce2;--money:#f47230;--draft:#f2a600;--good:#008a17;--bad:#ec4647;--wait:#a9a9a9}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#191919;--panel:#242424;--ink:#efefef;--ink2:#b5b5b5;--line:#444;--grid:#333;
+--compute:#338ced;--memory:#00a888;--network:#8d74f0;--money:#ef7a3f;--draft:#d28e05;--good:#0aac23;--bad:#eb6263;--wait:#8a8a8a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:24px 20px 60px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px}h2{font-size:18px;margin:0 0 4px}
+p{margin:0 0 12px;max-width:72ch}.sub{color:var(--ink2)}a{color:var(--compute)}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+button,select,input[type=search]{font:inherit;font-size:14px;padding:7px 13px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);max-width:100%}
+button{cursor:pointer}button:hover{border-color:var(--compute)}button[aria-pressed=true]{background:var(--compute);border-color:var(--compute);color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--compute);outline-offset:2px}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:14px 22px;background:var(--panel);padding:16px 18px;border-radius:12px}
+label{display:block;font-size:14px;font-weight:600}label output{float:right;font-variant-numeric:tabular-nums}label select{width:100%;margin-top:4px}
+input[type=range]{width:100%;accent-color:var(--compute);margin:6px 0 2px}small{color:var(--ink2);display:block;font-size:12.5px;line-height:1.35;font-weight:400}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:18px 0}
+.tile{border:1px solid var(--line);border-radius:12px;padding:12px 14px}.tile b{display:block;font-size:28px;line-height:1.2;font-variant-numeric:tabular-nums}.tile span{font-size:13px;color:var(--ink2)}
+.verdict{border-left:4px solid var(--compute);padding:8px 14px;background:var(--panel);border-radius:0 8px 8px 0;margin:0 0 20px}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+figure{margin:0}figcaption{font-size:13px;color:var(--ink2)}svg{width:100%;height:auto;display:block}.scroll{overflow-x:auto;padding:4px 0 8px}
+table{border-collapse:collapse;font-size:14px;width:100%;font-variant-numeric:tabular-nums}td,th{padding:4px 8px;border-bottom:1px solid var(--grid);text-align:right}th:first-child,td:first-child{text-align:left}
+details{margin-top:18px}summary{cursor:pointer;font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--ink2);margin:6px 0}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+</style>
+</head>
+<body>
+<main>
+<h1>Roofline explorer: is the chip waiting for memory or for arithmetic?</h1>
+<p class="sub">Each step of a language model reads bytes from memory and does arithmetic on them. The slower half sets the time. Choose a chip and a model, then change how many users share each step.</p>
+<div class="presets" role="group" aria-label="Example settings">
+<button data-p="one">One user</button><button data-p="busy">A busy server</button><button data-p="long">Long documents</button><button data-p="fill">Fill the chip</button>
+</div>
+<div class="controls">
+<label>Chip <select id="chip"></select><small id="chipnote"></small></label>
+<label>Model <select id="model"></select><small>Dense models whose weights and cache fit on one chip.</small></label>
+<label>Number format <select id="fmt"><option value="2">16-bit</option><option value="1">8-bit</option></select><small>Weights and arithmetic. The cache stays at 16 bits.</small></label>
+<label>Users sharing each step <output id="ou"></output><input id="u" type="range" min="0" max="10" step="0.1"><small>Doubles with each notch.</small></label>
+<label>Tokens each user holds <output id="oc"></output><input id="c" type="range" min="7" max="17" step="0.25"><small>Prompt plus answer so far.</small></label>
+<label>Share of peak really reached <output id="or"></output><input id="r" type="range" min="0.3" max="1" step="0.05"><small>Data-sheet peaks are never fully reached.</small></label>
+</div>
+<div class="tiles" aria-live="polite">
+<div class="tile"><b id="t1"></b><span>tokens a second for each user</span></div>
+<div class="tile"><b id="t2"></b><span>tokens a second for the chip</span></div>
+<div class="tile"><b id="t3"></b><span>of the arithmetic units in use</span></div>
+<div class="tile"><b id="t4"></b><span>to read a prompt of this length</span></div>
+</div>
+<p class="verdict" id="v"></p>
+<div class="charts">
+<figure><h2>The roofline</h2><svg id="c1" viewBox="0 0 460 300" role="img" aria-label="Roofline chart: speed against operations per byte"></svg><figcaption>Slanted part: memory sets the speed. Flat part: arithmetic does. Both scales multiply by ten at each mark.</figcaption></figure>
+<figure><h2>Speed for each user against speed for the chip</h2><svg id="c2" viewBox="0 0 460 300" role="img" aria-label="Line chart of chip throughput against speed per user"></svg><figcaption>Each point on the line is a number of users. Right is fast service; up is cheap service.</figcaption></figure>
+</div>
+<details><summary>Numbers behind the second chart</summary><table id="tab"><thead><tr><th>Users</th><th>Speed for each</th><th>Speed for the chip</th><th>Arithmetic in use</th><th>Limit</th></tr></thead><tbody></tbody></table></details>
+<details><summary>The model, and what it leaves out</summary>
+<p>Step time = the larger of operations ÷ chip speed and bytes ÷ memory bandwidth (Williams, Waterman and Patterson, 2009). Writing one token takes about 2 operations for each weight, plus 4 for each number in the attention width for every token held. Bytes are the weights once, plus each user's cache.</p>
+<p>Left out: time to schedule, sample and move data; attention kernels that are slower than matrix kernels; links between chips; and prompts being read while answers are written. Real servers fall below these curves. The Python lab in <code>labs/roofline</code> uses the same formulas.</p>
+<p>Chip and model figures come from <code>data/hardware_generations.csv</code> and <code>data/models.csv</code>, each with its source.</p></details>
+</main>
+<script>
+// Same formulas as labs/roofline/lab.py; tests/test_foundations.py compares the two.
+const decode=(m,chip,b,users,context,reach=1)=>{const ops=users*(2*m.active*1e9+4*m.width*context),by=m.params*1e9*b+users*context*m.kv,F=(b===2?chip.fp16:chip.fp8)*1e12*reach,B=chip.bw*1e12*reach,t=Math.max(ops/F,by/B);
+return{each:1/t,total:users/t,used:ops/F/t,limit:ops/F>by/B?'arithmetic':'memory',ratio:ops/by}};
+const prefill=(m,chip,b,n,reach=1)=>{const ops=2*m.active*1e9*n+2*m.width*n*n,by=m.params*1e9*b+n*m.kv;return{ms:1e3*Math.max(ops/((b===2?chip.fp16:chip.fp8)*1e12*reach),by/(chip.bw*1e12*reach)),ratio:ops/by}};
+const fits=(m,chip,b,context)=>Math.max(0,Math.floor((chip.memory*1e9-m.params*1e9*b)/(context*m.kv)));
+if(typeof module!=='undefined')module.exports={decode,prefill,fits};
+if(typeof document!=='undefined'){
+const $=i=>document.getElementById(i),col=v=>`var(--${v})`,esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=(x,d=0)=>x.toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:0});
+const sig=x=>x>=100?fmt(x):x>=10?fmt(x,1):x>=1?fmt(x,2):x>=.01?fmt(x,3):x.toExponential(1);
+/* A small line chart. o = {x:{min,max,log,ticks,f,label}, y:{...}, lines:[{pts,c,dash,label}], dots:[{x,y,c,t,left}], v:[{x,t}], areas:[{x0,x1,c}]} */
+function plot(id,o){const W=460,H=300,L=54,R=446,T=14,B=246;const sc=(a,p,q)=>v=>{const k=a.log?Math.log10(v/a.min)/Math.log10(a.max/a.min):(v-a.min)/(a.max-a.min);return p+Math.max(-.02,Math.min(1.02,k))*(q-p)};
+const x=sc(o.x,L,R),y=sc(o.y,B,T);let h='';(o.areas||[]).forEach(a=>h+=`<rect x="${x(a.x0)}" y="${T}" width="${x(a.x1)-x(a.x0)}" height="${B-T}" fill="${col(a.c)}" opacity=".1"/>`);
+o.y.ticks.forEach(v=>h+=`<line x1="${L}" x2="${R}" y1="${y(v)}" y2="${y(v)}" stroke="${col('grid')}"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" font-size="11.5" fill="${col('ink2')}">${o.y.f(v)}</text>`);
+o.x.ticks.forEach(v=>h+=`<text x="${x(v)}" y="${B+17}" text-anchor="middle" font-size="11.5" fill="${col('ink2')}">${o.x.f(v)}</text>`);
+h+=`<text x="${(L+R)/2}" y="${B+38}" text-anchor="middle" font-size="12.5" fill="${col('ink2')}">${o.x.label}</text>`;
+(o.v||[]).forEach(q=>h+=`<line x1="${x(q.x)}" x2="${x(q.x)}" y1="${T}" y2="${B}" stroke="${col('ink2')}" stroke-width="1.5" stroke-dasharray="6 4"/><text x="${x(q.x)+(q.left?-6:6)}" y="${T+12}" text-anchor="${q.left?'end':'start'}" font-size="11.5" fill="${col('ink2')}">${q.t}</text>`);
+o.lines.forEach(s=>{h+=`<path d="${s.pts.map((p,i)=>(i?'L':'M')+x(p[0]).toFixed(1)+','+y(p[1]).toFixed(1)).join('')}" fill="none" stroke="${col(s.c)}" stroke-width="2.2" ${s.dash?'stroke-dasharray="3 5" stroke-linecap="round"':''}/>`;
+if(s.label){const e=s.at||s.pts[s.pts.length-1];h+=`<text x="${x(e[0])+(s.dx||0)}" y="${y(e[1])+(s.dy||-8)}" text-anchor="${s.anchor||'end'}" font-size="12" fill="${col('ink')}">${s.label}</text>`}});
+(o.dots||[]).forEach(d=>h+=`<circle cx="${x(d.x)}" cy="${y(d.y)}" r="6" fill="${col(d.c)}" stroke="${col('bg')}" stroke-width="2"/>`+(d.t?`<text x="${x(d.x)+(d.left?-10:10)}" y="${y(d.y)+(d.dy||-9)}" text-anchor="${d.left?'end':'start'}" font-size="12.5" font-weight="700" fill="${col('ink')}">${d.t}</text>`:''));
+$(id).innerHTML=h}
+const CHIPS=[{"id":"nvidia-a100-80gb","name":"NVIDIA A100 80GB SXM4","memory":80.0,"bw":2.039,"fp16":312.0,"fp8":null,"fp4":null,"status":"retired","url":"https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/a100/pdf/nvidia-a100-datasheet-us-nvidia-1758950-r4-web.pdf"},{"id":"nvidia-h100-sxm","name":"NVIDIA H100 SXM","memory":80.0,"bw":3.35,"fp16":989.5,"fp8":1979.0,"fp4":null,"status":"shipping","url":"https://www.nvidia.com/en-us/data-center/h100/"},{"id":"nvidia-h200-sxm","name":"NVIDIA H200 SXM","memory":141.0,"bw":4.8,"fp16":989.5,"fp8":1979.0,"fp4":null,"status":"shipping","url":"https://www.nvidia.com/en-us/data-center/h200/"},{"id":"nvidia-b200-sxm","name":"NVIDIA B200 SXM","memory":180.0,"bw":8.0,"fp16":2250.0,"fp8":4500.0,"fp4":9000.0,"status":"shipping","url":"https://www.nvidia.com/en-us/data-center/dgx-b200/"},{"id":"nvidia-b300-sxm","name":"NVIDIA B300 SXM","memory":288.0,"bw":8.0,"fp16":2250.0,"fp8":4500.0,"fp4":13500.0,"status":"shipping","url":"https://www.nvidia.com/en-us/data-center/hgx/"},{"id":"nvidia-gb200-nvl72-gpu","name":"NVIDIA GB200 (one GPU of a rack)","memory":186.0,"bw":8.0,"fp16":2500.0,"fp8":5000.0,"fp4":10000.0,"status":"shipping","url":"https://www.nvidia.com/en-us/data-center/gb200-nvl72/"},{"id":"nvidia-gb300-nvl72-gpu","name":"NVIDIA GB300 (one GPU of a rack)","memory":288.0,"bw":8.0,"fp16":2500.0,"fp8":5000.0,"fp4":15000.0,"status":"shipping","url":"https://developer.nvidia.com/blog/inside-nvidia-blackwell-ultra-the-chip-powering-the-ai-factory-era"},{"id":"nvidia-rubin","name":"NVIDIA Rubin (one GPU of a rack)","memory":288.0,"bw":19.2,"fp16":4000.0,"fp8":17500.0,"fp4":35000.0,"status":"shipping","url":"https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/"},{"id":"nvidia-groq3-lpu","name":"NVIDIA Groq 3 LPU","memory":0.5,"bw":150.0,"fp16":null,"fp8":1200.0,"fp4":null,"status":"announced","url":"https://developer.nvidia.com/blog/inside-nvidia-groq-3-lpx-the-low-latency-inference-accelerator-for-the-nvidia-vera-rubin-platform/"},{"id":"amd-mi300x","name":"AMD Instinct MI300X","memory":192.0,"bw":5.3,"fp16":1307.0,"fp8":2615.0,"fp4":null,"status":"shipping","url":"https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html"},{"id":"amd-mi355x","name":"AMD Instinct MI355X","memory":288.0,"bw":8.0,"fp16":2500.0,"fp8":5000.0,"fp4":10100.0,"status":"shipping","url":"https://www.amd.com/en/products/accelerators/instinct/mi350/mi355x.html"},{"id":"amd-mi455x","name":"AMD Instinct MI455X","memory":432.0,"bw":23.3,"fp16":5000.0,"fp8":20100.0,"fp4":40300.0,"status":"shipping","url":"https://www.amd.com/en/products/accelerators/instinct/mi400/mi455x.html"},{"id":"google-tpu7x-ironwood","name":"Google TPU 7x (Ironwood)","memory":192.0,"bw":7.38,"fp16":2307.0,"fp8":4614.0,"fp4":null,"status":"shipping","url":"https://docs.cloud.google.com/tpu/docs/tpu7x"},{"id":"aws-trainium2","name":"AWS Trainium2","memory":96.0,"bw":2.9,"fp16":667.0,"fp8":1299.0,"fp4":null,"status":"shipping","url":"https://awsdocs-neuron.readthedocs-hosted.com/en/latest/platforms/arch/neuron-hardware/trainium2.html"},{"id":"aws-trainium3","name":"AWS Trainium3","memory":144.0,"bw":4.9,"fp16":671.0,"fp8":2517.0,"fp4":2517.0,"status":"shipping","url":"https://awsdocs-neuron.readthedocs-hosted.com/en/latest/platforms/arch/neuron-hardware/trainium3.html"},{"id":"groq-lpu-v1","name":"Groq LPU v1","memory":0.23,"bw":80.0,"fp16":188.0,"fp8":null,"fp4":null,"status":"retired","url":"https://cdn.sanity.io/files/chol0sk5/production/ec9c0e1b3f1e07f7389df879af71529abd66d662.pdf"}].filter(c=>c.fp16&&c.fp8&&c.memory>=48&&c.memory<400&&c.status!=='shelved'),MODELS=[{"id":"llama-3.1-8b","name":"Llama 3.1 8B","params":8.03,"active":8.03,"kv":131072.0,"fixed":0,"width":131072.0,"bytes":2.0,"context":131072.0,"kind":"Grouped-query","simple":"yes","url":"https://huggingface.co/NousResearch/Meta-Llama-3.1-8B-Instruct/raw/main/config.json"},{"id":"llama-3.1-70b","name":"Llama 3.1 70B","params":70.6,"active":70.6,"kv":327680.0,"fixed":0,"width":655360.0,"bytes":2.0,"context":131072.0,"kind":"Grouped-query","simple":"yes","url":"https://huggingface.co/NousResearch/Meta-Llama-3.1-70B-Instruct/raw/main/config.json"},{"id":"llama-3.3-70b","name":"Llama 3.3 70B Instruct","params":70.6,"active":70.6,"kv":327680.0,"fixed":0,"width":655360.0,"bytes":2.0,"context":131072.0,"kind":"Grouped-query","simple":"yes","url":"https://huggingface.co/RedHatAI/Llama-3.3-70B-Instruct/raw/main/config.json"},{"id":"llama-3.1-405b","name":"Llama 3.1 405B","params":405.9,"active":405.9,"kv":516096.0,"fixed":0,"width":2064384.0,"bytes":2.0,"context":131072.0,"kind":"Grouped-query","simple":"yes","url":"https://huggingface.co/RedHatAI/Meta-Llama-3.1-405B-Instruct-FP8/raw/main/config.json"},{"id":"gpt-oss-120b","name":"gpt-oss-120b","params":116.8,"active":5.1,"kv":36864.0,"fixed":4718592.0,"width":null,"bytes":0.5582,"context":131072.0,"kind":"Grouped-query; half the layers keep only 128 tokens","simple":"no","url":"https://huggingface.co/openai/gpt-oss-120b/raw/main/config.json"},{"id":"qwen3.5-397b","name":"Qwen3.5-397B-A17B","params":397.0,"active":17.0,"kv":30720.0,"fixed":188743680.0,"width":null,"bytes":2.0322,"context":262144.0,"kind":"45 linear layers, 15 grouped-query layers","simple":"no","url":"https://huggingface.co/Qwen/Qwen3.5-397B-A17B/raw/main/config.json"},{"id":"deepseek-v3","name":"DeepSeek-V3","params":671.0,"active":37.0,"kv":70272.0,"fixed":0,"width":null,"bytes":1.0262,"context":163840.0,"kind":"Latent (MLA)","simple":"no","url":"https://huggingface.co/deepseek-ai/DeepSeek-V3/raw/main/config.json"},{"id":"deepseek-v4-pro","name":"DeepSeek-V4-Pro","params":1600.0,"active":49.0,"kv":5031.0,"fixed":0,"width":null,"bytes":0.5404,"context":1048576.0,"kind":"Compressed: 30 layers at 4 tokens per entry, 31 at 128","simple":"no","url":"https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/raw/main/config.json"},{"id":"deepseek-v4.1-flash","name":"DeepSeek-V4.1-Flash","params":552.0,"active":16.0,"kv":890.0,"fixed":0,"width":null,"bytes":0.9245,"context":1048576.0,"kind":"Compressed; 4 of 40 layers store the cache","simple":"no","url":"https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/raw/main/config.json"},{"id":"kimi-k3.1-pro","name":"Kimi K3.1 Pro","params":2780.0,"active":null,"kv":16992.0,"fixed":449372160.0,"width":null,"bytes":0.5616,"context":1048576.0,"kind":"69 linear layers, 24 latent layers","simple":"no","url":"https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/config.json"},{"id":"glm-5.4","name":"GLM-5.4","params":754.0,"active":null,"kv":47700.0,"fixed":2064384.0,"width":null,"bytes":1.0347,"context":1048576.0,"kind":"Latent (MLA), looped layers","simple":"no","url":"https://huggingface.co/zai-org/GLM-5.4/raw/main/config.json"}].filter(m=>m.simple==='yes'&&m.params<=80);
+$('chip').innerHTML=CHIPS.map((c,i)=>`<option value="${i}">${esc(c.name)}</option>`).join('');$('model').innerHTML=MODELS.map((m,i)=>`<option value="${i}">${esc(m.name)}</option>`).join('');
+const S={chip:Math.max(0,CHIPS.findIndex(c=>/H100/.test(c.name))),model:Math.max(0,MODELS.findIndex(m=>/3\.1 8B/.test(m.name))),fmt:2,u:0,c:10,r:1};
+function draw(){const c=CHIPS[S.chip],m=MODELS[S.model],b=+S.fmt,n=Math.round(2**S.u),ctx=Math.round(2**S.c),d=decode(m,c,b,n,ctx,S.r),p=prefill(m,c,b,ctx,S.r),cap=fits(m,c,b,ctx);
+for(const k of['chip','model','fmt','u','c','r'])$(k).value=S[k];$('ou').value=fmt(n);$('oc').value=fmt(ctx);$('or').value=Math.round(S.r*100)+'%';
+$('chipnote').textContent=`${c.memory} GB, ${c.bw} TB/s, ${fmt(b===2?c.fp16:c.fp8)} trillion ${b===2?16:8}-bit operations/s`;
+$('t1').textContent=fmt(d.each);$('t2').textContent=fmt(d.total);$('t3').textContent=d.used>=.995?'100%':(d.used*100).toFixed(d.used<.1?1:0)+'%';$('t4').textContent=p.ms>=1000?fmt(p.ms/1000,1)+' s':fmt(p.ms,p.ms<10?1:0)+' ms';
+$('v').textContent=cap<1?'The weights and one cache do not fit in this memory. Choose a smaller model, a smaller format or a bigger chip.':n>cap?`Only ${fmt(cap)} users of this length fit in memory. Memory size, not speed, is the limit here.`:d.limit==='memory'&&n*ctx*m.kv<m.params*1e9*b?`The chip waits for memory. Its arithmetic units could do ${fmt(1/d.used,1/d.used<10?1:0)} times more work in the same time. Most of the reading is the weights, which users share, so an extra user costs little.`:d.limit==='memory'?'The chip still waits for memory, but now most of the reading is the users\' own caches, which nobody shares. Every extra user slows down the others.':'Arithmetic is the limit. Every extra user now slows down all the others.';
+const F=(b===2?c.fp16:c.fp8)*S.r,bal=F/c.bw/S.r,lx=[.1,1e5],roof=q=>Math.min(F,q*c.bw*S.r);
+plot('c1',{x:{min:lx[0],max:lx[1],log:1,ticks:[.1,1,10,100,1e3,1e4,1e5],f:v=>v>=1e3?v/1e3+'K':v,label:'Operations for each byte read'},y:{min:.1,max:1e4,log:1,ticks:[.1,1,10,100,1e3,1e4],f:v=>v<1?v:fmt(v)},
+areas:[{x0:lx[0],x1:bal,c:'memory'},{x0:bal,x1:lx[1],c:'compute'}],lines:[{pts:[[lx[0],roof(lx[0])],[bal,F],[lx[1],F]],c:'ink'}],v:[{x:bal,t:`balance: ${fmt(bal)}`,left:1}],
+dots:[{x:d.ratio,y:roof(d.ratio),c:'memory',t:'writing',dy:20},{x:p.ratio,y:roof(p.ratio),c:'compute',t:'reading',dy:-10}]});
+const us=[...Array(41).keys()].map(i=>Math.round(2**(i/4))).filter((v,i,a)=>a.indexOf(v)===i),ok=us.filter(z=>z<=cap),pts=(ok.length>1?ok:[1,2]).map(z=>{const q=decode(m,c,b,z,ctx,S.r);return[q.each,q.total,z,q]});
+const xm=Math.max(...pts.map(q=>q[0]))*1.08,ym=Math.max(...pts.map(q=>q[1]),d.total)*1.15,nice=v=>{const e=10**Math.floor(Math.log10(v));return[1,2,5,10].map(k=>k*e).find(k=>k>=v/4)},tk=(mx)=>{const s=nice(mx);return[...Array(Math.floor(mx/s)+1).keys()].map(i=>i*s)};
+plot('c2',{x:{min:0,max:xm,ticks:tk(xm),f:v=>fmt(v),label:'Tokens a second for each user'},y:{min:0,max:ym,ticks:tk(ym),f:v=>v>=1e3?fmt(v/1e3,1)+'K':fmt(v)},lines:[{pts,c:'compute'}],dots:n<=cap?[{x:d.each,y:d.total,c:'compute',t:`${fmt(n)} user${n>1?'s':''}`,left:d.each>xm*.6}]:[]});
+$('tab').tBodies[0].innerHTML=pts.filter(q=>Math.log2(q[2])%1===0).map(q=>`<tr><td>${fmt(q[2])}</td><td>${fmt(q[0],1)}</td><td>${fmt(q[1])}</td><td>${(q[3].used*100).toFixed(1)}%</td><td>${q[3].limit}</td></tr>`).join('')}
+for(const k of['chip','model','fmt','u','c','r'])$(k).addEventListener('input',e=>{S[k]=+e.target.value;draw()});
+const P={one:{u:0,c:10},busy:{u:6,c:11},long:{u:3,c:16},fill:{u:9,c:8}};document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{Object.assign(S,P[b.dataset.p]);draw()}));draw()}
+</script>
+</body>
+</html>

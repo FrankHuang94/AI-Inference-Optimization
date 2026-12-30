@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 456" width="960" height="456" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Which techniques fit which workload</title>
+<desc id="d">Chat: Prefix caching 2, Cache storage 1, Smaller numbers 2, Speculative decoding 2, Split read and write 2, Model routing 1, Fewer steps 0; Coding agent: Prefix caching 3, Cache storage 3, Smaller numbers 2, Speculative decoding 2, Split read and write 2, Model routing 2, Fewer steps 0; Reasoning: Prefix caching 1, Cache storage 1, Smaller numbers 2, Speculative decoding 3, Split read and write 1, Model routing 1, Fewer steps 0; Long documents: Prefix caching 2, Cache storage 3, Smaller numbers 2, Speculative decoding 1, Split read and write 3, Model routing 1, Fewer steps 0; Voice: Prefix caching 1, Cache storage 1, Smaller numbers 2, Speculative decoding 3, Split read and write 2, Model routing 1, Fewer steps 1; Images, video: Prefix caching 0, Cache storage 0, Smaller numbers 2, Speculative decoding 0, Split read and write 0, Model routing 0, Fewer steps 3; Overnight batch: Prefix caching 1, Cache storage 1, Smaller numbers 3, Speculative decoding 0, Split read and write 1, Model routing 2, Fewer steps 1</desc>
+<defs></defs>
+<rect width="960" height="456" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Start with different techniques for each workload</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >This repo&#x27;s judgment from the evidence on this page. Bigger and darker means do it earlier.</text>
+<text x="271.0" y="92.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Prefix</text>
+<text x="271.0" y="107.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >caching</text>
+<text x="271.0" y="123.0" font-size="11.5" fill="#555555" text-anchor="middle" >card 2.3</text>
+<text x="373.0" y="92.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Cache</text>
+<text x="373.0" y="107.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >storage</text>
+<text x="373.0" y="123.0" font-size="11.5" fill="#555555" text-anchor="middle" >card 2.5</text>
+<text x="475.0" y="92.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Smaller</text>
+<text x="475.0" y="107.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >numbers</text>
+<text x="475.0" y="123.0" font-size="11.5" fill="#555555" text-anchor="middle" >card 2.6</text>
+<text x="577.0" y="92.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Speculative</text>
+<text x="577.0" y="107.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >decoding</text>
+<text x="577.0" y="123.0" font-size="11.5" fill="#555555" text-anchor="middle" >card 2.7</text>
+<text x="679.0" y="92.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Split read</text>
+<text x="679.0" y="107.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >and write</text>
+<text x="679.0" y="123.0" font-size="11.5" fill="#555555" text-anchor="middle" >card 2.8</text>
+<text x="781.0" y="92.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Model</text>
+<text x="781.0" y="107.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >routing</text>
+<text x="781.0" y="123.0" font-size="11.5" fill="#555555" text-anchor="middle" >card 2.12</text>
+<text x="883.0" y="92.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >Fewer</text>
+<text x="883.0" y="107.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >steps</text>
+<text x="883.0" y="123.0" font-size="11.5" fill="#555555" text-anchor="middle" >card 2.14</text>
+<path d="M28.0,138.0 L932.0,138.0" fill="none" stroke="#e4e6ea" stroke-width="1" stroke-linejoin="round" />
+<text x="28.0" y="163.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Chat</text>
+<circle cx="271.0" cy="158.0" r="10" fill="#7db0ea" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="271.0" y="162.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="373.0" cy="158.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="373.0" y="162.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<circle cx="475.0" cy="158.0" r="10" fill="#7db0ea" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="475.0" y="162.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="577.0" cy="158.0" r="10" fill="#7db0ea" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="577.0" y="162.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="679.0" cy="158.0" r="10" fill="#7db0ea" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="679.0" y="162.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="781.0" cy="158.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="781.0" y="162.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<text x="883.0" y="162.0" font-size="13" fill="#8a8a8a" text-anchor="middle" >–</text>
+<path d="M28.0,178.0 L932.0,178.0" fill="none" stroke="#e4e6ea" stroke-width="1" stroke-linejoin="round" />
+<text x="28.0" y="203.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Coding agent</text>
+<circle cx="271.0" cy="198.0" r="15" fill="#257de0" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="271.0" y="202.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >3</text>
+<circle cx="373.0" cy="198.0" r="15" fill="#257de0" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="373.0" y="202.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >3</text>
+<circle cx="475.0" cy="198.0" r="10" fill="#7db0ea" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="475.0" y="202.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="577.0" cy="198.0" r="10" fill="#7db0ea" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="577.0" y="202.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="679.0" cy="198.0" r="10" fill="#7db0ea" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="679.0" y="202.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="781.0" cy="198.0" r="10" fill="#7db0ea" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="781.0" y="202.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<text x="883.0" y="202.0" font-size="13" fill="#8a8a8a" text-anchor="middle" >–</text>
+<path d="M28.0,218.0 L932.0,218.0" fill="none" stroke="#e4e6ea" stroke-width="1" stroke-linejoin="round" />
+<text x="28.0" y="243.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Reasoning</text>
+<circle cx="271.0" cy="238.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="271.0" y="242.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<circle cx="373.0" cy="238.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="373.0" y="242.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<circle cx="475.0" cy="238.0" r="10" fill="#7db0ea" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="475.0" y="242.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="577.0" cy="238.0" r="15" fill="#257de0" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="577.0" y="242.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >3</text>
+<circle cx="679.0" cy="238.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="679.0" y="242.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<circle cx="781.0" cy="238.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="781.0" y="242.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<text x="883.0" y="242.0" font-size="13" fill="#8a8a8a" text-anchor="middle" >–</text>
+<path d="M28.0,258.0 L932.0,258.0" fill="none" stroke="#e4e6ea" stroke-width="1" stroke-linejoin="round" />
+<text x="28.0" y="283.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Long documents</text>
+<circle cx="271.0" cy="278.0" r="10" fill="#7db0ea" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="271.0" y="282.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="373.0" cy="278.0" r="15" fill="#257de0" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="373.0" y="282.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >3</text>
+<circle cx="475.0" cy="278.0" r="10" fill="#7db0ea" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="475.0" y="282.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="577.0" cy="278.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="577.0" y="282.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<circle cx="679.0" cy="278.0" r="15" fill="#257de0" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="679.0" y="282.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >3</text>
+<circle cx="781.0" cy="278.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="781.0" y="282.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<text x="883.0" y="282.0" font-size="13" fill="#8a8a8a" text-anchor="middle" >–</text>
+<path d="M28.0,298.0 L932.0,298.0" fill="none" stroke="#e4e6ea" stroke-width="1" stroke-linejoin="round" />
+<text x="28.0" y="323.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Voice</text>
+<circle cx="271.0" cy="318.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="271.0" y="322.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<circle cx="373.0" cy="318.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="373.0" y="322.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<circle cx="475.0" cy="318.0" r="10" fill="#7db0ea" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="475.0" y="322.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="577.0" cy="318.0" r="15" fill="#257de0" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="577.0" y="322.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >3</text>
+<circle cx="679.0" cy="318.0" r="10" fill="#7db0ea" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="679.0" y="322.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="781.0" cy="318.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="781.0" y="322.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<circle cx="883.0" cy="318.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="883.0" y="322.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<path d="M28.0,338.0 L932.0,338.0" fill="none" stroke="#e4e6ea" stroke-width="1" stroke-linejoin="round" />
+<text x="28.0" y="363.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Images, video</text>
+<text x="271.0" y="362.0" font-size="13" fill="#8a8a8a" text-anchor="middle" >–</text>
+<text x="373.0" y="362.0" font-size="13" fill="#8a8a8a" text-anchor="middle" >–</text>
+<circle cx="475.0" cy="358.0" r="10" fill="#7db0ea" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="475.0" y="362.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<text x="577.0" y="362.0" font-size="13" fill="#8a8a8a" text-anchor="middle" >–</text>
+<text x="679.0" y="362.0" font-size="13" fill="#8a8a8a" text-anchor="middle" >–</text>
+<text x="781.0" y="362.0" font-size="13" fill="#8a8a8a" text-anchor="middle" >–</text>
+<circle cx="883.0" cy="358.0" r="15" fill="#257de0" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="883.0" y="362.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >3</text>
+<path d="M28.0,378.0 L932.0,378.0" fill="none" stroke="#e4e6ea" stroke-width="1" stroke-linejoin="round" />
+<text x="28.0" y="403.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Overnight batch</text>
+<circle cx="271.0" cy="398.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="271.0" y="402.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<circle cx="373.0" cy="398.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="373.0" y="402.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<circle cx="475.0" cy="398.0" r="15" fill="#257de0" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="475.0" y="402.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >3</text>
+<text x="577.0" y="402.0" font-size="13" fill="#8a8a8a" text-anchor="middle" >–</text>
+<circle cx="679.0" cy="398.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="679.0" y="402.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<circle cx="781.0" cy="398.0" r="10" fill="#7db0ea" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="781.0" y="402.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" >2</text>
+<circle cx="883.0" cy="398.0" r="6" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></circle>
+<text x="883.0" y="402.2" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="700" ></text>
+<path d="M28.0,418.0 L932.0,418.0" fill="none" stroke="#e4e6ea" stroke-width="1" stroke-linejoin="round" />
+<text x="28.0" y="440.0" font-size="11.5" fill="#555555" text-anchor="start" >3 first thing to do · 2 clear help · small dot some help · – little or none. Judgment, December 2026.</text>
+</svg>
