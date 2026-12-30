@@ -81,7 +81,7 @@ def crossover():
 
 def agents():
     ids = [("32", "c25-bm-glm54-offload-32"), ("64", "c25-bm-glm54-offload-64"), ("128", "c25-bm-glm54-offload-128")]
-    fig, ax = K.figure("Without a second tier, this server collapses as agents arrive", "Tokens a second for each chip, cached input included. GLM-5.4 on eight AMD MI355X chips", h=4.8, left=.13, bottom=.17, right=.96, top=.76)
+    fig, ax = K.figure("Without a second tier, this server collapses as agents arrive", "Tokens handled a second by each chip, prompts and cached text included. GLM-5.4 on eight AMD MI355X chips", h=4.8, left=.13, bottom=.17, right=.96, top=.76)
     for i, (n, k) in enumerate(ids):
         on = K.bench(k); off = K.bench(k.replace("offload", "chiponly"))
         ax.bar(i - .2, off, width=.37, color=C.WAIT); ax.bar(i + .2, on, width=.37, color=C.NETWORK)
@@ -95,7 +95,7 @@ def agents():
 def evidence():
     CC.evidence("charts/off-evidence.svg", "From 22 times faster to 6 times slower, for the same idea", "Gain over the same system without the tier, on a scale that multiplies. Letter is the evidence grade. Red: worse.",
                 [("", [("c25-bm-vllm-cpu-ttft-100k", "First word: 100K tokens from processor memory"), ("c25-bm-mori-k26-tiers-nvme", "First word: 128K tokens from drives"), ("c25-bm-lmcache-rdma-wins-16", "First word: 7K tokens, fast network path"), ("c25-bm-mori-k26-tiers-short", "First word: 4K tokens from processor memory"), ("c25-bm-lmcache-tcp-loses-16", "First word: 7K tokens, slow network path")]),
-                 ("", [("c25-bm-glm54-offload-128", "Output: GLM-5.4, 128 agents"), ("c25-bm-vllm-tier-nvme", "Output: drives behind memory, 512 chats"), ("c25-bm-glm54-offload-32", "Output: GLM-5.4, 32 agents"), ("c25-bm-kimik3-h200-offload-16", "Output: Kimi K3 on 32 H200, 16 agents")])],
+                 ("", [("c25-bm-glm54-offload-128", "Tokens handled: GLM-5.4, 128 agents"), ("c25-bm-vllm-tier-nvme", "Requests: drives behind memory, 512 chats"), ("c25-bm-glm54-offload-32", "Tokens handled: GLM-5.4, 32 agents"), ("c25-bm-kimik3-h200-offload-16", "Tokens handled: Kimi K3, 16 agents")])],
                 "Source: data/benchmarks.csv, January to December 2026. Models, chips and loads differ; conditions are in the table on the page.", left=.42, log=True)
 
 
@@ -125,7 +125,7 @@ def capacity():
 
 
 def adoption():
-    CC.adoption("charts/off-adoption.svg", "Four months to the first engine, 22 to vLLM, and still off by default", "Months after the first paper that reused finished turns from processor memory, December 2023",
+    CC.adoption("charts/off-adoption.svg", "Four months to the first engine, 22 to vLLM, and still off in most", "Months after the first paper that reused finished turns from processor memory, December 2023",
                 [("c25-ms-pensieve23", "Paper (Pensieve)"), ("c25-ms-trt090", "TensorRT-LLM"), ("c25-ms-sglang-hicache25", "SGLang"), ("c25-ms-vllm011", "vLLM; five days later on\nby default in llama.cpp"), ("vllm-m28", "Disk tiers in vLLM")],
                 "Source: data/milestones.csv: arXiv first version and tagged code, 2023 to 2026.")
 

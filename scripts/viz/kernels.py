@@ -12,7 +12,7 @@ from timeline import column_timeline
 def before_after():
     s = SVG(960, 400, "Attention as separate steps and as one fused program",
             "Before: four separate programs each read their input from slow memory and write a large table back. After: one program works tile by tile inside fast on-chip memory, and reads and writes slow memory once.")
-    s.heading("Same arithmetic, far fewer trips to slow memory", "One attention step for a prompt, drawn two ways")
+    s.heading("Almost the same arithmetic, far fewer trips to slow memory", "One attention step for a prompt, drawn two ways")
     s.text(28, 96, "Before: four small programs, each hands a big table to the next through slow memory", 14, bold=True)
     for i, (t, b) in enumerate([("Multiply", "compare all pairs"), ("Mask", "hide later tokens"), ("Softmax", "turn scores into shares"), ("Multiply", "mix the values")]):
         x = 28 + i * 232
@@ -91,9 +91,9 @@ def insight():
 def fixed_saving():
     import numpy as np
     pts = [("c21-bm-graph-h100-b1", "H100, 1 user", 1, .012, "left"), ("c21-bm-graph-h100-b4-2k", "H100, 4 users, 2K tokens each", 1, .012, "left"), ("c21-bm-graph-h100-b4-4k", "4K", -1, -.028, "right"), ("c21-bm-graph-h100-b4-8k", "8K", 1, .012, "left"), ("c21-bm-graph-h100-b4", "16K", 0, .016, "center"), ("c21-bm-graph-l4-b1", "L4, a slower chip, 1 user", 1, -.03, "right")]
-    fig, ax = K.figure("Recording launches saves a fixed time, so it matters most on fast steps", "Gain from replaying a recorded list, against the length of a step before the change", h=4.8, bottom=.18, left=.1, right=.95)
+    fig, ax = K.figure("Recording launches saves 1.6 to 3 ms, so it matters most on fast steps", "Gain from replaying a recorded list, against the length of a step before the change", h=4.8, bottom=.18, left=.1, right=.95)
     x = np.linspace(9, 70, 200); s = 1.9
-    ax.plot(x, x / (x - s), color=C.COMPUTE, lw=1.8, ls=(0, (5, 3))); ax.text(9.6, 1.33, f"line: {s:g} ms saved\non every step", fontsize=10, color=C.INK2, va="top")
+    ax.plot(x, x / (x - s), color=C.COMPUTE, lw=1.8, ls=(0, (5, 3))); ax.text(9.6, 1.33, f"line: {s:g} ms saved\non each step", fontsize=10, color=C.INK2, va="top")
     for i, n, dx, dy, ha in pts:
         g = K.bench(i, "gain_x"); v = K.bench(i) * g
         ax.plot([v], [g], "o", ms=10, color=C.COMPUTE, mec="white", mew=1.6); ax.text(v + dx, g + dy, f"{n}: {g:.2f}×", fontsize=10, ha=ha, fontweight="bold")
@@ -110,7 +110,7 @@ def ladder():
 
 def evidence():
     CC.evidence("charts/kern-evidence.svg", "Large gains against nothing, small gains against a good rival, and real losses", "Gain in speed over the stated baseline, on a scale that multiplies. Letter is the evidence grade. Red: slower.",
-                [("", [("c21-bm-marin-eager", "vLLM optimized, against vLLM with it all off"), ("c21-bm-fa1-io", "FlashAttention, training pass"), ("c21-bm-fa1-fwd", "FlashAttention, forward pass, 4K tokens"), ("c21-bm-trt-pad64", "More recorded sizes, best case")]),
+                [("", [("c21-bm-marin-eager", "vLLM, recording and compiling on against off"), ("c21-bm-fa1-io", "FlashAttention, training pass"), ("c21-bm-fa1-fwd", "FlashAttention, forward pass, 4K tokens"), ("c21-bm-trt-pad64", "More recorded sizes, best case")]),
                  ("", [("c21-bm-fi-long-ttft", "FlashInfer, first word, long prompts"), ("c21-bm-graph-h100-b1", "Recorded launches, H100, 1 user"), ("c21-bm-infire-vllm", "Cloudflare's engine against vLLM"), ("c21-bm-graph-l4-b1", "Recorded launches, slower L4 chip")]),
                  ("", [("c21-bm-fi-vllm-bf16", "FlashInfer inside vLLM"), ("c21-bm-fa2-decode-loss", "FlashAttention-2 for writing"), ("c21-bm-swiglu-compile", "torch.compile on one block")])],
                 "Source: data/benchmarks.csv, 2022 to 2026. Baselines differ, so do not rank the rows; conditions are in the table on the page.", left=.4, log=True)
@@ -131,8 +131,8 @@ def startup():
 
 
 def cloudflare():
-    CC.hbars("charts/kern-infire.svg", "Seven percent ahead on a quiet machine, 86% when the processor is scarce", "Tokens a second. Llama 3.1 8B on one H100, 200 requests at once", [("Cloudflare's Infire", K.bench("c21-bm-infire-vllm")), ("vLLM 0.10.0", K.bench("c21-bm-infire-vllmbare"), C.WAIT), ("vLLM 0.10.0 held to\none processor core", K.bench("c21-bm-infire-vllm1cpu"), C.WAIT)],
-             "Source: Cloudflare, 27 August 2025, grade C: number format and Infire version not stated.", fmt="{:,.0f}", left=.25, h=3.4)
+    CC.hbars("charts/kern-infire.svg", "Seven percent ahead on a bare machine, 86% when the processor is scarce", "Tokens a second. Llama 3.1 8B on one H100, 200 requests at once", [("Cloudflare's Infire", K.bench("c21-bm-infire-vllm")), ("vLLM 0.10.0", K.bench("c21-bm-infire-vllmbare"), C.WAIT), ("vLLM in Cloudflare's\nsandbox", K.bench("c21-bm-infire-vllmbox"), C.WAIT), ("vLLM in the sandbox,\none processor core", K.bench("c21-bm-infire-vllm1cpu"), C.WAIT)],
+             "Source: Cloudflare, 27 August 2025, grade D: number format and Infire version not stated.", fmt="{:,.0f}", left=.25, h=3.9)
 
 
 def engines():

@@ -3,7 +3,7 @@
 <desc id="d">Before: four separate programs each read their input from slow memory and write a large table back. After: one program works tile by tile inside fast on-chip memory, and reads and writes slow memory once.</desc>
 <defs><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker></defs>
 <rect width="960" height="400" fill="#ffffff"/>
-<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Same arithmetic, far fewer trips to slow memory</text>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Almost the same arithmetic, far fewer trips to slow memory</text>
 <text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >One attention step for a prompt, drawn two ways</text>
 <text x="28.0" y="96.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Before: four small programs, each hands a big table to the next through slow memory</text>
 <rect x="28.0" y="108.0" width="190.0" height="52.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>

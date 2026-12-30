@@ -36,7 +36,7 @@ details{margin-top:18px}summary{cursor:pointer;font-weight:600}
 <h1>Prefix-cache simulator: how much is read twice?</h1>
 <p class="sub">An agent sends its whole history again at every step. A server that kept its notes reads only what is new. Change the users, the memory and the habits, and watch how much must be read again.</p>
 <div class="presets" role="group" aria-label="Example settings">
-<button data-p="8,20,2,40,22,0,0,6,0">Coding agents, enough memory</button><button data-p="32,20,2,40,20,0,0,6,0">Too many agents</button><button data-p="8,20,2,40,22,0,1,6,0">A date in the first line</button><button data-p="8,20,2,40,22,0,0,9,300">Users who take breaks</button><button data-p="48,8,1,4,20,0,0,6,0">Short chats, long instructions</button>
+<button data-p="8,20,2,40,22,0,0,6,0">Coding agents, enough memory</button><button data-p="32,20,2,40,20,0,0,6,0">Too many agents</button><button data-p="8,20,2,40,22,0,1,6,0">A clock in the first line</button><button data-p="8,20,2,40,22,0,0,9,300">Users who take breaks</button><button data-p="48,8,1,4,20,0,0,6,0">Short chats, long instructions</button>
 </div>
 <div class="controls">
 <label>Users at once <output id="ou"></output><input id="u" type="range" min="1" max="64" step="1"><small>Each runs one session after another.</small></label>
@@ -59,7 +59,7 @@ details{margin-top:18px}summary{cursor:pointer;font-weight:600}
 <div class="key"><span><i style="background:var(--memory)"></i>found in the cache</span><span><i style="background:var(--compute)"></i>read again or for the first time</span></div>
 <h2>Seventy requests from the middle of the run</h2><div class="scroll" id="bars"></div>
 <div class="charts">
-<figure><h2>Reuse against memory</h2><svg id="c1" viewBox="0 0 460 300" role="img" aria-label="Share of input reused against memory for notes"></svg><figcaption>Your setting is the dot. The scale doubles at each step.</figcaption></figure>
+<figure><h2>Reuse against memory</h2><svg id="c1" viewBox="0 0 460 300" role="img" aria-label="Share of input reused against memory for notes"></svg><figcaption>Your setting is the dot. Each mark on the scale is eight times the last.</figcaption></figure>
 <figure><h2>New reading against memory</h2><svg id="c2" viewBox="0 0 460 300" role="img" aria-label="New tokens for each request against memory for notes"></svg><figcaption>The same runs, seen as work. Small falls in reuse are large rises here.</figcaption></figure>
 </div>
 <details><summary>The model, and what it leaves out</summary>
@@ -106,8 +106,8 @@ function draw(){for(const q in S)$(q).value=S[q];const shared=S.h*1024,grow=S.g*
 $('ou').value=S.u;$('oh').value=K(shared);$('og').value=K(grow);$('os').value=S.s;$('oc').value=K(cap);$('op').value=span(pause);
 const r=simulate(S.u,shared,grow,S.s,cap,{...o,trace:70,from:S.u*S.s}),ideal=simulate(S.u,shared,grow,S.s,2**40,{pause,regular:!!S.r}),xs=[];for(let c=15;c<=24;c+=.5)xs.push([2**c,c===S.c||S.b?r:simulate(S.u,shared,grow,S.s,2**c,o)]);
 const more=r.new/ideal.new;$('t1').textContent=Math.round(r.reuse*100)+'%';$('t2').textContent=fmt(Math.round(r.new/100)*100);$('t3').textContent=more.toFixed(1)+'×';$('t4').textContent=Math.round((1-.9*r.reuse)*100)+'%';
-const need=shared+S.u*grow*S.s/2;
-$('v').textContent=S.b?'A changing first line makes every request look new. Nothing is reused, however much memory there is. Move anything that changes to the end of the prompt.':more<1.15?'Memory is not the limit here. Each request reads little more than its own new text.':S.t&&simulate(S.u,shared,grow,S.s,2**40,o).new/ideal.new>1.15?`Pauses are often longer than the ${S.t/60}-minute limit, so notes expire before the user returns.`:`These users need about ${K(need)} tokens of notes at a time, and ${K(cap)} fit. Many returning users find part of their history gone.`;
+const need=shared+S.u*grow*S.s/2,late=Math.round(100*(S.r?+(pause>S.t):Math.exp(-S.t/pause)));
+$('v').textContent=S.b?'A changing first line makes every request look new. Nothing is reused, however much memory there is. Move anything that changes to the end of the prompt.':more<1.15?'Memory is not the limit here. Each request reads little more than its own new text.':S.t&&simulate(S.u,shared,grow,S.s,2**40,o).new/ideal.new>1.15?`About ${late<1?'1 in 100 pauses is':late+'% of pauses are'} longer than the ${S.t/60}-minute limit. Each time, the notes have expired and the whole history is read again.`:need>cap?`These users need about ${K(need)} tokens of notes at a time, and ${K(cap)} fit. Many returning users find part of their history gone.`:`On average these users need about ${K(need)} tokens of notes, and ${K(cap)} fit. At busy moments they need more, so some returning users find part of their history gone.`;
 bars(r.trace);const X={min:2**15,max:2**24,log:1,ticks:[2**15,2**18,2**21,2**24],f:K,label:'Memory for notes, tokens'},top=Math.max(...xs.map(q=>q[1].new))*1.1;
 plot('c1',{x:X,y:{min:0,max:1,ticks:[0,.25,.5,.75,1],f:v=>v*100+'%'},lines:[{pts:xs.map(q=>[q[0],q[1].reuse]),c:'memory'}],dots:[{x:cap,y:r.reuse,c:'memory',t:Math.round(r.reuse*100)+'%',left:S.c>21,dy:20}]});
 plot('c2',{x:X,y:{min:0,max:top,ticks:[0,top/2,top],f:v=>K(v)},lines:[{pts:xs.map(q=>[q[0],q[1].new]),c:'compute'}],dots:[{x:cap,y:r.new,c:'compute',t:K(r.new),left:S.c>21}]})}

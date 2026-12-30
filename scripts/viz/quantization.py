@@ -122,13 +122,16 @@ def chips():
 
 def two_gains():
     fig, axs = K.plt.subplots(1, 2, figsize=(9.6, 3.9), sharey=True); fig.subplots_adjust(top=.68, bottom=.2, left=.08, right=.97, wspace=.12)
-    fig.text(.03, 1 - .32 / 3.9, "Fewer bits help writing on any chip, and reading only on chips built for them", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 3.9, "Speed of one large matrix multiplication in NVFP4 against 16 bits", fontsize=10.5, color=C.INK2, va="center")
+    fig.text(.03, 1 - .32 / 3.9, "Fewer bits speed up writing. For reading, the format of the arithmetic decides", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 3.9, "Speed of one large matrix multiplication with 4-bit weights against 16 bits", fontsize=10.5, color=C.INK2, va="center")
     for ax, t, k in ((axs[0], "Writing: one token at a time", "1"), (axs[1], "Reading: 4,096 tokens at a time", "4096")):
         ax.set_title(t, loc="left", fontsize=11, fontweight="bold")
-        for i, (n, c) in enumerate((("H100\nno 4-bit units", "h100"), ("B200\n4-bit units", "b200"))):
-            v = K.bench(f"c26-bm-gemm-{c}-{k}", "gain_x"); ax.bar(i, v, width=.55, color=C.BAD if v < 1 else C.COMPUTE); ax.text(i, max(v, 1) + .06, f"{v:.2f}×", ha="center", fontweight="bold")
-        ax.axhline(1, color=C.INK2, lw=1.3, ls=(0, (6, 4))); ax.set_xticks([0, 1], ["H100\nno 4-bit units", "B200\nwith 4-bit units"]); ax.set_ylim(0, 3.6); ax.set_yticks([0, 1, 2, 3], ["0", "1×", "2×", "3×"]); ax.grid(axis="x", visible=False)
-    K.save(fig, "charts/quant-two-gains.svg", "Source: InferenceX operator tests, 11 November 2026, 8,192 × 8,192 weights, grade B: kernel version not stated. Rows c26-bm-gemm in data/benchmarks.csv.", "NVFP4 against 16-bit on two chips", "; ".join(f"{c.upper()}, {w}: {K.bench(f'c26-bm-gemm-{c}-{k}', 'gain_x'):.2f} times" for c in ("h100", "b200") for k, w in (("1", "writing"), ("4096", "reading"))))
+        bars = [("H100, NVFP4\nmultiplies in 16", f"c26-bm-gemm-h100-{k}"), ("B200, NVFP4\nmultiplies in 4", f"c26-bm-gemm-b200-{k}")]
+        if k == "4096":
+            bars.insert(1, ("H100, MXFP4\nmultiplies in 8", "c26-bm-gemm-h100-4096-mxfp4"))
+        for i, (n, c) in enumerate(bars):
+            v = K.bench(c, "gain_x"); ax.bar(i, v, width=.55, color=C.BAD if v < 1 else C.COMPUTE); ax.text(i, max(v, 1) + .06, f"{v:.2f}×", ha="center", fontweight="bold")
+        ax.axhline(1, color=C.INK2, lw=1.3, ls=(0, (6, 4))); ax.set_xticks(range(len(bars)), [q[0] for q in bars], fontsize=9.5); ax.set_xlim(-.6, len(bars) - .4); ax.set_ylim(0, 3.6); ax.set_yticks([0, 1, 2, 3], ["0", "1×", "2×", "3×"]); ax.grid(axis="x", visible=False)
+    K.save(fig, "charts/quant-two-gains.svg", "Source: InferenceX operator tests, 11 November 2026, 8,192 × 8,192 weights, grade B: kernel version not stated. Rows c26-bm-gemm in data/benchmarks.csv.", "NVFP4 against 16-bit on two chips", "; ".join(f"{c.upper()}, {w}: {K.bench(f'c26-bm-gemm-{c}-{k}', 'gain_x'):.2f} times" for c in ("h100", "b200") for k, w in (("1", "writing"), ("4096", "reading"))) + f"; H100 with MXFP4, reading: {K.bench('c26-bm-gemm-h100-4096-mxfp4', 'gain_x'):.2f} times")
 
 
 def evidence():
@@ -171,8 +174,8 @@ def labels():
 def adoption():
     m = lambda a, b: (CC.day(b) - CC.day(a)).days / 30.44
     v = lambda a, ver: (CC.vllm_day(ver) - CC.day(a)).days / 30.44
-    it = [("4-bit weights:\nGPTQ to vLLM", v("h-gptq22", "0.2.0"), C.GOOD), ("8-bit arithmetic:\nLLM.int8() to vLLM", v("h-llmint8-22", "0.4.1"), C.GOOD), ("4-bit blocks:\nfirst paper to TensorRT-LLM", m("c26-mx23", "c26-nvfp4engines25"), C.GOOD), ("4-bit blocks:\nto a model that ships only so", m("c26-mx23", "h-gptoss25"), C.GOOD)]
-    CC.hbars("charts/quant-adoption.svg", "One to two and a half years from paper to standard", "Months from the first paper", it, "Source: data/milestones.csv and vLLM release tags (AWQ support 0.2.0, September 2023; FP8 support 0.4.1, April 2024).", fmt="{:.0f}", left=.3, h=3.7)
+    it = [("4-bit weights:\nGPTQ to vLLM", v("h-gptq22", "0.2.6"), C.GOOD), ("8-bit arithmetic:\nLLM.int8() to vLLM", v("h-llmint8-22", "0.4.1"), C.GOOD), ("4-bit blocks:\nfirst paper to TensorRT-LLM", m("c26-mx23", "c26-nvfp4engines25"), C.GOOD), ("4-bit blocks:\nto a model that ships only so", m("c26-mx23", "h-gptoss25"), C.GOOD)]
+    CC.hbars("charts/quant-adoption.svg", "One to two and a half years from paper to standard", "Months from the first paper", it, "Source: data/milestones.csv and vLLM release tags (GPTQ support 0.2.6, December 2023; FP8 support 0.4.1, April 2024).", fmt="{:.0f}", left=.3, h=3.7)
 
 
 if __name__ == "__main__":

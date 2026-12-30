@@ -5,12 +5,7 @@
 <rect width="960" height="420" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The notes form a tree. Shared openings are stored once</text>
 <text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each box is a block of text. Memory holds six blocks in this example.</text>
-<g opacity="1"><animate attributeName="opacity" calcMode="discrete" dur="12.6s" repeatCount="indefinite" values="1;0;0;0;0;0;0" keyTimes="0.00000;0.14286;0.28571;0.42857;0.57143;0.71429;0.85714"/>
-<rect x="28.0" y="336.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
-<text x="42.0" y="358.0" font-size="14" fill="#191919" text-anchor="start" >The cache is empty.</text>
-<text x="932.0" y="88.0" font-size="13" fill="#555555" text-anchor="end" >0 of 6 blocks used</text>
-</g>
-<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.6s" repeatCount="indefinite" values="0;1;0;0;0;0;0" keyTimes="0.00000;0.14286;0.28571;0.42857;0.57143;0.71429;0.85714"/>
+<g opacity="1"><animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" values="1;0;0;0;0;0" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333"/>
 <path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,154 C426,154 422,114 438,114" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <rect x="60.0" y="190.0" width="160.0" height="48.0" rx="8" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
@@ -26,7 +21,7 @@
 <text x="42.0" y="358.0" font-size="14" fill="#191919" text-anchor="start" >Request 1: nothing matches. Three blocks are read and kept.</text>
 <text x="932.0" y="88.0" font-size="13" fill="#555555" text-anchor="end" >3 of 6 blocks used</text>
 </g>
-<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.6s" repeatCount="indefinite" values="0;0;1;0;0;0;0" keyTimes="0.00000;0.14286;0.28571;0.42857;0.57143;0.71429;0.85714"/>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" values="0;1;0;0;0;0" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333"/>
 <path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,154 C426,154 422,114 438,114" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,154 C426,154 422,194 438,194" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
@@ -45,7 +40,7 @@
 <text x="42.0" y="358.0" font-size="14" fill="#191919" text-anchor="start" >Request 2 has the same opening. Two blocks are found, one is read.</text>
 <text x="932.0" y="88.0" font-size="13" fill="#555555" text-anchor="end" >4 of 6 blocks used</text>
 </g>
-<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.6s" repeatCount="indefinite" values="0;0;0;1;0;0;0" keyTimes="0.00000;0.14286;0.28571;0.42857;0.57143;0.71429;0.85714"/>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" values="0;0;1;0;0;0" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333"/>
 <path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,154 C426,154 422,114 438,114" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,154 C426,154 422,194 438,194" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
@@ -66,7 +61,7 @@
 <text x="42.0" y="358.0" font-size="14" fill="#191919" text-anchor="start" >Request 3 shares only the instructions. One found, one read.</text>
 <text x="932.0" y="88.0" font-size="13" fill="#555555" text-anchor="end" >5 of 6 blocks used</text>
 </g>
-<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.6s" repeatCount="indefinite" values="0;0;0;0;1;0;0" keyTimes="0.00000;0.14286;0.28571;0.42857;0.57143;0.71429;0.85714"/>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" values="0;0;0;1;0;0" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333"/>
 <path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,154 C426,154 422,114 438,114" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,154 C426,154 422,194 438,194" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
@@ -91,7 +86,7 @@
 <text x="42.0" y="358.0" font-size="14" fill="#191919" text-anchor="start" >Its next step sends everything again. Two found, one read. Memory is now full.</text>
 <text x="932.0" y="88.0" font-size="13" fill="#555555" text-anchor="end" >6 of 6 blocks used</text>
 </g>
-<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.6s" repeatCount="indefinite" values="0;0;0;0;0;1;0" keyTimes="0.00000;0.14286;0.28571;0.42857;0.57143;0.71429;0.85714"/>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" values="0;0;0;0;1;0" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333"/>
 <path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,154 C426,154 422,114 438,114" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,154 C426,154 422,194 438,194" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
@@ -121,7 +116,7 @@
 <text x="42.0" y="358.0" font-size="14" fill="#191919" text-anchor="start" >The next step needs room. The end unused for longest, question 1, is dropped.</text>
 <text x="932.0" y="88.0" font-size="13" fill="#555555" text-anchor="end" >6 of 6 blocks used</text>
 </g>
-<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12.6s" repeatCount="indefinite" values="0;0;0;0;0;0;1" keyTimes="0.00000;0.14286;0.28571;0.42857;0.57143;0.71429;0.85714"/>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="10.8s" repeatCount="indefinite" values="0;0;0;0;0;1" keyTimes="0.00000;0.16667;0.33333;0.50000;0.66667;0.83333"/>
 <path d="M220,214 C236,214 232,154 248,154" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M410,154 C426,154 422,194 438,194" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />
 <path d="M220,214 C236,214 232,290 248,290" fill="none" stroke="#a9a9a9" stroke-width="1.8" stroke-linejoin="round" />

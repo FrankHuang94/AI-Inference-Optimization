@@ -84,7 +84,7 @@ def users():
     v = [(f, F.users(f)) for f in F.FORMATS if not f.startswith("TurboQuant")]; ideal = {"16-bit": 1, "FP8": 2, "NVFP4": 4, "KIVI 2-bit": 8}
     fig, ax = K.figure("Half the bits is not half the bytes, because scales take room", "Conversations of 10,000 tokens that fit beside Llama 3.3 70B on four H100 chips", h=4.2, left=.09, bottom=.17, right=.96, top=.76)
     for i, (f, n) in enumerate(v):
-        w = v[0][1] * ideal[f]; ax.bar(i, w, width=.6, color="white", edgecolor=C.WAIT, lw=1.4, ls=(0, (4, 3))); ax.bar(i, n, width=.6, color=C.MEMORY); ax.text(i, n / 2, str(n), ha="center", va="center", color="white", fontweight="bold", fontsize=13)
+        w = int((F.CHIPS * F.CHIP_GB * F.SHARE - F.WEIGHTS_GB) * 1e9 * ideal[f] // (F.token_bytes("16-bit") * 10_000)); ax.bar(i, w, width=.6, color="white", edgecolor=C.WAIT, lw=1.4, ls=(0, (4, 3))); ax.bar(i, n, width=.6, color=C.MEMORY); ax.text(i, n / 2, str(n), ha="center", va="center", color="white", fontweight="bold", fontsize=13)
         if w - n > 9:
             ax.text(i, w + 6, f"{w} without scales", ha="center", fontsize=10, color=C.INK2)
     ax.set_xticks(range(4), ["16 bits", "8 bits (FP8)", "4 bits (NVFP4)", "2 bits (KIVI)"]); ax.set_ylim(0, 410); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
@@ -92,7 +92,7 @@ def users():
 
 
 def trade():
-    cap = [("8 bits\nFP8", K.bench("c24-bm-cap-fp8", "gain_x"), 1.0), ("4 bits\nTurboQuant", K.bench("c24-bm-cap-tq4", "gain_x"), K.bench("c24-bm-vllm-tq4-l70", "gain_x")), ("3 bits\nTurboQuant", F.token_bytes("16-bit") / F.token_bytes("TurboQuant 3-bit"), K.bench("c24-bm-vllm-tq3-l70", "gain_x"))]
+    cap = [("8 bits\nFP8", K.bench("c24-bm-cap-fp8", "gain_x"), 1.0), ("4 bits\nTurboQuant", K.bench("c24-bm-cap-tq4", "gain_x"), K.bench("c24-bm-vllm-tq4-l70", "gain_x")), ("3 bits\nTurboQuant", K.bench("c24-bm-cap-tq3", "gain_x"), K.bench("c24-bm-vllm-tq3-l70", "gain_x"))]
     fig, axs = K.plt.subplots(1, 2, figsize=(9.6, 4.0)); fig.subplots_adjust(top=.68, bottom=.2, left=.06, right=.97, wspace=.14)
     fig.text(.03, 1 - .32 / 4, "Fewer bits hold more users. Below 8 bits this engine also got slower", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 4, "Against a 16-bit cache. Llama 3.3 70B on four H100 chips, vLLM", fontsize=10.5, color=C.INK2, va="center")
     for ax, t, k, top in ((axs[0], "Room for tokens", 1, 5.2), (axs[1], "Speed at a fixed load", 2, 1.3)):
@@ -100,7 +100,7 @@ def trade():
         for i, q in enumerate(cap):
             c = C.MEMORY if k == 1 else C.BAD if q[k] < 1 else C.COMPUTE; ax.bar(i, q[k], width=.56, color=c); ax.text(i, q[k] + top * .02, f"{q[k]:.1f}×" if k == 1 else f"{q[k]:.2f}×", ha="center", fontweight="bold")
         ax.axhline(1, color=C.INK2, lw=1.3, ls=(0, (6, 4))); ax.set_xticks(range(3), [q[0] for q in cap]); ax.set_ylim(0, top); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
-    K.save(fig, "charts/kvc-trade.svg", "Source: vLLM and Red Hat, 11 May 2026: capacity and average throughput of three text lengths, 200 prompts. The study calls FP8 about equal in speed to 16 bits. The 3-bit capacity is our sum.", "Capacity and speed by cache format", "; ".join(f"{q[0].replace(chr(10), ', ')}: {q[1]:.1f} times the room, {q[2]:.2f} times the speed" for q in cap))
+    K.save(fig, "charts/kvc-trade.svg", "Source: vLLM and Red Hat, 11 May 2026: capacity and average throughput of three text lengths, 200 prompts. The study calls FP8 about equal in speed to 16 bits.", "Capacity and speed by cache format", "; ".join(f"{q[0].replace(chr(10), ', ')}: {q[1]:.1f} times the room, {q[2]:.2f} times the speed" for q in cap))
 
 
 def dropping():
@@ -130,15 +130,15 @@ def cloudflare():
 
 
 def evidence():
-    CC.evidence("charts/kvc-evidence.svg", "It pays when memory is short, and costs a little when it is not", "Work done against the stated baseline, on a scale that multiplies. Letter is the evidence grade. Red: slower.",
-                [("", [("c24-bm-vllm-fp8-l70-burst", "Memory short: 8 bits, burst of 300 requests"), ("c24-bm-amd-tq4-agents", "Memory short: 4 bits against 8, agents on AMD"), ("c24-bm-cf-kimi-peak", "Memory short: 8 bits, Cloudflare's peak"), ("c24-bm-vllm-fp8-l8-c8", "8 bits, long prompts, 8 requests")]),
-                 ("", [("c24-bm-cf-kimi-sameload", "Memory enough: 8 bits, Cloudflare, equal load"), ("c24-bm-rethink-kivi4", "Memory enough: KIVI 4 bits, four chips"), ("c24-bm-vllm-tq4-l70", "Memory enough: TurboQuant 4 bits"), ("c24-bm-vllm-tq3-l70", "Memory enough: TurboQuant 3 bits")])],
-                "Source: data/benchmarks.csv, 2025 and 2026. Baselines differ; conditions are in the table on the page.", left=.43, log=True)
+    CC.evidence("charts/kvc-evidence.svg", "8 bits is worth 2.6 times when memory is short. 4 bits can cost speed", "Work done against the stated baseline, on a scale that multiplies. Letter is the evidence grade. Red: slower.",
+                [("", [("c24-bm-vllm-fp8-l70-burst", "8 bits, burst of 300 requests"), ("c24-bm-cf-kimi-peak", "8 bits, Cloudflare's peak"), ("c24-bm-vllm-fp8-l8-c8", "8 bits, long prompts, 8 requests"), ("c24-bm-cf-kimi-sameload", "8 bits, Cloudflare at equal load")]),
+                 ("", [("c24-bm-amd-tq4-agents", "4 bits against 8, agents on AMD chips"), ("c24-bm-rethink-kivi4", "4 bits, KIVI, four chips"), ("c24-bm-vllm-tq4-l70-burst", "4 bits, TurboQuant, same burst of 300"), ("c24-bm-vllm-tq4-l70", "4 bits, TurboQuant, 200 requests"), ("c24-bm-vllm-tq3-l70", "3 bits, TurboQuant, 200 requests")])],
+                "Source: data/benchmarks.csv, 2025 and 2026. Baselines differ; conditions are in the table on the page.", left=.36, log=True)
 
 
 def adoption():
     CC.adoption("charts/kvc-adoption.svg", "In server engines, 8 bits took seven months and 4 bits almost three years", "Months after FlexGen, the first paper with a 4-bit cache, of 13 March 2023",
-                [("c24-ms-flexgen4bit23", "Paper (FlexGen)"), ("c24-ms-trt-first23", "8 bits in\nTensorRT-LLM"), ("c24-ms-vllm-fp8-24", "8 bits in vLLM"), ("c24-ms-fp8default25", "Default for one\nmodel in vLLM"), ("c24-ms-vllm020-26", "4 bits in vLLM")], "Source: data/milestones.csv: paper and tagged code, 2023 to 2026. SGLang had a 4-bit format five months before vLLM; llama.cpp, for local use, from month 9.")
+                [("c24-ms-flexgen4bit23", "Paper (FlexGen)"), ("c24-ms-trt-first23", "8 bits in\nTensorRT-LLM"), ("c24-ms-vllm-fp8-24", "8 bits in vLLM"), ("c24-ms-sgl-fp4-25", "4 bits in\nSGLang"), ("c24-ms-vllm020-26", "4 bits in vLLM")], "Source: data/milestones.csv: paper and tagged code, 2023 to 2026. llama.cpp, for local use, had smaller formats from month 9.")
 
 
 if __name__ == "__main__":

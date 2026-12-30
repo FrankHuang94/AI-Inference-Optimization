@@ -55,12 +55,72 @@ class TestCacheFormats(unittest.TestCase):
         self.assertEqual([f.users(x) for x in f.FORMATS], [46, 93, 166, 156, 195, 249])
 
 
+class TestPrintedSums(unittest.TestCase):
+    """The worked examples of cards 2.5 and 2.6, from data/ where the inputs are there."""
+    kv = {r["model_id"]: float(r["kv_bytes_per_token"]) for r in rows("models.csv")}
+    b = {r["benchmark_id"]: r for r in rows("benchmarks.csv")}
+
+    def test_offloading_win_and_loss(self):
+        notes = self.kv["llama-3.1-8b"] * 100_000
+        self.assertAlmostEqual(notes / 1e9, 13.1, places=1)
+        self.assertAlmostEqual(notes / 50e9, .26, places=2)
+        self.assertEqual(round(6.85 / (notes / 50e9)), 26)
+        self.assertAlmostEqual(self.kv["llama-3.1-8b"] * 14_600 / 1e9, 1.9, places=1)
+        self.assertAlmostEqual(147_456 * 7_000 / 1e9, 1.03, places=2)
+        self.assertAlmostEqual(147_456 * 7_000 / 2.3e9 + .04, .49, places=2)
+
+    def test_what_a_disk_holds(self):
+        for model, millions in (("deepseek-v4.1-flash", 16_180), ("deepseek-v3", 205), ("llama-3.1-70b", 44)):
+            self.assertAlmostEqual(14.4e12 / self.kv[model] / 1e6 / millions, 1, delta=.01)
+        self.assertEqual(round(self.kv["llama-3.1-70b"] / self.kv["deepseek-v4.1-flash"]), 368)
+
+    def test_offloading_gains_come_from_their_rows(self):
+        for n in ("32", "64", "128"):
+            on, off = (float(self.b[f"c25-bm-glm54-{k}-{n}"]["throughput"]) for k in ("offload", "chiponly"))
+            self.assertAlmostEqual(on / off, float(self.b[f"c25-bm-glm54-offload-{n}"]["gain_x"]), places=2)
+
+    def test_file_sizes_and_reading_time(self):
+        shrinks, stays = 68.45, 2.10                             # billion weights of Llama 3.3 70B
+        fp8, nvfp4 = shrinks + stays * 2, shrinks / 2 + shrinks / 16 + stays * 2
+        self.assertEqual([round(v, 1) for v in ((shrinks + stays) * 2, fp8, nvfp4)], [141.1, 72.7, 42.7])
+        saved = (fp8 - nvfp4) / 8000 * 1000
+        self.assertAlmostEqual(saved, 3.75, places=1)
+        self.assertEqual(round(3.27 / saved, 2), .87)
+        self.assertEqual((round(1 - nvfp4 / fp8, 2), round(3.27 / 16.3, 2)), (.41, .2))
+
+    def test_attention_example(self):
+        before, after = 95 * 2 * 8 * 128 * 2, 60 * 576 * 2
+        self.assertEqual((before, after, after * 6 / 16), (389_120, 69_120, 25_920))
+        self.assertEqual((round(1 - after / before, 2), round(1 - after * 6 / 16 / before, 3)), (.82, .933))
+
+
 class TestSplit(unittest.TestCase):
     def test_model_reproduces_public_measurements(self):
         m = split.measured()
         self.assertEqual(len(m), 18)
         self.assertTrue(all(abs(q["error"]) < .06 for q in m if q["prompt"] == 8192))
         self.assertEqual([(q["prompt"], q["users"]) for q in m if abs(q["error"]) > .15], [(1024, 16)])      # one odd run, named on the page
+
+    def test_start_is_a_delay_and_not_work(self):
+        s = split.start_check()
+        self.assertLess(s["error_as_delay"], .6 * s["error_as_work"])
+        # A prompt with 8 times fewer tokens takes about 7 times less reader time. With 82.5 ms of fixed work it would be under 3 times.
+        self.assertGreater(s["long_ms"] / s["short_ms"], 6)
+
+    def test_shape_agrees_with_public_split_runs(self):
+        """Not fitted: the same model on other chips. Gain at middle speeds, loss at high ones, for a small fleet."""
+        public = {q["speed"]: q["gain"] for q in split.public_split()}
+        ours = {s: split.fleet(3, 7373, 0, 922, s)["gain"] for s in public}
+        self.assertTrue(public[31] > 1.2 and public[49] > 1.2 and ours[31] > 1.1 and ours[49] > 1.1)
+        self.assertTrue(public[85] < .85 and public[97] < .85 and ours[85] < 1 and ours[97] < 1)
+
+    def test_numbers_printed_on_the_card(self):
+        big = [split.fleet(48, 7373, 0, 922, s)["gain"] for s in range(25, 121, 5)]
+        small = {s: split.fleet(3, 7373, 0, 922, s)["gain"] for s in range(25, 121, 5)}
+        self.assertEqual((round(min(big), 2), round(max(big), 2)), (1.16, 1.25))
+        self.assertEqual((max(small, key=small.get), round(max(small.values()), 2), round(small[120], 2)), (35, 1.19, .83))
+        for reader, writer, printed in ((88, 276, 66.7), (724, 179, 143.5)):
+            self.assertAlmostEqual(reader * writer / (reader + writer), printed, places=1)
 
     def test_waiting_line_formula(self):
         a, b = split.queue_check(jobs=120_000)

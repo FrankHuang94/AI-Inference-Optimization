@@ -14,7 +14,7 @@ kv = lambda m: float(M[m]["kv_bytes_per_token"])
 
 def before_after():
     s = SVG(960, 392, "Four ways to store what attention needs",
-            "Eight reading heads. In the original design each head has its own notes. In grouped-query attention four heads share one set. In multi-query attention all eight share one. In latent attention one small compressed note is stored and unpacked for every head when needed.")
+            "Eight reading heads. In the original design each head has its own notes. In grouped-query attention four heads share one set. In multi-query attention all eight share one. In latent attention one small compressed note is stored, and the unpacking is folded into each question.")
     s.heading("Fewer notes for the same number of readers", "One layer, one token. Blue: heads that look things up. Aqua: notes kept in memory.")
     cols = [("Every head keeps its own", "original design, 2017", 8), ("Groups share", "grouped-query, 2023", 2), ("All share one", "multi-query, 2019", 1), ("One compressed note", "latent, 2024", 0)]
     for i, (t, sub, g) in enumerate(cols):
@@ -35,10 +35,10 @@ def before_after():
         else:
             for h in hx:
                 s.line(h, 167, h, 184, C.WAIT, 1.2)
-            s.rect(x + 14, 186, w - 28, 24, "#ffffff", C.COMPUTE, 1.4, 4, "4 3"); s.text(x + w / 2, 203, "unpacked when needed", 11.5, C.INK2, anchor="middle")
+            s.rect(x + 14, 186, w - 28, 24, "#ffffff", C.COMPUTE, 1.4, 4, "4 3"); s.text(x + w / 2, 203, "unpacking folded into the question", 10.8, C.INK2, anchor="middle")
             s.line(x + w / 2, 228, x + w / 2, 213, C.COMPUTE, 1.5, arrow=True); s.rect(x + w / 2 - 21, 232, 42, 26, C.MEMORY, r=3)
         s.text(x + w / 2, 284, ["8 notes", "2 notes", "1 note", "1 small note"][i], 14.5, bold=True, anchor="middle")
-        s.text(x + w / 2, 306, ["largest cache", "the usual choice today", "smallest, some quality lost", "costs extra arithmetic"][i], 12, C.INK2, anchor="middle")
+        s.text(x + w / 2, 306, ["largest cache", "every new model in 2023", "small, some quality lost", "costs extra arithmetic"][i], 12, C.INK2, anchor="middle")
     s.text(28, 352, "Real models have more heads and dozens of layers. The ratio is what matters.", 13, C.INK2)
     s.source("Source: schematic after arXiv 1911.02150 (2019), 2305.13245 (2023) and 2405.04434 (2024).")
     s.save("svg/attn-before-after.svg")
@@ -137,20 +137,19 @@ def decline():
     it = [("2023", "2023"), ("2024", "2024"), ("2025\nfirst half", "2025a"), ("2025\nsecond half", "2025b"), ("2026\nfirst half", "2026a"), ("2026\nsecond half", "2026b")]; v = [K.bench("c22-bm-epoch-" + k) for _, k in it]
     fig, ax = K.figure("Shared heads with full attention went from every model to none in three years", "Share of new open models whose every layer uses grouped-query or multi-head attention over the full text", h=4.1, left=.08, bottom=.19, right=.96)
     for i, x in enumerate(v):
-        ax.bar(i, x, width=.6, color=C.COMPUTE); ax.text(i, x + 2, f"{x:.0f}%", ha="center", fontweight="bold")
-    ax.set_xticks(range(6), [n for n, _ in it]); ax.set_ylim(0, 114); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
+        ax.bar(i, x, width=.6, color=C.COMPUTE); ax.text(i, x + 2, f"{x:.0f}%", ha="center", fontweight="bold"); ax.text(i, x + 11, CC.bench("c22-bm-epoch-" + it[i][1])["notes"].split(" models")[0], ha="center", fontsize=10, color=C.INK2)
+    ax.set_xticks(range(6), [n for n, _ in it]); ax.set_ylim(0, 122); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
     K.save(fig, "charts/attn-decline.svg", "Source: our count from Epoch AI's data on 79 open models (CC BY), 10 December 2026; rows c22-bm-epoch in data/benchmarks.csv.", "Share of open models with classic attention in every layer", "; ".join(f"{n.replace(chr(10), ' ')}: {x:.0f}%" for (n, _), x in zip(it, v)))
 
 
 def quality():
-    ids = [("Olmo hybrid, 64K (outside lab)", None), ("Learned selection, finding facts", "c22-q-glm5-squa"), ("Linear hybrid, average of eight", "c22-q-kl-average-of-eight"), ("Learned blocks, long-text test", "c22-q-msa-ruler"), ("Learned blocks, multi-step questions", "c22-q-msa-ruler-qa"), ("Learned selection, two-step questions", "c22-q-glm5-hotp"), ("Shared layers, multi-step questions", "c22-q-share-rulerqa1"), ("Windows in every second layer", "c22-q-glm9-4493")]
-    ol = [k for k, r in Q.items() if "olmo" in k and "64" in r["length"]]
-    ids[0] = (ids[0][0], ol[0]); v = [(n, float(Q[k]["score_design"]) - float(Q[k]["score_baseline"])) for n, k in ids]
-    fig, ax = K.figure("Long-text scores hold on average and slip on multi-step questions", "Points gained or lost against full attention, in matched pairs of models", h=4.9, left=.37, bottom=.12, right=.95)
+    ids = [("Learned selection, finding facts", "c22-q-glm5-squa"), ("Linear hybrid, average of eight", "c22-q-kl-average-of-eight"), ("Learned blocks, long-text test", "c22-q-msa-ruler"), ("Learned blocks, multi-step questions", "c22-q-msa-ruler-qa"), ("Learned selection, two-step questions", "c22-q-glm5-hotp"), ("Windows in every second layer", "c22-q-glm9-4493")]
+    v = [(n, float(Q[k]["score_design"]) - float(Q[k]["score_baseline"])) for n, k in ids]
+    fig, ax = K.figure("Long-text scores hold on average and slip on multi-step questions", "Points gained or lost against full attention, in matched pairs of models. Texts of 128,000 tokens", h=4.2, left=.37, bottom=.12, right=.95)
     for i, (n, x) in enumerate(v[::-1]):
         ax.barh(i, x, height=.58, color=C.GOOD if x > .5 else C.BAD if x < -.5 else C.WAIT); ax.text(x + (.6 if x >= 0 else -.6), i, f"{x:+.1f}".replace("-", "−"), va="center", ha="left" if x >= 0 else "right", fontweight="bold", fontsize=10.5)
     ax.axvline(0, color=C.INK2, lw=1.4); ax.set_yticks(range(len(v)), [q[0] for q in v[::-1]]); ax.set_xlim(-36, 13); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
-    K.save(fig, "charts/attn-quality.svg", "Source: data/attention_quality.csv, papers of 2025 and 2026, grade B. Most tests are by the makers of the design. Lengths from 32,000 to 128,000 tokens.", "Quality change by design", "; ".join(f"{n}: {x:+.1f} points" for n, x in v))
+    K.save(fig, "charts/attn-quality.svg", "Source: data/attention_quality.csv, papers of 2025 and 2026, grade B. All tests are by the makers of the models.", "Quality change by design", "; ".join(f"{n}: {x:+.1f} points" for n, x in v))
 
 
 def storage():
@@ -172,13 +171,13 @@ def case():
     for i, x in enumerate(b):
         ax.bar(i, x, width=.6, color=C.MONEY); ax.text(i, x + .0015, f"\\${x:g}", ha="center", fontweight="bold", fontsize=10.5)
     ax.set_yticks([]); ax.set_ylim(0, .083); ax.grid(False); ax.spines["left"].set_visible(False); ax.set_xticks(range(4), [q[0] for q in it])
-    K.save(fig, "charts/attn-case.svg", "Source: bytes from DeepSeek's V4.1 paper (arXiv 2609.19969); prices from DeepSeek's news pages, 2025 and 2026, peak hours for V4.1. Prices are not costs. V4 Flash fell to 0.014 dollars in August 2026.", "Cache size and price of reused input at DeepSeek", "; ".join(f"{n.replace(chr(10), ', ')}: {x:,.0f} bytes, {y:g} dollars" for (n, *_), x, y in zip(it, a, b)))
+    K.save(fig, "charts/attn-case.svg", "Source: bytes for V3.1 from DeepSeek's hardware paper (arXiv 2505.09343), others from its V4.1 paper (arXiv 2609.19969); prices from DeepSeek's news pages, 2025 and 2026, peak hours for V4.1. Prices are not costs. V4 Flash fell to 0.014 dollars in August 2026.", "Cache size and price of reused input at DeepSeek", "; ".join(f"{n.replace(chr(10), ', ')}: {x:,.0f} bytes, {y:g} dollars" for (n, *_), x, y in zip(it, a, b)))
 
 
 def adoption():
     m = lambda a, b: (CC.day(b) - CC.day(a)).days / 30.44
-    CC.hbars("charts/attn-adoption.svg", "Designs that ship inside free weights spread fast", "Months from the paper to the first widely used open model by someone else", [("Learned selection:\nDeepSeek to GLM-5", m("h-dsa25", "c22-ms-glm5-dsa26"), C.GOOD), ("Shared in groups:\nGoogle to Llama 2", m("h-gqa23", "h-llama2-23"), C.GOOD), ("Shared by all heads:\nGoogle to Falcon", m("h-mqa19", "h-falcon23"), C.GOOD)],
-             "Source: data/milestones.csv: papers and model releases, 2019 to 2026.", fmt="{:.0f}", left=.25, h=3.3)
+    CC.hbars("charts/attn-adoption.svg", "Three of four designs reached a rival's model within about a year", "Months from the first paper to the first large open model by someone else", [("Shared in groups:\nGoogle to Llama 2", m("h-gqa23", "h-llama2-23"), C.GOOD), ("Learned selection:\nDeepSeek to GLM-5", m("c22-ms-nsa25", "c22-ms-glm5-dsa26"), C.GOOD), ("Latent notes:\nDeepSeek to Kimi K2", m("h-mla24", "c22-ms-kimik2-25"), C.GOOD), ("Shared by all heads:\nGoogle to Falcon", m("h-mqa19", "h-falcon23"), C.GOOD)],
+             "Source: data/milestones.csv: papers and model releases, 2019 to 2026.", fmt="{:.0f}", left=.25, h=3.9)
 
 
 if __name__ == "__main__":

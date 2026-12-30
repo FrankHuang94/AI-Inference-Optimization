@@ -43,8 +43,7 @@ def animation():
     s.heading("The notes form a tree. Shared openings are stored once", "Each box is a block of text. Memory holds six blocks in this example.")
     pos = {"A": (60, 190, "Instructions"), "B": (250, 130, "File A"), "C": (440, 90, "Question 1"), "D": (440, 170, "Question 2"), "E": (250, 266, "Question 3"), "F": (440, 266, "Answer, file B"), "G": (630, 266, "Question 4")}
     parent = {"B": "A", "C": "B", "D": "B", "E": "A", "F": "E", "G": "F"}
-    frames = [([], [], None, "The cache is empty."),
-              ([], ["A", "B", "C"], None, "Request 1: nothing matches. Three blocks are read and kept."),
+    frames = [([], ["A", "B", "C"], None, "Request 1: nothing matches. Three blocks are read and kept."),
               (["A", "B"], ["D"], None, "Request 2 has the same opening. Two blocks are found, one is read."),
               (["A"], ["E"], None, "Request 3 shares only the instructions. One found, one read."),
               (["A", "E"], ["F"], None, "Its next step sends everything again. Two found, one read. Memory is now full."),
@@ -134,7 +133,7 @@ def evidence():
 
 def discovery():
     w = [r for r in K.rows("workloads.csv") if r["workload_id"].startswith("c23-wl-pd-")]; v = [float(r["value"]) for r in w]
-    fig, ax = K.figure("Moving one block of text raised reuse from 8% to 74% in a week", "Share of input found in the cache, by week, early 2026. ProjectDiscovery's security agent", h=4.0, left=.08, bottom=.2, right=.97, top=.8)
+    fig, ax = K.figure("A new prompt layout raised reuse from 8% to 74% in a week", "Share of input found in the cache, by week, early 2026. ProjectDiscovery's security agent", h=4.0, left=.08, bottom=.2, right=.97, top=.8)
     for i, x in enumerate(v):
         ax.bar(i, x, width=.66, color=C.MEMORY if i >= 2 else C.WAIT); ax.text(i, x + 2, f"{x:.0f}%", ha="center", fontweight="bold", fontsize=10.5)
     ax.annotate("changing text moved\nto the end", (1.62, 62), xytext=(.5, 62), ha="center", va="center", fontsize=10.5, arrowprops=dict(arrowstyle="->", color=C.INK2))

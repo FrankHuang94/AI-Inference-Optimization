@@ -12,7 +12,7 @@ Supports card [2.3](../../docs/part-2-techniques/cards/2.03-prefix-caching.md). 
 
 1. **Enough memory.** An agent with a 20K opening that adds 2K tokens at each of 40 steps finds 97% of its input in the cache.
 2. **Memory runs short.** With uneven pauses, reuse fades. If users return in strict rotation, it collapses to the shared opening, because the notes dropped are always the ones needed next.
-3. **Percentages hide the work.** A fall from 97% to 88% sounds small. It means three and a half times as much text to read.
+3. **Percentages hide the work.** A fall from 97% to 88% sounds small. It means three to four times as much text to read.
 4. **One changed first line.** Nothing is reused, however much memory there is.
 
 ## Checked against

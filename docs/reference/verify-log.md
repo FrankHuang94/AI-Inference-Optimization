@@ -14,11 +14,13 @@ What we could not confirm, what conflicts, and what could not be opened. Newest 
 | 2.2 | V4.1 rebuilds the last 128 tokens approximately | The maker says quality is barely affected and gives no number | Stated |
 | 2.3 | Savings of one agent task | Our calculation at list prices for one recorded session | `scripts/calc/agent_session.py` |
 | 2.4 | Conversations that fit at each number format | An upper bound: working memory is ignored | Stated |
-| 2.4 | 3-bit capacity of 4.2 times | Our sum from the code's sizes; the study gives no figure for this model | Stated in the source line |
+| 2.4 | 0.84 times in a burst with a 4-bit cache | Read off the study's chart | Grade C |
 | 2.4 | Cloudflare's 41% | Number of chips, engine version and text lengths not stated | Grade D |
 | 2.5 | Load or read again | One link speed for each tier; real links are shared | Stated |
 | 2.6 | What short tests hide | Matched pairs differ in model and format | Each row keeps its own conditions |
-| 2.8 | Where splitting wins or loses | Our two-constant model, checked against 18 public runs of one model on one chip type | Labeled as a model, with its error |
+| 2.8 | Where splitting wins or loses | Our model has two constants fitted to 18 public runs of machines that do both jobs. The split side was only compared with one public test on other chips: same shape, smaller gain | Labeled as a model; both shown in one chart |
+| 2.1 | One user's 6.75 times with recording and compiling on | GitHub refused the direct check; read through a summary tool | `[VERIFY]` on the page |
+| 2.5 | Offloading gains of 1.32, 4.33 and 5.59 | Single runs. A newer engine build without the tier beat the older build with it at 32 agents | Stated |
 
 ### `[VERIFY]` later
 
@@ -26,6 +28,7 @@ What we could not confirm, what conflicts, and what could not be opened. Newest 
 - Whether llama.cpp stored compressed latent notes in its first DeepSeek-V2 release.
 - The list of models that CacheGen was tested on.
 - A Bloomberg report that memory-chip shares recovered after the TurboQuant post (search snippet only, not used).
+- The Marin project's report behind the 6.75 times on card 2.1.
 - Whether 900 GB/s for NVIDIA's processor-to-GPU link counts one direction or both.
 
 ### Conflicts between sources
@@ -36,7 +39,7 @@ What we could not confirm, what conflicts, and what could not be opened. Newest 
 - **Multi-step questions with learned selection:** better than full attention in DeepSeek's 2025 test, slightly worse in Z.ai's and MiniMax's of 2026.
 - **Four-bit cache on hard reasoning:** from 40 points lost (SGLang's documentation, one model) to within 2 points (AMD). Formats and models differ.
 - **NVIDIA's "about 50%" smaller cache:** 44% by the format, 1.7 times the capacity in one user's test.
-- **Do fewer bits make reasoning longer?** One paper says no at 8 bits; another finds 4% to 14% more tokens at 4 bits.
+- **Do fewer bits make reasoning longer?** One paper says no for 8 bits and for 4-bit weights, and yes at 3 bits. Another finds 4% to 14% more tokens with 4-bit weights.
 - **vLLM's first NVFP4 version:** the notes of 0.7.3 list it; the loader first has it at 0.8.0. We use 0.8.0.
 - **SGLang 1.0.0:** 30 November in the repository, 1 December on PyPI, 4 December on the release mirror.
 - **InferenceX divides output by writing GPUs only** in split runs. Our `curves.csv` divides by all GPUs, so that split and unsplit rows compare.

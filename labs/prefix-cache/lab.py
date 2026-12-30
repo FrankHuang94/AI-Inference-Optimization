@@ -6,7 +6,7 @@ What it shows
   1. With enough memory, reuse follows a formula: only the text added since the last step is new.
   2. When memory runs short, reuse fades if users pause for uneven times. It collapses if they return in strict rotation,
      because the notes dropped are always the ones needed next.
-  3. A small fall in reuse is a large rise in work: 97% to 88% means four times as much to read.
+  3. A small fall in reuse is a large rise in work: 97% to 88% means three to four times as much to read.
   4. One changed character at the start of the prompt has the same effect as no cache at all.
 
 The simulation is shared with docs/interactive/prefix-cache-simulator.html; tests/test_cards.py compares the two.

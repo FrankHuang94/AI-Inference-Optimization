@@ -97,34 +97,47 @@ def meta():
 
 
 def pair():
-    it = [(60, "60"), (70, "70"), (84, "84"), (117, "117"), (150, "150"), (176, "176")]; g = [K.bench(f"c28-bm-ix-m3-b200-{k}", "gain_x") for _, k in it]
-    fig, ax = K.figure("The split wins at middle speeds and loses at the top", "Throughput of the split system divided by the unsplit one, at equal speed for each user", h=4.5, left=.09, bottom=.21, right=.96)
-    for i, v in enumerate(g):
-        ax.bar(i, v, width=.6, color=C.COMPUTE if v >= 1 else C.BAD); ax.text(i, max(v, 1) + .03, f"{v:.2f}×", ha="center", fontweight="bold")
-    ax.axhline(1, color=C.INK2, lw=1.4, ls=(0, (6, 4))); ax.set_xticks(range(6), [f"{s}" for s, _ in it]); ax.set_xlabel("Tokens a second for each user"); ax.set_ylim(0, 1.95); ax.set_yticks([0, .5, 1, 1.5], ["0", "0.5×", "1×", "1.5×"]); ax.grid(axis="x", visible=False)
-    K.save(fig, "charts/pd-pair.svg", "Source: InferenceX, 4 August 2026, grade A: MiniMax-M3 on B200, 4-bit, vLLM, same day and software image, 8,192 tokens in, 1,024 out, 6 to 16 chips split. The wait for the first word is longer when split.", "Split against together at six speeds", "; ".join(f"{s} tokens a second: {v:.2f} times" for (s, _), v in zip(it, g)))
+    lines = [("B200", (60, 70, 84, 117, 150, 176), "-", C.COMPUTE), ("B300", (52, 70, 85, 98, 117, 150), (0, (5, 2)), C.NETWORK)]
+    fig, ax = K.figure("The split wins clearly at middle speeds. Above about 110, results are mixed", "Throughput of the split system divided by the unsplit one, at equal speed for each user", h=4.6, left=.09, bottom=.2, right=.93)
+    say = []
+    for chip, speeds, st, c in lines:
+        g = [K.bench(f"c28-bm-ix-m3-{chip.lower()}-{s}", "gain_x") for s in speeds]
+        ax.plot(speeds, g, color=c, ls=st, marker="o", ms=8, mec="white", mew=1.4); say.append(f"{chip}: " + ", ".join(f"{v:.2f} at {s}" for s, v in zip(speeds, g)))
+        for s, v in zip(speeds, g):
+            up = (chip, s) not in (("B200", 60), ("B200", 150), ("B200", 176), ("B300", 85), ("B300", 98), ("B300", 117))
+            if (chip, s) != ("B200", 70):
+                ax.text(s, v + (.055 if up else -.055), f"{v:.2f}×", ha="center", va="bottom" if up else "top", fontsize=10)
+    ax.text(121, 1.64, "B200", color=C.INK, fontweight="bold", va="center"); ax.text(153, 1.11, "B300", color=C.INK, fontweight="bold", va="center")
+    ax.axhline(1, color=C.INK2, lw=1.4, ls=(0, (6, 4))); ax.set_xlabel("Tokens a second for each user"); ax.set_xlim(45, 182); ax.set_ylim(.55, 1.95); ax.set_yticks([.75, 1, 1.25, 1.5, 1.75], ["0.75×", "1×", "1.25×", "1.5×", "1.75×"])
+    K.save(fig, "charts/pd-pair.svg", "Source: InferenceX, 4 August 2026, grade A: MiniMax-M3, 4-bit, vLLM, same day and software image, 8,192 tokens in, 1,024 out. Split: 5 to 24 chips. Together: 2 to 8. The first word comes later when split.", "Split against together on two chips", "; ".join(say))
 
 
 def cliff():
-    x = [36, 46, 72, 82, 88, 94, 96, 98]; y = [K.bench(f"c28-bm-readerload-{q}") for q in x]
-    fig, ax = K.figure("Readers can be 90% busy, and not much more", "Typical seconds until the first word, against how busy the reading chips are", h=4.3, left=.08, bottom=.18, right=.96)
-    ax.plot(x, y, color=C.COMPUTE, marker="o", ms=8, mec="white", mew=1.4)
-    for a, b in zip(x, y):
-        if a in (36, 72, 88, 96, 98):
-            ax.text(a - (.9 if a > 95 else 0), b + (.5 if a < 95 else 0), f"{b:g} s", ha="right" if a > 95 else "center", va="bottom" if a < 95 else "center", fontweight="bold", fontsize=10.5)
-    ax.set_xlim(32, 101); ax.set_ylim(0, 14.5); ax.set_xticks([40, 50, 60, 70, 80, 90, 100], [f"{v}%" for v in (40, 50, 60, 70, 80, 90, 100)]); ax.set_yticks([0, 5, 10], ["0", "5 s", "10 s"]); ax.set_xlabel("Share of full reading speed in use")
-    K.save(fig, "charts/pd-reader-load.svg", "Source: InferenceX, 3 June 2026, MiniMax-M2.5 on GB300, eight split layouts. Load is our division: prompt tokens read by each chip ÷ the full rate of 32,760 a second.", "First-word wait against reader load", "; ".join(f"{a}%: {b:g} seconds" for a, b in zip(x, y)))
+    pts = []
+    for r in lab.curve("f-cv-m25-gb300"):
+        a, b = lab.layout(r["serving_layout"])
+        prompts = float(r["output_tps_per_gpu"]) * (a + b) / (.9 * float(r["output_tokens"]))
+        pts.append((prompts * .9 * float(r["input_tokens"]) / a / K.bench("c28-bm-ix-reader-cap") * 100, float(r["ttft_median_s"])))
+    pts.sort(); low = [q for q in pts if q[0] < 95]; high = [q for q in pts if q[0] >= 95]
+    assert len(pts) == 18 and max(q[1] for q in low) < 1.1 and min(q[1] for q in high) > 5
+    fig, ax = K.figure("Up to 94% busy, a second. Full, and every extra user joins a line", "Typical seconds until the first word, on a scale that multiplies, against how busy the reading chips are", h=4.4, left=.09, bottom=.18, right=.96)
+    ax.set_yscale("log"); ax.scatter([q[0] for q in low], [q[1] for q in low], s=70, color=C.COMPUTE, edgecolor="white", lw=1.4, zorder=3); ax.scatter([q[0] for q in high], [q[1] for q in high], s=70, color=C.BAD, edgecolor="white", lw=1.4, zorder=3)
+    ax.text(60, .7, f"{len(low)} runs: {min(q[1] for q in low):.1f} to {max(q[1] for q in low):.1f} s", ha="center", fontweight="bold", fontsize=10.5); ax.text(93.5, 30, f"{len(high)} runs with full readers:\n{min(q[1] for q in high):.0f} to {max(q[1] for q in high):.0f} s", ha="right", va="center", fontweight="bold", fontsize=10.5)
+    ax.set_xlim(17, 104); ax.set_ylim(.25, 220); ax.set_yticks([.5, 1, 10, 100], ["0.5 s", "1 s", "10 s", "100 s"]); ax.minorticks_off(); ax.set_xticks([20, 40, 60, 80, 100], [f"{v}%" for v in (20, 40, 60, 80, 100)]); ax.set_xlabel("Share of full reading speed in use")
+    K.save(fig, "charts/pd-reader-load.svg", "Source: InferenceX, 3 June 2026: all 18 runs of MiniMax-M2.5 on GB300, 16 to 2,048 users at once. Load is our division: prompt tokens read by each chip ÷ the full rate of 32,760 a second.", "First-word wait against reader load",
+           f"{len(low)} runs below 95% load waited {min(q[1] for q in low):.1f} to {max(q[1] for q in low):.1f} seconds; {len(high)} runs above it waited {min(q[1] for q in high):.0f} to {max(q[1] for q in high):.0f}")
 
 
 def sizes():
-    r = json.loads((K.ROOT / "labs/prefill-decode-split/results.json").read_text())["by_size"]
-    fig, ax = K.figure("With few machines, no division fits every speed", "Output of the best split divided by the same machines unsplit. Our model, long prompts", h=4.4, left=.09, bottom=.18, right=.82)
-    for q, st in zip(r, ((0, (1, 1.5)), (0, (5, 2)), "-")):
+    r = json.loads((K.ROOT / "labs/prefill-decode-split/results.json").read_text()); rows = [q for q in r["by_size"] if q["machines"] != 12]; pub = r["public"]
+    fig, ax = K.figure("A small split fleet gains in the middle and loses at the top", "Output of the best split divided by the same chips unsplit. Long prompts, MiniMax-M2.5", h=4.6, left=.09, bottom=.2, right=.8)
+    for q, st in zip(rows, ((0, (1, 1.5)), "-")):
         xs, ys = [p["speed"] for p in q["points"]], [p["gain"] for p in q["points"]]
-        ax.plot(xs, ys, color=C.COMPUTE, ls=st); ax.text(121.5, ys[-1] + (.022 if q["machines"] == 48 else -.022 if q["machines"] == 12 else 0), f"{q['machines']} machines", va="center", fontsize=10.5)
-    ax.axhline(1, color=C.INK2, lw=1.4, ls=(0, (6, 4))); ax.set_xlim(25, 120); ax.set_ylim(.55, 1.35); ax.set_yticks([.6, .8, 1, 1.2], ["0.6×", "0.8×", "1×", "1.2×"]); ax.set_xlabel("Tokens a second promised to each user")
-    K.save(fig, "charts/pd-fleet-size.svg", "Source: labs/prefill-decode-split, a model checked against 18 public measurements. Same chips and layout on both sides; 7,400 tokens in, 920 out.", "Gain against speed for three fleet sizes",
-           "; ".join(f"{q['machines']} machines: {q['points'][0]['gain']:.2f} at 25 tokens a second, {q['points'][5]['gain']:.2f} at 50, {q['points'][15]['gain']:.2f} at 100" for q in r))
+        ax.plot(xs, ys, color=C.COMPUTE, ls=st); ax.text(121.5, ys[-1], f"Our model,\n{q['machines']} machines", va="center", fontsize=10.5)
+    ax.plot([q["speed"] for q in pub], [q["gain"] for q in pub], color=C.INK2, marker="o", ms=8, mec="white", mew=1.4, ls="none"); ax.text(99.5, pub[-1]["gain"] - .02, "Public test,\n6 to 14 newer chips", va="top", ha="center", fontsize=10.5, fontweight="bold")
+    ax.axhline(1, color=C.INK2, lw=1.4, ls=(0, (6, 4))); ax.set_xlim(25, 120); ax.set_ylim(.55, 1.4); ax.set_yticks([.6, .8, 1, 1.2], ["0.6×", "0.8×", "1×", "1.2×"]); ax.set_xlabel("Tokens a second promised to each user")
+    K.save(fig, "charts/pd-fleet-size.svg", "Source: labs/prefill-decode-split (machines of four H200, fitted to unsplit runs only) and InferenceX runs on B200, May and June 2026, grade B: engine versions differ between the two sides.", "Gain against speed: model and public test",
+           "; ".join(f"model, {q['machines']} machines: {q['points'][1]['gain']:.2f} at 30 tokens a second, {q['points'][10]['gain']:.2f} at 75, {q['points'][15]['gain']:.2f} at 100" for q in rows) + "; public test: " + ", ".join(f"{q['gain']:.2f} at {q['speed']}" for q in pub))
 
 
 def transfer():
@@ -141,10 +154,10 @@ def transfer():
 
 
 def evidence():
-    CC.evidence("charts/pd-evidence.svg", "The same idea gains 80% or loses 80%", "Work done against the same chips unsplit, on a scale that multiplies. Letter is the evidence grade. Red: worse.",
-                [("", [("c28-bm-meta-405b-online", "Meta: 405B, strict speed limit"), ("c28-bm-ix-m3-b300-70", "InferenceX: MiniMax-M3 on B300, middle speed"), ("c28-bm-ix-m3-b200-70", "InferenceX: MiniMax-M3 on B200, middle speed"), ("c28-bm-ix-m25-long-49", "InferenceX: M2.5, 8,000-token prompts")]),
-                 ("", [("c28-bm-meta-70b-offline", "Meta: 70B, no speed limit"), ("c28-bm-ix-m3-b200-176", "InferenceX: MiniMax-M3 on B200, top speed"), ("c28-bm-dyn-qwen122-b200", "NVIDIA: agents, 90% of the prompt cached"), ("c28-bm-ix-m25-short-50", "InferenceX: M2.5, 1,000-token prompts"), ("c28-bm-sglang-4a100", "University test: four chips, 32,000-token prompts")])],
-                "Source: data/benchmarks.csv, May to December 2026. Measures differ; conditions are in the table on the page.", left=.43, log=True)
+    CC.evidence("charts/pd-evidence.svg", "From 1.8 times the work to a fifth of it", "Work done against the same chips unsplit, on a scale that multiplies. Letter is the evidence grade. Red: worse.",
+                [("", [("c28-bm-meta-405b-online", "Meta's simulator: 405B, strict speed limit"), ("c28-bm-ix-m3-b300-70", "InferenceX: MiniMax-M3 on B300, middle speed"), ("c28-bm-ix-m3-b200-70", "InferenceX: MiniMax-M3 on B200, middle speed"), ("c28-bm-ix-m25-long-49", "InferenceX: M2.5, 8,000-token prompts"), ("c28-bm-dyn-v41-gb200", "NVIDIA: agents, DeepSeek V4.1 Flash")]),
+                 ("", [("c28-bm-meta-70b-offline", "Meta's simulator: 70B, no speed limit"), ("c28-bm-ix-m3-top", "InferenceX: MiniMax-M3, speed ignored"), ("c28-bm-ix-m3-b200-176", "InferenceX: MiniMax-M3 on B200, top speed"), ("c28-bm-dyn-qwen122-b200", "NVIDIA: agents, Qwen3.5"), ("c28-bm-ix-m25-short-50", "InferenceX: M2.5, 1,000-token prompts"), ("c28-bm-sglang-4a100", "University test: one layout, 32,000-token prompts")])],
+                "Source: data/benchmarks.csv, May to December 2026. Measures differ; conditions are in the table on the page.", left=.45, log=True)
 
 
 def adoption():

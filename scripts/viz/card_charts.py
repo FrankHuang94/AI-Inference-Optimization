@@ -41,7 +41,8 @@ def evidence(rel, title, sub, groups, source, left=.38, h=None, xmax=None, unit=
         ax.plot([base, x], [y, y], color=C.GRID, lw=3, zorder=1, solid_capstyle="butt")
         ax.scatter([x], [y], s=230, color=C.COMPUTE if x >= base else C.BAD, zorder=3, edgecolors="white", linewidths=1.5)
         ax.text(x, y, bench(i)["evidence"], ha="center", va="center", color="white", fontweight="bold", fontsize=9.5, zorder=4)
-        ax.text(past(x) if log else past(max(x, base)), y, f"{round(x, 2):g}{unit}", va="center", fontsize=10.5, fontweight="bold")
+        lose = log and x < base        # a label to the right of a red dot would sit on the gray line and the axis
+        ax.text(x * x / past(x) if lose else past(x) if log else past(max(x, base)), y, f"{round(x, 2):g}{unit}", va="center", ha="right" if lose else "left", fontsize=10.5, fontweight="bold")
     y = n
     for g, xs in groups[:-1]:
         y -= len(xs)
@@ -49,7 +50,7 @@ def evidence(rel, title, sub, groups, source, left=.38, h=None, xmax=None, unit=
     ax.axvline(base, color=C.INK2, lw=1.5)
     ax.set_yticks(range(n), [q[2] for q in items[::-1]]); ax.set_ylim(-.6, n - .4); ax.grid(axis="y", visible=False)
     if log:
-        lo = min(v) / 1.4; ax.set_xscale("log"); ax.set_xlim(lo, m); t = [q for q in (.1, .2, .5, 1, 2, 5, 10, 20, 50, 100) if lo <= q <= m]; ax.set_xticks(t, [f"{q:g}{unit}" for q in t]); ax.minorticks_off()
+        lo = min(v) / (1.4 if min(v) >= base else (m / min(v)) ** .17); ax.set_xscale("log"); ax.set_xlim(lo, m); t = [q for q in (.1, .2, .5, 1, 2, 5, 10, 20, 50, 100) if lo <= q <= m]; ax.set_xticks(t, [f"{q:g}{unit}" for q in t]); ax.minorticks_off()
     else:
         ax.set_xlim(min(0, min(v) - m * .03) if min(v) < m * .03 else 0, m); ax.xaxis.set_major_formatter(lambda q, _: f"{q:g}{unit}" if q else "0")
     K.save(fig, rel, source, title, alt or "; ".join(f"{nm}: {x:g}{unit}, grade {bench(i)['evidence']}" for (_, i, nm), x in zip(items, v)))
