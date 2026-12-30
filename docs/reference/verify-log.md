@@ -10,7 +10,7 @@ Covers the history of the engines (3.0), the deep dives 3.2 to 3.7 and the tiny 
 
 | Page | Claim | Problem | How the page handles it |
 |---|---|---|---|
-| 3.0 | Eleven changes, one at a time (NVIDIA) | The post does not say whether "400%" means four or five times | Read as four; said under the picture; grade D |
+| 3.0 | Eleven changes, each against its own baseline (NVIDIA) | The post does not say whether "400%" means four or five times | Read as four; said under the picture; grade D |
 | 3.0 | Ten versions of vLLM on one chip | Small old model, number format not stated; two of the authors' reasons do not fit the tagged code | Grade C; their reasons are not repeated |
 | 3.0 | The start of DeepSeek's private engine | "Over a year" before April 2025 | "By April 2024" |
 | 3.0 | Why SGLang's downloads reached 507 million | One tool, 36 versions, 12.4 million times each; nobody explained it | "In our reading" |
@@ -45,7 +45,7 @@ GitHub's web pages (issues, pull requests, release pages); NVIDIA's bulletin pag
 
 ### Not found
 
-A reason for the end of Dynamo's cache manager, of SGLang's queue order, of NVIDIA's compiler path, or of FasterTransformer, TorchServe and DeepSpeed-MII. Revenue of RadixArk, Tensormesh, or for llm-d and Dynamo. A survey of companies by engine. An outside test of LMCache's new server, of llm-d against Dynamo with repeated prompts, or of Dynamo on AMD chips.
+A reason for the end of Dynamo's cache manager, of SGLang's queue order, of NVIDIA's compiler path, or of FasterTransformer, TorchServe and DeepSpeed-MII. Revenue of RadixArk, Tensormesh, or for llm-d and Dynamo. A survey of companies by engine. An outside test of LMCache's new server, of llm-d against Dynamo with repeated prompts and equal engine builds, or of Dynamo on AMD chips.
 
 ## Session 5, 30 December 2026
 

@@ -103,7 +103,7 @@ Also done: 9 interactive pages of 14, 24 animations of 24, 8 labs of 8.
 - **3.0:** "the unit of work became smaller in every era" was false for the last two, and vLLM's lead is a lead among engines for data centers.
 - **Claude's part** in the main agent tests was not named on three pages.
 
-**A second check of the fixes.** Two fresh reviewers are checking all 73 corrections, and every small correction made to older pages this session. The result is added here before the merge.
+**A second check of the fixes.** Two fresh reviewers then checked all 73 corrections. 60 were right, four were incomplete and nine had brought a new error. That is a worse rate than in Session 5. They also found 15 new material problems and 27 small ones, most of them inside the corrected sentences. All 15 and nearly all of the small ones were corrected before the merge, each checked at its source first. The largest: page 3.0 had printed five of 18 benchmark series, page 3.6 had left out the test that LMCache loses most clearly, page 3.4 had called a test with two NVIDIA authors independent, and page 3.17 gave a wrong reason for a result. While correcting, we found that a series compared by its first and last day can rest on one bad day; page 3.0 now gives both ways of counting. Nobody has checked this last round.
 
 **Session 5, the new pages.** Three reviewers who had not seen the drafting notes checked the 21 pages on 30 December 2026, seven each. They reported 110 material errors: 29 on stories 1 to 7, 38 on stories 8 to 12 with cases 3 and 8, and 43 on the other cases. All were addressed in the same session. The largest changes:
 
@@ -258,6 +258,6 @@ See the [verification log](docs/reference/verify-log.md) for every caution, conf
 12. **OpenRouter is one marketplace.** Its agent share may not hold for the whole market.
 13. **The audit is not a proof.** Readers checked the claims most likely to be repeated, not every sentence. Five of the seven repositories were only sampled.
 14. Baseten's revenue rests on one unnamed press source, and most of its performance claims are grade D.
-15. **Part 3 leans on source code and on one benchmark.** Independent tests of LMCache's new server, of llm-d against Dynamo with repeated prompts, or of Dynamo on AMD chips do not exist as far as we found.
+15. **Part 3 leans on source code and on one benchmark.** Independent tests of LMCache's new server, of llm-d against Dynamo with repeated prompts and equal engine builds, or of Dynamo on AMD chips do not exist as far as we found.
 16. In the vLLM support table, four techniques have no traced first version.
 17. Results previewed on 21 December for AI-written kernels cannot be repeated by outsiders yet.

@@ -140,9 +140,10 @@ def users():
 
 
 def cliff():
-    b = CC.bench("f37-bm-10")
-    CC.hbars("charts/local-cliff.svg", "Falling off the memory cliff", "Tokens a second for one user. A model of 70 billion weights", [("RTX 5090, 3 bits: fits on the card", float(b["throughput"]), C.GOOD), ("Apple M3 Ultra, 4 bits: shared memory", 13.1, C.COMPUTE), ("RTX 5090, 4 bits: a quarter on the processor", 2.3, C.BAD)],
-             "Source: Silicon Showdown, May 2026, table 5, grade C; row f37-bm-10 in data/benchmarks.csv. llama.cpp on the RTX 5090. Long prompts, 256 tokens written.", fmt="{:g}", left=.38)
+    import re
+    b = CC.bench("f37-bm-10"); mac = float(re.search(r"MLX 4-bit: ([\d.]+)", b["notes"])[1]); part = float(re.search(r"processor: ([\d.]+) tokens", b["baseline"])[1])
+    CC.hbars("charts/local-cliff.svg", "Falling off the memory cliff", "Tokens a second for one user. A model of 70 billion weights", [("RTX 5090, 3 bits: fits on the card", float(b["throughput"]), C.GOOD), ("Apple M3 Ultra, 4 bits: shared memory", mac, C.COMPUTE), ("RTX 5090, 4 bits: a quarter on the processor", part, C.BAD)],
+             "Source: Silicon Showdown, May 2026, table 5, grade C; row f37-bm-10 in data/benchmarks.csv. llama.cpp on the RTX 5090, Apple's MLX on the M3 Ultra. Prompts of about 500 tokens, 256 written.", fmt="{:g}", left=.4)
 
 
 def founder():

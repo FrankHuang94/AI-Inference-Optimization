@@ -117,7 +117,7 @@ def layers():
     for i, (k, n, l) in enumerate(L[::-1]):
         g = (q["f30-bm-trt-r1-" + k] - 1) * 100; ax.barh(i, min(g, 60), color=col[l], height=.62); ax.text(min(g, 60) + 1, i, f"+{g:.1f}%".replace(".0%", "%") + ("  (bar cut)" if g > 60 else ""), va="center", fontsize=10.5, fontweight="bold")
     ax.set_yticks(range(len(L)), [n for _, n, _ in L[::-1]]); ax.set_xticks([]); ax.grid(False); ax.set_xlim(0, 100); ax.spines["bottom"].set_visible(False); ax.legend([__import__("matplotlib.patches", fromlist=["Patch"]).Patch(color=c) for c in col.values()], ["layout over chips", "engine", "kernels", "number formats"], loc="lower right", frameon=False, fontsize=10.5)
-    K.save(fig, "charts/era-layers.svg", "Source: NVIDIA, 30 May 2025, company test, grade D. The post does not say whether its 400% and 142% mean times or added gain; we read them as 4 and 1.42 times. All work of those months together brought 2.3 times, so the gains must not be multiplied.", "Eleven changes, one at a time", "; ".join(f"{n}: {q['f30-bm-trt-r1-' + k]} times" for k, n, _ in L))
+    K.save(fig, "charts/era-layers.svg", "Source: NVIDIA, 30 May 2025, company test, grade D. The post does not say whether its 400% and 142% mean times or added gain; we read them as 4 and 1.42 times. All work of those months together brought 2.3 times, so the gains must not be multiplied.", "Eleven changes, each against its own baseline", "; ".join(f"{n}: {q['f30-bm-trt-r1-' + k]} times" for k, n, _ in L))
 
 
 def lifelines():

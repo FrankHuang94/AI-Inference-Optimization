@@ -100,6 +100,15 @@ class Printed(unittest.TestCase):
         for q in (r["remember"]["same answer"], r["guess"]["copy a text"]["same answer"], r["helper"]["same answer"], r["batching"]["same answers"] == 12, r["reuse"]["same answers"] == 6):
             self.assertTrue(q)
 
+    def test_chip_series(self):
+        """Page 3.0: 18 InferenceX series, first day against last, and with three days at each end."""
+        rows = list(csv.DictReader(open(ROOT / "data/calc/chip_series.csv", encoding="utf-8"))); t = " ".join((ROOT / "docs/part-3-frameworks/3.00-history.md").read_text(encoding="utf-8").split())
+        a = sorted(float(r["ratio"]) for r in rows); b = sorted(float(r["ratio_median3"]) for r in rows)
+        self.assertEqual((len(a), sum(x > 1 for x in a), sum(x > 1 for x in b)), (18, 16, 15))
+        self.assertEqual([round(x, 2) for x in (a[0], a[1])] + [round(x, 1) for x in (a[2], (a[8] + a[9]) / 2, a[-1], b[-1])], [.35, .71, 1.1, 1.4, 3.3, 2.1])
+        for s in ("ran 18 combinations", "Sixteen rose, by 1.1 to 3.3 times, and 1.4 is the middle", "to 0.71, and vLLM on AMD's MI325X to 0.35", "best gain is 2.1 times, and three of the 18 fell"):
+            self.assertTrue(s in t, s)
+
 
 if __name__ == "__main__":
     unittest.main()

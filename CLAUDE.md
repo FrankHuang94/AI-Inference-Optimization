@@ -111,4 +111,7 @@ This repo was written by Claude, made by Anthropic, a large inference user that 
 - **When a test says "failed", read the failures.** The tiny engine's form test counted a capital letter as an error that the question had never ruled out.
 - **Two counts of the same thing that disagree are a finding.** Open the items one by one before printing either number.
 - **Check every link into source code by script:** the file must exist at the pinned commit, and the line must show what the page says.
+- **Read the author list before calling a test independent or outside.** Session 6 had printed two tests as neutral that came from authors with a rival system or from the maker of the tool.
+- **A series compared by its first and last day rests on two runs.** Give the middle of three days at each end as well.
+- **A corrected sentence is a new sentence.** Nine of 73 corrections in Session 6 were wrong again. Check the new wording at the source, not only the old one.
 - Add lasting feedback here after each review.
