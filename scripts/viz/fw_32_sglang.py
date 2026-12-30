@@ -112,7 +112,7 @@ def machines():
 
 
 def rivals():
-    NAME = {"DeepSeek-V4.1-Flash": "DeepSeek V4.1 Flash", "MiniMax-M3.1-Flash": "MiniMax M3.1", "DeepSeek-V4-Pro": "DeepSeek V4 Pro", "Kimi-K3.1-Pro": "Kimi K3.1 Pro"}; r = calc("sglang_vllm_pairs.csv"); mid = lambda q: float(q["middle_ratio"])
+    NAME = {"DeepSeek-V4.1-Flash": "DeepSeek V4.1 Flash", "MiniMax-M3.1-Flash": "MiniMax M3.1 Flash", "DeepSeek-V4-Pro": "DeepSeek V4 Pro", "Kimi-K3.1-Pro": "Kimi K3.1 Pro"}; r = calc("sglang_vllm_pairs.csv"); mid = lambda q: float(q["middle_ratio"])
     rows = sorted((q for q in r if q["layout"] == "split"), key=mid, reverse=True) + sorted((q for q in r if q["layout"] != "split"), key=mid, reverse=True); n = sum(q["layout"] == "split" for q in r)
     fig, ax = K.figure("No winner, but a pattern: vLLM on one server, SGLang with the split", "SGLang's output divided by vLLM's on the same chip, at the low, middle and high end of the shared speeds. All 31 pairs", h=9.2, left=.3, bottom=.085, right=.96, top=.905); say = []
     for i, q in enumerate(rows[::-1]):

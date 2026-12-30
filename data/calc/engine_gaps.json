@@ -39,7 +39,7 @@
    "over_1_5": 11
   },
   "TensorRT-LLM or a rival": {
-   "pairs": 15,
+   "pairs": 16,
    "ratios": [
     1.76,
     1.51,
@@ -52,12 +52,13 @@
     0.67,
     0.57,
     1.76,
+    0.857,
     0.25,
     0.37,
     1.36,
     0.66
    ],
-   "typical_gap": 1.49,
+   "typical_gap": 1.47,
    "over_1_5": 7
   },
   "The same engine, 7 to 14 months later": {
@@ -120,7 +121,7 @@
   {
    "change": "The model",
    "who": "TensorRT-LLM against SGLang, coding sessions, GB300",
-   "a": "GLM-5.2",
+   "a": "GLM-5.3",
    "ra": 1.76,
    "b": "DeepSeek V4 Pro",
    "rb": 0.25

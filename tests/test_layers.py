@@ -68,9 +68,9 @@ class Starting(Case):
     def test_cold_start(self):
         p = cold_start.phases(); t = page("layers/3.11-orchestration-routing.md")
         self.assertEqual((p["n"], p["compile_largest"], p["weights_largest"]), (22, 20, 0)); self.assertEqual([round(x) for x in p["cold"] + p["thaw"] + p["faster"]], [87, 187, 1111, 4, 14, 43, 8, 17, 36])
-        self.assertEqual([round(100 * cold_start.spare(s)) for s in (921, 350, p["cold"][1], p["thaw"][1])], [112, 33, 16, 1])
+        self.assertEqual([round(100 * cold_start.spare(s)) for s in (921, 350, p["cold"][1], p["thaw"][1])], [111, 33, 16, 1])
         w = calc("cold_weights.csv")[0]; self.assertEqual((round(481 / float(w["start_after_weights_s"]), 2), round(481 / float(w["start_after_weights_and_kernels_s"]), 1), round(float(w["weights_before_s"]) / float(w["weights_after_s"]))), (1.15, 4.6, 6))
-        self.has(t, "20 of 22 setups", "| 112% |", "| 33% |", "| 16% |", "| 1% |", "1.15 times", "4.6 times", "17 in the middle")
+        self.has(t, "20 of 22 setups", "| 111% |", "| 33% |", "| 16% |", "| 1% |", "1.15 times", "4.6 times", "17 in the middle")
 
     def test_new_copies_stay_idle(self):
         q = {r["rule"]: r for r in calc("scaleout_rules.csv")}; self.assertEqual((q["follow the cache (default)"]["new_copies_share_pct"], q["ignore the cache, least load"]["first_word_median_s"]), ("0", "0.15"))

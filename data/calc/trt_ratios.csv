@@ -42,13 +42,21 @@ test,trt_series,rival_series,precision,trt_date,rival_date,speed_per_user,trt_to
 "gpt-oss-120b, 8k in, 1k out",h200_trt,h200_vllm,fp4,2026-05-18,2026-05-30,75,4249,7422,0.57
 "gpt-oss-120b, 8k in, 1k out",h200_trt,h200_vllm,fp4,2026-05-18,2026-05-30,100,3392,6346,0.53
 "gpt-oss-120b, 8k in, 1k out",h200_trt,h200_vllm,fp4,2026-05-18,2026-05-30,150,1325,4384,0.3
-"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,185,93111,55624,1.67
-"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,200,87449,49666,1.76
-"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,225,62931,40514,1.55
-"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,250,40253,32003,1.26
-"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,300,28568,14718,1.94
-"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,400,10630,5651,1.88
-"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,500,7178,3949,1.82
+"GLM-5.3, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,185,93111,55624,1.67
+"GLM-5.3, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,200,87449,49666,1.76
+"GLM-5.3, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,225,62931,40514,1.55
+"GLM-5.3, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,250,40253,32003,1.26
+"GLM-5.3, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,300,28568,14718,1.94
+"GLM-5.3, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,400,10630,5651,1.88
+"GLM-5.3, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-12-19,2026-12-16,500,7178,3949,1.82
+"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-11-11,2026-10-20,100,46612,51108,0.912
+"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-11-11,2026-10-20,125,30927,33643,0.919
+"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-11-11,2026-10-20,150,18393,22595,0.814
+"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-11-11,2026-10-20,175,12792,18470,0.693
+"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-11-11,2026-10-20,200,11114,14507,0.766
+"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-11-11,2026-10-20,225,10106,11326,0.892
+"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-11-11,2026-10-20,275,7224,5888,1.227
+"GLM-5.2, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-11-11,2026-10-20,325,2658,3238,0.821
 "DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-09-03,2026-10-23,60,114332,141877,0.81
 "DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-09-03,2026-10-23,75,93574,132184,0.71
 "DeepSeek-V4-Pro, agent traces",gb300_dynamo-trt,gb300_dynamo-sglang,fp4,2026-09-03,2026-10-23,85,76911,124643,0.62

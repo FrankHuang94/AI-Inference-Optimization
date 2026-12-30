@@ -48,7 +48,7 @@ def flips():
         t[r["test"], r["trt_series"], r["rival_series"]].append(float(r["ratio"]))
     f = lambda *k: float(s[k]["middle_ratio"])
     one = s["DeepSeek-V4-Pro", "gb200", "split"]
-    return [dict(change="The model", who="TensorRT-LLM against SGLang, coding sessions, GB300", a="GLM-5.2", ra=middle(t["GLM-5.2, agent traces", "gb300_dynamo-trt", "gb300_dynamo-sglang"]), b="DeepSeek V4 Pro", rb=middle(t["DeepSeek-V4-Pro, agent traces", "gb300_dynamo-trt", "gb300_dynamo-sglang"])),
+    return [dict(change="The model", who="TensorRT-LLM against SGLang, coding sessions, GB300", a="GLM-5.3", ra=middle(t["GLM-5.3, agent traces", "gb300_dynamo-trt", "gb300_dynamo-sglang"]), b="DeepSeek V4 Pro", rb=middle(t["DeepSeek-V4-Pro, agent traces", "gb300_dynamo-trt", "gb300_dynamo-sglang"])),
             dict(change="The chip", who="TensorRT-LLM against vLLM, gpt-oss-120b, 8,192 in", a="B200", ra=middle(t["gpt-oss-120b, 8k in, 1k out", "b200_trt", "b200_vllm"]), b="H200", rb=middle(t["gpt-oss-120b, 8k in, 1k out", "h200_trt", "h200_vllm"])),
             dict(change="The layout", who="SGLang against vLLM, DeepSeek V4.1 Flash, GB300", a="split over a rack", ra=f("DeepSeek-V4.1-Flash", "gb300", "split"), b="one server", rb=f("DeepSeek-V4.1-Flash", "gb300", "one server")),
             dict(change="The speed for each user", who="SGLang against vLLM, DeepSeek V4 Pro, GB200, split", a=f"{float(one['high_speed_tps']):.0f} tokens a second", ra=float(one["high_ratio"]), b=f"{float(one['low_speed_tps']):.0f} a second", rb=float(one["low_ratio"]))]
