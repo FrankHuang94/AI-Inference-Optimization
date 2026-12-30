@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Fifty-five percent idle, three percent gained</title>
+<desc id="d">Before: in 25 seconds the four chips wait 13.8 seconds because the planner creates objects before it sends the order. After: the order goes out first and the objects are made in the background. Reading speed rises by 3.3%.</desc>
+<defs></defs>
+<rect width="960" height="320" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >55% idle, and the repair brought 3.3%</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Alibaba&#x27;s reading servers for GLM-5.2. Order of events drawn after the paper, lengths not to scale</text>
+<text x="28.0" y="132.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Before</text>
+<text x="110.0" y="112.0" font-size="12.5" fill="#555555" text-anchor="start" >planner</text>
+<rect x="190.0" y="92.0" width="148.0" height="28.0" rx="4" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
+<text x="264.0" y="111.0" font-size="11" fill="#ffffff" text-anchor="middle" >make objects</text>
+<rect x="340.0" y="92.0" width="58.0" height="28.0" rx="4" fill="#555555" stroke="none" stroke-width="1.5" ></rect>
+<text x="369.0" y="111.0" font-size="11" fill="#ffffff" text-anchor="middle" >send</text>
+<rect x="400.0" y="92.0" width="148.0" height="28.0" rx="4" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
+<text x="474.0" y="111.0" font-size="11" fill="#ffffff" text-anchor="middle" >make objects</text>
+<rect x="550.0" y="92.0" width="58.0" height="28.0" rx="4" fill="#555555" stroke="none" stroke-width="1.5" ></rect>
+<text x="579.0" y="111.0" font-size="11" fill="#ffffff" text-anchor="middle" >send</text>
+<rect x="610.0" y="92.0" width="148.0" height="28.0" rx="4" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
+<rect x="760.0" y="92.0" width="58.0" height="28.0" rx="4" fill="#555555" stroke="none" stroke-width="1.5" ></rect>
+<rect x="820.0" y="92.0" width="110.0" height="28.0" rx="4" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
+<text x="110.0" y="150.0" font-size="12.5" fill="#555555" text-anchor="start" >chip</text>
+<rect x="190.0" y="130.0" width="208.0" height="28.0" rx="4" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<text x="295.0" y="149.0" font-size="11" fill="#555555" text-anchor="middle" >waits</text>
+<rect x="400.0" y="130.0" width="168.0" height="28.0" rx="4" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="484.0" y="149.0" font-size="11" fill="#ffffff" text-anchor="middle" >chip reads</text>
+<rect x="570.0" y="130.0" width="208.0" height="28.0" rx="4" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.2" stroke-dasharray="4 3" ></rect>
+<text x="675.0" y="149.0" font-size="11" fill="#555555" text-anchor="middle" >waits</text>
+<rect x="780.0" y="130.0" width="150.0" height="28.0" rx="4" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="855.0" y="149.0" font-size="11" fill="#ffffff" text-anchor="middle" >chip reads</text>
+<text x="28.0" y="236.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >After</text>
+<text x="110.0" y="216.0" font-size="12.5" fill="#555555" text-anchor="start" >planner</text>
+<rect x="190.0" y="196.0" width="58.0" height="28.0" rx="4" fill="#555555" stroke="none" stroke-width="1.5" ></rect>
+<text x="219.0" y="215.0" font-size="11" fill="#ffffff" text-anchor="middle" >send</text>
+<rect x="250.0" y="196.0" width="208.0" height="28.0" rx="4" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<text x="354.0" y="215.0" font-size="11" fill="#191919" text-anchor="middle" >make objects, in the background</text>
+<rect x="460.0" y="196.0" width="58.0" height="28.0" rx="4" fill="#555555" stroke="none" stroke-width="1.5" ></rect>
+<text x="489.0" y="215.0" font-size="11" fill="#ffffff" text-anchor="middle" >send</text>
+<rect x="520.0" y="196.0" width="208.0" height="28.0" rx="4" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<text x="624.0" y="215.0" font-size="11" fill="#191919" text-anchor="middle" >make objects, in the background</text>
+<rect x="730.0" y="196.0" width="58.0" height="28.0" rx="4" fill="#555555" stroke="none" stroke-width="1.5" ></rect>
+<rect x="790.0" y="196.0" width="140.0" height="28.0" rx="4" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<text x="110.0" y="254.0" font-size="12.5" fill="#555555" text-anchor="start" >chip</text>
+<rect x="250.0" y="234.0" width="168.0" height="28.0" rx="4" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="334.0" y="253.0" font-size="11" fill="#ffffff" text-anchor="middle" >chip reads</text>
+<rect x="480.0" y="234.0" width="168.0" height="28.0" rx="4" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="564.0" y="253.0" font-size="11" fill="#ffffff" text-anchor="middle" >chip reads</text>
+<rect x="710.0" y="234.0" width="168.0" height="28.0" rx="4" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="308.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Herschel, by Alibaba and others, September 2026 (arXiv 2609.40247), sections 3 and 9.1, grade C. The kind of chip is withheld.</text>
+</svg>

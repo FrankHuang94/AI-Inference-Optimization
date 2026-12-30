@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Which engine reads which tool&#x27;s file</title>
+<desc id="d">LLM Compressor: vLLM yes, recommended, SGLang yes; Model Optimizer: vLLM yes, SGLang yes; AutoRound: vLLM yes, SGLang yes; AWQ and GPTQ files: vLLM yes, SGLang partly; Quark: vLLM yes, SGLang yes; bitsandbytes: vLLM plug-in only, SGLang yes; GGUF files: vLLM plug-in only, SGLang NVIDIA only; TorchAO: vLLM leaves in 0.37, SGLang no</desc>
+<defs></defs>
+<rect width="960" height="440" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The file outlives the tool, if the engine still reads it</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Tools that shrink a model, and whether the two open engines read their files</text>
+<text x="638.0" y="84.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >vLLM 0.36.0</text>
+<text x="842.0" y="84.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >SGLang 1.0.1</text>
+<text x="28.0" y="115.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >LLM Compressor</text>
+<text x="232.0" y="115.0" font-size="13" fill="#555555" text-anchor="start" >Red Hat, vLLM project</text>
+<rect x="548.0" y="94.0" width="180.0" height="31.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="638.0" y="114.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >yes, recommended</text>
+<rect x="752.0" y="94.0" width="180.0" height="31.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="842.0" y="114.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<text x="28.0" y="153.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Model Optimizer</text>
+<text x="232.0" y="153.0" font-size="13" fill="#555555" text-anchor="start" >NVIDIA</text>
+<rect x="548.0" y="132.0" width="180.0" height="31.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="638.0" y="152.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="752.0" y="132.0" width="180.0" height="31.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="842.0" y="152.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<text x="28.0" y="191.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >AutoRound</text>
+<text x="232.0" y="191.0" font-size="13" fill="#555555" text-anchor="start" >Intel</text>
+<rect x="548.0" y="170.0" width="180.0" height="31.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="638.0" y="190.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="752.0" y="170.0" width="180.0" height="31.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="842.0" y="190.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<text x="28.0" y="229.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >AWQ and GPTQ files</text>
+<text x="232.0" y="229.0" font-size="13" fill="#555555" text-anchor="start" >from tools old and new</text>
+<rect x="548.0" y="208.0" width="180.0" height="31.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="638.0" y="228.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="752.0" y="208.0" width="180.0" height="31.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="842.0" y="228.0" font-size="12.5" fill="#191919" text-anchor="middle" >partly</text>
+<text x="28.0" y="267.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >Quark</text>
+<text x="232.0" y="267.0" font-size="13" fill="#555555" text-anchor="start" >AMD</text>
+<rect x="548.0" y="246.0" width="180.0" height="31.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="638.0" y="266.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<rect x="752.0" y="246.0" width="180.0" height="31.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="842.0" y="266.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<text x="28.0" y="305.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >bitsandbytes</text>
+<text x="232.0" y="305.0" font-size="13" fill="#555555" text-anchor="start" >sponsored by Hugging Face</text>
+<rect x="548.0" y="284.0" width="180.0" height="31.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="638.0" y="304.0" font-size="12.5" fill="#191919" text-anchor="middle" >plug-in only</text>
+<rect x="752.0" y="284.0" width="180.0" height="31.0" rx="5" fill="#191919" stroke="none" stroke-width="1.1" ></rect>
+<text x="842.0" y="304.0" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700" >yes</text>
+<text x="28.0" y="343.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >GGUF files</text>
+<text x="232.0" y="343.0" font-size="13" fill="#555555" text-anchor="start" >llama.cpp</text>
+<rect x="548.0" y="322.0" width="180.0" height="31.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="638.0" y="342.0" font-size="12.5" fill="#191919" text-anchor="middle" >plug-in only</text>
+<rect x="752.0" y="322.0" width="180.0" height="31.0" rx="5" fill="#eceef1" stroke="none" stroke-width="1.1" ></rect>
+<text x="842.0" y="342.0" font-size="12.5" fill="#191919" text-anchor="middle" >NVIDIA only</text>
+<text x="28.0" y="381.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >TorchAO</text>
+<text x="232.0" y="381.0" font-size="13" fill="#555555" text-anchor="start" >PyTorch team</text>
+<rect x="548.0" y="360.0" width="180.0" height="31.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<text x="638.0" y="380.0" font-size="12.5" fill="#191919" text-anchor="middle" >leaves in 0.37</text>
+<rect x="752.0" y="360.0" width="180.0" height="31.0" rx="5" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.1" stroke-dasharray="4 3" ></rect>
+<text x="842.0" y="380.0" font-size="12.5" fill="#191919" text-anchor="middle" >no</text>
+<text x="28.0" y="428.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: source code and documentation of vLLM 0.36.0 and SGLang 1.0.1, December 2026.</text>
+</svg>

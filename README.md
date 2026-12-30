@@ -107,7 +107,7 @@ Revenue always states its type, date and speaker. Reported deals are not called 
 | 0 | Start here | 3 of 3 | 5,500 |
 | 1 | Foundations | 5 of 5 | 9,500 |
 | 2 | Optimization techniques ★ | 40 of 40 | 81,700 |
-| 3 | Frameworks and software systems ★ | 16 of 25 | 60,000 |
+| 3 | Frameworks and software systems ★ | 18 of 25 | 60,000 |
 | 4 | Company landscape ★ | 1 of 35 | 66,100 |
 | 5 | Economics | 0 of 6 | 7,800 |
 | 6 | Synthesis | 0 of 5 | 7,000 |
@@ -130,7 +130,7 @@ Download a page and open it in a browser. All of them work offline.
 - [technique-stacking calculator](docs/interactive/technique-stacking-calculator.html)
 - [breakthrough timeline](docs/interactive/breakthrough-timeline.html)
 
-Nine small [labs](labs) in Python run on a laptop CPU. The [tiny engine](labs/tiny-engine/README.md) runs a real open model. Seven others take seconds and check the same formulas: [roofline](labs/roofline/README.md), [KV cache](labs/kv-cache/README.md), [batching](labs/batching/README.md), [prefix cache](labs/prefix-cache/README.md), [speculative decoding](labs/speculative-decoding/README.md), [prefill and decode split](labs/prefill-decode-split/README.md) and [technique stacking](labs/technique-stacking/README.md). The [compiler lab](labs/compiler-fusion/README.md) needs JAX and shows what a compiler joins.
+Ten small [labs](labs) in Python run on a laptop CPU. The [tiny engine](labs/tiny-engine/README.md) runs a real open model. Seven others take seconds and check the same formulas: [roofline](labs/roofline/README.md), [KV cache](labs/kv-cache/README.md), [batching](labs/batching/README.md), [prefix cache](labs/prefix-cache/README.md), [speculative decoding](labs/speculative-decoding/README.md), [prefill and decode split](labs/prefill-decode-split/README.md) and [technique stacking](labs/technique-stacking/README.md). The [load test lab](labs/load-test/README.md) shows how a tester hides a queue. The [compiler lab](labs/compiler-fusion/README.md) needs JAX and shows what a compiler joins.
 
 ## The data
 

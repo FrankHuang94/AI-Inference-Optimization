@@ -78,7 +78,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 3. Frameworks and software systems
 
-16 of 25 pages written.
+18 of 25 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
@@ -92,13 +92,13 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 3.7 | [llama.cpp, ggml and the local stack](../docs/part-3-frameworks/deep-dives/3.07-llama-cpp-local.md) | finished | 6 |
 | 3.8 | [Compilers and graph optimization](../docs/part-3-frameworks/layers/3.08-compilers.md) | draft | 7 |
 | 3.9 | [Kernels and kernel languages](../docs/part-3-frameworks/layers/3.09-kernels.md) | draft | 7 |
-| 3.10 | Optimization toolkits | planned | 7 |
+| 3.10 | [Optimization toolkits](../docs/part-3-frameworks/layers/3.10-toolkits.md) | draft | 7 |
 | 3.11 | [Orchestration and routing](../docs/part-3-frameworks/layers/3.11-orchestration-routing.md) | draft | 7 |
 | 3.12 | [Structured output and agent runtimes](../docs/part-3-frameworks/layers/3.12-structured-output-runtimes.md) | draft | 7 |
 | 3.13 | [Media and multimodal frameworks](../docs/part-3-frameworks/layers/3.13-media-frameworks.md) | draft | 7 |
 | 3.14 | [One framework, many chips](../docs/part-3-frameworks/layers/3.14-one-framework-many-chips.md) | draft | 7 |
 | 3.15 | [Framework comparison and selection guide](../docs/part-3-frameworks/3.15-comparison-guide.md) | draft | 7 |
-| 3.16 | Measuring and debugging performance | planned | 7 |
+| 3.16 | [Measuring and debugging performance](../docs/part-3-frameworks/3.16-measuring-performance.md) | draft | 7 |
 | 3.17 | [Build a tiny inference engine](../docs/part-3-frameworks/3.17-tiny-engine.md) | finished | 6 |
 | 3.18 | Hardware in one short chapter | planned | 7 |
 | 3.19.1 | vLLM: from university project to serving engine | planned | 7 |

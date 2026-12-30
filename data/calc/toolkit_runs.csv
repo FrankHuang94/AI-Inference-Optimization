@@ -1,0 +1,10 @@
+job,tool,chip,gpu_hours,usd_per_gpu_hour,usd,kind
+Round Qwen3.6 35B to 4 bits (weights and arithmetic),Model Optimizer,GB200,1.2,7.69,9,quantize
+Write the file for the engines,Model Optimizer,GB200,0.5,7.69,4,quantize
+Retrain it with the original as teacher (500 steps),Model Optimizer,GB200,735,7.69,5652,repair
+Test it on two of the seven quality tests,NeMo Evaluator,GB200,55,7.69,423,test
+Prune Nemotron 3 Nano from 31.6B to 22B,Model Optimizer,H100,4,4.59,18,prune
+Retrain the pruned model (100 billion tokens),Model Optimizer,H100,9000,4.59,41310,repair
+Round GLM-5.3-Flash (320B) to 4 bits,AutoRound 0.16,H200,5,,,quantize
+Round Llama 3.1 70B to 4 bits,AutoRound,A100,2,,,quantize
+Train a guesser for Qwen3 4B,Speculators,A100,480.0,,,guesser

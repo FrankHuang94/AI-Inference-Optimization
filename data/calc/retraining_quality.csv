@@ -1,0 +1,5 @@
+step,six_test_average,ifbench,mmmu_pro,omniscience_index,wrong_answers_pct,says_i_dont_know_pct,gpu_hours
+"original, 16 bits",70.4,60.0,74.6,-11.3,32.3,46.0,
+4-bit weights only (published),69.8,59.4,73.8,-15.4,36.3,42.2,
+4-bit weights and arithmetic,69.9,57.9,73.4,-19.1,39.3,39.8,1.2
+after 500 steps of retraining,70.1,59.6,73.9,-27.5,48.5,29.8,735

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Give up the weights to save the result</title>
+<desc id="d">Left, plain rounding: weights are off by 10.6% and the result by 10.9%. Right, the error is pushed on to the columns not rounded yet: weights are off by 14.4% and the result only by 3.9%.</desc>
+<defs><marker id="aec4647" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ec4647"/></marker></defs>
+<rect width="960" height="400" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Give up the weights to save the result</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Rounding one layer to 4 bits, column by column. Yellow: the column being rounded now</text>
+<text x="28.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Plain rounding</text>
+<rect x="28.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#257de0" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="52.0" y="159.0" font-size="11" fill="#ffffff" text-anchor="middle" >4 bit</text>
+<rect x="82.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#257de0" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="106.0" y="159.0" font-size="11" fill="#ffffff" text-anchor="middle" >4 bit</text>
+<rect x="136.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#257de0" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="160.0" y="159.0" font-size="11" fill="#ffffff" text-anchor="middle" >4 bit</text>
+<rect x="190.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#f2a600" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="214.0" y="159.0" font-size="11" fill="#191919" text-anchor="middle" >4 bit</text>
+<rect x="244.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="268.0" y="159.0" font-size="11" fill="#191919" text-anchor="middle" >16 bit</text>
+<rect x="298.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="322.0" y="159.0" font-size="11" fill="#191919" text-anchor="middle" >16 bit</text>
+<rect x="352.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="376.0" y="159.0" font-size="11" fill="#191919" text-anchor="middle" >16 bit</text>
+<rect x="406.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="430.0" y="159.0" font-size="11" fill="#191919" text-anchor="middle" >16 bit</text>
+<text x="28.0" y="204.0" font-size="12.5" fill="#555555" text-anchor="start" >each column alone</text>
+<text x="28.0" y="247.0" font-size="13" fill="#191919" text-anchor="start" >Error of the weights</text>
+<rect x="188.0" y="232.0" width="148.4" height="22.0" rx="3" fill="#8a8a8a" stroke="none" stroke-width="1.5" ></rect>
+<text x="344.4" y="248.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >10.6%</text>
+<text x="28.0" y="287.0" font-size="13" fill="#191919" text-anchor="start" >Error of the result</text>
+<rect x="188.0" y="272.0" width="152.6" height="22.0" rx="3" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
+<text x="348.6" y="288.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >10.9%</text>
+<rect x="28.0" y="328.0" width="432.0" height="32.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" ></rect>
+<text x="244.0" y="348.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >✕ The errors add up</text>
+<text x="500.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Rounding that pushes the error on</text>
+<rect x="500.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#257de0" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="524.0" y="159.0" font-size="11" fill="#ffffff" text-anchor="middle" >4 bit</text>
+<rect x="554.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#257de0" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="578.0" y="159.0" font-size="11" fill="#ffffff" text-anchor="middle" >4 bit</text>
+<rect x="608.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#257de0" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="632.0" y="159.0" font-size="11" fill="#ffffff" text-anchor="middle" >4 bit</text>
+<rect x="662.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#f2a600" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="686.0" y="159.0" font-size="11" fill="#191919" text-anchor="middle" >4 bit</text>
+<rect x="716.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="740.0" y="159.0" font-size="11" fill="#191919" text-anchor="middle" >16 bit</text>
+<path d="M686,128 C686,100 740,100 740,126" fill="none" stroke="#ec4647" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aec4647)" />
+<rect x="770.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="794.0" y="159.0" font-size="11" fill="#191919" text-anchor="middle" >16 bit</text>
+<path d="M686,128 C686,100 794,100 794,126" fill="none" stroke="#ec4647" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aec4647)" />
+<rect x="824.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="848.0" y="159.0" font-size="11" fill="#191919" text-anchor="middle" >16 bit</text>
+<path d="M686,128 C686,100 848,100 848,126" fill="none" stroke="#ec4647" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aec4647)" />
+<rect x="878.0" y="130.0" width="48.0" height="48.0" rx="6" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.2" ></rect>
+<text x="902.0" y="159.0" font-size="11" fill="#191919" text-anchor="middle" >16 bit</text>
+<path d="M686,128 C686,100 902,100 902,126" fill="none" stroke="#ec4647" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aec4647)" />
+<text x="500.0" y="204.0" font-size="12.5" fill="#555555" text-anchor="start" >the error of this column moves on to the open ones</text>
+<text x="500.0" y="247.0" font-size="13" fill="#191919" text-anchor="start" >Error of the weights</text>
+<rect x="660.0" y="232.0" width="201.6" height="22.0" rx="3" fill="#8a8a8a" stroke="none" stroke-width="1.5" ></rect>
+<text x="869.6" y="248.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >14.4%</text>
+<text x="500.0" y="287.0" font-size="13" fill="#191919" text-anchor="start" >Error of the result</text>
+<rect x="660.0" y="272.0" width="54.6" height="22.0" rx="3" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="722.6" y="288.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >3.9%</text>
+<rect x="500.0" y="328.0" width="432.0" height="32.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="716.0" y="348.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >✓ The errors cancel</text>
+<path d="M480.0,80.0 L480.0,356.0" fill="none" stroke="#e4e6ea" stroke-width="1.5" stroke-linejoin="round" />
+<text x="28.0" y="388.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: scripts/calc/rounding_toy.py, a toy layer with random numbers, after LLM Compressor 0.16.0, December 2026.</text>
+</svg>

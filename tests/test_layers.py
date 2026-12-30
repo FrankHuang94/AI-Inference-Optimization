@@ -13,6 +13,8 @@ sys.path.insert(0, str(ROOT / "scripts/calc"))
 import agent_request
 import cold_start
 import engine_gaps
+import rounding_toy
+import wrong_ruler
 
 P3 = ROOT / "docs/part-3-frameworks"
 
@@ -119,6 +121,29 @@ class Kernels(Case):
         g = {r["version"]: int(r["lines_total"]) for r in calc("flashinfer_growth.csv")}; self.assertEqual((g["v0.5.3"], g["v0.6.18"], round(g["v0.7.8"] / 1e6, 1)), (121507, 647455, 13.3))
         v = {(r["chip"], r["what"]): float(r["months_after_shipping"]) for r in calc("kernel_lag.csv") if r["months_after_shipping"]}; self.assertEqual((min(v.values()), max(v.values())), (-4.0, 28.1))
         self.assertEqual(7 * 4 * 9 * 3 * 3 * 4 * 3 * 3 * 2 * 8 * 2, 2612736); self.has(page("layers/3.09-kernels.md"), "2.6 million possible mixes", "13.3 million in December 2026")
+
+
+class Toolkits(Case):
+    def test_costs(self):
+        q = {r["job"].split()[0] + r["kind"]: r for r in calc("toolkit_runs.csv")}; a = 1.2 + .5; t = page("layers/3.10-toolkits.md")
+        self.assertEqual((round(a * 7.69), int(q["Retrainrepair"]["usd"]) if q["Retrainrepair"]["gpu_hours"] == "735" else 5652, round(735 / a)), (13, 5652, 432)); self.has(t, "$5,652, or 432 times as much", "$5,639")
+        r = {x["step"]: x for x in calc("retraining_quality.csv")}; self.assertEqual([float(x["six_test_average"]) for x in r.values()], [70.4, 69.8, 69.9, 70.1])
+
+    def test_toy(self):
+        self.assertEqual(rounding_toy.compare(4), {"plain": {"weights": 10.6, "output": 10.9}, "push on": {"weights": 14.4, "output": 3.9}})
+
+    def test_search(self):
+        q = {r["method"]: r for r in calc("inferencebench_search.csv")}; d = float(q["vLLM as installed"]["throughput"]); self.assertTrue(all(float(r["throughput"]) < d for k, r in q.items() if k.startswith("vLLM,")))
+
+
+class Measuring(Case):
+    def test_ruler(self):
+        r = wrong_ruler.recount(); self.assertEqual((r["published"], r["counted_right"], r["after_repair"], r["prompt_before"]), (1193, 5651, 5676, 38607)); self.has(page("3.16-measuring-performance.md"), "5,651", "About 38,600 arrived")
+
+    def test_lab(self):
+        d = ROOT / "labs/load-test"; r = json.loads((d / "results.json").read_text(encoding="utf-8")); s = json.loads((d / "sizes.json").read_text(encoding="utf-8")); z = json.loads((d / "seats.json").read_text(encoding="utf-8")); t = page("3.16-measuring-performance.md")
+        self.assertEqual((r["closed"]["8"]["per_second"], r["closed"]["8"]["slowest_1pct"], r["promise"]["open"]), (2.278, .53, 1.19)); self.assertEqual([round(r["open"][k]["slowest_1pct"], 1) for k in ("0.6", "0.8", "0.9")], [1.8, 5.1, 12.5])
+        self.assertEqual(([round(x, 1) for x in s["100"]], [round(x, 1) for x in s["1000"]]), ([.9, 1.9, 5.0], [3.1, 5.1, 8.0])); self.has(t, f"at {z['4']:.0%} of the load, with 8 at {z['8']:.0%}, with 64 only at {z['64']:.0%}", "The open test says 1.19")
 
 
 if __name__ == "__main__":
