@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 316" width="960" height="316" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">What was closed in NVIDIA&#x27;s engine</title>
+<desc id="d">0.5.0, October 2023: 4 closed files; 0.18.2, April 2025: 16 closed files; 0.19.0, May 2025: 0 closed files; 1.3.0, November 2026: 4 closed files. Since 2025 the compiled programs for the arithmetic, 9,330 in version 1.3.0, are closed, too.</desc>
+<defs></defs>
+<rect width="960" height="316" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >NVIDIA opened the rules and kept the arithmetic</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Closed library files in TensorRT-LLM at four versions</text>
+<rect x="28.0" y="82.0" width="214.0" height="172.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="106.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700" >0.5.0</text>
+<text x="42.0" y="126.0" font-size="12.5" fill="#555555" text-anchor="start" >October 2023</text>
+<rect x="42.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="66.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="90.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="114.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="212.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >4 closed files</text>
+<text x="42.0" y="236.0" font-size="12.5" fill="#555555" text-anchor="start" >the planner</text>
+<rect x="258.0" y="82.0" width="214.0" height="172.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="272.0" y="106.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700" >0.18.2</text>
+<text x="272.0" y="126.0" font-size="12.5" fill="#555555" text-anchor="start" >April 2025</text>
+<rect x="272.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="296.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="320.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="344.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="368.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="392.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="416.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="440.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="272.0" y="168.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="296.0" y="168.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="320.0" y="168.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="344.0" y="168.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="368.0" y="168.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="392.0" y="168.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="416.0" y="168.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="440.0" y="168.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="272.0" y="212.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >16 closed files</text>
+<text x="272.0" y="236.0" font-size="12.5" fill="#555555" text-anchor="start" >planner, server, kernels</text>
+<rect x="488.0" y="82.0" width="214.0" height="172.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="502.0" y="106.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700" >0.19.0</text>
+<text x="502.0" y="126.0" font-size="12.5" fill="#555555" text-anchor="start" >May 2025</text>
+<text x="502.0" y="212.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >none</text>
+<text x="502.0" y="236.0" font-size="12.5" fill="#555555" text-anchor="start" >all rules can be read</text>
+<rect x="718.0" y="82.0" width="214.0" height="172.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="732.0" y="106.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700" >1.3.0</text>
+<text x="732.0" y="126.0" font-size="12.5" fill="#555555" text-anchor="start" >November 2026</text>
+<rect x="732.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="756.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="780.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<rect x="804.0" y="142.0" width="20.0" height="20.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="732.0" y="212.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >4 closed files</text>
+<text x="732.0" y="236.0" font-size="12.5" fill="#555555" text-anchor="start" >a kernel builder</text>
+<text x="28.0" y="280.0" font-size="13" fill="#191919" text-anchor="start" >Beside them in 1.3.0: 9,330 compiled programs for the chip, without source and under NVIDIA&#x27;s own license</text>
+<text x="28.0" y="304.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: TensorRT-LLM source code at four tags, December 2026, our count; data/calc/case_counts.csv.</text>
+</svg>

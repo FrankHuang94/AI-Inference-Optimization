@@ -1,0 +1,11 @@
+name,value,what,source,as_of
+sglang_issues_language_before,30,GitHub issues that contain sgl.function and were opened before 19 July 2024,GitHub issue search,2026-12-30
+sglang_issues_server_before,89,the same for launch_server,GitHub issue search,2026-12-30
+sglang_issues_language_after,26,GitHub issues that contain sgl.function and were opened since then,GitHub issue search,2026-12-30
+sglang_issues_server_after,3603,the same for launch_server,GitHub issue search,2026-12-30
+hf_engineer_vllm_2025,359,changes to vLLM in 2025 by one engineer of Hugging Face,git history of vLLM,2026-12-30
+nvidia_dc_sales_fy2026_busd,193.7,data center sales in the year to 25 January 2026 in billions of dollars,NVIDIA annual report (10-K) page 79,2026-01-25
+trt_closed_0.5.0,4,closed library files in TensorRT-LLM,git tree at the tag,2023-10-19
+trt_closed_0.18.2,16,closed library files in TensorRT-LLM,git tree at the tag,2025-04
+trt_closed_0.19.0,0,closed library files in TensorRT-LLM,git tree at the tag,2025-05-09
+trt_closed_1.3.0,4,closed library files in TensorRT-LLM,git tree at the tag,2026-11-20

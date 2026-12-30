@@ -1,0 +1,13 @@
+feature,plain_words,state_at_0.8.0,first_release_on_new_engine,release_date,days_after_0.8.0,note
+LoRA; pipeline parallelism,small add-ons to a model; layers in a chain over chips,worked but a plain start went to the old engine,0.8.3,2025-04-06,19,
+kv-transfer-config,reading apart from writing,old engine only,0.8.5,2025-04-28,41,new interface; the old one was deleted
+bitsandbytes; gguf; ngram and EAGLE guessing,small number formats; two ways to guess ahead,old engine only or off,0.9.0,2025-05-28,71,
+embedding models; priority queue,models that return numbers; urgent requests first,old engine only,0.9.2,2025-07-08,112,
+all backends for fixed formats,forced JSON with other tools than XGrammar,old engine only,0.10.1,2025-08-19,154,
+Mamba by default; chips before 2020 (V100 class); Whisper,another kind of model; old chips; speech to text,old engine only,0.10.2,2025-09-13,179,Whisper merged 2025-09-10
+8-bit cache on all chips; prompt embeddings; sharded loading,shrunk notes; ready-made input vectors; faster start,old engine only,0.11.0,2025-10-04,200,same release that removed the old engine. 8-bit cache worked earlier on Hopper chips
+draft-model speculative decoding,a small model guesses ahead,old engine only,0.15.0,2026-01-29,317,missing from 0.10.0 (2025-07-25): 188 days in no engine
+per-request logits processors,own rules for each request,old engine only,0.10.2,2025-09-13,179,"as a wrapper only; the guide still says ""Removed"""
+swapping notes to processor memory,,old engine only,,,,not brought back; a different mechanism came with 0.11.0
+"best_of; prompt adapters; multi-step scheduling; BlockSparse; long-context LoRA",,old engine only,,,,dropped for good
+encoder-decoder models other than Whisper,for example BART and picture Llama 3.2,old engine only,,,,only as outside plug-ins

@@ -553,7 +553,7 @@ pages:
   path: docs/part-3-frameworks/case-studies/01-vllm-history.md
   target_words: 1500
   session: 7
-  status: planned
+  status: draft
 - id: 3.19.2
   part: 3
   type: case_study
@@ -561,7 +561,7 @@ pages:
   path: docs/part-3-frameworks/case-studies/02-sglang-history.md
   target_words: 1500
   session: 7
-  status: planned
+  status: draft
 - id: 3.19.3
   part: 3
   type: case_study
@@ -569,7 +569,7 @@ pages:
   path: docs/part-3-frameworks/case-studies/03-tgi-maintenance.md
   target_words: 1500
   session: 7
-  status: planned
+  status: draft
 - id: 3.19.4
   part: 3
   type: case_study
@@ -577,7 +577,7 @@ pages:
   path: docs/part-3-frameworks/case-studies/04-nvidia-opens-software.md
   target_words: 1500
   session: 7
-  status: planned
+  status: draft
 - id: 3.19.5
   part: 3
   type: case_study
@@ -585,7 +585,7 @@ pages:
   path: docs/part-3-frameworks/case-studies/05-day-zero-support.md
   target_words: 1500
   session: 7
-  status: planned
+  status: draft
 - id: 3.19.6
   part: 3
   type: case_study
@@ -593,7 +593,7 @@ pages:
   path: docs/part-3-frameworks/case-studies/06-rocm-amd.md
   target_words: 1500
   session: 7
-  status: planned
+  status: draft
 - id: '4.0'
   part: 4
   type: history

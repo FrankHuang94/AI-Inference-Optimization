@@ -1,0 +1,21 @@
+model,engine,commits,first,last,files,added,removed,people,ai_helpers_named,company_domains,commit_list
+gpt-oss-120b,vLLM,12,2025-08-05,2025-08-06,22,1896,69,8,,berkeley.edu 2,de98252f49 a47e6ffe93 90ec006937 134a8ee8fd 178d03fbd6 54991c548a f263a4b53f ec7cb19224 31f5dc5b2a 31f09c615f 5c7cc33f4d f6278b6243
+gpt-oss-120b,SGLang,2,2025-08-05,2025-08-06,16,2386,372,7,,nvidia.com 4,c1d2061f97 168033d5fb
+gpt-oss-120b,TensorRT-LLM,1,2025-08-07,2025-08-07,2102,34656,8844,1,,,8207d5fd3
+gpt-oss-120b,llama.cpp,1,2025-08-05,2025-08-05,82,2943,228,3,,huggingface.co 1,fd1234cb4
+gpt-oss-120b,MLX-LM,3,2025-08-05,2025-08-06,8,567,125,6,,lmstudio.ai 3; apple.com 2,667a711 e22bdaa 6c876ca
+DeepSeek-V4,vLLM,1,2026-04-26,2026-04-26,150,16313,717,15,,inferact.ai 6,4d51588e23
+DeepSeek-V4,vLLM for AMD,1,2026-05-05,2026-05-05,22,939,134,4,,amd.com 2; embeddedllm.com 1,628c436301
+DeepSeek-V4,SGLang,1,2026-05-07,2026-05-07,154,24963,752,14,Claude Opus,stanford.edu 1,35870d55ac
+DeepSeek-V4,TensorRT-LLM,2,2026-05-09,2026-06-28,3104,17570,9225,2,,,80d157ae3 6f7c57c6c
+DeepSeek-V4,llama.cpp,1,2026-06-29,2026-06-29,25,4698,40,6,,huggingface.co 1,8c146a836
+Kimi K3,vLLM,6,2026-07-28,2026-07-30,245,38722,2166,21,Codex,inferact.ai 5,61ac368021 62d8db7c05 2899dca843 7c6729b769 f5a7cce9b6 aeeb36b1f1
+Kimi K3,SGLang,5,2026-07-31,2026-08-04,262,45882,1292,34,Claude Opus,radixark.ai 3; nvidia.com 3; bytedance.com 1; meta.com 1,1496bfee93 fb207b72b0 e2cf21b9e5 1a3bea77f2 abddb1c7e9
+Kimi K3,TensorRT-LLM,6,2026-08-05,2026-08-08,775,44579,6444,7,,nvidia.com 4,50edd7381 1dfb7b134 3e16ef240 36922c728 937bacc2a 4d02d80ea
+Kimi K3,llama.cpp,1,2026-08-15,2026-08-15,22,1875,31,6,Claude Fable,huggingface.co 1,ad1de39e0
+Kimi K3,MLX-LM,1,2026-09-01,2026-09-01,9,1574,8,1,,,4441135
+Qwen3.5,vLLM,1,2026-02-09,2026-02-09,11,1501,9,5,,,9562912cea
+Qwen3.5,SGLang,1,2026-02-10,2026-02-10,17,1923,9,2,,zju.edu.cn 1; alibaba-inc.com 1,27c447653d
+Qwen3.5,TensorRT-LLM,1,2026-03-20,2026-03-20,22,854,92,1,,,95db1d895
+Qwen3.5,llama.cpp,1,2026-02-10,2026-02-10,17,2096,10,1,,,fc0fe4004
+Qwen3.5,MLX-LM,1,2026-02-12,2026-02-12,3,534,0,2,,,0fd3126

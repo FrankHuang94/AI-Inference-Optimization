@@ -1,0 +1,106 @@
+model,engine,type_of_file,lines_added
+gpt-oss-120b,vLLM,tests and CI,1
+gpt-oss-120b,vLLM,model definition and weights,508
+gpt-oss-120b,vLLM,"chat format, parsers, API",913
+gpt-oss-120b,vLLM,kernels and attention,460
+gpt-oss-120b,vLLM,settings and other,13
+gpt-oss-120b,vLLM,docs and recipes,1
+gpt-oss-120b,SGLang,kernels and attention,1232
+gpt-oss-120b,SGLang,settings and other,18
+gpt-oss-120b,SGLang,"memory, scheduler, runner",4
+gpt-oss-120b,SGLang,model definition and weights,1132
+gpt-oss-120b,TensorRT-LLM,kernels and attention,29357
+gpt-oss-120b,TensorRT-LLM,tests and CI,2544
+gpt-oss-120b,TensorRT-LLM,"chat format, parsers, API",110
+gpt-oss-120b,TensorRT-LLM,docs and recipes,338
+gpt-oss-120b,TensorRT-LLM,settings and other,1195
+gpt-oss-120b,TensorRT-LLM,model definition and weights,1101
+gpt-oss-120b,TensorRT-LLM,"memory, scheduler, runner",11
+gpt-oss-120b,llama.cpp,settings and other,320
+gpt-oss-120b,llama.cpp,"chat format, parsers, API",57
+gpt-oss-120b,llama.cpp,kernels and attention,2109
+gpt-oss-120b,llama.cpp,model definition and weights,205
+gpt-oss-120b,llama.cpp,tests and CI,252
+gpt-oss-120b,MLX-LM,settings and other,3
+gpt-oss-120b,MLX-LM,model definition and weights,536
+gpt-oss-120b,MLX-LM,tests and CI,28
+DeepSeek-V4,vLLM,settings and other,364
+DeepSeek-V4,vLLM,kernels and attention,6214
+DeepSeek-V4,vLLM,"chat format, parsers, API",1026
+DeepSeek-V4,vLLM,docs and recipes,5
+DeepSeek-V4,vLLM,tests and CI,3670
+DeepSeek-V4,vLLM,"memory, scheduler, runner",783
+DeepSeek-V4,vLLM,model definition and weights,4251
+DeepSeek-V4,vLLM for AMD,settings and other,10
+DeepSeek-V4,vLLM for AMD,kernels and attention,707
+DeepSeek-V4,vLLM for AMD,tests and CI,4
+DeepSeek-V4,vLLM for AMD,model definition and weights,218
+DeepSeek-V4,SGLang,tests and CI,4256
+DeepSeek-V4,SGLang,settings and other,1546
+DeepSeek-V4,SGLang,docs and recipes,0
+DeepSeek-V4,SGLang,kernels and attention,14087
+DeepSeek-V4,SGLang,"chat format, parsers, API",1070
+DeepSeek-V4,SGLang,model definition and weights,2026
+DeepSeek-V4,SGLang,"memory, scheduler, runner",1978
+DeepSeek-V4,TensorRT-LLM,kernels and attention,10004
+DeepSeek-V4,TensorRT-LLM,settings and other,1180
+DeepSeek-V4,TensorRT-LLM,docs and recipes,495
+DeepSeek-V4,TensorRT-LLM,"memory, scheduler, runner",42
+DeepSeek-V4,TensorRT-LLM,model definition and weights,2940
+DeepSeek-V4,TensorRT-LLM,"chat format, parsers, API",557
+DeepSeek-V4,TensorRT-LLM,tests and CI,2352
+DeepSeek-V4,llama.cpp,settings and other,863
+DeepSeek-V4,llama.cpp,"chat format, parsers, API",112
+DeepSeek-V4,llama.cpp,kernels and attention,648
+DeepSeek-V4,llama.cpp,"memory, scheduler, runner",1855
+DeepSeek-V4,llama.cpp,model definition and weights,1217
+DeepSeek-V4,llama.cpp,tests and CI,3
+Kimi K3,vLLM,tests and CI,7180
+Kimi K3,vLLM,settings and other,892
+Kimi K3,vLLM,kernels and attention,18301
+Kimi K3,vLLM,model definition and weights,7896
+Kimi K3,vLLM,"chat format, parsers, API",4365
+Kimi K3,vLLM,docs and recipes,1
+Kimi K3,vLLM,"memory, scheduler, runner",87
+Kimi K3,SGLang,kernels and attention,28032
+Kimi K3,SGLang,"memory, scheduler, runner",1312
+Kimi K3,SGLang,tests and CI,7665
+Kimi K3,SGLang,settings and other,3983
+Kimi K3,SGLang,model definition and weights,4239
+Kimi K3,SGLang,"chat format, parsers, API",649
+Kimi K3,SGLang,docs and recipes,2
+Kimi K3,TensorRT-LLM,kernels and attention,30595
+Kimi K3,TensorRT-LLM,settings and other,994
+Kimi K3,TensorRT-LLM,tests and CI,8108
+Kimi K3,TensorRT-LLM,model definition and weights,2772
+Kimi K3,TensorRT-LLM,"memory, scheduler, runner",1276
+Kimi K3,TensorRT-LLM,docs and recipes,389
+Kimi K3,TensorRT-LLM,"chat format, parsers, API",445
+Kimi K3,llama.cpp,"chat format, parsers, API",504
+Kimi K3,llama.cpp,settings and other,565
+Kimi K3,llama.cpp,kernels and attention,69
+Kimi K3,llama.cpp,model definition and weights,625
+Kimi K3,llama.cpp,tests and CI,112
+Kimi K3,MLX-LM,settings and other,6
+Kimi K3,MLX-LM,model definition and weights,1263
+Kimi K3,MLX-LM,"chat format, parsers, API",159
+Kimi K3,MLX-LM,tests and CI,146
+Qwen3.5,vLLM,docs and recipes,2
+Qwen3.5,vLLM,tests and CI,20
+Qwen3.5,vLLM,model definition and weights,1466
+Qwen3.5,vLLM,"memory, scheduler, runner",13
+Qwen3.5,SGLang,tests and CI,1
+Qwen3.5,SGLang,settings and other,161
+Qwen3.5,SGLang,model definition and weights,1739
+Qwen3.5,SGLang,"memory, scheduler, runner",22
+Qwen3.5,TensorRT-LLM,model definition and weights,372
+Qwen3.5,TensorRT-LLM,kernels and attention,1
+Qwen3.5,TensorRT-LLM,settings and other,298
+Qwen3.5,TensorRT-LLM,"chat format, parsers, API",10
+Qwen3.5,TensorRT-LLM,tests and CI,173
+Qwen3.5,llama.cpp,settings and other,250
+Qwen3.5,llama.cpp,kernels and attention,129
+Qwen3.5,llama.cpp,model definition and weights,1714
+Qwen3.5,llama.cpp,"chat format, parsers, API",3
+Qwen3.5,MLX-LM,model definition and weights,440
+Qwen3.5,MLX-LM,tests and CI,94

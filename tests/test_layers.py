@@ -146,5 +146,34 @@ class Measuring(Case):
         self.assertEqual(([round(x, 1) for x in s["100"]], [round(x, 1) for x in s["1000"]]), ([.9, 1.9, 5.0], [3.1, 5.1, 8.0])); self.has(t, f"at {z['4']:.0%} of the load, with 8 at {z['8']:.0%}, with 64 only at {z['64']:.0%}", "The open test says 1.19")
 
 
+class Cases(unittest.TestCase):
+    """The six framework cases: every printed count must come from its table."""
+
+    def page(self, name):
+        return (ROOT / "docs/part-3-frameworks/case-studies" / name).read_text()
+
+    def test_sglang(self):
+        q = calc("sglang_july24.csv"); v = [float(r["sglang_height"]) / float(r["vllm_height"]) for r in q if r["vllm_height"]]; t = [float(r["sglang_height"]) / float(r["trtllm_height"]) for r in q if r["trtllm_height"]]; p = self.page("02-sglang-history.md")
+        self.assertEqual((len(v), len(t)), (24, 18)); self.assertIn(f"{min(v):.2f} to {max(v):.2f} times, **{st.median(v):.2f} in the middle**", p); self.assertIn(f"**{st.median(t):.2f} in the middle**", p)
+
+    def test_tgi(self):
+        q = calc("tgi_people.csv"); a = sum(int(r["hf_commits"]) for r in q); b = sum(int(r["outside_commits"]) for r in q); p = self.page("03-tgi-maintenance.md")
+        self.assertIn(f"**{100 * a / (a + b):.0f}% of all {a + b:,} changes", p); v = sorted(float(r["ratio"]) for r in calc("tgi_v3.csv")); self.assertEqual(len(v), 12); self.assertIn(f"{v[0]:.2f} to {v[-1]:.2f} times faster than vLLM, **{st.median(v):.2f} in the middle**", p)
+
+    def test_nvidia(self):
+        q = calc("nvidia_people.csv"); f = lambda a, b: sum(int(r["vllm_nvidia_commits"]) + int(r["sglang_nvidia_commits"]) for r in q if a <= r["month"] <= b)
+        self.assertEqual((f("2024-01", "2024-12"), f("2026-07", "2026-12")), (7, 760)); self.assertAlmostEqual(1.5 / (35.1 * 4), .011, 3)
+
+    def test_new_models(self):
+        q = calc("zero_days.csv"); m = lambda e, k: st.median(int(r[k]) for r in q if r["engine"] == e and r[k]); self.assertEqual([m("vLLM", "days_to_main"), m("SGLang", "days_to_main"), m("vLLM", "days_to_stable"), m("SGLang", "days_to_stable")], [2, 7.5, 16, 17.5])
+        t = [r for r in calc("zero_types.csv") if r["model"] == "Kimi K3" and r["engine"] == "vLLM"]; n = sum(int(r["lines_added"]) for r in t); k = next(int(r["lines_added"]) for r in t if r["type_of_file"] == "kernels and attention"); self.assertEqual((n, round(100 * k / n)), (38722, 47))
+
+    def test_amd(self):
+        q = [r for r in calc("amd_first_last.csv") if r["amd"] == "mi355x" and r["last_month"] == "2026-12"]; f = lambda n: sorted(float(r["last_mid"]) for r in q if r["nvidia"] == n); p = self.page("06-rocm-amd.md")
+        for n, name in (("b200", "B200"), ("b300", "B300")):
+            v = f(n); self.assertIn(f"{name}: **{st.median(v):.2f}** ({v[0]:.2f} to {v[-1]:.2f})", p)
+        v = sorted(float(r["ratio_per_chip"]) for r in calc("amd_rack.csv") if r["amd"] == "mi355x" and r["nvidia"] == "gb300" and r["place"] == "50%"); self.assertIn(f"GB300 rack: **{st.median(v):.2f}** ({v[0]:.2f} to {v[-1]:.2f})", p); self.assertAlmostEqual(2687 / 348.5, 7.7, 1); self.assertAlmostEqual(.962 * 1.73 / 1.5, 1.11, 2); self.assertAlmostEqual(.4585 * 2.31 / 1.5, .71, 2)
+
+
 if __name__ == "__main__":
     unittest.main()
