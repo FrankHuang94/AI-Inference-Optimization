@@ -78,7 +78,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 3. Frameworks and software systems
 
-24 of 25 pages written.
+25 of 25 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
@@ -100,7 +100,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 3.15 | [Framework comparison and selection guide](../docs/part-3-frameworks/3.15-comparison-guide.md) | draft | 7 |
 | 3.16 | [Measuring and debugging performance](../docs/part-3-frameworks/3.16-measuring-performance.md) | draft | 7 |
 | 3.17 | [Build a tiny inference engine](../docs/part-3-frameworks/3.17-tiny-engine.md) | finished | 6 |
-| 3.18 | Hardware in one short chapter | planned | 7 |
+| 3.18 | [Hardware in one short chapter](../docs/part-3-frameworks/3.18-hardware.md) | draft | 7 |
 | 3.19.1 | [vLLM: from university project to serving engine](../docs/part-3-frameworks/case-studies/01-vllm-history.md) | draft | 7 |
 | 3.19.2 | [SGLang: from prompt language to serving engine](../docs/part-3-frameworks/case-studies/02-sglang-history.md) | draft | 7 |
 | 3.19.3 | [Hugging Face TGI: from leader to maintenance mode](../docs/part-3-frameworks/case-studies/03-tgi-maintenance.md) | draft | 7 |

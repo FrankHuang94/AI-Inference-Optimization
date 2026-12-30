@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts/calc"))
 import agent_request
 import cold_start
 import engine_gaps
+import pairing
 import rounding_toy
 import wrong_ruler
 
@@ -173,6 +174,16 @@ class Cases(unittest.TestCase):
         for n, name in (("b200", "B200"), ("b300", "B300")):
             v = f(n); self.assertIn(f"{name}: **{st.median(v):.2f}** ({v[0]:.2f} to {v[-1]:.2f})", p)
         v = sorted(float(r["ratio_per_chip"]) for r in calc("amd_rack.csv") if r["amd"] == "mi355x" and r["nvidia"] == "gb300" and r["place"] == "50%"); self.assertIn(f"GB300 rack: **{st.median(v):.2f}** ({v[0]:.2f} to {v[-1]:.2f})", p); self.assertAlmostEqual(2687 / 348.5, 7.7, 1); self.assertAlmostEqual(.962 * 1.73 / 1.5, 1.11, 2); self.assertAlmostEqual(.4585 * 2.31 / 1.5, .71, 2)
+
+
+class Hardware(Case):
+    def test_pairing(self):
+        w = pairing.ways(); t = page("3.18-hardware.md"); self.assertEqual((round(w["A_gb"], 2), round(w["A_ms"], 1), round(w["A_all_gb"]), round(w["A_all_ms"] / w["A_ms"]), w["B_handovers"], round(w["B_us"], 1), round(w["B_gb"], 2), w["C_kb"]), (.28, 5.6, 7, 25, 122, 8.2, 1.75, 9.0))
+        self.assertEqual([round(1000 / pairing.read_ms(c)) for c in ("aws-trainium3", "nvidia-rubin")], [34, 67]); self.assertEqual([pairing.chips_to_hold(c) for c in ("nvidia-b200-sxm", "nvidia-groq3-lpu", "cerebras-wse3")], [9, 3123, 36]); self.has(t, "34 to 67 tokens a second", "9 B200 or 3,123 LPUs")
+
+    def test_pair(self):
+        q = {(r["speed_per_user"], r["setup"]): int(r["total_tokens_s_per_chip"]) for r in calc("mixed_pairs.csv")}; g = lambda s, k: q[s, "B200 reads, SN50 writes"] / q[s, k]
+        self.assertEqual([round(g(s, k), 2) for k in ("GB300 rack, public software", "Rubin rack") for s in ("218", "256")], [.62, .43, .09, .05]); self.assertEqual([round(g(s, "B200 alone"), 1) for s in ("218", "256")], [4.2, 2.1])
 
 
 if __name__ == "__main__":
