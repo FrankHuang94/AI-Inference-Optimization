@@ -1,10 +1,10 @@
 # Progress
 
-**Last session:** 5 (30 December 2026) · **State:** Parts 0, 1 and 2 and the audit are finished; the four samples are approved · **Data refreshed:** 30 December 2026
+**Last session:** 6 (30 December 2026) · **State:** Parts 0, 1 and 2, the audit and the first half of Part 3 are finished; the four samples are approved · **Data refreshed:** 30 December 2026
 
 ## Exact next step
 
-**Merge the Session 5 pull request into `main`, then start Session 6:** page 3.0 (history of the engines), the deep dives 3.2 to 3.7, and page 3.17 (the tiny engine). Load `write-framework-deep-dive` and read page 3.1 first. Facts already collected are listed under "Ready for Session 6" below.
+**Merge the Session 6 pull request into `main`, then start Session 7:** pages 3.8 to 3.16, 3.18, the framework case studies 3.19.1 to 3.19.6, and a review of Part 3. Read "Ready for Session 7" below first.
 
 ## Session log
 
@@ -14,8 +14,8 @@
 | **2** | Feedback; Parts 0 and 1; audit; 2.0 history | Done |
 | **3** | Cards 2.1 to 2.6, and 2.8 | Done; merged on 30 December 2026 |
 | **4** | Cards 2.9 to 2.16, and 2.17 | Done; merged on 30 December 2026 |
-| **5** | Breakthrough stories; remaining 2.19 cases; review Part 2 | Done |
-| 6 | 3.0; 3.2 to 3.7; 3.17 tiny engine | Not started |
+| **5** | Breakthrough stories; remaining 2.19 cases; review Part 2 | Done; merged on 30 December 2026 |
+| **6** | 3.0; 3.2 to 3.7; 3.17 tiny engine | Done |
 | 7 | 3.8 to 3.16; 3.18; 3.19; review Part 3 | Not started |
 | 8 | Company database; 4.0; 4.1; first eight deep dives | Not started |
 | 9 | Remaining deep dives; 4.4 to 4.9; review Part 4 | Not started |
@@ -75,14 +75,35 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.19.8 Moving to another engine | 1,465 | 1,500 | 5 | 5 |
 | 2.19.9 When optimization goes wrong | 1,579 | 1,500 | 6 | 5 |
 | 2.19.10 Same model, different answers | 1,439 | 1,500 | 6 | 5 |
+| 3.0 History of the engines | 3,773 | 4,000 | 10 | 8 |
 | 3.1 vLLM | 2,599 | 3,000 | 14 | 8 |
+| 3.2 SGLang | 2,747 | 3,000 | 11 | 8 |
+| 3.3 TensorRT-LLM | 2,726 | 3,000 | 10 | 8 |
+| 3.4 NVIDIA Dynamo | 2,874 | 3,000 | 10 | 8 |
+| 3.5 llm-d and Kubernetes | 2,674 | 3,000 | 10 | 8 |
+| 3.6 The cache layer | 2,674 | 3,000 | 9 | 8 |
+| 3.7 llama.cpp and the local stack | 2,634 | 3,000 | 11 | 8 |
+| 3.17 The tiny engine | 2,292 | 3,000 | 6 | 4 |
 | 4.3.1 Baseten | 2,068 | 1,800 | 8 | 5 |
 
 Most pages run a tenth to a fifth below their targets. The build spec calls the word count a ceiling, so they were not padded.
 
-Also done: 9 interactive pages of 14, 18 animations of 24, 7 labs of 8.
+Also done: 9 interactive pages of 14, 24 animations of 24, 8 labs of 8.
 
 ## Independent reviews
+
+**Session 6, the new pages.** Three reviewers who had not seen the drafting notes checked the eight pages on 30 December 2026. They reported 73 material errors: 24 on 3.0 and 3.17, 24 on 3.2, 3.3 and 3.6, and 25 on 3.4, 3.5 and 3.7. All were addressed in the same session, with most of the smaller ones. The largest changes:
+
+- **3.17, the engine itself:** it let newcomers in without counting the pages promised to others. "Ten at once" was an artifact; it is eight. The gain of pages also depended on one generous guess, which the page now shows.
+- **3.3, the core idea:** most of NVIDIA's closed programs are *not* chosen by timing them. 7,624 of 9,330 are for attention and follow written rules.
+- **3.6, evidence:** only the one test with drives that LMCache wins had been shown. In two others vLLM's own offloading wins.
+- **3.4, evidence:** three of four tests without a split had been left out, and the reason given for the planner's weak result was not the one in the paper.
+- **3.2:** ratios now come from the benchmark's own curves, and all 31 pairs are shown, not eleven.
+- **3.5:** a wrong sum in the example with points, IBM's benchmark run described as if nothing real ran there, and what happens when the router stops.
+- **3.0:** "the unit of work became smaller in every era" was false for the last two, and vLLM's lead is a lead among engines for data centers.
+- **Claude's part** in the main agent tests was not named on three pages.
+
+**A second check of the fixes.** Two fresh reviewers are checking all 73 corrections, and every small correction made to older pages this session. The result is added here before the merge.
 
 **Session 5, the new pages.** Three reviewers who had not seen the drafting notes checked the 21 pages on 30 December 2026, seven each. They reported 110 material errors: 29 on stories 1 to 7, 38 on stories 8 to 12 with cases 3 and 8, and 43 on the other cases. All were addressed in the same session. The largest changes:
 
@@ -149,11 +170,11 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 | File | Rows | Final target | Note |
 |---|---|---|---|
 | companies.csv | 63 | 140 | 93% software or services |
-| funding.csv | 91 | 200 | Some rows are parts of others; `notes` says "do not sum" |
+| funding.csv | 92 | 200 | Some rows are parts of others; `notes` says "do not sum" |
 | revenue.csv | 39 | 40 | |
 | deals.csv | 28 | 50 | |
-| benchmarks.csv | 1,291 | 200 | Target passed |
-| milestones.csv | 719 | 120 | Target passed |
+| benchmarks.csv | 1,419 | 200 | Target passed |
+| milestones.csv | 843 | 120 | Target passed |
 | curves.csv | 1,008 | | Measured speed-against-throughput points, mostly InferenceX. Output is divided by all GPUs, also in split runs |
 | workloads.csv | 261 | | Traffic shapes with population and period |
 | models.csv | 11 | | Configurations and cache sizes of open models |
@@ -163,21 +184,23 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 | media_prices.csv | 24 | | New. Price and wait of picture, video and voice services |
 | model_teachers.csv | 20 | | New. What the makers of the most used open models say about teachers and pruning |
 | hardware_generations.csv | 22 | 20 | One chip for each row, dense figures |
-| frameworks.csv | 55 | 40 | One pinned commit for each |
-| framework_features.csv | 360 | 250 | Target passed. All sixteen techniques for the four main engines, and others where relevant |
-| prices.csv | 150 | 200 | |
+| frameworks.csv | 58 | 40 | One pinned commit for each |
+| framework_features.csv | 425 | 250 | Target passed. All sixteen techniques for the four main engines, and others where relevant |
+| prices.csv | 154 | 200 | |
 | techniques.csv, case_studies.csv | 16, 12 | 16, 38 | Added as pages are written |
 | seller_quality.csv | 111 | | New. Epoch AI's test of one model at many sellers, counted again from the raw logs |
 | native_formats.csv | 20 | | New. Number format in which the most used open models are published |
 | citations.csv | 8 | | New. How often the 2018 paper on guessing ahead was cited, by year |
 | audit_pages.csv, audit_findings.csv | 147, 445 | | Source of the audit page |
 
-## Ready for Session 6
+## Ready for Session 7
 
-- **3.0, the history of engines:** much of it stands in the stories. Use 2.18.2 (Orca, TGI), 2.18.4 (vLLM), 2.18.7 (SGLang), 2.18.10 (expert models in vLLM and SGLang) and `data/milestones.csv`, which now holds 719 rows.
-- **3.2 to 3.7, deep dives:** pinned source code for the main engines is listed in `data/frameworks.csv`. Clone it again; nothing from this session's container survives. Page 3.1 is the pattern. Rack results for vLLM and SGLang are taken apart in case 2.19.7. Facts on engine moves are in case 2.19.8.
-- **3.17, the tiny engine:** use the same five ideas in the same order as the stories: batching, paging, reuse, chunking, guessing.
-- **Check first:** SGLang after 1.0.1, vLLM after 0.36.0, TensorRT-LLM after 1.3, and whether GPT-Ada's kernels can be repeated by then.
+- **3.8 and 3.9, compilers and kernels:** card 2.1, page 3.3 (why NVIDIA's compiler lost) and the breakable graphs on page 3.2 hold most of the facts. `f33-…` rows show which kernels are closed.
+- **3.11, orchestration:** pages 3.4 and 3.5 cover Dynamo and llm-d. The neighbors (KServe, AIBrix, Production Stack, Ray Serve, Grove, LeaderWorkerSet) have one line each on 3.5 and rows in `data/frameworks.csv`.
+- **3.15, comparison:** the support tables of 3.1 to 3.7 use the same rows as `data/framework_features.csv`. `data/calc/engine_ideas.csv` has first and default dates for five engines. Pairs on equal chips are in `sglang_vllm_pairs.csv`, `trt_ratios.csv`, `dynamo_vs_plain.csv` and `llmd_vs_dynamo.csv`.
+- **3.19.1 to 3.19.4:** the histories stand on 3.0 to 3.4. Do not retell them; take one decision apart in each. Good ones: vLLM's second engine, SGLang's language, TGI's license, NVIDIA's compiler and NIM.
+- **`scripts/viz/engine_kit.py`** draws architecture bands, family pictures and step animations.
+- **Check first:** LMCache 0.6.0 (the vLLM and SGLang name marks, `[VERIFY]` on 3.6), the next llm-d release (limit of 5 seconds), and whether GPT-Ada's kernels can be repeated.
 
 ## Findings that affect later sessions
 
@@ -206,6 +229,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 
 ## Decisions made
 
+- Registering a picture and marking it as viewed are two separate steps since Session 6. A helper script had done both at once.
 - The owner did not answer three questions from Session 1, so these defaults stand until told otherwise: strict grading stays; the Modular deep dive (4.3.10) will treat it as part of Qualcomm; code excerpts keep the depth of page 3.1.
 - Offline pages are now built from `scripts/interactive/` with data from `data/`.
 
@@ -234,5 +258,6 @@ See the [verification log](docs/reference/verify-log.md) for every caution, conf
 12. **OpenRouter is one marketplace.** Its agent share may not hold for the whole market.
 13. **The audit is not a proof.** Readers checked the claims most likely to be repeated, not every sentence. Five of the seven repositories were only sampled.
 14. Baseten's revenue rests on one unnamed press source, and most of its performance claims are grade D.
-15. In the vLLM support table, four techniques have no traced first version.
-16. Results previewed on 21 December for AI-written kernels cannot be repeated by outsiders yet.
+15. **Part 3 leans on source code and on one benchmark.** Independent tests of LMCache's new server, of llm-d against Dynamo with repeated prompts, or of Dynamo on AMD chips do not exist as far as we found.
+16. In the vLLM support table, four techniques have no traced first version.
+17. Results previewed on 21 December for AI-written kernels cannot be repeated by outsiders yet.

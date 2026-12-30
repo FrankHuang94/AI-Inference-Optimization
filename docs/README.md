@@ -82,14 +82,14 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
-| 3.0 | [How inference software developed](../docs/part-3-frameworks/3.00-history.md) | draft | 6 |
+| 3.0 | [How inference software developed](../docs/part-3-frameworks/3.00-history.md) | finished | 6 |
 | 3.1 | [vLLM](../docs/part-3-frameworks/deep-dives/3.01-vllm.md) | finished | 1 |
-| 3.2 | [SGLang](../docs/part-3-frameworks/deep-dives/3.02-sglang.md) | draft | 6 |
-| 3.3 | [TensorRT-LLM](../docs/part-3-frameworks/deep-dives/3.03-tensorrt-llm.md) | draft | 6 |
-| 3.4 | [NVIDIA Dynamo](../docs/part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md) | draft | 6 |
-| 3.5 | [llm-d and Kubernetes-based serving](../docs/part-3-frameworks/deep-dives/3.05-llm-d.md) | draft | 6 |
-| 3.6 | [The cache layer: LMCache, Mooncake and others](../docs/part-3-frameworks/deep-dives/3.06-cache-layer.md) | draft | 6 |
-| 3.7 | [llama.cpp, ggml and the local stack](../docs/part-3-frameworks/deep-dives/3.07-llama-cpp-local.md) | draft | 6 |
+| 3.2 | [SGLang](../docs/part-3-frameworks/deep-dives/3.02-sglang.md) | finished | 6 |
+| 3.3 | [TensorRT-LLM](../docs/part-3-frameworks/deep-dives/3.03-tensorrt-llm.md) | finished | 6 |
+| 3.4 | [NVIDIA Dynamo](../docs/part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md) | finished | 6 |
+| 3.5 | [llm-d and Kubernetes-based serving](../docs/part-3-frameworks/deep-dives/3.05-llm-d.md) | finished | 6 |
+| 3.6 | [The cache layer: LMCache, Mooncake and others](../docs/part-3-frameworks/deep-dives/3.06-cache-layer.md) | finished | 6 |
+| 3.7 | [llama.cpp, ggml and the local stack](../docs/part-3-frameworks/deep-dives/3.07-llama-cpp-local.md) | finished | 6 |
 | 3.8 | Compilers and graph optimization | planned | 7 |
 | 3.9 | Kernels and kernel languages | planned | 7 |
 | 3.10 | Optimization toolkits | planned | 7 |
@@ -99,7 +99,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 3.14 | One framework, many chips | planned | 7 |
 | 3.15 | Framework comparison and selection guide | planned | 7 |
 | 3.16 | Measuring and debugging performance | planned | 7 |
-| 3.17 | [Build a tiny inference engine](../docs/part-3-frameworks/3.17-tiny-engine.md) | draft | 6 |
+| 3.17 | [Build a tiny inference engine](../docs/part-3-frameworks/3.17-tiny-engine.md) | finished | 6 |
 | 3.18 | Hardware in one short chapter | planned | 7 |
 | 3.19.1 | vLLM: from university project to serving engine | planned | 7 |
 | 3.19.2 | SGLang: from prompt language to serving engine | planned | 7 |
