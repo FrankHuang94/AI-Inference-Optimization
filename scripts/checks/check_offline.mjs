@@ -16,8 +16,8 @@ async function worker() {            // four at a time, each page in a context o
     const all = await p.$$('button'), many = all.length > 100;
     if (many && share === 0) jobs.unshift([f, width, 1], [f, width, 2], [f, width, 3]);
     for (const el of all.filter((_, i) => !many || i % 4 === share)) { await el.click(); clicks++; }
-    const t = await p.evaluate(() => document.body.innerText);
-    if (/NaN|undefined|Infinity/.test(t)) errs.push('shows NaN, undefined or Infinity');
+    const t = await p.evaluate(() => { let s = document.body.innerText; for (const n of new Set([...document.querySelectorAll('[data-i]')].map(q => q.textContent).filter(n => /Infinity/.test(n)))) s = s.replaceAll(n, ''); return s; });      // one company is called Infinity
+    if (/NaN|undefined|Infinity|∞/.test(t)) errs.push('shows NaN, undefined or an infinite number');
     if (await p.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) errs.push(`scrolls sideways at ${width}px`);
     await ctx.close();
   }

@@ -41,7 +41,7 @@ def crowd():
     co = K.rows("companies.csv"); n = Counter(GROUP[c["group"]][0] for c in co); assert sum(n.values()) == len(co)
     gone = Counter(GROUP[c["group"]][0] for c in co if c["status"] in ("acquired", "closed", "acquisition_pending", "license_and_hire", "subsidiary"))
     order = [k for k, _ in n.most_common()]
-    fig, ax = K.figure("Most companies crowd into one layer: selling the service", f"Companies in this repo's database today, by layer. {len(co)} so far, of about 150 planned.", h=4.7, left=.27, bottom=.15, right=.95, top=.76)
+    fig, ax = K.figure("Most companies crowd into one layer: selling the service", f"The {len(co)} companies in this repo's database, by layer", h=4.7, left=.27, bottom=.15, right=.95, top=.76)
     for i, k in enumerate(order[::-1]):
         a, g = n[k] - gone[k], gone[k]
         ax.barh(i, a, height=.56, color=C.INK2); ax.barh(i, g, left=a, height=.56, color=C.WAIT); ax.text(n[k] + .3, i, str(n[k]), va="center", fontweight="bold")
