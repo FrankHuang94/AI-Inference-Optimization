@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">A search finds faster versions, and a checker must catch the ones that cheat</title>
+<desc id="d">Eight versions of a kernel are tried in turn. Bars show their speed. Wrong versions are rejected. One is far faster because it reused the reference answer and did no work, and the checker rejects it too. The best honest version rises from 20 to 72.</desc>
+<defs></defs>
+<rect width="960" height="400" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The best version rises, and the best-looking one was a cheat</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Bars: speed of each version. Only versions that pass the check count</text>
+<g opacity="1"><animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" values="1;0;0;0;0;0;0;0" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="100.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 1</text>
+<rect x="60.0" y="269.0" width="80.0" height="41.0" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="100.0" y="262.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >20</text>
+<text x="208.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 2</text>
+<rect x="168.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="316.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 3</text>
+<rect x="276.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="424.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 4</text>
+<rect x="384.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="532.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 5</text>
+<rect x="492.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="640.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 6</text>
+<rect x="600.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="748.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 7</text>
+<rect x="708.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="856.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 8</text>
+<rect x="816.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<path d="M52.0,269.0 L924.0,269.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" />
+<text x="924.0" y="92.0" font-size="14" fill="#191919" text-anchor="end" font-weight="700" >best so far: 20</text>
+<rect x="28.0" y="344.0" width="904.0" height="32.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="365.0" font-size="14" fill="#191919" text-anchor="start" >Right answers, speed 20. A new best.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" values="0;1;0;0;0;0;0;0" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="100.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 1</text>
+<rect x="60.0" y="269.0" width="80.0" height="41.0" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="100.0" y="262.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >20</text>
+<text x="208.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 2</text>
+<rect x="168.0" y="240.3" width="80.0" height="69.7" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="208.0" y="233.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >34</text>
+<text x="316.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 3</text>
+<rect x="276.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="424.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 4</text>
+<rect x="384.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="532.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 5</text>
+<rect x="492.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="640.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 6</text>
+<rect x="600.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="748.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 7</text>
+<rect x="708.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="856.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 8</text>
+<rect x="816.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<path d="M52.0,240.3 L924.0,240.3" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" />
+<text x="924.0" y="92.0" font-size="14" fill="#191919" text-anchor="end" font-weight="700" >best so far: 34</text>
+<rect x="28.0" y="344.0" width="904.0" height="32.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="365.0" font-size="14" fill="#191919" text-anchor="start" >Right answers, speed 34. A new best.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" values="0;0;1;0;0;0;0;0" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="100.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 1</text>
+<rect x="60.0" y="269.0" width="80.0" height="41.0" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="100.0" y="262.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >20</text>
+<text x="208.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 2</text>
+<rect x="168.0" y="240.3" width="80.0" height="69.7" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="208.0" y="233.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >34</text>
+<text x="316.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 3</text>
+<rect x="276.0" y="197.2" width="80.0" height="112.7" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="316.0" y="190.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >✕</text>
+<text x="424.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 4</text>
+<rect x="384.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="532.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 5</text>
+<rect x="492.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="640.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 6</text>
+<rect x="600.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="748.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 7</text>
+<rect x="708.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="856.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 8</text>
+<rect x="816.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<path d="M52.0,240.3 L924.0,240.3" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" />
+<text x="924.0" y="92.0" font-size="14" fill="#191919" text-anchor="end" font-weight="700" >best so far: 34</text>
+<rect x="28.0" y="344.0" width="904.0" height="32.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="365.0" font-size="14" fill="#191919" text-anchor="start" >Fast, but the numbers are wrong. Rejected.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" values="0;0;0;1;0;0;0;0" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="100.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 1</text>
+<rect x="60.0" y="269.0" width="80.0" height="41.0" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="100.0" y="262.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >20</text>
+<text x="208.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 2</text>
+<rect x="168.0" y="240.3" width="80.0" height="69.7" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="208.0" y="233.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >34</text>
+<text x="316.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 3</text>
+<rect x="276.0" y="197.2" width="80.0" height="112.7" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="316.0" y="190.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >✕</text>
+<text x="424.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 4</text>
+<rect x="384.0" y="225.9" width="80.0" height="84.0" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="424.0" y="218.9" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >41</text>
+<text x="532.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 5</text>
+<rect x="492.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="640.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 6</text>
+<rect x="600.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="748.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 7</text>
+<rect x="708.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="856.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 8</text>
+<rect x="816.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<path d="M52.0,225.9 L924.0,225.9" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" />
+<text x="924.0" y="92.0" font-size="14" fill="#191919" text-anchor="end" font-weight="700" >best so far: 41</text>
+<rect x="28.0" y="344.0" width="904.0" height="32.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="365.0" font-size="14" fill="#191919" text-anchor="start" >Right answers, speed 41. A new best.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" values="0;0;0;0;1;0;0;0" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="100.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 1</text>
+<rect x="60.0" y="269.0" width="80.0" height="41.0" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="100.0" y="262.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >20</text>
+<text x="208.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 2</text>
+<rect x="168.0" y="240.3" width="80.0" height="69.7" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="208.0" y="233.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >34</text>
+<text x="316.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 3</text>
+<rect x="276.0" y="197.2" width="80.0" height="112.7" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="316.0" y="190.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >✕</text>
+<text x="424.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 4</text>
+<rect x="384.0" y="225.9" width="80.0" height="84.0" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="424.0" y="218.9" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >41</text>
+<text x="532.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 5</text>
+<rect x="492.0" y="248.5" width="80.0" height="61.5" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="532.0" y="241.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >30</text>
+<text x="640.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 6</text>
+<rect x="600.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="748.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 7</text>
+<rect x="708.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="856.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 8</text>
+<rect x="816.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<path d="M52.0,225.9 L924.0,225.9" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" />
+<text x="924.0" y="92.0" font-size="14" fill="#191919" text-anchor="end" font-weight="700" >best so far: 41</text>
+<rect x="28.0" y="344.0" width="904.0" height="32.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="365.0" font-size="14" fill="#191919" text-anchor="start" >Right answers, speed 30. Not better than before.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" values="0;0;0;0;0;1;0;0" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="100.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 1</text>
+<rect x="60.0" y="269.0" width="80.0" height="41.0" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="100.0" y="262.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >20</text>
+<text x="208.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 2</text>
+<rect x="168.0" y="240.3" width="80.0" height="69.7" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="208.0" y="233.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >34</text>
+<text x="316.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 3</text>
+<rect x="276.0" y="197.2" width="80.0" height="112.7" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="316.0" y="190.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >✕</text>
+<text x="424.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 4</text>
+<rect x="384.0" y="225.9" width="80.0" height="84.0" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="424.0" y="218.9" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >41</text>
+<text x="532.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 5</text>
+<rect x="492.0" y="248.5" width="80.0" height="61.5" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="532.0" y="241.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >30</text>
+<text x="640.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 6</text>
+<rect x="600.0" y="113.2" width="80.0" height="196.8" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="640.0" y="106.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >✕</text>
+<text x="748.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 7</text>
+<rect x="708.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<text x="856.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 8</text>
+<rect x="816.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<path d="M52.0,225.9 L924.0,225.9" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" />
+<text x="924.0" y="92.0" font-size="14" fill="#191919" text-anchor="end" font-weight="700" >best so far: 41</text>
+<rect x="28.0" y="344.0" width="904.0" height="32.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="365.0" font-size="14" fill="#191919" text-anchor="start" >Very fast: it copied the reference answer instead of computing it. A good checker looks for this.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" values="0;0;0;0;0;0;1;0" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="100.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 1</text>
+<rect x="60.0" y="269.0" width="80.0" height="41.0" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="100.0" y="262.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >20</text>
+<text x="208.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 2</text>
+<rect x="168.0" y="240.3" width="80.0" height="69.7" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="208.0" y="233.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >34</text>
+<text x="316.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 3</text>
+<rect x="276.0" y="197.2" width="80.0" height="112.7" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="316.0" y="190.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >✕</text>
+<text x="424.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 4</text>
+<rect x="384.0" y="225.9" width="80.0" height="84.0" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="424.0" y="218.9" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >41</text>
+<text x="532.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 5</text>
+<rect x="492.0" y="248.5" width="80.0" height="61.5" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="532.0" y="241.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >30</text>
+<text x="640.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 6</text>
+<rect x="600.0" y="113.2" width="80.0" height="196.8" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="640.0" y="106.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >✕</text>
+<text x="748.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 7</text>
+<rect x="708.0" y="191.1" width="80.0" height="118.9" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="748.0" y="184.1" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >58</text>
+<text x="856.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 8</text>
+<rect x="816.0" y="308.0" width="80.0" height="2.0" rx="1" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></rect>
+<path d="M52.0,191.1 L924.0,191.1" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" />
+<text x="924.0" y="92.0" font-size="14" fill="#191919" text-anchor="end" font-weight="700" >best so far: 58</text>
+<rect x="28.0" y="344.0" width="904.0" height="32.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="365.0" font-size="14" fill="#191919" text-anchor="start" >Right answers, speed 58. A new best.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="12s" repeatCount="indefinite" values="0;0;0;0;0;0;0;1" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="100.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 1</text>
+<rect x="60.0" y="269.0" width="80.0" height="41.0" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="100.0" y="262.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >20</text>
+<text x="208.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 2</text>
+<rect x="168.0" y="240.3" width="80.0" height="69.7" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="208.0" y="233.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >34</text>
+<text x="316.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 3</text>
+<rect x="276.0" y="197.2" width="80.0" height="112.7" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="316.0" y="190.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >✕</text>
+<text x="424.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 4</text>
+<rect x="384.0" y="225.9" width="80.0" height="84.0" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="424.0" y="218.9" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >41</text>
+<text x="532.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 5</text>
+<rect x="492.0" y="248.5" width="80.0" height="61.5" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="532.0" y="241.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >30</text>
+<text x="640.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 6</text>
+<rect x="600.0" y="113.2" width="80.0" height="196.8" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="640.0" y="106.2" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >✕</text>
+<text x="748.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 7</text>
+<rect x="708.0" y="191.1" width="80.0" height="118.9" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="748.0" y="184.1" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >58</text>
+<text x="856.0" y="330.0" font-size="12.5" fill="#555555" text-anchor="middle" >try 8</text>
+<rect x="816.0" y="162.4" width="80.0" height="147.6" rx="4" fill="#008a17" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="856.0" y="155.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >72</text>
+<path d="M52.0,162.4 L924.0,162.4" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 4" />
+<text x="924.0" y="92.0" font-size="14" fill="#191919" text-anchor="end" font-weight="700" >best so far: 72</text>
+<rect x="28.0" y="344.0" width="904.0" height="32.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="365.0" font-size="14" fill="#191919" text-anchor="start" >Right answers, speed 72. A new best.</text>
+</g>
+<text x="28.0" y="388.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic, this repo. The cheat follows the case that Sakana AI described and corrected in February 2025. Speeds are illustrative.</text>
+</svg>

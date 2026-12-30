@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 392" width="960" height="392" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">A cascade answers with the small model and passes on what it is unsure about</title>
+<desc id="d">Four questions arrive one by one. The small model answers each. A check accepts three answers. One is judged weak and goes to the large model. The meter shows the money spent against always using the large model.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker><marker id="a008a17" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008a17"/></marker><marker id="aec4647" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ec4647"/></marker></defs>
+<rect width="960" height="392" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Try the small model, check, and pay for the large one only when needed</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Cost: small model 1, large model 10. The check is free here, which real checks are not</text>
+<g opacity="1"><animate attributeName="opacity" calcMode="discrete" dur="11.7s" repeatCount="indefinite" values="1;0;0;0;0;0;0;0;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="28.0" y="150.0" width="170.0" height="60.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="113.0" y="174.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Translate a menu</text>
+<text x="113.0" y="193.9" font-size="12" fill="#555555" text-anchor="middle" >question 1 of 4</text>
+<rect x="250.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="325.0" y="174.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Small model</text>
+<text x="325.0" y="194.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 1</text>
+<path d="M200.0,180.0 L247.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="452.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="527.0" y="184.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Check</text>
+<path d="M402.0,180.0 L449.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="700.0" y="90.0" width="200.0" height="56.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" stroke-dasharray="5 4" ></rect>
+<text x="800.0" y="112.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Large model</text>
+<text x="800.0" y="132.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 10</text>
+<rect x="700.0" y="214.0" width="200.0" height="56.0" rx="8" fill="#ffffff" stroke="#008a17" stroke-width="1.6" stroke-dasharray="5 4" ></rect>
+<text x="800.0" y="246.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Answer to the user</text>
+<text x="28.0" y="306.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >spent 1</text>
+<rect x="110.0" y="293.0" width="17.0" height="18.0" rx="4" fill="#f47230" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="336.0" font-size="13" fill="#191919" text-anchor="start" >all large 10</text>
+<rect x="110.0" y="323.0" width="170.0" height="18.0" rx="4" fill="#fdeadf" stroke="#f47230" stroke-width="1.2" ></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="11.7s" repeatCount="indefinite" values="0;1;0;0;0;0;0;0;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="28.0" y="150.0" width="170.0" height="60.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="113.0" y="174.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Translate a menu</text>
+<text x="113.0" y="193.9" font-size="12" fill="#555555" text-anchor="middle" >question 1 of 4</text>
+<rect x="250.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="325.0" y="174.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Small model</text>
+<text x="325.0" y="194.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 1</text>
+<path d="M200.0,180.0 L247.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="452.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="527.0" y="174.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Check</text>
+<text x="527.0" y="194.4" font-size="12.5" fill="#555555" text-anchor="middle" >✓ good enough</text>
+<path d="M402.0,180.0 L449.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="700.0" y="90.0" width="200.0" height="56.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" stroke-dasharray="5 4" ></rect>
+<text x="800.0" y="112.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Large model</text>
+<text x="800.0" y="132.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 10</text>
+<rect x="700.0" y="214.0" width="200.0" height="56.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="800.0" y="246.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Answer to the user</text>
+<path d="M604,180 C650,180 650,242 697,242" fill="none" stroke="#008a17" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<text x="28.0" y="306.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >spent 1</text>
+<rect x="110.0" y="293.0" width="17.0" height="18.0" rx="4" fill="#f47230" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="336.0" font-size="13" fill="#191919" text-anchor="start" >all large 10</text>
+<rect x="110.0" y="323.0" width="170.0" height="18.0" rx="4" fill="#fdeadf" stroke="#f47230" stroke-width="1.2" ></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="11.7s" repeatCount="indefinite" values="0;0;1;0;0;0;0;0;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="28.0" y="150.0" width="170.0" height="60.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="113.0" y="174.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Sum up an email</text>
+<text x="113.0" y="193.9" font-size="12" fill="#555555" text-anchor="middle" >question 2 of 4</text>
+<rect x="250.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="325.0" y="174.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Small model</text>
+<text x="325.0" y="194.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 1</text>
+<path d="M200.0,180.0 L247.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="452.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="527.0" y="184.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Check</text>
+<path d="M402.0,180.0 L449.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="700.0" y="90.0" width="200.0" height="56.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" stroke-dasharray="5 4" ></rect>
+<text x="800.0" y="112.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Large model</text>
+<text x="800.0" y="132.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 10</text>
+<rect x="700.0" y="214.0" width="200.0" height="56.0" rx="8" fill="#ffffff" stroke="#008a17" stroke-width="1.6" stroke-dasharray="5 4" ></rect>
+<text x="800.0" y="246.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Answer to the user</text>
+<text x="28.0" y="306.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >spent 2</text>
+<rect x="110.0" y="293.0" width="34.0" height="18.0" rx="4" fill="#f47230" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="336.0" font-size="13" fill="#191919" text-anchor="start" >all large 20</text>
+<rect x="110.0" y="323.0" width="340.0" height="18.0" rx="4" fill="#fdeadf" stroke="#f47230" stroke-width="1.2" ></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="11.7s" repeatCount="indefinite" values="0;0;0;1;0;0;0;0;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="28.0" y="150.0" width="170.0" height="60.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="113.0" y="174.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Sum up an email</text>
+<text x="113.0" y="193.9" font-size="12" fill="#555555" text-anchor="middle" >question 2 of 4</text>
+<rect x="250.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="325.0" y="174.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Small model</text>
+<text x="325.0" y="194.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 1</text>
+<path d="M200.0,180.0 L247.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="452.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="527.0" y="174.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Check</text>
+<text x="527.0" y="194.4" font-size="12.5" fill="#555555" text-anchor="middle" >✓ good enough</text>
+<path d="M402.0,180.0 L449.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="700.0" y="90.0" width="200.0" height="56.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" stroke-dasharray="5 4" ></rect>
+<text x="800.0" y="112.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Large model</text>
+<text x="800.0" y="132.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 10</text>
+<rect x="700.0" y="214.0" width="200.0" height="56.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="800.0" y="246.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Answer to the user</text>
+<path d="M604,180 C650,180 650,242 697,242" fill="none" stroke="#008a17" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<text x="28.0" y="306.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >spent 2</text>
+<rect x="110.0" y="293.0" width="34.0" height="18.0" rx="4" fill="#f47230" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="336.0" font-size="13" fill="#191919" text-anchor="start" >all large 20</text>
+<rect x="110.0" y="323.0" width="340.0" height="18.0" rx="4" fill="#fdeadf" stroke="#f47230" stroke-width="1.2" ></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="11.7s" repeatCount="indefinite" values="0;0;0;0;1;0;0;0;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="28.0" y="150.0" width="170.0" height="60.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="113.0" y="174.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Prove a theorem</text>
+<text x="113.0" y="193.9" font-size="12" fill="#555555" text-anchor="middle" >question 3 of 4</text>
+<rect x="250.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="325.0" y="174.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Small model</text>
+<text x="325.0" y="194.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 1</text>
+<path d="M200.0,180.0 L247.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="452.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="527.0" y="184.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Check</text>
+<path d="M402.0,180.0 L449.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="700.0" y="90.0" width="200.0" height="56.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" stroke-dasharray="5 4" ></rect>
+<text x="800.0" y="112.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Large model</text>
+<text x="800.0" y="132.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 10</text>
+<rect x="700.0" y="214.0" width="200.0" height="56.0" rx="8" fill="#ffffff" stroke="#008a17" stroke-width="1.6" stroke-dasharray="5 4" ></rect>
+<text x="800.0" y="246.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Answer to the user</text>
+<text x="28.0" y="306.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >spent 3</text>
+<rect x="110.0" y="293.0" width="51.0" height="18.0" rx="4" fill="#f47230" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="336.0" font-size="13" fill="#191919" text-anchor="start" >all large 30</text>
+<rect x="110.0" y="323.0" width="510.0" height="18.0" rx="4" fill="#fdeadf" stroke="#f47230" stroke-width="1.2" ></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="11.7s" repeatCount="indefinite" values="0;0;0;0;0;1;0;0;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="28.0" y="150.0" width="170.0" height="60.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="113.0" y="174.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Prove a theorem</text>
+<text x="113.0" y="193.9" font-size="12" fill="#555555" text-anchor="middle" >question 3 of 4</text>
+<rect x="250.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="325.0" y="174.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Small model</text>
+<text x="325.0" y="194.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 1</text>
+<path d="M200.0,180.0 L247.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="452.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.6" ></rect>
+<text x="527.0" y="174.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Check</text>
+<text x="527.0" y="194.4" font-size="12.5" fill="#555555" text-anchor="middle" >✕ not sure</text>
+<path d="M402.0,180.0 L449.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="700.0" y="90.0" width="200.0" height="56.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" stroke-dasharray="5 4" ></rect>
+<text x="800.0" y="112.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Large model</text>
+<text x="800.0" y="132.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 10</text>
+<rect x="700.0" y="214.0" width="200.0" height="56.0" rx="8" fill="#ffffff" stroke="#008a17" stroke-width="1.6" stroke-dasharray="5 4" ></rect>
+<text x="800.0" y="246.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Answer to the user</text>
+<text x="28.0" y="306.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >spent 3</text>
+<rect x="110.0" y="293.0" width="51.0" height="18.0" rx="4" fill="#f47230" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="336.0" font-size="13" fill="#191919" text-anchor="start" >all large 30</text>
+<rect x="110.0" y="323.0" width="510.0" height="18.0" rx="4" fill="#fdeadf" stroke="#f47230" stroke-width="1.2" ></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="11.7s" repeatCount="indefinite" values="0;0;0;0;0;0;1;0;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="28.0" y="150.0" width="170.0" height="60.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="113.0" y="174.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Prove a theorem</text>
+<text x="113.0" y="193.9" font-size="12" fill="#555555" text-anchor="middle" >question 3 of 4</text>
+<rect x="250.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="325.0" y="174.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Small model</text>
+<text x="325.0" y="194.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 1</text>
+<path d="M200.0,180.0 L247.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="452.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.6" ></rect>
+<text x="527.0" y="174.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Check</text>
+<text x="527.0" y="194.4" font-size="12.5" fill="#555555" text-anchor="middle" >✕ not sure</text>
+<path d="M402.0,180.0 L449.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="700.0" y="90.0" width="200.0" height="56.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="800.0" y="112.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Large model</text>
+<text x="800.0" y="132.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 10</text>
+<rect x="700.0" y="214.0" width="200.0" height="56.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="800.0" y="246.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Answer to the user</text>
+<path d="M604,180 C650,180 650,118 697,118" fill="none" stroke="#ec4647" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#aec4647)" />
+<path d="M800.0,148.0 L800.0,211.0" fill="none" stroke="#008a17" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<text x="28.0" y="306.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >spent 13</text>
+<rect x="110.0" y="293.0" width="221.0" height="18.0" rx="4" fill="#f47230" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="336.0" font-size="13" fill="#191919" text-anchor="start" >all large 30</text>
+<rect x="110.0" y="323.0" width="510.0" height="18.0" rx="4" fill="#fdeadf" stroke="#f47230" stroke-width="1.2" ></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="11.7s" repeatCount="indefinite" values="0;0;0;0;0;0;0;1;0" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="28.0" y="150.0" width="170.0" height="60.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="113.0" y="174.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Fix a typo</text>
+<text x="113.0" y="193.9" font-size="12" fill="#555555" text-anchor="middle" >question 4 of 4</text>
+<rect x="250.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="325.0" y="174.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Small model</text>
+<text x="325.0" y="194.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 1</text>
+<path d="M200.0,180.0 L247.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="452.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="527.0" y="184.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Check</text>
+<path d="M402.0,180.0 L449.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="700.0" y="90.0" width="200.0" height="56.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" stroke-dasharray="5 4" ></rect>
+<text x="800.0" y="112.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Large model</text>
+<text x="800.0" y="132.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 10</text>
+<rect x="700.0" y="214.0" width="200.0" height="56.0" rx="8" fill="#ffffff" stroke="#008a17" stroke-width="1.6" stroke-dasharray="5 4" ></rect>
+<text x="800.0" y="246.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Answer to the user</text>
+<text x="28.0" y="306.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >spent 14</text>
+<rect x="110.0" y="293.0" width="238.0" height="18.0" rx="4" fill="#f47230" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="336.0" font-size="13" fill="#191919" text-anchor="start" >all large 40</text>
+<rect x="110.0" y="323.0" width="680.0" height="18.0" rx="4" fill="#fdeadf" stroke="#f47230" stroke-width="1.2" ></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="11.7s" repeatCount="indefinite" values="0;0;0;0;0;0;0;0;1" keyTimes="0.00000;0.11111;0.22222;0.33333;0.44444;0.55556;0.66667;0.77778;0.88889"/>
+<rect x="28.0" y="150.0" width="170.0" height="60.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="113.0" y="174.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Fix a typo</text>
+<text x="113.0" y="193.9" font-size="12" fill="#555555" text-anchor="middle" >question 4 of 4</text>
+<rect x="250.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="325.0" y="174.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Small model</text>
+<text x="325.0" y="194.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 1</text>
+<path d="M200.0,180.0 L247.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="452.0" y="150.0" width="150.0" height="60.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="527.0" y="174.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Check</text>
+<text x="527.0" y="194.4" font-size="12.5" fill="#555555" text-anchor="middle" >✓ good enough</text>
+<path d="M402.0,180.0 L449.0,180.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="700.0" y="90.0" width="200.0" height="56.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" stroke-dasharray="5 4" ></rect>
+<text x="800.0" y="112.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Large model</text>
+<text x="800.0" y="132.4" font-size="12.5" fill="#555555" text-anchor="middle" >cost 10</text>
+<rect x="700.0" y="214.0" width="200.0" height="56.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="800.0" y="246.6" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Answer to the user</text>
+<path d="M604,180 C650,180 650,242 697,242" fill="none" stroke="#008a17" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<text x="28.0" y="306.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >spent 14</text>
+<rect x="110.0" y="293.0" width="238.0" height="18.0" rx="4" fill="#f47230" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="336.0" font-size="13" fill="#191919" text-anchor="start" >all large 40</text>
+<rect x="110.0" y="323.0" width="680.0" height="18.0" rx="4" fill="#fdeadf" stroke="#f47230" stroke-width="1.2" ></rect>
+</g>
+<text x="28.0" y="380.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic of a cascade after FrugalGPT (arXiv 2305.05176, May 2023). Questions and prices are illustrative.</text>
+</svg>

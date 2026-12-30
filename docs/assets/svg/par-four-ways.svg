@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Four ways to divide one model over four chips</title>
+<desc id="d">One chip cannot hold the model. Copies: each of four machines holds everything. Tensor parallel: every layer is cut into four parts. Pipeline: each chip holds a quarter of the layers. Expert parallel: shared layers everywhere, experts spread out.</desc>
+<defs></defs>
+<rect width="960" height="430" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >One model, four chips, four ways to cut it</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Rows are layers. Color shows which chip holds the part. Under each drawing: what must travel between chips</text>
+<rect x="28.0" y="80.0" width="211.0" height="290.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="133.5" y="104.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Before: one chip</text>
+<text x="133.5" y="122.0" font-size="12" fill="#555555" text-anchor="middle" >the model does not fit, or is slow</text>
+<rect x="48.0" y="138.0" width="171.0" height="18.0" rx="3" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="48.0" y="160.0" width="171.0" height="18.0" rx="3" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="48.0" y="182.0" width="171.0" height="18.0" rx="3" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="48.0" y="204.0" width="171.0" height="18.0" rx="3" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="48.0" y="226.0" width="171.0" height="18.0" rx="3" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="48.0" y="248.0" width="171.0" height="18.0" rx="3" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="48.0" y="270.0" width="171.0" height="18.0" rx="3" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<rect x="48.0" y="292.0" width="171.0" height="18.0" rx="3" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
+<text x="133.5" y="334.0" font-size="12" fill="#555555" text-anchor="middle" >between chips:</text>
+<text x="133.5" y="352.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >nothing</text>
+<rect x="259.0" y="80.0" width="211.0" height="290.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="364.5" y="104.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Cut every layer</text>
+<text x="364.5" y="122.0" font-size="12" fill="#555555" text-anchor="middle" >tensor parallel</text>
+<rect x="279.0" y="138.0" width="41.0" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="322.2" y="138.0" width="41.0" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="365.4" y="138.0" width="41.0" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="408.6" y="138.0" width="41.0" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="279.0" y="160.0" width="41.0" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="322.2" y="160.0" width="41.0" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="365.4" y="160.0" width="41.0" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="408.6" y="160.0" width="41.0" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="279.0" y="182.0" width="41.0" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="322.2" y="182.0" width="41.0" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="365.4" y="182.0" width="41.0" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="408.6" y="182.0" width="41.0" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="279.0" y="204.0" width="41.0" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="322.2" y="204.0" width="41.0" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="365.4" y="204.0" width="41.0" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="408.6" y="204.0" width="41.0" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="279.0" y="226.0" width="41.0" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="322.2" y="226.0" width="41.0" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="365.4" y="226.0" width="41.0" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="408.6" y="226.0" width="41.0" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="279.0" y="248.0" width="41.0" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="322.2" y="248.0" width="41.0" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="365.4" y="248.0" width="41.0" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="408.6" y="248.0" width="41.0" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="279.0" y="270.0" width="41.0" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="322.2" y="270.0" width="41.0" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="365.4" y="270.0" width="41.0" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="408.6" y="270.0" width="41.0" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="279.0" y="292.0" width="41.0" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="322.2" y="292.0" width="41.0" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="365.4" y="292.0" width="41.0" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="408.6" y="292.0" width="41.0" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<text x="364.5" y="334.0" font-size="12" fill="#555555" text-anchor="middle" >between chips:</text>
+<text x="364.5" y="352.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >sums, twice in each layer</text>
+<rect x="490.0" y="80.0" width="211.0" height="290.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="595.5" y="104.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Cut between layers</text>
+<text x="595.5" y="122.0" font-size="12" fill="#555555" text-anchor="middle" >pipeline parallel</text>
+<rect x="510.0" y="138.0" width="171.0" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="510.0" y="160.0" width="171.0" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="510.0" y="182.0" width="171.0" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="510.0" y="204.0" width="171.0" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="510.0" y="226.0" width="171.0" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="510.0" y="248.0" width="171.0" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="510.0" y="270.0" width="171.0" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="510.0" y="292.0" width="171.0" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<text x="595.5" y="334.0" font-size="12" fill="#555555" text-anchor="middle" >between chips:</text>
+<text x="595.5" y="352.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >one handover between stages</text>
+<rect x="721.0" y="80.0" width="211.0" height="290.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="826.5" y="104.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Spread the experts</text>
+<text x="826.5" y="122.0" font-size="12" fill="#555555" text-anchor="middle" >expert parallel</text>
+<rect x="741.0" y="138.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#0b4a94" stroke-width="1.6" ></rect>
+<rect x="784.2" y="138.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<rect x="827.4" y="138.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#7fb4ef" stroke-width="1.6" ></rect>
+<rect x="870.6" y="138.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#c3dcf8" stroke-width="1.6" ></rect>
+<rect x="741.0" y="160.0" width="19.6" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="762.6" y="160.0" width="19.6" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="784.2" y="160.0" width="19.6" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="805.8" y="160.0" width="19.6" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="827.4" y="160.0" width="19.6" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="849.0" y="160.0" width="19.6" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="870.6" y="160.0" width="19.6" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="892.2" y="160.0" width="19.6" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="741.0" y="182.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#0b4a94" stroke-width="1.6" ></rect>
+<rect x="784.2" y="182.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<rect x="827.4" y="182.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#7fb4ef" stroke-width="1.6" ></rect>
+<rect x="870.6" y="182.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#c3dcf8" stroke-width="1.6" ></rect>
+<rect x="741.0" y="204.0" width="19.6" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="762.6" y="204.0" width="19.6" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="784.2" y="204.0" width="19.6" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="805.8" y="204.0" width="19.6" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="827.4" y="204.0" width="19.6" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="849.0" y="204.0" width="19.6" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="870.6" y="204.0" width="19.6" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="892.2" y="204.0" width="19.6" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="741.0" y="226.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#0b4a94" stroke-width="1.6" ></rect>
+<rect x="784.2" y="226.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<rect x="827.4" y="226.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#7fb4ef" stroke-width="1.6" ></rect>
+<rect x="870.6" y="226.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#c3dcf8" stroke-width="1.6" ></rect>
+<rect x="741.0" y="248.0" width="19.6" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="762.6" y="248.0" width="19.6" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="784.2" y="248.0" width="19.6" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="805.8" y="248.0" width="19.6" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="827.4" y="248.0" width="19.6" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="849.0" y="248.0" width="19.6" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="870.6" y="248.0" width="19.6" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="892.2" y="248.0" width="19.6" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="741.0" y="270.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#0b4a94" stroke-width="1.6" ></rect>
+<rect x="784.2" y="270.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<rect x="827.4" y="270.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#7fb4ef" stroke-width="1.6" ></rect>
+<rect x="870.6" y="270.0" width="41.0" height="18.0" rx="3" fill="#ffffff" stroke="#c3dcf8" stroke-width="1.6" ></rect>
+<rect x="741.0" y="292.0" width="19.6" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="762.6" y="292.0" width="19.6" height="18.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<rect x="784.2" y="292.0" width="19.6" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="805.8" y="292.0" width="19.6" height="18.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="827.4" y="292.0" width="19.6" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="849.0" y="292.0" width="19.6" height="18.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<rect x="870.6" y="292.0" width="19.6" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="892.2" y="292.0" width="19.6" height="18.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<text x="826.5" y="334.0" font-size="12" fill="#555555" text-anchor="middle" >between chips:</text>
+<text x="826.5" y="352.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >each token goes to its expert</text>
+<rect x="28.0" y="384.0" width="12.0" height="12.0" rx="3" fill="#0b4a94" stroke="none" stroke-width="1.5" ></rect>
+<text x="46.0" y="394.0" font-size="12.5" fill="#555555" text-anchor="start" >chip 1</text>
+<rect x="102.3" y="384.0" width="12.0" height="12.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="120.3" y="394.0" font-size="12.5" fill="#555555" text-anchor="start" >chip 2</text>
+<rect x="176.7" y="384.0" width="12.0" height="12.0" rx="3" fill="#7fb4ef" stroke="none" stroke-width="1.5" ></rect>
+<text x="194.7" y="394.0" font-size="12.5" fill="#555555" text-anchor="start" >chip 3</text>
+<rect x="251.0" y="384.0" width="12.0" height="12.0" rx="3" fill="#c3dcf8" stroke="none" stroke-width="1.5" ></rect>
+<text x="269.0" y="394.0" font-size="12.5" fill="#555555" text-anchor="start" >chip 4</text>
+<text x="380.0" y="394.0" font-size="12.5" fill="#555555" text-anchor="start" >White with a colored edge: small shared layers, a copy on every chip</text>
+<text x="28.0" y="418.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic after Megatron-LM (2019), GPipe (2018), GShard (2020) and Pope et al. (2022).</text>
+</svg>

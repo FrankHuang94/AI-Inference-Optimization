@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">One busy expert holds up everyone, and a second copy fixes it</title>
+<desc id="d">Four chips hold two experts each. First the work is even. Then the topic of the traffic changes and expert 3 gets most tokens, so all chips wait for one. A copy of expert 3 is placed on the least busy chip and the work is even again.</desc>
+<defs></defs>
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The slowest expert sets the pace, so popular experts get copies</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Bar height: tokens for each chip in one step. All chips must finish before the next step can start</text>
+<g opacity="1"><animate attributeName="opacity" calcMode="discrete" dur="11s" repeatCount="indefinite" values="1;0;0;0;0" keyTimes="0.00000;0.20000;0.40000;0.60000;0.80000"/>
+<path d="M52.0,319.0 L228.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="60.0" y="263.0" width="160.0" height="54.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="140.0" y="295.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 1: 4</text>
+<rect x="60.0" y="207.0" width="160.0" height="54.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="140.0" y="239.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 2: 4</text>
+<text x="140.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 1</text>
+<path d="M272.0,319.0 L448.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="280.0" y="263.0" width="160.0" height="54.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="360.0" y="295.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 3: 4</text>
+<rect x="280.0" y="207.0" width="160.0" height="54.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="360.0" y="239.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 4: 4</text>
+<text x="360.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 2</text>
+<path d="M492.0,319.0 L668.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="500.0" y="263.0" width="160.0" height="54.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="580.0" y="295.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 5: 4</text>
+<rect x="500.0" y="207.0" width="160.0" height="54.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="580.0" y="239.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 6: 4</text>
+<text x="580.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 3</text>
+<path d="M712.0,319.0 L888.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="720.0" y="263.0" width="160.0" height="54.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="800.0" y="295.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 7: 4</text>
+<rect x="720.0" y="207.0" width="160.0" height="54.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="800.0" y="239.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 8: 4</text>
+<text x="800.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 4</text>
+<rect x="28.0" y="350.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="372.0" font-size="14" fill="#191919" text-anchor="start" >Even traffic. Every chip has 8 tokens, and all finish together.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="11s" repeatCount="indefinite" values="0;1;0;0;0" keyTimes="0.00000;0.20000;0.40000;0.60000;0.80000"/>
+<path d="M52.0,319.0 L228.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="60.0" y="291.0" width="160.0" height="26.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="140.0" y="309.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 1: 2</text>
+<rect x="60.0" y="249.0" width="160.0" height="40.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="140.0" y="274.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 2: 3</text>
+<text x="140.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 1</text>
+<path d="M272.0,319.0 L448.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="280.0" y="137.0" width="160.0" height="180.0" rx="3" fill="#257de0" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="360.0" y="232.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >expert 3: 13</text>
+<rect x="280.0" y="109.0" width="160.0" height="26.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="360.0" y="127.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 4: 2</text>
+<text x="360.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 2</text>
+<path d="M492.0,319.0 L668.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="500.0" y="277.0" width="160.0" height="40.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="580.0" y="302.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 5: 3</text>
+<rect x="500.0" y="221.0" width="160.0" height="54.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="580.0" y="253.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 6: 4</text>
+<text x="580.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 3</text>
+<path d="M712.0,319.0 L888.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="720.0" y="277.0" width="160.0" height="40.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="800.0" y="302.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 7: 3</text>
+<rect x="720.0" y="249.0" width="160.0" height="26.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="800.0" y="267.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 8: 2</text>
+<text x="800.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 4</text>
+<rect x="28.0" y="350.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="372.0" font-size="14" fill="#191919" text-anchor="start" >Many users now ask about code, and expert 3 is the one that knows it.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="11s" repeatCount="indefinite" values="0;0;1;0;0" keyTimes="0.00000;0.20000;0.40000;0.60000;0.80000"/>
+<path d="M52.0,319.0 L228.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="60.0" y="291.0" width="160.0" height="26.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="140.0" y="309.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 1: 2</text>
+<rect x="60.0" y="249.0" width="160.0" height="40.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="140.0" y="274.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 2: 3</text>
+<rect x="60.0" y="109.0" width="160.0" height="138.0" rx="3" fill="none" stroke="#a9a9a9" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="140.0" y="183.0" font-size="12" fill="#555555" text-anchor="middle" >waiting</text>
+<text x="140.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 1</text>
+<path d="M272.0,319.0 L448.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="280.0" y="137.0" width="160.0" height="180.0" rx="3" fill="#257de0" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="360.0" y="232.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >expert 3: 13</text>
+<rect x="280.0" y="109.0" width="160.0" height="26.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="360.0" y="127.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 4: 2</text>
+<text x="360.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 2</text>
+<path d="M492.0,319.0 L668.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="500.0" y="277.0" width="160.0" height="40.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="580.0" y="302.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 5: 3</text>
+<rect x="500.0" y="221.0" width="160.0" height="54.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="580.0" y="253.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 6: 4</text>
+<rect x="500.0" y="109.0" width="160.0" height="110.0" rx="3" fill="none" stroke="#a9a9a9" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="580.0" y="169.0" font-size="12" fill="#555555" text-anchor="middle" >waiting</text>
+<text x="580.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 3</text>
+<path d="M712.0,319.0 L888.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="720.0" y="277.0" width="160.0" height="40.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="800.0" y="302.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 7: 3</text>
+<rect x="720.0" y="249.0" width="160.0" height="26.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="800.0" y="267.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 8: 2</text>
+<rect x="720.0" y="109.0" width="160.0" height="138.0" rx="3" fill="none" stroke="#a9a9a9" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="800.0" y="183.0" font-size="12" fill="#555555" text-anchor="middle" >waiting</text>
+<text x="800.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 4</text>
+<rect x="28.0" y="350.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="372.0" font-size="14" fill="#191919" text-anchor="start" >Chip 2 needs 15 units of time. The other three wait for it.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="11s" repeatCount="indefinite" values="0;0;0;1;0" keyTimes="0.00000;0.20000;0.40000;0.60000;0.80000"/>
+<path d="M52.0,319.0 L228.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="60.0" y="291.0" width="160.0" height="26.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="140.0" y="309.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 1: 2</text>
+<rect x="60.0" y="249.0" width="160.0" height="40.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="140.0" y="274.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 2: 3</text>
+<rect x="60.0" y="109.0" width="160.0" height="138.0" rx="3" fill="none" stroke="#a9a9a9" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="140.0" y="183.0" font-size="12" fill="#555555" text-anchor="middle" >waiting</text>
+<text x="140.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 1</text>
+<path d="M272.0,319.0 L448.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="280.0" y="137.0" width="160.0" height="180.0" rx="3" fill="#257de0" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="360.0" y="232.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >expert 3: 13</text>
+<rect x="280.0" y="109.0" width="160.0" height="26.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="360.0" y="127.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 4: 2</text>
+<text x="360.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 2</text>
+<path d="M492.0,319.0 L668.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="500.0" y="277.0" width="160.0" height="40.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="580.0" y="302.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 5: 3</text>
+<rect x="500.0" y="221.0" width="160.0" height="54.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="580.0" y="253.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 6: 4</text>
+<rect x="500.0" y="109.0" width="160.0" height="110.0" rx="3" fill="none" stroke="#a9a9a9" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="580.0" y="169.0" font-size="12" fill="#555555" text-anchor="middle" >waiting</text>
+<text x="580.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 3</text>
+<path d="M712.0,319.0 L888.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="720.0" y="277.0" width="160.0" height="40.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="800.0" y="302.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 7: 3</text>
+<rect x="720.0" y="249.0" width="160.0" height="26.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="800.0" y="267.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 8: 2</text>
+<rect x="720.0" y="109.0" width="160.0" height="138.0" rx="3" fill="none" stroke="#a9a9a9" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="800.0" y="183.0" font-size="12" fill="#555555" text-anchor="middle" >waiting</text>
+<text x="800.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >+ copy of expert 3</text>
+<text x="800.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 4</text>
+<rect x="28.0" y="350.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="372.0" font-size="14" fill="#191919" text-anchor="start" >The balancer copies expert 3 to the least busy chip, in spare memory.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="11s" repeatCount="indefinite" values="0;0;0;0;1" keyTimes="0.00000;0.20000;0.40000;0.60000;0.80000"/>
+<path d="M52.0,319.0 L228.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="60.0" y="291.0" width="160.0" height="26.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="140.0" y="309.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 1: 2</text>
+<rect x="60.0" y="249.0" width="160.0" height="40.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="140.0" y="274.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 2: 3</text>
+<rect x="60.0" y="151.0" width="160.0" height="96.0" rx="3" fill="none" stroke="#a9a9a9" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="140.0" y="204.0" font-size="12" fill="#555555" text-anchor="middle" >waiting</text>
+<text x="140.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 1</text>
+<path d="M272.0,319.0 L448.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="280.0" y="235.0" width="160.0" height="82.0" rx="3" fill="#257de0" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="360.0" y="281.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >expert 3: 6</text>
+<rect x="280.0" y="207.0" width="160.0" height="26.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="360.0" y="225.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 4: 2</text>
+<rect x="280.0" y="151.0" width="160.0" height="54.0" rx="3" fill="none" stroke="#a9a9a9" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="360.0" y="183.0" font-size="12" fill="#555555" text-anchor="middle" >waiting</text>
+<text x="360.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 2</text>
+<path d="M492.0,319.0 L668.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="500.0" y="277.0" width="160.0" height="40.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="580.0" y="302.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 5: 3</text>
+<rect x="500.0" y="221.0" width="160.0" height="54.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="580.0" y="253.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 6: 4</text>
+<rect x="500.0" y="151.0" width="160.0" height="68.0" rx="3" fill="none" stroke="#a9a9a9" stroke-width="1.4" stroke-dasharray="5 4" ></rect>
+<text x="580.0" y="190.0" font-size="12" fill="#555555" text-anchor="middle" >waiting</text>
+<text x="580.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 3</text>
+<path d="M712.0,319.0 L888.0,319.0" fill="none" stroke="#555555" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="720.0" y="277.0" width="160.0" height="40.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="800.0" y="302.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 7: 3</text>
+<rect x="720.0" y="249.0" width="160.0" height="26.0" rx="3" fill="#e3effc" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="800.0" y="267.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >expert 8: 2</text>
+<rect x="720.0" y="151.0" width="160.0" height="96.0" rx="3" fill="#257de0" stroke="#257de0" stroke-width="1.2" ></rect>
+<text x="800.0" y="204.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >expert 3 (copy): 7</text>
+<text x="800.0" y="337.0" font-size="12.5" fill="#555555" text-anchor="middle" >chip 4</text>
+<rect x="28.0" y="350.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="372.0" font-size="14" fill="#191919" text-anchor="start" >The two copies share the work. The step now takes 12 units, not 15.</text>
+</g>
+<text x="28.0" y="408.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic of expert load balancing (EPLB) as published by DeepSeek, February 2025. Token counts are illustrative.</text>
+</svg>

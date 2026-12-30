@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 366" width="960" height="366" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Twice the chips halve the arithmetic and not the talking</title>
+<desc id="d">Four chips and eight chips work on the same six layers. Each layer is arithmetic followed by an exchange. With eight chips the arithmetic takes half as long, the exchange as long as before, so the whole is 1.5 times faster and not 2.</desc>
+<defs></defs>
+<rect width="960" height="366" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Twice the chips halve the arithmetic, and the talking stays</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >The same six layers. After each layer, all chips must add up their partial results</text>
+<g opacity="1"><animate attributeName="opacity" calcMode="discrete" dur="9.6s" repeatCount="indefinite" values="1;0;0;0;0;0;0;0" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="28.0" y="134.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >4 chips</text>
+<rect x="110.0" y="110.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="110.0" width="8.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="234.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >8 chips</text>
+<rect x="110.0" y="210.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="150.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="210.0" width="8.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<path d="M200.0,92.0 L200.0,262.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="5 4" />
+<rect x="28.0" y="290.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="312.0" font-size="14" fill="#191919" text-anchor="start" >Each layer starts with arithmetic.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="9.6s" repeatCount="indefinite" values="0;1;0;0;0;0;0;0" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="28.0" y="134.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >4 chips</text>
+<rect x="110.0" y="110.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="230.0" y="110.0" width="58.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="234.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >8 chips</text>
+<rect x="110.0" y="210.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="150.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="230.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="270.0" y="210.0" width="18.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<path d="M290.0,92.0 L290.0,262.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="5 4" />
+<rect x="28.0" y="290.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="312.0" font-size="14" fill="#191919" text-anchor="start" >Then the chips exchange their partial sums.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="9.6s" repeatCount="indefinite" values="0;0;1;0;0;0;0;0" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="28.0" y="134.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >4 chips</text>
+<rect x="110.0" y="110.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="230.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="310.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="350.0" y="110.0" width="28.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="234.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >8 chips</text>
+<rect x="110.0" y="210.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="150.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="230.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="270.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="310.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="350.0" y="210.0" width="28.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<path d="M380.0,92.0 L380.0,262.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="5 4" />
+<rect x="28.0" y="290.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="312.0" font-size="14" fill="#191919" text-anchor="start" >Eight chips spend half of their time talking.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="9.6s" repeatCount="indefinite" values="0;0;0;1;0;0;0;0" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="28.0" y="134.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >4 chips</text>
+<rect x="110.0" y="110.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="230.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="310.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="350.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="430.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="234.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >8 chips</text>
+<rect x="110.0" y="210.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="150.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="230.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="270.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="310.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="350.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="390.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="430.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<path d="M470.0,92.0 L470.0,262.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="5 4" />
+<rect x="28.0" y="290.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="312.0" font-size="14" fill="#191919" text-anchor="start" >Four chips spend a third.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="9.6s" repeatCount="indefinite" values="0;0;0;0;1;0;0;0" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="28.0" y="134.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >4 chips</text>
+<rect x="110.0" y="110.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="230.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="310.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="350.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="430.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="470.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="550.0" y="110.0" width="8.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="234.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >8 chips</text>
+<rect x="110.0" y="210.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="150.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="230.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="270.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="310.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="350.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="390.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="430.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="470.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="510.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="550.0" y="210.0" width="8.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<path d="M560.0,92.0 L560.0,262.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="5 4" />
+<rect x="28.0" y="290.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="312.0" font-size="14" fill="#191919" text-anchor="start" >Eight chips are done first.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="9.6s" repeatCount="indefinite" values="0;0;0;0;0;1;0;0" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="28.0" y="134.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >4 chips</text>
+<rect x="110.0" y="110.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="230.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="310.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="350.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="430.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="470.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="550.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="590.0" y="110.0" width="58.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="234.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >8 chips</text>
+<rect x="110.0" y="210.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="150.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="230.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="270.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="310.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="350.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="390.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="430.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="470.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="510.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="550.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="590.0" y="202.0" font-size="13" fill="#191919" text-anchor="end" font-weight="700" >done after 480 units</text>
+<path d="M650.0,92.0 L650.0,262.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="5 4" />
+<rect x="28.0" y="290.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="312.0" font-size="14" fill="#191919" text-anchor="start" >They finish 1.5 times sooner, not 2.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="9.6s" repeatCount="indefinite" values="0;0;0;0;0;0;1;0" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="28.0" y="134.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >4 chips</text>
+<rect x="110.0" y="110.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="230.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="310.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="350.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="430.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="470.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="550.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="590.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="670.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="710.0" y="110.0" width="28.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="234.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >8 chips</text>
+<rect x="110.0" y="210.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="150.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="230.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="270.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="310.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="350.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="390.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="430.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="470.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="510.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="550.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="590.0" y="202.0" font-size="13" fill="#191919" text-anchor="end" font-weight="700" >done after 480 units</text>
+<path d="M740.0,92.0 L740.0,262.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="5 4" />
+<rect x="28.0" y="290.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="312.0" font-size="14" fill="#191919" text-anchor="start" >The share of talking grows with every doubling.</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" calcMode="discrete" dur="9.6s" repeatCount="indefinite" values="0;0;0;0;0;0;0;1" keyTimes="0.00000;0.12500;0.25000;0.37500;0.50000;0.62500;0.75000;0.87500"/>
+<text x="28.0" y="134.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >4 chips</text>
+<rect x="110.0" y="110.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="230.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="310.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="350.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="430.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="470.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="550.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="590.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="670.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="710.0" y="110.0" width="78.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="790.0" y="110.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="830.0" y="102.0" font-size="13" fill="#191919" text-anchor="end" font-weight="700" >done after 720 units</text>
+<text x="28.0" y="234.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >8 chips</text>
+<rect x="110.0" y="210.0" width="720.0" height="38.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<rect x="110.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="150.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="190.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="230.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="270.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="310.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="350.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="390.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="430.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="470.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<rect x="510.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<rect x="550.0" y="210.0" width="38.5" height="38.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="590.0" y="202.0" font-size="13" fill="#191919" text-anchor="end" font-weight="700" >done after 480 units</text>
+<path d="M830.0,92.0 L830.0,262.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="5 4" />
+<rect x="28.0" y="290.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="312.0" font-size="14" fill="#191919" text-anchor="start" >The share of talking grows with every doubling.</text>
+</g>
+<rect x="700.0" y="76.0" width="12.0" height="12.0" rx="3" fill="#257de0" stroke="none" stroke-width="1.5" ></rect>
+<text x="718.0" y="86.0" font-size="12.5" fill="#555555" text-anchor="start" >arithmetic</text>
+<rect x="799.3" y="76.0" width="12.0" height="12.0" rx="3" fill="#6a4ce2" stroke="none" stroke-width="1.5" ></rect>
+<text x="817.3" y="86.0" font-size="12.5" fill="#555555" text-anchor="start" >exchange</text>
+<text x="28.0" y="354.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic of tensor parallelism, this repo, December 2026. Units are illustrative.</text>
+</svg>
