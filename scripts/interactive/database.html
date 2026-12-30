@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company database</title>
+<style>
+/*BASE*/
+main{max-width:1240px}
+td,th{text-align:left;vertical-align:top}td.n,th.n{text-align:right;white-space:nowrap}
+tbody tr.co:hover{background:var(--panel)}
+.nm{border:0;background:none;padding:0;font-weight:700;font-size:14px;text-align:left;color:var(--compute)}.nm:hover{text-decoration:underline}
+.pill{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:99px;padding:0 8px;white-space:nowrap}.pill.gone{background:var(--panel);color:var(--ink2)}
+.more td{background:var(--panel);padding:12px 14px}.more dl{display:grid;grid-template-columns:150px 1fr;gap:4px 14px;margin:0;font-size:14px}.more dt{color:var(--ink2)}.more dd{margin:0}
+.more ul{margin:0;padding-left:18px}
+@media(max-width:640px){.more dl{grid-template-columns:1fr}.more dt{margin-top:6px}}
+</style>
+</head>
+<body>
+<main>
+<h1>Company database: who does what in AI inference</h1>
+<p class="sub" id="lead"></p>
+<div class="controls">
+<label>Search <input id="s" type="search" placeholder="cache, Cursor, 2.7, Berlin" style="width:100%;margin-top:4px"></label>
+<label>Category <select id="g"></select></label>
+<label>Status <select id="t"></select></label>
+<label>Owns or rents chips <select id="o"></select></label>
+<label>Technique it documents <select id="q"></select></label>
+<label>Sort by <select id="k"><option value="name">Name</option><option value="value">Last published value</option><option value="raised">Announced funding</option><option value="founded">Founded, newest first</option></select></label>
+</div>
+<p class="verdict" id="v" aria-live="polite" style="margin-top:16px"></p>
+<div class="scroll"><table><thead><tr><th>Company</th><th>Category</th><th>Founded</th><th>What it sells</th><th>Status</th><th class="n">Announced funding</th><th class="n">Last value</th></tr></thead><tbody id="b"></tbody></table></div>
+<details><summary>How to read this table</summary>
+<p>Every row was read from a source on the date shown. Grades run from A (a filing or public record) to E (press report or estimate). <b>Announced funding</b> adds the rounds in our file. Older and undisclosed rounds are missing, so read it as "at least". <b>Last value</b> is the newest published value. Companies often do not say whether it includes the new money. "Reported" rounds are press reports of talks and are not counted. An empty cell means that we found nothing.</p>
+<p>Claude, made by Anthropic, compiled this file. Anthropic is a large user and seller of inference and has a row of its own under the same rules.</p></details>
+</main>
+<script>
+/*LIB*/
+const CO=/*COMPANIES*/;
+const G={inference_cloud:'Inference cloud',serverless_platform:'Serverless and developer platform',media_inference:'Media inference',engine_company:'Engine company',cache_memory_software:'Cache and memory software',compiler_optimization:'Compiler and optimization',routing_orchestration:'Routing and orchestration',model_compression:'Model compression',large_cloud:'Large cloud',ai_lab:'AI lab, in-house',local_edge:'Local and edge',chip_maker:'Chip maker, its software'};
+const T={independent:'independent',public:'listed on a stock market',acquired:'bought',acquisition_pending:'sale agreed',subsidiary:'part of a larger company',license_and_hire:'licensed, team hired',closed:'closed'};
+const O={owns:'owns',rents:'rents',mixed:'both',customer:"runs on the customer's",none:'none needed',not_disclosed:'not disclosed'};
+const Q={'2.1':'Kernels and compilers','2.2':'Efficient attention','2.3':'Prefix caching','2.4':'KV cache compression','2.5':'KV cache offloading','2.6':'Quantization','2.7':'Speculative decoding','2.8':'Prefill and decode split','2.9':'Mixture-of-experts serving','2.10':'Parallelism and racks','2.11':'Scheduling and routing','2.12':'Model routing','2.13':'Pruning and distillation','2.14':'Media generation','2.15':'Structured output and agents','2.16':'AI-written inference code'};
+const usd=m=>m==null?'':m>=1000?'$'+fmt(m/1000,m>=1e5?0:2)+'B':'$'+fmt(m,1)+'M',M='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '),when=d=>{const p=d.split('-');return p.length<2?p[0]:(p[2]?+p[2]+' ':'')+M[p[1]-1]+' '+p[0]};
+const has=(c,k)=>(';'+c.q+';').includes(';'+k+';'),S={s:'',g:'',t:'',o:'',q:'',k:'name'};
+const opt=(id,all,m,f)=>$(id).innerHTML=`<option value="">${all}</option>`+Object.entries(m).filter(([k])=>CO.some(c=>f(c,k))).map(([k,n])=>`<option value="${k}">${n} (${CO.filter(c=>f(c,k)).length})</option>`).join('');
+opt('g','All categories',G,(c,k)=>c.g===k);opt('t','Any status',T,(c,k)=>c.t===k);opt('o','Any',O,(c,k)=>c.o===k);opt('q','Any technique',Q,has);
+const soft=CO.filter(c=>c.w).length;$('lead').textContent=`${CO.length} companies, ${Math.round(100*soft/CO.length)}% of them sell software or services. Click a name for money, customers and sources.`;
+function row(c){return `<tr class="co"><td><button class="nm" aria-expanded="false" data-i="${esc(c.i)}">${esc(c.n)}</button></td><td>${G[c.g]}</td><td>${c.f?c.f.slice(0,4):''}</td><td>${esc(c.p)}</td><td><span class="pill ${['closed','acquired','license_and_hire'].includes(c.t)?'gone':''}">${T[c.t]}</span></td><td class="n">${usd(c.r)}</td><td class="n">${usd(c.v)}</td></tr>`}
+function draw(){const w=S.s.trim().toLowerCase();let l=CO.filter(c=>(!S.g||c.g===S.g)&&(!S.t||c.t===S.t)&&(!S.o||c.o===S.o)&&(!S.q||has(c,S.q))&&(!w||c.x.includes(w)));
+const k={name:(a,b)=>a.n.localeCompare(b.n),value:(a,b)=>(b.v||0)-(a.v||0),raised:(a,b)=>(b.r||0)-(a.r||0),founded:(a,b)=>(b.f||'0').localeCompare(a.f||'0')}[S.k];l=l.slice().sort(k);
+const n=l.filter(c=>c.r).length,sum=l.reduce((a,c)=>a+(c.r||0),0),gone=l.filter(c=>['closed','acquired','license_and_hire'].includes(c.t)).length;
+$('v').textContent=l.length?`${l.length} ${l.length===1?'company matches':'companies match'}. ${gone} of them ${gone===1?'was':'were'} bought, hired away or closed. ${n} announced at least ${usd(sum)||'$0'} together, in rounds that this file holds.`:'Nothing matches. Clear the search or choose another category.';
+$('b').innerHTML=l.map(row).join('')}
+const src=(u,g,d)=>`<a href="${esc(u)}">source</a>, grade ${g}${d?', '+when(d):''}`;
+function more(c){const p=[];const add=(a,b)=>b&&p.push(`<dt>${a}</dt><dd>${b}</dd>`);
+add('Based in',esc(c.c));add('How it earns',esc(c.b));add('Chips',O[c.o]);add('Techniques it documents',c.q&&c.q.split(';').map(k=>`${k.trim()} ${Q[k.trim()]||''}`).join('; '));add('Named customers',c.cu&&esc(c.cu));add('Staff',c.h&&fmt(+c.h));add('Ended',c.e&&when(c.e));
+add('Funding',c.rs.length&&'<ul>'+c.rs.map(r=>`<li>${when(r.d)}: ${esc(r.n)}${r.a?', '+usd(r.a):''}${r.v?` at ${usd(r.v)}${r.vb==='post'?' after the money':r.vb==='pre'?' before the money':''}`:''}${r.s==='reported'?' (reported, not announced)':''}${r.l?', led by '+esc(r.l):''}; ${src(r.u,r.g)}</li>`).join('')+'</ul>');
+add('Revenue figures',c.re.length&&'<ul>'+c.re.map(r=>`<li>${esc(r.p)}: ${r.a?esc(r.q)+' '+usd(r.a):esc(r.q)}, ${({recognized:'recognized revenue',run_rate:'run rate',bookings:'bookings',forecast:'forecast'})[r.t]}, said by ${esc(r.w)}; ${src(r.u,r.g)}</li>`).join('')+'</ul>');
+add('Deals',c.ds.length&&'<ul>'+c.ds.map(r=>`<li>${when(r.d)}: ${esc(r.b)} and ${esc(r.t)}, ${esc(r.k.replace(/_/g,' '))}, ${esc(r.s)}${r.a?', '+usd(r.a):''}; ${src(r.u,r.g)}</li>`).join('')+'</ul>');
+add('Code',c.l&&`<a href="${esc(c.l)}">${esc(c.l.replace('https://',''))}</a>`);add('Our page',c.pg&&`<a href="${esc(c.pg)}">Deep dive</a>`);add('Row from',src(c.u,c.gr,c.d));return `<tr class="more"><td colspan="7"><dl>${p.join('')}</dl></td></tr>`}
+$('b').addEventListener('click',v=>{const b=v.target.closest('.nm');if(!b)return;const o=b.getAttribute('aria-expanded')==='true',r=b.closest('tr');b.setAttribute('aria-expanded',!o);if(o){r.nextElementSibling.remove();return}r.insertAdjacentHTML('afterend',more(CO.find(c=>c.i===b.dataset.i)))});
+for(const k in S)$(k).addEventListener('input',e=>{S[k]=e.target.value;draw()});draw();
+</script>
+</body>
+</html>

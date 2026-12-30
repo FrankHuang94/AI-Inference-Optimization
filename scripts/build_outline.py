@@ -100,8 +100,8 @@ for i, (t, s) in enumerate([("vLLM: from university project to serving engine", 
     add(f"3.19.{i}", 3, "case_study", t, f"{d}case-studies/{i:02d}-{s}.md", 1500, 7)
 
 d = "docs/part-4-companies/"
-add("4.0", 4, "history", "How the industry formed", d + "4.00-history.md", 4000, 8)
-add("4.1", 4, "page", "Market map and 12 category briefs", d + "4.01-market-map.md", 6000, 8)
+add("4.0", 4, "industry_history", "How the industry formed", d + "4.00-history.md", 4000, 8)
+add("4.1", 4, "market_map", "Market map and 12 category briefs", d + "4.01-market-map.md", 6000, 8)
 add("4.2", 4, "database", "The company database", d + "4.02-database.md", 500, 8)
 for i, (t, s) in enumerate([("Baseten", "baseten"), ("Fireworks AI", "fireworks-ai"), ("Together AI", "together-ai"),
                             ("Modal", "modal"), ("fal", "fal"), ("DeepInfra", "deepinfra"),

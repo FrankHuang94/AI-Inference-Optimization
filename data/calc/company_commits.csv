@@ -1,0 +1,101 @@
+project,company,commits_2026,people_2026,project_commits_2026,share_pct,first_commit
+Diffusers,Intel,49,7,1080,4.5,2022-12-15
+Diffusers,NVIDIA,24,6,1080,2.2,2025-12-22
+Diffusers,AMD,13,5,1080,1.2,2025-04-06
+Diffusers,Hugging Face,8,4,1080,0.7,2022-06-07
+Diffusers,Amazon,1,1,1080,0.1,2023-07-21
+Dynamo,NVIDIA,2566,110,6737,38.1,2025-01-06
+Dynamo,Intel,89,15,6737,1.3,2026-02-04
+Dynamo,CoreWeave,11,5,6737,0.2,2026-07-22
+Dynamo,Anyscale,7,1,6737,0.1,2026-06-17
+Dynamo,Baseten,6,3,6737,0.1,2025-09-10
+Dynamo,Fireworks AI,1,1,6737,0.0,2026-09-14
+Dynamo,Inferact,1,1,6737,0.0,2026-07-17
+Dynamo,RadixArk,1,1,6737,0.0,2026-11-18
+Dynamo,Google,1,1,6737,0.0,2026-02-09
+Dynamo,Microsoft,1,1,6737,0.0,2026-12-12
+FlashAttention,Meta,36,5,518,6.9,2024-02-07
+FlashAttention,NVIDIA,9,5,518,1.7,2023-03-30
+FlashAttention,AMD,8,4,518,1.5,2024-07-22
+FlashAttention,ByteDance,3,1,518,0.6,2026-03-18
+FlashAttention,Red Hat,2,1,518,0.4,2026-03-12
+FlashAttention,Ant/Alibaba,1,1,518,0.2,2026-05-07
+FlashInfer,NVIDIA,939,87,5057,18.6,2024-10-17
+FlashInfer,Amazon,5,1,5057,0.1,2026-06-09
+FlashInfer,Red Hat,3,3,5057,0.1,2025-03-12
+FlashInfer,Ant/Alibaba,3,2,5057,0.1,2025-01-28
+FlashInfer,Inferact,1,1,5057,0.0,2026-08-12
+FlashInfer,CoreWeave,1,1,5057,0.0,2026-08-13
+FlashInfer,Meta,1,1,5057,0.0,2025-08-08
+llm-d router,Google,369,20,3536,10.4,2025-02-20
+llm-d router,Red Hat,158,16,3536,4.5,2025-05-13
+llm-d router,Ant/Alibaba,5,1,3536,0.1,2025-04-30
+llm-d router,AMD,4,2,3536,0.1,2026-06-14
+llm-d router,Intel,2,2,3536,0.1,2026-08-07
+llm-d router,NVIDIA,1,1,3536,0.0,2026-06-25
+llm-d router,Microsoft,1,1,3536,0.0,2026-04-24
+LMCache,Tensormesh,190,6,2265,8.4,2026-02-17
+LMCache,Intel,129,11,2265,5.7,2026-01-21
+LMCache,AMD,19,7,2265,0.8,2025-07-21
+LMCache,NVIDIA,11,4,2265,0.5,2025-10-30
+LMCache,Amazon,6,4,2265,0.3,2025-11-10
+LMCache,Google,3,1,2265,0.1,2026-06-11
+LMCache,DeepInfra,1,1,2265,0.0,2026-06-30
+LMCache,Microsoft,1,1,2265,0.0,2025-08-03
+Mooncake,Ant/Alibaba,156,15,2596,6.0,2024-12-03
+Mooncake,Intel,48,8,2596,1.8,2025-05-27
+Mooncake,AMD,13,10,2596,0.5,2025-07-31
+Mooncake,Inferact,9,2,2596,0.3,2026-05-28
+Mooncake,NVIDIA,7,4,2596,0.3,2026-06-26
+Mooncake,Google,4,1,2596,0.2,2026-11-20
+Mooncake,Together AI,1,1,2596,0.0,2026-10-28
+Mooncake,RadixArk,1,1,2596,0.0,2026-04-27
+Mooncake,ByteDance,1,1,2596,0.0,2026-12-18
+NIXL,NVIDIA,503,50,1025,49.1,2025-03-10
+NIXL,Amazon,27,5,1025,2.6,2025-10-09
+NIXL,AMD,6,3,1025,0.6,2026-07-23
+NIXL,Intel,5,1,1025,0.5,2026-05-08
+NIXL,Microsoft,4,2,1025,0.4,2026-02-13
+NIXL,RadixArk,1,1,1025,0.1,2026-11-03
+NIXL,Red Hat,1,1,1025,0.1,2026-11-02
+SGLang,AMD,1115,99,18155,6.1,2024-11-01
+SGLang,NVIDIA,538,72,18155,3.0,2024-08-08
+SGLang,Intel,445,51,18155,2.5,2024-10-11
+SGLang,RadixArk,362,11,18155,2.0,2026-03-03
+SGLang,Ant/Alibaba,141,40,18155,0.8,2025-03-18
+SGLang,Meta,89,20,18155,0.5,2024-11-15
+SGLang,ByteDance,40,9,18155,0.2,2025-02-21
+SGLang,Modal,21,11,18155,0.1,2026-07-28
+SGLang,Google,7,5,18155,0.0,2025-05-01
+SGLang,Baseten,5,2,18155,0.0,2026-10-21
+SGLang,Fireworks AI,3,1,18155,0.0,2026-07-21
+SGLang,Databricks,3,3,18155,0.0,2024-12-30
+SGLang,Amazon,2,1,18155,0.0,2026-06-30
+SGLang,Together AI,1,1,18155,0.0,2026-03-31
+SGLang,Tensormesh,1,1,18155,0.0,2026-10-25
+SGLang,Anyscale,1,1,18155,0.0,2024-09-09
+SGLang,Novita,1,1,18155,0.0,2025-09-19
+SGLang,Nebius,1,1,18155,0.0,2026-11-24
+SGLang,Microsoft,1,1,18155,0.0,2026-12-22
+TensorRT-LLM,NVIDIA,1563,101,8538,18.3,2023-09-20
+TensorRT-LLM,DeepInfra,2,2,8538,0.0,2026-06-29
+TensorRT-LLM,Fireworks AI,1,1,8538,0.0,2026-06-09
+TensorRT-LLM,Tensormesh,1,1,8538,0.0,2026-04-13
+TensorRT-LLM,Google,1,1,8538,0.0,2026-07-22
+vLLM,AMD,1823,170,16171,11.3,2024-04-03
+vLLM,Intel,751,70,16171,4.6,2024-02-01
+vLLM,Red Hat,622,40,16171,3.8,2024-03-07
+vLLM,Inferact,571,16,16171,3.5,2026-03-31
+vLLM,NVIDIA,469,112,16171,2.9,2024-08-30
+vLLM,Meta,152,25,16171,0.9,2025-01-19
+vLLM,Ant/Alibaba,64,14,16171,0.4,2023-12-15
+vLLM,Anyscale,39,2,16171,0.2,2024-02-02
+vLLM,Amazon,26,8,16171,0.2,2023-11-23
+vLLM,Google,22,9,16171,0.1,2024-08-08
+vLLM,ByteDance,21,2,16171,0.1,2024-11-22
+vLLM,Hugging Face,8,2,16171,0.0,2025-07-20
+vLLM,Microsoft,5,3,16171,0.0,2024-06-17
+vLLM,CoreWeave,4,1,16171,0.0,2026-06-18
+vLLM,Together AI,2,2,16171,0.0,2026-03-14
+vLLM,Tensormesh,2,2,16171,0.0,2026-06-19
+vLLM,Modal,1,1,16171,0.0,2026-12-22

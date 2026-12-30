@@ -3,7 +3,7 @@ import { createRequire } from 'module';
 import fs from 'fs'; import path from 'path';
 const require = createRequire(import.meta.url);
 let pw; try { pw = require('playwright'); } catch { pw = require('/opt/node22/lib/node_modules/playwright'); }
-const dir = 'docs/interactive', files = fs.readdirSync(dir).filter(f => f.endsWith('.html')); let bad = 0;
+const dir = 'docs/interactive', files = [...fs.readdirSync(dir).filter(f => f.endsWith('.html')), '../database.html']; let bad = 0;
 const b = await pw.chromium.launch(), found = new Map(files.map(f => [f, []]));
 for (const f of files) if (/<(script|link|img|iframe)[^>]+(src|href)=["']https?:/i.test(fs.readFileSync(path.join(dir, f), 'utf8'))) found.get(f).push('loads an outside file');
 const size = f => fs.statSync(path.join(dir, f)).size, jobs = [...files].sort((a, c) => size(c) - size(a)).flatMap(f => [1000, 390].map(width => [f, width, 0])); let clicks = 0;

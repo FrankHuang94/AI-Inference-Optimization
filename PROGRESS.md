@@ -1,6 +1,6 @@
 # Progress
 
-**Last session:** 7 (30 December 2026) · **State:** Parts 0 to 3 and the audit are finished; Part 4 has one approved sample · **Data refreshed:** 30 December 2026
+**Last session:** 8, in progress (30 December 2026) · **State:** Parts 0 to 3 and the audit are finished; Part 4 is being written · **Data refreshed:** 30 December 2026
 
 ## Exact next step
 
@@ -16,8 +16,8 @@
 | **4** | Cards 2.9 to 2.16, and 2.17 | Done; merged on 30 December 2026 |
 | **5** | Breakthrough stories; remaining 2.19 cases; review Part 2 | Done; merged on 30 December 2026 |
 | **6** | 3.0; 3.2 to 3.7; 3.17 tiny engine | Done; merged on 30 December 2026 |
-| **7** | 3.8 to 3.16; 3.18; 3.19; review Part 3 | Done |
-| 8 | Company database; 4.0; 4.1; first eight deep dives | Not started |
+| **7** | 3.8 to 3.16; 3.18; 3.19; review Part 3 | Done; merged on 30 December 2026 |
+| **8** | Company database; 4.0; 4.1; first eight deep dives | In progress |
 | 9 | Remaining deep dives; 4.4 to 4.9; review Part 4 | Not started |
 | 10 | Parts 5 and 6; reference; fast path; final checks | Not started |
 

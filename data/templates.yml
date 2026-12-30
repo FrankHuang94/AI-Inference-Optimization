@@ -61,3 +61,16 @@ history:
   words: [3400, 5400]
   needs: [timeline]
   headings: ["The short version", "The eras", "Three turning points", "Dead ends", "Where the gains came from", "Related pages", "Sources"]
+industry_history:
+  visuals: 8
+  words: [3400, 5400]
+  needs: [timeline]
+  headings: ["The short version", "The waves", "Which idea made or broke which business", "Three turning points", "The shake-outs", "Dead ends", "Where the money went", "Related pages", "Sources"]
+market_map:
+  visuals: 8
+  words: [4800, 7200]
+  headings: ["The short version", "The map", "1. Inference clouds", "2. Serverless and developer platforms", "3. Media inference", "4. Engine companies", "5. Cache and memory software", "6. Compilers and optimization", "7. Routing and orchestration", "8. Model compression", "9. Large clouds", "10. AI labs' own teams", "11. Local and edge software", "12. Chip makers' software", "What the twelve have in common", "Related pages", "Sources"]
+database:
+  visuals: 4
+  words: [400, 1100]
+  headings: ["What it holds", "How to use it", "What the rows say", "What is missing", "Related pages", "Sources"]

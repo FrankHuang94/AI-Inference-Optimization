@@ -35,6 +35,24 @@ Model · hardware and chip count · software version · precision · input and o
 9. **Framework facts have a version.** Code links use the commit pinned in `data/frameworks.csv`.
 10. **Anything unverified is marked `[VERIFY]`** and listed in the [verification log](verify-log.md).
 
+## The advantage test on company pages
+
+Every company deep dive scores nine factors from 0 to 5 by the same rule. The scores are this repo's judgment. The facts for and against each one are in `data/calc/advantage_scores.csv` (for Baseten in `data/calc/baseten_advantage.csv`). In general: 0 none, 1 weak, 2 some, 3 clear but copyable, 4 strong, 5 hard to copy with proof. In detail:
+
+| Factor | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Speed or cost lead | Mostly in the back half of independent ranks | Near the front with some products, in the middle or behind with others | In the front third with most measured products | First or second with most of them | The same for a year or longer |
+| Workflow lock-in | A standard interface and nothing else | A broad product on standard interfaces | Customers write code for it that must be rewritten to leave | It also holds data or state that is hard to move | Customers who tried to leave and came back, on record |
+| Influence over open source | Uses it | Owns a small tool, or sends changes regularly | Owns a widely used library, or is among the main writers of an engine | Leads one of the main engines | Leads it and controls its name and most of the votes |
+| Access to chips | The customer brings them | Rents from a few sellers | Rents from many with long orders, or owns a small fleet | Owns a large fleet, or has first call on supply | Builds its own chips, or data centers on a large scale |
+| Customer relationships | Anonymous use | Logos only | Joint cases with numbers | Customers speak for themselves, and its engineers work inside them | Contracts over years, or retention, shown in a filing |
+| Proprietary workload data | None | Learns from traffic, within limits | A product built on it, with a measured gain | Rivals cannot get like data | A lead from data that outsiders have measured |
+| Talent | Few known names | A solid team | A strong team in a small market where people move | The authors of methods that the whole field uses work there | They stayed for years while rivals tried to hire them |
+| Neutrality across chips and models | One chip and one family of models | One chip maker, few models | Any open model on many clouds, in practice one chip maker | Several chip makers in production | Any chip and any model, confirmed by customers |
+| Access to capital | Under $50M raised | $50M to $500M | More than $500M, but rivals can match it | A profitable business or a strong parent pays | The balance sheet of a very large company |
+
+A factor for which we found no evidence gets the lower of two possible scores. The verdict follows from the evidence and not from the sum. **Durable:** rivals have tried for a year or more and failed. **Temporary:** the strengths are real and can be copied. **Unproven:** the company is too young, or its main claim has no outside evidence.
+
 ## Sources to avoid
 
 Ranking sites, generated comparison pages and SEO blogs may supply a name to look up, never a fact. Quotes stay under 15 words and carry a link.

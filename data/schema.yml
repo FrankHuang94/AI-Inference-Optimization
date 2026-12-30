@@ -26,6 +26,7 @@ files:
       customer_evidence: {}
       headcount: {type: int}
       status: {req: true, enum: [independent, public, acquired, acquisition_pending, subsidiary, license_and_hire, closed]}
+      ended: {type: date}              # when it was bought, closed or left the market
       software_or_services: {req: true, enum: ["yes", "no"]}
   funding.csv:
     min_rows: 200
