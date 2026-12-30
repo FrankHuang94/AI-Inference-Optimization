@@ -90,23 +90,23 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 3.5 | [llm-d and Kubernetes-based serving](../docs/part-3-frameworks/deep-dives/3.05-llm-d.md) | finished | 6 |
 | 3.6 | [The cache layer: LMCache, Mooncake and others](../docs/part-3-frameworks/deep-dives/3.06-cache-layer.md) | finished | 6 |
 | 3.7 | [llama.cpp, ggml and the local stack](../docs/part-3-frameworks/deep-dives/3.07-llama-cpp-local.md) | finished | 6 |
-| 3.8 | [Compilers and graph optimization](../docs/part-3-frameworks/layers/3.08-compilers.md) | draft | 7 |
-| 3.9 | [Kernels and kernel languages](../docs/part-3-frameworks/layers/3.09-kernels.md) | draft | 7 |
-| 3.10 | [Optimization toolkits](../docs/part-3-frameworks/layers/3.10-toolkits.md) | draft | 7 |
-| 3.11 | [Orchestration and routing](../docs/part-3-frameworks/layers/3.11-orchestration-routing.md) | draft | 7 |
-| 3.12 | [Structured output and agent runtimes](../docs/part-3-frameworks/layers/3.12-structured-output-runtimes.md) | draft | 7 |
-| 3.13 | [Media and multimodal frameworks](../docs/part-3-frameworks/layers/3.13-media-frameworks.md) | draft | 7 |
-| 3.14 | [One framework, many chips](../docs/part-3-frameworks/layers/3.14-one-framework-many-chips.md) | draft | 7 |
-| 3.15 | [Framework comparison and selection guide](../docs/part-3-frameworks/3.15-comparison-guide.md) | draft | 7 |
-| 3.16 | [Measuring and debugging performance](../docs/part-3-frameworks/3.16-measuring-performance.md) | draft | 7 |
+| 3.8 | [Compilers and graph optimization](../docs/part-3-frameworks/layers/3.08-compilers.md) | finished | 7 |
+| 3.9 | [Kernels and kernel languages](../docs/part-3-frameworks/layers/3.09-kernels.md) | finished | 7 |
+| 3.10 | [Optimization toolkits](../docs/part-3-frameworks/layers/3.10-toolkits.md) | finished | 7 |
+| 3.11 | [Orchestration and routing](../docs/part-3-frameworks/layers/3.11-orchestration-routing.md) | finished | 7 |
+| 3.12 | [Structured output and agent runtimes](../docs/part-3-frameworks/layers/3.12-structured-output-runtimes.md) | finished | 7 |
+| 3.13 | [Media and multimodal frameworks](../docs/part-3-frameworks/layers/3.13-media-frameworks.md) | finished | 7 |
+| 3.14 | [One framework, many chips](../docs/part-3-frameworks/layers/3.14-one-framework-many-chips.md) | finished | 7 |
+| 3.15 | [Framework comparison and selection guide](../docs/part-3-frameworks/3.15-comparison-guide.md) | finished | 7 |
+| 3.16 | [Measuring and debugging performance](../docs/part-3-frameworks/3.16-measuring-performance.md) | finished | 7 |
 | 3.17 | [Build a tiny inference engine](../docs/part-3-frameworks/3.17-tiny-engine.md) | finished | 6 |
-| 3.18 | [Hardware in one short chapter](../docs/part-3-frameworks/3.18-hardware.md) | draft | 7 |
-| 3.19.1 | [vLLM: from university project to serving engine](../docs/part-3-frameworks/case-studies/01-vllm-history.md) | draft | 7 |
-| 3.19.2 | [SGLang: from prompt language to serving engine](../docs/part-3-frameworks/case-studies/02-sglang-history.md) | draft | 7 |
-| 3.19.3 | [Hugging Face TGI: from leader to maintenance mode](../docs/part-3-frameworks/case-studies/03-tgi-maintenance.md) | draft | 7 |
-| 3.19.4 | [TensorRT-LLM and Dynamo: why NVIDIA opened up](../docs/part-3-frameworks/case-studies/04-nvidia-opens-software.md) | draft | 7 |
-| 3.19.5 | [Supporting a new model on release day](../docs/part-3-frameworks/case-studies/05-day-zero-support.md) | draft | 7 |
-| 3.19.6 | [ROCm and AMD: closing the software gap](../docs/part-3-frameworks/case-studies/06-rocm-amd.md) | draft | 7 |
+| 3.18 | [Hardware in one short chapter](../docs/part-3-frameworks/3.18-hardware.md) | finished | 7 |
+| 3.19.1 | [vLLM: from university project to serving engine](../docs/part-3-frameworks/case-studies/01-vllm-history.md) | finished | 7 |
+| 3.19.2 | [SGLang: from prompt language to serving engine](../docs/part-3-frameworks/case-studies/02-sglang-history.md) | finished | 7 |
+| 3.19.3 | [Hugging Face TGI: from leader to maintenance mode](../docs/part-3-frameworks/case-studies/03-tgi-maintenance.md) | finished | 7 |
+| 3.19.4 | [TensorRT-LLM and Dynamo: why NVIDIA opened up](../docs/part-3-frameworks/case-studies/04-nvidia-opens-software.md) | finished | 7 |
+| 3.19.5 | [Supporting a new model on release day](../docs/part-3-frameworks/case-studies/05-day-zero-support.md) | finished | 7 |
+| 3.19.6 | [ROCm and AMD: closing the software gap](../docs/part-3-frameworks/case-studies/06-rocm-amd.md) | finished | 7 |
 
 ### Part 4. Company landscape
 

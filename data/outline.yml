@@ -465,7 +465,7 @@ pages:
   path: docs/part-3-frameworks/layers/3.08-compilers.md
   target_words: 2000
   session: 7
-  status: draft
+  status: final
 - id: '3.9'
   part: 3
   type: layer_chapter
@@ -473,7 +473,7 @@ pages:
   path: docs/part-3-frameworks/layers/3.09-kernels.md
   target_words: 2000
   session: 7
-  status: draft
+  status: final
 - id: '3.10'
   part: 3
   type: layer_chapter
@@ -481,7 +481,7 @@ pages:
   path: docs/part-3-frameworks/layers/3.10-toolkits.md
   target_words: 2000
   session: 7
-  status: draft
+  status: final
 - id: '3.11'
   part: 3
   type: layer_chapter
@@ -489,7 +489,7 @@ pages:
   path: docs/part-3-frameworks/layers/3.11-orchestration-routing.md
   target_words: 2000
   session: 7
-  status: draft
+  status: final
 - id: '3.12'
   part: 3
   type: layer_chapter
@@ -497,7 +497,7 @@ pages:
   path: docs/part-3-frameworks/layers/3.12-structured-output-runtimes.md
   target_words: 2000
   session: 7
-  status: draft
+  status: final
 - id: '3.13'
   part: 3
   type: layer_chapter
@@ -505,7 +505,7 @@ pages:
   path: docs/part-3-frameworks/layers/3.13-media-frameworks.md
   target_words: 2000
   session: 7
-  status: draft
+  status: final
 - id: '3.14'
   part: 3
   type: layer_chapter
@@ -513,7 +513,7 @@ pages:
   path: docs/part-3-frameworks/layers/3.14-one-framework-many-chips.md
   target_words: 2000
   session: 7
-  status: draft
+  status: final
 - id: '3.15'
   part: 3
   type: page
@@ -521,7 +521,7 @@ pages:
   path: docs/part-3-frameworks/3.15-comparison-guide.md
   target_words: 2500
   session: 7
-  status: draft
+  status: final
 - id: '3.16'
   part: 3
   type: page
@@ -529,7 +529,7 @@ pages:
   path: docs/part-3-frameworks/3.16-measuring-performance.md
   target_words: 2500
   session: 7
-  status: draft
+  status: final
 - id: '3.17'
   part: 3
   type: page
@@ -545,7 +545,7 @@ pages:
   path: docs/part-3-frameworks/3.18-hardware.md
   target_words: 4000
   session: 7
-  status: draft
+  status: final
 - id: 3.19.1
   part: 3
   type: case_study
@@ -553,7 +553,7 @@ pages:
   path: docs/part-3-frameworks/case-studies/01-vllm-history.md
   target_words: 1500
   session: 7
-  status: draft
+  status: final
 - id: 3.19.2
   part: 3
   type: case_study
@@ -561,7 +561,7 @@ pages:
   path: docs/part-3-frameworks/case-studies/02-sglang-history.md
   target_words: 1500
   session: 7
-  status: draft
+  status: final
 - id: 3.19.3
   part: 3
   type: case_study
@@ -569,7 +569,7 @@ pages:
   path: docs/part-3-frameworks/case-studies/03-tgi-maintenance.md
   target_words: 1500
   session: 7
-  status: draft
+  status: final
 - id: 3.19.4
   part: 3
   type: case_study
@@ -577,7 +577,7 @@ pages:
   path: docs/part-3-frameworks/case-studies/04-nvidia-opens-software.md
   target_words: 1500
   session: 7
-  status: draft
+  status: final
 - id: 3.19.5
   part: 3
   type: case_study
@@ -585,7 +585,7 @@ pages:
   path: docs/part-3-frameworks/case-studies/05-day-zero-support.md
   target_words: 1500
   session: 7
-  status: draft
+  status: final
 - id: 3.19.6
   part: 3
   type: case_study
@@ -593,7 +593,7 @@ pages:
   path: docs/part-3-frameworks/case-studies/06-rocm-amd.md
   target_words: 1500
   session: 7
-  status: draft
+  status: final
 - id: '4.0'
   part: 4
   type: history

@@ -1,10 +1,10 @@
 # Progress
 
-**Last session:** 6 (30 December 2026) · **State:** Parts 0, 1 and 2, the audit and the first half of Part 3 are finished; the four samples are approved · **Data refreshed:** 30 December 2026
+**Last session:** 7 (30 December 2026) · **State:** Parts 0 to 3 and the audit are finished; Part 4 has one approved sample · **Data refreshed:** 30 December 2026
 
 ## Exact next step
 
-**Merge the Session 6 pull request into `main`, then start Session 7:** pages 3.8 to 3.16, 3.18, the framework case studies 3.19.1 to 3.19.6, and a review of Part 3. Read "Ready for Session 7" below first.
+**Merge the Session 7 pull request into `main`, then start Session 8:** the company database (`data/companies.csv` and page 4.2), 4.0, 4.1, and the first eight remaining deep dives (4.3.2 to 4.3.9). Read "Ready for Session 8" below first.
 
 ## Session log
 
@@ -15,8 +15,8 @@
 | **3** | Cards 2.1 to 2.6, and 2.8 | Done; merged on 30 December 2026 |
 | **4** | Cards 2.9 to 2.16, and 2.17 | Done; merged on 30 December 2026 |
 | **5** | Breakthrough stories; remaining 2.19 cases; review Part 2 | Done; merged on 30 December 2026 |
-| **6** | 3.0; 3.2 to 3.7; 3.17 tiny engine | Done |
-| 7 | 3.8 to 3.16; 3.18; 3.19; review Part 3 | Not started |
+| **6** | 3.0; 3.2 to 3.7; 3.17 tiny engine | Done; merged on 30 December 2026 |
+| **7** | 3.8 to 3.16; 3.18; 3.19; review Part 3 | Done |
 | 8 | Company database; 4.0; 4.1; first eight deep dives | Not started |
 | 9 | Remaining deep dives; 4.4 to 4.9; review Part 4 | Not started |
 | 10 | Parts 5 and 6; reference; fast path; final checks | Not started |
@@ -83,14 +83,50 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 3.5 llm-d and Kubernetes | 2,674 | 3,000 | 10 | 8 |
 | 3.6 The cache layer | 2,674 | 3,000 | 9 | 8 |
 | 3.7 llama.cpp and the local stack | 2,634 | 3,000 | 11 | 8 |
+| 3.8 Compilers | 1,977 | 2,000 | 5 | 5 |
+| 3.9 Kernels and kernel languages | 1,965 | 2,000 | 5 | 5 |
+| 3.10 Optimization toolkits | 1,903 | 2,000 | 6 | 5 |
+| 3.11 Orchestration and routing | 1,904 | 2,000 | 5 | 5 |
+| 3.12 Structured output and agent runtimes | 1,850 | 2,000 | 6 | 5 |
+| 3.13 Media frameworks | 1,721 | 2,000 | 6 | 5 |
+| 3.14 One framework, many chips | 1,836 | 2,000 | 5 | 5 |
+| 3.15 Framework comparison | 2,000 | 2,000 | 5 | 4 |
+| 3.16 Measuring performance | 1,799 | 2,000 | 6 | 4 |
 | 3.17 The tiny engine | 2,292 | 3,000 | 6 | 4 |
+| 3.18 Hardware | 3,682 | 4,000 | 7 | 6 |
+| 3.19.1 vLLM's redesign | 1,450 | 1,500 | 5 | 5 |
+| 3.19.2 SGLang's language | 1,305 | 1,500 | 5 | 5 |
+| 3.19.3 The end of TGI | 1,338 | 1,500 | 5 | 5 |
+| 3.19.4 NVIDIA opens its software | 1,341 | 1,500 | 5 | 5 |
+| 3.19.5 A new model on release day | 1,294 | 1,500 | 6 | 5 |
+| 3.19.6 AMD's software gap | 1,696 | 1,500 | 6 | 5 |
 | 4.3.1 Baseten | 2,068 | 1,800 | 8 | 5 |
 
 Most pages run a tenth to a fifth below their targets. The build spec calls the word count a ceiling, so they were not padded.
 
-Also done: 9 interactive pages of 14, 24 animations of 24, 8 labs of 8.
+Also done: 9 interactive pages of 14, 24 animations of 24, and 10 labs, two more than planned.
 
 ## Independent reviews
+
+**Session 7, the new pages and Part 3 as a whole.** Four reviewers who had not seen the drafting notes worked on 30 December 2026. They reported 119 material errors: 35 on 3.8 to 3.11, 23 on 3.12 to 3.16, 33 on the six cases, and 28 on 3.18 and on contradictions inside Part 3. All were addressed in the same session, with most of the smaller ones. The largest changes:
+
+- **3.18 and card 2.8, the mixed pair:** its rivals had been read at "this speed or faster", so each side ran at another speed. At equal speed the pair does 3.2 and 1.8 times the work of its readers alone, not 4.2 and 2.1, and 0.47 and 0.23 of a rack of GPUs, not 0.62 and 0.43.
+- **3.15:** "vLLM and SGLang differ by 1.2 times" mixed two groups. On one server the typical gap is 1.5.
+- **3.12:** "tools take 60% of the wait" holds for the sum of all hours. In a typical request the model takes about 29 of 38 seconds.
+- **3.14:** the page explained Trainium3's two results by its price. The reason is that its rival had new runs with a newer model.
+- **3.19.6:** the case showed only the model on which AMD caught up fastest. It now follows fourteen cases, and its repair figure compares equal numbers of chips.
+- **3.19.5:** one release date came from a tag that had been moved. All dates now come from the package index.
+- **3.8:** "three engines gave up their compilers" was too strong. vLLM still uses its own for older model types.
+
+**A second check of the fixes.** Three fresh reviewers then checked all 119 corrections on a frozen copy. 101 were right, five were incomplete and 13 had brought a new error. They also reported 31 new material problems and 53 small ones, many of them inside the corrected sentences. All 31 and nearly all of the small ones were corrected, each checked at its source first. The largest:
+
+- **3.14 and 3.18:** the rival's runs had been picked without a reason, and better public runs were missing. Both pages now take the best published run of each rival from the benchmark's own calculator. The TPU's lead over NVIDIA's rack turned into a deficit for each chip.
+- **3.10:** SGLang had been left out of a test in which tuning made it a third slower.
+- **3.8:** a post by Together AI had been used against its own conclusion.
+- **3.19.6:** three models had been left out without a word. One of them, tested fourteen times, is now in the pictures.
+- **3.19.5:** a stable vLLM came after 16 days in the middle and not after 18, and all days are now counted in UTC.
+
+One small claim was not used, because we could not confirm it. Nobody has checked this last round.
 
 **Session 6, the new pages.** Three reviewers who had not seen the drafting notes checked the eight pages on 30 December 2026. They reported 73 material errors: 24 on 3.0 and 3.17, 24 on 3.2, 3.3 and 3.6, and 25 on 3.4, 3.5 and 3.7. All were addressed in the same session, with most of the smaller ones. The largest changes:
 
@@ -169,38 +205,39 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 
 | File | Rows | Final target | Note |
 |---|---|---|---|
-| companies.csv | 63 | 140 | 93% software or services |
-| funding.csv | 92 | 200 | Some rows are parts of others; `notes` says "do not sum" |
-| revenue.csv | 39 | 40 | |
-| deals.csv | 28 | 50 | |
-| benchmarks.csv | 1,419 | 200 | Target passed |
-| milestones.csv | 843 | 120 | Target passed |
+| companies.csv | 72 | 140 | 93% software or services |
+| funding.csv | 97 | 200 | Some rows are parts of others; `notes` says "do not sum" |
+| revenue.csv | 42 | 40 | |
+| deals.csv | 35 | 50 | |
+| benchmarks.csv | 1,625 | 200 | Target passed |
+| milestones.csv | 1,011 | 120 | Target passed |
 | curves.csv | 1,008 | | Measured speed-against-throughput points, mostly InferenceX. Output is divided by all GPUs, also in split runs |
-| workloads.csv | 261 | | Traffic shapes with population and period |
+| workloads.csv | 268 | | Traffic shapes with population and period |
 | models.csv | 11 | | Configurations and cache sizes of open models |
 | attention_designs.csv, attention_quality.csv | 23, 34 | | New. Attention design of the most used open models; matched quality tests |
 | precision_labels.csv | 12 | | New. What providers say about the number format they serve |
 | technique_pairs.csv | 35 | | New. Every pair of techniques with public evidence, for page 2.17 |
 | media_prices.csv | 24 | | New. Price and wait of picture, video and voice services |
 | model_teachers.csv | 20 | | New. What the makers of the most used open models say about teachers and pruning |
-| hardware_generations.csv | 22 | 20 | One chip for each row, dense figures |
-| frameworks.csv | 58 | 40 | One pinned commit for each |
-| framework_features.csv | 425 | 250 | Target passed. All sixteen techniques for the four main engines, and others where relevant |
+| hardware_generations.csv | 27 | 20 | One chip for each row, dense figures |
+| frameworks.csv | 109 | 40 | One pinned commit for each |
+| framework_features.csv | 490 | 250 | Target passed. All sixteen techniques for the four main engines, and others where relevant |
 | prices.csv | 154 | 200 | |
-| techniques.csv, case_studies.csv | 16, 12 | 16, 38 | Added as pages are written |
+| techniques.csv, case_studies.csv | 16, 18 | 16, 38 | Added as pages are written |
 | seller_quality.csv | 111 | | New. Epoch AI's test of one model at many sellers, counted again from the raw logs |
 | native_formats.csv | 20 | | New. Number format in which the most used open models are published |
 | citations.csv | 8 | | New. How often the 2018 paper on guessing ahead was cited, by year |
 | audit_pages.csv, audit_findings.csv | 147, 445 | | Source of the audit page |
 
-## Ready for Session 7
+## Ready for Session 8
 
-- **3.8 and 3.9, compilers and kernels:** card 2.1, page 3.3 (why NVIDIA's compiler lost) and the breakable graphs on page 3.2 hold most of the facts. `f33-…` rows show which kernels are closed.
-- **3.11, orchestration:** pages 3.4 and 3.5 cover Dynamo and llm-d. The neighbors (KServe, AIBrix, Production Stack, Ray Serve, Grove, LeaderWorkerSet) have one line each on 3.5 and rows in `data/frameworks.csv`.
-- **3.15, comparison:** the support tables of 3.1 to 3.7 use the same rows as `data/framework_features.csv`. `data/calc/engine_ideas.csv` has first and default dates for five engines. Pairs on equal chips are in `sglang_vllm_pairs.csv`, `trt_ratios.csv`, `dynamo_vs_plain.csv` and `llmd_vs_dynamo.csv`.
-- **3.19.1 to 3.19.4:** the histories stand on 3.0 to 3.4. Do not retell them; take one decision apart in each. Good ones: vLLM's second engine, SGLang's language, TGI's license, NVIDIA's compiler and NIM.
-- **`scripts/viz/engine_kit.py`** draws architecture bands, family pictures and step animations.
-- **Check first:** LMCache 0.6.0 (the vLLM and SGLang name marks, `[VERIFY]` on 3.6), the next llm-d release (limit of 5 seconds), and whether GPT-Ada's kernels can be repeated.
+- **Start with the database.** `data/companies.csv` holds 72 companies of about 150. At least 70% must sell software or services. `funding.csv`, `revenue.csv` and `deals.csv` go with it; the fields are in `data/schema.yml`.
+- **The approved sample** is the Baseten page, with the skill `write-company-profile`. Pick comparisons by a stated rule, and keep money as announced, reported or closed.
+- **4.0 and 4.1:** page 3.0 has the family tree of the engines, chapter 3.8 the end of four compiler companies, case 3.19.3 the end of TGI, and `data/deals.csv` the purchases.
+- **4.3.2 Fireworks:** cases 2.19.4 and 2.19.8. **4.3.4 Modal:** chapters 3.11 (frozen engines) and 3.12 (rented rooms). **4.3.5 fal:** chapter 3.13, card 2.14 and `media_prices.csv`. **4.3.7 Inferact and 4.3.8 RadixArk:** pages 3.1 and 3.2, cases 3.19.1 and 3.19.2, and chapter 3.14 for the TPU plug-in. **4.3.9 Tensormesh:** page 3.6.
+- **Say who tests.** `seller_quality.csv` counts one model at many sellers. Amazon has supported InferenceX since 25 November 2026.
+- **Name Anthropic's ties** with a source wherever a page judges an investor or a supplier of it. NVIDIA's part is on pages 3.3, 3.4 and 3.19.4.
+- **Check first:** whether NVIDIA has closed the purchase of Hugging Face, new revenue figures, and new rounds since December 2026.
 
 ## Findings that affect later sessions
 
@@ -214,16 +251,18 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 - **vLLM moves every two weeks.** Page 3.1 is pinned to v0.36.0; the next release may switch on a new Rust front end.
 - **InferenceX publishes pages that compare speculation on and off, and engine against engine.** Best independent source found so far for Parts 2 and 3.
 
+- **NVIDIA's people work inside the rival engines:** 760 changes to vLLM and SGLang in the second half of 2026, against 7 in all of 2024 (case 3.19.4). Affects 4.3.7, 4.3.8 and the page on NVIDIA's software.
+- **Rented rooms for agents are a market of their own.** E2B names more than $100 million of yearly recurring revenue, Daytona a value of $1 billion (chapter 3.12). A candidate for 4.1 or for the wild card.
+- **Two attacks on LiteLLM in 2026** (chapter 3.11). Affects the brief on routing.
+- **Four compiler companies were bought:** OctoAI, Deci and CentML by NVIDIA, Modular by Qualcomm (chapter 3.8). Affects 4.6.
 - **OpenAI's GPT-Ada kernels** lead the best public software by 2 to 6 times on one site, by speed for each user. Nobody outside can repeat it yet. Check again before Part 3.
 - **Makers of open models now shape how others serve them.** Moonshot tests the sellers of its Kimi models, and DeepSeek opened its serving software. Affects 3.0 and Part 4.
 - **Few sellers publish both halves of a stack.** Of 120 pairs of techniques, nine have complete public numbers. Company pages should not repeat stacked totals without this warning.
 - **Agents change what matters.** 79% of tokens on one marketplace, with nine tenths reused. Cards 2.3, 2.5 and 2.11 should lead with agents.
-- **The same compiler retreat happened in all three main engines within ten weeks** (October to December 2026): SGLang, TensorRT-LLM, vLLM. Affects 3.2, 3.3 and 3.8.
 - **The model's maker now sets the cache format** (DeepSeek, Moonshot, Mistral). Cards 2.2, 2.4 and 2.5 share this theme; 2.17 and Part 3 should too.
 - **Cloudflare opened its engine, Infire, and will not use it for new models** (December 2026). Useful for 3.0 and Part 4.
 - **DeepSeek opened its serving software, DeepInfer** (October 2026). Affects 3.0 and possibly 3.16.
 - **InferenceX has a public interface** that returns results with settings and dates. It is the best source for matched pairs; `lab.gain_at` in `labs/prefill-decode-split` reads two curves at equal speed.
-- **TensorRT-LLM removed its compiler** (1.3, November 2026). Affects 2.1, 3.3 and 3.8.
 - **Cursor belongs to SpaceX** and **OpenRouter to Stripe** since the second half of 2026. Affects Part 4.
 - **vLLM reserves two to three times the published cache size** for DeepSeek V4.1 Flash. Worth explaining in 3.1 or 3.6.
 
@@ -260,4 +299,7 @@ See the [verification log](docs/reference/verify-log.md) for every caution, conf
 14. Baseten's revenue rests on one unnamed press source, and most of its performance claims are grade D.
 15. **Part 3 leans on source code and on one benchmark.** Independent tests of LMCache's new server, of llm-d against Dynamo with repeated prompts and equal engine builds, or of Dynamo on AMD chips do not exist as far as we found.
 16. In the vLLM support table, four techniques have no traced first version.
-17. Results previewed on 21 December for AI-written kernels cannot be repeated by outsiders yet.
+17. **On media engines, sandboxes, cold starts and shrinking tools** (3.10 to 3.13) most numbers come from makers or sellers. No neutral test of any of them was found.
+18. **Case 3.19.6 rests on one benchmark.** The mix of models and chips changed during the year, so "the gap" is a range and not a line.
+19. One claim on 3.8, vLLM without its compiler, is marked `[VERIFY]`.
+20. Results previewed on 21 December for AI-written kernels cannot be repeated by outsiders yet.
