@@ -36,7 +36,8 @@ def chips():
 
 
 def events():
-    rs = [r for r in rows("milestones.csv") if r["technique_id"] or not r["milestone_id"].startswith("bt-ms-")]      # Baseten's corporate events belong to its own page
+    company = ("bt-ms-", "fw8-", "tg8-", "md8-", "fal8-", "di8-", "en8-", "tm8-", "h8-", "rt8-", "lb8-")      # corporate events without a technique belong to the company pages
+    rs = [r for r in rows("milestones.csv") if r["technique_id"] or not r["milestone_id"].startswith(company)]
     name = {r["milestone_id"]: r["event"].split(":")[0] for r in rows("milestones.csv")}
     built = lambda s: "; ".join(name.get(x.strip(), x.strip()) for x in s.split(";") if x.strip())
     return [dict(id=r["milestone_id"], d=r["date"], e=r["event"], t=r["type"], o=r["organization"], s=r["significance"], b=built(r["built_on"]), q=r["technique_id"], u=r["source_url"], g=r["evidence"])
