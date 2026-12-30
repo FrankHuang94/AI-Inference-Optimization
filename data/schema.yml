@@ -337,6 +337,20 @@ files:
       what_it_says: {}
       pruned: {req: true, enum: ['yes', not_found]}
       where: {}
+  seller_quality.csv:
+    min_rows: 100
+    key: row_id
+    columns:
+      row_id: {req: true}
+      group: {req: true}
+      seller: {req: true}
+      route: {req: true, enum: ['own service', 'through OpenRouter']}
+      declared_format: {}
+      answers: {req: true, type: int}
+      score: {req: true, type: num}
+      score_by_epoch: {req: true, type: num}
+      missing_pct: {req: true, type: num}
+      median_output_tokens: {}
   technique_pairs.csv:
     min_rows: 30
     key: pair_id

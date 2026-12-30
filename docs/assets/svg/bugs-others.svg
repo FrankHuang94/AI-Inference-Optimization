@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 323" width="960" height="323" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The same kind of failure, told by other companies</title>
+<desc id="d">Table. OpenAI, February 2024: nonsense for about 16 hours, share not told. OpenAI Codex, October 2025: language switches in under 0.25% of sessions. Z.ai, April 2026: garbled answers in about 0.1% of requests, below 0.03% after the fix.</desc>
+<defs></defs>
+<rect width="960" height="323" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The same kind of failure, told by other companies</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Public reviews of faults that came with work on speed or serving. The shares count different things, so they cannot be ranked</text>
+<text x="38.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >When</text>
+<text x="130.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Who</text>
+<text x="290.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What happened</text>
+<text x="722.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Share hit</text>
+<rect x="28.0" y="108.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" >Feb 2024</text>
+<text x="130.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >OpenAI, ChatGPT</text>
+<text x="290.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Nonsense for about 16 hours after a change for users. Kernels gave</text>
+<text x="290.0" y="145.5" font-size="12.5" fill="#555555" text-anchor="start" >wrong numbers on some GPU setups</text>
+<text x="722.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Not told</text>
+<rect x="28.0" y="165.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" >Oct 2025</text>
+<text x="130.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >OpenAI, Codex</text>
+<text x="290.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >Weeks of complaints. No single large cause found; one bug switched</text>
+<text x="290.0" y="202.5" font-size="12.5" fill="#555555" text-anchor="start" >the language in mid-answer</text>
+<text x="722.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >Under 0.25% of sessions</text>
+<rect x="28.0" y="222.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" >Apr 2026</text>
+<text x="130.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Z.ai, GLM-5</text>
+<text x="290.0" y="243.0" font-size="12.5" fill="#555555" text-anchor="start" >Two machines wrote to the same notes when reading and writing</text>
+<text x="290.0" y="259.5" font-size="12.5" fill="#555555" text-anchor="start" >were split. Another request used notes before they had arrived</text>
+<text x="722.0" y="243.0" font-size="12.5" fill="#555555" text-anchor="start" >About 0.1% of requests, then</text>
+<text x="722.0" y="259.5" font-size="12.5" fill="#555555" text-anchor="start" >under 0.03%</text>
+<text x="28.0" y="311.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: OpenAI status page and public report; Z.ai, 30 April 2026. Company accounts, grade C.</text>
+</svg>

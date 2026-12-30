@@ -31,7 +31,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 2. Optimization techniques
 
-19 of 40 pages written.
+23 of 40 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
@@ -71,10 +71,10 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 2.19.4 | Cursor and Fireworks: speculative edits | planned | 5 |
 | 2.19.5 | Prompt caching at API providers | planned | 5 |
 | 2.19.6 | Coding-agent traffic | planned | 5 |
-| 2.19.7 | vLLM and SGLang on rack-scale systems | planned | 5 |
-| 2.19.8 | A production engine migration | planned | 5 |
-| 2.19.9 | When optimization goes wrong: three infrastructure bugs | planned | 5 |
-| 2.19.10 | Same model, different answers | planned | 5 |
+| 2.19.7 | [vLLM and SGLang on rack-scale systems](../docs/part-2-techniques/case-studies/07-rack-scale-vllm-sglang.md) | draft | 5 |
+| 2.19.8 | [A production engine migration](../docs/part-2-techniques/case-studies/08-engine-migration.md) | draft | 5 |
+| 2.19.9 | [When optimization goes wrong: three infrastructure bugs](../docs/part-2-techniques/case-studies/09-when-optimization-goes-wrong.md) | draft | 5 |
+| 2.19.10 | [Same model, different answers](../docs/part-2-techniques/case-studies/10-same-model-different-answers.md) | draft | 5 |
 
 ### Part 3. Frameworks and software systems
 

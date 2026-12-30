@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="960" height="350" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The gateway that made the move possible</title>
+<desc id="d">Requests from the app reach a gateway that the company owns. It sends each request to the old vLLM servers, whose answer goes to the user, and a copy to the new engine, whose answer is compared and thrown away.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker><marker id="af2a600" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f2a600"/></marker></defs>
+<rect width="960" height="350" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The company kept one thing for itself: the door</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >How a new engine was tested with real requests, and without risk for users</text>
+<rect x="28.0" y="150.0" width="130.0" height="66.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="93.0" y="169.7" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >App</text>
+<text x="93.0" y="189.3" font-size="12" fill="#555555" text-anchor="middle" >red underlines</text>
+<text x="93.0" y="205.2" font-size="12" fill="#555555" text-anchor="middle" >while people type</text>
+<rect x="236.0" y="140.0" width="170.0" height="86.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="321.0" y="169.4" font-size="15" fill="#191919" text-anchor="middle" font-weight="700" >Own gateway</text>
+<text x="321.0" y="189.8" font-size="12.5" fill="#555555" text-anchor="middle" >can send every request</text>
+<text x="321.0" y="206.2" font-size="12.5" fill="#555555" text-anchor="middle" >either way</text>
+<rect x="520.0" y="84.0" width="210.0" height="78.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="625.0" y="117.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Old engine</text>
+<text x="625.0" y="137.4" font-size="12.5" fill="#555555" text-anchor="middle" >own vLLM servers</text>
+<rect x="520.0" y="206.0" width="210.0" height="78.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="625.0" y="239.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >New engine</text>
+<text x="625.0" y="259.4" font-size="12.5" fill="#555555" text-anchor="middle" >run by Databricks</text>
+<rect x="790.0" y="84.0" width="142.0" height="78.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="861.0" y="117.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Answer</text>
+<text x="861.0" y="137.4" font-size="12.5" fill="#555555" text-anchor="middle" >goes to the user</text>
+<rect x="790.0" y="206.0" width="142.0" height="78.0" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
+<text x="861.0" y="239.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Compare</text>
+<text x="861.0" y="259.4" font-size="12.5" fill="#555555" text-anchor="middle" >then throw away</text>
+<path d="M160.0,183.0 L233.0,183.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<path d="M408.0,170.0 L517.0,126.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<path d="M408.0,198.0 L517.0,242.0" fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#af2a600)" />
+<path d="M732.0,123.0 L787.0,123.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<path d="M732.0,245.0 L787.0,245.0" fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#af2a600)" />
+<text x="462.0" y="128.0" font-size="12.5" fill="#555555" text-anchor="middle" >request</text>
+<text x="456.0" y="246.0" font-size="12.5" fill="#555555" text-anchor="middle" >copy</text>
+<text x="28.0" y="316.0" font-size="12.5" fill="#555555" text-anchor="start" >When the new engine failed, the gateway sent the traffic back.</text>
+<text x="28.0" y="338.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Superhuman, 16 September 2026, and the talk of June 2026, simplified.</text>
+</svg>

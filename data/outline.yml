@@ -369,7 +369,7 @@ pages:
   path: docs/part-2-techniques/case-studies/07-rack-scale-vllm-sglang.md
   target_words: 1500
   session: 5
-  status: planned
+  status: draft
 - id: 2.19.8
   part: 2
   type: case_study
@@ -377,7 +377,7 @@ pages:
   path: docs/part-2-techniques/case-studies/08-engine-migration.md
   target_words: 1500
   session: 5
-  status: planned
+  status: draft
 - id: 2.19.9
   part: 2
   type: case_study
@@ -385,7 +385,7 @@ pages:
   path: docs/part-2-techniques/case-studies/09-when-optimization-goes-wrong.md
   target_words: 1500
   session: 5
-  status: planned
+  status: draft
 - id: 2.19.10
   part: 2
   type: case_study
@@ -393,7 +393,7 @@ pages:
   path: docs/part-2-techniques/case-studies/10-same-model-different-answers.md
   target_words: 1500
   session: 5
-  status: planned
+  status: draft
 - id: '3.0'
   part: 3
   type: history

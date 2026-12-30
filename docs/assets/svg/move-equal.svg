@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Share of answers that are exactly equal</title>
+<desc id="d">New engine against itself 99.85%, vLLM against itself 99.62%, one against the other 94.21% and 93.98%.</desc>
+<defs></defs>
+<rect width="960" height="320" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >First measure how often an engine disagrees with itself</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Share of answers that are equal to the letter. Same model in 8 bits, all randomness off</text>
+<text x="436.0" y="102.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >New engine</text>
+<text x="318.0" y="150.0" font-size="13.5" fill="#191919" text-anchor="end" font-weight="700" >New engine</text>
+<rect x="336.0" y="112.0" width="200.0" height="72.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="436.0" y="155.0" font-size="20" fill="#191919" text-anchor="middle" font-weight="700" >99.85%</text>
+<rect x="546.0" y="112.0" width="200.0" height="72.0" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
+<text x="646.0" y="155.0" font-size="20" fill="#191919" text-anchor="middle" font-weight="700" >94.21%</text>
+<text x="646.0" y="102.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >vLLM</text>
+<text x="318.0" y="232.0" font-size="13.5" fill="#191919" text-anchor="end" font-weight="700" >vLLM</text>
+<rect x="336.0" y="194.0" width="200.0" height="72.0" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
+<text x="436.0" y="237.0" font-size="20" fill="#191919" text-anchor="middle" font-weight="700" >93.98%</text>
+<rect x="546.0" y="194.0" width="200.0" height="72.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="646.0" y="237.0" font-size="20" fill="#191919" text-anchor="middle" font-weight="700" >99.62%</text>
+<text x="772.0" y="140.0" font-size="12.5" fill="#555555" text-anchor="start" >Green: against itself.</text>
+<text x="772.0" y="162.0" font-size="12.5" fill="#555555" text-anchor="start" >Yellow: against the</text>
+<text x="772.0" y="179.0" font-size="12.5" fill="#555555" text-anchor="start" >other engine.</text>
+<text x="28.0" y="308.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Superhuman and Databricks, slides of June 2026, slide 22, grade D: number of requests not stated.</text>
+</svg>
