@@ -10,6 +10,8 @@ schema = yaml.safe_load((DATA / "schema.yml").read_text())
 tech_ids = {f"2.{i}" for i in range(1, 17)}
 cache = {n: rows(n) for n in schema["files"]}
 DATE = re.compile(r"^\d{4}(-\d{2}(-\d{2})?)?$")
+OURS = re.compile(r"(?<![\w/.-])((?:data|scripts|labs)/[\w./-]+\.(?:csv|json|py|md))")      # files of this repository named in a note
+SCRATCH = re.compile(r"\b(?:calc_\w+\.(?:py|txt)|raw/[\w.-]+)")                            # working files that a reader cannot open
 
 
 def check(spec, val, where):
@@ -66,6 +68,10 @@ for name, fs in schema["files"].items():
         seen.add(k)
         for c, spec in cols.items():
             check(spec, row[c], f"{name}:{i} [{k}].{c}")
+        if "audit" not in name:                            # the audit tables name files of the earlier repositories
+            text = re.sub(r"https?://\S+", "", row.get("notes") or "")
+            for f in [f for f in OURS.findall(text) if not (DATA.parent / f).exists()] + SCRATCH.findall(text):
+                r.err(f"{name}:{i} [{k}].notes: names {f}, which is not in this repository")
     msg = f"{name}: {len(data)} rows (final target {fs['min_rows']})"
     (r.err if FINAL and len(data) < fs["min_rows"] else r.note)(msg)
 
