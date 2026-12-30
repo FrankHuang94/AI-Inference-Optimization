@@ -268,3 +268,24 @@ di8-pr-ovh-oss120,OVHcloud AI Endpoints,gpt-oss-120b,0.09,,0.47,"USD per 1M toke
 di8-pr-ovh-v41f1017,OVHcloud AI Endpoints,DeepSeek-V4.1-Flash-1017,0.31,,1.25,"USD per 1M tokens, list price. Number format stated: fp4",2026-12-30,https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/,official_docs,2026-12-30,2026-12-30,B,
 di8-pr-do-v41f1214,DigitalOcean,DeepSeek V4.1 Flash 1214,0.15,0.003,0.6,"USD per 1M tokens, serverless, after a 50% discount on a list price of 0.30/0.006/1.20",2026-12-30,https://docs.digitalocean.com/products/inference/details/pricing/,official_docs,2026-12-22,2026-12-30,B,Three times DeepInfra's price at the full list price.
 di8-pr-do-oss120,DigitalOcean,gpt-oss-120b,0.1,,0.7,"USD per 1M tokens, serverless, list price",2026-12-30,https://docs.digitalocean.com/products/inference/details/pricing/,official_docs,2026-12-22,2026-12-30,B,
+md8-price-01,Modal,DeepSeek V4.1 Flash,0.3,0.03,1.2,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,
+md8-price-02,Modal,DeepSeek V4.1 Flash 1017,0.25,0.005,1,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,
+md8-price-03,Modal,DeepSeek V4.1 Flash 1017 (EU),0.375,0.0075,1.5,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,Kept in Europe: 1.5 times the normal price.
+md8-price-04,Modal,DeepSeek V4.1 Flash 1017 Fast,0.5,0.01,2,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,Fast tier: twice the normal price.
+md8-price-05,Modal,DeepSeek V4.1 Flash 1214,0.25,0.005,1,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,On OpenRouter Modal sold it at half this price on the same day ($0.125 and $0.50).
+md8-price-06,Modal,DeepSeek V4.1 Flash 1214 (EU),0.375,0.0075,1.5,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,Kept in Europe: 1.5 times the normal price.
+md8-price-07,Modal,DeepSeek V4.1 Flash 1214 Fast,0.5,0.01,2,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,Fast tier: twice the normal price.
+md8-price-08,Modal,GLM-5.3,1.4,0.26,4.4,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,
+md8-price-09,Modal,GLM-5.3-Flash,0.45,0.09,1.5,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,
+md8-price-10,Modal,GLM-5.3-Flash (NVFP4),0.15,0.03,0.5,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,Four-bit version: a third of the price of the normal one.
+md8-price-11,Modal,GLM-5.4,1.4,0.26,4.4,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,
+md8-price-12,Modal,Inkling 2 Small,0.3,0.03,1,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,
+md8-price-13,Modal,Inkling (NVFP4),1.2,0.27,5,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,
+md8-price-14,Modal,Kimi K3,3,0.3,15,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,
+md8-price-15,Modal,Kimi K3.1 Pro,2,0.2,10,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,
+md8-price-16,Modal,Kimi K3.2 Flash,0.3,0.006,1.2,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,
+md8-price-17,Modal,MiniMax-M4,0.8,0.05,3.1,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,
+md8-price-18,Modal,Muse Spark Open,1.25,0.15,4.25,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,
+md8-price-19,Modal,Qwen3.8-Max,2,0.25,6,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,
+md8-price-20,Modal,Qwen3.8-Max VL,2,0.25,6,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,
+md8-price-21,Modal,Qwen4 35B A3B,0.06,0.003,0.36,"USD per 1M tokens, shared Model APIs, list price",2026-12-30,https://modal.com/pricing,official_docs,2026-12-30,2026-12-30,B,
