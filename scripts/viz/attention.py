@@ -103,7 +103,7 @@ def insight():
         ax.bar(i - .2, a, width=.37, color=C.WAIT); ax.bar(i + .2, b, width=.37, color=C.MEMORY); ax.text(i - .2, a + 1, f"{a:g}", ha="center", fontsize=10.5); ax.text(i + .2, b + 1, f"{b:g}", ha="center", fontsize=10.5, fontweight="bold")
     ax.set_xticks(range(4), [q[0] for q in ids]); ax.set_ylim(0, 73); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=l) for c, l in ((C.WAIT, "Every head keeps its own: 860,200 numbers a token"), (C.MEMORY, "One compressed note: 34,600"))], loc="upper left", bbox_to_anchor=(.02, .855), ncols=2, fontsize=10)
-    K.save(fig, "charts/attn-insight.svg", "Source: DeepSeek-V2 (arXiv 2405.04434, May 2024), table 9, grade B: the maker's own test of two models with about 250 billion weights.", "Scores with full and latent attention", "; ".join(f"{n}: {Q[k]['score_baseline']} full, {Q[k]['score_design']} latent" for n, k in ids))
+    K.save(fig, "charts/attn-insight.svg", "Source: DeepSeek-V2 (arXiv 2405.04434, May 2024), table 9, grade C: the maker's own test of two models with about 250 billion weights.", "Scores with full and latent attention", "; ".join(f"{n}: {Q[k]['score_baseline']} full, {Q[k]['score_design']} latent" for n, k in ids))
 
 
 def worked():
@@ -149,7 +149,7 @@ def quality():
     for i, (n, x) in enumerate(v[::-1]):
         ax.barh(i, x, height=.58, color=C.GOOD if x > .5 else C.BAD if x < -.5 else C.WAIT); ax.text(x + (.6 if x >= 0 else -.6), i, f"{x:+.1f}".replace("-", "−"), va="center", ha="left" if x >= 0 else "right", fontweight="bold", fontsize=10.5)
     ax.axvline(0, color=C.INK2, lw=1.4); ax.set_yticks(range(len(v)), [q[0] for q in v[::-1]]); ax.set_xlim(-36, 13); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
-    K.save(fig, "charts/attn-quality.svg", "Source: data/attention_quality.csv, papers of 2025 and 2026, grade B. All tests are by the makers of the models.", "Quality change by design", "; ".join(f"{n}: {x:+.1f} points" for n, x in v))
+    K.save(fig, "charts/attn-quality.svg", "Source: data/attention_quality.csv, papers of 2025 and 2026, grade C. All tests are by the makers of the models.", "Quality change by design", "; ".join(f"{n}: {x:+.1f} points" for n, x in v))
 
 
 def storage():

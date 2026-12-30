@@ -34,7 +34,7 @@ LANES = [("Batching", C.COMPUTE, [("h-batchmaker18", "BatchMaker"), ("h-orca22",
          ("Cache", C.MEMORY, [("PAGED", "PagedAttention"), ("h-radixattention23", "RadixAttention"), ("h-gcache24", "First cache price"), ("h-mooncake24", "Mooncake")]),
          ("Attention", C.MEMORY, [("h-mqa19", "Multi-query"), ("h-gqa23", "Grouped-query"), ("h-mla24", "Latent (MLA)"), ("h-dsa25", "Sparse (DSA)"), ("h-kimik3-26", "Mostly linear")]),
          ("Kernels", C.COMPUTE, [("h-fastertransformer19", "FasterTransf."), ("h-tritonlang21", "Triton"), ("h-flashattention22", "FlashAttention"), ("h-torchcompile23", "torch.compile"), ("h-flashattention3-24", "FlashAtt. 3"), ("h-alphaevolve25", "AlphaEvolve"), ("vllm-m36", "GPT-Ada")]),
-         ("Numbers", C.COMPUTE, [("h-h100fp8-22", "FP8 chips"), ("h-gptq22", "GPTQ 4-bit"), ("h-awq23", "AWQ"), ("h-nvfp4-25", "NVFP4"), ("h-k2think25", "Trained in 4-bit")]),
+         ("Numbers", C.COMPUTE, [("h-h100fp8-22", "FP8 chips"), ("h-gptq22", "GPTQ 4-bit"), ("h-awq23", "AWQ"), ("c26-nvfp4engines25", "NVFP4"), ("h-k2think25", "Trained in 4-bit")]),
          ("Guessing", C.DRAFT, [("BLOCK", "Guess and check"), ("EXACT", "Exact rule"), ("EAGLE", "EAGLE"), ("MTP", "Built in (V3)"), ("DFLASH", "Whole blocks")]),
          ("Splitting", C.NETWORK, [("h-gshard20", "GShard experts"), ("h-pope22", "Google PaLM"), ("h-splitwise23", "Splitwise"), ("h-dsinfra25", "DeepSeek design"), ("h-llmd25", "Dynamo, llm-d")])]
 ALIAS = {}
@@ -153,7 +153,7 @@ def cache_price():
 
 LAG = [("Latent attention", "h-mla24", "h-mla24", "DeepSeek-V2", 1), ("Sparse attention", "h-dsa25", "h-dsa25", "DeepSeek-V3.2-Exp", 1), ("Automatic prefix reuse", "h-radixattention23", "h-sglang24", "SGLang", 1), ("Grouped-query attention", "h-gqa23", "h-llama2-23", "Llama 2", 0),
        ("Chunked reading", "h-sarathi23", "h-mii23", "DeepSpeed-MII", 0), ("Guessing ahead, exact", "ms-sd-lev22", "ms-sd-hf23", "Transformers", 0), ("Continuous batching", "h-orca22", "h-tgitag23", "TGI", 0), ("Guessing by load", "ms-sd-smartspec24", "V28", "vLLM", 2),
-       ("Reading apart from writing", "h-pope22", "h-dynamo25", "Dynamo", 0), ("Shared keys (multi-query)", "h-mqa19", "h-falcon23", "Falcon", 0)]
+       ("Reading apart from writing", "h-pope22", "c28-ms-vllm-pd24", "vLLM", 0), ("Shared keys (multi-query)", "h-mqa19", "h-falcon23", "Falcon", 0)]
 
 
 def lag():
@@ -172,7 +172,7 @@ def lag():
 
 
 DEAD = [("Smarter fixed batches", "FasterTransformer, TurboTransformers", "Continuous batching removed the problem"), ("Compiling a whole model ahead", "TensorRT engines, OctoML", "Hand-written kernels plus PyTorch"), ("Sparse models on processors", "Neural Magic DeepSparse", "GPUs with vLLM; tools ended June 2025"), ("Swapping a paused request", "vLLM's first engine", "Computing it again is simpler"),
-        ("Medusa heads", "vLLM, TensorRT-LLM", "Better guessers; removed October 2026"), ("Text Generation Inference", "Hugging Face", "vLLM and SGLang; stopped December 2025"), ("The first 8-bit method", "LLM.int8(), 2022", "It saved memory but ran slower. SmoothQuant was faster on the same chip"), ("Window-only attention", "Mistral 7B, first version", "Full attention came back in version 0.2")]
+        ("Medusa heads", "vLLM, TensorRT-LLM", "Better guessers; removed October and November 2026"), ("Text Generation Inference", "Hugging Face", "vLLM and SGLang; stopped December 2025"), ("The first 8-bit method", "LLM.int8(), 2022", "It saved memory but ran slower. SmoothQuant was faster on the same chip"), ("Window-only attention", "Mistral 7B, first version", "Full attention came back in version 0.2")]
 
 
 def dead():

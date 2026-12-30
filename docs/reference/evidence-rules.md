@@ -14,7 +14,7 @@ Every performance claim in this repo carries its conditions and a grade. Every o
 
 **Missing conditions cost one grade.** A full set is: model, chip and chip count, software version, precision, prompt set or lengths, load, baseline and date. If one or more is missing, the grade drops one step, once. So a paper that leaves out precision is a C, and an independent test that leaves out the software version is a B.
 
-**One exception.** Some results only count right and wrong answers, not speed. They hardly depend on the chip, the engine or the load, so those three are not counted as missing for them. Model, test and date still are.
+**One exception.** Some results only count right and wrong answers, not speed. They hardly depend on the chip, the engine or the load, so those three are not counted as missing for them. Model, test, date and number format still are, because fewer bits can change answers. For closed models, where only the maker knows the format, and for tests of code, the format does not apply.
 
 The left column comes from the build spec. The right column extends the same ladder to facts that are not measurements.
 

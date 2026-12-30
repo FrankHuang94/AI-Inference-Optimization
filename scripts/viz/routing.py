@@ -66,8 +66,8 @@ def animation():
 
 
 def timeline():
-    P, E, X, O = C.COMPUTE, C.GOOD, C.BAD, C.MONEY
-    column_timeline("svg/route-timeline.svg", "Web servers knew the trick in 1998. Model servers learned it in 2024", "Blue: paper. Green: software. Orange: live service. Red: incident or warning.",
+    P, E, X, O = C.COMPUTE, C.GOOD, C.BAD, C.GOOD
+    column_timeline("svg/route-timeline.svg", "Web servers knew the trick in 1998. Model servers learned it in 2024", "Blue: paper. Green: software or live service. Red: incident or warning.",
                     "Timeline of request routing from 1997 to December 2026.",
                     [("c211-ms-hash97", "Consistent hashing", P), ("c211-ms-lard98", "Web servers route by content", P), ("h-orca22", "Orca: a new queue at every step", P), ("c211-ms-preble24", "Preble routes by cache and by queue", P), ("c211-ms-conductor24", "Kimi picks the shortest wait", O),
                      ("c211-ms-sglrouter24", "SGLang's router, on by default", E), ("c211-ms-dynamo25", "Dynamo listens to the engines", E), ("c211-ms-incident25", "Claude requests stick to a wrong pool", X), ("c211-ms-gaie25", "In Kubernetes' default recipe", E), ("c211-ms-sticky26", "llm-d: one rule instead of four", E),
@@ -114,9 +114,9 @@ def sticky():
 
 
 def evidence():
-    CC.evidence("charts/route-evidence.svg", "Large gains on busy fleets with shared text. Losses elsewhere", "Change against blind routing on the same servers. Letter is the evidence grade.",
+    CC.evidence("charts/route-evidence.svg", "Large gains on busy fleets with shared text, and four ways to lose", "Change against blind routing on the same servers. Letter is the evidence grade.",
                 [("", [("c211-bm-meta-70b", "Capacity: 60 H100, shaped like real traffic"), ("c211-bm-golubev-512", "Output: 8 small GPUs, outside test"), ("c211-bm-llmd-b2b-57", "Reading: business openings, 57 requests/s"), ("c211-bm-llmd-code-mid", "Reading: coding, middle of ten loads")]),
-                 ("", [("c211-bm-llmd-reason-450", "Output: long answers, worst of five loads"), ("c211-bm-debt-e2e", "Whole answer: a hot spot, slowest 5%"), ("c211-bm-meta-70b-sticky", "Capacity: follow the cache only"), ("c211-bm-meta-32b-mid", "Capacity: little shared text")])],
+                 ("", [("c211-bm-llmd-reason-450", "Output: long answers, worst of five loads"), ("c211-bm-debt-e2e", "Whole answer: a hot spot, slowest 5%"), ("c211-bm-meta-70b-sticky", "Capacity: follow the cache only"), ("c211-bm-meta-32b-mid", "Capacity: little shared text (0.50 to 0.67)")])],
                 "Source: data/benchmarks.csv, 2026. Loads differ; conditions are in the table on the page.", left=.37, log=True)
 
 

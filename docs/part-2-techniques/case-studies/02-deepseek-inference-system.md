@@ -25,7 +25,7 @@ DeepSeek is a Chinese AI lab that trains open-weight models and serves them thro
 
 DeepSeek-V3 has 671 billion parameters. Each token uses only 8 of the 256 specialist sub-networks, called *experts*, in each layer. That saves arithmetic but creates two problems. The experts fill GPU memory even when they sit idle, and each expert sees too few tokens at a time to run efficiently.
 
-Export rules added a third. The H800 is the version of NVIDIA's H100 made for China. Its [links between GPUs inside a machine](https://arxiv.org/abs/2505.09343) run at 400 GB a second instead of 900. DeepSeek compensated with eight fast network cards per machine. That pushed the design toward spreading work across machines, where the cut did not apply.
+Export rules added a third. The H800 is the version of NVIDIA's H100 made for China. Its [links between GPUs inside a machine](https://arxiv.org/abs/2505.09343) run at 400 GB a second instead of 900, counting both directions. DeepSeek compensated with eight fast network cards per machine. That pushed the design toward spreading work across machines, where the cut did not apply.
 
 ## What they changed
 
@@ -77,7 +77,7 @@ Had all 278 machines run all day, the cost would have been $106,752 and the marg
 | 14,800 output tokens a second per machine | V3 and R1, eight H800s, 8-bit, live traffic, 24-hour average, 20 to 22 tokens a second per user, 4,989 tokens of cached context | C |
 | $87,072 daily cost | $2 per GPU-hour assumed; rent only | C |
 | $562,027 theoretical revenue | Every token billed at R1 list price | D: hypothetical |
-| 50,302 input and 17,373 output tokens a second per machine | [LMSYS replication](https://www.lmsys.org/blog/2025-05-05-large-scale-ep/), 5 May 2025: SGLang, eight H100s, 4,000-token prompts, 128 requests per GPU, 72 GPUs for decode, multi-token prediction imitated | B |
+| 50,302 input and 17,373 output tokens a second per machine | [LMSYS replication](https://www.lmsys.org/blog/2025-05-05-large-scale-ep/), 5 May 2025: SGLang, eight H100s, 4,000-token prompts, 128 requests per GPU, 72 GPUs for decode, multi-token prediction imitated. The engine's makers ran the test; its version is not stated | D |
 
 ![Two bar charts comparing DeepSeek's live average, DeepSeek's lab profile and the SGLang replication for prefill and decode speed per machine.](../../assets/charts/deepseek-replication.svg)
 
@@ -117,7 +117,7 @@ The unit costs are more useful than the margin. At $2 per GPU-hour, writing a mi
 - What DeepSeek really pays for GPUs. The $2 is a rental assumption.
 - Staff, networking, storage and spare capacity. None is in the cost.
 - Waiting time before the first word, and how often requests slowed or failed.
-- Whether multi-token prediction was running.
+- Whether multi-token prediction was running. A July 2026 paper says that DeepSeek had used the one-token version in production, without a date ([card 2.7](../cards/2.07-speculative-decoding.md)).
 
 ## What others could and could not copy
 
@@ -125,7 +125,7 @@ The unit costs are more useful than the margin. At $2 per GPU-hour, writing a mi
 
 **Could not copy.** DeepSeek chose the model's shape and the serving system together. It has enough traffic to keep 144-GPU units full, and research work to absorb idle nights. A provider with ten customers and ten models has neither. The engine itself also stayed private. DeepSeek said it was a [heavily changed early fork of vLLM](https://github.com/deepseek-ai/open-infra-index/blob/56d86855fcf6e08fdfd45ce6280bd24322c93351/OpenSourcing_DeepSeek_Inference_Engine/README.md), too tied to its own systems to release.
 
-**What came next.** DeepSeek kept shrinking the cache. Its September 2026 paper on V4.1-Flash, a smaller model, reports [890 bytes per token](https://arxiv.org/abs/2609.19969) for the part of the cache that must stay in GPU memory. V3 needed 70 KB, about 79 times as much. The two are not quite like for like, because V4.1 also packs the cache into smaller numbers. Its [current price list](https://api-docs.deepseek.com/quick_start/pricing/) charges 97% less for a cached token than for a new one on V4-Pro. In the R1 price list the discount was 75%.
+**What came next.** DeepSeek kept shrinking the cache. Its September 2026 paper on V4.1-Flash, a smaller model, reports [890 bytes per token](https://arxiv.org/abs/2609.19969) for the part of the cache that must stay in GPU memory. The same part is what DeepSeek keeps on disk between visits. V3 needed 70 KB, about 79 times as much. The two are not quite like for like, because V4.1 also packs the cache into smaller numbers. Its [current price list](https://api-docs.deepseek.com/quick_start/pricing/) charges 97% less for a cached token than for a new one on V4-Pro. In the R1 price list the discount was 75%.
 
 ## The lesson
 
@@ -145,6 +145,6 @@ For anyone reading a margin claim, ask three questions. Is it profit over cost o
 - [C] DeepSeek (2025-04-14). The path to open-sourcing the DeepSeek inference engine. <https://github.com/deepseek-ai/open-infra-index>
 - [B] DeepSeek-AI (2024). DeepSeek-V3 technical report. <https://arxiv.org/abs/2412.19437>
 - [B] Zhao et al. (2025). Insights into DeepSeek-V3 (ISCA 2025). <https://arxiv.org/abs/2505.09343>
-- [B] LMSYS Org (2025-05-05). Deploying DeepSeek on 96 H100 GPUs. <https://www.lmsys.org/blog/2025-05-05-large-scale-ep/>
+- [D] LMSYS Org (2025-05-05). Deploying DeepSeek on 96 H100 GPUs. <https://www.lmsys.org/blog/2025-05-05-large-scale-ep/>
 - [B] DeepSeek-AI (2026-09-17). DeepSeek-V4.1-Flash. <https://arxiv.org/abs/2609.19969>
 - [A] DeepSeek price notes: 2024-08-02, 2024-12-26, 2025-01-20 and the current page. <https://api-docs.deepseek.com/quick_start/pricing/>

@@ -65,7 +65,7 @@ Also done: 9 interactive pages of 14, 18 animations of 24, 7 labs of 8.
 
 **Session 4.** Three reviewers who had not seen the drafting notes checked the nine pages on 30 December 2026, three pages each. They reported 62 material errors: 20 on 2.9, 2.10 and 2.17, 19 on 2.11, 2.12 and 2.15, and 23 on 2.13, 2.14 and 2.16. All were fixed in the same session, with most of the smaller ones. The largest changes:
 
-- **2.17, equal chips:** in four of the five test setups the 4-bit runs used groups half as wide. The page had compared them as equals. It now says so, and shows the one clean setup apart.
+- **2.17, equal chips:** in most of the test setups the 4-bit runs used groups half as wide. The page had compared them as equals. It now says so, and shows the one clean setup apart.
 - **2.17, coding agents:** the first version said that faster writing hardly helps an agent (4%). It rested on an unusually short answer. With average lengths and 97% of the text cached, faster writing saves 17%.
 - **2.15, the Kimi K2 case:** the page blamed vLLM. Two of the three fixes were in Moonshot's own files, and the rest was the model's own mistake.
 - **2.12:** a quote from LangChain was used against its meaning, and "learned routers rarely beat dull rules" had no support. Both are gone.

@@ -1554,7 +1554,7 @@ z
    </g>
   </g>
   <g id="text_12">
-   <!-- Source: KernelBench (arXiv 2502.10517), table 1, February 2025, grade B. -->
+   <!-- Source: KernelBench (arXiv 2502.10517), table 1, February 2025, grade C. -->
    <g style="fill: #8a8a8a" transform="translate(20.736 279.0475) scale(0.08 -0.08)">
     <defs>
      <path id="DejaVuSans-58" d="M 544 1381
@@ -1791,6 +1791,27 @@ L 628 0
 L 628 4666
 z
 " transform="scale(0.015625)"/>
+     <path id="DejaVuSans-26" d="M 4122 4306
+L 4122 3641
+Q 3803 3938 3442 4084
+Q 3081 4231 2675 4231
+Q 1875 4231 1450 3742
+Q 1025 3253 1025 2328
+Q 1025 1406 1450 917
+Q 1875 428 2675 428
+Q 3081 428 3442 575
+Q 3803 722 4122 1019
+L 4122 359
+Q 3791 134 3420 21
+Q 3050 -91 2638 -91
+Q 1578 -91 968 557
+Q 359 1206 359 2328
+Q 359 3453 968 4101
+Q 1578 4750 2638 4750
+Q 3056 4750 3426 4639
+Q 3797 4528 4122 4306
+z
+" transform="scale(0.015625)"/>
     </defs>
     <use xlink:href="#DejaVuSans-36"/>
     <use xlink:href="#DejaVuSans-52" transform="translate(63.484375 0)"/>
@@ -1862,8 +1883,8 @@ z
     <use xlink:href="#DejaVuSans-47" transform="translate(3473.5 0)"/>
     <use xlink:href="#DejaVuSans-48" transform="translate(3536.984375 0)"/>
     <use xlink:href="#DejaVuSans-3" transform="translate(3598.515625 0)"/>
-    <use xlink:href="#DejaVuSans-25" transform="translate(3630.296875 0)"/>
-    <use xlink:href="#DejaVuSans-11" transform="translate(3698.90625 0)"/>
+    <use xlink:href="#DejaVuSans-26" transform="translate(3630.296875 0)"/>
+    <use xlink:href="#DejaVuSans-11" transform="translate(3700.125 0)"/>
    </g>
   </g>
   <g id="legend_1">

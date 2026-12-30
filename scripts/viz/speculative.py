@@ -183,7 +183,7 @@ def load_chart():
 def evidence():
     ids = [("sd-lev22-ende-t0", "T5 11B, translation, 2022"), ("sd-chen23-humaneval", "Chinchilla 70B, code, 2023"), ("sd-specbench-eagle-3090", "EAGLE, Spec-Bench, 2024"), ("sd-bdu-dflash-remeasured", "DFlash, independent re-test, 2026"),
            ("sd-dsv3-mtp", "DeepSeek-V3 predictor, load not stated"), ("sd-speedbench-mtp-r1", "DeepSeek-R1 predictor, 32 users"), ("sd-illusion-gsm8k-bs128", "EAGLE, 128 users"), ("sd-speedbench-ngram-llama", "Copying, Llama 3.3 70B, 32 users"), ("sd-speedbench-ngram-gptoss", "Copying, GPT-OSS 120B, 32 users")]
-    fig, ax = K.figure("Published gains run from a two-thirds loss to almost four times", "Speed against the same system without speculation. Methods, models and prompts differ. Letter is the evidence grade.", h=5.0, left=.36, bottom=.12, right=.95)
+    fig, ax = K.figure("In these nine tests, gains run from a two-thirds loss to almost four times", "Speed against the same system without speculation. Methods, models and prompts differ. Letter is the evidence grade.", h=5.0, left=.36, bottom=.12, right=.95)
     for i, (k, n) in enumerate(ids[::-1]):
         r = B[k]; v = float(r["gain_x"])
         ax.plot([1, v], [i, i], color=C.GRID, lw=3, zorder=1, solid_capstyle="butt"); ax.scatter([v], [i], s=230, color=C.COMPUTE if v >= 1 else C.BAD, zorder=3, edgecolors="white", linewidths=1.5)

@@ -25,7 +25,7 @@ What we could not confirm, what conflicts, and what could not be opened. Newest 
 | 2.16 | GPT-Ada, 2 to 6 times on GB300 | Preview; no code, logs or correctness report; the site removed its reproduce option | "Cannot be repeated yet", grade B |
 | 2.16 | 25% to 61% of commits name an AI helper | Counts who says so. TensorRT-LLM tells agents not to | Said in the figure |
 | 2.17 | Share of machine time by workload | Average lengths with one service's speeds from 2025, at a slow pace for each user; no reuse assumed for reasoning | "A model" |
-| 2.17 | 45 readings of 4-bit weights with speculation | In four of five setups the 4-bit runs use half as many chips for each copy | Said before the figure; the clean setup is shown apart |
+| 2.17 | 45 readings of 4-bit weights with speculation | In three of five setups the 4-bit runs use half as many chips for each copy, and in a fourth the number changes from point to point | Said before the figure; the clean setup is shown apart |
 | 2.17, 2.9 | Speculation with spread experts, 1.46 times | With speculation alone the server was full, so part of the loss is a queue | Said below the figure |
 
 ### Conflicts between sources

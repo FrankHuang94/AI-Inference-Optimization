@@ -2,7 +2,7 @@
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="237.6pt" viewBox="0 0 691.2 237.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
-<title>A separate program for looking helps small models</title>
+<title>A separate program for looking helps small dense models</title>
 <desc>Qwen3.5 with 4 billion weights: 2.62×; Qwen3.5 with 9 billion weights: 1.50×; Qwen3.5 with 27 billion weights: 0.65×</desc>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
@@ -764,7 +764,7 @@ z
    </g>
   </g>
   <g id="text_7">
-   <!-- A separate program for looking helps small models -->
+   <!-- A separate program for looking helps small dense models -->
    <g style="fill: #191919" transform="translate(20.736 26.807168) scale(0.145 -0.145)">
     <defs>
      <path id="DejaVuSans-Bold-24" d="M 3419 850
@@ -1193,12 +1193,18 @@ z
     <use xlink:href="#DejaVuSans-Bold-4f" transform="translate(2379.609375 0)"/>
     <use xlink:href="#DejaVuSans-Bold-4f" transform="translate(2413.890625 0)"/>
     <use xlink:href="#DejaVuSans-Bold-3" transform="translate(2448.171875 0)"/>
-    <use xlink:href="#DejaVuSans-Bold-50" transform="translate(2482.984375 0)"/>
-    <use xlink:href="#DejaVuSans-Bold-52" transform="translate(2587.1875 0)"/>
-    <use xlink:href="#DejaVuSans-Bold-47" transform="translate(2655.890625 0)"/>
-    <use xlink:href="#DejaVuSans-Bold-48" transform="translate(2727.46875 0)"/>
-    <use xlink:href="#DejaVuSans-Bold-4f" transform="translate(2795.296875 0)"/>
-    <use xlink:href="#DejaVuSans-Bold-56" transform="translate(2829.578125 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-47" transform="translate(2482.984375 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-48" transform="translate(2554.5625 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-51" transform="translate(2622.390625 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-56" transform="translate(2693.578125 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-48" transform="translate(2753.09375 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-3" transform="translate(2820.921875 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-50" transform="translate(2855.734375 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-52" transform="translate(2959.9375 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-47" transform="translate(3028.640625 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-48" transform="translate(3100.21875 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-4f" transform="translate(3168.046875 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-56" transform="translate(3202.328125 0)"/>
    </g>
   </g>
   <g id="text_8">

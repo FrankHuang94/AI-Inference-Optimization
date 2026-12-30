@@ -65,8 +65,8 @@ def animation():
 
 
 def timeline():
-    P, E, X, O = C.COMPUTE, C.GOOD, C.BAD, C.MONEY
-    column_timeline("svg/mroute-timeline.svg", "An old idea with new prices, and several retreats", "Blue: paper. Green: software. Orange: product. Red: withdrawn or removed.",
+    P, E, X, O = C.COMPUTE, C.GOOD, C.BAD, C.GOOD
+    column_timeline("svg/mroute-timeline.svg", "An old idea with new prices, and several retreats", "Blue: paper. Green: software or product. Red: withdrawn or removed.",
                     "Timeline of cascades and model routers from 2001 to December 2026.",
                     [("c212-ms-vj01", "Face finder: cheap tests first", P), ("c212-ms-cascadebert20", "CascadeBERT: whole models in a row", P), ("c212-ms-frugalgpt23", "FrugalGPT: check, then pay for more", P), ("c212-ms-shnitzer23", "First router between language models", P), ("c212-ms-routellm24", "RouteLLM, with open code", P),
                      ("c212-ms-bedrock24", "Amazon previews a router", O), ("c212-ms-gpt5", "GPT-5 ships with a router, on for all", O), ("c212-ms-gpt5free", "OpenAI removes it for free users", X), ("c212-ms-vsr01", "vLLM Semantic Router 0.1", E), ("c212-ms-lrb26", "Test of ten routers: simple ones hold", P),

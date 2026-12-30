@@ -1,6 +1,6 @@
 """Size of the KV cache in several number formats, scales included. Used on card 2.4.
 
-Setup: Llama 3.3 70B (80 layers, 8 key/value heads of 128 numbers, 141.1 GB of weights) on four NVIDIA H100, vLLM's default of 92% of memory.
+Setup: Llama 3.3 70B (80 layers, 8 key/value heads of 128 numbers, 141.1 GB of weights) on four NVIDIA H100. 92% of memory is used: vLLM's default until 0.33, when 8% was left for working memory.
 """
 LAYERS, HEADS, NUMBERS = 80, 8, 128
 WEIGHTS_GB, CHIPS, CHIP_GB, SHARE = 141.1, 4, 80, .92

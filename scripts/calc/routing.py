@@ -25,7 +25,7 @@ def hits(servers=SERVERS, room=ROOM, sticky=False, seed=1):
     return found / REQUESTS * SHARE
 
 
-# one step of an agent: 86,200 tokens (median), of which 91% was read before; reading speed of one GLM-5.2 server, 8 B200 (llm-d calibration)
+# one step of an agent: 86,200 tokens (average), of which 91% was read before; reading speed of one GLM-5.2 server, 8 B200 (llm-d calibration)
 STEP, REUSED, READING = 86200, .91, 24027
 
 
