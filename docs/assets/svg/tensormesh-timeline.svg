@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 359" width="960" height="359" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Two years of research, three products in eleven months</title>
+<desc id="d">Timeline from October 2023 to December 2026.</desc>
+<defs></defs>
+<rect width="960" height="359" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Two years of research, three products in eleven months</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Gray: research and free code. Blue: product. Orange: money. Violet: partner. Red: trouble.</text>
+<path d="M34.0,92.0 L34.0,268.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >11 Oct 2023</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >CacheGen: shrink a model&#x27;s notes and</text>
+<text x="50.0" y="129.5" font-size="12.5" fill="#555555" text-anchor="start" >send them</text>
+<circle cx="34.0" cy="154.0" r="6" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="159.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >26 May 2024</text>
+<text x="50.0" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >CacheBlend: reuse text from the middle of</text>
+<text x="50.0" y="192.5" font-size="12.5" fill="#555555" text-anchor="start" >a prompt</text>
+<circle cx="34.0" cy="217.0" r="6" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="222.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >29 May 2024</text>
+<text x="50.0" y="239.0" font-size="12.5" fill="#555555" text-anchor="start" >First code of LMCache</text>
+<circle cx="34.0" cy="263.5" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="268.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >23 Oct 2025</text>
+<text x="50.0" y="285.5" font-size="12.5" fill="#555555" text-anchor="start" >The company appears, with $4.5M</text>
+<path d="M335.3,92.0 L335.3,268.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >31 Oct 2025</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Product 1: a website that starts models on</text>
+<text x="351.3" y="129.5" font-size="12.5" fill="#555555" text-anchor="start" >rented chips</text>
+<circle cx="335.3" cy="154.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="159.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >15 Apr 2026</text>
+<text x="351.3" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >Product 2: tokens, with cached text free</text>
+<circle cx="335.3" cy="200.5" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="205.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >27 May 2026</text>
+<text x="351.3" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >$20M; the token service leaves its test</text>
+<text x="351.3" y="239.0" font-size="12.5" fill="#555555" text-anchor="start" >phase</text>
+<circle cx="335.3" cy="263.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="268.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >14 Sep 2026</text>
+<text x="351.3" y="285.5" font-size="12.5" fill="#555555" text-anchor="start" >Product 3: software for the customer&#x27;s own</text>
+<text x="351.3" y="302.0" font-size="12.5" fill="#555555" text-anchor="start" >machines</text>
+<path d="M636.7,92.0 L636.7,252.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >7 Oct 2026</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >A severe hole in LMCache becomes public</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >23 Nov 2026</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >A test with coding agents, raw records</text>
+<text x="652.7" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >included</text>
+<circle cx="636.7" cy="200.5" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="205.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >1 Dec 2026</text>
+<text x="652.7" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >Red Hat certifies the software</text>
+<circle cx="636.7" cy="247.0" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="252.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >10 Dec 2026</text>
+<text x="652.7" y="269.0" font-size="12.5" fill="#555555" text-anchor="start" >GMI Cloud builds it in; Samsung invests</text>
+<text x="28.0" y="347.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv; papers, code and company posts, 2023 to 2026.</text>
+</svg>
