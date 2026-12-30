@@ -609,7 +609,7 @@ pages:
   path: docs/part-4-companies/4.01-market-map.md
   target_words: 6000
   session: 8
-  status: planned
+  status: draft
 - id: '4.2'
   part: 4
   type: database
@@ -617,7 +617,7 @@ pages:
   path: docs/part-4-companies/4.02-database.md
   target_words: 500
   session: 8
-  status: planned
+  status: draft
 - id: 4.3.1
   part: 4
   type: company_deep_dive

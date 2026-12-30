@@ -19,7 +19,7 @@ Dates are ISO: `2026-12-29`, or `2026-12` or `2026` when the source gives no mor
 
 | File | One row is | Watch for |
 |---|---|---|
-| `companies.csv` | a company | at least 70% software or services; `techniques` only where the company documents them |
+| `companies.csv` | a company, or one business of a group with two in this field | at least 70% software or services; `techniques` only where the company documents them; `ended` is the day on which it was sold, closed or lost its team. Where the year of founding does not stand on the page of the row, `calc/company_life.csv` names its source |
 | `funding.csv` | a round | pre-money or post-money; closed, announced or reported |
 | `revenue.csv` | one public figure | type, period and who said it |
 | `deals.csv` | a deal | license, license-and-hire and acquisition are different structures |

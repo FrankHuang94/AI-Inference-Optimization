@@ -1,0 +1,13 @@
+lab,engine,base,open,evidence,source_url
+DeepSeek,DeepInfer,Built from vLLM,yes,A,https://raw.githubusercontent.com/deepseek-ai/DeepInfer/main/README.md
+Z.ai,No name given,Built on SGLang,no,A,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101539.pdf
+Mistral,No name given,Built on vLLM,no,D,https://jobs.ashbyhq.com/mistral.ai/8d384b55-6341-40a7-ba37-6ab362e9b303
+Meta,Several,Partly vLLM and SGLang,partly,C,https://pytorch.org/blog/disaggregated-inference-at-scale-with-pytorch-vllm/
+Moonshot,Mooncake platform,"Own, after vLLM",partly,D,https://arxiv.org/abs/2407.00079
+Alibaba,RTP-LLM,"Own, from NVIDIA's old FasterTransformer",yes by its paper,B,https://arxiv.org/abs/2611.00967
+SpaceXSI (Grok),New engine since November 2026,"Own, after SGLang",no,E,https://boards.greenhouse.io/spacex/jobs/8946228002
+OpenAI,No name given,Own; no open base named,no,D,https://openai.com/index/voyager/
+Anthropic,No name given,Own; no open base named,no,C,https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues
+Google DeepMind,No description found,Own; no open base named,no,,https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/
+ByteDance,xLLM,Own; no open base named,no,B,https://docs.byteplus.com/es/docs/mlp/MLPxLLM
+Perplexity,ROSE,Own; no open base named,no,D,https://jobs.ashbyhq.com/Perplexity/8a976851-9bef-4b07-8d36-567fa9540aef
