@@ -98,7 +98,7 @@ GitHub's web pages (issues, pull requests, release pages); NVIDIA's bulletin pag
 
 ### Not found
 
-A reason for the end of Dynamo's cache manager, of SGLang's queue order, of NVIDIA's compiler path, or of FasterTransformer, TorchServe and DeepSpeed-MII. Revenue of RadixArk, Tensormesh, or for llm-d and Dynamo. A survey of companies by engine. An outside test of LMCache's new server, of llm-d against Dynamo with repeated prompts and equal engine builds, or of Dynamo on AMD chips.
+A reason for the end of Dynamo's cache manager, of SGLang's queue order, of NVIDIA's compiler path, or of FasterTransformer, TorchServe and DeepSpeed-MII. Revenue of RadixArk, Tensormesh, or for llm-d and Dynamo. A survey of companies by engine. (An outside test of LMCache's new server was missing until Session 8 found two, now on page 3.6.) An outside test of llm-d against Dynamo with repeated prompts and equal engine builds, or of Dynamo on AMD chips.
 
 ## Session 5, 30 December 2026
 

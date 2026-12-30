@@ -127,7 +127,7 @@ Harvey [also works with Fireworks](https://harvey.ai/blog/post-training-update-h
 
 The two prices are for different things. One is a three-year order for 1,392 chips, planned to start in late 2026. The other is by the minute, with software, support and idle time included. A fairer middle point is the $9.50 that Lambda and Nebius charge for a bare B300 on demand. None of these gaps is a margin. They show where a margin must come from: keeping rented chips busy.
 
-Rivals' figures are not fully alike either. Modal bills processor and memory use on top.
+Rivals' figures are not fully alike either. Modal bills processor and memory on top. For an H100 with the same 16 processors and 118 GiB, Modal's list price is $5.61 and Baseten's $6.50, a gap of 14% and not of 34%.
 
 Token prices match Fireworks on several models and differ both ways on others. Per million tokens, input then output:
 
@@ -167,9 +167,9 @@ Long orders cut both ways. They secure supply while GPU rents rise. They become 
 
 | Rival | Why a customer might choose it | Why a customer might choose Baseten |
 |---|---|---|
-| Fireworks AI | Its own engine; larger disclosed revenue | More control over a custom deployment |
-| Together AI | Lower GPU list prices; publishes its own research | Hands-on engineers |
-| Modal | Lower GPU list prices, though processor and memory are billed on top | Model tuning done for you |
+| [Fireworks AI](fireworks-ai.md) | Its own engine; larger disclosed revenue | More control over a custom deployment |
+| [Together AI](together-ai.md) | Lower GPU list prices; publishes its own research | Hands-on engineers |
+| [Modal](modal.md) | Any code, not only models; no contract | One price for the whole machine; can run in the customer's own cloud |
 | Big clouds | Existing contracts and data | Speed, and freedom to use many clouds |
 | Do it yourself with vLLM | No markup | Skills and time |
 

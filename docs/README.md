@@ -110,22 +110,22 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 4. Company landscape
 
-1 of 35 pages written.
+12 of 35 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
-| 4.0 | How the industry formed | planned | 8 |
-| 4.1 | Market map and 12 category briefs | planned | 8 |
-| 4.2 | The company database | planned | 8 |
+| 4.0 | [How the industry formed](../docs/part-4-companies/4.00-history.md) | draft | 8 |
+| 4.1 | [Market map and 12 category briefs](../docs/part-4-companies/4.01-market-map.md) | draft | 8 |
+| 4.2 | [The company database](../docs/part-4-companies/4.02-database.md) | draft | 8 |
 | 4.3.1 | [Baseten](../docs/part-4-companies/deep-dives/baseten.md) | finished | 1 |
-| 4.3.2 | Fireworks AI | planned | 8 |
-| 4.3.3 | Together AI | planned | 8 |
-| 4.3.4 | Modal | planned | 8 |
-| 4.3.5 | fal | planned | 8 |
-| 4.3.6 | DeepInfra | planned | 8 |
-| 4.3.7 | Inferact (vLLM) | planned | 8 |
-| 4.3.8 | RadixArk (SGLang) | planned | 8 |
-| 4.3.9 | Tensormesh (LMCache) | planned | 8 |
+| 4.3.2 | [Fireworks AI](../docs/part-4-companies/deep-dives/fireworks-ai.md) | draft | 8 |
+| 4.3.3 | [Together AI](../docs/part-4-companies/deep-dives/together-ai.md) | draft | 8 |
+| 4.3.4 | [Modal](../docs/part-4-companies/deep-dives/modal.md) | draft | 8 |
+| 4.3.5 | [fal](../docs/part-4-companies/deep-dives/fal.md) | draft | 8 |
+| 4.3.6 | [DeepInfra](../docs/part-4-companies/deep-dives/deepinfra.md) | draft | 8 |
+| 4.3.7 | [Inferact (vLLM)](../docs/part-4-companies/deep-dives/inferact.md) | draft | 8 |
+| 4.3.8 | [RadixArk (SGLang)](../docs/part-4-companies/deep-dives/radixark.md) | draft | 8 |
+| 4.3.9 | [Tensormesh (LMCache)](../docs/part-4-companies/deep-dives/tensormesh.md) | draft | 8 |
 | 4.3.10 | Modular | planned | 9 |
 | 4.3.11 | Gimlet Labs | planned | 9 |
 | 4.3.12 | Anyscale (Ray) | planned | 9 |

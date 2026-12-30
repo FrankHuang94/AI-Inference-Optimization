@@ -66,7 +66,10 @@ def grids():
 
 def companies():
     """Every company with its rounds, revenue figures and deals. Reported talks are kept apart from announced rounds."""
+    import sys
     import yaml
+    sys.path.insert(0, str(ROOT / "scripts/calc"))
+    from industry import KINDS, new_money
     by = lambda name, key="company_id": {k: [r for r in rows(name) if r[key] == k] for k in {r[key] for r in rows(name)}}
     fund, rev = by("funding.csv"), by("revenue.csv"); deals = rows("deals.csv")
     page = {p["path"].split("/")[-1][:-3].replace("-", "_"): p["path"] for p in yaml.safe_load((ROOT / "data/outline.yml").read_text())["pages"] if p["type"] == "company_deep_dive" and p["status"] != "planned"}
@@ -77,11 +80,13 @@ def companies():
         words = [w for w in (c["name"], c["name"].split(" (")[0]) if w]
         mine = [d for d in deals if any(re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", d["buyer"] + " | " + d["target"]) for w in words)]
         r = dict(i=i, n=c["name"], g=c["group"], c=c["country"], f=c["founded"], p=c["product"], q=c["techniques"].replace(" ", ""), l=c["open_source_link"], b=c["business_model"], o=c["compute_ownership"], cu=c["customers"], h=c["headcount"], t=c["status"],
-                 w=c["software_or_services"] == "yes", e=c["ended"], u=c["source_url"], gr=c["evidence"], d=c["as_of"], r=round(sum(num(x["amount_usd_m"]) or 0 for x in done), 1) or None, v=val[-1] if val else None,
+                 w=c["software_or_services"] == "yes", e=c["ended"], u=c["source_url"], gr=c["evidence"], d=c["as_of"], r=round(sum(num(x["amount_usd_m"]) for x in f if new_money(x)), 1) or None, v=val[-1] if val else None,
                  pg="https://github.com/FrankHuang94/AI-Inference-Optimization/blob/main/" + page[i] if i in page else "",
                  rs=[dict(d=x["date"], n=x["round"], a=num(x["amount_usd_m"]), v=num(x["valuation_usd_m"]), vb=x["valuation_basis"], l=x["lead_investors"], s=x["status"], u=x["source_url"], g=x["evidence"]) for x in f],
                  re=[dict(a=num(x["figure_usd_m"]), q=x["qualifier"], t=x["type"], p=x["period"], w=x["said_by"], u=x["source_url"], g=x["evidence"]) for x in sorted(rev.get(i, []), key=lambda x: x["as_of"])],
                  ds=[dict(d=x["date"], b=x["buyer"], t=x["target"], k=x["structure"], a=num(x["price_usd_m"]), s=x["status"], u=x["source_url"], g=x["evidence"]) for x in sorted(mine, key=lambda x: x["date"])])
+        trace = [int(d[:4]) for d in [x["date"] for x in f] + [x["date"] for x in mine] + [c["ended"]] if d]
+        r["y0"] = int(c["founded"][:4]) if c["founded"] else 2014 if KINDS[i].startswith("large") else min(trace + [2026])      # first year on the map; without a year of founding the first trace in our files
         r["x"] = " ".join([r["n"], r["p"], r["c"], r["b"], r["cu"], r["q"], c["group"].replace("_", " ")]).lower()
         out.append(r)
     return out

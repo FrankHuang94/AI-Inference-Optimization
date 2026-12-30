@@ -96,7 +96,7 @@ So the number shows that one feature failed in one setup of the rival. The first
 
 **Figure 5. What was guarded had become a commodity.** Source: license, documentation and filings, 2023 and 2026; the reading is ours.
 
-Today Hugging Face also passes requests to other companies' servers, and users pay those companies' price ["with no markup"](https://huggingface.co/docs/inference-providers/pricing). In 2023 it guarded the act of hosting. In 2026 it also sells the hosting of others and adds nothing to the price. NVIDIA has agreed to buy the company for $11.9 billion; the deal has not closed.
+Today Hugging Face also passes requests to other companies' servers, and users pay those companies' price ["with no markup"](https://huggingface.co/docs/inference-providers/pricing). In 2023 it guarded the act of hosting. In 2026 it also sells the hosting of others and adds nothing to the price. Since [16 November](https://openrouter.ai/blog/announcements/hugging-face-inference-providers/) OpenRouter does the sending. NVIDIA has agreed to buy the company for $11.9 billion; the deal has not closed.
 
 ## The lesson
 

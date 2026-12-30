@@ -4,7 +4,7 @@
 
 A visual, sourced knowledge base. Software comes first: techniques, engines, frameworks and the companies built on them. Chips appear only where they change the software.
 
-> **Status, 30 December 2026: Parts 0 to 3 are written, with one sample page for Part 4.** The rest is planned. See [progress](PROGRESS.md) and the [full contents](docs/README.md).
+> **Status, 30 December 2026: Parts 0 to 3 are written. Part 4 has its history, the market map, the company database and nine company pages.** The rest is planned. See [progress](PROGRESS.md) and the [full contents](docs/README.md).
 
 ## Start here
 
@@ -65,7 +65,25 @@ A visual, sourced knowledge base. Software comes first: techniques, engines, fra
 | [Case: NVIDIA opens its software](docs/part-3-frameworks/case-studies/04-nvidia-opens-software.md) | Why would the richest chip maker feed its engine's rivals? |
 | [Case: a new model on release day](docs/part-3-frameworks/case-studies/05-day-zero-support.md) | How long is it from "supported" to "correct"? |
 | [Case: AMD's software gap](docs/part-3-frameworks/case-studies/06-rocm-amd.md) | Why does the gap open again with every new model? |
+| [How the industry formed](docs/part-4-companies/4.00-history.md) | Who tried to live from running models, and what became of them? |
+| [Market map and twelve briefs](docs/part-4-companies/4.01-market-map.md) | Who sells what between a user and a chip, and what does it earn? |
+| [The company database](docs/part-4-companies/4.02-database.md) | Which 273 companies do we know, and how well? |
+
+## The companies, one page each
+
+Every company is scored by the same written rule, with the facts for and against.
+
+| Company | Question |
+|---|---|
 | [Baseten](docs/part-4-companies/deep-dives/baseten.md) | What does an inference company priced at $26B to $30B own that a rival could not copy? |
+| [Fireworks AI](docs/part-4-companies/deep-dives/fireworks-ai.md) | Can the company that wrote its own engine keep its largest customers? |
+| [Together AI](docs/part-4-companies/deep-dives/together-ai.md) | What is a famous research name worth in a business of rented chips? |
+| [Modal](docs/part-4-companies/deep-dives/modal.md) | How do you sell seconds when chips are sold by the year? |
+| [fal](docs/part-4-companies/deep-dives/fal.md) | What does a shop for other people's models own? |
+| [DeepInfra](docs/part-4-companies/deep-dives/deepinfra.md) | Can thirty people win a price war with machines of their own? |
+| [Inferact](docs/part-4-companies/deep-dives/inferact.md) | How does the team behind vLLM earn money with something free? |
+| [RadixArk](docs/part-4-companies/deep-dives/radixark.md) | Why does the team behind SGLang say that its engine is not the business? |
+| [Tensormesh](docs/part-4-companies/deep-dives/tensormesh.md) | Will anybody pay for a shelf for a model's notes? |
 
 ## The stories: twelve ideas that made inference cheap
 
@@ -124,7 +142,7 @@ Revenue always states its type, date and speaker. Reported deals are not called 
 | 1 | Foundations | 5 of 5 | 9,500 |
 | 2 | Optimization techniques ★ | 40 of 40 | 81,700 |
 | 3 | Frameworks and software systems ★ | 25 of 25 | 60,000 |
-| 4 | Company landscape ★ | 1 of 35 | 66,100 |
+| 4 | Company landscape ★ | 12 of 35 | 66,100 |
 | 5 | Economics | 0 of 6 | 7,800 |
 | 6 | Synthesis | 0 of 5 | 7,000 |
 | Reference | Glossary, papers, timeline, conversation guide | 0 of 6 | |
@@ -145,6 +163,8 @@ Download a page and open it in a browser. All of them work offline.
 - [prefill and decode split simulator](docs/interactive/prefill-decode-split-simulator.html)
 - [technique-stacking calculator](docs/interactive/technique-stacking-calculator.html)
 - [breakthrough timeline](docs/interactive/breakthrough-timeline.html)
+- [company market map](docs/interactive/company-market-map.html), with a slider for the year
+- [company database](docs/database.html): search, filter and sort
 
 Ten small [labs](labs) in Python run on a laptop CPU. The [tiny engine](labs/tiny-engine/README.md) runs a real open model. Seven others take seconds and check the same formulas: [roofline](labs/roofline/README.md), [KV cache](labs/kv-cache/README.md), [batching](labs/batching/README.md), [prefix cache](labs/prefix-cache/README.md), [speculative decoding](labs/speculative-decoding/README.md), [prefill and decode split](labs/prefill-decode-split/README.md) and [technique stacking](labs/technique-stacking/README.md). The [load test lab](labs/load-test/README.md) shows how a tester hides a queue. The [compiler lab](labs/compiler-fusion/README.md) needs JAX and shows what a compiler joins.
 

@@ -297,7 +297,7 @@ See the [verification log](docs/reference/verify-log.md) for every caution, conf
 12. **OpenRouter is one marketplace.** Its agent share may not hold for the whole market.
 13. **The audit is not a proof.** Readers checked the claims most likely to be repeated, not every sentence. Five of the seven repositories were only sampled.
 14. Baseten's revenue rests on one unnamed press source, and most of its performance claims are grade D.
-15. **Part 3 leans on source code and on one benchmark.** Independent tests of LMCache's new server, of llm-d against Dynamo with repeated prompts and equal engine builds, or of Dynamo on AMD chips do not exist as far as we found.
+15. **Part 3 leans on source code and on one benchmark.** Independent tests of llm-d against Dynamo with repeated prompts and equal engine builds, or of Dynamo on AMD chips do not exist as far as we found.
 16. In the vLLM support table, four techniques have no traced first version.
 17. **On media engines, sandboxes, cold starts and shrinking tools** (3.10 to 3.13) most numbers come from makers or sellers. No neutral test of any of them was found.
 18. **Case 3.19.6 rests on one benchmark.** The mix of models and chips changed during the year, so "the gap" is a range and not a line.
