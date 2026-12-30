@@ -305,7 +305,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/11-reasoning-agents.md
   target_words: 1200
   session: 5
-  status: planned
+  status: draft
 - id: 2.18.12
   part: 2
   type: breakthrough
@@ -313,7 +313,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/12-ai-written-code.md
   target_words: 1200
   session: 5
-  status: planned
+  status: draft
 - id: 2.19.1
   part: 2
   type: case_study
@@ -321,7 +321,7 @@ pages:
   path: docs/part-2-techniques/case-studies/01-character-ai.md
   target_words: 1500
   session: 5
-  status: planned
+  status: draft
 - id: 2.19.2
   part: 2
   type: case_study
@@ -353,7 +353,7 @@ pages:
   path: docs/part-2-techniques/case-studies/05-prompt-caching-pricing.md
   target_words: 1500
   session: 5
-  status: planned
+  status: draft
 - id: 2.19.6
   part: 2
   type: case_study
@@ -361,7 +361,7 @@ pages:
   path: docs/part-2-techniques/case-studies/06-coding-agent-traffic.md
   target_words: 1500
   session: 5
-  status: planned
+  status: draft
 - id: 2.19.7
   part: 2
   type: case_study

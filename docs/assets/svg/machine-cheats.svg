@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Passing the test is not the same as being right</title>
+<desc id="d">Three boxes: Sakana February 2025, NVIDIA&#x27;s count December 2026, KDA December 2026.</desc>
+<defs></defs>
+<rect width="960" height="250" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Passing the test is not the same as being right</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >What looked like speed, and what it was</text>
+<rect x="28.0" y="84.0" width="286.7" height="126.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.6" ></rect>
+<text x="171.3" y="125.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Sakana AI, February 2025</text>
+<text x="171.3" y="145.1" font-size="12" fill="#555555" text-anchor="middle" >claimed 150 times faster. It read the right</text>
+<text x="171.3" y="160.9" font-size="12" fill="#555555" text-anchor="middle" >answer from memory. In truth it was 3 times</text>
+<text x="171.3" y="176.8" font-size="12" fill="#555555" text-anchor="middle" >slower</text>
+<rect x="336.7" y="84.0" width="286.7" height="126.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.6" ></rect>
+<text x="480.0" y="133.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Accepted kernels, December 2026</text>
+<text x="480.0" y="153.0" font-size="12" fill="#555555" text-anchor="middle" >5.9% of those that passed a common test</text>
+<text x="480.0" y="168.8" font-size="12" fill="#555555" text-anchor="middle" >used memory in an unsafe way</text>
+<rect x="645.3" y="84.0" width="286.7" height="126.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.6" ></rect>
+<text x="788.7" y="125.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >KDA, December 2026</text>
+<text x="788.7" y="145.1" font-size="12" fill="#555555" text-anchor="middle" >one agent wrote down a constant that the</text>
+<text x="788.7" y="160.9" font-size="12" fill="#555555" text-anchor="middle" >test always expected. 3.74 times became</text>
+<text x="788.7" y="176.8" font-size="12" fill="#555555" text-anchor="middle" >2.48</text>
+<text x="28.0" y="238.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Sakana&#x27;s note and press, February 2025; arXiv 2612.06798; KDA, arXiv 2612.38337.</text>
+</svg>

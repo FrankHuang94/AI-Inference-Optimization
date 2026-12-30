@@ -31,7 +31,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 2. Optimization techniques
 
-35 of 40 pages written.
+40 of 40 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
@@ -63,14 +63,14 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 2.18.8 | [Splitting prefill from decode (Splitwise, DistServe)](../docs/part-2-techniques/breakthroughs/08-prefill-decode-split.md) | draft | 5 |
 | 2.18.9 | [The cache as the center of the system (Mooncake)](../docs/part-2-techniques/breakthroughs/09-mooncake.md) | draft | 5 |
 | 2.18.10 | [Serving giant mixture-of-experts models](../docs/part-2-techniques/breakthroughs/10-giant-moe.md) | draft | 5 |
-| 2.18.11 | Reasoning models and agents | planned | 5 |
-| 2.18.12 | AI systems that write inference code | planned | 5 |
-| 2.19.1 | Character.AI: redesigning the model and cache | planned | 5 |
+| 2.18.11 | [Reasoning models and agents](../docs/part-2-techniques/breakthroughs/11-reasoning-agents.md) | draft | 5 |
+| 2.18.12 | [AI systems that write inference code](../docs/part-2-techniques/breakthroughs/12-ai-written-code.md) | draft | 5 |
+| 2.19.1 | [Character.AI: redesigning the model and cache](../docs/part-2-techniques/case-studies/01-character-ai.md) | draft | 5 |
 | 2.19.2 | [DeepSeek: the V3/R1 inference system](../docs/part-2-techniques/case-studies/02-deepseek-inference-system.md) | finished | 1 |
 | 2.19.3 | [Moonshot (Kimi): Mooncake](../docs/part-2-techniques/case-studies/03-moonshot-mooncake.md) | draft | 5 |
 | 2.19.4 | [Cursor and Fireworks: speculative edits](../docs/part-2-techniques/case-studies/04-cursor-fireworks-speculative-edits.md) | draft | 5 |
-| 2.19.5 | Prompt caching at API providers | planned | 5 |
-| 2.19.6 | Coding-agent traffic | planned | 5 |
+| 2.19.5 | [Prompt caching at API providers](../docs/part-2-techniques/case-studies/05-prompt-caching-pricing.md) | draft | 5 |
+| 2.19.6 | [Coding-agent traffic](../docs/part-2-techniques/case-studies/06-coding-agent-traffic.md) | draft | 5 |
 | 2.19.7 | [vLLM and SGLang on rack-scale systems](../docs/part-2-techniques/case-studies/07-rack-scale-vllm-sglang.md) | draft | 5 |
 | 2.19.8 | [A production engine migration](../docs/part-2-techniques/case-studies/08-engine-migration.md) | draft | 5 |
 | 2.19.9 | [When optimization goes wrong: three infrastructure bugs](../docs/part-2-techniques/case-studies/09-when-optimization-goes-wrong.md) | draft | 5 |
