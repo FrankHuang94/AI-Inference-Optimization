@@ -78,7 +78,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 3. Frameworks and software systems
 
-14 of 25 pages written.
+16 of 25 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
@@ -90,8 +90,8 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 3.5 | [llm-d and Kubernetes-based serving](../docs/part-3-frameworks/deep-dives/3.05-llm-d.md) | finished | 6 |
 | 3.6 | [The cache layer: LMCache, Mooncake and others](../docs/part-3-frameworks/deep-dives/3.06-cache-layer.md) | finished | 6 |
 | 3.7 | [llama.cpp, ggml and the local stack](../docs/part-3-frameworks/deep-dives/3.07-llama-cpp-local.md) | finished | 6 |
-| 3.8 | Compilers and graph optimization | planned | 7 |
-| 3.9 | Kernels and kernel languages | planned | 7 |
+| 3.8 | [Compilers and graph optimization](../docs/part-3-frameworks/layers/3.08-compilers.md) | draft | 7 |
+| 3.9 | [Kernels and kernel languages](../docs/part-3-frameworks/layers/3.09-kernels.md) | draft | 7 |
 | 3.10 | Optimization toolkits | planned | 7 |
 | 3.11 | [Orchestration and routing](../docs/part-3-frameworks/layers/3.11-orchestration-routing.md) | draft | 7 |
 | 3.12 | [Structured output and agent runtimes](../docs/part-3-frameworks/layers/3.12-structured-output-runtimes.md) | draft | 7 |

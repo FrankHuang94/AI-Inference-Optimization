@@ -99,5 +99,27 @@ class Chips(Case):
         c = calc("sglang_neuron_cells.csv"); s = [sum(int(r[k]) for r in c) for k in ("tested", "served", "refused")]; self.assertEqual((sum(s), [round(100 * x / sum(s)) for x in s]), (269, [30, 17, 52]))
 
 
+class Compilers(Case):
+    def test_lab(self):
+        r = json.loads((ROOT / "labs/compiler-fusion/results.json").read_text(encoding="utf-8")); t = page("layers/3.08-compilers.md")
+        self.assertEqual([(r[k]["steps_before"], r[k]["programs_after"], round(r[k]["times_as_fast"], 1)) for k in ("small steps", "whole block", "large multiplications")], [(37, 7, 5.3), (120, 23, 1.9), (3, 3, 1.2)])
+        s = r["small steps"]; self.assertEqual(round(100 * (1 - s["compiled_ms"] / s["step_by_step_ms"])), 80); self.has(t, "The small steps fell by 80%", "The 120 steps became 23 programs", "5.3 times as fast and large multiplications 1.2 times")
+
+    def test_vision(self):
+        q = calc("yolo_tensorrt.csv"); f = lambda k: sorted(float(r["pytorch_ms"]) / float(r[k]) for r in q); a, b, c = f("tensorrt_fp16_ms"), f("tensorrt_fp32_ms"), f("onnx_ms")
+        self.assertEqual([round(x, 2) for v in (a, b, c) for x in (v[0], st.median(v), v[-1])], [2.84, 3.34, 5.32, 1.35, 1.69, 3.89, .72, .82, 1.17]); self.assertEqual((len(q), sum(x < 1 for x in c)), (20, 18))
+
+
+class Kernels(Case):
+    def test_defaults(self):
+        q = [r for r in calc("default_kernels.csv") if r["chip"] == "B200" and r["step"] == "attention"]
+        self.assertEqual((len(q), {r["maker"] for r in q}, {r["can_everyone_read_it"] for r in q}), (3, {"NVIDIA"}, {"no"}))
+
+    def test_growth_and_lag(self):
+        g = {r["version"]: int(r["lines_total"]) for r in calc("flashinfer_growth.csv")}; self.assertEqual((g["v0.5.3"], g["v0.6.18"], round(g["v0.7.8"] / 1e6, 1)), (121507, 647455, 13.3))
+        v = {(r["chip"], r["what"]): float(r["months_after_shipping"]) for r in calc("kernel_lag.csv") if r["months_after_shipping"]}; self.assertEqual((min(v.values()), max(v.values())), (-4.0, 28.1))
+        self.assertEqual(7 * 4 * 9 * 3 * 3 * 4 * 3 * 3 * 2 * 8 * 2, 2612736); self.has(page("layers/3.09-kernels.md"), "2.6 million possible mixes", "13.3 million in December 2026")
+
+
 if __name__ == "__main__":
     unittest.main()

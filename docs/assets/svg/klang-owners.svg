@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" width="960" height="344" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Who wrote the attention kernel that runs by default?</title>
+<desc id="d">vLLM on H100: FlashAttention-3, Colfax, Meta, NVIDIA, Princeton, Together AI; SGLang on H100: FlashAttention-3, the same; TensorRT-LLM on H100: Own older kernels, NVIDIA, partly closed; vLLM on B200: NVIDIA&#x27;s programs, closed, through FlashInfer; SGLang on B200: NVIDIA&#x27;s programs, closed, through FlashInfer; TensorRT-LLM on B200: NVIDIA&#x27;s programs, closed, through FlashInfer, too; vLLM on MI350X: A kernel in vLLM itself, written by AMD, open; SGLang on MI350X: AITER, AMD, partly closed; TensorRT-LLM on MI350X: Does not run, </desc>
+<defs></defs>
+<rect width="960" height="344" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >On NVIDIA&#x27;s newer chip all three engines run the same closed programs</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >The kernel for attention that each engine picks by itself</text>
+<text x="292.0" y="92.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >NVIDIA H100, 2022</text>
+<text x="548.0" y="92.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >NVIDIA B200, 2024</text>
+<text x="804.0" y="92.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >AMD MI350X, 2025</text>
+<text x="28.0" y="136.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >vLLM</text>
+<rect x="170.0" y="104.0" width="246.0" height="54.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="293.0" y="128.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >FlashAttention-3</text>
+<text x="293.0" y="146.0" font-size="11" fill="#555555" text-anchor="middle" >Colfax, Meta, NVIDIA, Princeton, Together AI</text>
+<rect x="426.0" y="104.0" width="246.0" height="54.0" rx="8" fill="#191919" stroke="#191919" stroke-width="1.4" ></rect>
+<text x="549.0" y="128.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >NVIDIA&#x27;s programs</text>
+<text x="549.0" y="146.0" font-size="11" fill="#ffffff" text-anchor="middle" >closed, through FlashInfer</text>
+<rect x="682.0" y="104.0" width="246.0" height="54.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="805.0" y="128.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >A kernel in vLLM itself</text>
+<text x="805.0" y="146.0" font-size="11" fill="#555555" text-anchor="middle" >written by AMD, open</text>
+<text x="28.0" y="198.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >SGLang</text>
+<rect x="170.0" y="166.0" width="246.0" height="54.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="293.0" y="190.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >FlashAttention-3</text>
+<text x="293.0" y="208.0" font-size="11" fill="#555555" text-anchor="middle" >the same</text>
+<rect x="426.0" y="166.0" width="246.0" height="54.0" rx="8" fill="#191919" stroke="#191919" stroke-width="1.4" ></rect>
+<text x="549.0" y="190.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >NVIDIA&#x27;s programs</text>
+<text x="549.0" y="208.0" font-size="11" fill="#ffffff" text-anchor="middle" >closed, through FlashInfer</text>
+<rect x="682.0" y="166.0" width="246.0" height="54.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.4" ></rect>
+<text x="805.0" y="190.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >AITER</text>
+<text x="805.0" y="208.0" font-size="11" fill="#555555" text-anchor="middle" >AMD, partly closed</text>
+<text x="28.0" y="260.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >TensorRT-LLM</text>
+<rect x="170.0" y="228.0" width="246.0" height="54.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.4" ></rect>
+<text x="293.0" y="252.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Own older kernels</text>
+<text x="293.0" y="270.0" font-size="11" fill="#555555" text-anchor="middle" >NVIDIA, partly closed</text>
+<rect x="426.0" y="228.0" width="246.0" height="54.0" rx="8" fill="#191919" stroke="#191919" stroke-width="1.4" ></rect>
+<text x="549.0" y="252.0" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700" >NVIDIA&#x27;s programs</text>
+<text x="549.0" y="270.0" font-size="11" fill="#ffffff" text-anchor="middle" >closed, through FlashInfer, too</text>
+<rect x="682.0" y="228.0" width="246.0" height="54.0" rx="8" fill="#ffffff" stroke="#a9a9a9" stroke-width="1.4" stroke-dasharray="4 3" ></rect>
+<text x="805.0" y="260.0" font-size="13.5" fill="#8a8a8a" text-anchor="middle" >Does not run</text>
+<rect x="170.0" y="294.0" width="12.0" height="12.0" rx="3" fill="#191919" stroke="none" stroke-width="1.5" ></rect>
+<text x="188.0" y="304.0" font-size="12.5" fill="#555555" text-anchor="start" >closed</text>
+<rect x="246.4" y="294.0" width="12.0" height="12.0" rx="3" fill="#8a8a8a" stroke="none" stroke-width="1.5" ></rect>
+<text x="264.4" y="304.0" font-size="12.5" fill="#555555" text-anchor="start" >partly closed</text>
+<rect x="361.3" y="294.0" width="12.0" height="12.0" rx="3" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
+<text x="379.3" y="304.0" font-size="12.5" fill="#555555" text-anchor="start" >open</text>
+<text x="28.0" y="332.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: selection code of vLLM 0.36.0, SGLang 1.0.1 and TensorRT-LLM 1.3.0; data/calc/default_kernels.csv, December 2026.</text>
+</svg>

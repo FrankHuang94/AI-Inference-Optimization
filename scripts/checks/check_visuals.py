@@ -1,5 +1,6 @@
 """Rebuild every picture into a temporary folder and compare with the committed files."""
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -10,6 +11,13 @@ from common import ROOT, Report
 
 r = Report("visuals")
 HELP = {"svgkit.py", "chartkit.py", "palette.py", "timeline.py", "story_kit.py", "engine_kit.py"}
+names = {}
+for p in sorted((ROOT / "scripts/viz").glob("*.py")):          # one picture, one script: a second script must not overwrite the first
+    for f in set(re.findall(r'"((?:svg|charts|anim)/[\w.-]+\.svg)"', p.read_text(encoding="utf-8"))):
+        k = f.split("/")[1]
+        if k in names and names[k] != p.name and p.name not in HELP:
+            r.err(f"{k}: drawn by {names[k]} and by {p.name}")
+        names.setdefault(k, p.name)
 scripts = [p for p in sorted((ROOT / "scripts/viz").glob("*.py")) if p.name not in HELP]
 with tempfile.TemporaryDirectory() as tmp:
     env = dict(os.environ, VIZ_OUT=tmp, MPLCONFIGDIR=os.environ.get("MPLCONFIGDIR", tmp + "/mpl"))

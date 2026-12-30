@@ -1,0 +1,15 @@
+chip,what,date,months_after_announcement,months_after_shipping
+H100,"maker: NVIDIA, first public programs in TensorRT-LLM",2023-09-20,18.0,12.0
+H100,outside: FlashAttention-3 paper and code,2024-07-11,27.7,21.7
+H100,engine: FlashAttention-3 in vLLM,2025-01-23,34.1,28.1
+B200,"maker: NVIDIA, TensorRT-LLM 0.17.0",2025-01-30,10.4,
+B200,"engine: the same programs in vLLM, through FlashInfer",2025-07-11,15.8,
+B200,outside: FlashAttention-4 paper,2026-03-05,23.6,
+Rubin,"maker: NVIDIA, first Rubin files in FlashInfer",2026-08-19,7.4,
+Rubin,"maker: NVIDIA, first Rubin programs in TensorRT-LLM",2026-08-27,7.7,
+MI300X,engine: AMD writes a kernel for vLLM itself,2024-09-13,,9.3
+MI300X,maker: first public commit of AITER,2024-11-11,,11.2
+MI300X,engine: AITER in SGLang,2025-02-21,,14.6
+MI300X,engine: AITER in vLLM,2025-03-21,,15.5
+MI355X,maker: first MI350 programs in AITER,2025-05-01,,-1.4
+MI455X,maker: first MI450 kernels in AITER,2026-03-24,,-4.0
