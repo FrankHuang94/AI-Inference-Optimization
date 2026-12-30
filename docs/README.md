@@ -78,7 +78,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 3. Frameworks and software systems
 
-13 of 25 pages written.
+14 of 25 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
@@ -96,7 +96,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 3.11 | [Orchestration and routing](../docs/part-3-frameworks/layers/3.11-orchestration-routing.md) | draft | 7 |
 | 3.12 | [Structured output and agent runtimes](../docs/part-3-frameworks/layers/3.12-structured-output-runtimes.md) | draft | 7 |
 | 3.13 | [Media and multimodal frameworks](../docs/part-3-frameworks/layers/3.13-media-frameworks.md) | draft | 7 |
-| 3.14 | One framework, many chips | planned | 7 |
+| 3.14 | [One framework, many chips](../docs/part-3-frameworks/layers/3.14-one-framework-many-chips.md) | draft | 7 |
 | 3.15 | [Framework comparison and selection guide](../docs/part-3-frameworks/3.15-comparison-guide.md) | draft | 7 |
 | 3.16 | Measuring and debugging performance | planned | 7 |
 | 3.17 | [Build a tiny inference engine](../docs/part-3-frameworks/3.17-tiny-engine.md) | finished | 6 |

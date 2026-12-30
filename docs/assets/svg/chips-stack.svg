@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 483" width="960" height="483" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The plug is small. What the maker puts behind it is large</title>
+<desc id="d">Three rows. vLLM&#x27;s own part: web server, planner, map of the notes. The plug: a platform class, a worker, an attention back end, a communication class. The maker&#x27;s part: kernels, compiler, wires. A dummy plug has 85 lines, Huawei&#x27;s part 688,000.</desc>
+<defs><marker id="a6a4ce2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker></defs>
+<rect width="960" height="483" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The plug is small. What the maker puts behind it is large</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >How vLLM runs on a chip that its own code does not know</text>
+<rect x="28.0" y="80.0" width="904.0" height="76.8" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="42.0" y="114.9" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >vLLM&#x27;s own</text>
+<text x="42.0" y="133.1" font-size="12" fill="#555555" text-anchor="start" >the same for every chip</text>
+<rect x="206.0" y="90.0" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="321.0" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Web server</text>
+<text x="321.0" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >requests in, words out</text>
+<rect x="448.0" y="90.0" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="563.0" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Planner</text>
+<text x="563.0" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >who runs in this step</text>
+<rect x="690.0" y="90.0" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="805.0" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Map of the notes</text>
+<text x="805.0" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >what is already known</text>
+<path d="M258.0,158.8 L258.0,200.8" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="270.0" y="184.8" font-size="12.5" fill="#555555" text-anchor="start" >a plan for one step</text>
+<path d="M880.0,200.8 L880.0,158.8" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="868.0" y="184.8" font-size="12.5" fill="#555555" text-anchor="end" >new words</text>
+<rect x="28.0" y="202.8" width="904.0" height="92.7" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="42.0" y="237.7" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >The plug</text>
+<text x="42.0" y="255.8" font-size="12" fill="#555555" text-anchor="start" >a complete dummy: 85</text>
+<text x="42.0" y="271.7" font-size="12" fill="#555555" text-anchor="start" >lines</text>
+<rect x="206.0" y="212.8" width="169.5" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="290.8" y="235.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Platform</text>
+<text x="290.8" y="255.2" font-size="12" fill="#555555" text-anchor="middle" >names the chip, changes</text>
+<text x="290.8" y="271.0" font-size="12" fill="#555555" text-anchor="middle" >settings</text>
+<rect x="387.5" y="212.8" width="169.5" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="472.2" y="235.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Worker</text>
+<text x="472.2" y="255.2" font-size="12" fill="#555555" text-anchor="middle" >starts the chip, runs a</text>
+<text x="472.2" y="271.0" font-size="12" fill="#555555" text-anchor="middle" >step</text>
+<rect x="569.0" y="212.8" width="169.5" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="653.8" y="243.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Attention</text>
+<text x="653.8" y="263.1" font-size="12" fill="#555555" text-anchor="middle" >where is your code?</text>
+<rect x="750.5" y="212.8" width="169.5" height="72.7" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="835.2" y="243.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Communication</text>
+<text x="835.2" y="263.1" font-size="12" fill="#555555" text-anchor="middle" >chip to chip</text>
+<path d="M258.0,297.5 L258.0,339.5" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="270.0" y="323.5" font-size="12.5" fill="#555555" text-anchor="start" >calls</text>
+<path d="M880.0,339.5 L880.0,297.5" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="868.0" y="323.5" font-size="12.5" fill="#555555" text-anchor="end" >numbers</text>
+<rect x="28.0" y="341.5" width="904.0" height="93.8" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="42.0" y="384.9" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >The maker&#x27;s own</text>
+<text x="42.0" y="403.1" font-size="12" fill="#555555" text-anchor="start" >11,000 to 688,000 lines</text>
+<rect x="206.0" y="351.5" width="169.5" height="73.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="290.8" y="382.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Kernels</text>
+<text x="290.8" y="402.4" font-size="12" fill="#555555" text-anchor="middle" >the arithmetic, by hand</text>
+<rect x="387.5" y="351.5" width="169.5" height="73.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="472.2" y="374.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Compiler or</text>
+<text x="472.2" y="391.3" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >recorder</text>
+<text x="472.2" y="410.8" font-size="12" fill="#555555" text-anchor="middle" >for fixed shapes</text>
+<rect x="569.0" y="351.5" width="169.5" height="73.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="653.8" y="382.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Models rewritten</text>
+<text x="653.8" y="402.4" font-size="12" fill="#555555" text-anchor="middle" >on some chips</text>
+<rect x="750.5" y="351.5" width="169.5" height="73.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="835.2" y="382.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Movers</text>
+<text x="835.2" y="402.4" font-size="12" fill="#555555" text-anchor="middle" >notes between machines</text>
+<text x="28.0" y="471.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: vLLM 0.36.0 (tests/plugins and design guide) and the plug-ins&#x27; source code, December 2026; data/calc/plugin_age.csv.</text>
+</svg>

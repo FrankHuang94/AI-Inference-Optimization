@@ -89,5 +89,15 @@ class Agents(Case):
         self.assertEqual((round(float(l["mask_median_us"]) / float(x["mask_median_us"])), round(float(x["mask_p99_us"]) / float(l["mask_p99_us"]))), (5, 11)); self.assertEqual(st.median(float(r["tool_share_pct"]) for r in calc("tool_share.csv")), 39.5)
 
 
+class Chips(Case):
+    def test_age_and_holes(self):
+        q = [r for r in calc("plugin_age.csv") if r["minor_versions_behind"]]; v = [int(r["minor_versions_behind"]) for r in q]; self.assertEqual((len(v), st.median(v), min(v), max(v)), (17, 5, 0, 25))
+        n = defaultdict(int)
+        for r in calc("chip_features.csv"):
+            n[r["state"]] += r["chip"] != "NVIDIA GPU"
+        self.assertEqual(dict(n), {"full": 25, "part": 26, "no": 6, "untested": 3}); self.has(page("layers/3.14-one-framework-many-chips.md"), "25 say yes, 26 partly, 6 no and 3 untested", "The middle plug-in is five versions behind")
+        c = calc("sglang_neuron_cells.csv"); s = [sum(int(r[k]) for r in c) for k in ("tested", "served", "refused")]; self.assertEqual((sum(s), [round(100 * x / sum(s)) for x in s]), (269, [30, 17, 52]))
+
+
 if __name__ == "__main__":
     unittest.main()
