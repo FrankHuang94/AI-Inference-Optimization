@@ -10,11 +10,14 @@ Covers the layer chapters (3.8 to 3.14), the comparison (3.15), measuring (3.16)
 
 | Page | Claim | Problem | How the page handles it |
 |---|---|---|---|
-| 3.8 | Why vLLM and TensorRT-LLM gave up their compilers | No reason published | Said on the page; our reading is marked |
+| 3.8 | Why the large engines turned away from their compilers | vLLM gave no reason that we found. NVIDIA gave one for the change to PyTorch, usability, and none for deleting the old way | Said on the page; our reading is marked |
+| 3.8 | vLLM without its compiler, 1.01 to 1.08 times *faster* | The author warns that the results are not stable | `[VERIFY]` |
 | 3.9 | Millions of lines in FlashInfer | Most are compiler output, repeated for each setting | Said in the text and in the source line |
 | 3.10 | Two prices for shrinking a model | Our sums, with one price for a chip hour and two different jobs | The price and the jobs stand beside the result |
 | 3.11 | Seconds of a cold start | NVIDIA's own figures; they changed with version and storage | Both runs are given |
 | 3.12 | Isolation of sandboxes | Sellers' own words; no neutral test | Said on the page |
+| 3.12 | Tools take 60% of an agent's time | True for the sum of all hours in one study, 44% in another. In a typical request it is the reverse | All three stand in the short version |
+| 3.12 | Eleven sandboxes compared | Two of them were larger than the rest | Marked in the picture and the table |
 | 3.13 | Speeds of media engines | Every number comes from a project, a chip maker or a rival | Said on the page, grades C and D |
 | 3.14 | Trainium3 was 2.28 times better for each dollar in November and is about half as good in December | NVIDIA's side got new runs with a newer model; costs are the tester's estimate | Both days stand in the table with the reason |
 | 3.15 | Which engine is faster | The mix of tests changes with the date; best public pairs only | All pairs are drawn, with the middle |
@@ -29,7 +32,7 @@ Covers the layer chapters (3.8 to 3.14), the comparison (3.15), measuring (3.16)
 | 3.19.4 | Software at $1.5 billion a year | November 2024; nothing newer in six later calls | The date stands beside it |
 | 3.19.4 | Motives | Most were never stated | A picture keeps stated and guessed reasons apart |
 | 3.19.5 | Days to the "last repair" | Found by reading titles; not proof that no other exists | Three limits on the page; grade C |
-| 3.19.6 | Ratios between AMD and NVIDIA | The mix of tests changed within the year; AMD's early software was not public | Same-test lines are shown apart |
+| 3.19.6 | Ratios between AMD and NVIDIA | The mix of tests changed within the year; AMD's early software was not public | Read at equal speed from all public points (`data/calc/amd_curves.csv`); same-test lines are shown apart |
 | 3.19.6 | 127 programs moved by agents | AMD's own count | "AMD's count" |
 
 ### Conflicts between sources

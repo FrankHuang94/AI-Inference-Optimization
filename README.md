@@ -49,7 +49,7 @@ A visual, sourced knowledge base. Software comes first: techniques, engines, fra
 | [The cache layer](docs/part-3-frameworks/deep-dives/3.06-cache-layer.md) | Why is naming a piece of memory harder than moving it? |
 | [llama.cpp](docs/part-3-frameworks/deep-dives/3.07-llama-cpp-local.md) | How does one free program run models on almost any machine? |
 | [Build a tiny engine](docs/part-3-frameworks/3.17-tiny-engine.md) | What does each idea do when you switch it on, in about 500 lines? |
-| [Compilers](docs/part-3-frameworks/layers/3.08-compilers.md) | Why did three engines give up their compilers within ten weeks? |
+| [Compilers](docs/part-3-frameworks/layers/3.08-compilers.md) | Why do the large engines turn away from their compilers? |
 | [Kernels and kernel languages](docs/part-3-frameworks/layers/3.09-kernels.md) | Who writes the innermost programs, and what happens now that machines write them? |
 | [Optimization toolkits](docs/part-3-frameworks/layers/3.10-toolkits.md) | Which free tools shrink a model, and what do they cost in quality and money? |
 | [Orchestration and routing](docs/part-3-frameworks/layers/3.11-orchestration-routing.md) | What happens between "add a server" and the first answer? |

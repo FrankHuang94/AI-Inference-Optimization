@@ -65,7 +65,7 @@ def small():
 
 def idle():
     s = SVG(960, 320, "Fifty-five percent idle, three percent gained", "Before: in 25 seconds the four chips wait 13.8 seconds because the planner creates objects before it sends the order. After: the order goes out first and the objects are made in the background. Reading speed rises by 3.3%."); s.heading("55% idle, and the repair brought 3.3%", "Alibaba's reading servers for GLM-5.2. Order of events drawn after the paper, lengths not to scale")
-    for y, t, plan, chip in ((92, "Before", [("make objects", 150, C.BAD), ("send", 60, C.INK2)], [(None, 210), ("chip reads", 170)]), (196, "After", [("send", 60, C.INK2), ("make objects, in the background", 210, C.WAIT)], [(None, 60), ("chip reads", 170)])):
+    for y, t, plan, chip in ((92, "Before", [("make objects", 150, C.BAD), ("send", 60, C.INK2)], [(None, 210), ("chip reads", 170)]), (196, "After", [("send", 60, C.INK2), ("make objects, in the background", 210, C.INK2)], [(None, 60), ("chip reads", 170)])):
         s.text(28, y + 40, t, 14.5, bold=True)
         for j, (lab, yy) in enumerate((("planner", y), ("chip", y + 38))):
             s.text(110, yy + 20, lab, 12.5, C.INK2); x = 190; k = 0
