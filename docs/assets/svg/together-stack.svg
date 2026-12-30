@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 448" width="960" height="448" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">An engine of its own, with open engines beside it</title>
+<desc id="d">Private: inference engine, ATLAS guessers, Together Compiler. Open source: vLLM, TensorRT-LLM, Dynamo, SMG, FlashAttention, Mamba. Rented and some owned: ChronoScale, Rumble, IBM, IREN, Hypertec, Larsen &amp; Toubro, HUMAIN.</desc>
+<defs></defs>
+<rect width="960" height="448" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >An engine of its own, with open engines beside it</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Only parts that Together or a supplier has documented</text>
+<rect x="28.0" y="80.0" width="904.0" height="40.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="480.0" y="104.5" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Customers: Decagon, DuckDuckGo, Datadog, Luma AI and others</text>
+<rect x="28.0" y="132.0" width="904.0" height="72.2" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<text x="44.0" y="164.1" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Private</text>
+<text x="44.0" y="182.1" font-size="12" fill="#555555" text-anchor="start" >own code</text>
+<rect x="182.0" y="144.0" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="302.7" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Inference engine</text>
+<text x="302.7" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >since 2023; kernels of its own</text>
+<rect x="432.3" y="144.0" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="553.0" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >ATLAS and other guessers</text>
+<text x="553.0" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >learn from live traffic</text>
+<rect x="682.7" y="144.0" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="803.3" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Together Compiler</text>
+<text x="803.3" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >AI agents re-tune live models</text>
+<rect x="28.0" y="216.2" width="904.0" height="72.2" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.5" ></rect>
+<text x="44.0" y="248.3" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Open source</text>
+<text x="44.0" y="266.3" font-size="12" fill="#555555" text-anchor="start" >anyone can use it</text>
+<rect x="182.0" y="228.2" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="302.7" y="246.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >vLLM, TensorRT-LLM</text>
+<text x="302.7" y="265.9" font-size="12" fill="#555555" text-anchor="middle" >named in two customers&#x27; stories</text>
+<rect x="432.3" y="228.2" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="553.0" y="246.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >NVIDIA Dynamo, SMG</text>
+<text x="553.0" y="265.9" font-size="12" fill="#555555" text-anchor="middle" >routing in front of the engine</text>
+<rect x="682.7" y="228.2" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="803.3" y="246.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >FlashAttention, Mamba</text>
+<text x="803.3" y="265.9" font-size="12" fill="#555555" text-anchor="middle" >from its scientists&#x27; university labs</text>
+<rect x="28.0" y="300.4" width="904.0" height="88.1" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.5" ></rect>
+<text x="44.0" y="340.4" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Rented</text>
+<text x="44.0" y="358.4" font-size="12" fill="#555555" text-anchor="start" >and some owned</text>
+<rect x="182.0" y="312.4" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="271.4" y="338.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >ChronoScale</text>
+<text x="271.4" y="358.1" font-size="12" fill="#555555" text-anchor="middle" >6,144 H100</text>
+<rect x="369.8" y="312.4" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="459.1" y="338.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Rumble, IBM</text>
+<text x="459.1" y="358.1" font-size="12" fill="#555555" text-anchor="middle" >B300, $270M and $240M</text>
+<rect x="557.5" y="312.4" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="646.9" y="338.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >IREN, Hypertec</text>
+<text x="646.9" y="358.1" font-size="12" fill="#555555" text-anchor="middle" >sites in Canada and the US</text>
+<rect x="745.2" y="312.4" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="834.6" y="330.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >L&amp;T, HUMAIN</text>
+<text x="834.6" y="350.1" font-size="12" fill="#555555" text-anchor="middle" >India and Saudi Arabia,</text>
+<text x="834.6" y="366.0" font-size="12" fill="#555555" text-anchor="middle" >from 2027</text>
+<text x="28.0" y="436.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Together AI posts, 2023 to 2026; filings of ChronoScale, Rumble and IREN; releases of IBM, Larsen &amp; Toubro and HUMAIN, 2026.</text>
+</svg>

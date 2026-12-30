@@ -4,7 +4,7 @@
 
 Rules. Only companies that sell software or services are counted, chip makers apart. "Left" means bought, team hired away, or closed, in the year of
 `ended`. Large firms founded before 2010 are left out of entry and exit, because inference is a small part of them. Money: announced or closed rounds
-with a published amount. Talks that the press reported are not counted. The file misses older and undisclosed rounds, so every sum is "at least".
+of equity with a published amount; loans are left out. Talks that the press reported are not counted. The file misses older and undisclosed rounds, so every sum is "at least".
 """
 import csv
 from collections import defaultdict
@@ -46,7 +46,7 @@ def money():
     g = {c["company_id"]: c for c in rows("companies.csv")}; t = defaultdict(float); n = defaultdict(int)
     for r in rows("funding.csv"):
         c = g[r["company_id"]]
-        if r["status"] != "reported" and r["amount_usd_m"]:
+        if r["status"] != "reported" and r["amount_usd_m"] and "debt" not in r["round"].lower():
             k = (year(r["date"]), "chip makers" if c["group"] == "chip_maker" else "AI labs" if c["group"] == "ai_lab" else "software and services"); t[k] += float(r["amount_usd_m"]); n[k] += 1
     return [dict(year=y, kind=k, amount_usd_m=round(t[y, k], 1), rounds=n[y, k]) for y, k in sorted(t)]
 
@@ -54,7 +54,7 @@ def money():
 def groups():
     f = defaultdict(list)
     for r in rows("funding.csv"):
-        if r["status"] != "reported":
+        if r["status"] != "reported" and "debt" not in r["round"].lower():
             f[r["company_id"]].append(r)
     out = []
     for g in dict.fromkeys(c["group"] for c in rows("companies.csv")):

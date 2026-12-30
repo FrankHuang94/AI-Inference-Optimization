@@ -28,13 +28,14 @@ def doors(rel, title, sub, items, source, desc=None):
     n = len(items); gap = 16; w = (904 - gap * (n - 1)) / n
     body = max(len(wrap(a, 13, w - 32)) for _, a, *_ in items) * 17.2
     ex = max(len(wrap(e, 11.5, w - 52)) for *_, e in items) * 15.2; pay = max(len(wrap(b, 13.5, w - 52, True)) for _, _, b, _ in items) * 17.8
-    H = 80 + 40 + body + 14 + pay + ex + 24 + 14 + 40
+    head = max(len(wrap(t, 15.5, w - 32, True)) for t, *_ in items) * 20.5 - 20.5       # a long name takes a second line
+    H = 80 + 40 + head + body + 14 + pay + ex + 24 + 14 + 40
     s = SVG(960, int(H), title, desc or "; ".join(f"{t}: {a}. {b}. {e}" for t, a, b, e in items)); s.heading(title, sub)
     for i, (t, a, b, e) in enumerate(items):
         x = 28 + i * (w + gap)
         s.rect(x, 80, w, H - 80 - 40, C.TINT[C.COMPUTE], C.COMPUTE)
-        s.text(x + 16, 106, t, 15.5, bold=True, maxw=w - 32); s.text(x + 16, 130, a, 13, C.INK2, maxw=w - 32)
-        y = 80 + 40 + body + 8
+        s.text(x + 16, 106, t, 15.5, bold=True, maxw=w - 32); s.text(x + 16, 130 + head, a, 13, C.INK2, maxw=w - 32)
+        y = 80 + 40 + head + body + 8
         s.rect(x + 14, y, w - 28, pay + ex + 18, "#ffffff", C.MONEY, 1.4, 6)
         z = s.text(x + 26, y + 20, b, 13.5, bold=True, maxw=w - 52); s.text(x + 26, z + 1, e, 11.5, C.INK2, maxw=w - 52)
     s.source(source); s.save(rel)
@@ -137,6 +138,21 @@ def gpu_list(rel, company, title, sub, provs, gpus, source, desc, fair=""):
     ax.set_yticks(range(len(gpus)), list(reversed(gpus)), fontweight="bold"); ax.set_ylim(-.62, len(gpus) - .5); ax.set_xlim(0, hi * 1.06); ax.xaxis.set_major_formatter(lambda v, _: f"\\${v:.0f}"); ax.grid(axis="y", visible=False)
     fig.legend(handles=[K.plt.Line2D([], [], marker=m, color=C.MONEY if n == company else C.INK2, ls="", ms=8, label=n) for n, m in provs if n in seen], loc="upper left", bbox_to_anchor=(.02, 1 - .78 / (1.9 + .95 * len(gpus))), ncols=8, fontsize=9.5, handletextpad=.2, columnspacing=1.1)
     K.save(fig, rel, source, title, desc)
+
+
+def seats(rel, project, me, title, sub, source, lead=False):
+    """Who may merge code, by employer, from data/calc/maintainers_by_employer.csv."""
+    q = [r for r in calc("maintainers_by_employer.csv") if r["project"] == project]; tot = sum(int(r["may_merge"]) for r in q)
+    big = [r for r in q if int(r["may_merge"]) > 1 and r["employer"] not in ("not known", "university")]; rest = tot - sum(int(r["may_merge"]) for r in big)
+    has = {r["employer"] for r in q}; other = "one person each" + (", universities" if "university" in has else "") + (", not known" if "not known" in has else "")
+    t = [(r["employer"], int(r["may_merge"]), int(r["lead_seats"] or 0)) for r in big] + [(other, rest, 0)]; H = 1.75 + .43 * len(t)
+    fig, ax = K.figure(esc(title), esc(sub), h=H, left=.36 if len(t) > 5 else .36, bottom=.13, top=1 - (1.15 if lead else .95) / H)
+    for i, (n, v, l) in enumerate(reversed(t)):
+        c = C.INK2 if n == me else C.WAIT; ax.barh(i + (.12 if lead else 0), v, height=.36 if lead else .55, color=c); ax.text(v + tot * .008, i + (.12 if lead else 0), f"{v}", va="center", fontweight="bold" if n == me else "normal")
+        if lead and l:
+            ax.barh(i - .24, l, height=.26, color=C.INK2 if n == me else C.WAIT, alpha=.55); ax.text(l + tot * .008, i - .24, f"{l} lead", va="center", fontsize=9)
+    ax.set_yticks(range(len(t)), [q[0] for q in reversed(t)]); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False); ax.set_xlim(0, max(v for _, v, _ in t) * 1.12)
+    K.save(fig, rel, source, title, "; ".join(f"{n} {v}" + (f", {l} lead seats" if l else "") for n, v, l in t))
 
 
 def token_list(rel, company, title, sub, models, provs, source, desc, field="output_usd_per_mtok"):
