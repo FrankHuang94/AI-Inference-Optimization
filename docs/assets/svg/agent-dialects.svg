@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">One request, four dialects</title>
+<desc id="d">The same call for the weather in Paris as four models write it: GPT-OSS; Muse Spark; Nemotron 3; Beam. All mean get_weather, city Paris.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="470" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >One request, four dialects</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >&quot;What is the weather in Paris?&quot; The same call, as four models write it. Line breaks shortened</text>
+<rect x="28.0" y="80.0" width="444.0" height="126.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="104.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >GPT-OSS</text>
+<text x="42.0" y="128.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >&lt;|start|&gt;assistant&lt;|channel|&gt;commentary</text>
+<text x="42.0" y="147.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >to=functions.get_weather &lt;|constrain|&gt;json</text>
+<text x="42.0" y="166.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >&lt;|message|&gt;{&quot;city&quot;: &quot;Paris&quot;}&lt;|call|&gt;</text>
+<rect x="488.0" y="80.0" width="444.0" height="126.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="502.0" y="104.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Muse Spark</text>
+<text x="502.0" y="128.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >&lt;|start|&gt;assistant to=get_weather&lt;|message|&gt;</text>
+<text x="502.0" y="147.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >&lt;atem:function_calls&gt;&lt;atem:invoke name=&quot;get_weather&quot;&gt;</text>
+<text x="502.0" y="166.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >&lt;atem:parameter name=&quot;city&quot;&gt;Paris&lt;/atem:parameter&gt;</text>
+<text x="502.0" y="185.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >&lt;/atem:invoke&gt;&lt;/atem:function_calls&gt;&lt;|eom|&gt;</text>
+<rect x="28.0" y="218.0" width="444.0" height="126.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="42.0" y="242.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Nemotron 3</text>
+<text x="42.0" y="266.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >&lt;/think&gt;&lt;tool_call&gt;</text>
+<text x="42.0" y="285.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >&lt;function=get_weather&gt;</text>
+<text x="42.0" y="304.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >&lt;parameter=city&gt;Paris&lt;/parameter&gt;</text>
+<text x="42.0" y="323.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >&lt;/function&gt;&lt;/tool_call&gt;</text>
+<rect x="488.0" y="218.0" width="444.0" height="126.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
+<text x="502.0" y="242.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Beam</text>
+<text x="502.0" y="266.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >&lt;|start|&gt;assistant to=get_weather&lt;|channel|&gt;analysis</text>
+<text x="502.0" y="285.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >&lt;|constrain|&gt;xml&lt;|message|&gt;&lt;rfl:parameter name=&quot;city&quot;&gt;</text>
+<text x="502.0" y="304.0" font-size="11.5" fill="#555555" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >Paris&lt;/rfl:parameter&gt;&lt;|call|&gt;</text>
+<path d="M480.0,360.0 L480.0,378.0" fill="none" stroke="#555555" stroke-width="2" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="238.0" y="382.0" width="484.0" height="44.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="480.0" y="409.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >get_weather(city = &quot;Paris&quot;)</text>
+<text x="28.0" y="458.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: NVIDIA, tests for parsers in frontend-crates, table 1, November 2026.</text>
+</svg>

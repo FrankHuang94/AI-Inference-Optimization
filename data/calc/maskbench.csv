@@ -1,0 +1,5 @@
+engine,mask_mean_us,mask_median_us,mask_p99_us,compile_median_ms,compile_p99_ms,passing_schemas,refused_openly,too_strict_errors,too_loose_errors
+LLGuidance 0.7.10,64,46,533,1.0,18.0,8909,2377,20,0
+XGrammar 0.1.17,728,9,5687,919.5,900000,8122,90,1408,1368
+llama.cpp (0.3.8 binding),16565,17021,60371,0.3,28.6,6505,1301,2850,649
+Outlines-core 0.2.3,1858,34,7184,587.9,413111,7050,1773,1415,822

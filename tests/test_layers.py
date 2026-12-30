@@ -10,6 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts/calc"))
+import agent_request
+import cold_start
 import engine_gaps
 
 P3 = ROOT / "docs/part-3-frameworks"
@@ -60,6 +62,31 @@ class Media(Case):
         t = q["v5.1", "HPE", "HPE_Cray_XD670_H200_SXM_141GBx8_TRT"]; v = [r for r in q.values() if r["tokens_per_s"] and abs(float(r["tokens_per_s"]) - 36396) < 1]
         self.assertEqual(len(v), 1); v = v[0]
         self.assertEqual((round((float(v["tokens_per_s"]) / float(t["tokens_per_s"]) - 1) * 100, 1), round((1 - float(v["clips_per_s"]) / float(t["clips_per_s"])) * 100, 1)), (5.6, 10.6))
+
+
+class Starting(Case):
+    def test_cold_start(self):
+        p = cold_start.phases(); t = page("layers/3.11-orchestration-routing.md")
+        self.assertEqual((p["n"], p["compile_largest"], p["weights_largest"]), (22, 20, 0)); self.assertEqual([round(x) for x in p["cold"] + p["thaw"] + p["faster"]], [87, 187, 1111, 4, 14, 43, 8, 17, 36])
+        self.assertEqual([round(100 * cold_start.spare(s)) for s in (921, 350, p["cold"][1], p["thaw"][1])], [112, 33, 16, 1])
+        w = calc("cold_weights.csv")[0]; self.assertEqual((round(481 / float(w["start_after_weights_s"]), 2), round(481 / float(w["start_after_weights_and_kernels_s"]), 1), round(float(w["weights_before_s"]) / float(w["weights_after_s"]))), (1.15, 4.6, 6))
+        self.has(t, "20 of 22 setups", "| 112% |", "| 33% |", "| 16% |", "| 1% |", "1.15 times", "4.6 times", "17 in the middle")
+
+    def test_new_copies_stay_idle(self):
+        q = {r["rule"]: r for r in calc("scaleout_rules.csv")}; self.assertEqual((q["follow the cache (default)"]["new_copies_share_pct"], q["ignore the cache, least load"]["first_word_median_s"]), ("0", "0.15"))
+
+
+class Agents(Case):
+    def test_request(self):
+        r = agent_request.request(); t = page("layers/3.12-structured-output-runtimes.md")
+        self.assertEqual([round(r[k]) for k in ("request_s", "model_s", "tools_s", "model_twice_as_fast", "tools_twice_as_fast")], [258, 106, 154, 20, 30]); self.assertEqual((round(r["rent_cents"], 1), round(r["left_on_usd"], 2)), (1.2, 1.36))
+        self.assertEqual([round(x) for x in r["new_room_each_call"]], [2, 6]); self.assertEqual((round(r["model_s"] / 2), round(r["tools_s"] / 2)), (53, 77))
+        self.has(t, "saves 53 seconds, a fifth", "save 77", "0.2% to 0.5%", "2% to 6%", "$1.36", "1.2 cents")
+
+    def test_rooms_and_forms(self):
+        q = [float(r["start_median_s"]) for r in calc("sandboxes.csv")]; b = [float(r["build_job_s"]) for r in calc("sandboxes.csv")]; self.assertEqual((len(q), sum(x < 1 for x in q), min(b), round(max(b))), (11, 10, 48.0, 132))
+        m = {r["engine"].split()[0]: r for r in calc("maskbench.csv")}; x, l = m["XGrammar"], m["LLGuidance"]
+        self.assertEqual((round(float(l["mask_median_us"]) / float(x["mask_median_us"])), round(float(x["mask_p99_us"]) / float(l["mask_p99_us"]))), (5, 11)); self.assertEqual(st.median(float(r["tool_share_pct"]) for r in calc("tool_share.csv")), 39.5)
 
 
 if __name__ == "__main__":

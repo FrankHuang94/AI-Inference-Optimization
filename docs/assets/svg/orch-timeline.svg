@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 356" width="960" height="356" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">From &quot;read faster&quot; to &quot;copy the finished thing&quot;</title>
+<desc id="d">Timeline of tools for starting and scaling model servers, 2018 to 2026.</desc>
+<defs></defs>
+<rect width="960" height="356" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >From &quot;read faster&quot; to &quot;copy the finished thing&quot;</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: a new tool or step. Green: taken over by a larger project. Red: dropped, or an attack. Violet: a deal</text>
+<path d="M34.0,92.0 L34.0,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >24 Jul 2018</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Knative: zero copies while nobody asks</text>
+<circle cx="34.0" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >6 May 2019</text>
+<text x="50.0" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >KEDA: read a number, add copies</text>
+<circle cx="34.0" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >25 Jan 2024</text>
+<text x="50.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >ServerlessLLM, a paper on fast starts</text>
+<circle cx="34.0" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >2 Jul 2024</text>
+<text x="50.0" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA can freeze a chip&#x27;s memory</text>
+<circle cx="34.0" cy="277.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >8 Aug 2024</text>
+<text x="50.0" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >A streamer for weights</text>
+<path d="M335.3,92.0 L335.3,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >27 Jan 2025</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >vLLM learns to sleep</text>
+<circle cx="335.3" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >30 Jul 2025</text>
+<text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Modal thaws frozen engines</text>
+<circle cx="335.3" cy="184.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >24 Mar 2026</text>
+<text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >LiteLLM poisoned</text>
+<circle cx="335.3" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >27 May 2026</text>
+<text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA shows snapshots for Dynamo</text>
+<circle cx="335.3" cy="277.0" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >29 May 2026</text>
+<text x="351.3" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >Palo Alto Networks owns Portkey</text>
+<path d="M636.7,92.0 L636.7,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >9 Sep 2026</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Envoy AI Gateway becomes Agent Router</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >14 Sep 2026</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >llm-d gives up its own autoscaler</text>
+<circle cx="636.7" cy="184.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >5 Oct 2026</text>
+<text x="652.7" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >vLLM has its own snapshots</text>
+<circle cx="636.7" cy="230.5" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >21 Oct 2026</text>
+<text x="652.7" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >LiteLLM poisoned again</text>
+<circle cx="636.7" cy="277.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >10 Nov 2026</text>
+<text x="652.7" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA Snapshot, with 22 tests</text>
+<text x="28.0" y="344.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv: release notes, git history and company posts, 2018 to 2026.</text>
+</svg>

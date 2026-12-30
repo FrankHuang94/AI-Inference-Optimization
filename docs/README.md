@@ -78,7 +78,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 3. Frameworks and software systems
 
-11 of 25 pages written.
+13 of 25 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
@@ -93,8 +93,8 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 3.8 | Compilers and graph optimization | planned | 7 |
 | 3.9 | Kernels and kernel languages | planned | 7 |
 | 3.10 | Optimization toolkits | planned | 7 |
-| 3.11 | Orchestration and routing | planned | 7 |
-| 3.12 | Structured output and agent runtimes | planned | 7 |
+| 3.11 | [Orchestration and routing](../docs/part-3-frameworks/layers/3.11-orchestration-routing.md) | draft | 7 |
+| 3.12 | [Structured output and agent runtimes](../docs/part-3-frameworks/layers/3.12-structured-output-runtimes.md) | draft | 7 |
 | 3.13 | [Media and multimodal frameworks](../docs/part-3-frameworks/layers/3.13-media-frameworks.md) | draft | 7 |
 | 3.14 | One framework, many chips | planned | 7 |
 | 3.15 | [Framework comparison and selection guide](../docs/part-3-frameworks/3.15-comparison-guide.md) | draft | 7 |

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" width="960" height="450" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Three pieces stand between a model&#x27;s text and an action</title>
+<desc id="d">Four rows. The model writes. The form allows only fitting words: XGrammar, llguidance, Outlines. The translator turns text into a call: 57 programs in vLLM, 48 in SGLang, 14 in TensorRT-LLM. The safe room runs it: E2B, Modal, Daytona, Cloudflare.</desc>
+<defs><marker id="a6a4ce2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker></defs>
+<rect width="960" height="450" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Three pieces stand between a model&#x27;s text and an action</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Read from top to bottom. Each piece can fail on its own</text>
+<rect x="28.0" y="80.0" width="904.0" height="76.8" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="42.0" y="114.9" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >The form</text>
+<text x="42.0" y="133.1" font-size="12" fill="#555555" text-anchor="start" >allows only words that fit</text>
+<rect x="206.0" y="90.0" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="321.0" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >XGrammar</text>
+<text x="321.0" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >first choice in vLLM and SGLang</text>
+<rect x="448.0" y="90.0" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="563.0" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >llguidance</text>
+<text x="563.0" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >second choice in vLLM</text>
+<rect x="690.0" y="90.0" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="805.0" y="112.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Outlines</text>
+<text x="805.0" y="132.3" font-size="12" fill="#555555" text-anchor="middle" >third choice in vLLM</text>
+<path d="M258.0,158.8 L258.0,200.8" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="270.0" y="184.8" font-size="12.5" fill="#555555" text-anchor="start" >text in the right shape</text>
+<rect x="28.0" y="202.8" width="904.0" height="76.8" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="42.0" y="237.8" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >The translator</text>
+<text x="42.0" y="255.9" font-size="12" fill="#555555" text-anchor="start" >turns text into a call</text>
+<rect x="206.0" y="212.8" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="321.0" y="235.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >vLLM</text>
+<text x="321.0" y="255.2" font-size="12" fill="#555555" text-anchor="middle" >63 names, 57 programs</text>
+<rect x="448.0" y="212.8" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="563.0" y="235.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >SGLang</text>
+<text x="563.0" y="255.2" font-size="12" fill="#555555" text-anchor="middle" >52 names, 48 programs</text>
+<rect x="690.0" y="212.8" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="805.0" y="235.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >TensorRT-LLM</text>
+<text x="805.0" y="255.2" font-size="12" fill="#555555" text-anchor="middle" >14</text>
+<path d="M258.0,281.7 L258.0,323.7" fill="none" stroke="#6a4ce2" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="270.0" y="307.7" font-size="12.5" fill="#555555" text-anchor="start" >a name and values</text>
+<rect x="28.0" y="325.7" width="904.0" height="76.8" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="42.0" y="352.6" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >The safe room</text>
+<text x="42.0" y="370.7" font-size="12" fill="#555555" text-anchor="start" >runs what the model</text>
+<text x="42.0" y="386.6" font-size="12" fill="#555555" text-anchor="start" >wants</text>
+<rect x="206.0" y="335.7" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="321.0" y="358.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Small virtual machine</text>
+<text x="321.0" y="378.0" font-size="12" fill="#555555" text-anchor="middle" >E2B, Vercel, Cloudflare</text>
+<rect x="448.0" y="335.7" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="563.0" y="358.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >gVisor</text>
+<text x="563.0" y="378.0" font-size="12" fill="#555555" text-anchor="middle" >Modal, Google</text>
+<rect x="690.0" y="335.7" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="805.0" y="358.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Container</text>
+<text x="805.0" y="378.0" font-size="12" fill="#555555" text-anchor="middle" >Daytona, by default</text>
+<text x="28.0" y="438.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: source code of vLLM 0.36.0, SGLang 1.0.1 and TensorRT-LLM 1.3.0; documentation of the makers, December 2026.</text>
+</svg>
