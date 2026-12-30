@@ -4,21 +4,24 @@ import fs from 'fs'; import path from 'path';
 const require = createRequire(import.meta.url);
 let pw; try { pw = require('playwright'); } catch { pw = require('/opt/node22/lib/node_modules/playwright'); }
 const dir = 'docs/interactive', files = fs.readdirSync(dir).filter(f => f.endsWith('.html')); let bad = 0;
-const b = await pw.chromium.launch(); const ctx = await b.newContext({ offline: true, viewport: { width: 1000, height: 800 } });
-for (const f of files) {
-  const src = fs.readFileSync(path.join(dir, f), 'utf8'), errs = [];
-  if (/<(script|link|img|iframe)[^>]+(src|href)=["']https?:/i.test(src)) errs.push('loads an outside file');
-  for (const width of [1000, 390]) {
-    const p = await ctx.newPage(); await p.setViewportSize({ width, height: 800 });
+const b = await pw.chromium.launch(), found = new Map(files.map(f => [f, []]));
+for (const f of files) if (/<(script|link|img|iframe)[^>]+(src|href)=["']https?:/i.test(fs.readFileSync(path.join(dir, f), 'utf8'))) found.get(f).push('loads an outside file');
+const size = f => fs.statSync(path.join(dir, f)).size, jobs = [...files].sort((a, c) => size(c) - size(a)).flatMap(f => [1000, 390].map(width => [f, width, 0])); let clicks = 0;
+async function worker() {            // four at a time, each page in a context of its own; the buttons of a page with more than 100 are shared by four
+  for (let job; (job = jobs.shift());) {
+    const [f, width, share] = job, errs = found.get(f), ctx = await b.newContext({ offline: true, viewport: { width, height: 800 } }), p = await ctx.newPage();
     p.on('pageerror', e => errs.push(e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text()));
     await p.goto('file://' + path.resolve(dir, f));
     for (const el of await p.$$('input[type=range]')) { for (const k of ['End', 'Home', 'ArrowRight']) { await el.focus(); await p.keyboard.press(k); } }
-    for (const el of await p.$$('button')) await el.click();
+    const all = await p.$$('button'), many = all.length > 100;
+    if (many && share === 0) jobs.unshift([f, width, 1], [f, width, 2], [f, width, 3]);
+    for (const el of all.filter((_, i) => !many || i % 4 === share)) { await el.click(); clicks++; }
     const t = await p.evaluate(() => document.body.innerText);
     if (/NaN|undefined|Infinity/.test(t)) errs.push('shows NaN, undefined or Infinity');
     if (await p.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)) errs.push(`scrolls sideways at ${width}px`);
-    await p.close();
+    await ctx.close();
   }
-  console.log(`  ${f}: ${errs.length ? 'ERROR ' + [...new Set(errs)].join('; ') : 'ok'}`); bad += errs.length;
 }
-await b.close(); console.log(`[${bad ? 'FAIL' : 'ok'}] offline pages: ${files.length} checked`); process.exit(bad ? 1 : 0);
+await Promise.all([1, 2, 3, 4].map(worker));
+for (const [f, errs] of found) { console.log(`  ${f}: ${errs.length ? 'ERROR ' + [...new Set(errs)].join('; ') : 'ok'}`); bad += errs.length; }
+await b.close(); console.log(`[${bad ? 'FAIL' : 'ok'}] offline pages: ${files.length} checked, ${clicks} buttons pressed`); process.exit(bad ? 1 : 0);
