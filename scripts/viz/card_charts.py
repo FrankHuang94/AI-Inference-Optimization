@@ -20,25 +20,31 @@ def day(i):
     return date(*(p + [1, 1])[:3])
 
 
-def evidence(rel, title, sub, groups, source, left=.38, h=None, xmax=None, unit="×", base=1.0, alt=""):
+def evidence(rel, title, sub, groups, source, left=.38, h=None, xmax=None, unit="×", base=1.0, alt="", log=False):
     """groups: [(group label, [(benchmark id, name)])]. Each dot is gain_x, with its evidence grade inside. Red means worse than the baseline."""
     items = [(g, i, n) for g, xs in groups for i, n in xs]
     v = [float(bench(i)["gain_x"]) for _, i, _ in items]
-    fig, ax = K.figure(title, sub, h=h or 1.7 + .42 * len(items), left=left, bottom=.13, right=.95, top=.84)
-    m = xmax or max(v) * 1.18
+    h = h or 1.8 + .42 * len(items)
+    fig, ax = K.figure(title, sub, h=h, left=left, bottom=.75 / h, right=.95, top=1 - .95 / h)
+    m = xmax or max(v) * (1.6 if log else 1.18)
     n = len(items)
+    past = lambda x: x * 1.16 if log else x + m * .028
     for k, ((g, i, name), x) in enumerate(zip(items, v)):
         y = n - 1 - k
         ax.plot([base, x], [y, y], color=C.GRID, lw=3, zorder=1, solid_capstyle="butt")
         ax.scatter([x], [y], s=230, color=C.COMPUTE if x >= base else C.BAD, zorder=3, edgecolors="white", linewidths=1.5)
         ax.text(x, y, bench(i)["evidence"], ha="center", va="center", color="white", fontweight="bold", fontsize=9.5, zorder=4)
-        ax.text(max(x, base) + m * .028, y, f"{x:g}{unit}", va="center", fontsize=10.5, fontweight="bold")
+        ax.text(past(x) if log else past(max(x, base)), y, f"{round(x, 2):g}{unit}", va="center", fontsize=10.5, fontweight="bold")
     y = n
     for g, xs in groups[:-1]:
         y -= len(xs)
         ax.axhline(y - .5, color=C.GRID, lw=1)
     ax.axvline(base, color=C.INK2, lw=1.5)
-    ax.set_yticks(range(n), [q[2] for q in items[::-1]]); ax.set_xlim(0, m); ax.set_ylim(-.6, n - .4); ax.xaxis.set_major_formatter(lambda q, _: f"{q:g}{unit}" if q else "0"); ax.grid(axis="y", visible=False)
+    ax.set_yticks(range(n), [q[2] for q in items[::-1]]); ax.set_ylim(-.6, n - .4); ax.grid(axis="y", visible=False)
+    if log:
+        lo = min(v) / 1.4; ax.set_xscale("log"); ax.set_xlim(lo, m); t = [q for q in (.1, .2, .5, 1, 2, 5, 10, 20, 50, 100) if lo <= q <= m]; ax.set_xticks(t, [f"{q:g}{unit}" for q in t]); ax.minorticks_off()
+    else:
+        ax.set_xlim(min(0, min(v) - m * .03) if min(v) < m * .03 else 0, m); ax.xaxis.set_major_formatter(lambda q, _: f"{q:g}{unit}" if q else "0")
     K.save(fig, rel, source, title, alt or "; ".join(f"{nm}: {x:g}{unit}, grade {bench(i)['evidence']}" for (_, i, nm), x in zip(items, v)))
 
 
@@ -59,7 +65,8 @@ def adoption(rel, title, sub, events, source, xmax=None):
 
 def hbars(rel, title, sub, items, source, color=C.COMPUTE, fmt="{:g}", left=.34, xmax=None, h=None, note=None, right=.94):
     """items: [(label, value)] or [(label, value, color)]."""
-    fig, ax = K.figure(title, sub, h=h or 1.6 + .46 * len(items), left=left, bottom=.14, right=right, top=.82)
+    h = h or 1.75 + .46 * len(items)
+    fig, ax = K.figure(title, sub, h=h, left=left, bottom=.5 / h, right=right, top=1 - .95 / h)
     m = xmax or max(q[1] for q in items) * 1.2
     for k, q in enumerate(items[::-1]):
         ax.barh(k, q[1], height=.58, color=q[2] if len(q) > 2 else color)

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 485" width="960" height="485" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Compilers came first, hand-written kernels won, and the two are meeting again</title>
+<desc id="d">Timeline of kernels and compilers from TensorRT in 2016 to December 2026.</desc>
+<defs></defs>
+<rect width="960" height="485" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Compilers came first, hand-written kernels won, and the two are meeting again</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: technical step. Green: released code or production use. Red: dropped.</text>
+<path d="M34.0,92.0 L34.0,394.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >19 Jun 2016</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA announces TensorRT: compile a</text>
+<text x="50.0" y="129.5" font-size="12.5" fill="#555555" text-anchor="start" >model for one chip</text>
+<circle cx="34.0" cy="154.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="159.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >12 Feb 2018</text>
+<text x="50.0" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >TVM: one compiler for many tools and</text>
+<text x="50.0" y="192.5" font-size="12.5" fill="#555555" text-anchor="start" >chips</text>
+<circle cx="34.0" cy="217.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="222.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Jul 2019</text>
+<text x="50.0" y="239.0" font-size="12.5" fill="#555555" text-anchor="start" >FasterTransformer: kernels written by hand</text>
+<circle cx="34.0" cy="263.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="268.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >5 Sep 2019</text>
+<text x="50.0" y="285.5" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA explains recorded launches (CUDA</text>
+<text x="50.0" y="302.0" font-size="12.5" fill="#555555" text-anchor="start" >graphs)</text>
+<circle cx="34.0" cy="326.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="331.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >16 Apr 2021</text>
+<text x="50.0" y="348.5" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA fuses all of attention into one</text>
+<text x="50.0" y="365.0" font-size="12.5" fill="#555555" text-anchor="start" >kernel, for short texts</text>
+<circle cx="34.0" cy="389.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="394.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >27 May 2022</text>
+<text x="50.0" y="411.5" font-size="12.5" fill="#555555" text-anchor="start" >FlashAttention: tiles that never leave the</text>
+<text x="50.0" y="428.0" font-size="12.5" fill="#555555" text-anchor="start" >chip</text>
+<path d="M335.3,92.0 L335.3,361.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >15 Mar 2023</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >PyTorch 2.0 ships torch.compile and</text>
+<text x="351.3" y="129.5" font-size="12.5" fill="#555555" text-anchor="start" >FlashAttention</text>
+<circle cx="335.3" cy="154.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="159.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >12 Oct 2023</text>
+<text x="351.3" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >Its authors: writing needs a different design</text>
+<circle cx="335.3" cy="200.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="205.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >17 Dec 2023</text>
+<text x="351.3" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >vLLM records launches by default</text>
+<circle cx="335.3" cy="247.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="252.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >22 Aug 2024</text>
+<text x="351.3" y="269.0" font-size="12.5" fill="#555555" text-anchor="start" >NanoFlow: plan the next step while the chip</text>
+<text x="351.3" y="285.5" font-size="12.5" fill="#555555" text-anchor="start" >works</text>
+<circle cx="335.3" cy="310.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="315.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >22 Nov 2024</text>
+<text x="351.3" y="332.0" font-size="12.5" fill="#555555" text-anchor="start" >SGLang does so by default</text>
+<circle cx="335.3" cy="356.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="361.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >27 Jan 2025</text>
+<text x="351.3" y="378.5" font-size="12.5" fill="#555555" text-anchor="start" >vLLM rebuilds its engine around</text>
+<text x="351.3" y="395.0" font-size="12.5" fill="#555555" text-anchor="start" >torch.compile</text>
+<path d="M636.7,92.0 L636.7,361.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >5 Mar 2026</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >FlashAttention-4 for Blackwell chips</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >11 Apr 2026</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >SGLang records launches without a</text>
+<text x="652.7" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >compiler</text>
+<circle cx="636.7" cy="200.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="205.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >24 Sep 2026</text>
+<text x="652.7" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >Meta&#x27;s compiler language matches</text>
+<text x="652.7" y="239.0" font-size="12.5" fill="#555555" text-anchor="start" >FlashAttention-4</text>
+<circle cx="636.7" cy="263.5" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="268.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >16 Oct 2026</text>
+<text x="652.7" y="285.5" font-size="12.5" fill="#555555" text-anchor="start" >SGLang drops the compiler for prompts</text>
+<circle cx="636.7" cy="310.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="315.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >20 Nov 2026</text>
+<text x="652.7" y="332.0" font-size="12.5" fill="#555555" text-anchor="start" >TensorRT-LLM removes TensorRT</text>
+<circle cx="636.7" cy="356.5" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="361.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >25 Dec 2026</text>
+<text x="652.7" y="378.5" font-size="12.5" fill="#555555" text-anchor="start" >vLLM stops work on its compiler path</text>
+<text x="28.0" y="473.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv; papers, release notes and tagged code, 2016 to 2026.</text>
+</svg>

@@ -89,7 +89,7 @@ pages:
   path: docs/part-2-techniques/cards/2.01-kernels-compilers-graph.md
   target_words: 2800
   session: 3
-  status: planned
+  status: draft
 - id: '2.2'
   part: 2
   type: technique_card
@@ -121,7 +121,7 @@ pages:
   path: docs/part-2-techniques/cards/2.05-kv-cache-offloading.md
   target_words: 2800
   session: 3
-  status: planned
+  status: draft
 - id: '2.6'
   part: 2
   type: technique_card

@@ -137,5 +137,5 @@
 <rect x="28.0" y="338.0" width="904.0" height="34.0" rx="8" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
 <text x="42.0" y="360.0" font-size="14" fill="#191919" text-anchor="start" >B returns. The notes are copied up, and nothing is read again.</text>
 </g>
-<text x="28.0" y="402.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic of the tiers offered by LMCache, SGLang HiCache, Dynamo and vLLM, December 2026.</text>
+<text x="28.0" y="402.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic of the tiers offered by vLLM, SGLang HiCache, LMCache and Mooncake, December 2026.</text>
 </svg>
