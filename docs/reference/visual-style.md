@@ -37,6 +37,7 @@ The hues come from a palette checked for color-blind separation. Green and orang
 | Need | Use |
 |---|---|
 | Diagram or animation | `scripts/viz/svgkit.py` |
+| Before and after, table of near misses, row of boxes (stories and cases) | `scripts/viz/story_kit.py` |
 | Chart from data | `scripts/viz/chartkit.py` |
 | Flow with many steps on github.com | Mermaid block, checked by `scripts/checks/check_mermaid.mjs` |
 | Look at the result | `node scripts/viz/shoot.mjs OUTDIR FILE` (add `@3` to an animation for the frame at 3 seconds) |

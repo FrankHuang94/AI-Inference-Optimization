@@ -70,8 +70,8 @@ def animation():
 
 
 def timeline():
-    P, E, X = C.COMPUTE, C.GOOD, C.MONEY
-    column_timeline("svg/moe-timeline.svg", "The idea is from 2017. Serving it well took eight more years", "Blue: paper. Green: software. Orange: product or live service.",
+    P, E, X = C.COMPUTE, C.GOOD, C.GOOD
+    column_timeline("svg/moe-timeline.svg", "The idea is from 2017. Serving it well took eight more years", "Blue: paper. Green: software or live service.",
                     "Timeline of mixture-of-experts serving from 2013 to December 2026.",
                     [("c29-eigen13", "Stacked layers of experts", P), ("c29-shazeer17", "Google pools tokens for each expert", P), ("h-gshard20", "GShard: experts at scale", P), ("c29-dsmoe22", "DeepSpeed-MoE: first serving system", P), ("c29-lina22", "Lina copies the busy experts", P),
                      ("h-mixtral23", "Mixtral, a popular open model", X), ("c29-ktrans24", "KTransformers: experts at home", E), ("c29-dsv3-plan24", "DeepSeek V3: spare copies, live", X), ("c29-deepep25", "DeepEP, open code for the transfer", E), ("c29-vllm-ep25", "vLLM spreads experts", E),
@@ -140,7 +140,7 @@ def balance():
 
 def evidence():
     CC.evidence("charts/moe-evidence.svg", "Large gains on wide groups. Losses where the load or the network is wrong", "Output against the alternative named on the left. Letter is the evidence grade.",
-                [("", [("c29-bm-pplx-ep16-80", "16 chips against 8, one rack (Perplexity)"), ("c29-bm-deepinfer-ep64-200", "64 against 8, 200 tokens/s (DeepSeek)"), ("c29-bm-deepinfer-ep64-105", "64 against 8, 105 tokens/s (DeepSeek)"), ("c29-bm-ix-h200-none-256", "Spread against split, 256 users"), ("c29-bm-ix-h200-none-1", "Spread against split, 1 user"), ("c29-bm-pplx-h200-ep16", "16 against 8, over two servers")]),
+                [("", [("c29-bm-pplx-ep16-80", "16 chips against 8, one rack (Perplexity)"), ("c29-bm-deepinfer-ep64-200", "64 against 8, 200 tokens/s (DeepSeek)"), ("c29-bm-deepinfer-ep64-105", "64 against 8, 105 tokens/s (DeepSeek)"), ("c29-bm-ix-h200-none-256", "Spread against split, 256 users"), ("c29-bm-ix-h200-none-1", "Spread against split, 1 user"), ("c29-bm-pplx-h200-ep16", "16 against 8, two servers, 55 tokens/s")]),
                  ("", [("c29-bm-lmsys-eplb-decode", "Balancer on, 72 chips (SGLang)"), ("c29-bm-vllm-eplb-dep32-72", "Balancer on, 32 chips (vLLM)"), ("c29-bm-ascend-eplb", "Balancer on, 8 chips (Huawei)"), ("c29-bm-alcor-eplb", "Balancer on, 16 chips (Baidu)")])],
                 "Source: data/benchmarks.csv, 2025 and 2026. Loads differ; conditions are in the table on the page.", left=.36, log=True)
 
@@ -165,8 +165,8 @@ def together():
 
 
 def adoption():
-    CC.adoption("charts/moe-adoption.svg", "Open code in ten weeks. The main engines took three years", "Months after DeepSpeed-MoE, 14 January 2022",
-                [("c29-dsmoe22", "Paper"), ("c29-ds061", "Open code,\nDeepSpeed"), ("c29-lina22", "Copies of\nbusy experts"), ("c29-deepep25", "DeepEP"), ("c29-megamoe26", "One\nprogram"), ("c29-adaptive-eplb26", "Balanced\nwhile writing")], "Source: data/milestones.csv: papers and tagged code, 2022 to 2026.")
+    CC.adoption("charts/moe-adoption.svg", "Open code in ten weeks. vLLM and SGLang took three years", "Months after DeepSpeed-MoE, 14 January 2022",
+                [("c29-dsmoe22", "Paper"), ("c29-ds061", "Open code,\nDeepSpeed"), ("c29-lina22", "Copies of\nbusy experts"), ("c29-trt071", "TensorRT-\nLLM"), ("c29-deepep25", "DeepEP"), ("c29-megamoe26", "One\nprogram"), ("c29-adaptive-eplb26", "Balanced\nwhile writing")], "Source: data/milestones.csv: papers and tagged code, 2022 to 2026.")
 
 
 if __name__ == "__main__":

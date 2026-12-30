@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 286" width="960" height="286" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">A fair test of a seller, in five steps</title>
+<desc id="d">Five steps: settings, reference, same questions, four numbers, repeat.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="286" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >A fair test of a seller, in five steps</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Cheap checks first. Most faults in this case would have shown in step 1</text>
+<rect x="28.0" y="84.0" width="163.2" height="162.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="109.6" y="135.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >1. Settings</text>
+<text x="109.6" y="155.2" font-size="12" fill="#555555" text-anchor="middle" >Low and high effort</text>
+<text x="109.6" y="171.0" font-size="12" fill="#555555" text-anchor="middle" >must differ. Find where a</text>
+<text x="109.6" y="186.8" font-size="12" fill="#555555" text-anchor="middle" >long answer stops. Send</text>
+<text x="109.6" y="202.7" font-size="12" fill="#555555" text-anchor="middle" >20 tool calls</text>
+<rect x="213.2" y="84.0" width="163.2" height="162.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="294.8" y="135.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >2. Reference</text>
+<text x="294.8" y="155.2" font-size="12" fill="#555555" text-anchor="middle" >The maker&#x27;s own</text>
+<text x="294.8" y="171.0" font-size="12" fill="#555555" text-anchor="middle" >service, or a server set</text>
+<text x="294.8" y="186.8" font-size="12" fill="#555555" text-anchor="middle" >up by the maker&#x27;s</text>
+<text x="294.8" y="202.7" font-size="12" fill="#555555" text-anchor="middle" >recipe, on the same day</text>
+<path d="M193.2,165.0 L211.2,165.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="398.4" y="84.0" width="163.2" height="162.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="480.0" y="143.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >3. Same questions</text>
+<text x="480.0" y="163.1" font-size="12" fill="#555555" text-anchor="middle" >500 answers show a loss</text>
+<text x="480.0" y="178.9" font-size="12" fill="#555555" text-anchor="middle" >of 5 points, 3,000 one of</text>
+<text x="480.0" y="194.8" font-size="12" fill="#555555" text-anchor="middle" >2</text>
+<path d="M378.4,165.0 L396.4,165.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="583.6" y="84.0" width="163.2" height="162.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="665.2" y="151.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >4. Four numbers</text>
+<text x="665.2" y="171.0" font-size="12" fill="#555555" text-anchor="middle" >Refused, cut off, words</text>
+<text x="665.2" y="186.8" font-size="12" fill="#555555" text-anchor="middle" >written, right</text>
+<path d="M563.6,165.0 L581.6,165.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="768.8" y="84.0" width="163.2" height="162.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="850.4" y="143.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >5. Repeat</text>
+<text x="850.4" y="163.1" font-size="12" fill="#555555" text-anchor="middle" >50 to 80 questions a</text>
+<text x="850.4" y="178.9" font-size="12" fill="#555555" text-anchor="middle" >day. Alarm after several</text>
+<text x="850.4" y="194.8" font-size="12" fill="#555555" text-anchor="middle" >bad days</text>
+<path d="M748.8,165.0 L766.8,165.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="28.0" y="274.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: this repo&#x27;s summary of methods by Epoch AI, Artificial Analysis, Moonshot, MarginLab and LiveNerf, 2025 and 2026.</text>
+</svg>

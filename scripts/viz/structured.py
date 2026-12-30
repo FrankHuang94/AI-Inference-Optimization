@@ -49,8 +49,8 @@ def animation():
 
 
 def timeline():
-    P, E, X, O = C.COMPUTE, C.GOOD, C.BAD, C.MONEY
-    column_timeline("svg/struct-timeline.svg", "Five years from a database trick to every engine, and the calls still fail", "Blue: paper. Green: software. Orange: product. Red: removed, or a fault.",
+    P, E, X, O = C.COMPUTE, C.GOOD, C.BAD, C.GOOD
+    column_timeline("svg/struct-timeline.svg", "Five years from a database trick to every engine, and the calls still fail", "Blue: paper. Green: software or product. Red: removed, or a fault.",
                     "Timeline of constrained writing and tool calls from PICARD in September 2021 to December 2026.",
                     [("c215-ms-03", "PICARD rejects wrong database text", P), ("c215-ms-04", "First code of Microsoft's Guidance", E), ("c215-ms-06", "OpenAI adds function calling", O), ("c215-ms-07", "Outlines looks allowed tokens up", P), ("c215-ms-08", "llama.cpp adds grammars", E),
                      ("c215-ms-28", "CodeAct: agents write a script", P), ("c215-ms-10", "InferCept: a tool call is a pause", P), ("c215-ms-09", "SGLang skips forced text", E), ("c215-ms-12", "OpenAI sells guaranteed forms", O), ("c215-ms-13", "XGrammar makes the check almost free", P),
@@ -101,7 +101,7 @@ def evidence():
 
 def quality():
     b = lambda k: K.bench("c215-bm-tax-" + k); it = [("Answer in free text", b("free"), C.WAIT), ("Ask for a format", b("ask"), C.DRAFT), ("Ask for it and enforce it", b("mask"), C.COMPUTE)]
-    CC.hbars("charts/struct-quality.svg", "Most of the loss comes from asking for the format, not from enforcing it", "Share of right answers. Average of six open models with 3 to 32 billion weights", it, "Source: The Format Tax, UC San Diego (April 2026), grade B. The enforced format raised valid output from 55.7% to 92.2%.", fmt="{:.1f}%", left=.27, h=3.2)
+    CC.hbars("charts/struct-quality.svg", "Most of the loss comes from asking for the format, not from enforcing it", "Share of right answers. Average of six open models with 3 to 32 billion weights", it, "Source: The Format Tax, UC San Diego (April 2026), grade C. The enforced format raised valid output from 55.7% to 92.2%.", fmt="{:.1f}%", left=.27, h=3.2)
 
 
 def sellers():

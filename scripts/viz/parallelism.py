@@ -70,8 +70,8 @@ def animation():
 
 
 def timeline():
-    P, E, X = C.COMPUTE, C.GOOD, C.MONEY
-    column_timeline("svg/par-timeline.svg", "Every way of cutting a model is years old. The rack made wide cuts pay", "Blue: paper. Green: software. Orange: chip, product or live service.",
+    P, E, X = C.COMPUTE, C.GOOD, C.GOOD
+    column_timeline("svg/par-timeline.svg", "Every way of cutting a model is years old. The rack made wide cuts pay", "Blue: paper. Green: software, product or live service.",
                     "Timeline of parallel serving from 2018 to November 2026.",
                     [("c210-ms-pipedream18", "PipeDream cuts between layers", P), ("c210-ms-meshtf18", "Google cuts every layer", P), ("c210-ms-megatron19", "Megatron-LM makes it simple", E), ("h-pope22", "Google computes the best layout", P), ("c210-ms-vllm-tp23", "vLLM cuts every layer", E),
                      ("c210-ms-nvl72-24", "GB200: 72 chips, one fast network", X), ("c210-ms-metacp24", "Meta shares one long prompt", P), ("c210-ms-cm384-25", "Huawei writes with 160 chips", P), ("c210-ms-helix25", "Helix shares the notes, then the model", P), ("c210-ms-vllm-dcp25", "vLLM shares the notes", E),
@@ -134,7 +134,7 @@ def rack():
 def evidence():
     CC.evidence("charts/par-evidence.svg", "Spreading helps until the model, the chip or the network says no", "Change against fewer chips or a smaller system. Letter is the evidence grade.",
                 [("", [("c210-bm-ix-l70-b200-8", "Speed: 8 B200 against 1, 70B model"), ("c210-bm-ix-goss-b200-8", "Speed: 8 B200 against 1, small expert model"), ("c210-bm-ix-r1-b200-floor", "Speed: 8 B200 against 4, one user"), ("c210-bm-ix-l70-h200-8slower", "Speed: 8 H200 against 4, 128 users")]),
-                 ("", [("c210-bm-mlperf60-r1-int", "Per chip: 72 against 8, strict limit"), ("c210-bm-ix-v41-rack-150", "Per chip: rack, 552-billion model"), ("c210-bm-mlperf61-r1-off-8v72", "Per chip: 72 against 8, no limit"), ("c210-bm-ix-m3-rack-135", "Per chip: rack, 428-billion model"), ("c210-bm-pplx-h200-16", "Per chip: 16 against 8, over two servers")])],
+                 ("", [("c210-bm-mlperf60-r1-int", "Per chip: 72 against 8, strict limit"), ("c210-bm-ix-v41-rack-150", "Per chip: rack, 552-billion model"), ("c210-bm-mlperf61-r1-off-8v72", "Per chip: 72 against 8, no limit"), ("c210-bm-ix-m3-rack-135", "Per chip: rack, 428-billion model"), ("c210-bm-pplx-h200-16", "Per chip: 16 against 8, 2 servers, 50/s")])],
                 "Source: data/benchmarks.csv, 2025 and 2026. Loads differ; conditions are in the table on the page.", left=.38, log=True)
 
 

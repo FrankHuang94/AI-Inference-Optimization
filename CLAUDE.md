@@ -19,6 +19,7 @@ A visual, sourced knowledge base on how AI inference is made faster and cheaper,
 |---|---|
 | Technique card | `docs/part-2-techniques/cards/2.07-speculative-decoding.md` |
 | Case study | `docs/part-2-techniques/case-studies/02-deepseek-inference-system.md` |
+| Breakthrough story | `docs/part-2-techniques/breakthroughs/02-continuous-batching.md` |
 | Framework deep dive | `docs/part-3-frameworks/deep-dives/3.01-vllm.md` |
 | Company deep dive | `docs/part-4-companies/deep-dives/baseten.md` |
 
@@ -98,5 +99,12 @@ This repo was written by Claude, made by Anthropic, a large inference user that 
 - **Read what the test text is.** Random or artificial text changes cache, expert and guesser results.
 - **Use average lengths for cost sums, not a sample request.**
 - **Reread a quote in its paragraph.** One was used against its author's meaning.
-- **When Anthropic or its models took part in something on the page, say so there.**
+- **When Anthropic or its models took part in something on the page, say so there.** Name the model, too. "One model of December" hid that it was Claude.
+- **State the price behind every dollar figure, and check that it is the price of the thing used.** In Session 5 a whole case was priced as another model.
+- **Before you call one number "sober" and another "famous", check that both are the same kind of number.**
+- **Compare steps only if they contain the same changes.** Two ladders to one rack disagreed because they were cut in different places.
+- **"Nobody", "never", "no engine", "the first" need a search and a source, or the words "that we found".**
+- **A reason for what people did or missed is our reading unless they said it.** Say so in the sentence.
+- **Show the whole table.** If a paper prints twelve settings, do not print the best six.
+- **Have the fixes checked, too.** Nine of the 62 fixes of Session 4 were incomplete or wrong.
 - Add lasting feedback here after each review.

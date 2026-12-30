@@ -31,7 +31,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 2. Optimization techniques
 
-19 of 40 pages written.
+40 of 40 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
@@ -53,28 +53,28 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 2.15 | [Structured output, tool calls and agent-specific optimization](../docs/part-2-techniques/cards/2.15-structured-output-agents.md) | finished | 4 |
 | 2.16 | [AI-written inference software](../docs/part-2-techniques/cards/2.16-ai-written-inference.md) | finished | 4 |
 | 2.17 | [How techniques combine](../docs/part-2-techniques/2.17-how-techniques-combine.md) | finished | 4 |
-| 2.18.1 | Shrinking attention memory | planned | 5 |
-| 2.18.2 | Continuous batching (Orca) | planned | 5 |
-| 2.18.3 | FlashAttention | planned | 5 |
-| 2.18.4 | PagedAttention and the birth of vLLM | planned | 5 |
-| 2.18.5 | Speculative decoding, from first papers to multi-token prediction | planned | 5 |
-| 2.18.6 | Low-precision inference, from 8-bit to 4-bit | planned | 5 |
-| 2.18.7 | RadixAttention and the price of a cached token | planned | 5 |
-| 2.18.8 | Splitting prefill from decode (Splitwise, DistServe) | planned | 5 |
-| 2.18.9 | The cache as the center of the system (Mooncake) | planned | 5 |
-| 2.18.10 | Serving giant mixture-of-experts models | planned | 5 |
-| 2.18.11 | Reasoning models and agents | planned | 5 |
-| 2.18.12 | AI systems that write inference code | planned | 5 |
-| 2.19.1 | Character.AI: redesigning the model and cache | planned | 5 |
+| 2.18.1 | [Shrinking attention memory](../docs/part-2-techniques/breakthroughs/01-attention-memory.md) | finished | 5 |
+| 2.18.2 | [Continuous batching (Orca)](../docs/part-2-techniques/breakthroughs/02-continuous-batching.md) | finished | 5 |
+| 2.18.3 | [FlashAttention](../docs/part-2-techniques/breakthroughs/03-flashattention.md) | finished | 5 |
+| 2.18.4 | [PagedAttention and the birth of vLLM](../docs/part-2-techniques/breakthroughs/04-pagedattention.md) | finished | 5 |
+| 2.18.5 | [Speculative decoding, from first papers to multi-token prediction](../docs/part-2-techniques/breakthroughs/05-speculative-decoding.md) | finished | 5 |
+| 2.18.6 | [Low-precision inference, from 8-bit to 4-bit](../docs/part-2-techniques/breakthroughs/06-low-precision.md) | finished | 5 |
+| 2.18.7 | [RadixAttention and the price of a cached token](../docs/part-2-techniques/breakthroughs/07-radixattention.md) | finished | 5 |
+| 2.18.8 | [Splitting prefill from decode (Splitwise, DistServe)](../docs/part-2-techniques/breakthroughs/08-prefill-decode-split.md) | finished | 5 |
+| 2.18.9 | [The cache as the center of the system (Mooncake)](../docs/part-2-techniques/breakthroughs/09-mooncake.md) | finished | 5 |
+| 2.18.10 | [Serving giant mixture-of-experts models](../docs/part-2-techniques/breakthroughs/10-giant-moe.md) | finished | 5 |
+| 2.18.11 | [Reasoning models and agents](../docs/part-2-techniques/breakthroughs/11-reasoning-agents.md) | finished | 5 |
+| 2.18.12 | [AI systems that write inference code](../docs/part-2-techniques/breakthroughs/12-ai-written-code.md) | finished | 5 |
+| 2.19.1 | [Character.AI: redesigning the model and cache](../docs/part-2-techniques/case-studies/01-character-ai.md) | finished | 5 |
 | 2.19.2 | [DeepSeek: the V3/R1 inference system](../docs/part-2-techniques/case-studies/02-deepseek-inference-system.md) | finished | 1 |
-| 2.19.3 | Moonshot (Kimi): Mooncake | planned | 5 |
-| 2.19.4 | Cursor and Fireworks: speculative edits | planned | 5 |
-| 2.19.5 | Prompt caching at API providers | planned | 5 |
-| 2.19.6 | Coding-agent traffic | planned | 5 |
-| 2.19.7 | vLLM and SGLang on rack-scale systems | planned | 5 |
-| 2.19.8 | A production engine migration | planned | 5 |
-| 2.19.9 | When optimization goes wrong: three infrastructure bugs | planned | 5 |
-| 2.19.10 | Same model, different answers | planned | 5 |
+| 2.19.3 | [Moonshot (Kimi): Mooncake](../docs/part-2-techniques/case-studies/03-moonshot-mooncake.md) | finished | 5 |
+| 2.19.4 | [Cursor and Fireworks: speculative edits](../docs/part-2-techniques/case-studies/04-cursor-fireworks-speculative-edits.md) | finished | 5 |
+| 2.19.5 | [Prompt caching at API providers](../docs/part-2-techniques/case-studies/05-prompt-caching-pricing.md) | finished | 5 |
+| 2.19.6 | [Coding-agent traffic](../docs/part-2-techniques/case-studies/06-coding-agent-traffic.md) | finished | 5 |
+| 2.19.7 | [vLLM and SGLang on rack-scale systems](../docs/part-2-techniques/case-studies/07-rack-scale-vllm-sglang.md) | finished | 5 |
+| 2.19.8 | [A production engine migration](../docs/part-2-techniques/case-studies/08-engine-migration.md) | finished | 5 |
+| 2.19.9 | [When optimization goes wrong: three infrastructure bugs](../docs/part-2-techniques/case-studies/09-when-optimization-goes-wrong.md) | finished | 5 |
+| 2.19.10 | [Same model, different answers](../docs/part-2-techniques/case-studies/10-same-model-different-answers.md) | finished | 5 |
 
 ### Part 3. Frameworks and software systems
 

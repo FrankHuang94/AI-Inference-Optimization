@@ -74,8 +74,8 @@ def animation():
 
 
 def timeline():
-    P, E, X, O = C.COMPUTE, C.GOOD, C.BAD, C.MONEY
-    column_timeline("svg/media-timeline.svg", "From a thousand steps to four, and then to video while you watch", "Blue: paper. Green: software or open model. Orange: product. Red: closed or a security hole.",
+    P, E, X, O = C.COMPUTE, C.GOOD, C.BAD, C.GOOD
+    column_timeline("svg/media-timeline.svg", "From a thousand steps to four, and then to video while you watch", "Blue: paper. Green: software, open model or product. Red: closed or a security hole.",
                     "Timeline of image and video generation from 2020 to December 2026.",
                     [("c214-ms-ddpm", "Sharp pictures in 1,000 steps", P), ("c214-ms-luhman", "First student that needs one step", P), ("c214-ms-progdist", "Google halves the steps, repeatedly", P), ("c214-ms-lcm", "Good pictures in 2 to 4 steps", P), ("c214-ms-deepcache", "DeepCache reuses the last step", P),
                      ("c214-ms-teacache", "TeaCache decides when to skip", P), ("c214-ms-epd", "The encoder gets its own server", P), ("c214-ms-selfforcing", "Video as fast as it plays, one H100", P), ("c214-ms-sgld", "SGLang makes pictures and video", E), ("c214-ms-mlperf-video", "MLPerf adds text to video", E),
@@ -129,7 +129,7 @@ def retest():
 
 def encoder():
     x = ("4", "9", "27"); y = [K.bench("c214-bm-epd-" + k, "gain_x") for k in x]
-    CC.hbars("charts/media-encoder.svg", "A separate program for looking helps small models", "Requests served in time, against one program that does everything. Same chips, picture questions", [(f"Qwen3.5 with {k} billion weights", v, C.GOOD if v >= 1 else C.BAD) for k, v in zip(x, y)],
+    CC.hbars("charts/media-encoder.svg", "A separate program for looking helps small dense models", "Requests served in time, against one program that does everything. Same chips, picture questions", [(f"Qwen3.5 with {k} billion weights", v, C.GOOD if v >= 1 else C.BAD) for k, v in zip(x, y)],
              "Source: NVIDIA, 9 September 2026, GB200, grade D: engine version not stated.", fmt="{:.2f}×", left=.33, h=3.3)
 
 

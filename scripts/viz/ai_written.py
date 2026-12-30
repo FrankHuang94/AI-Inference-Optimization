@@ -53,8 +53,8 @@ def animation():
 
 
 def timeline():
-    P, E, X, O = C.COMPUTE, C.GOOD, C.BAD, C.MONEY
-    column_timeline("svg/aiw-timeline.svg", "Machines have tuned code since 1987. The tester made it trustworthy, most of the time", "Blue: paper. Green: in an open engine. Orange: company. Red: found to be wrong.",
+    P, E, X, O = C.COMPUTE, C.GOOD, C.BAD, C.GOOD
+    column_timeline("svg/aiw-timeline.svg", "Machines have tuned code since 1987. The tester made it trustworthy, most of the time", "Blue: paper. Green: in an engine or a company. Red: found to be wrong.",
                     "Timeline of machine-written code from 1987 to December 2026.",
                     [("c216-ms-superopt87", "A program searches for shorter programs", P), ("c216-ms-atlas97", "ATLAS tunes by timing", P), ("c216-ms-alphatensor22", "AlphaTensor finds new methods", P), ("c216-ms-funsearch23", "Language model plus scorer", P), ("c216-ms-kernelbench25", "KernelBench: 250 tasks", P),
                      ("c216-ms-sakana25", "Sakana's agent cheated the test", X), ("h-alphaevolve25", "Google: AlphaEvolve", O), ("c216-ms-kernelevolve25", "Meta uses it for ads", O), ("c216-ms-cursor26", "Cursor: 235 kernels in 3 weeks", O), ("c216-ms-contract26", "Audit: 39.5% fail a strict test", X),
@@ -81,7 +81,7 @@ def insight():
         say.append(f"{n[i]}: {K.bench(f'c216-bm-kb{l}-first'):.0f}% at the first try, {K.bench(f'c216-bm-kb{l}-tenth'):.0f}% after ten rounds")
     ax.set_xticks(range(3), n); ax.set_ylim(0, 84); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=l) for c, l in ((C.WAIT, "first try"), (C.GOOD, "after ten rounds with test results"))], loc="upper left", bbox_to_anchor=(.02, .85), ncols=2, fontsize=10)
-    K.save(fig, "charts/aiw-feedback.svg", "Source: KernelBench (arXiv 2502.10517), table 1, February 2025, grade B.", "Share of tasks solved, by difficulty", "; ".join(say))
+    K.save(fig, "charts/aiw-feedback.svg", "Source: KernelBench (arXiv 2502.10517), table 1, February 2025, grade C.", "Share of tasks solved, by difficulty", "; ".join(say))
 
 
 def worked():

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 392" width="960" height="392" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Three ways to shrink the notes in one model</title>
+<desc id="d">Six layers of a model, shown four times. First: each layer keeps eight sets of notes on the whole chat. Second: one set in each layer. Third: five of six layers look back only 1,024 tokens. Fourth: neighboring layers share their notes.</desc>
+<defs><marker id="a8a8a8a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8a8a"/></marker></defs>
+<rect width="960" height="392" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Three design choices, each on top of the one before</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Six of a model&#x27;s layers and the notes that they keep on one chat. Longer bars reach further back in the chat</text>
+<text x="28.0" y="94.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >The usual open model</text>
+<text x="28.0" y="112.0" font-size="11.5" fill="#555555" text-anchor="start" >eight sets of notes in each layer</text>
+<rect x="28.0" y="126.0" width="190.0" height="24.0" rx="3" fill="#dcf5ef" stroke="#00b894" stroke-width="1.1" ></rect>
+<path d="M28.0,129.0 L218.0,129.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,132.0 L218.0,132.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,135.0 L218.0,135.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,138.0 L218.0,138.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,141.0 L218.0,141.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,144.0 L218.0,144.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,147.0 L218.0,147.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<rect x="28.0" y="158.0" width="190.0" height="24.0" rx="3" fill="#dcf5ef" stroke="#00b894" stroke-width="1.1" ></rect>
+<path d="M28.0,161.0 L218.0,161.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,164.0 L218.0,164.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,167.0 L218.0,167.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,170.0 L218.0,170.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,173.0 L218.0,173.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,176.0 L218.0,176.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,179.0 L218.0,179.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<rect x="28.0" y="190.0" width="190.0" height="24.0" rx="3" fill="#dcf5ef" stroke="#00b894" stroke-width="1.1" ></rect>
+<path d="M28.0,193.0 L218.0,193.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,196.0 L218.0,196.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,199.0 L218.0,199.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,202.0 L218.0,202.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,205.0 L218.0,205.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,208.0 L218.0,208.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,211.0 L218.0,211.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<rect x="28.0" y="222.0" width="190.0" height="24.0" rx="3" fill="#dcf5ef" stroke="#00b894" stroke-width="1.1" ></rect>
+<path d="M28.0,225.0 L218.0,225.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,228.0 L218.0,228.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,231.0 L218.0,231.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,234.0 L218.0,234.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,237.0 L218.0,237.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,240.0 L218.0,240.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,243.0 L218.0,243.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<rect x="28.0" y="254.0" width="190.0" height="24.0" rx="3" fill="#dcf5ef" stroke="#00b894" stroke-width="1.1" ></rect>
+<path d="M28.0,257.0 L218.0,257.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,260.0 L218.0,260.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,263.0 L218.0,263.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,266.0 L218.0,266.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,269.0 L218.0,269.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,272.0 L218.0,272.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,275.0 L218.0,275.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<rect x="28.0" y="286.0" width="190.0" height="24.0" rx="3" fill="#dcf5ef" stroke="#00b894" stroke-width="1.1" ></rect>
+<path d="M28.0,289.0 L218.0,289.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,292.0 L218.0,292.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,295.0 L218.0,295.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,298.0 L218.0,298.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,301.0 L218.0,301.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,304.0 L218.0,304.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<path d="M28.0,307.0 L218.0,307.0" fill="none" stroke="#00b894" stroke-width="0.5" stroke-linejoin="round" />
+<text x="262.0" y="94.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >1. One shared head</text>
+<text x="262.0" y="112.0" font-size="11.5" fill="#555555" text-anchor="start" >one set in each layer: 8 times less</text>
+<rect x="262.0" y="133.0" width="190.0" height="9.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.1" ></rect>
+<rect x="262.0" y="165.0" width="190.0" height="9.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.1" ></rect>
+<rect x="262.0" y="197.0" width="190.0" height="9.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.1" ></rect>
+<rect x="262.0" y="229.0" width="190.0" height="9.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.1" ></rect>
+<rect x="262.0" y="261.0" width="190.0" height="9.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.1" ></rect>
+<rect x="262.0" y="293.0" width="190.0" height="9.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.1" ></rect>
+<text x="496.0" y="94.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >2. Windows</text>
+<text x="496.0" y="112.0" font-size="11.5" fill="#555555" text-anchor="start" >five layers in six forget early</text>
+<rect x="496.0" y="133.0" width="190.0" height="9.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.1" ></rect>
+<rect x="496.0" y="165.0" width="62.0" height="9.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.1" ></rect>
+<rect x="496.0" y="197.0" width="62.0" height="9.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.1" ></rect>
+<rect x="496.0" y="229.0" width="62.0" height="9.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.1" ></rect>
+<rect x="496.0" y="261.0" width="62.0" height="9.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.1" ></rect>
+<rect x="496.0" y="293.0" width="62.0" height="9.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.1" ></rect>
+<text x="730.0" y="94.0" font-size="14" fill="#191919" text-anchor="start" font-weight="700" >3. Shared by neighbors</text>
+<text x="730.0" y="112.0" font-size="11.5" fill="#555555" text-anchor="start" >two to three layers use one set</text>
+<rect x="730.0" y="133.0" width="190.0" height="9.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.1" ></rect>
+<rect x="730.0" y="165.0" width="62.0" height="9.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.1" ></rect>
+<rect x="730.0" y="196.0" width="62.0" height="11.0" rx="3" fill="#ffffff" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 3" ></rect>
+<path d="M798,201 C814,201 814,171 798,171" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#a8a8a8a)" />
+<rect x="730.0" y="229.0" width="62.0" height="9.0" rx="3" fill="#00b894" stroke="#00b894" stroke-width="1.1" ></rect>
+<rect x="730.0" y="260.0" width="62.0" height="11.0" rx="3" fill="#ffffff" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 3" ></rect>
+<path d="M798,265 C814,265 814,235 798,235" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#a8a8a8a)" />
+<rect x="730.0" y="292.0" width="62.0" height="11.0" rx="3" fill="#ffffff" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 3" ></rect>
+<path d="M798,297 C814,297 814,267 798,267" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-linejoin="round" marker-end="url(#a8a8a8a)" />
+<text x="28.0" y="342.0" font-size="12.5" fill="#555555" text-anchor="start" >In a chat of 5,600 tokens the three together store 50 to 75 times less. The company wrote &quot;more than 20X&quot;.</text>
+<text x="28.0" y="380.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Character.AI, 20 June 2024, simplified; scripts/calc/character_ai.py. Dashed: this layer reads the notes of the layer above it.</text>
+</svg>

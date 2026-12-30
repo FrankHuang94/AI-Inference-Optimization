@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 342" width="960" height="342" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Calendar of the three bugs, August and September 2025</title>
+<desc id="d">Bug 1 ran from 5 August to 4 September, at 0.8% of requests first and at up to 16% after 29 August. Bug 2 ran from 25 August to 2 September. Bug 3 ran from 25 August to 12 September. All three overlapped for eight days.</desc>
+<defs></defs>
+<rect width="960" height="342" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >For eight days all three ran at once, on different models and at different rates</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >August and September 2025. The number is the share of requests that went wrong, where it is known</text>
+<path d="M214.0,84.0 L214.0,258.0" fill="none" stroke="#e4e6ea" stroke-width="1.2" stroke-linejoin="round" />
+<text x="218.0" y="96.0" font-size="12" fill="#555555" text-anchor="start" >1 Aug</text>
+<path d="M406.2,84.0 L406.2,258.0" fill="none" stroke="#e4e6ea" stroke-width="1.2" stroke-linejoin="round" />
+<text x="410.2" y="96.0" font-size="12" fill="#555555" text-anchor="start" >15 Aug</text>
+<path d="M639.5,84.0 L639.5,258.0" fill="none" stroke="#e4e6ea" stroke-width="1.2" stroke-linejoin="round" />
+<text x="643.5" y="96.0" font-size="12" fill="#555555" text-anchor="start" >1 Sep</text>
+<path d="M831.6,84.0 L831.6,258.0" fill="none" stroke="#e4e6ea" stroke-width="1.2" stroke-linejoin="round" />
+<text x="835.6" y="96.0" font-size="12" fill="#555555" text-anchor="start" >15 Sep</text>
+<rect x="557.1" y="100.0" width="109.8" height="158.0" rx="2" fill="#eeeeee" stroke="none" stroke-width="1.5" ></rect>
+<text x="28.0" y="125.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Wrong servers</text>
+<text x="28.0" y="142.0" font-size="12" fill="#555555" text-anchor="start" >Sonnet 4</text>
+<rect x="268.9" y="110.0" width="329.4" height="36.0" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.3" ></rect>
+<text x="433.6" y="133.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >about 0.8%</text>
+<rect x="598.3" y="110.0" width="82.4" height="36.0" rx="4" fill="#ec4647" stroke="#ec4647" stroke-width="1.3" ></rect>
+<text x="639.5" y="133.0" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700" >≤ 16%</text>
+<text x="28.0" y="175.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Corrupted output</text>
+<text x="28.0" y="192.0" font-size="12" fill="#555555" text-anchor="start" >Opus 4 and 4.1, Sonnet 4</text>
+<rect x="543.4" y="160.0" width="109.8" height="36.0" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.3" ></rect>
+<text x="598.3" y="183.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >not told</text>
+<text x="28.0" y="225.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Lossy token search</text>
+<text x="28.0" y="242.0" font-size="12" fill="#555555" text-anchor="start" >Haiku 3.5, others likely</text>
+<rect x="543.4" y="210.0" width="247.1" height="36.0" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.3" ></rect>
+<text x="666.9" y="233.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="700" >share not told</text>
+<path d="M598.3,258.0 L598.3,272.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" />
+<text x="508.3" y="288.0" font-size="12.5" fill="#191919" text-anchor="middle" >29 Aug: a routine change to balancing makes bug 1 far worse</text>
+<path d="M859.1,258.0 L859.1,272.0" fill="none" stroke="#555555" stroke-width="1.4" stroke-linejoin="round" />
+<text x="899.1" y="288.0" font-size="12.5" fill="#191919" text-anchor="end" >17 Sep: review</text>
+<text x="28.0" y="330.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Anthropic&#x27;s review, 17 September 2025, grade C. The start of bug 3 is given as 25 August in one place and 26 August in another. Gray: all three live.</text>
+</svg>

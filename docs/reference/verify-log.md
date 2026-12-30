@@ -2,6 +2,62 @@
 
 What we could not confirm, what conflicts, and what could not be opened. Newest session first.
 
+## Session 5, 30 December 2026
+
+Covers the twelve stories (2.18), the nine new case studies (2.19) and the review of Part 2.
+
+### Claims used on a page with a caution
+
+| Page | Claim | Problem | How the page handles it |
+|---|---|---|---|
+| 2.18.1, 2.19.1 | Notes "more than 20X" smaller at Character.AI | Model, chat length and baseline not stated | Rebuilt from its parts: a floor, 50 to 75 times at 5,600 tokens |
+| 2.18.12 | OpenAI's GPT-Ada kernels lead all public software | No code, logs or outside repeat by 30 December | "No code is public"; no number used |
+| 2.18.12 | Open Kernel Challenge: places 1, 50 and about 500 | A participant's report; ranks were still under review | Grade D, said in the source line |
+| 2.18.12 | Tokens worth about $50 for tuning 16 kernels | Our estimate from KDA's figures at list prices; $82 without its tools | "By our estimate", with a script |
+| 2.19.1 | 13.5 times cheaper than leading services, 3.6 after cached prices | The second number is our model with one small rival model and a chat length borrowed from 2026 | "This is our estimate", with the rival named |
+| 2.19.3 | Moonshot's 115% more requests in live service | Chips and baseline stated, method and load not | Grade D |
+| 2.19.3 | The gains of 200%, 50% and 17% | Our reading of a figure with coarse steps; the paper prints only 50% to 525% | Said on the page |
+| 2.18.9, 2.19.3 | How much smaller Kimi's newest notes are | 19 times for the growing part; a fixed table for each chat makes it 6 times for an average one | Our sum, in the script |
+| 2.19.4 | Speeds of rivals to Cursor | Read from the bars of a chart | Grade D |
+| 2.19.5 | Cost of a cached token to the seller | Our estimate; assumes chips that are always busy at $4.52 an hour | Grade E; the page shows what a dearer chip does to it |
+| 2.19.5 | Storage bill for an empty cache at Google | One user's report; Google never explained it | Grade E; the sum was checked |
+| 2.19.6 | All dollar figures | A model with list prices; most of these users pay flat plans. The main sums price every call as one model at $2.00 | Said in the summary, with the sum at the prices of the models used: $549,000 and $88,000 |
+| 2.19.6 | The session with 970 long pauses was a forgotten loop | Our reading of its timing | Said on the page |
+| 2.19.7 | "25x" at 50 tokens a second | The chart shows it at about 45 | Both numbers are on the page |
+| 2.19.8 | Share of traffic by week | A project plan on a slide, read by eye, not measured traffic | "The plan", in title and caption |
+| 2.19.8 | 200,000 requests a second and 100 billion a week | Sources differ: for this model, for all of the team's models, or for the whole company | All three on the page |
+| 2.19.9 | 16% of requests in the worst hour, 30% of users | Anthropic's own figures; nobody outside has checked them | Grade C, stated at the top |
+| 2.19.10 | Answers needed to notice a loss | Our model, from how often one model disagrees with itself in Epoch AI's logs | "How large must a test be?", with its inputs |
+| 2.19.7 | The rack against servers with TensorRT-LLM, 1.8 times | Our straight line between measured points | Grade B |
+
+### Conflicts between sources
+
+- **The rack: least or most?** Card 2.10 and page 2.17 said that the rack explained the least of a famous gain. That holds at about 10 tokens a second for each user, after the experts had been spread over ordinary servers. An outside test at 45 tokens a second counts rack, split and spreading as one step, and it is the largest (case 2.19.7). Counted alike, the two give 11 and 14 times.
+- **Character.AI, 13.5 or 13.0 times:** two posts of one day. And "without regressing quality" (2024) against a "measurable, negative impact" (2025).
+- **Quality of one shared head:** no loss (AlphaCode, PaLM), a small one (Google 2019), a clear one (Meta), a large one (DeepSeek at 7 billion weights).
+- **vLLM and FlashAttention:** the release notes point to v0.4.1, the tagged code to v0.4.0. We use the code.
+- **Cost of paging:** 20% to 26% (paper), 5% to 10% (an author's slides of 2025), up to 2.8 times slower than FlashAttention-2 (a rival paper). Different kernels and years.
+- **Splitwise "now part of vLLM"** (Microsoft, January 2024): the code history shows that it was never merged.
+- **Mooncake's follow-up paper:** 93% more hits in its text, 70% in its figure.
+- **SpaceX and Cursor:** $60.0 billion agreed, $42.5 billion in the accounts. Same deal, different definitions.
+- **NVIDIA on 27 January 2025:** a loss of $589 billion or $593 billion in value. We write "about $590 billion".
+- **GitHub Copilot's hit rate:** 90% and 98% in one paper, by different averages.
+- **Expert notes for coding agents:** KDA finds that two short notes help and long manuals hurt. That may settle an older conflict between four companies.
+- **Bug 3 at Anthropic began** on 25 August (list) or 26 August (deep dive).
+
+### Could not open
+
+Netflix's engineering blog (its engine move is therefore not used as evidence), web.archive.org, TechCrunch, Axios, The Paper and Jiemian, SEC full-text pages, CourtListener, OpenReview, the Zhihu series by Mooncake's authors, posts on X, and the original site of the Open Kernel Challenge. The two pictures in Character.AI's post of 2024 are lost.
+
+### Not found
+
+- First-person accounts of how chain of thought, speculative decoding or continuous batching were first thought of.
+- Any payment to the inventors of splitting, or any seller that says its cached price came from RadixAttention.
+- An outside test of a store of notes shared between servers, with it and without it.
+- A public move from one engine to another with both engines tuned on the same chip, apart from Cloudflare's.
+- Hit rates by seller, the size of the notes of any closed model, or a test of promised cache lifetimes.
+- Audited savings from kernels written by AI.
+
 ## Session 4, 30 December 2026
 
 ### Claims used on a page with a caution
@@ -25,7 +81,7 @@ What we could not confirm, what conflicts, and what could not be opened. Newest 
 | 2.16 | GPT-Ada, 2 to 6 times on GB300 | Preview; no code, logs or correctness report; the site removed its reproduce option | "Cannot be repeated yet", grade B |
 | 2.16 | 25% to 61% of commits name an AI helper | Counts who says so. TensorRT-LLM tells agents not to | Said in the figure |
 | 2.17 | Share of machine time by workload | Average lengths with one service's speeds from 2025, at a slow pace for each user; no reuse assumed for reasoning | "A model" |
-| 2.17 | 45 readings of 4-bit weights with speculation | In four of five setups the 4-bit runs use half as many chips for each copy | Said before the figure; the clean setup is shown apart |
+| 2.17 | 45 readings of 4-bit weights with speculation | In three of five setups the 4-bit runs use half as many chips for each copy, and in a fourth the number changes from point to point | Said before the figure; the clean setup is shown apart |
 | 2.17, 2.9 | Speculation with spread experts, 1.46 times | With speculation alone the server was full, so part of the loss is a queue | Said below the figure |
 
 ### Conflicts between sources
@@ -94,7 +150,7 @@ A public failure rate or repair time for a serving rack. A test with blind routi
 
 ### Could not open
 
-Character.AI's June 2024 post in full, Perplexity's article on splitting, Oracle's blog, TrendForce, Intel's newsroom, OpenReview, most github.com pages (tagged code and a mirror of the release notes were used), and one gated model configuration.
+Perplexity's article on splitting, Oracle's blog, TrendForce, Intel's newsroom, OpenReview, most github.com pages (tagged code and a mirror of the release notes were used), and one gated model configuration.
 
 ### Not found after a search
 

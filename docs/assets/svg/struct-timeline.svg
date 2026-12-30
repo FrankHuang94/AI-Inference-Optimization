@@ -4,7 +4,7 @@
 <defs></defs>
 <rect width="960" height="356" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Five years from a database trick to every engine, and the calls still fail</text>
-<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: paper. Green: software. Orange: product. Red: removed, or a fault.</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: paper. Green: software or product. Red: removed, or a fault.</text>
 <path d="M34.0,92.0 L34.0,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
 <circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >10 Sep 2021</text>
@@ -12,7 +12,7 @@
 <circle cx="34.0" cy="137.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="50.0" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >10 Nov 2022</text>
 <text x="50.0" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >First code of Microsoft&#x27;s Guidance</text>
-<circle cx="34.0" cy="184.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="34.0" cy="184.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="50.0" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >13 Jun 2023</text>
 <text x="50.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >OpenAI adds function calling</text>
 <circle cx="34.0" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
@@ -31,7 +31,7 @@
 <circle cx="335.3" cy="184.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >5 Feb 2024</text>
 <text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >SGLang skips forced text</text>
-<circle cx="335.3" cy="230.5" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="335.3" cy="230.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="351.3" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >6 Aug 2024</text>
 <text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >OpenAI sells guaranteed forms</text>
 <circle cx="335.3" cy="277.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>

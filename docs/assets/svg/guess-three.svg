@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 323" width="960" height="323" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">One idea, found in three pieces by three groups</title>
+<desc id="d">Table: 2018 Google Brain; 2021 and 2022 Peking University and Microsoft; November 2022 Google; February 2023 DeepMind; 2024 Meta and DeepSeek.</desc>
+<defs></defs>
+<rect width="960" height="323" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >One idea, found in three pieces by three groups</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Who added what</text>
+<text x="38.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >When</text>
+<text x="130.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Who</text>
+<text x="344.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What they had</text>
+<text x="644.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What was missing, or made it work</text>
+<rect x="28.0" y="108.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" >Nov 2018</text>
+<text x="130.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Google Brain and Berkeley</text>
+<text x="344.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Several words can be checked in one run</text>
+<text x="644.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Needed a retrained model, and lost some</text>
+<text x="644.0" y="145.5" font-size="12.5" fill="#555555" text-anchor="start" >quality</text>
+<rect x="28.0" y="165.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" >2021, 2022</text>
+<text x="130.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Peking University and</text>
+<text x="130.0" y="202.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Microsoft</text>
+<text x="344.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >The guess may come from anywhere: the</text>
+<text x="344.0" y="202.5" font-size="12.5" fill="#555555" text-anchor="start" >input, or another model</text>
+<text x="644.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >Exact only when the model always takes its</text>
+<text x="644.0" y="202.5" font-size="12.5" fill="#555555" text-anchor="start" >top word</text>
+<rect x="28.0" y="222.0" width="904.0" height="51.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="38.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" >Nov 2022</text>
+<text x="130.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Google Research</text>
+<text x="344.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" >A rule with odds keeps the output unchanged,</text>
+<text x="344.0" y="259.5" font-size="12.5" fill="#191919" text-anchor="start" >for any guesser</text>
+<text x="644.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" >✓ No training, no change of the answer</text>
+<text x="28.0" y="311.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: arXiv first versions, 2018 to 2022; rows ms-sd in data/milestones.csv. DeepMind published the same rule in February 2023.</text>
+</svg>

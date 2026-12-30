@@ -64,8 +64,8 @@ def animation():
 
 
 def timeline():
-    P, E, X, O = C.COMPUTE, C.GOOD, C.BAD, C.MONEY
-    column_timeline("svg/slim-timeline.svg", "Thirty-eight years of pruning, and the teacher that made it work", "Blue: paper. Green: software. Orange: product. Red: removed or closed.",
+    P, E, X, O = C.COMPUTE, C.GOOD, C.BAD, C.GOOD
+    column_timeline("svg/slim-timeline.svg", "Thirty-eight years of pruning, and the teacher that made it work", "Blue: paper. Green: software or product. Red: removed or closed.",
                     "Timeline of pruning and distillation from 1988 to December 2026.",
                     [("c213-ms-skeleton88", "Skeletonization removes idle units", P), ("c213-ms-obd89", "Optimal Brain Damage", P), ("c213-ms-bucila06", "Cornell: a small model copies many", P), ("c213-ms-hinton15", "Google names it distillation", P), ("c213-ms-distilbert19", "DistilBERT: 40% smaller", E),
                      ("c213-ms-sparsegpt23", "SparseGPT: half the weights to zero", P), ("c213-ms-gkd23", "The teacher corrects the student's text", P), ("c213-ms-minitron24", "Minitron: prune, then teach", P), ("c213-ms-vllm-24-add", "vLLM learns to skip zeros", E), ("c213-ms-r1distill25", "DeepSeek's six small R1 models", O),
@@ -136,7 +136,7 @@ def count():
 
 def language():
     b = lambda k: K.bench("c213-bm-lang-" + k)
-    CC.hbars("charts/slim-language.svg", "Experts that English does not use may be the ones Lithuanian needs", "Points lost on a reading test after 25% of the experts were deleted, chosen with English text", [("English", b("en"), C.WAIT), ("Lithuanian", b("lt"), C.BAD)], "Source: Hostinger (arXiv 2611.07654), November 2026, grade B: median of four models.", fmt="{:.1f}", left=.16, h=2.8)
+    CC.hbars("charts/slim-language.svg", "Experts that English does not use may be the ones Lithuanian needs", "Points lost on a reading test after 25% of the experts were deleted, chosen with English text", [("English", b("en"), C.WAIT), ("Lithuanian", b("lt"), C.BAD)], "Source: Hostinger (arXiv 2611.07654), November 2026, grade C: median of four models.", fmt="{:.1f}", left=.16, h=2.8)
 
 
 def case():

@@ -225,7 +225,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/01-attention-memory.md
   target_words: 1200
   session: 5
-  status: planned
+  status: final
 - id: 2.18.2
   part: 2
   type: breakthrough
@@ -233,7 +233,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/02-continuous-batching.md
   target_words: 1200
   session: 5
-  status: planned
+  status: final
 - id: 2.18.3
   part: 2
   type: breakthrough
@@ -241,7 +241,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/03-flashattention.md
   target_words: 1200
   session: 5
-  status: planned
+  status: final
 - id: 2.18.4
   part: 2
   type: breakthrough
@@ -249,7 +249,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/04-pagedattention.md
   target_words: 1200
   session: 5
-  status: planned
+  status: final
 - id: 2.18.5
   part: 2
   type: breakthrough
@@ -257,7 +257,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/05-speculative-decoding.md
   target_words: 1200
   session: 5
-  status: planned
+  status: final
 - id: 2.18.6
   part: 2
   type: breakthrough
@@ -265,7 +265,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/06-low-precision.md
   target_words: 1200
   session: 5
-  status: planned
+  status: final
 - id: 2.18.7
   part: 2
   type: breakthrough
@@ -273,7 +273,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/07-radixattention.md
   target_words: 1200
   session: 5
-  status: planned
+  status: final
 - id: 2.18.8
   part: 2
   type: breakthrough
@@ -281,7 +281,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/08-prefill-decode-split.md
   target_words: 1200
   session: 5
-  status: planned
+  status: final
 - id: 2.18.9
   part: 2
   type: breakthrough
@@ -289,7 +289,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/09-mooncake.md
   target_words: 1200
   session: 5
-  status: planned
+  status: final
 - id: 2.18.10
   part: 2
   type: breakthrough
@@ -297,7 +297,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/10-giant-moe.md
   target_words: 1200
   session: 5
-  status: planned
+  status: final
 - id: 2.18.11
   part: 2
   type: breakthrough
@@ -305,7 +305,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/11-reasoning-agents.md
   target_words: 1200
   session: 5
-  status: planned
+  status: final
 - id: 2.18.12
   part: 2
   type: breakthrough
@@ -313,7 +313,7 @@ pages:
   path: docs/part-2-techniques/breakthroughs/12-ai-written-code.md
   target_words: 1200
   session: 5
-  status: planned
+  status: final
 - id: 2.19.1
   part: 2
   type: case_study
@@ -321,7 +321,7 @@ pages:
   path: docs/part-2-techniques/case-studies/01-character-ai.md
   target_words: 1500
   session: 5
-  status: planned
+  status: final
 - id: 2.19.2
   part: 2
   type: case_study
@@ -337,7 +337,7 @@ pages:
   path: docs/part-2-techniques/case-studies/03-moonshot-mooncake.md
   target_words: 1500
   session: 5
-  status: planned
+  status: final
 - id: 2.19.4
   part: 2
   type: case_study
@@ -345,7 +345,7 @@ pages:
   path: docs/part-2-techniques/case-studies/04-cursor-fireworks-speculative-edits.md
   target_words: 1500
   session: 5
-  status: planned
+  status: final
 - id: 2.19.5
   part: 2
   type: case_study
@@ -353,7 +353,7 @@ pages:
   path: docs/part-2-techniques/case-studies/05-prompt-caching-pricing.md
   target_words: 1500
   session: 5
-  status: planned
+  status: final
 - id: 2.19.6
   part: 2
   type: case_study
@@ -361,7 +361,7 @@ pages:
   path: docs/part-2-techniques/case-studies/06-coding-agent-traffic.md
   target_words: 1500
   session: 5
-  status: planned
+  status: final
 - id: 2.19.7
   part: 2
   type: case_study
@@ -369,7 +369,7 @@ pages:
   path: docs/part-2-techniques/case-studies/07-rack-scale-vllm-sglang.md
   target_words: 1500
   session: 5
-  status: planned
+  status: final
 - id: 2.19.8
   part: 2
   type: case_study
@@ -377,7 +377,7 @@ pages:
   path: docs/part-2-techniques/case-studies/08-engine-migration.md
   target_words: 1500
   session: 5
-  status: planned
+  status: final
 - id: 2.19.9
   part: 2
   type: case_study
@@ -385,7 +385,7 @@ pages:
   path: docs/part-2-techniques/case-studies/09-when-optimization-goes-wrong.md
   target_words: 1500
   session: 5
-  status: planned
+  status: final
 - id: 2.19.10
   part: 2
   type: case_study
@@ -393,7 +393,7 @@ pages:
   path: docs/part-2-techniques/case-studies/10-same-model-different-answers.md
   target_words: 1500
   session: 5
-  status: planned
+  status: final
 - id: '3.0'
   part: 3
   type: history

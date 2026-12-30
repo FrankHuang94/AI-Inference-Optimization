@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 444" width="960" height="444" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Some techniques became vital, and some lost their point</title>
+<desc id="d">Table: prefix caching gained most; speculation gained with long answers; routing by cache gained for agents and not for long answers; switching models in a session lost; fetching files in advance lost; tests with random text lost.</desc>
+<defs></defs>
+<rect width="960" height="444" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Some techniques became vital, and some lost their point</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >What long thoughts and loops changed for the software that serves models</text>
+<text x="38.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Verdict</text>
+<text x="146.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Technique</text>
+<text x="356.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Why</text>
+<text x="618.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >One number</text>
+<rect x="28.0" y="108.0" width="904.0" height="34.5" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" >Gained most</text>
+<text x="146.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Prefix caching</text>
+<text x="356.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Each call repeats the whole history</text>
+<text x="618.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Agents&#x27; share from the cache: 55% to 91% in 2026</text>
+<rect x="28.0" y="148.5" width="904.0" height="34.5" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="169.5" font-size="12.5" fill="#191919" text-anchor="start" >Gained</text>
+<text x="146.0" y="169.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Guessing ahead</text>
+<text x="356.0" y="169.5" font-size="12.5" fill="#555555" text-anchor="start" >Long answers are slow to write</text>
+<text x="618.0" y="169.5" font-size="12.5" fill="#555555" text-anchor="start" >Built into DeepSeek V3 and most models since</text>
+<rect x="28.0" y="189.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="210.0" font-size="12.5" fill="#191919" text-anchor="start" >Depends</text>
+<text x="146.0" y="210.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Routing by cache</text>
+<text x="356.0" y="210.0" font-size="12.5" fill="#555555" text-anchor="start" >Helps loops, not long answers</text>
+<text x="618.0" y="210.0" font-size="12.5" fill="#555555" text-anchor="start" >In the middle 1.33 times for loops, 1.04 for long</text>
+<text x="618.0" y="226.5" font-size="12.5" fill="#555555" text-anchor="start" >answers</text>
+<rect x="28.0" y="246.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="267.0" font-size="12.5" fill="#191919" text-anchor="start" >Lost</text>
+<text x="146.0" y="267.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Switching models in a</text>
+<text x="146.0" y="283.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >session</text>
+<text x="356.0" y="267.0" font-size="12.5" fill="#555555" text-anchor="start" >The new model has no notes</text>
+<text x="618.0" y="267.0" font-size="12.5" fill="#555555" text-anchor="start" >8% found after a switch, against 55%</text>
+<rect x="28.0" y="303.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="324.0" font-size="12.5" fill="#191919" text-anchor="start" >Lost</text>
+<text x="146.0" y="324.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Fetching files in advance</text>
+<text x="356.0" y="324.0" font-size="12.5" fill="#555555" text-anchor="start" >An agent looks for itself</text>
+<text x="618.0" y="324.0" font-size="12.5" fill="#555555" text-anchor="start" >1.3% against 12.5% of real bugs solved, same</text>
+<text x="618.0" y="340.5" font-size="12.5" fill="#555555" text-anchor="start" >model</text>
+<rect x="28.0" y="360.0" width="904.0" height="34.5" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="381.0" font-size="12.5" fill="#191919" text-anchor="start" >Lost</text>
+<text x="146.0" y="381.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Tests with random text</text>
+<text x="356.0" y="381.0" font-size="12.5" fill="#555555" text-anchor="start" >They hide reuse</text>
+<text x="618.0" y="381.0" font-size="12.5" fill="#555555" text-anchor="start" >InferenceX added recorded sessions in 2026</text>
+<text x="28.0" y="432.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: cards 2.3, 2.7, 2.11 and 2.12; SWE-agent, May 2024; data/workloads.csv.</text>
+</svg>

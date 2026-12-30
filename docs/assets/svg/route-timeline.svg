@@ -4,7 +4,7 @@
 <defs></defs>
 <rect width="960" height="356" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Web servers knew the trick in 1998. Model servers learned it in 2024</text>
-<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: paper. Green: software. Orange: live service. Red: incident or warning.</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: paper. Green: software or live service. Red: incident or warning.</text>
 <path d="M34.0,92.0 L34.0,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
 <circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >1997</text>
@@ -18,7 +18,7 @@
 <circle cx="34.0" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="50.0" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >7 May 2024</text>
 <text x="50.0" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >Preble routes by cache and by queue</text>
-<circle cx="34.0" cy="277.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="34.0" cy="277.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="50.0" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >24 Jun 2024</text>
 <text x="50.0" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >Kimi picks the shortest wait</text>
 <path d="M335.3,92.0 L335.3,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
@@ -26,7 +26,7 @@
 <text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >4 Dec 2024</text>
 <text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >SGLang&#x27;s router, on by default</text>
 <circle cx="335.3" cy="137.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
-<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >17 Mar 2025</text>
+<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >18 Mar 2025</text>
 <text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Dynamo listens to the engines</text>
 <circle cx="335.3" cy="184.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >29 Aug 2025</text>
@@ -47,7 +47,7 @@
 <circle cx="636.7" cy="184.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="652.7" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >17 Nov 2026</text>
 <text x="652.7" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >SGLang&#x27;s new router: cache off</text>
-<circle cx="636.7" cy="230.5" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="636.7" cy="230.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="652.7" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >9 Dec 2026</text>
 <text x="652.7" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >IBM: 22 million requests a week</text>
 <circle cx="636.7" cy="277.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>

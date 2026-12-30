@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">A design that others kept, and its owner gave up</title>
+<desc id="d">Timeline from November 2019 to October 2026.</desc>
+<defs></defs>
+<rect width="960" height="280" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >A design that others kept, and its owner gave up</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: paper or post. Green: used by others. Red: given up or ended.</text>
+<path d="M34.0,92.0 L34.0,189.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >6 Nov 2019</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Shazeer&#x27;s paper on one shared head</text>
+<circle cx="34.0" cy="137.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >14 May 2024</text>
+<text x="50.0" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Google sells cached text</text>
+<circle cx="34.0" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >20 Jun 2024</text>
+<text x="50.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >The company describes its design</text>
+<path d="M335.3,92.0 L335.3,205.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >21 Nov 2024</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Own 8-bit kernels described</text>
+<circle cx="335.3" cy="137.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >25 Mar 2025</text>
+<text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Google&#x27;s Gemma 3: same ratio, same</text>
+<text x="351.3" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >window</text>
+<circle cx="335.3" cy="200.5" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="205.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >26 Aug 2025</text>
+<text x="351.3" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >Switches to tuned open models</text>
+<path d="M636.7,92.0 L636.7,189.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >7 Nov 2025</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Describes the retired design</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >13 Jan 2026</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Rents AMD chips with vLLM</text>
+<circle cx="636.7" cy="184.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >12 Oct 2026</text>
+<text x="652.7" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Files for bankruptcy</text>
+<text x="28.0" y="268.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv: papers, company posts and court filings, 2019 to 2026.</text>
+</svg>

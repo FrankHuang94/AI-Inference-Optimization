@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 363" width="960" height="363" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The rival was simpler, and it came first</title>
+<desc id="d">Table: chunked reading 2023, Splitwise February 2024, vLLM July 2024 and January 2025, DeepSeek March 2025.</desc>
+<defs></defs>
+<rect width="960" height="363" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The rival was simpler, and it came first</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Why open engines waited</text>
+<text x="38.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >When</text>
+<text x="130.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Who</text>
+<text x="344.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What they had</text>
+<text x="644.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What was missing, or made it work</text>
+<rect x="28.0" y="108.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" >Aug 2023</text>
+<text x="130.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Sarathi: cut the prompt into</text>
+<text x="130.0" y="145.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >slices</text>
+<text x="344.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Answers go on between two slices</text>
+<text x="644.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Needs no second machine. In one engine after</text>
+<text x="644.0" y="145.5" font-size="12.5" fill="#555555" text-anchor="start" >two months, in vLLM after eight</text>
+<rect x="28.0" y="165.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" >Feb 2024</text>
+<text x="130.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Splitwise authors offer code</text>
+<text x="130.0" y="202.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >to vLLM</text>
+<text x="344.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >A working split</text>
+<text x="644.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >Never merged. The offer lay open for ten</text>
+<text x="644.0" y="202.5" font-size="12.5" fill="#555555" text-anchor="start" >months</text>
+<rect x="28.0" y="222.0" width="904.0" height="34.5" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" >July 2024</text>
+<text x="130.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >vLLM&#x27;s plan for the year</text>
+<text x="344.0" y="243.0" font-size="12.5" fill="#555555" text-anchor="start" >Lists the split as an open proposal</text>
+<text x="644.0" y="243.0" font-size="12.5" fill="#555555" text-anchor="start" >Behind faster kernels and scheduling</text>
+<rect x="28.0" y="262.5" width="904.0" height="51.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="38.0" y="283.5" font-size="12.5" fill="#191919" text-anchor="start" >March 2025</text>
+<text x="130.0" y="283.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >DeepSeek shows its service</text>
+<text x="344.0" y="283.5" font-size="12.5" fill="#191919" text-anchor="start" >Separate groups of machines, with numbers</text>
+<text x="344.0" y="300.0" font-size="12.5" fill="#191919" text-anchor="start" >for a full day</text>
+<text x="644.0" y="283.5" font-size="12.5" fill="#191919" text-anchor="start" >✓ Proof at a scale that nobody could ignore</text>
+<text x="28.0" y="351.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: code history, project posts and papers, rows b08 and c28 in data/milestones.csv. The last column is our reading.</text>
+</svg>

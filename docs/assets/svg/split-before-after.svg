@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 364" width="960" height="364" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Two jobs that need different things get different machines</title>
+<desc id="d">Before: one machine reads and writes in turn, so a long prompt stops all answers. After: some machines only read and others only write, and the notes travel between them.</desc>
+<defs><marker id="a6a4ce2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4ce2"/></marker></defs>
+<rect width="960" height="364" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Two jobs that need different things get different machines</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Reading a prompt and writing an answer</text>
+<text x="28.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Before: in turn on one machine</text>
+<rect x="28.0" y="114.0" width="432.0" height="108.0" rx="8" fill="#f5f6f8" stroke="#8a8a8a" stroke-width="1.3" ></rect>
+<text x="42.0" y="136.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >one machine</text>
+<rect x="42.0" y="154.0" width="44.0" height="44.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="64.0" y="180.0" font-size="12" fill="#191919" text-anchor="middle" >write</text>
+<rect x="98.0" y="154.0" width="44.0" height="44.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="120.0" y="180.0" font-size="12" fill="#191919" text-anchor="middle" >write</text>
+<rect x="154.0" y="154.0" width="168.0" height="44.0" rx="5" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="238.0" y="180.0" font-size="12" fill="#191919" text-anchor="middle" >read a long prompt</text>
+<rect x="334.0" y="154.0" width="44.0" height="44.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="356.0" y="180.0" font-size="12" fill="#191919" text-anchor="middle" >write</text>
+<rect x="390.0" y="154.0" width="44.0" height="44.0" rx="5" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="412.0" y="180.0" font-size="12" fill="#191919" text-anchor="middle" >write</text>
+<text x="28.0" y="250.0" font-size="12.5" fill="#555555" text-anchor="start" >While it reads one prompt, everyone else&#x27;s answer stands still.</text>
+<rect x="28.0" y="292.0" width="432.0" height="32.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" ></rect>
+<text x="244.0" y="312.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >✕ Each job disturbs the other</text>
+<text x="500.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >After: apart</text>
+<rect x="500.0" y="114.0" width="170.0" height="108.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.4" ></rect>
+<text x="585.0" y="152.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >machines that read</text>
+<text x="585.0" y="172.0" font-size="12.5" fill="#555555" text-anchor="middle" >need arithmetic</text>
+<rect x="762.0" y="114.0" width="170.0" height="108.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.4" ></rect>
+<text x="847.0" y="152.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >machines that write</text>
+<text x="847.0" y="172.0" font-size="12.5" fill="#555555" text-anchor="middle" >need fast memory</text>
+<path d="M673.0,168.0 L759.0,168.0" fill="none" stroke="#6a4ce2" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#a6a4ce2)" />
+<text x="716.0" y="158.0" font-size="12.5" fill="#555555" text-anchor="middle" >notes</text>
+<text x="500.0" y="250.0" font-size="12.5" fill="#555555" text-anchor="start" >The notes travel once. Nobody waits for a stranger&#x27;s prompt.</text>
+<rect x="500.0" y="292.0" width="432.0" height="32.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="716.0" y="312.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >✓ Each machine can be chosen for its job</text>
+<path d="M480.0,80.0 L480.0,320.0" fill="none" stroke="#e4e6ea" stroke-width="1.5" stroke-linejoin="round" />
+<text x="28.0" y="352.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic, this repo, after Splitwise, November 2023, and DistServe, January 2024.</text>
+</svg>

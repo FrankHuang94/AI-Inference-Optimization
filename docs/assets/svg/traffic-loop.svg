@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">How a coding agent uses the cache</title>
+<desc id="d">The agent&#x27;s program on a laptop sends the whole history with every call. The seller keeps notes on it for a limited time. If the next call comes soon, only the new part is read. If the person takes a long break, everything is read again.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker><marker id="a00b894" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00b894"/></marker></defs>
+<rect width="960" height="372" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Every call sends the whole history. A clock decides what it costs</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >One session of a coding agent. Middle values of 665,000 calls</text>
+<rect x="28.0" y="104.0" width="196.0" height="92.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="126.0" y="136.1" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Agent on a laptop</text>
+<text x="126.0" y="156.1" font-size="12.5" fill="#555555" text-anchor="middle" >runs a tool, adds the result,</text>
+<text x="126.0" y="172.6" font-size="12.5" fill="#555555" text-anchor="middle" >calls again</text>
+<rect x="28.0" y="232.0" width="196.0" height="70.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="126.0" y="261.3" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Person</text>
+<text x="126.0" y="281.4" font-size="12.5" fill="#555555" text-anchor="middle" >reads, thinks, has coffee</text>
+<rect x="420.0" y="104.0" width="220.0" height="92.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="530.0" y="136.1" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >The seller&#x27;s model</text>
+<text x="530.0" y="156.1" font-size="12.5" fill="#555555" text-anchor="middle" >132,000 tokens in, of which</text>
+<text x="530.0" y="172.6" font-size="12.5" fill="#555555" text-anchor="middle" >1,045 are new; 249 out</text>
+<rect x="712.0" y="104.0" width="220.0" height="92.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.6" ></rect>
+<text x="822.0" y="136.1" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Stored notes</text>
+<text x="822.0" y="156.1" font-size="12.5" fill="#555555" text-anchor="middle" >thrown away after a while, often</text>
+<text x="822.0" y="172.6" font-size="12.5" fill="#555555" text-anchor="middle" >5 or 30 minutes</text>
+<path d="M226.0,134.0 L417.0,134.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<path d="M417.0,168.0 L226.0,168.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<path d="M642.0,150.0 L709.0,150.0" fill="none" stroke="#00b894" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#a00b894)" />
+<path d="M126.0,230.0 L126.0,199.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="322.0" y="124.0" font-size="12.5" fill="#555555" text-anchor="middle" >whole history</text>
+<text x="322.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="middle" >a few words</text>
+<rect x="420.0" y="232.0" width="246.0" height="70.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="543.0" y="252.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >A tool answers</text>
+<text x="543.0" y="272.8" font-size="12.5" fill="#555555" text-anchor="middle" >next call after 1.1 seconds: the notes</text>
+<text x="543.0" y="289.3" font-size="12.5" fill="#555555" text-anchor="middle" >are there</text>
+<rect x="686.0" y="232.0" width="246.0" height="70.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.6" ></rect>
+<text x="809.0" y="252.9" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >A person returns</text>
+<text x="809.0" y="272.8" font-size="12.5" fill="#555555" text-anchor="middle" >after 2 minutes, or after 20: the</text>
+<text x="809.0" y="289.3" font-size="12.5" fill="#555555" text-anchor="middle" >notes may be gone</text>
+<text x="28.0" y="360.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: TraceLab v0.0.2, University of Washington, July 2026, our count, grade A.</text>
+</svg>

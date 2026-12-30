@@ -5,7 +5,7 @@ description: Write one of the twelve breakthrough stories in Part 2 (docs/part-2
 
 # Write a breakthrough story
 
-Target 1,200 words (950 to 1,500), at least 5 pictures. It is a story with evidence, not a second technique card. Link to the card for mechanics.
+Sample: `docs/part-2-techniques/breakthroughs/02-continuous-batching.md`. Target 1,200 words (950 to 1,500), at least 5 pictures. It is a story with evidence, not a second technique card. Link to the card for mechanics.
 
 ## Research
 

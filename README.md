@@ -4,7 +4,7 @@
 
 A visual, sourced knowledge base. Software comes first: techniques, engines, frameworks and the companies built on them. Chips appear only where they change the software.
 
-> **Status, 30 December 2026: Parts 0 and 1, the history, all sixteen technique cards, the page on combining them, and three sample pages are written.** The rest is planned. See [progress](PROGRESS.md) and the [full contents](docs/README.md).
+> **Status, 30 December 2026: Parts 0, 1 and 2 are written, with one sample page each for Parts 3 and 4.** The rest is planned. See [progress](PROGRESS.md) and the [full contents](docs/README.md).
 
 ## Start here
 
@@ -40,9 +40,42 @@ A visual, sourced knowledge base. Software comes first: techniques, engines, fra
 | [Structured output and agents](docs/part-2-techniques/cards/2.15-structured-output-agents.md) | Why do the same weights break one tool call in four at some sellers? |
 | [AI-written software](docs/part-2-techniques/cards/2.16-ai-written-inference.md) | Can a model write the code that makes models fast? |
 | [How techniques combine](docs/part-2-techniques/2.17-how-techniques-combine.md) | If one trick gives 2 times and another 3, is that 6? |
-| [DeepSeek's inference system](docs/part-2-techniques/case-studies/02-deepseek-inference-system.md) | Does the famous 545% margin hold up when you redo the arithmetic? |
 | [vLLM](docs/part-3-frameworks/deep-dives/3.01-vllm.md) | How is the most widely used open engine built, and who really controls it? |
 | [Baseten](docs/part-4-companies/deep-dives/baseten.md) | What does an inference company priced at $26B to $30B own that a rival could not copy? |
+
+## The stories: twelve ideas that made inference cheap
+
+Who found it, why others had missed it, and who earned the money.
+
+| Story | In one line |
+|---|---|
+| [Shrinking attention memory](docs/part-2-techniques/breakthroughs/01-attention-memory.md) | Share the notes, compress them, then store them in only a few layers |
+| [Continuous batching](docs/part-2-techniques/breakthroughs/02-continuous-batching.md) | Let requests join and leave after every word |
+| [FlashAttention](docs/part-2-techniques/breakthroughs/03-flashattention.md) | The slow part was moving numbers, not multiplying them |
+| [PagedAttention and vLLM](docs/part-2-techniques/breakthroughs/04-pagedattention.md) | An idea from operating systems of the 1960s |
+| [Speculative decoding](docs/part-2-techniques/breakthroughs/05-speculative-decoding.md) | Published with open code in 2018, and almost unused for four years |
+| [Low-precision inference](docs/part-2-techniques/breakthroughs/06-low-precision.md) | From 16 bits to 4, by three groups with three motives |
+| [RadixAttention and cached prices](docs/part-2-techniques/breakthroughs/07-radixattention.md) | Engines stopped throwing notes away, and old text got its own price |
+| [Splitting prefill from decode](docs/part-2-techniques/breakthroughs/08-prefill-decode-split.md) | Two jobs that disturb each other |
+| [The cache as the center](docs/part-2-techniques/breakthroughs/09-mooncake.md) | What a chat service learned from breaking down |
+| [Giant expert models on a rack](docs/part-2-techniques/breakthroughs/10-giant-moe.md) | Why huge models became cheap to run |
+| [Reasoning models and agents](docs/part-2-techniques/breakthroughs/11-reasoning-agents.md) | The bottleneck moved twice in two years |
+| [AI-written inference code](docs/part-2-techniques/breakthroughs/12-ai-written-code.md) | The hard part is the honest test |
+
+## The cases: famous claims, recalculated
+
+| Case | Question |
+|---|---|
+| [Character.AI](docs/part-2-techniques/case-studies/01-character-ai.md) | Can a cent for an hour of chat still be too much? |
+| [DeepSeek](docs/part-2-techniques/case-studies/02-deepseek-inference-system.md) | Does the famous 545% margin hold up when you redo the arithmetic? |
+| [Moonshot](docs/part-2-techniques/case-studies/03-moonshot-mooncake.md) | Where does a gain of 525% come from, and what is left in real traffic? |
+| [Cursor and Fireworks](docs/part-2-techniques/case-studies/04-cursor-fireworks-speculative-edits.md) | How can a model write 1,000 tokens a second? |
+| [Prompt caching prices](docs/part-2-techniques/case-studies/05-prompt-caching-pricing.md) | Why can the seller with the lower list price cost more? |
+| [Coding-agent traffic](docs/part-2-techniques/case-studies/06-coding-agent-traffic.md) | What did 52 people's agents really send? |
+| [vLLM and SGLang on a rack](docs/part-2-techniques/case-studies/07-rack-scale-vllm-sglang.md) | Which step of a 25-fold gain is the rack? |
+| [Moving to another engine](docs/part-2-techniques/case-studies/08-engine-migration.md) | How do you swap the engine under a busy service? |
+| [When optimization goes wrong](docs/part-2-techniques/case-studies/09-when-optimization-goes-wrong.md) | How did three bugs stay hidden for weeks? |
+| [Same model, different answers](docs/part-2-techniques/case-studies/10-same-model-different-answers.md) | Do two sellers of one model sell the same thing? |
 
 ## How to read a claim
 
@@ -65,7 +98,7 @@ Revenue always states its type, date and speaker. Reported deals are not called 
 |---|---|---|---|
 | 0 | Start here | 3 of 3 | 5,500 |
 | 1 | Foundations | 5 of 5 | 9,500 |
-| 2 | Optimization techniques ★ | 19 of 40 | 81,700 |
+| 2 | Optimization techniques ★ | 40 of 40 | 81,700 |
 | 3 | Frameworks and software systems ★ | 1 of 25 | 60,000 |
 | 4 | Company landscape ★ | 1 of 35 | 66,100 |
 | 5 | Economics | 0 of 6 | 7,800 |

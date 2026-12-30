@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 236" width="960" height="236" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The engine changed three times. The door stayed</title>
+<desc id="d">Own framework, then own vLLM servers, then Databricks from November 2025, then also vLLM run by CoreWeave in October 2026.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="236" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The engine changed three times. The door stayed</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >What ran the grammar model, from the first system to October 2026</text>
+<rect x="28.0" y="84.0" width="209.5" height="112.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="132.8" y="134.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Own framework</text>
+<text x="132.8" y="153.9" font-size="12" fill="#555555" text-anchor="middle" >before vLLM</text>
+<rect x="259.5" y="84.0" width="209.5" height="112.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="364.2" y="126.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Own vLLM servers</text>
+<text x="364.2" y="146.0" font-size="12" fill="#555555" text-anchor="middle" >until late 2025; still used for</text>
+<text x="364.2" y="161.8" font-size="12" fill="#555555" text-anchor="middle" >special models</text>
+<path d="M239.5,140.0 L257.5,140.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="491.0" y="84.0" width="209.5" height="112.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="595.8" y="126.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Databricks&#x27; engine</text>
+<text x="595.8" y="146.0" font-size="12" fill="#555555" text-anchor="middle" >from November 2025; over 80%</text>
+<text x="595.8" y="161.8" font-size="12" fill="#555555" text-anchor="middle" >by June 2026</text>
+<path d="M471.0,140.0 L489.0,140.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="722.5" y="84.0" width="209.5" height="112.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="827.2" y="126.5" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >vLLM at CoreWeave</text>
+<text x="827.2" y="146.0" font-size="12" fill="#555555" text-anchor="middle" >by October 2026: 100,000</text>
+<text x="827.2" y="161.8" font-size="12" fill="#555555" text-anchor="middle" >requests a second</text>
+<path d="M702.5,140.0 L720.5,140.0" fill="none" stroke="#555555" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="28.0" y="224.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Superhuman, September 2026; talks of June and October 2026. How the traffic is shared today is not public.</text>
+</svg>
