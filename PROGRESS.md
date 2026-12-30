@@ -1,10 +1,10 @@
 # Progress
 
-**Last session:** 8, in progress (30 December 2026) · **State:** Parts 0 to 3 and the audit are finished; Part 4 is being written · **Data refreshed:** 30 December 2026
+**Last session:** 8 (30 December 2026) · **State:** Parts 0 to 3 and the audit are finished; Part 4 has 12 of its 35 pages · **Data refreshed:** 30 December 2026
 
 ## Exact next step
 
-**Merge the Session 7 pull request into `main`, then start Session 8:** the company database (`data/companies.csv` and page 4.2), 4.0, 4.1, and the first eight remaining deep dives (4.3.2 to 4.3.9). Read "Ready for Session 8" below first.
+**Merge the Session 8 pull request into `main`, then start Session 9:** the last seven deep dives (4.3.10 to 4.3.16), thirty-five short profiles (4.4), five comparisons (4.5), seven business cases (4.6), in-house teams (4.7), deals (4.8), people (4.9), and a review of all of Part 4. Read "Ready for Session 9" below first.
 
 ## Session log
 
@@ -17,7 +17,7 @@
 | **5** | Breakthrough stories; remaining 2.19 cases; review Part 2 | Done; merged on 30 December 2026 |
 | **6** | 3.0; 3.2 to 3.7; 3.17 tiny engine | Done; merged on 30 December 2026 |
 | **7** | 3.8 to 3.16; 3.18; 3.19; review Part 3 | Done; merged on 30 December 2026 |
-| **8** | Company database; 4.0; 4.1; first eight deep dives | In progress |
+| **8** | Company database; 4.0; 4.1; first eight deep dives | Done; pull request to merge |
 | 9 | Remaining deep dives; 4.4 to 4.9; review Part 4 | Not started |
 | 10 | Parts 5 and 6; reference; fast path; final checks | Not started |
 
@@ -100,11 +100,22 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 3.19.4 NVIDIA opens its software | 1,341 | 1,500 | 5 | 5 |
 | 3.19.5 A new model on release day | 1,294 | 1,500 | 6 | 5 |
 | 3.19.6 AMD's software gap | 1,696 | 1,500 | 6 | 5 |
-| 4.3.1 Baseten | 2,068 | 1,800 | 8 | 5 |
+| 4.0 How the industry formed | 3,436 | 4,000 | 10 | 8 |
+| 4.1 Market map and twelve briefs | 4,839 | 6,000 | 10 | 8 |
+| 4.2 The database | 513 | | 4 | 4 |
+| 4.3.1 Baseten | 2,122 | 1,800 | 8 | 5 |
+| 4.3.2 Fireworks AI | 1,689 | 1,800 | 10 | 5 |
+| 4.3.3 Together AI | 1,616 | 1,800 | 9 | 5 |
+| 4.3.4 Modal | 1,536 | 1,800 | 10 | 5 |
+| 4.3.5 fal | 1,518 | 1,800 | 9 | 5 |
+| 4.3.6 DeepInfra | 1,516 | 1,800 | 10 | 5 |
+| 4.3.7 Inferact | 1,574 | 1,800 | 8 | 5 |
+| 4.3.8 RadixArk | 1,506 | 1,800 | 8 | 5 |
+| 4.3.9 Tensormesh | 1,500 | 1,800 | 8 | 5 |
 
 Most pages run a tenth to a fifth below their targets. The build spec calls the word count a ceiling, so they were not padded.
 
-Also done: 9 interactive pages of 14, 24 animations of 24, and 10 labs, two more than planned.
+Also done: 10 interactive pages of 14 and the offline company database, 24 animations of 24, and 10 labs, two more than planned.
 
 ## Independent reviews
 
@@ -205,39 +216,42 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 
 | File | Rows | Final target | Note |
 |---|---|---|---|
-| companies.csv | 72 | 140 | 93% software or services |
-| funding.csv | 97 | 200 | Some rows are parts of others; `notes` says "do not sum" |
-| revenue.csv | 42 | 40 | |
-| deals.csv | 35 | 50 | |
-| benchmarks.csv | 1,625 | 200 | Target passed |
-| milestones.csv | 1,011 | 120 | Target passed |
+| companies.csv | 273 | 140 | Target passed. 91% software or services. 97 no longer stand alone; `calc/company_life.csv` has the kind of each firm and the source of its founding year |
+| funding.csv | 370 | 200 | Target passed. Some rows are parts of others; `notes` says "do not sum" |
+| revenue.csv | 161 | 40 | Target passed. 89 are run rates, 54 are recognized revenue |
+| deals.csv | 140 | 50 | Target passed |
+| benchmarks.csv | 1,773 | 200 | Target passed |
+| milestones.csv | 1,253 | 120 | Target passed. 1,090 of them stand on the timeline page |
 | curves.csv | 1,008 | | Measured speed-against-throughput points, mostly InferenceX. Output is divided by all GPUs, also in split runs |
 | workloads.csv | 268 | | Traffic shapes with population and period |
 | models.csv | 11 | | Configurations and cache sizes of open models |
 | attention_designs.csv, attention_quality.csv | 23, 34 | | New. Attention design of the most used open models; matched quality tests |
 | precision_labels.csv | 12 | | New. What providers say about the number format they serve |
 | technique_pairs.csv | 35 | | New. Every pair of techniques with public evidence, for page 2.17 |
-| media_prices.csv | 24 | | New. Price and wait of picture, video and voice services |
+| media_prices.csv | 134 | | Price and wait of picture, video and voice services |
 | model_teachers.csv | 20 | | New. What the makers of the most used open models say about teachers and pruning |
 | hardware_generations.csv | 27 | 20 | One chip for each row, dense figures |
 | frameworks.csv | 109 | 40 | One pinned commit for each |
 | framework_features.csv | 490 | 250 | Target passed. All sixteen techniques for the four main engines, and others where relevant |
-| prices.csv | 154 | 200 | |
+| prices.csv, gpu_prices.csv | 341, 135 | 200 | Target passed |
 | techniques.csv, case_studies.csv | 16, 18 | 16, 38 | Added as pages are written |
 | seller_quality.csv | 111 | | New. Epoch AI's test of one model at many sellers, counted again from the raw logs |
 | native_formats.csv | 20 | | New. Number format in which the most used open models are published |
 | citations.csv | 8 | | New. How often the 2018 paper on guessing ahead was cited, by year |
 | audit_pages.csv, audit_findings.csv | 147, 445 | | Source of the audit page |
 
-## Ready for Session 8
+## Ready for Session 9
 
-- **Start with the database.** `data/companies.csv` holds 72 companies of about 150. At least 70% must sell software or services. `funding.csv`, `revenue.csv` and `deals.csv` go with it; the fields are in `data/schema.yml`.
-- **The approved sample** is the Baseten page, with the skill `write-company-profile`. Pick comparisons by a stated rule, and keep money as announced, reported or closed.
-- **4.0 and 4.1:** page 3.0 has the family tree of the engines, chapter 3.8 the end of four compiler companies, case 3.19.3 the end of TGI, and `data/deals.csv` the purchases.
-- **4.3.2 Fireworks:** cases 2.19.4 and 2.19.8. **4.3.4 Modal:** chapters 3.11 (frozen engines) and 3.12 (rented rooms). **4.3.5 fal:** chapter 3.13, card 2.14 and `media_prices.csv`. **4.3.7 Inferact and 4.3.8 RadixArk:** pages 3.1 and 3.2, cases 3.19.1 and 3.19.2, and chapter 3.14 for the TPU plug-in. **4.3.9 Tensormesh:** page 3.6.
-- **Say who tests.** `seller_quality.csv` counts one model at many sellers. Amazon has supported InferenceX since 25 November 2026.
-- **Name Anthropic's ties** with a source wherever a page judges an investor or a supplier of it. NVIDIA's part is on pages 3.3, 3.4 and 3.19.4.
-- **Check first:** whether NVIDIA has closed the purchase of Hugging Face, new revenue figures, and new rounds since December 2026.
+- **The pattern for company pages:** `scripts/viz/company_kit.py` draws doors, stack, rounds, ranks, advantage, price lists and merge rights by one rule. Scores go into `data/calc/advantage_scores.csv`, nine rows for each company, by the rule in `docs/reference/evidence-rules.md`.
+- **4.3.10 Modular** belongs to Qualcomm since 28 July 2026 ($3.1 billion in shares). Decide whether the page follows Modular inside Qualcomm or another firm. **4.3.12 Anyscale** is independent again since 9 December 2026 and begins to sell chips with its software. **4.3.15** has a candidate on evidence: SiliconFlow, whose prospectus shows the first full accounts of a token seller.
+- **Wild card (4.3.16), candidates from Session 8:** OpenRouter with Stripe (its fee and its rules), E2B or Daytona (rooms for agents), Decart (software for owners of chips, sale to Amazon not closed), SiliconFlow if it is not 4.3.15.
+- **4.4 profiles:** `data/companies.csv` has a row with source, money and state for every candidate.
+- **4.5 comparisons:** the pages 4.3.1 to 4.3.9 hold the scores, `data/calc/seller_ranks.csv` the ranks of five sellers on one day, `data/calc/modal_same_machine.csv` prices for the same machine, `data/calc/fal_price_ratio.csv` prices against the maker.
+- **4.6 cases:** the raw material is on page 4.0 (compilers, price war, what a sale meant for customers) and in `data/calc/raised_vs_sold.csv`, `mixtral_prices.csv` and `shakeout.csv`. Cursor and Notion moved away from Fireworks (page 4.3.2).
+- **4.7 in-house teams:** `data/calc/lab_engines.csv`, twelve labs with a source for each.
+- **4.8 deals:** 140 rows in `data/deals.csv`. NVIDIA and Hugging Face, Amazon and Decart, and Palo Alto Networks and Applied Compute had not closed on 30 December 2026.
+- **Check first:** whether those deals have closed, Anthropic's first quarterly report as a listed company, results of Cerebras, whether SiliconFlow is listed, and Modal's price list.
+- **Name Anthropic's ties** with a source on every page, in the short note under the snapshot.
 
 ## Findings that affect later sessions
 
