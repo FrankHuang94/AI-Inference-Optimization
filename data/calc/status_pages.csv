@@ -4,4 +4,4 @@ fireworks_ai,2026-10-01 to 2026-12-30,189,1,"One notice for each model and slowd
 together_ai,2026-10-01 to 2026-12-30,0,0,"No notices in the feed; the page measures 23 models. Lowest: DeepSeek V4.1 Flash 1214 Fast, measured for 12 days",99.07,99.96,https://status.together.ai/,2026-12-30
 modal,2026-10-01 to 2026-12-30,18,5,"Notices written by hand, most about sandboxes and functions; three about its shared Kimi K3 endpoint",,,https://status.modal.com/,2026-12-30
 fal,2026-10-01 to 2026-12-30,0,0,"No notices from October to December. From January to September 17, nine of them called major outages; the longest took 4 hours 14 minutes (8 April)",99.38,100,https://status.fal.ai/history,2026-12-30
-deepinfra,2026-10-01 to 2026-12-30,,,"No notices; measures uptime of 189 models, eight of them shown on the page we read",99.80,100,https://status.deepinfra.com/,2026-12-30
+deepinfra,2026-10-01 to 2026-12-30,41,,"Written by its own probes, not by hand: 41 major outages of single models. Uptime of 189 models; of the 114 measured for more than 60 days the middle is 99.998% and the lowest 99.06%",99.06,99.998,https://status.deepinfra.com/,2026-12-30

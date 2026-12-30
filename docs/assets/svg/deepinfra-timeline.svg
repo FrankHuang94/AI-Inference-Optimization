@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 296" width="960" height="296" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The same business from the first day, only larger</title>
+<desc id="d">Timeline of DeepInfra from September 2022 to December 2026.</desc>
+<defs></defs>
+<rect width="960" height="296" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The same business from the first day, only larger</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: product. Orange: money. Violet: partner. Green: growth.</text>
+<path d="M34.0,92.0 L34.0,222.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Sep 2022</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Founded by three builders of the</text>
+<text x="50.0" y="129.5" font-size="12.5" fill="#555555" text-anchor="start" >messenger imo</text>
+<circle cx="34.0" cy="154.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="159.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >9 Nov 2023</text>
+<text x="50.0" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >Comes out of hiding with $8M; sells cheap</text>
+<text x="50.0" y="192.5" font-size="12.5" fill="#555555" text-anchor="start" >tokens from its own machines</text>
+<circle cx="34.0" cy="217.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="222.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >22 Apr 2025</text>
+<text x="50.0" y="239.0" font-size="12.5" fill="#555555" text-anchor="start" >Series A, $18M</text>
+<path d="M335.3,92.0 L335.3,205.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >12 Feb 2026</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >With NVIDIA: one model at a quarter of the</text>
+<text x="351.3" y="129.5" font-size="12.5" fill="#555555" text-anchor="start" >cost</text>
+<circle cx="335.3" cy="154.0" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="159.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >29 Apr 2026</text>
+<text x="351.3" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >Can be chosen on Hugging Face</text>
+<circle cx="335.3" cy="200.5" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="205.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >4 May 2026</text>
+<text x="351.3" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >Series B, $107M; nearly 5 trillion tokens a</text>
+<text x="351.3" y="239.0" font-size="12.5" fill="#555555" text-anchor="start" >week</text>
+<path d="M636.7,92.0 L636.7,205.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >8 Jul 2026</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >First site outside the US, in Toronto</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >29 Sep 2026</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Run rate above $105M; 22 trillion tokens a</text>
+<text x="652.7" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >week</text>
+<circle cx="636.7" cy="200.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="205.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >16 Dec 2026</text>
+<text x="652.7" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >More than 40 trillion tokens a week, by its</text>
+<text x="652.7" y="239.0" font-size="12.5" fill="#555555" text-anchor="start" >own word</text>
+<text x="28.0" y="284.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv and data/funding.csv; company posts and an interview, 2022 to 2026.</text>
+</svg>

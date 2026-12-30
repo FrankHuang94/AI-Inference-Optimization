@@ -177,7 +177,7 @@ The nearest semiconductor comparison is SiFive, founded by the inventors of the 
 - [B] Inferact, master contract (2026-11-03), documentation and prices, opened 2026-12-30. <https://inferact.ai/msa>
 - [C] Simon Mo (2026-11-18). <https://inferact.ai/news/building-autonomous-inference-system>
 - [C] Andreessen Horowitz (January 2026). <https://a16z.com/announcement/investing-in-inferact/>
-- [A] vLLM, governance files and git history, 2026-12-30. <https://github.com/vllm-project/vllm/blob/main/docs/governance/committers.md>
+- [A] vLLM, governance files and git history, 2026-12-30. <https://docs.vllm.ai/en/latest/governance/committers/>
 - [A] OpenRouter, provider page, opened 2026-12-30. <https://openrouter.ai/provider/inferact-vllm>
 - [B] .txt, reliability of providers, 23 to 29 December 2026. <https://providers.dottxt.ai/providers/inferact-vllm.json>
 - [C] Moonshot AI, Kimi Vendor Verifier, opened 2026-12-30. <https://github.com/MoonshotAI/Kimi-Vendor-Verifier>

@@ -60,7 +60,7 @@ The new work is about training, not serving. When a model learns from trial and 
 
 ## The insight behind the company
 
-**Keep the engine free, and earn elsewhere.** Asked about rivals, Sheng said that the company has "no private fork" of SGLang, and that its lifeline does not lie there. (The interview is in Chinese, the translation is ours.) Inference is only "a starting point". What the end point is, Sheng would not say.
+**Keep the engine free, and earn elsewhere.** Asked about rivals, Sheng said that the company keeps no private copy of SGLang, and that its lifeline does not lie there. (The interview is in Chinese.) Inference is only a starting point. What the end point is, Sheng would not say.
 
 ![Table of five questions. Inferact has a private engine build, a price list and 16 of 62 seats. RadixArk has no private engine, no price list and 9 of 18 seats; it keeps its training software private.](../../assets/svg/radixark-opposite.svg)
 
@@ -177,7 +177,7 @@ The nearest semiconductor comparison is a design house that gives away its best-
 - [C] Ying Sheng, interview (2026-08-05), in Chinese. <https://eu.36kr.com/zh/p/3926152549029761>
 - [D] RadixArk (2026-11-18). DaisyRose-27B. <https://www.radixark.com/blog/daisyrose-27b>
 - [D] RadixArk (2026-08-21). Miles 0.1. <https://www.radixark.com/blog/announcing-miles-v0-1>
-- [A] SGLang, list of maintainers and git history, 2026-12-30. <https://github.com/sgl-project/sglang/blob/main/.github/MAINTAINER.md>
+- [A] SGLang, list of maintainers and git history, 2026-12-30. <https://github.com/sgl-project/sglang/blob/48602b700b00aab999a28a1925c8012bec4c604a/.github/MAINTAINER.md>
 - [B] LMSYS (2026-11-12). SGLang Consortium. <https://www.lmsys.org/blog/2026-11-12-sglang-consortium>
 - [A] LMSYS Corp., tax data for 2025. <https://projects.propublica.org/nonprofits/organizations/994817542>
 - [E] TechCrunch (2026-01-21), copy. <https://finance.yahoo.com/news/sources-project-sglang-spins-radixark-232414161.html>
