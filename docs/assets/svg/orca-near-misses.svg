@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 323" width="960" height="323" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">It had been done, for a kind of model that was dying</title>
+<desc id="d">Table: TensorFlow Serving and Triton, BatchMaker 2018, Orca July 2022, Hugging Face October 2022.</desc>
+<defs></defs>
+<rect width="960" height="323" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >It had been done, for a kind of model that was dying</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Who let requests join a running group, and when</text>
+<text x="38.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >When</text>
+<text x="130.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Who</text>
+<text x="344.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What they had</text>
+<text x="644.0" y="98.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What was missing, or made it work</text>
+<rect x="28.0" y="108.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" >2016 on</text>
+<text x="130.0" y="129.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Google, NVIDIA: model</text>
+<text x="130.0" y="145.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >servers</text>
+<text x="344.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >Collect requests into a group and hand it over</text>
+<text x="644.0" y="129.0" font-size="12.5" fill="#555555" text-anchor="start" >The engine gives nothing back until the whole</text>
+<text x="644.0" y="145.5" font-size="12.5" fill="#555555" text-anchor="start" >group is done</text>
+<rect x="28.0" y="165.0" width="904.0" height="51.0" rx="8" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.4" ></rect>
+<text x="38.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" >April 2018</text>
+<text x="130.0" y="186.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >BatchMaker, Tsinghua and</text>
+<text x="130.0" y="202.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >New York</text>
+<text x="344.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >A new request joins the running group</text>
+<text x="644.0" y="186.0" font-size="12.5" fill="#555555" text-anchor="start" >Built for recurrent networks, ten months after</text>
+<text x="644.0" y="202.5" font-size="12.5" fill="#555555" text-anchor="start" >the Transformer paper</text>
+<rect x="28.0" y="222.0" width="904.0" height="51.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="38.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" >July 2022</text>
+<text x="130.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Orca, Seoul National</text>
+<text x="130.0" y="259.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >University and FriendliAI</text>
+<text x="344.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" >A new choice at every step, for Transformers</text>
+<text x="644.0" y="243.0" font-size="12.5" fill="#191919" text-anchor="start" >✓ Shares all of the step but attention, where</text>
+<text x="644.0" y="259.5" font-size="12.5" fill="#191919" text-anchor="start" >requests differ</text>
+<text x="28.0" y="311.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: papers; data/milestones.csv. The last column is our reading of Orca, section 7.</text>
+</svg>

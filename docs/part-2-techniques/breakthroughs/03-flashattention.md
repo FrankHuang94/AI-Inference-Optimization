@@ -54,7 +54,9 @@ All five are right, and they answer different questions. The 7.6 is one step of 
 
 **Figure 4. In PyTorch after ten months. In vLLM, out, and in again.** Source: `data/milestones.csv`, 2021 to 2026.
 
-Dao had told an advisor that the code would matter more than the paper. People could install it on the first day. Within six months NVIDIA used a kernel modeled on it in a record run. In March 2023 PyTorch 2.0 included it for everyone.
+Dao had told an advisor that the code would matter more than the paper. People could install it on the first day. A month later the press reported that a graduate student had trimmed about a tenth off a cloud company's best training time in MLPerf, the industry benchmark. By November NVIDIA used a kernel modeled on it in its own record run. In March 2023 PyTorch 2.0 included it for everyone.
+
+OpenAI names it in the report on its open model of August 2025. By then hardly anyone trained a language model without it.
 
 **One famous engine went back and forth.** vLLM's code history shows it. The project added FlashAttention on 1 March 2023. On 5 May it changed to a library from Meta, and shipped its first version in June without FlashAttention. We found no stated reason. The install notes had warned that it could take ten minutes. It returned in version 0.4, in March 2024.
 
@@ -74,7 +76,7 @@ Dao had told an advisor that the code would matter more than the paper. People c
 
 **Figure 6. Free code, and still a company at its side.** Source: company posts and `data/funding.csv`, 2023 to 2026.
 
-The code is free. **Together AI**, a cloud for AI models, has Christopher Ré among its founders. Dao joined as chief scientist on the day version 2 came out. The company calls the paper the foundation of its [kernel team](https://together.ai/blog/inside-the-together-ai-kernels-team). It has never tied a revenue figure to it.
+The code is free. **Together AI**, a cloud for AI models, has Christopher Ré among its founders. Dao joined as chief scientist on the day version 2 came out. The company calls the paper the foundation of its [kernel team](https://together.ai/blog/inside-the-together-ai-kernels-team). It has never tied a revenue figure to it. Dao also lists 15 companies as adviser or investor, and asks readers to assume a financial interest.
 
 **NVIDIA** gained without paying. Each version made its chips faster, and it built the idea into its own libraries.
 

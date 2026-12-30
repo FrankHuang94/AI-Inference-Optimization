@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 358" width="960" height="358" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Hand out memory in small pages, as an operating system does</title>
+<desc id="d">Before: two requests each reserve a long unbroken stretch, most of it empty. After: small blocks of four requests lie mixed, and a table finds them.</desc>
+<defs></defs>
+<rect width="960" height="358" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Hand out memory in small pages, as an operating system does</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >The memory for notes in one chip. Each letter is one request</text>
+<text x="28.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Before: one long stretch each</text>
+<rect x="28.0" y="112.0" width="432.0" height="46.0" rx="5" fill="#f0f0f0" stroke="#8a8a8a" stroke-width="1.2" stroke-dasharray="5 4" ></rect>
+<rect x="34.0" y="119.0" width="36.0" height="32.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="52.0" y="140.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >A</text>
+<rect x="76.0" y="119.0" width="36.0" height="32.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="94.0" y="140.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >A</text>
+<rect x="118.0" y="119.0" width="36.0" height="32.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="136.0" y="140.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >A</text>
+<text x="452.0" y="140.0" font-size="12" fill="#8a8a8a" text-anchor="end" >reserved for A</text>
+<rect x="28.0" y="170.0" width="432.0" height="46.0" rx="5" fill="#f0f0f0" stroke="#8a8a8a" stroke-width="1.2" stroke-dasharray="5 4" ></rect>
+<rect x="34.0" y="177.0" width="36.0" height="32.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="52.0" y="198.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<rect x="76.0" y="177.0" width="36.0" height="32.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="94.0" y="198.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<rect x="118.0" y="177.0" width="36.0" height="32.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="136.0" y="198.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<rect x="160.0" y="177.0" width="36.0" height="32.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="178.0" y="198.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<rect x="202.0" y="177.0" width="36.0" height="32.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="220.0" y="198.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<rect x="244.0" y="177.0" width="36.0" height="32.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="262.0" y="198.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<text x="452.0" y="198.0" font-size="12" fill="#8a8a8a" text-anchor="end" >reserved for B</text>
+<text x="28.0" y="246.0" font-size="12.5" fill="#555555" text-anchor="start" >Room for the longest possible answer, in one piece.</text>
+<rect x="28.0" y="286.0" width="432.0" height="32.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" ></rect>
+<text x="244.0" y="306.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >✕ 20% to 38% of the room held real notes</text>
+<text x="500.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >After: pages</text>
+<rect x="500.0" y="112.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="521.0" y="141.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >A</text>
+<rect x="548.0" y="112.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="569.0" y="141.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<rect x="596.0" y="112.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="617.0" y="141.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >A</text>
+<rect x="644.0" y="112.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="665.0" y="141.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >C</text>
+<rect x="692.0" y="112.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="713.0" y="141.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<rect x="740.0" y="112.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="761.0" y="141.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >D</text>
+<rect x="788.0" y="112.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="809.0" y="141.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<rect x="836.0" y="112.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="857.0" y="141.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >A</text>
+<rect x="884.0" y="112.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="905.0" y="141.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >C</text>
+<rect x="500.0" y="170.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="521.0" y="199.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >D</text>
+<rect x="548.0" y="170.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="569.0" y="199.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<rect x="596.0" y="170.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="617.0" y="199.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >C</text>
+<rect x="644.0" y="170.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="665.0" y="199.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >D</text>
+<rect x="692.0" y="170.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="713.0" y="199.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<rect x="740.0" y="170.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="761.0" y="199.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >A</text>
+<rect x="788.0" y="170.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="809.0" y="199.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<rect x="836.0" y="170.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="857.0" y="199.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >C</text>
+<rect x="884.0" y="170.0" width="42.0" height="46.0" rx="4" fill="#dcf5ef" stroke="#00b894" stroke-width="1.3" ></rect>
+<text x="905.0" y="199.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >D</text>
+<text x="500.0" y="246.0" font-size="12.5" fill="#555555" text-anchor="start" >Small blocks, handed out as answers grow. A table finds them.</text>
+<rect x="500.0" y="286.0" width="432.0" height="32.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="716.0" y="306.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >✓ Over 96% in use, so more requests fit</text>
+<path d="M480.0,80.0 L480.0,314.0" fill="none" stroke="#e4e6ea" stroke-width="1.5" stroke-linejoin="round" />
+<text x="28.0" y="346.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic; shares from the PagedAttention paper, September 2023, figure 2.</text>
+</svg>

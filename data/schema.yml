@@ -337,6 +337,14 @@ files:
       what_it_says: {}
       pruned: {req: true, enum: ['yes', not_found]}
       where: {}
+  citations.csv:
+    min_rows: 8
+    key: year
+    columns:
+      year: {req: true, type: int}
+      work: {req: true}
+      semantic_scholar: {type: int}
+      openalex: {type: int}
   native_formats.csv:
     min_rows: 20
     key: rank

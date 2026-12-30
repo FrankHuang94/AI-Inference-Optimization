@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Ask again after every word, not after every group</title>
+<desc id="d">Before: requests A, B and C start together, and D and E wait until B, the longest, is done. After: D takes A&#x27;s seat at once and E takes C&#x27;s.</desc>
+<defs></defs>
+<rect width="960" height="372" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Ask again after every word, not after every group</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Three seats in one machine. Each letter is a request; its width is the length of its answer</text>
+<text x="28.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >Before: the group ends together</text>
+<text x="28.0" y="132.0" font-size="12.5" fill="#555555" text-anchor="start" >seat 1</text>
+<rect x="80.0" y="110.0" width="99.0" height="34.0" rx="5" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
+<text x="129.5" y="132.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >A</text>
+<rect x="182.0" y="110.0" width="235.0" height="34.0" rx="5" fill="#f0f0f0" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<text x="299.5" y="132.0" font-size="12.5" fill="#8a8a8a" text-anchor="middle" >empty</text>
+<text x="28.0" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >seat 2</text>
+<rect x="80.0" y="154.0" width="337.0" height="34.0" rx="5" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
+<text x="248.5" y="176.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<text x="28.0" y="220.0" font-size="12.5" fill="#555555" text-anchor="start" >seat 3</text>
+<rect x="80.0" y="198.0" width="167.0" height="34.0" rx="5" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
+<text x="163.5" y="220.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >C</text>
+<rect x="250.0" y="198.0" width="167.0" height="34.0" rx="5" fill="#f0f0f0" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<text x="333.5" y="220.0" font-size="12.5" fill="#8a8a8a" text-anchor="middle" >empty</text>
+<text x="28.0" y="262.0" font-size="12.5" fill="#555555" text-anchor="start" >D and E stand in line until B has finished.</text>
+<rect x="28.0" y="300.0" width="432.0" height="32.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.4" ></rect>
+<text x="244.0" y="320.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >✕ 12 of 30 places stay empty</text>
+<text x="500.0" y="92.0" font-size="14.5" fill="#191919" text-anchor="start" font-weight="700" >After: a new choice at every step</text>
+<text x="500.0" y="132.0" font-size="12.5" fill="#555555" text-anchor="start" >seat 1</text>
+<rect x="552.0" y="110.0" width="99.0" height="34.0" rx="5" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
+<text x="601.5" y="132.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >A</text>
+<rect x="654.0" y="110.0" width="133.0" height="34.0" rx="5" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
+<text x="720.5" y="132.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >D</text>
+<rect x="790.0" y="110.0" width="99.0" height="34.0" rx="5" fill="#f0f0f0" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<text x="839.5" y="132.0" font-size="12.5" fill="#8a8a8a" text-anchor="middle" ></text>
+<text x="500.0" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >seat 2</text>
+<rect x="552.0" y="154.0" width="337.0" height="34.0" rx="5" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
+<text x="720.5" y="176.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >B</text>
+<text x="500.0" y="220.0" font-size="12.5" fill="#555555" text-anchor="start" >seat 3</text>
+<rect x="552.0" y="198.0" width="167.0" height="34.0" rx="5" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
+<text x="635.5" y="220.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >C</text>
+<rect x="722.0" y="198.0" width="167.0" height="34.0" rx="5" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
+<text x="805.5" y="220.0" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="700" >E</text>
+<text x="500.0" y="262.0" font-size="12.5" fill="#555555" text-anchor="start" >D sits down when A leaves. E sits down when C leaves.</text>
+<rect x="500.0" y="300.0" width="432.0" height="32.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.4" ></rect>
+<text x="716.0" y="320.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >✓ 3 of 30 places are empty, and nobody waits for B</text>
+<path d="M480.0,80.0 L480.0,328.0" fill="none" stroke="#e4e6ea" stroke-width="1.5" stroke-linejoin="round" />
+<text x="28.0" y="360.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic, this repo, after Orca, July 2022.</text>
+</svg>

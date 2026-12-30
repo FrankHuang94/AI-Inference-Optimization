@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 356" width="960" height="356" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">How speculative edits work</title>
+<desc id="d">The old file serves as the guess. The model checks a long chunk at once. Where the text matches, the chunk is kept. At the first difference the model writes word by word until its text matches the old file again, and then the copying resumes.</desc>
+<defs><marker id="a008a17" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#008a17"/></marker></defs>
+<rect width="960" height="356" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The old file is the guess</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Merging a change into a file: most lines stay as they are</text>
+<text x="28.0" y="90.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Old file: the guess</text>
+<text x="372.0" y="90.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >New file: what the model writes</text>
+<rect x="28.0" y="100.0" width="270.0" height="29.0" rx="4" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.1" ></rect>
+<text x="40.0" y="119.0" font-size="12.5" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >def total(items):</text>
+<rect x="372.0" y="100.0" width="300.0" height="29.0" rx="4" fill="#dcf0df" stroke="#008a17" stroke-width="1.1" ></rect>
+<text x="384.0" y="119.0" font-size="12.5" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >def total(items):</text>
+<path d="M301.0,114.0 L369.0,114.0" fill="none" stroke="#008a17" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<rect x="28.0" y="134.0" width="270.0" height="29.0" rx="4" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.1" ></rect>
+<text x="40.0" y="153.0" font-size="12.5" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >    s = 0</text>
+<rect x="372.0" y="134.0" width="300.0" height="29.0" rx="4" fill="#dcf0df" stroke="#008a17" stroke-width="1.1" ></rect>
+<text x="384.0" y="153.0" font-size="12.5" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >    s = 0</text>
+<path d="M301.0,148.0 L369.0,148.0" fill="none" stroke="#008a17" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<rect x="28.0" y="168.0" width="270.0" height="29.0" rx="4" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.1" ></rect>
+<text x="40.0" y="187.0" font-size="12.5" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >    for i in items:</text>
+<rect x="372.0" y="168.0" width="300.0" height="29.0" rx="4" fill="#dcf0df" stroke="#008a17" stroke-width="1.1" ></rect>
+<text x="384.0" y="187.0" font-size="12.5" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >    for i in items:</text>
+<path d="M301.0,182.0 L369.0,182.0" fill="none" stroke="#008a17" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<rect x="28.0" y="202.0" width="270.0" height="29.0" rx="4" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.1" ></rect>
+<text x="40.0" y="221.0" font-size="12.5" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >        s += i.price</text>
+<rect x="372.0" y="202.0" width="300.0" height="29.0" rx="4" fill="#fce1e1" stroke="#ec4647" stroke-width="1.1" ></rect>
+<text x="384.0" y="221.0" font-size="12.5" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >        s += i.price * i.count</text>
+<path d="M301.0,216.0 L369.0,216.0" fill="none" stroke="#ec4647" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="4 3" />
+<rect x="28.0" y="236.0" width="270.0" height="29.0" rx="4" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.1" ></rect>
+<text x="40.0" y="255.0" font-size="12.5" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >    return s</text>
+<rect x="372.0" y="236.0" width="300.0" height="29.0" rx="4" fill="#dcf0df" stroke="#008a17" stroke-width="1.1" ></rect>
+<text x="384.0" y="255.0" font-size="12.5" fill="#191919" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" >    return s</text>
+<path d="M301.0,250.0 L369.0,250.0" fill="none" stroke="#008a17" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#a008a17)" />
+<rect x="700.0" y="100.0" width="232.0" height="97.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="816.0" y="135.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >1. Copy</text>
+<text x="816.0" y="154.5" font-size="12" fill="#555555" text-anchor="middle" >Three lines checked in one pass, all</text>
+<text x="816.0" y="170.3" font-size="12" fill="#555555" text-anchor="middle" >kept</text>
+<rect x="700.0" y="202.0" width="232.0" height="29.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.6" ></rect>
+<text x="816.0" y="220.0" font-size="12" fill="#555555" text-anchor="middle" >2. Miss: written word by word</text>
+<rect x="700.0" y="236.0" width="232.0" height="29.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="816.0" y="254.0" font-size="12" fill="#555555" text-anchor="middle" >3. It matches again: copy on</text>
+<text x="28.0" y="300.0" font-size="12.5" fill="#555555" text-anchor="start" >The result is exactly what the model would have written without the guess, at a temperature of zero.</text>
+<text x="28.0" y="344.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: schematic, this repo, after Cursor&#x27;s post of 14 May 2024 and the method published in June 2021 for grammar correction.</text>
+</svg>
