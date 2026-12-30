@@ -58,7 +58,7 @@ def native():
 
 def money():
     steps("svg/bits-money.svg", "The papers were free. Their authors' companies were bought", "Who gained from smaller numbers", "Five boxes: NVIDIA, Neural Magic, MIT lab companies, ggml.ai, free contributors.",
-          [("NVIDIA", "each halving of bits doubled the printed speed of a chip", C.MONEY), ("Neural Magic", "home of a GPTQ author; bought by Red Hat in January 2025, price not told", C.MONEY), ("Eigen AI", "co-founded by an AWQ author; Nebius announced $643 million, its accounts show $331 million", C.MONEY), ("ggml.ai", "joined Hugging Face in February 2026", C.MONEY), ("Free tools", "bitsandbytes: 4 million installs a month, no revenue", C.GOOD)],
+          [("NVIDIA", "each halving of bits doubled the printed speed of a chip", C.MONEY), ("Neural Magic", "home of a GPTQ author; bought by Red Hat in January 2025, price not told", C.MONEY), ("Eigen AI", "co-founded by an AWQ author; Nebius announced $643 million, its accounts show $331 million", C.MONEY), ("ggml.ai", "joined Hugging Face in February 2026", C.MONEY), ("Free tools", "bitsandbytes: 4 million downloads a month, no revenue", C.GOOD)],
           "Source: company statements and filings, 2024 to 2026, in data/deals.csv.", h=268, arrows=False)
 
 

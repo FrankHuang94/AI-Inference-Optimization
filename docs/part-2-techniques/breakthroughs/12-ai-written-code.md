@@ -14,7 +14,7 @@ By 2026 new models arrived every week. The people who could make them fast did n
 
 ## Who solved it
 
-**Joel Lehman, Kenneth Stanley and colleagues** published the pattern in [June 2022](https://arxiv.org/abs/2206.08896): a language model changes programs, and a test keeps the good ones. **Google DeepMind** made it famous. FunSearch, in [December 2023](https://www.nature.com/articles/s41586-023-06924-6), aimed at open problems in mathematics. AlphaEvolve followed in May 2025. One of its makers, Matej Balog, [wanted to know](https://spectrum.ieee.org/deepmind-alphaevolve) whether a model can find something completely new.
+**Joel Lehman, Kenneth Stanley and colleagues,** most of them at OpenAI and one at Anthropic, published the pattern in [June 2022](https://arxiv.org/abs/2206.08896): a language model changes programs, and a test keeps the good ones. **Google DeepMind** made it famous. FunSearch, in [December 2023](https://www.nature.com/articles/s41586-023-06924-6), aimed at open problems in mathematics. AlphaEvolve followed in May 2025. One of its makers, Matej Balog, [wanted to know](https://spectrum.ieee.org/deepmind-alphaevolve) whether a model can find something completely new.
 
 **Anne Ouyang, Simon Guo and Azalia Mirhoseini** at Stanford asked whether models can write kernels, and built the test for it, [KernelBench](https://arxiv.org/abs/2502.10517). Their laboratory had shown before that more tries mean more solved tasks, as long as a program can check the answers. Kernels have such a check.
 
@@ -32,7 +32,7 @@ One of the newest papers says it in a sentence: writing the code is cheap, and [
 
 ## Why others had missed it
 
-![Table. 1987 superoptimizer: every short program, stops at a dozen instructions. 1997 ATLAS: only settings that a person foresaw. 2022 AlphaTensor: one problem. December 2023 FunSearch: aimed at mathematics. May 2025 AlphaEvolve: whole programs, in production.](../../assets/svg/machine-near-misses.svg)
+![Table. 1987 superoptimizer: every short program, stops at a dozen instructions. 1997 ATLAS: only settings that a person foresaw. June 2022 Lehman, Stanley and others: a language model changes programs. October 2022 AlphaTensor: one problem. December 2023 FunSearch: aimed at mathematics. May 2025 AlphaEvolve: whole programs, in production.](../../assets/svg/machine-near-misses.svg)
 
 **Figure 2. Machines have searched for fast code since 1987.** Source: papers and company posts, 1987 to 2025; the reading is ours.
 
@@ -61,11 +61,11 @@ Massalin's program first *proved* each candidate and managed 40 a second. Then i
 
 ## How it spread
 
-![Timeline: FunSearch in December 2023, KernelBench and Sakana in February 2025, AlphaEvolve in May 2025, money for Standard Kernel in September, Meta in December 2025, a public contest and Together's deletion in November 2026, GPT-Ada, KDA and vLLM's second model in December 2026.](../../assets/svg/machine-timeline.svg)
+![Timeline: a language model that changes programs in June 2022, FunSearch in December 2023, KernelBench and Sakana in February 2025, AlphaEvolve in May 2025, money for Standard Kernel in September, Meta in December 2025, a public contest and Together's deletion in November 2026, GPT-Ada, KDA and vLLM's second model in December 2026.](../../assets/svg/machine-timeline.svg)
 
-**Figure 5. Three years from a curiosity to a rival of the experts.** Source: `data/milestones.csv`, 2023 to 2026.
+**Figure 5. Four years from a curiosity to a rival of the experts.** Source: `data/milestones.csv`, 2022 to 2026.
 
-**The last weeks of 2026 show where it stands.** On 21 December a benchmark site previewed kernels by an OpenAI model, GPT-Ada, that led all public software on the same chip. No code is public, and one day later the site removed the option to repeat the runs. Two days later a group mostly from NVIDIA, with seven partners, published [KDA](https://arxiv.org/abs/2612.38337), with open code. With one or eight users on a server, a token took 1.13 to 1.42 times less time than with SGLang, a leading engine (makers' test, grade C). Open projects accepted 53 of the changes. On 29 December vLLM extended its special path to a second model. The next day it deleted 8,780 lines of kernels that nobody used any more.
+**The last weeks of 2026 show where it stands.** On 21 December a benchmark site previewed kernels by an OpenAI model, GPT-Ada, that led all public software on the same chip. No code is public, and one day later the site removed the option to repeat the runs. On 23 December a group mostly from NVIDIA, with seven partners, published [KDA](https://arxiv.org/abs/2612.38337), with open code. With one or eight users on a server, a token took 1.13 to 1.42 times less time than with SGLang, a leading engine (makers' test, grade C). Open projects accepted 53 of the changes. On 29 December vLLM extended its special path to a second model. The next day it deleted 8,780 lines of kernels that nobody used any more.
 
 Code is now written fast, repaired fast and thrown away fast.
 

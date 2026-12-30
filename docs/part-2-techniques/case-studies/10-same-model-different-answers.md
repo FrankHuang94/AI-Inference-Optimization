@@ -56,9 +56,9 @@ Some read the chart as proof that sellers cut corners. A Microsoft engineer gave
 
 **Figure 2. Eighteen endpoints, and no difference that this test can see.** Source: Epoch AI's raw logs, December 2025, grade B; our count. Some sellers do not state the number format.
 
-The scores vary by 0.94 points around their average. Chance alone would give 0.99. It would miss a loss of less than about 4 points. But the order of such a list means nothing.
+The scores vary by 0.94 points around their average. Chance alone would give 0.99. So the order of this list means nothing. The test would miss a loss of less than about 4 points.
 
-**Where the model thinks for long, they are not.** GLM-4.6 often writes thousands of tokens before it answers.
+**Where the model thinks for long, the sellers differ a great deal.** GLM-4.6 often writes thousands of tokens before it answers.
 
 ![Stacked bars for 15 endpoints of GLM-4.6. Right answers run from 81% to 9%. At the lower half, 32% to 88% of the answers are missing.](../../assets/charts/seller-missing.svg)
 
@@ -74,13 +74,13 @@ The same seller can appear twice. Fireworks scored 79% through its own service. 
 
 ![Bar chart of causes for 24 weak endpoints: answers cut off 10, form of tool calls 8, less thinking 2, a faster stack 1, endless loops 1, no cause given 2, number format 0.](../../assets/charts/seller-causes.svg)
 
-**Figure 4. When a seller falls behind, it is rarely the number format.** Source: Artificial Analysis, 30 December 2026, grade A; sorted by us. A tester outside cannot see the format directly.
+**Figure 4. When a seller falls behind, it is rarely the number format.** Source: Artificial Analysis, 30 December 2026, grade B; sorted by us. A tester outside cannot see the format directly.
 
 | Claim | Conditions | Grade |
 |---|---|---|
 | Five of six 4-bit sellers of GLM-5.3 match the 8-bit reference | Three tests, own reference server, October 2026 | A |
 | 4 against 8 bits at real sellers, GLM-4.6: −0.6 points, give or take 2.3 | 792 answers each | A |
-| 10 of 45 endpoints changed from pass to fail or back within weeks | Two versions of the index | A |
+| 10 of 45 endpoints changed from pass to fail or back within weeks | Two versions of the index; number formats vary | B |
 
 The second row shows the limit of such tests. "No loss found" still allows a loss of 2 to 3 points. And all of these tests are short. [Card 2.6](../cards/2.06-quantization.md) tells of users who disliked a 4-bit model only after hours of work.
 

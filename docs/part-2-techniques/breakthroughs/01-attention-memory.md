@@ -92,7 +92,7 @@ Shazeer's path crossed large sums, but not because of this paper. The company th
 
 **Figure 5. A hundredfold in two years, most of it from storing notes in 4 layers of 40.** Source: published model settings, 2024 to 2026.
 
-The first step in this picture is compression: 4.7 times. The second is a third idea. DeepSeek V4.1 Flash keeps growing notes in only 4 of its 40 layers. Each request also needs a fixed amount of short-range notes, which the picture leaves out.
+The first step in this picture is compression: 4.7 times. The second step, 22 times, comes from another idea. DeepSeek V4.1 Flash keeps growing notes in only 4 of its 40 layers. Each request also needs a fixed amount of short-range notes, which the picture leaves out.
 
 **Reading only what matters.** The newest designs add one more idea: look up a chosen part of the notes, not all of them. None of the 20 most used open models of December 2026 uses latent attention alone. Several keep it as the storage under such a selection.
 

@@ -125,7 +125,7 @@ Tool requests share a handful of fixed openings, which fit into one server. Each
 
 ## What others could and could not copy
 
-**Could copy:** a lot. The transfer software has been open since November 2024, the store since March 2025. The scheduling rule is printed in the paper. A company called Approaching.AI says that it handles over a trillion tokens a day with [the open version](https://kvcache.ai/blog/mooncake-in-approaching-ai/) (company claim, grade C).
+**Could copy:** a lot. The transfer software has been open since November 2024, the store since March 2025. The scheduling rule is printed in the paper. Approaching.AI, a company that two of the paper's authors helped to start, says that it handles over a trillion tokens a day with [the open version](https://kvcache.ai/blog/mooncake-in-approaching-ai/) (company claim, grade C).
 
 **Could not copy at once:** the Conductor itself, which was described and not released. Nor the long chats that make a store worth having.
 

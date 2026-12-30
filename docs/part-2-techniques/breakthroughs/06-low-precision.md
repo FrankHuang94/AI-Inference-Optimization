@@ -36,7 +36,7 @@ The later step to 4 bits uses the same thought in another form. **Give each smal
 
 ## Why others had missed it
 
-**The models were too small.** The LLM.int8() paper says that earlier methods had been studied on models below 350 million weights. The giants become regular only near 6.7 *billion*. On small models it did little harm.
+**The models were too small.** The LLM.int8() paper says that earlier methods had been studied on models below 350 million weights. The giants become regular only near 6.7 *billion*. On small models they did little harm.
 
 One team had come close. In May 2021 [BERT Busters](../cards/2.06-quantization.md) found that a handful of channels with extreme values carry a language model. It was about damage, not about saving memory.
 

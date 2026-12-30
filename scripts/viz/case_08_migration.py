@@ -48,7 +48,7 @@ def rollout():
         ax.text(a, v + 3, t, ha="right", fontweight="bold")
     ax.text(47, 60, "reported in June 2026:\nover 80%", ha="right", fontsize=10.5, fontweight="bold")
     ax.set_xticks((0, 14, 28, 45), ("17 Nov 2025", "1 Dec", "15 Dec", "1 Jan 2026")); ax.set_ylim(0, 72); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
-    K.save(fig, "charts/move-rollout.svg", SL + ", slides 32 (the plan) and 34, read by eye.", "Share of traffic on the new engine", "10% by 21 November, 20% by 5 December, 50% by mid December, over 80% by June 2026")
+    K.save(fig, "charts/move-rollout.svg", SL + ", slides 32 (the plan) and 34, read by eye.", "Planned share of traffic on the new engine", "Plan: 10% by 21 November 2025, 20% by 5 December, 50% by mid December. Reported in June 2026: over 80%")
 
 
 def sixty():

@@ -52,7 +52,7 @@ def spread():
 
 
 def misjudged():
-    CC.hbars("charts/experts-misjudged.svg", "A specialist was thirty times too low", "Written tokens a second for one server with eight H800", [("A seller's estimate, February 2025", 100e9 / 4000 / 86400, C.BAD), ("DeepSeek's average day, March 2025", 168e9 / 226.75 / 86400, C.GOOD)], "Source: press reports on Luchen's founder, grade E; DeepSeek Day 6, grade C. Our division: 100 billion tokens on 4,000 servers; 168 billion on 226.75.", fmt="{:,.0f}", left=.36, h=2.6)
+    CC.hbars("charts/experts-misjudged.svg", "A specialist was at least thirty times too low", "Written tokens a second for one server with eight H800", [("A seller's estimate, February 2025", 100e9 / 4000 / 86400, C.BAD), ("DeepSeek's average day, March 2025", 168e9 / 226.75 / 86400, C.GOOD)], "Source: press reports on Luchen's founder, grade E; DeepSeek Day 6, grade C. Our division: 100 billion tokens on 4,000 servers, the lower number in the estimate; 168 billion on 226.75.", fmt="{:,.0f}", left=.36, h=2.6)
 
 
 def money():

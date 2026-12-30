@@ -84,7 +84,7 @@ Also done: 9 interactive pages of 14, 18 animations of 24, 7 labs of 8.
 
 ## Independent reviews
 
-**Session 5, the new pages.** Three reviewers who had not seen the drafting notes checked the 21 pages on 30 December 2026, seven each. They reported 110 material errors: 29 on stories 1 to 7, 38 on stories 8 to 12 with cases 3 and 8, and 43 on the other cases. All were fixed in the same session. The largest changes:
+**Session 5, the new pages.** Three reviewers who had not seen the drafting notes checked the 21 pages on 30 December 2026, seven each. They reported 110 material errors: 29 on stories 1 to 7, 38 on stories 8 to 12 with cases 3 and 8, and 43 on the other cases. All were addressed in the same session. The largest changes:
 
 - **2.19.6:** every call had been priced as one cheaper model, without saying so. At the prices of the models used, the cache saves 6.2 times, not 8.5, and cached text is still the largest part of the bill.
 - **2.19.7:** "the answer changes with the speed" compared two ladders with different steps. Counted alike, SGLang's path and the outside test nearly agree (11 and 14 times).
@@ -95,7 +95,7 @@ Also done: 9 interactive pages of 14, 18 animations of 24, 7 labs of 8.
 - **2.18.2 and 2.18.5:** a wrong cause for the rival's weak result, and the better half of a table shown as the whole.
 - **2.18.1:** most of the hundredfold shrinking does not come from the two ideas in the story, but from storing notes in fewer layers.
 
-RECHECK_SLOT
+**A second check of the fixes.** A fourth reviewer then checked all 110. Of these, 99 were right, nine were incomplete and two had brought a new error. It also found three problems elsewhere, two of them in the README. All of these were corrected. Nobody has checked this last round.
 
 **Session 5, Part 2 as a whole.** Two more reviewers read the pages from Sessions 2 to 4 again. One checked whether the 62 fixes of Session 4 were right: 53 were, five were partly right, three had brought a new error, and one had not been made. The other read Part 2 as one book and found 28 contradictions and errors between pages. All were corrected in this session.
 
@@ -153,7 +153,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 | revenue.csv | 39 | 40 | |
 | deals.csv | 28 | 50 | |
 | benchmarks.csv | 1,291 | 200 | Target passed |
-| milestones.csv | 718 | 120 | Target passed |
+| milestones.csv | 719 | 120 | Target passed |
 | curves.csv | 1,008 | | Measured speed-against-throughput points, mostly InferenceX. Output is divided by all GPUs, also in split runs |
 | workloads.csv | 261 | | Traffic shapes with population and period |
 | models.csv | 11 | | Configurations and cache sizes of open models |
@@ -174,7 +174,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 
 ## Ready for Session 6
 
-- **3.0, the history of engines:** much of it stands in the stories. Use 2.18.2 (Orca, TGI), 2.18.4 (vLLM), 2.18.7 (SGLang), 2.18.10 (expert models in vLLM and SGLang) and `data/milestones.csv`, which now holds 718 rows.
+- **3.0, the history of engines:** much of it stands in the stories. Use 2.18.2 (Orca, TGI), 2.18.4 (vLLM), 2.18.7 (SGLang), 2.18.10 (expert models in vLLM and SGLang) and `data/milestones.csv`, which now holds 719 rows.
 - **3.2 to 3.7, deep dives:** pinned source code for the main engines is listed in `data/frameworks.csv`. Clone it again; nothing from this session's container survives. Page 3.1 is the pattern. Rack results for vLLM and SGLang are taken apart in case 2.19.7. Facts on engine moves are in case 2.19.8.
 - **3.17, the tiny engine:** use the same five ideas in the same order as the stories: batching, paging, reuse, chunking, guessing.
 - **Check first:** SGLang after 1.0.1, vLLM after 0.36.0, TensorRT-LLM after 1.3, and whether GPT-Ada's kernels can be repeated by then.

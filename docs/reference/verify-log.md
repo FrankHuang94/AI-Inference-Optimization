@@ -34,7 +34,7 @@ Covers the twelve stories (2.18), the nine new case studies (2.19) and the revie
 
 - **The rack: least or most?** Card 2.10 and page 2.17 said that the rack explained the least of a famous gain. That holds at about 10 tokens a second for each user, after the experts had been spread over ordinary servers. An outside test at 45 tokens a second counts rack, split and spreading as one step, and it is the largest (case 2.19.7). Counted alike, the two give 11 and 14 times.
 - **Character.AI, 13.5 or 13.0 times:** two posts of one day. And "without regressing quality" (2024) against a "measurable, negative impact" (2025).
-- **Quality of one shared head:** no loss (AlphaCode, PaLM), a small one (Google 2019, Meta), a large one (DeepSeek at 7 billion weights).
+- **Quality of one shared head:** no loss (AlphaCode, PaLM), a small one (Google 2019), a clear one (Meta), a large one (DeepSeek at 7 billion weights).
 - **vLLM and FlashAttention:** the release notes point to v0.4.1, the tagged code to v0.4.0. We use the code.
 - **Cost of paging:** 20% to 26% (paper), 5% to 10% (an author's slides of 2025), up to 2.8 times slower than FlashAttention-2 (a rival paper). Different kernels and years.
 - **Splitwise "now part of vLLM"** (Microsoft, January 2024): the code history shows that it was never merged.

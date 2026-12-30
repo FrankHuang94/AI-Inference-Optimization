@@ -40,17 +40,17 @@ In the open, they had not missed it. They had no use for it.
 
 **Figure 3. The cure was printed in 2017. No public service showed it at work for eight years.** Source: papers and tagged code, 2017 to 2025; the reading is ours.
 
-**Google's papers went another way.** The Switch paper of 2021 calls serving such models inconvenient. Its remedy was to shrink the expert model into a small ordinary one. Google's [GLaM](https://arxiv.org/abs/2112.06905) paper adds the reason: more machines raise the cost, above all when few people use the model. Google did run an expert model for the public from [February 2024](https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/), Gemini 1.5. It has not said how.
+**Google's papers went another way.** The Switch paper of 2021 calls serving such models inconvenient. Its remedy was to shrink the expert model into a small ordinary one. Google's [GLaM](https://arxiv.org/abs/2112.06905) paper adds the reason: more machines raise the cost, above all when few people use the model. In [February 2024](https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/) Google announced an expert model of its own, Gemini 1.5, at first for a limited group of customers. It has not said how it serves it.
 
 **There was little to serve.** The first popular open expert model, Mixtral, came in December 2023, and it fits into one server.
 
 **The open engines went the wrong way.** In December 2023 vLLM placed whole experts on different chips, but let every token run through every expert. That saved nothing. Seven weeks later it cut each expert across all chips instead. The right method returned in version 0.8, in March 2025.
 
-**Specialists misjudged the cost.** In February 2025 the founder of a Chinese seller, Luchen, [estimated](https://m.huxiu.com/article/4082898.html) that 100 billion written tokens a day would need 4,000 servers.
+**Specialists misjudged the cost.** In February 2025 the founder of a Chinese seller, Luchen, [estimated](https://m.huxiu.com/article/4082898.html) that 100 billion written tokens a day would need 4,000 to 5,000 servers.
 
 ![Bar chart of written tokens a second for one server: a seller's estimate 289, DeepSeek's average day 8,575.](../../assets/charts/experts-misjudged.svg)
 
-**Figure 4. A specialist was thirty times too low.** Source: press reports, February and March 2025, grade E; DeepSeek, March 2025, grade C.
+**Figure 4. A specialist was at least thirty times too low.** Source: press reports, February and March 2025, grade E; DeepSeek, March 2025, grade C.
 
 The founder had a point about spare capacity: a steady service cannot run full all day. DeepSeek's layout, code and traffic were all different, and no source divides the gap between them.
 
@@ -83,7 +83,7 @@ Cutting every expert across all chips is *not* obsolete. It still wins when few 
 
 ## Who made money
 
-![Three boxes. Buyers: rivals cut prices by up to 97% fifteen days after DeepSeek-V2. NVIDIA sells 72-chip racks with expert models as the reason. Luchen ended its DeepSeek service.](../../assets/svg/experts-money.svg)
+![Three boxes. Buyers: fifteen days after DeepSeek-V2 a rival cut one price by 97%. NVIDIA sells 72-chip racks with expert models as the reason. Luchen ended its DeepSeek service.](../../assets/svg/experts-money.svg)
 
 **Figure 6. Buyers gained first. How much NVIDIA gained is not public.** Source: press and company statements, 2024 and 2025, grades D and E.
 

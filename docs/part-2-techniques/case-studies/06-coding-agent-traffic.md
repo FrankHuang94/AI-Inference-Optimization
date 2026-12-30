@@ -60,7 +60,7 @@ Even one minute saves three quarters. From 5 minutes to one hour, the bill falls
 
 | Claim | Conditions | Grade |
 |---|---|---|
-| 95.6% of all input came from the cache | 52 people, two tools, September 2025 to July 2026, as billed | A |
+| 95.6% of all input came from the cache | 52 people, two tools, September 2025 to July 2026, as recorded in the logs | A |
 | 8.5 times lower cost over all sessions, 4.8 times for the middle one | As if all calls had used one model at $2.00; December 2026 | A for tokens; the cost is a model |
 | 6.2 times lower cost over all sessions | List prices, December 2026, of the models used; surcharges for long prompts left out | A for tokens; the cost is a model |
 | Cost under five lifetimes | Our replay with one simple rule | Model |

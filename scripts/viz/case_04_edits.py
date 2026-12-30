@@ -47,7 +47,7 @@ def baseline():
 def life():
     P, E, X, M = C.COMPUTE, C.GOOD, C.BAD, C.MONEY
     column_timeline("svg/edit-life.svg", "Invented, famous, copied, and less needed", "Blue: paper. Green: product. Orange: money. Red: replaced or ended.", "Timeline from June 2021 to January 2027.",
-                    [("ms-sd-sad21", "The same loop, for grammar", P), ("e04-ms-apply24", "Cursor: 1,000 tokens a second", E), ("e04-ms-fwapi24", "Fireworks opens it to others", E), ("e04-ms-predicted24", "OpenAI: Predicted Outputs", E), ("e04-ms-zeta25", "Zed uses it, too", E), ("e04-ms-gpt41-25", "GPT-4.1 learns to write changes", X),
+                    [("ms-sd-sad21", "The same loop, for grammar", P), ("e04-ms-apply24", "Cursor: 1,000 tokens a second", E), ("e04-ms-fwapi24", "Fireworks opens a simpler form", E), ("e04-ms-predicted24", "OpenAI: Predicted Outputs", E), ("e04-ms-zeta25", "Zed uses it, too", E), ("e04-ms-gpt41-25", "GPT-4.1 learns to write changes", X),
                      ("e04-ms-sr25", "Cursor adds search and replace", X), ("e04-ms-spacex26", "SpaceX completes the purchase of Cursor", M), ("e04-ms-predend26", "OpenAI announces the end of its version", X)],
                     "Source: data/milestones.csv: papers, posts, changelogs and filings, 2021 to 2026.")
 

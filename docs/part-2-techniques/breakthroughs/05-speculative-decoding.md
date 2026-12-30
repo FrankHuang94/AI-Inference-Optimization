@@ -86,7 +86,7 @@ We found no sign that any author of the papers from 2018 to 2022 earned directly
 
 - **Better guessers.** New ones propose a whole block of words at once ([card 2.7](../cards/2.07-speculative-decoding.md)).
 - **Guessing by load.** The engine guesses more when the server is quiet and stops when it is full.
-- **The input as the guesser**, when text is mostly copied. [Case 2.19.4](../case-studies/04-cursor-fireworks-speculative-edits.md) tells how that won and lost.
+- **The input as the guesser**, when text is mostly copied. [Case 2.19.4](../case-studies/04-cursor-fireworks-speculative-edits.md) tells how that won, and why it is needed less today.
 
 ## The semiconductor comparison
 

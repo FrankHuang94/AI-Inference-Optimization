@@ -60,6 +60,7 @@ def figure(title, sub="", w=9.6, h=5.0, top=.80, bottom=.17, left=.09, right=.96
 
 def save(fig, rel, source, title, desc):
     """Save as SVG with a source line, a <title> and a <desc> for screen readers. Fails if text is clipped or overlaps."""
+    desc = desc.replace("\\$", "$")         # the backslash is for matplotlib only
     fig.set_dpi(72)                          # one pixel is one point, as in the saved file
     W, H = fig.get_size_inches() * 72
     src = fig.text(.03, .02, "", fontsize=8, color=C.INK3, va="bottom", linespacing=1.35)

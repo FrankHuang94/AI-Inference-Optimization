@@ -49,13 +49,13 @@ Who found it, why others had missed it, and who earned the money.
 
 | Story | In one line |
 |---|---|
-| [Shrinking attention memory](docs/part-2-techniques/breakthroughs/01-attention-memory.md) | Two ideas, five years apart, made a model's notes a hundred times smaller |
+| [Shrinking attention memory](docs/part-2-techniques/breakthroughs/01-attention-memory.md) | Share the notes, compress them, then store them in only a few layers |
 | [Continuous batching](docs/part-2-techniques/breakthroughs/02-continuous-batching.md) | Let requests join and leave after every word |
 | [FlashAttention](docs/part-2-techniques/breakthroughs/03-flashattention.md) | The slow part was moving numbers, not multiplying them |
 | [PagedAttention and vLLM](docs/part-2-techniques/breakthroughs/04-pagedattention.md) | An idea from operating systems of the 1960s |
 | [Speculative decoding](docs/part-2-techniques/breakthroughs/05-speculative-decoding.md) | Published with open code in 2018, and almost unused for four years |
-| [Low-precision inference](docs/part-2-techniques/breakthroughs/06-low-precision.md) | From 32 bits to 4 |
-| [RadixAttention and cached prices](docs/part-2-techniques/breakthroughs/07-radixattention.md) | How a data structure became a line on the price list |
+| [Low-precision inference](docs/part-2-techniques/breakthroughs/06-low-precision.md) | From 16 bits to 4, by three groups with three motives |
+| [RadixAttention and cached prices](docs/part-2-techniques/breakthroughs/07-radixattention.md) | Engines stopped throwing notes away, and old text got its own price |
 | [Splitting prefill from decode](docs/part-2-techniques/breakthroughs/08-prefill-decode-split.md) | Two jobs that disturb each other |
 | [The cache as the center](docs/part-2-techniques/breakthroughs/09-mooncake.md) | What a chat service learned from breaking down |
 | [Giant expert models on a rack](docs/part-2-techniques/breakthroughs/10-giant-moe.md) | Why huge models became cheap to run |

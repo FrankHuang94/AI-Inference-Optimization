@@ -86,7 +86,7 @@ def others():
                 [("Feb 2024", "OpenAI, ChatGPT", "Nonsense for about 16 hours after a change for users. Kernels gave wrong numbers on some GPU setups", "Not told"),
                  ("Oct 2025", "OpenAI, Codex", "Weeks of complaints. No single large cause found; one bug switched the language in mid-answer", "Under 0.25% of sessions"),
                  ("Apr 2026", "Z.ai, GLM-5", "Two machines wrote to the same notes when reading and writing were split. Another request used notes before they had arrived", "About 0.1% of requests, then under 0.03%")],
-                "Source: OpenAI status page and public report; Z.ai, 30 April 2026. Company accounts, grade C.", heads=("When", "Who", "What happened", "Share hit"), cols=(92, 160, 432, 220), last=False)
+                "Source: OpenAI status page and public report; Z.ai, 30 April 2026. Company accounts, grade C; the shares, grade D.", heads=("When", "Who", "What happened", "Share hit"), cols=(92, 160, 432, 220), last=False)
 
 
 if __name__ == "__main__":

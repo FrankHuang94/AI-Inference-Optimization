@@ -25,7 +25,7 @@ def before_after():
 
 
 def misses():
-    near_misses("svg/flash-near-misses.svg", "Two camps, each with half of the answer", "What people tried before May 2022", "Table: approximations from 2019, NVIDIA's joined kernel of 2021, Google's low-memory form, and FlashAttention.",
+    near_misses("svg/flash-near-misses.svg", "Two camps, each with half of the answer", "What people tried before May 2022", "Table: a trick by two NVIDIA engineers of May 2018, approximations from 2019, NVIDIA's joined kernel of 2021, Google's low-memory form, and FlashAttention.",
                 [("May 2018", "NVIDIA, two engineers", "A row of scores worked through piece by piece", "Not used for attention in tiles"), ("2019 to 2022", "Dozens of papers on shortcuts", "Fewer calculations, by skipping pairs of words", "Many ran no faster, and answers changed"), ("April 2021", "NVIDIA, joined kernel", "All of attention in one program for the chip", "Stopped at 512 tokens; kept the table for training"), ("Oct 2021", "Scatterbrain, Stanford", "Three of the later authors mix two shortcuts", "Still an approximation"),
                  ("Dec 2021", "Google, low-memory attention", "No full table is needed", "Not written for the chip's tiny memory"), ("May 2022", "FlashAttention, Stanford and Buffalo", "Joined kernel plus tiles, exact, for long texts and training", "Code on the first day")],
                 "Source: papers and code history in data/milestones.csv; the paper's own list of earlier work. The last column is our reading.")

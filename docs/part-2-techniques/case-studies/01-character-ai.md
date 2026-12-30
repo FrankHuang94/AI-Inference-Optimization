@@ -58,7 +58,7 @@ The first three had to be decided *before* the model was trained. That is the re
 | Less than one cent for an hour of conversation | How an hour is counted | D |
 | Computing cost $13.8 million a month, late 2024 | Training and serving are not split | A, sworn |
 
-**An outside team tested two of the three steps.** Within three months engineers, most of them at Databricks, trained [small models](https://arxiv.org/abs/2409.15012) with windows and shared layers. On long texts one was 1.95 times faster on the same chip (grade C). It equaled the plain model on common sense and knowledge, and lost on reading comprehension.
+**An outside team tested two of the three steps.** About three months later engineers, most of them at Databricks, trained [small models](https://arxiv.org/abs/2409.15012) with windows and shared layers. On long texts one was 1.95 times faster on the same chip (grade C). It equaled the plain model on common sense and knowledge, and lost on reading comprehension.
 
 **The company corrected itself.** In June 2024 it wrote that the smaller notes came without a loss of quality. In [November 2025](https://blog.character.ai/inside-kaiju-building-conversational-models-at-scale/) it wrote that a single shared head has a "measurable, negative impact" on some general tests, and that its own team had seen it too. It had judged the saving worth it. For chats with invented characters that may well be right.
 
@@ -131,5 +131,5 @@ The nearest semiconductor comparison is a chip company with its own factory that
 - [D] Character.AI (2024-06-20). Short version. <https://blog.character.ai/optimizing-ai-inference-at-character-ai/>
 - [C] Character.AI (2025-11-07). Inside Kaiju. <https://blog.character.ai/inside-kaiju-building-conversational-models-at-scale/>
 - [A] Declaration of the chief executive (2026-10-13), case 26-11603. <https://cases.stretto.com/public/x936/14939/PLEADINGS/1493910132680000000119.pdf>
-- [C] Rajput et al. (2024-09-18). MixAttention. <https://arxiv.org/abs/2409.15012>
+- [C] Rajput et al. (2024-09-23). MixAttention. <https://arxiv.org/abs/2409.15012>
 - [B] Google (2025-03-25). Gemma 3. <https://arxiv.org/abs/2503.19786>

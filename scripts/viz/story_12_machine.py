@@ -26,8 +26,8 @@ def before_after():
 
 
 def older():
-    near_misses("svg/machine-near-misses.svg", "Machines have searched for fast code since 1987", "What each step could and could not do", "Table: superoptimizer 1987, ATLAS 1997, AlphaTensor 2022, FunSearch December 2023, AlphaEvolve May 2025.",
-                [("1987", "Massalin, Columbia: superoptimizer", "Tries every short program", "Stops at a dozen instructions"), ("1997", "ATLAS, Tennessee", "Measures many settings and keeps the best", "Only settings that a person has foreseen"), ("Oct 2022", "Google DeepMind, AlphaTensor", "Finds new ways to multiply tables of numbers", "Built for that one problem"), ("Dec 2023", "Google DeepMind, FunSearch", "A language model writes programs, a checker scores them", "Aimed at mathematics"), ("May 2025", "Google DeepMind, AlphaEvolve", "The same loop for whole programs", "Ran in production, one kernel 23% faster")],
+    near_misses("svg/machine-near-misses.svg", "Machines have searched for fast code since 1987", "What each step could and could not do", "Table: superoptimizer 1987, ATLAS 1997, Lehman and Stanley June 2022, AlphaTensor October 2022, FunSearch December 2023, AlphaEvolve May 2025.",
+                [("1987", "Massalin, Columbia: superoptimizer", "Tries every short program", "Stops at a dozen instructions"), ("1997", "ATLAS, Tennessee", "Measures many settings and keeps the best", "Only settings that a person has foreseen"), ("June 2022", "Lehman, Stanley and others", "A language model changes programs, a test keeps the good ones", "Not aimed at fast code"), ("Oct 2022", "Google DeepMind, AlphaTensor", "Finds new ways to multiply tables of numbers", "Built for that one problem"), ("Dec 2023", "Google DeepMind, FunSearch", "A language model writes programs, a checker scores them", "Aimed at mathematics"), ("May 2025", "Google DeepMind, AlphaEvolve", "The same loop for whole programs", "Ran in production, one kernel 23% faster")],
                 "Source: papers and company posts, rows c216-ms and h-alphaevolve25 in data/milestones.csv. The last column is our reading.")
 
 
@@ -43,10 +43,10 @@ def cheats():
 
 def spread():
     P, E, X, M = C.COMPUTE, C.GOOD, C.BAD, C.MONEY
-    column_timeline("svg/machine-timeline.svg", "Three years from a curiosity to a rival of the experts", "Blue: paper. Green: in use. Red: found to be wrong. Orange: money.", "Timeline from December 2023 to December 2026.",
-                    [("c216-ms-funsearch23", "FunSearch", P), ("c216-ms-kernelbench25", "KernelBench", P), ("c216-ms-sakana25", "Sakana's agent cheats", X), ("h-alphaevolve25", "AlphaEvolve at Google", E), ("b12-ms-gcsk25", "Money for Standard Kernel", M), ("c216-ms-kernelevolve25", "Meta uses it for ads", E),
+    column_timeline("svg/machine-timeline.svg", "Four years from a curiosity to a rival of the experts", "Blue: paper. Green: in use. Red: found to be wrong. Orange: money.", "Timeline from December 2023 to December 2026.",
+                    [("c216-ms-elm22", "A language model changes programs", P), ("c216-ms-funsearch23", "FunSearch", P), ("c216-ms-kernelbench25", "KernelBench", P), ("c216-ms-sakana25", "Sakana's agent cheats", X), ("h-alphaevolve25", "AlphaEvolve at Google", E), ("b12-ms-gcsk25", "Money for Standard Kernel", M), ("c216-ms-kernelevolve25", "Meta uses it for ads", E),
                      ("b12-ms-okc26", "2,000 people and their agents compete", E), ("b12-ms-megadel26", "Together deletes its giant kernels", X), ("vllm-m36", "OpenAI's GPT-Ada previewed", E), ("b12-ms-kda26", "KDA: agents with open code", P), ("b12-ms-ergo26", "vLLM extends its path to a second model", E)],
-                    "Source: data/milestones.csv: papers, company posts and code history, 2023 to 2026.")
+                    "Source: data/milestones.csv: papers, company posts and code history, 2022 to 2026.")
 
 
 def contest():

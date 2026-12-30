@@ -60,7 +60,7 @@ Three things are easy to miss.
 
 ![Bars of all tokens a second for each chip: H200 server 271, B200 server 491, GB200 rack 3,850, the same in 4 bits 6,712, GB300 rack 6,951. Steps 1.8, 7.8, 1.7 and 1.0 times.](../../assets/charts/rack-ladder.svg)
 
-**Figure 3. Here the rack step was the largest, because it also contains the split and the spreading.** Source: InferenceX, January and February 2026, grades A and B.
+**Figure 3. Here the rack step was the largest, because it also contains the split and the spreading.** Source: InferenceX, January to March 2026, grades A and B.
 
 **Counted the same way, the two ladders nearly agree.** For chip, split, spreading and rack together SGLang's path gives 5.2 × 2.18 = 11 times, and the outside test 1.8 × 7.8 = 14.
 

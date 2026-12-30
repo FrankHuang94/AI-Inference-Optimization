@@ -51,7 +51,7 @@ def missing():
 
 def causes():
     assert sum(v for _, v in M.CAUSES) == int(CC.bench("e10-bm-aa-count-dec")["throughput"].split()[0])
-    CC.hbars("charts/seller-causes.svg", "When a seller falls behind, it is rarely the number format", "First cause named for the 24 of 151 endpoints that scored below the reference", [(a, v, C.BAD if v > 2 else C.WAIT) for a, v in M.CAUSES] + [("Number format", 0, C.WAIT)], "Source: notes on Artificial Analysis's pages, 30 December 2026, grade A; sorted by this repo. An outside tester cannot see the format directly.", left=.36)
+    CC.hbars("charts/seller-causes.svg", "When a seller falls behind, it is rarely the number format", "First cause named for the 24 of 151 endpoints that scored below the reference", [(a, v, C.BAD if v > 2 else C.WAIT) for a, v in M.CAUSES] + [("Number format", 0, C.WAIT)], "Source: notes on Artificial Analysis's pages, 30 December 2026, grade B; sorted by this repo. An outside tester cannot see the format directly.", left=.36)
 
 
 def need():
