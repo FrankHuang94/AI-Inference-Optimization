@@ -3,7 +3,11 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import palette as C
+import chartkit as K
+import card_charts as CC
+from card_trees import tree
 from svgkit import SVG
+from timeline import column_timeline
 
 
 def before_after():
@@ -48,5 +52,78 @@ def animation():
     s.save("anim/aiw-search.svg")
 
 
+def timeline():
+    P, E, X, O = C.COMPUTE, C.GOOD, C.BAD, C.MONEY
+    column_timeline("svg/aiw-timeline.svg", "Machines have tuned code since 1987. The tester made it trustworthy, most of the time", "Blue: paper. Green: in an open engine. Orange: company. Red: found to be wrong.",
+                    "Timeline of machine-written code from 1987 to December 2026.",
+                    [("c216-ms-superopt87", "A program searches for shorter programs", P), ("c216-ms-atlas97", "ATLAS tunes by timing", P), ("c216-ms-alphatensor22", "AlphaTensor finds new methods", P), ("c216-ms-funsearch23", "Language model plus scorer", P), ("c216-ms-kernelbench25", "KernelBench: 250 tasks", P),
+                     ("c216-ms-sakana25", "Sakana's agent cheated the test", X), ("h-alphaevolve25", "Google: AlphaEvolve", O), ("c216-ms-kernelevolve25", "Meta uses it for ads", O), ("c216-ms-cursor26", "Cursor: 235 kernels in 3 weeks", O), ("c216-ms-contract26", "Audit: 39.5% are broken", X),
+                     ("c216-ms-vllm033", "First such path in vLLM", E), ("c216-ms-tkcc26", "Together tunes live models", O), ("c216-ms-unsafe26", "NVIDIA: 5.9% are unsafe", X), ("vllm-m36", "GPT-Ada tops InferenceX", O), ("c216-ms-ada-norepro26", "Its reproduce option is removed", X)],
+                    "Source: data/milestones.csv: papers, tagged code and company posts, 1987 to 2026.")
+
+
+def family():
+    tree("svg/aiw-family-tree.svg", "Five things that a machine may change, from safe to bold", "Each row gives the machine more freedom. The last box says where it stands in December 2026",
+         "Five branches. Settings: common. One kernel: common. A whole model's path: in production at a few firms. Keep tuning live: new. A whole engine: research.",
+         [("Settings", [("1997", "ATLAS"), ("May 2025", "AlphaEvolve")], "good", "common, and the safest"),
+          ("One kernel", [("Feb 2025", "KernelBench"), ("Dec 2025", "KernelEvolve"), ("April 2026", "Cursor")], "good", "common"),
+          ("One model's path", [("Aug 2026", "Baseten"), ("Nov 2026", "Kimi K3 in vLLM"), ("Dec 2026", "GPT-Ada")], "new", "in use at a few firms"),
+          ("Keep tuning live", [("Nov 2026", "Together")], "new", "new"),
+          ("A whole engine", [("May 2026", "VibeServe"), ("Dec 2026", "WeaveLayer")], "wait", "research")],
+         "Source: papers, tagged code and company posts in data/milestones.csv, rows c216.")
+
+
+def insight():
+    CC.hbars("charts/aiw-feedback.svg", "Test results doubled the success, not a better model", "Percent of kernel-writing tasks solved correctly by the same model, DeepSeek R1", [("First try", K.bench("c216-bm-kb-first"), C.WAIT), ("After ten rounds with test results", K.bench("c216-bm-kb-tenth"), C.GOOD)],
+             "Source: KernelBench (arXiv 2502.10517), table 1, level 2, February 2025, grade B.", fmt="{:.0f}%", left=.33, h=2.8)
+
+
+def worked():
+    p = [("Join three\nmultiplications", "fuse"), ("Combine\nscales once", "scales"), ("Absorb an\naddition", "bias"), ("Join two\nsmall steps", "norm"), ("Keep a\nfixed result", "cache"), ("Faster\nkernels", "kernels")]
+    fig, ax = K.figure("Most of the gain came from removing work, not from faster kernels", "Percent of the original step saved by each change. Qwen-Image at Baseten, 245.6 to 141.8 ms", h=4.4, left=.05, right=.97, bottom=.2)
+    v = [K.bench("c216-bm-bt-" + k) for _, k in p]
+    ax.bar(range(6), v, width=.6, color=[C.GOOD] * 5 + [C.COMPUTE])
+    for i, q in enumerate(v): ax.text(i, q + .35, f"{q:.1f}", ha="center", fontweight="bold")
+    ax.set_xticks(range(6), [n for n, _ in p], fontsize=9.5); ax.set_ylim(0, 18.5); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False); ax.text(5.4, 16.6, f"removing or joining work: {sum(v[:5]):.1f}\nfaster kernels: {v[5]:.1f}", ha="right", fontsize=11, fontweight="bold", va="center")
+    K.save(fig, "charts/aiw-worked.svg", "Source: Baseten, 29 August 2026, B300, 8-bit, grade D: engine version not stated.", "Where the gain came from", "; ".join(f"{n.replace(chr(10), ' ')}: {q} percent" for (n, _), q in zip(p, v)))
+
+
+def shrink():
+    g = lambda i: K.bench(i, "gain_x"); r = [("Outside test, 11 models", g("c216-bm-fk-kernel"), g("c216-bm-fk-e2e-best")), ("Cursor, Llama 3.1 8B", g("c216-bm-cursor-gqa-kernel"), g("c216-bm-cursor-gqa-ttft"))]
+    fig, ax = K.figure("A fast kernel is a small part of a fast server", "Gain of the kernel alone, and gain of the whole model", h=3.9, left=.25, bottom=.1, top=.72, right=.95)
+    for k, (n, a, b) in enumerate(r[::-1]):
+        for d, v, c in ((.19, a, C.COMPUTE), (-.19, b, C.GOOD)): ax.barh(k + d, v, height=.34, color=c); ax.text(v + .08, k + d, f"{v:.2f}×", va="center", fontweight="bold")
+    ax.axvline(1, color=C.INK2, lw=1.3, ls=(0, (6, 4))); ax.set_yticks(range(2), [q[0] for q in r[::-1]]); ax.set_xlim(0, 7.6); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
+    fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=l) for c, l in ((C.COMPUTE, "the kernel alone"), (C.GOOD, "the whole model"))], loc="upper left", bbox_to_anchor=(.02, .84), ncols=2, fontsize=10)
+    K.save(fig, "charts/aiw-shrink.svg", "Source: FastKernels (arXiv 2605.23215), December 2026, grade B, best agent; Cursor, April 2026, grade D: engine version not stated.", "Kernel gain against whole-model gain", "; ".join(f"{n}: kernel {a:.2f} times, whole model {b:.2f} times" for n, a, b in r))
+
+
+def evidence():
+    CC.evidence("charts/aiw-evidence.svg", "The baseline and the load decide how large the gain looks", "Speed against the baseline named on the left. Letter is the evidence grade.",
+                [("One kernel", [("c216-bm-ako-moe-torch", "Expert block, against plain PyTorch"), ("c216-bm-ako-moe-expert", "Same kernel, against an expert's"), ("c216-bm-sakana-check", "Sakana's example, checked by users")]),
+                 ("", [("c216-bm-gptada-gb300-100", "GPT-Ada against best public, 100 tokens/s"), ("c216-bm-vllm-k3-tp16-b1", "vLLM, Kimi K3, 1 user"), ("c216-bm-tkcc-m31-tp8", "Together against best public, twice the chips"), ("c216-bm-vllm-k3-tp8-b64", "vLLM, Kimi K3, 64 users"), ("c216-bm-fk-e2e-worst", "Whole models, unluckiest set"), ("c216-bm-tkcc-topk", "A kernel tested on random data")])],
+                "Source: data/benchmarks.csv, 2025 and 2026. Loads differ; conditions are in the table on the page.", left=.4, log=True)
+
+
+def safety():
+    CC.hbars("charts/aiw-safety.svg", "Accepted does not mean correct", "Percent of kernels that had passed a benchmark's check and still failed a stricter one", [("NVIDIA: unsafe use of memory, 2,876 kernels", K.bench("c216-bm-pct-unsafe"), C.BAD), ("Outside audit: wrong results, 2,638 kernels", K.bench("c216-bm-pct-broken"), C.BAD)],
+             "Source: arXiv 2612.06798, December 2026, and Shah and Shrestha, August 2026, both grade B. Two different sets.", fmt="{:.1f}%", left=.42, h=2.8)
+
+
+def share():
+    CC.hbars("charts/aiw-share.svg", "Much of the code of open engines now names an AI helper", "Percent of commits, November 2026", [(n, K.bench("c216-bm-share-" + k), C.COMPUTE if k != "trt" else C.WAIT) for n, k in (("vLLM", "vllm"), ("Dynamo", "dynamo"), ("SGLang", "sglang"), ("llama.cpp", "llamacpp"), ("TensorRT-LLM", "trt"))],
+             "Source: our count on each default branch. It measures disclosure, not skill or size: TensorRT-LLM tells agents not to add the mark.", fmt="{:.0f}%", left=.18)
+
+
+def case():
+    CC.hbars("charts/aiw-case.svg", "The faster the test, the more ideas get a chance", "Seconds before a new idea can be tested on a large model", [("Restart the engine", K.bench("c216-bm-tkcc-restart"), C.BAD), ("Swap code in a running engine", K.bench("c216-bm-tkcc-swap"), C.GOOD)],
+             "Source: Together AI (arXiv 2611.14681), table 1, November 2026, grade C. Swapping took 17 to 45 seconds; the bar shows the longest.", fmt="{:.0f} s", left=.29, h=2.8)
+
+
+def adoption():
+    CC.adoption("charts/aiw-adoption.svg", "From a public test to a main engine in twenty-one months", "Months after KernelBench, 14 February 2025",
+                [("c216-ms-kernelbench25", "KernelBench"), ("c216-ms-kernelevolve25", "At Meta"), ("c216-ms-vllm033", "In vLLM"), ("c216-ms-vllm-default26", "On by default,\none model, not\nyet released")], "Source: data/milestones.csv: paper, company post and tagged code, 2025 and 2026.")
+
+
 if __name__ == "__main__":
-    before_after(); animation()
+    before_after(); animation(); timeline(); family(); insight(); worked(); shrink(); evidence(); safety(); share(); case(); adoption()

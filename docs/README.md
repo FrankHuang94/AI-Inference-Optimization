@@ -31,7 +31,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 2. Optimization techniques
 
-18 of 40 pages written.
+20 of 40 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
@@ -52,8 +52,8 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 2.14 | [Multimodal and media generation](../docs/part-2-techniques/cards/2.14-multimodal-media.md) | draft | 4 |
 | 2.15 | [Structured output, tool calls and agent-specific optimization](../docs/part-2-techniques/cards/2.15-structured-output-agents.md) | draft | 4 |
 | 2.16 | [AI-written inference software](../docs/part-2-techniques/cards/2.16-ai-written-inference.md) | draft | 4 |
-| 2.17 | How techniques combine | planned | 4 |
-| 2.18.1 | Shrinking attention memory | planned | 5 |
+| 2.17 | [How techniques combine](../docs/part-2-techniques/2.17-how-techniques-combine.md) | draft | 4 |
+| 2.18.1 | [Shrinking attention memory](../docs/part-2-techniques/breakthroughs/01-attention-memory.md) | draft | 5 |
 | 2.18.2 | Continuous batching (Orca) | planned | 5 |
 | 2.18.3 | FlashAttention | planned | 5 |
 | 2.18.4 | PagedAttention and the birth of vLLM | planned | 5 |
