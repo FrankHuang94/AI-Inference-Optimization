@@ -2,6 +2,51 @@
 
 What we could not confirm, what conflicts, and what could not be opened. Newest session first.
 
+## Session 6, 30 December 2026
+
+Covers the history of the engines (3.0), the deep dives 3.2 to 3.7 and the tiny engine (3.17).
+
+### Claims used on a page with a caution
+
+| Page | Claim | Problem | How the page handles it |
+|---|---|---|---|
+| 3.0 | Eleven changes, one at a time (NVIDIA) | The post does not say whether "400%" means four or five times | Read as four; said under the picture; grade D |
+| 3.0 | Ten versions of vLLM on one chip | Small old model, number format not stated; two of the authors' reasons do not fit the tagged code | Grade C; their reasons are not repeated |
+| 3.0 | The start of DeepSeek's private engine | "Over a year" before April 2025 | "By April 2024" |
+| 3.0 | Why SGLang's downloads reached 507 million | One tool, 36 versions, 12.4 million times each; nobody explained it | "In our reading" |
+| 3.2 | RadixArk's share of the commits | 3% or 22%, depending on how private addresses are matched | The range is printed |
+| 3.2 | Meta saves more than half of its chips | No conditions | Grade D |
+| 3.2 | InferenceX pairs | Dates and recipes differ inside a pair | Three readings for each pair, and a caution |
+| 3.3 | Why NVIDIA deleted the compiler path and why NIM moved to vLLM | No reason published | Said on the page; our reading is marked |
+| 3.3 | One test of the compiled against the PyTorch path | A single case with a small model | Said on the page |
+| 3.4 | 98 seconds to the first word without a direct network path | NVIDIA's own figure, conditions not stated | Grade D |
+| 3.4 | Dynamo against plain engines | Every pair compares a split with no split, not only the software | Said in the caption and table |
+| 3.5 | Amazon's "70% more" is 0.85 for each chip | Holds only if one copy ran, which the post does not say | Said under the picture |
+| 3.5 | Employers of llm-d's contributors | 35% unknown | Said on the page |
+| 3.6 | vLLM and SGLang do not find each other's notes in LMCache 0.6.0 | Read in the code, not run on chips | `[VERIFY]` on the page |
+| 3.6 | Results for LMCache | Both outside studies used its old design, deleted since | "Three cautions" |
+| 3.7 | Red Hat's 44 times | Prompt lengths not stated; llama.cpp probably ran with one slot | Grade D, our reading marked |
+| 3.7 | 175,000 open Ollama servers | Press report of a scan | Grade E; a second, smaller count is given |
+| 3.17 | All seconds | One core of a shared cloud server; they vary between runs by a fifth or more | Middle of three runs; the text rests on counts |
+
+### Conflicts between sources
+
+- **Who took more, vLLM or SGLang?** Two of our own counts disagreed: 19 or 66 files in vLLM that name SGLang. The first had skipped the folder with kernels. We read the 66 one by one; one says that it is *not* a port. So 65, against 237 the other way.
+- **How much of SGLang do agents write?** LMSYS says most merged changes; 27% to 30% of commits carry a mark. No rule asks for the mark.
+- **The newer cache manager of TensorRT-LLM** is the default "for most model families" (release notes) or for 30 of 81 (code). The known models are among the 30.
+- **"Production" at IBM:** llm-d's post says so of the run with 3,000 agents; IBM's own post calls it a demonstration with benchmark traffic.
+- **Hugging Face and ggml:** the buyer writes "joining", the seller's site "acquired". No price.
+- **AI-written commits at llama.cpp in November:** 25.5% or 29.2%, by the list of names searched.
+- **Release dates** differ by up to two weeks between tags and the package index. We use the package index where both exist.
+
+### Could not open
+
+GitHub's web pages (issues, pull requests, release pages); NVIDIA's bulletin page (read from its mirror on GitHub); a post on TensorRT-LLM 1.0 on Medium; Pinterest's engineering post; two posts on LMCache's blog; Oracle's post on llm-d.
+
+### Not found
+
+A reason for the end of Dynamo's cache manager, of SGLang's queue order, of NVIDIA's compiler path, or of FasterTransformer, TorchServe and DeepSpeed-MII. Revenue of RadixArk, Tensormesh, or for llm-d and Dynamo. A survey of companies by engine. An outside test of LMCache's new server, of llm-d against Dynamo with repeated prompts, or of Dynamo on AMD chips.
+
 ## Session 5, 30 December 2026
 
 Covers the twelve stories (2.18), the nine new case studies (2.19) and the review of Part 2.
