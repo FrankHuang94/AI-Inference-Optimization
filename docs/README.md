@@ -31,7 +31,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 2. Optimization techniques
 
-13 of 40 pages written.
+15 of 40 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
@@ -44,8 +44,8 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 2.6 | [Quantization and number formats](../docs/part-2-techniques/cards/2.06-quantization.md) | finished | 3 |
 | 2.7 | [Speculative decoding and multi-token prediction](../docs/part-2-techniques/cards/2.07-speculative-decoding.md) | finished | 1 |
 | 2.8 | [Splitting prefill from decode](../docs/part-2-techniques/cards/2.08-prefill-decode-split.md) | finished | 3 |
-| 2.9 | Serving mixture-of-experts models | planned | 4 |
-| 2.10 | Parallelism and rack-scale serving | planned | 4 |
+| 2.9 | [Serving mixture-of-experts models](../docs/part-2-techniques/cards/2.09-moe-serving.md) | draft | 4 |
+| 2.10 | [Parallelism and rack-scale serving](../docs/part-2-techniques/cards/2.10-parallelism-rack-scale.md) | draft | 4 |
 | 2.11 | Scheduling and cache-aware routing | planned | 4 |
 | 2.12 | [Model routing, cascades and smaller models](../docs/part-2-techniques/cards/2.12-model-routing-cascades.md) | draft | 4 |
 | 2.13 | [Pruning, sparsity and distillation](../docs/part-2-techniques/cards/2.13-pruning-sparsity-distillation.md) | draft | 4 |

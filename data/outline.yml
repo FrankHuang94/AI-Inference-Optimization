@@ -153,7 +153,7 @@ pages:
   path: docs/part-2-techniques/cards/2.09-moe-serving.md
   target_words: 2800
   session: 4
-  status: planned
+  status: draft
 - id: '2.10'
   part: 2
   type: technique_card
@@ -161,7 +161,7 @@ pages:
   path: docs/part-2-techniques/cards/2.10-parallelism-rack-scale.md
   target_words: 2800
   session: 4
-  status: planned
+  status: draft
 - id: '2.11'
   part: 2
   type: technique_card
