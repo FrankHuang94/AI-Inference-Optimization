@@ -1,10 +1,10 @@
 # Progress
 
-**Last session:** 4 (30 December 2026) · **State:** Parts 0 and 1, page 2.0, all sixteen technique cards, page 2.17 and the audit are finished; the four samples are approved · **Data refreshed:** 30 December 2026
+**Last session:** 5 (30 December 2026) · **State:** Parts 0, 1 and 2 and the audit are finished; the four samples are approved · **Data refreshed:** 30 December 2026
 
 ## Exact next step
 
-**Merge the Session 4 pull request into `main`, then start Session 5:** the breakthrough stories (2.18), the remaining engineering cases (2.19), and a review of Part 2 as a whole. Load `write-breakthrough-story` and `write-case-study`. The finished sample for a case is 2.19.2; there is no finished sample for a story yet, so write one first and check it before the other eleven. Facts already collected are listed under "Ready for Session 5" below.
+**Merge the Session 5 pull request into `main`, then start Session 6:** page 3.0 (history of the engines), the deep dives 3.2 to 3.7, and page 3.17 (the tiny engine). Load `write-framework-deep-dive` and read page 3.1 first. Facts already collected are listed under "Ready for Session 6" below.
 
 ## Session log
 
@@ -14,7 +14,7 @@
 | **2** | Feedback; Parts 0 and 1; audit; 2.0 history | Done |
 | **3** | Cards 2.1 to 2.6, and 2.8 | Done; merged on 30 December 2026 |
 | **4** | Cards 2.9 to 2.16, and 2.17 | Done; merged on 30 December 2026 |
-| **5** | Breakthrough stories; remaining 2.19 cases; review Part 2 | In progress |
+| **5** | Breakthrough stories; remaining 2.19 cases; review Part 2 | Done |
 | 6 | 3.0; 3.2 to 3.7; 3.17 tiny engine | Not started |
 | 7 | 3.8 to 3.16; 3.18; 3.19; review Part 3 | Not started |
 | 8 | Company database; 4.0; 4.1; first eight deep dives | Not started |
@@ -53,7 +53,28 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.15 Structured output and agents | 2,611 | 2,800 | 11 | 8 |
 | 2.16 AI-written inference code | 2,551 | 2,800 | 12 | 8 |
 | 2.17 How techniques combine | 2,762 | 3,000 | 6 | 6 |
+| 2.18.1 Shrinking attention memory | 1,112 | 1,200 | 5 | 5 |
+| 2.18.2 Continuous batching | 1,073 | 1,200 | 6 | 5 |
+| 2.18.3 FlashAttention | 1,109 | 1,200 | 6 | 5 |
+| 2.18.4 PagedAttention and vLLM | 1,074 | 1,200 | 5 | 5 |
+| 2.18.5 Speculative decoding | 1,021 | 1,200 | 5 | 5 |
+| 2.18.6 Low-precision inference | 996 | 1,200 | 6 | 5 |
+| 2.18.7 RadixAttention and cached prices | 1,043 | 1,200 | 5 | 5 |
+| 2.18.8 Splitting prefill from decode | 1,035 | 1,200 | 5 | 5 |
+| 2.18.9 The cache as the center | 1,115 | 1,200 | 5 | 5 |
+| 2.18.10 Giant expert models on a rack | 1,094 | 1,200 | 6 | 5 |
+| 2.18.11 Reasoning models and agents | 1,128 | 1,200 | 6 | 5 |
+| 2.18.12 AI-written inference code | 1,140 | 1,200 | 6 | 5 |
+| 2.19.1 Character.AI | 1,387 | 1,500 | 5 | 5 |
 | 2.19.2 DeepSeek case study | 1,431 | 1,500 | 8 | 5 |
+| 2.19.3 Moonshot and Mooncake | 1,570 | 1,500 | 6 | 5 |
+| 2.19.4 Cursor and Fireworks | 1,354 | 1,500 | 5 | 5 |
+| 2.19.5 Prompt caching prices | 1,392 | 1,500 | 5 | 5 |
+| 2.19.6 Coding-agent traffic | 1,434 | 1,500 | 6 | 5 |
+| 2.19.7 vLLM and SGLang on a rack | 1,534 | 1,500 | 6 | 5 |
+| 2.19.8 Moving to another engine | 1,465 | 1,500 | 5 | 5 |
+| 2.19.9 When optimization goes wrong | 1,579 | 1,500 | 6 | 5 |
+| 2.19.10 Same model, different answers | 1,439 | 1,500 | 6 | 5 |
 | 3.1 vLLM | 2,599 | 3,000 | 14 | 8 |
 | 4.3.1 Baseten | 2,068 | 1,800 | 8 | 5 |
 
@@ -62,6 +83,21 @@ Most pages run a tenth to a fifth below their targets. The build spec calls the 
 Also done: 9 interactive pages of 14, 18 animations of 24, 7 labs of 8.
 
 ## Independent reviews
+
+**Session 5, the new pages.** Three reviewers who had not seen the drafting notes checked the 21 pages on 30 December 2026, seven each. They reported 110 material errors: 29 on stories 1 to 7, 38 on stories 8 to 12 with cases 3 and 8, and 43 on the other cases. All were fixed in the same session. The largest changes:
+
+- **2.19.6:** every call had been priced as one cheaper model, without saying so. At the prices of the models used, the cache saves 6.2 times, not 8.5, and cached text is still the largest part of the bill.
+- **2.19.7:** "the answer changes with the speed" compared two ladders with different steps. Counted alike, SGLang's path and the outside test nearly agree (11 and 14 times).
+- **2.19.8:** a project plan had been shown as measured traffic.
+- **2.19.3:** the "sober" 75% had the same flaw that the page criticized in the 498%.
+- **2.19.10:** the famous chart rests on 32 runs for each seller, not one.
+- **2.18.11:** two numbers from two different models had been called "the same model".
+- **2.18.2 and 2.18.5:** a wrong cause for the rival's weak result, and the better half of a table shown as the whole.
+- **2.18.1:** most of the hundredfold shrinking does not come from the two ideas in the story, but from storing notes in fewer layers.
+
+RECHECK_SLOT
+
+**Session 5, Part 2 as a whole.** Two more reviewers read the pages from Sessions 2 to 4 again. One checked whether the 62 fixes of Session 4 were right: 53 were, five were partly right, three had brought a new error, and one had not been made. The other read Part 2 as one book and found 28 contradictions and errors between pages. All were corrected in this session.
 
 **Session 4.** Three reviewers who had not seen the drafting notes checked the nine pages on 30 December 2026, three pages each. They reported 62 material errors: 20 on 2.9, 2.10 and 2.17, 19 on 2.11, 2.12 and 2.15, and 23 on 2.13, 2.14 and 2.16. All were fixed in the same session, with most of the smaller ones. The largest changes:
 
@@ -112,14 +148,14 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 
 | File | Rows | Final target | Note |
 |---|---|---|---|
-| companies.csv | 59 | 140 | 93% software or services |
-| funding.csv | 84 | 200 | Some rows are parts of others; `notes` says "do not sum" |
-| revenue.csv | 34 | 40 | |
-| deals.csv | 25 | 50 | |
-| benchmarks.csv | 1,110 | 200 | Target passed |
-| milestones.csv | 553 | 120 | Target passed |
-| curves.csv | 900 | | Measured speed-against-throughput points, mostly InferenceX. Output is divided by all GPUs, also in split runs |
-| workloads.csv | 186 | | Traffic shapes with population and period |
+| companies.csv | 63 | 140 | 93% software or services |
+| funding.csv | 91 | 200 | Some rows are parts of others; `notes` says "do not sum" |
+| revenue.csv | 39 | 40 | |
+| deals.csv | 28 | 50 | |
+| benchmarks.csv | 1,291 | 200 | Target passed |
+| milestones.csv | 718 | 120 | Target passed |
+| curves.csv | 1,008 | | Measured speed-against-throughput points, mostly InferenceX. Output is divided by all GPUs, also in split runs |
+| workloads.csv | 261 | | Traffic shapes with population and period |
 | models.csv | 11 | | Configurations and cache sizes of open models |
 | attention_designs.csv, attention_quality.csv | 23, 34 | | New. Attention design of the most used open models; matched quality tests |
 | precision_labels.csv | 12 | | New. What providers say about the number format they serve |
@@ -129,16 +165,19 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 | hardware_generations.csv | 22 | 20 | One chip for each row, dense figures |
 | frameworks.csv | 55 | 40 | One pinned commit for each |
 | framework_features.csv | 360 | 250 | Target passed. All sixteen techniques for the four main engines, and others where relevant |
-| prices.csv | 111 | 200 | |
-| techniques.csv, case_studies.csv | 16, 3 | 16, 38 | Added as pages are written |
+| prices.csv | 150 | 200 | |
+| techniques.csv, case_studies.csv | 16, 12 | 16, 38 | Added as pages are written |
+| seller_quality.csv | 111 | | New. Epoch AI's test of one model at many sellers, counted again from the raw logs |
+| native_formats.csv | 20 | | New. Number format in which the most used open models are published |
+| citations.csv | 8 | | New. How often the 2018 paper on guessing ahead was cited, by year |
 | audit_pages.csv, audit_findings.csv | 147, 445 | | Source of the audit page |
 
-## Ready for Session 5
+## Ready for Session 6
 
-- **2.18 stories:** the matching cards already hold the first dates and the evidence. Cards 2.2 (attention memory), 2.3 (reuse), 2.7 (speculation), 2.8 (split), 2.9 (experts) and 2.16 (AI-written code) have the most. A story should add people, wrong turns and motives, and not repeat the card.
-- **2.19 cases:** each card has a small case study with a public source. Check them before choosing the longer ones, so that no case is told twice.
-- **Review of Part 2:** read all sixteen cards and page 2.17 in one sitting. Compare shared facts first: Perplexity (2.9, 2.10), GPT-Ada (2.0, 2.16, 3.1), step caches (2.14, 2.17), Kimi K2 (0.3, 2.15).
-- **Tests nobody has published:** compressed notes with 4-bit weights, prefix caching with speculation, speculation with memory outside the chip. Look again before the review.
+- **3.0, the history of engines:** much of it stands in the stories. Use 2.18.2 (Orca, TGI), 2.18.4 (vLLM), 2.18.7 (SGLang), 2.18.10 (expert models in vLLM and SGLang) and `data/milestones.csv`, which now holds 718 rows.
+- **3.2 to 3.7, deep dives:** pinned source code for the main engines is listed in `data/frameworks.csv`. Clone it again; nothing from this session's container survives. Page 3.1 is the pattern. Rack results for vLLM and SGLang are taken apart in case 2.19.7. Facts on engine moves are in case 2.19.8.
+- **3.17, the tiny engine:** use the same five ideas in the same order as the stories: batching, paging, reuse, chunking, guessing.
+- **Check first:** SGLang after 1.0.1, vLLM after 0.36.0, TensorRT-LLM after 1.3, and whether GPT-Ada's kernels can be repeated by then.
 
 ## Findings that affect later sessions
 
@@ -147,7 +186,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 - **Qualcomm closed its purchase of Modular** (July 2026; $3.9B announced, $3.1B at closing). Modular is no longer independent, so deep dive 4.3.10 needs a new angle.
 - **Nscale dropped its purchase of Anyscale** (December 2026). Many sites still call it done.
 - **AMD completed its purchase of Taalas** (November 2026, press).
-- **Character.AI filed for bankruptcy** (October 2026), and its 2024 engineering post now redirects. Case 2.19.1 may need an archive copy or a replacement.
+- **Character.AI filed for bankruptcy** (October 2026). Its 2024 engineering post has moved to a new address on the same site, which is being sold. Case 2.19.1 links it. The link may die.
 - **SGLang 1.0** came out on 30 November 2026. **Dynamo 1.8.0** is the newest and bundles SGLang 1.0.0, TensorRT-LLM 1.4.0rc5 and vLLM 0.35.0. **TGI** is archived.
 - **vLLM moves every two weeks.** Page 3.1 is pinned to v0.36.0; the next release may switch on a new Rust front end.
 - **InferenceX publishes pages that compare speculation on and off, and engine against engine.** Best independent source found so far for Parts 2 and 3.
@@ -182,15 +221,18 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 See the [verification log](docs/reference/verify-log.md) for every caution, conflict and blocked source. The main ones:
 
 1. **InferenceX carries much of the independent evidence** on cards 2.4 to 2.10 and on page 2.17. Most of its comparisons are single runs, and some pairs differ in more than one setting.
-2. **Quality evidence is thin.** Most tests of cheaper formats and new attention designs come from their makers. Nobody has published a controlled test on long agent sessions.
-3. **Page 2.17 is a map with many blanks.** Its marks are our reading, 12 of 35 pairs rest on grade D, and only one of five setups for 4-bit weights with speculation had equal chips. The machine-time figures are a model.
-4. **Cards 2.11, 2.14 and 2.16 lean on the makers of the tools.** Nobody has published a neutral comparison of routers, picture quality is judged by scores or votes, and the largest claim for AI-written kernels cannot be repeated.
-5. **The split model on card 2.8** matches unsplit runs because it was fitted to them. On split runs it has the right shape and underestimates both the gain and the loss.
-6. **One headline number on card 2.1** (6.75 times) is marked `[VERIFY]`: GitHub refused the direct check.
-7. **One machine carries much of Parts 0 and 1.** The time and cost examples rest on InferenceX runs of MiniMax-M2.5 on H200 and B200. They are independent and public, and still one model.
-8. **The model-design gain on page 2.0** is a company test read from a chart (grade C). No independent test of the same change was found.
-9. **OpenRouter is one marketplace.** Its agent share may not hold for the whole market.
-10. **The audit is not a proof.** Readers checked the claims most likely to be repeated, not every sentence. Five of the seven repositories were only sampled.
-11. Baseten's revenue rests on one unnamed press source, and most of its performance claims are grade D.
-12. In the vLLM support table, four techniques have no traced first version.
-13. Results previewed on 21 December for AI-written kernels cannot be repeated by outsiders yet.
+2. **Many motives are our reading.** The stories say "our reading" where no source gives a reason. First-person accounts exist for few of the twelve ideas.
+3. **Case 2.19.8 rests on sellers.** Four of its five sources are hosted by suppliers. Case 2.19.9 rests on Anthropic's own account.
+4. **The dollar figures of cases 2.19.5 and 2.19.6 are models** with list prices. What a cached token costs the seller is an estimate, grade E.
+5. **Quality evidence is thin.** Most tests of cheaper formats and new attention designs come from their makers. Nobody has published a controlled test on long agent sessions.
+6. **Page 2.17 is a map with many blanks.** Its marks are our reading, 12 of 35 pairs rest on grade D, and only one of five setups for 4-bit weights with speculation had equal chips. The machine-time figures are a model.
+7. **Cards 2.11, 2.14 and 2.16 lean on the makers of the tools.** Nobody has published a neutral comparison of routers, picture quality is judged by scores or votes, and the largest claim for AI-written kernels cannot be repeated.
+8. **The split model on card 2.8** matches unsplit runs because it was fitted to them. On split runs it has the right shape and underestimates both the gain and the loss.
+9. **One headline number on card 2.1** (6.75 times) is marked `[VERIFY]`: GitHub refused the direct check.
+10. **One machine carries much of Parts 0 and 1.** The time and cost examples rest on InferenceX runs of MiniMax-M2.5 on H200 and B200. They are independent and public, and still one model.
+11. **The model-design gain on page 2.0** is a company test read from a chart (grade C). No independent test of the same change was found.
+12. **OpenRouter is one marketplace.** Its agent share may not hold for the whole market.
+13. **The audit is not a proof.** Readers checked the claims most likely to be repeated, not every sentence. Five of the seven repositories were only sampled.
+14. Baseten's revenue rests on one unnamed press source, and most of its performance claims are grade D.
+15. In the vLLM support table, four techniques have no traced first version.
+16. Results previewed on 21 December for AI-written kernels cannot be repeated by outsiders yet.

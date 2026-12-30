@@ -47,7 +47,7 @@ def crowd():
         ax.barh(i, a, height=.56, color=C.INK2); ax.barh(i, g, left=a, height=.56, color=C.WAIT); ax.text(n[k] + .3, i, str(n[k]), va="center", fontweight="bold")
     ax.set_yticks(range(len(order)), order[::-1]); ax.set_xlim(0, max(n.values()) * 1.12); ax.grid(axis="y", visible=False)
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=l) for c, l in ((C.INK2, "Independent or listed"), (C.WAIT, "Bought, being bought, hired away or closed"))], loc="upper left", bbox_to_anchor=(.02, .84), ncols=2, fontsize=10)
-    K.save(fig, "charts/map-companies.svg", "Source: data/companies.csv, 29 December 2026. The list was chosen for coverage, not at random, so read it as a map and not as a market count.",
+    K.save(fig, "charts/map-companies.svg", "Source: data/companies.csv, 30 December 2026. The list was chosen for coverage, not at random, so read it as a map and not as a market count.",
            "Companies by layer", "; ".join(f"{k}: {n[k]}, of which {gone[k]} no longer independent" for k in order))
 
 
