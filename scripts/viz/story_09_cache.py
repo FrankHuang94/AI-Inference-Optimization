@@ -44,8 +44,8 @@ def spread():
 
 
 def money():
-    steps("svg/center-money.svg", "The idea earned money through a company that two of its authors helped to start", "Who gained from a shared store of notes", "Four boxes: Moonshot served more requests; Approaching.AI raised over 1 billion yuan; Tensormesh raised 24.5 million dollars; buyers got cached text at up to 98% off.",
-          [("Moonshot", "served more users on the same chips, and sold cached text", C.GOOD), ("Approaching.AI", "started with the help of two authors; over 1 billion yuan raised by July 2026", C.MONEY), ("Tensormesh", "the parallel line from Chicago; $24.5 million raised", C.MONEY), ("Buyers", "cached text now costs a small part of new text", C.GOOD)],
+    steps("svg/center-money.svg", "The idea earned money through a company that two of its authors helped to start", "Who gained from a shared store of notes", "Four boxes: Moonshot served more requests; Approaching.AI raised over 1 billion yuan; Tensormesh raised 28.5 million dollars; buyers got cached text at up to 98% off.",
+          [("Moonshot", "served more users on the same chips, and sold cached text", C.GOOD), ("Approaching.AI", "started with the help of two authors; over 1 billion yuan raised by July 2026", C.MONEY), ("Tensormesh", "the parallel line from Chicago; $28.5 million raised", C.MONEY), ("Buyers", "cached text now costs a small part of new text", C.GOOD)],
           "Source: company statements, 2025 and 2026, grade D, in data/funding.csv; card 2.3 for prices.", h=236, arrows=False)
 
 

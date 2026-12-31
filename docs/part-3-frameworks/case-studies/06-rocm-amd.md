@@ -152,7 +152,7 @@ The nearest semiconductor comparison is yield. Each new product starts low, and 
 
 ## Sources
 
-- [B] InferenceX, results from September 2025 to December 2026, read by us; `data/calc/amd_*.csv`. <https://inferencex.semianalysis.com>
+- [B] InferenceX, results from September 2025 to December 2026, read by us; `data/calc/amd_*.csv`, the middle for each month in `amd_median.csv`. <https://inferencex.semianalysis.com>
 - [A] vLLM source code and test settings; counts in `data/calc/amd_tests.csv`
 - [C] SemiAnalysis (2024-12-22, 2025-04-23, 2026-02-16, 2026-07-25). <https://newsletter.semianalysis.com/p/can-amd-break-the-cuda-moat-amd-advancing>
 - [D] AMD (2026-07-22). Agreement with Anthropic. <https://ir.amd.com/news-events/press-releases/detail/1292>

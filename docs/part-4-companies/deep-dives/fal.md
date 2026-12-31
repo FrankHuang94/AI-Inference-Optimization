@@ -73,7 +73,7 @@ fal gives away [FlashPack](https://github.com/fal-ai/flashpack), a fast loader f
 
 ## Independent performance evidence
 
-The best neutral test that we found is by [Artificial Analysis](https://artificialanalysis.ai/video/models). It measures fal on five open models (31 December 2026, our count, grade B):
+The best neutral test that we found is by [Artificial Analysis](https://artificialanalysis.ai/video/models). It measures fal on five open models (31 December 2026, our count in `data/calc/fal_ranks.csv`, grade B):
 
 | Model | fal's place for speed | Offers measured |
 |---|---|---|

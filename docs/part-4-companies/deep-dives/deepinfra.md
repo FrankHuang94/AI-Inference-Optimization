@@ -78,7 +78,7 @@ Four more outside tests cover several sellers. The pages on Baseten, Fireworks, 
 | Test | DeepInfra | The other four |
 |---|---|---|
 | [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also works for sellers) | 1.83 seconds for the typical answer, ninth of ten; 95.5% right, **4% failed**, above the site's limit of 1% | 0.33 to 1.95 seconds; 95.8% to 99.5% right, up to 1% failed |
-| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, seven models (A) | 0.6 to 6.7 points behind the best seller, through a marketplace | 0 to 6.8 points. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
+| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, seven models (A) | 0.6 to 6.7 points behind the best seller, through a marketplace | 0 to 6.8 points, once 72. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
 | [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C) | 100% and 87% | 72% to 100% |
 | Moonshot, late 2026, Kimi K3.1 Pro | Not in it | See the other pages |
 
@@ -115,7 +115,7 @@ Keln does not print the total. The 59 million are 1,440 turns of the middle leng
 | Quoted by DeepInfra | Venice AI. LiveKit speaks of ["many billions of tokens per day"](https://www.financialcontent.com/article/gnwcq-2026-9-29-deepinfra-surpasses-100m-arr-triples-token-volume). humans& [ordered](https://finance.yahoo.com/technology/ai/articles/deepinfra-humans-partner-power-next-130000366.html) a cluster of more than 1,000 B300; its co-founder Georges Harik was a lead investor in DeepInfra's last round and had co-founded imo |
 | Through marketplaces | At most about 39% of its tokens come through OpenRouter (our division of two public counts) |
 
-Over the last 30 days it sold more tokens of other makers' models on [OpenRouter](https://openrouter.ai/provider/deepinfra) than anyone else: 71 trillion, or 10% of all such tokens. In the last week Morph passed it, 18 trillion against 16.
+Over the last 30 days it sold more tokens of other makers' models on [OpenRouter](https://openrouter.ai/provider/deepinfra) than anyone else: 71 trillion, or 10% of all such tokens (`data/calc/openrouter_sellers.csv`). In the last week Morph passed it, 18 trillion against 16.
 
 ## Pricing
 
@@ -171,7 +171,7 @@ No customer who has left and says so was found. On a marketplace leaving takes n
 | Workflow lock-in | 2 | Several offers, all behind a standard interface; no tuning |
 | Influence over open source | 1 | Takes much, gives little |
 | Access to chips | 3 | Owns them; size unknown |
-| Customer relationships | 3 | One case with numbers that the customer tells, too; LiveKit speaks by name. Most customers come by themselves |
+| Customer relationships | 3 | LiveKit gives its own limits and volume. Most customers come by themselves |
 | Proprietary workload data | 1 | Keeps no prompts |
 | Talent | 2 | Skilled in running machines cheaply |
 | Neutrality | 3 | Any open model, NVIDIA chips only |

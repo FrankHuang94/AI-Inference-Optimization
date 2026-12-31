@@ -145,7 +145,7 @@ The nearest semiconductor comparison is qualifying a second production line whil
 
 ## Sources
 
-- [A] vLLM source code from version 0.6.3 to 0.36.0; counts in `data/calc/vllm_size.csv`, `vllm_fallbacks.csv` and `v1_feature_return.csv`
+- [A] vLLM source code from version 0.6.3 to 0.36.0; counts in `data/calc/vllm_size.csv`, `vllm_fallbacks.csv`, `v0_removed.csv` and `v1_feature_return.csv`
 - [B] vLLM, plan for the new engine (2024-09-24) and end of the old one (2025-05-22). <https://github.com/vllm-project/vllm/issues/8779>, <https://github.com/vllm-project/vllm/issues/18571>
 - [C] vLLM (2025-01-27). V1 alpha release. <https://vllm.ai/blog/2025-01-27-v1-alpha-release>
 - [C] vLLM (2026-03-24). Model Runner V2. <https://vllm.ai/blog/2026-03-24-mrv2>

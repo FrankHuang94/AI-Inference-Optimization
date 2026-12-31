@@ -2,7 +2,7 @@
 
 All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
-**Interactive pages** (download, then open in a browser): [request lifecycle explorer](interactive/request-lifecycle-explorer.html) · [roofline explorer](interactive/roofline-explorer.html) · [KV cache calculator](interactive/kv-cache-calculator.html) · [batching simulator](interactive/batching-simulator.html) · [speculative decoding simulator](interactive/speculative-decoding-simulator.html) · [breakthrough timeline](interactive/breakthrough-timeline.html).
+**Interactive pages** (download, then open in a browser): [batching simulator](interactive/batching-simulator.html) · [breakthrough timeline](interactive/breakthrough-timeline.html) · [company market map](interactive/company-market-map.html) · [KV cache calculator](interactive/kv-cache-calculator.html) · [prefill decode split simulator](interactive/prefill-decode-split-simulator.html) · [prefix cache simulator](interactive/prefix-cache-simulator.html) · [request lifecycle explorer](interactive/request-lifecycle-explorer.html) · [roofline explorer](interactive/roofline-explorer.html) · [speculative decoding simulator](interactive/speculative-decoding-simulator.html) · [technique stacking calculator](interactive/technique-stacking-calculator.html) · [company database](database.html).
 
 **Working references:** [evidence rules](reference/evidence-rules.md) · [visual style](reference/visual-style.md) · [data guide](reference/data-schema.md) · [audit of the earlier repositories](reference/audit-of-earlier-repos.md) · [verification log](reference/verify-log.md)
 

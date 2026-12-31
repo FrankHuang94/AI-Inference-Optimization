@@ -61,6 +61,6 @@
 <rect x="168.0" y="480.0" width="764.0" height="88.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
 <text x="180.0" y="503.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >12. Chip makers</text>
 <text x="180.0" y="522.0" font-size="11.5" fill="#555555" text-anchor="start" >21 of 26 stand alone</text>
-<text x="180.0" y="540.0" font-size="11.5" fill="#555555" text-anchor="start" >NVIDIA, AMD, Google, Huawei, Cerebras, Qualcomm</text>
+<text x="180.0" y="540.0" font-size="11.5" fill="#555555" text-anchor="start" >AMD, Google, Huawei, Cerebras, Qualcomm; NVIDIA is counted with the engine companies</text>
 <text x="28.0" y="604.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/companies.csv, 30 December 2026. Rows from the user at the top to the chip at the bottom; the place of each group is our reading.</text>
 </svg>

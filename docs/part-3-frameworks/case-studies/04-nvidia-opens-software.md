@@ -69,7 +69,7 @@ The notes of version 2.0.1 name a design rule, "one-container, one-backend". The
 |---|---|---|---|
 | Did users come back to TensorRT-LLM? | Reports opened: 1,372 in 2024, 714 in 2025, 279 in 2026. Fewer reports are no count of users | Probably not | C |
 | Do rivals' engines run NVIDIA's kernels? | On a B200 vLLM and SGLang use them by default ([chapter 3.9](../layers/3.09-kernels.md)) | Yes | A |
-| Is Dynamo used? | Three large clouds offer or document it, and three sellers say that they use it ([page 3.4](../deep-dives/3.04-nvidia-dynamo.md)). We found no revenue figure | Yes, how much is not known | C |
+| Is Dynamo used? | Three large clouds offer or document it, and four sellers say that they use it ([page 3.4](../deep-dives/3.04-nvidia-dynamo.md)). We found no revenue figure | Yes, how much is not known | C |
 | Does the software earn money? | $1.5 billion a year in November 2024. We found no newer figure in six later calls | Little | C |
 
 **We see no sign that opening the engine won users back.** It may not have been meant to.

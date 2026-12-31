@@ -73,8 +73,10 @@ for p in built_pages():
             r.err(f"{tag}: code excerpt of {m.group(0).count(chr(10)) - 1} lines (limit: under 25)")
     # 5 quotes under 15 words
     body = FENCE.sub("", s)
-    for q in re.findall(r"[“\"]([^”\"\n]{40,}?)[”\"]", re.sub(r"\]\([^)]*\)|<[^>]+>", "", body)):
-        if len(q.split()) >= 15:
+    for line in re.sub(r"\]\([^)]*\)|<[^>]+>", "", body).split("\n"):
+        for q in re.split(r"[“”\"]", line)[1::2]:                     # every second piece of a line stands between quotation marks
+            if len(q.split()) < 15:
+                continue
             r.err(f"{tag}: quote of {len(q.split())} words: {q[:60]}…")
     # 6 header line, privacy, leftovers
     if "**Checked:**" not in s[:1500]:

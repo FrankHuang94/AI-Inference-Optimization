@@ -67,7 +67,7 @@ In the same interview Jiang explains why the project is free. "The pipe itself i
 
 ## Contributions to open source
 
-Tensormesh leads LMCache. Seven of its [18 maintainers](https://github.com/LMCache/LMCache/blob/dev/MAINTAINERS.md) and at least 38% of the changes in six months come from there. The others work at Intel, IBM, Samsung, AMD, NVIDIA, ByteDance and RadixArk, among others.
+Tensormesh leads LMCache. Seven of its [18 maintainers](https://github.com/LMCache/LMCache/blob/c6a810d74f9aac7ba56dbb90516e5e32f5b61c73/MAINTAINERS.md) and at least 38% of the changes in six months come from there. The others work at Intel, IBM, Samsung, AMD, NVIDIA, ByteDance and RadixArk, among others.
 
 ![Bar chart of 658 public benchmark results that keep notes outside the chip: 457 use the engine's own store, 128 Mooncake, 60 others, 13 LMCache.](../../assets/charts/tensormesh-runs.svg)
 
@@ -93,7 +93,7 @@ We found no outside test of the paid software.
 
 **Figure 6. The gain depends on how long a user may wait.** Source: records of Momento and Tensormesh, November 2026, our count, grade C.
 
-**Checking the arithmetic.** The [post](https://tensormesh.ai/blog/cacheblend-valkey-agent-swarms/) says 3.4 times. That is one round of five, and it is right. Over all rounds the middle is 3.7. Both hold for answers that start within 2 seconds. For patient users the gain is at least 1.10. The test cannot show more: the requests came by a fixed schedule, and the new method had none left to answer.
+**Checking the arithmetic.** The [post](https://tensormesh.ai/blog/cacheblend-valkey-agent-swarms/) says 3.4 times. That is one round of five, and it is right. Over all rounds (`data/calc/tensormesh_swarm_rounds.csv`) the middle is 3.7. Both hold for answers that start within 2 seconds. For patient users the gain is at least 1.10. The test cannot show more: the requests came by a fixed schedule, and the new method had none left to answer.
 
 | | Plain prefix caching | CacheBlend |
 |---|---|---|
@@ -123,7 +123,7 @@ The platform is sold by quote. The token service made its name with one line: ca
 
 **Figure 7. DeepSeek nearly gave the same gift. Others did not.** Source: our calculation from `data/prices.csv` and `data/calc/fixed_model_gpt_oss_120b.csv`, April and December 2026.
 
-With DeepSeek's small models the price of cached text fell from a fifth of the normal price (V4 Flash, April) to a fiftieth (V4.1 Flash, December). In our whole price table of December the middle is a tenth. For gpt-oss-120b, the model of this calculation, 12 of 17 sellers give no discount at all.
+With DeepSeek's small models the price of cached text fell from a fifth of the normal price (V4 Flash, April) to a fiftieth (V4.1 Flash, December). In our whole price table of December the middle is a tenth. For gpt-oss-120b, the model of this calculation, 12 of 17 sellers list no discount at all.
 
 ## Revenue
 

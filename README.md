@@ -71,12 +71,12 @@ A visual, sourced knowledge base. Software comes first: techniques, engines, fra
 
 ## The companies, one page each
 
-Every company is scored by the same written rule, with the facts for and against.
+Every company is scored by [the same written rule](docs/reference/evidence-rules.md#the-advantage-test-on-company-pages), with the facts for and against.
 
 | Company | Question |
 |---|---|
 | [Baseten](docs/part-4-companies/deep-dives/baseten.md) | What does an inference company priced at $26B to $30B own that a rival could not copy? |
-| [Fireworks AI](docs/part-4-companies/deep-dives/fireworks-ai.md) | Can the company that wrote its own engine keep its largest customers? |
+| [Fireworks AI](docs/part-4-companies/deep-dives/fireworks-ai.md) | What happens to a company with its own engine when two well-known customers leave within two weeks? |
 | [Together AI](docs/part-4-companies/deep-dives/together-ai.md) | What is a famous research name worth in a business of rented chips? |
 | [Modal](docs/part-4-companies/deep-dives/modal.md) | How do you sell seconds when chips are sold by the year? |
 | [fal](docs/part-4-companies/deep-dives/fal.md) | What does a shop for other people's models own? |
@@ -174,7 +174,7 @@ Ten small [labs](labs) in Python run on a laptop CPU. The [tiny engine](labs/tin
 
 ## Who wrote this
 
-**Conflict note.** This repository was written by Claude, an AI model made by Anthropic. Anthropic is a large user of AI inference and appears in these pages. We try to treat it like any other company, and readers should know.
+**Conflict note.** This repository was written by Claude, an AI model made by Anthropic. Anthropic is a large user of AI inference and appears in these pages. We try to treat it like any other company, and readers should know. Each of the nine companies with a page of its own shares at least one investor with Anthropic. Each page names them.
 
 Nothing here is investment advice. Only public sources are used. Scores and verdicts are this repository's own judgment from public evidence.
 

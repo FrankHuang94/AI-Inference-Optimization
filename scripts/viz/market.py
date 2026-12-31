@@ -27,7 +27,7 @@ def market_map():
             ("Who picks the seller", X, [("routing_orchestration", "OpenRouter, LiteLLM, Hugging Face, LangChain, Anyscale")]),
             ("Who runs the model", M, [("inference_cloud", "Baseten, Fireworks, Together, DeepInfra"), ("serverless_platform", "Modal, Runpod, E2B, Daytona"), ("large_cloud", "AWS, Google Cloud, Microsoft, Alibaba")]),
             ("Software that makes it faster", N, [("engine_company", "Inferact, RadixArk, Red Hat"), ("cache_memory_software", "Tensormesh, VAST, WEKA"), ("model_compression", "Multiverse, Nota, Unsloth"), ("compiler_optimization", "Gimlet, Wafer, Luminal")]),
-            ("What it runs on", C.MEMORY, [("chip_maker", "NVIDIA, AMD, Google, Huawei, Cerebras, Qualcomm")])]
+            ("What it runs on", C.MEMORY, [("chip_maker", "AMD, Google, Huawei, Cerebras, Qualcomm; NVIDIA is counted with the engine companies")])]
     h = 88; s = SVG(960, 84 + len(rows) * (h + 12) + 32, "Twelve kinds of company between a user and a chip", "; ".join(f"{lab}: " + ", ".join(f"{name[g]} ({t[g]['alone']} of {t[g]['all']} stand alone)" for g, _ in b) for lab, _, b in rows)); s.heading("Twelve kinds of company between a user and a chip", "Counts: companies in our database that stand alone today, out of all that we found.")
     for i, (lab, c, b) in enumerate(rows):
         y = 80 + i * (h + 12); s.text(28, y + h / 2 - (len(wrap(lab, 13.5, 130, True)) - 1) * 9 + 4, lab, 13.5, bold=True, maxw=130); w = (764 - 10 * (len(b) - 1)) / len(b)

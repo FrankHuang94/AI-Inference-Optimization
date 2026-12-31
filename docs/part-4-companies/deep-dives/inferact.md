@@ -147,8 +147,8 @@ Inferact rents GPUs, runs AMD chips for customers and uses Google's TPUs. In Nov
 | Influence over open source | 4 | Three of the five deciding seats in vLLM, without owning the name |
 | Access to chips | 2 | Rents; three chip makers help |
 | Customer relationships | 2 | It says that it runs production for two labs; the numbers are its own, and no payer speaks |
-| Proprietary workload data | 2 | Sees real traffic; may not train on it |
-| Talent | 4 | The first author of the vLLM paper and five of its eleven leads |
+| Proprietary workload data | 2 | Finds changes to the engine on real traffic; may not train on it |
+| Talent | 4 | One of the two first authors of the vLLM paper and five of its eleven leads |
 | Neutrality | 4 | NVIDIA, AMD and Google chips in use |
 | Access to capital | 2 | One round of $150M |
 

@@ -3,7 +3,7 @@
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="338.4pt" viewBox="0 0 691.2 338.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
 <title>Companies by layer</title>
-<desc>Inference service: 121, of which 44 no longer independent; Compilers and kernels: 43, of which 22 no longer independent; Gateway and cluster control: 29, of which 12 no longer independent; Chips and links: 26, of which 5 no longer independent; Engine: 23, of which 5 no longer independent; Model owners: 19, of which 5 no longer independent; Cache: 12, of which 4 no longer independent</desc>
+<desc>Inference service: 121, of which 43 no longer independent; Compilers and kernels: 43, of which 22 no longer independent; Gateway and cluster control: 29, of which 12 no longer independent; Chips and links: 26, of which 5 no longer independent; Engine: 23, of which 5 no longer independent; Model owners: 19, of which 5 no longer independent; Cache: 12, of which 4 no longer independent</desc>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -1101,17 +1101,17 @@ z
    </g>
    <g id="patch_15">
     <path d="M 186.624 106.61851
-L 453.678545 106.61851
-L 453.678545 90.598909
+L 457.146786 106.61851
+L 457.146786 90.598909
 L 186.624 90.598909
 z
 " clip-path="url(#pf2eb6bd0ed)" style="fill: #555555"/>
    </g>
    <g id="patch_16">
-    <path d="M 453.678545 106.61851
+    <path d="M 457.146786 106.61851
 L 606.281143 106.61851
 L 606.281143 90.598909
-L 453.678545 90.598909
+L 457.146786 90.598909
 z
 " clip-path="url(#pf2eb6bd0ed)" style="fill: #a9a9a9"/>
    </g>

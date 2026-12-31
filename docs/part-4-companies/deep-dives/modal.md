@@ -207,5 +207,5 @@ The nearest semiconductor comparison is a shuttle run, which puts the designs of
 - [D] Modal (2026). Trillion tokens, trillion parameters. <https://modal.com/blog/trillion-tokens-trillion-parameters>
 - [C] Ramp (January 2026). <https://builders.ramp.com/post/why-we-built-our-background-agent>
 - [B] Artificial Analysis, opened 2026-12-30. <https://artificialanalysis.ai/leaderboards/providers>
-- [A] OpenRouter, daily tokens, 2026-12-30. <https://openrouter.ai/provider/modal>
+- [A] OpenRouter, daily tokens, 2026-12-30, in `data/calc/modal_openrouter_daily.csv`. <https://openrouter.ai/provider/modal>
 - [C] Third Party Index, opened 2026-12-30. <https://thirdpartyindex.com/vendors/modal>

@@ -38,7 +38,7 @@ def stack():
 
 
 def opposite():
-    near_misses("svg/radixark-opposite.svg", "Two companies, two opposite answers", "What each keeps private and how each means to earn", "Table comparing Inferact and RadixArk on five questions.",
+    near_misses("svg/radixark-opposite.svg", "Two companies, two different answers", "What each keeps private and how each means to earn", "Table comparing Inferact and RadixArk on five questions.",
                 [("The free engine", "vLLM; a foundation owns the name", "SGLang; a charity owns it"), ("A private engine?", "Not said: the contract does not tell how the installed engine differs from the free one", "No private copy, says the chief executive"), ("What is private", "Control layer, agents that search for settings", "Software for training"),
                  ("Sells tokens in public", "Yes, since November 2026, with a price list", "No"), ("Seats in the project", "16 of 62; 5 of 11 leads; 3 of the 5 that decide a dispute", "9 of the 18 who drive merges")],
                 "Source: Inferact contract and price page, November and December 2026; interview with Ying Sheng, 36Kr, 5 August 2026; lists of maintainers, 30 December 2026.", heads=("", "Inferact", "RadixArk"), cols=(200, 352, 352), last=False)

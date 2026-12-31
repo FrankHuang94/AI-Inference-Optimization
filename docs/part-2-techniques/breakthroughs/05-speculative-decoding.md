@@ -80,7 +80,7 @@ The catch was printed in the same paper. The method does [not help](https://arxi
 
 **Figure 5. The authors of the idea are not the ones who earned from it.** Source: company posts, 2023 to 2026, grade D.
 
-We found no sign that any author of the papers from 2018 to 2022 earned directly from the idea. The clearest business today is the **fast tier**. Xiaomi asks ten times its normal price for its fast version, and says that an earlier one used guessing. OpenAI, Anthropic, Moonshot and Fireworks ask two to four times. Their price pages do not say how they reach the speed.
+We found no sign that any author of the papers from 2018 to 2022 earned directly from the idea. The clearest business today is the **fast tier**. Xiaomi asks ten times its normal price for its fast version, and says that an earlier one used guessing. OpenAI, Anthropic (which made the author of this page), Moonshot and Fireworks ask two to four times. Their price pages do not say how they reach the speed.
 
 ## What replaced or improved it
 

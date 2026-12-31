@@ -85,7 +85,7 @@ Four more outside tests cover several sellers. The pages on Baseten, Fireworks, 
 | Test | Together | The other four |
 |---|---|---|
 | [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also works for sellers) | 0.61 seconds for the typical answer, third of ten; 98.5% right, 1% failed | 0.33 to 1.95 seconds; 95.5% to 99.5% right, up to 4% failed |
-| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, seven models (A) | 0 to 3.4 points behind the best seller | 0.4 to 6.7 points. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
+| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, seven models (A) | 0 to 3.4 points behind the best seller | 0.4 to 6.7 points, once 72 through a marketplace. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
 | [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C) | 72% and 85%, through a marketplace | 72% to 100% |
 | [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and coding tasks (C) | 99.8%, and 73.5%, the lowest of twelve | 98.0% to 100%, and 74.6% to 76.4% |
 

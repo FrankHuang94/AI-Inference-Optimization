@@ -19,7 +19,7 @@ Dates are ISO: `2026-12-29`, or `2026-12` or `2026` when the source gives no mor
 
 | File | One row is | Watch for |
 |---|---|---|
-| `companies.csv` | a company, or one business of a group with two in this field | at least 70% software or services; `techniques` only where the company documents them; `ended` is the day on which it was sold, closed or lost its team. Where the year of founding does not stand on the page of the row, `calc/company_life.csv` names its source |
+| `companies.csv` | a company, or one business of a group with two in this field | at least 70% software or services; `techniques` only where the company documents them; `ended` is the day on which it was sold, closed or lost its team. `founded` is the year of the firm. For one business of a large group `calc/company_life.csv` also says since when that business exists. The same file names the source of a year that does not stand on the page of the row, and says where sources disagree |
 | `funding.csv` | a round | pre-money or post-money; closed, announced or reported |
 | `revenue.csv` | one public figure | type, period and who said it |
 | `deals.csv` | a deal | license, license-and-hire and acquisition are different structures |
@@ -44,6 +44,8 @@ Dates are ISO: `2026-12-29`, or `2026-12` or `2026` when the source gives no mor
 | `workloads.csv` | one measured fact about traffic | median and mean differ widely; `population` says whose traffic |
 | `audit_pages.csv`, `audit_findings.csv` | a page of an earlier repo; one wrong, outdated or unsourced statement | the audit page is built from these by `make audit` |
 | `visuals.csv` | a picture | `viewed` is the date someone looked at the rendered result |
+| `calc/advantage_scores.csv` | one factor for one company | nine rows for each company deep dive; the score printed on the page is this one; the rule is in [evidence rules](evidence-rules.md#the-advantage-test-on-company-pages) |
+| `calc/outside_tests.csv`, `calc/seller_ranks.csv`, `calc/status_pages.csv`, `calc/company_commits.csv` | one seller in one outside test; one offer of a model; one status page; one company in one project | counted by one rule for all companies, so that the company pages can be compared |
 | `calc/*.csv` | one count or reading behind a single page, for example lines counted in source code or points of a public benchmark | no common columns; the page, or the source line of its picture, names the file and says how it was made |
 | `calc/*.json` | output of a calculation script | rebuilt by `make calc`, never edited by hand |
 | `outline.yml` | the page list | `status` drives the navigation and the checks |
