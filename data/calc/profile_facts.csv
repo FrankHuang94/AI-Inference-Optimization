@@ -150,3 +150,88 @@ modular,price,"24 June, news",3.9,billion USD,2026-06-24,https://wpnews.pro/news
 modular,price,"28 July, closing",3.1,billion USD,2026-07-28,https://www.sec.gov/Archives/edgar/data/804328/000110465926077071/tm2618522d1_8k.htm,A,Quarterly report of the buyer
 modular,price,30 July,2.7,billion USD,2026-07-30,https://www.sec.gov/Archives/edgar/data/804328/000110465926089225/tm2621612-1_424b7.htm,A,"17,826,566 shares at $151.60, our multiplication from the prospectus"
 modular,price,in the books,2.6,billion USD,2026-09-27,https://s204.q4cdn.com/645488518/files/content_files/QCOM-09-27-26-10-K_Final-v2-IR.pdf,A,"$2,615 million of net assets, note 9"
+wafer,glm52_steps,"AMD server, first settings",1461,tokens a second for each server of 8 chips,2026-07-03,https://www.wafer.ai/blog/glm52-amd,C,"GLM-5.2, 20,000 tokens in, 60% from the cache, 1,000 out; Wafer measured both sides"
+wafer,glm52_steps,work split in another way,1944,tokens a second for each server of 8 chips,2026-07-03,https://www.wafer.ai/blog/glm52-amd,C,at 2.0 requests a second
+wafer,glm52_steps,better kernels picked from AMD's library,2626,tokens a second for each server of 8 chips,2026-07-03,https://www.wafer.ai/blog/glm52-amd,C,at 2.4 requests a second; no kernel of its own
+wafer,glm52_steps,NVIDIA B200 server,3192,tokens a second for each server of 8 chips,2026-07-03,https://www.wafer.ai/blog/glm52-amd,C,at 3.0 requests a second
+wafer,own_kernels,"Qwen3.6-35B, 11 May 2026",no,own kernel in the record,2026-05-11,https://www.wafer.ai/blog/qwen36-mi355x,C,430 tokens a second for one user; settings of AMD's engine ATOM
+wafer,own_kernels,"Qwen3.5-397B, 19 May 2026",yes,own kernel in the record,2026-05-19,https://www.wafer.ai/blog/kernels-are-still-the-moat,C,260 to 310 tokens a second for one user
+wafer,own_kernels,"GLM-5.2, 3 July 2026",no,own kernel in the record,2026-07-03,https://www.wafer.ai/blog/glm52-amd,C,
+wafer,own_kernels,"Kimi K3, 31 July 2026",no,own kernel in the record,2026-07-31,https://www.wafer.ai/blog/kimi-k3-mi355x,C,
+wafer,k3_per_dollar,AMD MI355X,48,tokens a second for each dollar of hourly rent,2026-07-31,https://www.wafer.ai/blog/kimi-k3-mi355x,C,"952 tokens a second, 8 chips at $2.50 (Wafer's assumption)"
+wafer,k3_per_dollar,NVIDIA B300,33,tokens a second for each dollar of hourly rent,2026-07-31,https://www.wafer.ai/blog/kimi-k3-mi355x,C,"1,568 tokens a second, 8 chips at $6.00"
+wafer,k3_per_dollar,NVIDIA B200,7,tokens a second for each dollar of hourly rent,2026-07-31,https://www.wafer.ai/blog/kimi-k3-mi355x,C,"498 tokens a second, 16 chips in two servers at $4.25"
+unsloth,size_quality,IQ1_S,6.19;29.04;24.39,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,IQ1_M,6.73;52.88;44.86,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,IQ2_XXS,7.21;70.5;59.6,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,IQ2_S,8.42;77.96;68.5,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,Q2_K_XL,9.95;82.16;72.31,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,IQ3_XXS,10.93;82.11;73.41,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,IQ3_S,12.04;83.65;74.74,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,Q3_K_XL,13.15;84.25;74.28,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,BF16 (original),54.66;84.62;75.26,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+multiverse_computing,kept_outside,Facts known (Omniscience),32.33;23.70;73.3,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Both at the highest thinking setting (max)
+multiverse_computing,kept_outside,Invented answers avoided (Omniscience),61.13;30.97;50.7,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Share of wrong answers avoided by saying so
+multiverse_computing,kept_outside,Physics (CritPt),33.5;26.5;79.1,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Physics
+multiverse_computing,kept_outside,Software work (FrontierCode),21.6;14.0;64.8,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Software work by agents
+multiverse_computing,kept_outside,Hard questions (HLE-Diamond),17.9;13.1;73.2,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Hard questions
+multiverse_computing,kept_outside,Agent at a command line (Terminal-Bench 4.0),41.9;28.8;68.7,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Older edition of the next test
+multiverse_computing,kept_outside,Agent at a command line (Terminal-Bench 4.1),40.9;28.3;69.2,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Agents in a command window
+multiverse_computing,kept_outside,Science agent (Terminal-Bench-Science),9.5;6.2;65.3,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Science agents
+multiverse_computing,kept_company,AA-LCR v1.1,79.67;80.33;100.8,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://multiversecomputing.com/models/quasar-1-2-358b,D,Run by Multiverse with the harness of Artificial Analysis
+multiverse_computing,kept_company,GDP.pdf,11.2;10.4;92.9,GLM-5.3; Quasar 1.2; share kept in %,2026-11-23,https://multiversecomputing.com/models/quasar-1-2-358b,C,Index v5.0.2; printed by Multiverse
+multiverse_computing,kept_company,SciCode,59.03;52.43;88.8,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://multiversecomputing.com/models/quasar-1-2-358b,D,Run by Multiverse
+multiverse_computing,kept_company,AutomationBench,62.2;54.0;86.8,GLM-5.3; Quasar 1.2; share kept in %,2026-11-23,https://multiversecomputing.com/models/quasar-1-2-358b,C,Index v5.0.2; printed by Multiverse
+multiverse_computing,kept_company,AA-Briefcase rubric pass rate,51.3;44.3;86.4,GLM-5.3; Quasar 1.2; share kept in %,2026-11-23,https://multiversecomputing.com/models/quasar-1-2-358b,C,Index v5.0.2; printed by Multiverse
+multiverse_computing,kept_company,Humanity's Last Exam,42.26;33.55;79.4,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://multiversecomputing.com/models/quasar-1-2-358b,D,Run by Multiverse
+multiverse_computing,uptime,Carina 60B,100.0,"% of the time, own probes",2026-12-31,https://status.compactif.ai/,C,90.0 days
+multiverse_computing,uptime,Qwen 3.8 27B,99.87,"% of the time, own probes",2026-12-31,https://status.compactif.ai/,C,90.0 days
+multiverse_computing,uptime,GLM 5.4,99.76,"% of the time, own probes",2026-12-31,https://status.compactif.ai/,C,27.7 days
+multiverse_computing,uptime,Comet 60B,99.43,"% of the time, own probes",2026-12-31,https://status.compactif.ai/,C,27.7 days
+multiverse_computing,uptime,GLM 5.3,99.36,"% of the time, own probes",2026-12-31,https://status.compactif.ai/,C,90.0 days
+multiverse_computing,uptime,Quasar 1.2 358B,98.73,"% of the time, own probes",2026-12-31,https://status.compactif.ai/,C,72.8 days
+gimlet_labs,kernels,Six kernels against the original code,10.3,times as fast,2026-11-19,https://gimletlabs.ai/blog/beyond-speedups-agentic-kernel-generation,C,Geometric mean
+gimlet_labs,kernels,The same six against a fair baseline,2.24,times as fast,2026-11-19,https://gimletlabs.ai/blog/beyond-speedups-agentic-kernel-generation,C,"Same number format, checked outputs"
+gimlet_labs,kernels,Best single kernel on a tuned engine,1.43,times as fast,2026-06-01,https://arxiv.org/abs/2606.02963,B,"Range 0.99 to 1.43, TensorRT-LLM on one B200"
+gimlet_labs,kernels,The whole model on that engine,1.02,times as fast,2026-06-01,https://arxiv.org/abs/2606.02963,B,"+2.12%, seven runs, gpt-oss-20b"
+gimlet_labs,claim,"Gimlet with Cerebras, its claim",1600,"tokens a second for each user, up to",2026-12-16,https://www.cerebras.ai/blog/gimlet-labs-deploys-ultrafast-inference-cluster-powered-by-nvidia-and-cerebras-into-production,D,Conditions not published
+gimlet_labs,claim,plan of September 2026,3000,"tokens a second for each user, up to",2026-09-28,https://gimletlabs.ai/blog/cerebras-announcement,D,
+groq,circle,NVIDIA pays Groq for the license,17.0,billion USD; December 2025,2025-12-24,https://s201.q4cdn.com/141608511/files/doc_financials/2026/q4/10K-NVDA.pdf,A,Not exclusive: Groq keeps its rights
+groq,circle,engineers who move to NVIDIA,150 to 200,people,2026-10-05,https://www.cnbc.com/2026/10/05/nvidia-groq-deal-stockholder-lawsuit.html,E,By the complaint
+groq,circle,NVIDIA sells the product: Groq 3 LPX,256,chips in a rack,2026-03-16,https://developer.nvidia.com/blog/inside-nvidia-groq-3-lpx-the-low-latency-inference-accelerator-for-the-nvidia-vera-rubin-platform/,D,
+groq,circle,"new Groq raises money, NVIDIA among the investors",1.0,billion USD; June and August 2026,2026-10-05,https://www.cnbc.com/2026/10/05/nvidia-groq-deal-stockholder-lawsuit.html,E,Sum by Groq itself (D); the part of NVIDIA by press (E)
+groq,circle,own LPU chips live,54,megawatts; 13 data centers,2026-12-02,https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud,D,
+groq,circle,"goal, with LPX and Vera Rubin bought from NVIDIA",200,megawatts by the end of 2027,2026-06-22,https://groq.com/newsroom/groq-raises-usd650m-to-scale-its-ai-inference-cloud-business,D,A target
+groq,shelf,"listed, open to everybody with a price",10,model ids; 4 of them write text,2026-12-31,https://console.groq.com/docs/models,B,Reserve picture
+groq,shelf,"listed, by contract only",4,model ids,2026-12-31,https://console.groq.com/docs/models,B,
+groq,shelf,shut since the license,12,"model ids, 24 December 2025 to 31 December 2026",2026-12-31,https://console.groq.com/docs/deprecations,B,Five of them only for free and developer accounts. 22 ids in the twelve months before. Two of the twelve had been announced the day before the license
+cerebras,shelf,"self-service, with a public price",3,models,2026-12-31,https://inference-docs.cerebras.ai/models/overview,B,"gpt-oss-120b, qwen-3.8-27b, inkling-2-small (preview, until 13 January 2027)"
+cerebras,shelf,"by contract, ""Contact us""",55,weight repositories on Hugging Face,2026-12-31,https://inference-docs.cerebras.ai/dedicated/overview.md,B,From 15 makers; the three above are among them
+cerebras,shelf,withdrawn from self-service in 2026,7,models,2026-12-31,https://inference-docs.cerebras.ai/support/change-log,B,"One of them, gemma-4-31b, after 66 days"
+sambanova,stack,stable,11,models,2026-12-31,https://docs.sambanova.ai/docs/en/sambastack/service-administration/model-deployment/supported-models-and-bundles,B,No mark in the list
+sambanova,stack,preview,8,models,2026-12-31,https://docs.sambanova.ai/docs/en/sambastack/service-administration/model-deployment/supported-models-and-bundles,B,
+sambanova,stack,to be retired on 31 March 2027,15,models,2026-12-31,https://docs.sambanova.ai/docs/en/sambastack/service-administration/model-deployment/model-lifecycle,B,
+sambanova,stack,"of all 34, with own weights of the customer",20,models,2026-12-31,https://docs.sambanova.ai/docs/en/sambastack/service-administration/model-deployment/supported-models-and-bundles,B,"6 of 11 stable, 1 of 8 preview, 13 of 15 to be retired"
+sambanova,stack,"of all 34, on the new chip SN50",1,"model, a preview",2026-12-31,https://docs.sambanova.ai/docs/en/sambastack/service-administration/model-deployment/supported-models-and-bundles,B,"qwen3-235b-sn50, on two SN50 nodes"
+etched,ai_gains,"reading, Kimi K3",14.2,"percent more, after 30 hours",2026-12-18,https://openai.com/index/faster-inference-with-etched/,D,Over code tuned by engineers and agents
+etched,ai_gains,"one kernel for writing, Kimi K3, 8 users",21.25,percent more,2026-12-18,https://openai.com/index/faster-inference-with-etched/,D,
+etched,ai_gains,"writing, DeepSeek-V3.1, 1 user",27,percent more,2026-12-18,https://openai.com/index/faster-inference-with-etched/,D,
+etched,ai_gains,"writing, DeepSeek-V3.1, 16 users",49,percent more,2026-12-18,https://openai.com/index/faster-inference-with-etched/,D,
+etched,ai_gains,"writing, DeepSeek-V3.1, 256 users",116,percent more,2026-12-18,https://openai.com/index/faster-inference-with-etched/,D,
+amd,agent_changes,"accepted, for speed",34,changes to vLLM and SGLang,2026-12-02,https://github.com/AMD-AGI/Hyperloom/blob/c98504e3485e4121b1856f91f6ba83fa6b4cdd68/docs/upstream-results.md,A,Of 115 that name Hyperloom
+amd,agent_changes,"accepted, so that a model loads, runs or answers correctly",28,changes,2026-12-02,https://github.com/AMD-AGI/Hyperloom/blob/c98504e3485e4121b1856f91f6ba83fa6b4cdd68/docs/upstream-results.md,A,
+amd,agent_changes,"accepted, other",2,changes,2026-12-02,https://github.com/AMD-AGI/Hyperloom/blob/c98504e3485e4121b1856f91f6ba83fa6b4cdd68/docs/upstream-results.md,A,Listed as reviewed and left out of its table
+amd,agent_changes,closed without being accepted,40,changes,2026-12-02,https://github.com/AMD-AGI/Hyperloom/blob/c98504e3485e4121b1856f91f6ba83fa6b4cdd68/docs/upstream-results.md,A,
+amd,agent_changes,still open,11,changes,2026-12-02,https://github.com/AMD-AGI/Hyperloom/blob/c98504e3485e4121b1856f91f6ba83fa6b4cdd68/docs/upstream-results.md,A,
+tenstorrent,own_marks,experimental,16,of 116 pairs of language model and machine,2026-12-30,https://github.com/tenstorrent/tt-inference-server/blob/a75c3561d4a1a005816f35778d85c992800a023a/release_model_spec.json,A,No promise of speed
+tenstorrent,own_marks,functional,72,of 116,2026-12-30,https://github.com/tenstorrent/tt-inference-server/blob/a75c3561d4a1a005816f35778d85c992800a023a/release_model_spec.json,A,At least a tenth of the theoretical speed: https://github.com/tenstorrent/tt-inference-server/blob/a75c3561d4a1a005816f35778d85c992800a023a/workflows/model_spec.py#L1508-L1513
+tenstorrent,own_marks,complete,28,of 116,2026-12-30,https://github.com/tenstorrent/tt-inference-server/blob/a75c3561d4a1a005816f35778d85c992800a023a/release_model_spec.json,A,At least half of the theoretical speed
+tenstorrent,own_marks,top performance,0,of 116,2026-12-30,https://github.com/tenstorrent/tt-inference-server/blob/a75c3561d4a1a005816f35778d85c992800a023a/release_model_spec.json,A,"The theoretical speed itself, or a target set by hand"
+d_matrix,chips_for_speed,1 OpenAI Jalapeno,832,"tokens a second for one user, gpt-oss-120b, 1 user",2026-08-22,https://inferencex.semianalysis.com,B,InferenceX
+d_matrix,chips_for_speed,2 H100 and 24 d-Matrix cards,543,"tokens a second for one user, 1 user",2026-12-17,https://www.d-matrix.ai/from-20b-to-120b-heterogeneous-attention-ffn-disaggregation-for-gpt-oss-120b-with-d-matrix-corsair-and-nvidia-h100/,D,Test of its own
+d_matrix,chips_for_speed,5 GB200,527,"tokens a second for one user, 1 user",2026-01-07,https://inferencex.semianalysis.com,B,"InferenceX, Dynamo with TensorRT-LLM"
+d_matrix,chips_for_speed,8 H100,275,tokens a second for each of 4 users,2026-03-27,https://inferencex.semianalysis.com,B,"InferenceX, vLLM; no result with one user"
+huawei,changes_2026,Plug-in for vLLM (vllm-ascend),6971,changes on the main branch in 2026,2026-12-31,https://github.com/vllm-project/vllm-ascend,A,"Main branch, first commit 29 January 2025"
+huawei,changes_2026,Framework MindSpore,2553,changes on the main branch in 2026,2026-12-31,https://github.com/mindspore-ai/mindspore,A,Main branch
+huawei,changes_2026,"Own engine MindIE, three parts",2255,changes on the main branch in 2026,2026-12-31,https://github.com/Ascend/MindIE-LLM,A,"MindIE-LLM 578, MindIE-Motor 1,117, MindIE-SD 560; the home is GitCode, the GitHub copy of MindIE-LLM stopped in autumn"
+huawei,changes_2026,Kernels for SGLang (sgl-kernel-npu),536,changes on the main branch in 2026,2026-12-31,https://github.com/sgl-project/sgl-kernel-npu,A,Main branch

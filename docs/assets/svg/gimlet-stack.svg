@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 464" width="960" height="464" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Its own part is the conductor. The kernels are NVIDIA&#x27;s</title>
+<desc id="d">Own: splitter, conductor, kforge. Open source: TensorRT-LLM, FlashInfer, MLIR and LLVM. Suppliers: NVIDIA GB300, Cerebras CS-3, rented halls.</desc>
+<defs></defs>
+<rect width="960" height="464" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Its own part is the conductor. The kernels are NVIDIA&#x27;s</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Only parts that Gimlet or a supplier has documented</text>
+<rect x="28.0" y="80.0" width="904.0" height="40.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="480.0" y="104.5" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Customers: labs and clouds, not named by the firm</text>
+<rect x="28.0" y="132.0" width="904.0" height="88.1" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<text x="44.0" y="172.1" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Own, closed</text>
+<text x="44.0" y="190.1" font-size="12" fill="#555555" text-anchor="start" >Gimlet&#x27;s code</text>
+<rect x="182.0" y="144.0" width="241.3" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="302.7" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Splitter</text>
+<text x="302.7" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >cuts a model, sizes two groups of</text>
+<text x="302.7" y="197.6" font-size="12" fill="#555555" text-anchor="middle" >chips</text>
+<rect x="432.3" y="144.0" width="241.3" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="553.0" y="170.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Conductor</text>
+<text x="553.0" y="189.7" font-size="12" fill="#555555" text-anchor="middle" >moves work when the traffic changes</text>
+<rect x="682.7" y="144.0" width="241.3" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="803.3" y="170.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >kforge</text>
+<text x="803.3" y="189.7" font-size="12" fill="#555555" text-anchor="middle" >agents that write kernels</text>
+<rect x="28.0" y="232.1" width="904.0" height="88.1" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.5" ></rect>
+<text x="44.0" y="272.1" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Open source</text>
+<text x="44.0" y="290.1" font-size="12" fill="#555555" text-anchor="start" >written by others</text>
+<rect x="182.0" y="244.1" width="241.3" height="64.1" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="302.7" y="262.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >TensorRT-LLM</text>
+<text x="302.7" y="281.8" font-size="12" fill="#555555" text-anchor="middle" >NVIDIA&#x27;s engine kernels, in its own</text>
+<text x="302.7" y="297.7" font-size="12" fill="#555555" text-anchor="middle" >copy</text>
+<rect x="432.3" y="244.1" width="241.3" height="64.1" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="553.0" y="270.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >FlashInfer</text>
+<text x="553.0" y="289.8" font-size="12" fill="#555555" text-anchor="middle" >attention kernels</text>
+<rect x="682.7" y="244.1" width="241.3" height="64.1" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="803.3" y="270.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >MLIR, LLVM</text>
+<text x="803.3" y="289.8" font-size="12" fill="#555555" text-anchor="middle" >base of its compiler</text>
+<rect x="28.0" y="332.2" width="904.0" height="72.2" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.5" ></rect>
+<text x="44.0" y="364.3" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Suppliers</text>
+<text x="44.0" y="382.3" font-size="12" fill="#555555" text-anchor="start" >machines and halls</text>
+<rect x="182.0" y="344.2" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="302.7" y="362.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >NVIDIA GB300</text>
+<text x="302.7" y="381.9" font-size="12" fill="#555555" text-anchor="middle" >racks that read</text>
+<rect x="432.3" y="344.2" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="553.0" y="362.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Cerebras CS-3</text>
+<text x="553.0" y="381.9" font-size="12" fill="#555555" text-anchor="middle" >wafers that write</text>
+<rect x="682.7" y="344.2" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="803.3" y="362.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Rented halls</text>
+<text x="803.3" y="381.9" font-size="12" fill="#555555" text-anchor="middle" >four places in job ads</text>
+<text x="28.0" y="452.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: github.com/gimletlabs/TensorRT-LLM (branch v1.3.0rc29); posts and job ads, October to December 2026.</text>
+</svg>

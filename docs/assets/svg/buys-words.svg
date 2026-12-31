@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 282" width="960" height="282" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">What the buyers say they want</title>
+<desc id="d">Ampere on OnSpecta, 2021: &quot;I want to sell CPUs, and this will help us do it.&quot;; AMD on Nod.ai, 2023: &quot;accelerate the deployment of AI models optimized for AMD Instinct&quot;; Infineon on Imagimob, 2023: &quot;enable new levels of control and energy efficiency on our products&quot;; Qualcomm on Modular, 2026: &quot;the future belongs to developer-friendly, horizontal platforms&quot;; AMD on Brium, 2025: &quot;reduce developer dependencies on specific hardware configurations&quot;; NVIDIA on Hugging Face, 2026: &quot;NVIDIA compute will not be required to build on or deploy&quot;</desc>
+<defs></defs>
+<rect width="960" height="282" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >What the buyers say they want</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >One sentence each, from releases and interviews</text>
+<text x="28.0" y="111.5" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >For the buyer&#x27;s own</text>
+<text x="28.0" y="128.7" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >chips</text>
+<rect x="198.0" y="80.0" width="238.7" height="70.1" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="317.3" y="101.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Ampere on OnSpecta, 2021</text>
+<text x="317.3" y="120.7" font-size="12" fill="#555555" text-anchor="middle" >&quot;I want to sell CPUs, and this will help</text>
+<text x="317.3" y="136.6" font-size="12" fill="#555555" text-anchor="middle" >us do it.&quot;</text>
+<rect x="445.7" y="80.0" width="238.7" height="70.1" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="565.0" y="101.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >AMD on Nod.ai, 2023</text>
+<text x="565.0" y="120.7" font-size="12" fill="#555555" text-anchor="middle" >&quot;accelerate the deployment of AI</text>
+<text x="565.0" y="136.6" font-size="12" fill="#555555" text-anchor="middle" >models optimized for AMD Instinct&quot;</text>
+<rect x="693.3" y="80.0" width="238.7" height="70.1" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="812.7" y="101.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Infineon on Imagimob, 2023</text>
+<text x="812.7" y="120.7" font-size="12" fill="#555555" text-anchor="middle" >&quot;enable new levels of control and</text>
+<text x="812.7" y="136.6" font-size="12" fill="#555555" text-anchor="middle" >energy efficiency on our products&quot;</text>
+<text x="28.0" y="197.6" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >For many kinds of</text>
+<text x="28.0" y="214.8" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >chips</text>
+<rect x="198.0" y="158.1" width="238.7" height="86.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="317.3" y="179.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Qualcomm on Modular, 2026</text>
+<text x="317.3" y="198.9" font-size="12" fill="#555555" text-anchor="middle" >&quot;the future belongs to</text>
+<text x="317.3" y="214.7" font-size="12" fill="#555555" text-anchor="middle" >developer-friendly, horizontal</text>
+<text x="317.3" y="230.5" font-size="12" fill="#555555" text-anchor="middle" >platforms&quot;</text>
+<rect x="445.7" y="158.1" width="238.7" height="86.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="565.0" y="187.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >AMD on Brium, 2025</text>
+<text x="565.0" y="206.8" font-size="12" fill="#555555" text-anchor="middle" >&quot;reduce developer dependencies on</text>
+<text x="565.0" y="222.6" font-size="12" fill="#555555" text-anchor="middle" >specific hardware configurations&quot;</text>
+<rect x="693.3" y="158.1" width="238.7" height="86.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="812.7" y="187.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >NVIDIA on Hugging Face, 2026</text>
+<text x="812.7" y="206.8" font-size="12" fill="#555555" text-anchor="middle" >&quot;NVIDIA compute will not be required</text>
+<text x="812.7" y="222.6" font-size="12" fill="#555555" text-anchor="middle" >to build on or deploy&quot;</text>
+<text x="28.0" y="270.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/calc/chipmaker_buys.csv, with a link for each quote. NVIDIA gave no reason for OctoAI, Deci, CentML, Lepton and OmniML.</text>
+</svg>
