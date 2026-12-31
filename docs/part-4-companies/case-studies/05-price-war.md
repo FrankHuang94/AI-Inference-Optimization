@@ -103,9 +103,9 @@ The nearest semiconductor comparison is memory chips. Many factories make the sa
 ## Related pages
 
 - [How the industry formed](../4.00-history.md), with the price chart of 2023
-- [OpenRouter](../deep-dives/openrouter.md), the shop in which the third round takes place
+- [OpenRouter](../deep-dives/openrouter.md), the shop of the third round
 - [DeepInfra](../deep-dives/deepinfra.md) and [Baseten, Fireworks and Together compared](../comparisons/01-baseten-fireworks-together.md)
-- [SiliconFlow](../deep-dives/siliconflow.md), a token seller with public books
+- [SiliconFlow](../deep-dives/siliconflow.md), with public books
 - [5.2 Prices over time](../../part-5-economics/5.2-prices.md)
 
 ## Sources

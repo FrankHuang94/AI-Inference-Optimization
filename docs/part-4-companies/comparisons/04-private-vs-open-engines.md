@@ -89,7 +89,7 @@ This cuts both ways. Labs can stay private with small teams. And the open engine
 ## Related pages
 
 - [In-house teams](../4.07-in-house-teams.md) · [Fireworks AI](../deep-dives/fireworks-ai.md) · [Together AI](../deep-dives/together-ai.md)
-- [Inference software written by AI](../../part-2-techniques/cards/2.16-ai-written-inference.md) · [vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md)
+- [Card 2.16](../../part-2-techniques/cards/2.16-ai-written-inference.md) · [vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md)
 - [vLLM with Inferact, and SGLang with RadixArk](03-inferact-radixark.md)
 - [6.2 What AI-written optimization changes](../../part-6-synthesis/6.2-ai-written-optimization.md)
 
