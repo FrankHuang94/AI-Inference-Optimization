@@ -4,7 +4,7 @@
 
 <!-- source: docs/part-2-techniques/breakthroughs/12-ai-written-code.md sha256:1742e2d06cbfec67 -->
 
-**类型：** 突破故事 2.18.12 · **核对日期：** 2026-12-30 · **Mechanism：** [卡片 2.16](../cards/2.16-ai-written-inference.md) · **阅读时间：** 9 分钟
+**类型：** 突破故事 2.18.12 · **核对日期：** 2026-12-30 · **原理：** [卡片 2.16](../cards/2.16-ai-written-inference.md) · **阅读时间：** 9 分钟
 
 > **一句话概括：** 自 1987 年以来，机器就在搜索更快的代码；但只有当语言模型来提出代码、由诚实的测试来评判时，这种搜索才触及为 AI 本身服务的程序。
 

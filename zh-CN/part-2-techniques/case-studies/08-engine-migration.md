@@ -4,7 +4,7 @@
 
 <!-- source: docs/part-2-techniques/case-studies/08-engine-migration.md sha256:5c7dbe05b0187cab -->
 
-**类型：** 案例研究 2.19.8 · **核对日期：** 2026-12-30 · **Main sources：** 主要来源：客户自己的博文和两场演讲，等级 C；卖家的速度宣称，等级 D · **阅读时间：** 10 分钟
+**类型：** 案例研究 2.19.8 · **核对日期：** 2026-12-30 · **主要来源：** 主要来源：客户自己的博文和两场演讲，等级 C；卖家的速度宣称，等级 D · **阅读时间：** 10 分钟
 
 ## 要点
 
@@ -129,7 +129,7 @@ Grammarly 在人们打字时标出错误。没有人主动要求它，所以模�
 
 - [2.19.10 同一个模型，不同的答案](10-same-model-different-answers.md)
 - [2.19.9 当优化出错：三个基础设施故障](09-when-optimization-goes-wrong.md)
-- [3.1 vLLM](../../../docs/part-3-frameworks/deep-dives/3.01-vllm.md)
+- [3.1 vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md)
 - [2.7 推测解码与多词元预测](../cards/2.07-speculative-decoding.md)
 
 ## 来源（保留原文）

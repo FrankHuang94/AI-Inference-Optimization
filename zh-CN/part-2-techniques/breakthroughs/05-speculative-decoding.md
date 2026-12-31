@@ -4,7 +4,7 @@
 
 <!-- source: docs/part-2-techniques/breakthroughs/05-speculative-decoding.md sha256:63c4989c1f540cca -->
 
-**类型：** 突破故事 2.18.5 · **核对日期：** 2026-12-30 · **Mechanism：** [卡片 2.7](../cards/2.07-speculative-decoding.md) · **阅读时间：** 8 分钟
+**类型：** 突破故事 2.18.5 · **核对日期：** 2026-12-30 · **原理：** [卡片 2.7](../cards/2.07-speculative-decoding.md) · **阅读时间：** 8 分钟
 
 > **一句话概括：** 一种在写一个词的时间里写出好几个词的办法，2018 年连同开源代码一起发表，沉寂了四年几乎无人使用，如今已内置于最大的模型中。
 

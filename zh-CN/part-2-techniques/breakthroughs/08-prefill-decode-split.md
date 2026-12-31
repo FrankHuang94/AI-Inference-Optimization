@@ -4,7 +4,7 @@
 
 <!-- source: docs/part-2-techniques/breakthroughs/08-prefill-decode-split.md sha256:d76fecec0e782a4b -->
 
-**类型：** 突破故事 2.18.8 · **核对日期：** 2026-12-30 · **Mechanism：** [卡片 2.8](../cards/2.08-prefill-decode-split.md) · **阅读时间：** 8 分钟
+**类型：** 突破故事 2.18.8 · **核对日期：** 2026-12-30 · **原理：** [卡片 2.8](../cards/2.08-prefill-decode-split.md) · **阅读时间：** 8 分钟
 
 > **一句话概括：** 两个团队把模型的两件工作交给不同的机器；三年后，市面上出现了只为其中一件而卖的芯片。
 
@@ -102,7 +102,7 @@ NVIDIA 的路线说明事情变化得有多快。2025 年 9 月，它宣布了�
 
 ## 相关页面
 
-- [3.4 NVIDIA Dynamo](../../../docs/part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md) 与 [3.5 llm-d 与基于 Kubernetes 的服务](../../../docs/part-3-frameworks/deep-dives/3.05-llm-d.md), which run such splits
+- [3.4 NVIDIA Dynamo](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md) 与 [3.5 llm-d 与基于 Kubernetes 的服务](../../part-3-frameworks/deep-dives/3.05-llm-d.md), which run such splits
 - [2.8 预填充与解码分离](../cards/2.08-prefill-decode-split.md)
 - [1.1 预填充与解码](../../part-1-foundations/1.1-prefill-and-decode.md)
 - [2.18.9 以缓存为系统的中心](09-mooncake.md)

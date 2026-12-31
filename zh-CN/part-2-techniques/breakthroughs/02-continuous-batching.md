@@ -4,7 +4,7 @@
 
 <!-- source: docs/part-2-techniques/breakthroughs/02-continuous-batching.md sha256:bf4d0113f46e2aeb -->
 
-**类型：** 突破故事 2.18.2 · **核对日期：** 2026-12-30 · **Mechanism：** [第 1.4 页](../../part-1-foundations/1.4-batching-speed-cost.md)和[卡片 2.11](../cards/2.11-scheduling-routing.md) · **阅读时间：** 8 分钟
+**类型：** 突破故事 2.18.2 · **核对日期：** 2026-12-30 · **原理：** [第 1.4 页](../../part-1-foundations/1.4-batching-speed-cost.md)和[卡片 2.11](../cards/2.11-scheduling-routing.md) · **阅读时间：** 8 分钟
 
 > **一句话概括：** 2022 年 7 月，一个韩国团队让请求在每一个词之后都可以加入和离开机器，空座位的浪费就此消失。
 
@@ -94,7 +94,7 @@ FriendliAI 出售模型的使用权，融资约 2,600 万美元。2025 年 8 月
 
 - **一段长提示词仍会让所有人**卡住一步。*切块*把它切成片（[卡片 2.8](../cards/2.08-prefill-decode-split.md)）。
 - 许多请求都能入座之后，**内存不够用了**。*分页*腾出了空间。
-- **在今天的 vLLM 里，批作为一个单位已经消失。** 调度器在每一步分发若干词元，谁需要就给谁（[第 3.1 页](../../../docs/part-3-frameworks/deep-dives/3.01-vllm.md)）。
+- **在今天的 vLLM 里，批作为一个单位已经消失。** 调度器在每一步分发若干词元，谁需要就给谁（[第 3.1 页](../../part-3-frameworks/deep-dives/3.01-vllm.md)）。
 
 ## 与半导体的类比
 
@@ -104,7 +104,7 @@ FriendliAI 出售模型的使用权，融资约 2,600 万美元。2025 年 8 月
 
 ## 相关页面
 
-- [3.17 自己动手写一个微型推理引擎](../../../docs/part-3-frameworks/3.17-tiny-engine.md): the idea in code, with measured steps
+- [3.17 自己动手写一个微型推理引擎](../../part-3-frameworks/3.17-tiny-engine.md): the idea in code, with measured steps
 - [1.4 批处理与速度—成本曲线](../../part-1-foundations/1.4-batching-speed-cost.md)
 - [2.18.4 PagedAttention 与 vLLM 的诞生](04-pagedattention.md)
 - [2.11 调度与缓存感知路由](../cards/2.11-scheduling-routing.md)

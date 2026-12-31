@@ -77,31 +77,31 @@
 
 | 页 | 标题 | 回答什么 | 分钟 |
 |---|---|---|---|
-| 3.0 | [推理软件的发展历程](../docs/part-3-frameworks/3.00-history.md)（英文） | 哪个引擎从哪个引擎那里拿了什么，每个想法何时成为标配？ | 24 |
-| 3.1 | [vLLM](../docs/part-3-frameworks/deep-dives/3.01-vllm.md)（英文） | 使用最广的开源引擎是怎么造的，真正由谁控制？ | 22 |
-| 3.2 | [SGLang](../docs/part-3-frameworks/deep-dives/3.02-sglang.md)（英文） | 一种写提示词的语言，如何变成 vLLM 最接近的对手？ | 20 |
-| 3.3 | [NVIDIA TensorRT-LLM](../docs/part-3-frameworks/deep-dives/3.03-tensorrt-llm.md)（英文） | NVIDIA 的付费产品为什么放弃了 NVIDIA 自己的引擎？ | 20 |
-| 3.4 | [NVIDIA Dynamo](../docs/part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md)（英文） | 引擎之上是什么，为什么它几乎全部默认关闭？ | 20 |
-| 3.5 | [llm-d 与基于 Kubernetes 的服务](../docs/part-3-frameworks/deep-dives/3.05-llm-d.md)（英文） | 一个请求该为已经读过它文字的服务器等多久？ | 19 |
-| 3.6 | [LMCache、Mooncake Store 与缓存层](../docs/part-3-frameworks/deep-dives/3.06-cache-layer.md)（英文） | 为什么给一块内存命名比搬动它更难？ | 19 |
-| 3.7 | [llama.cpp、ggml 与本地软件栈](../docs/part-3-frameworks/deep-dives/3.07-llama-cpp-local.md)（英文） | 一个免费程序怎么能在几乎任何机器上运行模型？ | 19 |
-| 3.8 | [编译器与图优化](../docs/part-3-frameworks/layers/3.08-compilers.md)（英文） | 大型引擎为什么疏远了它们的编译器？ | 13 |
-| 3.9 | [内核与内核语言](../docs/part-3-frameworks/layers/3.09-kernels.md)（英文） | 最内层的程序由谁编写，机器来写之后又会怎样？ | 12 |
-| 3.10 | [优化工具包](../docs/part-3-frameworks/layers/3.10-toolkits.md)（英文） | 哪些免费工具能缩小模型，质量和金钱上的代价是什么？ | 13 |
-| 3.11 | [编排与路由](../docs/part-3-frameworks/layers/3.11-orchestration-routing.md)（英文） | 从“加一台服务器”到第一个答案之间发生了什么？ | 12 |
-| 3.12 | [结构化输出与智能体运行时](../docs/part-3-frameworks/layers/3.12-structured-output-runtimes.md)（英文） | 模型不在写的时候，智能体的请求把时间花在哪里？ | 12 |
-| 3.13 | [媒体与多模态框架](../docs/part-3-frameworks/layers/3.13-media-frameworks.md)（英文） | 图片、视频和语音为什么需要别的引擎？ | 12 |
-| 3.14 | [一个框架，多种芯片](../docs/part-3-frameworks/layers/3.14-one-framework-many-chips.md)（英文） | “vLLM 可在芯片 X 上运行”到底承诺了什么？ | 12 |
-| 3.15 | [框架比较与选型指南](../docs/part-3-frameworks/3.15-comparison-guide.md)（英文） | 哪个引擎适合哪种任务，著名的速度宣称又证明了什么？ | 13 |
-| 3.16 | [性能的测量与调试](../docs/part-3-frameworks/3.16-measuring-performance.md)（英文） | 尺子怎么会不准，你又如何察觉？ | 12 |
-| 3.17 | [自己动手写一个微型推理引擎](../docs/part-3-frameworks/3.17-tiny-engine.md)（英文） | 用约 500 行代码，每个想法开启后有什么作用？ | 15 |
-| 3.18 | [一章讲完硬件](../docs/part-3-frameworks/3.18-hardware.md)（英文） | 软件为每类芯片要做什么不同的事，为什么芯片如今成对使用？ | 23 |
-| 3.19.1 | [飞行途中换引擎：vLLM](../docs/part-3-frameworks/case-studies/01-vllm-history.md)（英文） | 所有人都在开车时，怎么换引擎？ | 10 |
-| 3.19.2 | [造出引擎又退居幕后的语言：SGLang](../docs/part-3-frameworks/case-studies/02-sglang-history.md)（英文） | 放弃自己的发明时，你留下什么？ | 9 |
-| 3.19.3 | [守着大门，屋里已空：Hugging Face 的 TGI](../docs/part-3-frameworks/case-studies/03-tgi-maintenance.md)（英文） | 一份许可证保护了什么，又漏掉了什么？ | 9 |
-| 3.19.4 | [芯片公司为何把软件送出去：TensorRT-LLM 与 Dynamo](../docs/part-3-frameworks/case-studies/04-nvidia-opens-software.md)（英文） | 最富有的芯片公司为什么要喂养自家引擎的对手？ | 10 |
-| 3.19.5 | [当天可用，几周后才正确：支持一个新模型](../docs/part-3-frameworks/case-studies/05-day-zero-support.md)（英文） | 从“已支持”到“正确”要多久？ | 9 |
-| 3.19.6 | [每出一个新模型就重新拉开的差距：AMD 的软件](../docs/part-3-frameworks/case-studies/06-rocm-amd.md)（英文） | 为什么每出一个新模型，差距就重新拉开？ | 12 |
+| 3.0 | [推理软件的发展历程](part-3-frameworks/3.00-history.md) | 哪个引擎从哪个引擎那里拿了什么，每个想法何时成为标配？ | 24 |
+| 3.1 | [vLLM](part-3-frameworks/deep-dives/3.01-vllm.md) | 使用最广的开源引擎是怎么造的，真正由谁控制？ | 22 |
+| 3.2 | [SGLang](part-3-frameworks/deep-dives/3.02-sglang.md) | 一种写提示词的语言，如何变成 vLLM 最接近的对手？ | 20 |
+| 3.3 | [NVIDIA TensorRT-LLM](part-3-frameworks/deep-dives/3.03-tensorrt-llm.md) | NVIDIA 的付费产品为什么放弃了 NVIDIA 自己的引擎？ | 20 |
+| 3.4 | [NVIDIA Dynamo](part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md) | 引擎之上是什么，为什么它几乎全部默认关闭？ | 20 |
+| 3.5 | [llm-d 与基于 Kubernetes 的服务](part-3-frameworks/deep-dives/3.05-llm-d.md) | 一个请求该为已经读过它文字的服务器等多久？ | 19 |
+| 3.6 | [LMCache、Mooncake Store 与缓存层](part-3-frameworks/deep-dives/3.06-cache-layer.md) | 为什么给一块内存命名比搬动它更难？ | 19 |
+| 3.7 | [llama.cpp、ggml 与本地软件栈](part-3-frameworks/deep-dives/3.07-llama-cpp-local.md) | 一个免费程序怎么能在几乎任何机器上运行模型？ | 19 |
+| 3.8 | [编译器与图优化](part-3-frameworks/layers/3.08-compilers.md) | 大型引擎为什么疏远了它们的编译器？ | 13 |
+| 3.9 | [内核与内核语言](part-3-frameworks/layers/3.09-kernels.md) | 最内层的程序由谁编写，机器来写之后又会怎样？ | 12 |
+| 3.10 | [优化工具包](part-3-frameworks/layers/3.10-toolkits.md) | 哪些免费工具能缩小模型，质量和金钱上的代价是什么？ | 13 |
+| 3.11 | [编排与路由](part-3-frameworks/layers/3.11-orchestration-routing.md) | 从“加一台服务器”到第一个答案之间发生了什么？ | 12 |
+| 3.12 | [结构化输出与智能体运行时](part-3-frameworks/layers/3.12-structured-output-runtimes.md) | 模型不在写的时候，智能体的请求把时间花在哪里？ | 12 |
+| 3.13 | [媒体与多模态框架](part-3-frameworks/layers/3.13-media-frameworks.md) | 图片、视频和语音为什么需要别的引擎？ | 12 |
+| 3.14 | [一个框架，多种芯片](part-3-frameworks/layers/3.14-one-framework-many-chips.md) | “vLLM 可在芯片 X 上运行”到底承诺了什么？ | 12 |
+| 3.15 | [框架比较与选型指南](part-3-frameworks/3.15-comparison-guide.md) | 哪个引擎适合哪种任务，著名的速度宣称又证明了什么？ | 13 |
+| 3.16 | [性能的测量与调试](part-3-frameworks/3.16-measuring-performance.md) | 尺子怎么会不准，你又如何察觉？ | 12 |
+| 3.17 | [自己动手写一个微型推理引擎](part-3-frameworks/3.17-tiny-engine.md) | 用约 500 行代码，每个想法开启后有什么作用？ | 15 |
+| 3.18 | [一章讲完硬件](part-3-frameworks/3.18-hardware.md) | 软件为每类芯片要做什么不同的事，为什么芯片如今成对使用？ | 23 |
+| 3.19.1 | [飞行途中换引擎：vLLM](part-3-frameworks/case-studies/01-vllm-history.md) | 所有人都在开车时，怎么换引擎？ | 10 |
+| 3.19.2 | [造出引擎又退居幕后的语言：SGLang](part-3-frameworks/case-studies/02-sglang-history.md) | 放弃自己的发明时，你留下什么？ | 9 |
+| 3.19.3 | [守着大门，屋里已空：Hugging Face 的 TGI](part-3-frameworks/case-studies/03-tgi-maintenance.md) | 一份许可证保护了什么，又漏掉了什么？ | 9 |
+| 3.19.4 | [芯片公司为何把软件送出去：TensorRT-LLM 与 Dynamo](part-3-frameworks/case-studies/04-nvidia-opens-software.md) | 最富有的芯片公司为什么要喂养自家引擎的对手？ | 10 |
+| 3.19.5 | [当天可用，几周后才正确：支持一个新模型](part-3-frameworks/case-studies/05-day-zero-support.md) | 从“已支持”到“正确”要多久？ | 9 |
+| 3.19.6 | [每出一个新模型就重新拉开的差距：AMD 的软件](part-3-frameworks/case-studies/06-rocm-amd.md) | 为什么每出一个新模型，差距就重新拉开？ | 12 |
 
 ## 第四部分：公司版图
 

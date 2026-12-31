@@ -4,7 +4,7 @@
 
 <!-- source: docs/part-2-techniques/breakthroughs/09-mooncake.md sha256:f4bcec89f6912cb7 -->
 
-**类型：** 突破故事 2.18.9 · **核对日期：** 2026-12-30 · **Mechanism：** [卡片 2.5](../cards/2.05-kv-cache-offloading.md) · **阅读时间：** 8 分钟
+**类型：** 突破故事 2.18.9 · **核对日期：** 2026-12-30 · **原理：** [卡片 2.5](../cards/2.05-kv-cache-offloading.md) · **阅读时间：** 8 分钟
 
 > **一句话概括：** 2024 年 6 月，一家中国聊天公司和一所大学证明，服务系统里最值钱的不是芯片，而是它已经做好的笔记。
 
@@ -96,7 +96,7 @@
 
 ## 相关页面
 
-- [3.6 LMCache、Mooncake Store 与缓存层](../../../docs/part-3-frameworks/deep-dives/3.06-cache-layer.md): Mooncake Store 与 LMCache today
+- [3.6 LMCache、Mooncake Store 与缓存层](../../part-3-frameworks/deep-dives/3.06-cache-layer.md): Mooncake Store 与 LMCache today
 - [2.19.3 月之暗面：围绕内存构建的聊天服务](../case-studies/03-moonshot-mooncake.md), with the numbers rebuilt
 - [2.5 KV 缓存卸载与存储分层](../cards/2.05-kv-cache-offloading.md)
 - [2.11 调度与缓存感知路由](../cards/2.11-scheduling-routing.md)

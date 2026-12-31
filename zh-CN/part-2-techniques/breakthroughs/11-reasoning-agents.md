@@ -4,7 +4,7 @@
 
 <!-- source: docs/part-2-techniques/breakthroughs/11-reasoning-agents.md sha256:ce125f233684d6a8 -->
 
-**类型：** 突破故事 2.18.11 · **核对日期：** 2026-12-30 · **Mechanism：** [卡片 2.15](../cards/2.15-structured-output-agents.md)和[第 1.5 页](../../part-1-foundations/1.5-workloads.md) · **阅读时间：** 9 分钟
+**类型：** 突破故事 2.18.11 · **核对日期：** 2026-12-30 · **原理：** [卡片 2.15](../cards/2.15-structured-output-agents.md)和[第 1.5 页](../../part-1-foundations/1.5-workloads.md) · **阅读时间：** 9 分钟
 
 > **一句话概括：** 2024 年，模型学会了先思考再回答；2025 年，学会了行动；每走一步，服务的瓶颈都移到另一侧。
 

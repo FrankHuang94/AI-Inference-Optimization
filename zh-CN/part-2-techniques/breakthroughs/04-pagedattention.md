@@ -4,7 +4,7 @@
 
 <!-- source: docs/part-2-techniques/breakthroughs/04-pagedattention.md sha256:ae1ecc2caa1b8ebc -->
 
-**类型：** 突破故事 2.18.4 · **核对日期：** 2026-12-30 · **Mechanism：** [vLLM 深度解析](../../../docs/part-3-frameworks/deep-dives/3.01-vllm.md) · **阅读时间：** 8 分钟
+**类型：** 突破故事 2.18.4 · **核对日期：** 2026-12-30 · **原理：** [vLLM 深度解析](../../part-3-frameworks/deep-dives/3.01-vllm.md) · **阅读时间：** 8 分钟
 
 > **一句话概括：** 2023 年，一个伯克利团队像操作系统管理内存那样管理模型的笔记；从一次尴尬的演示开始，最终成了使用最广的开源引擎。
 
@@ -74,7 +74,7 @@ Anyscale 公司在发布两天后的一次测试与较小的数字一致：在�
 
 三年里，项目中几乎没有人赚到钱。第一笔钱是投资机构 a16z 在 2023 年 8 月给的资助，明确说明不是投资。代码在 2024 年 7 月开始移交给基金会，并在 2025 年 5 月加入 PyTorch 基金会，所以没有公司拥有它。Red Hat 在 2025 年 1 月收购了拥有许多 vLLM 开发者的 Neural Magic。
 
-几位创建者在 2025 年 11 月创立了 **Inferact**。2026 年 1 月，它融资 1.5 亿美元，领投方中有 a16z。[第 3.1 页](../../../docs/part-3-frameworks/deep-dives/3.01-vllm.md)说明今天由谁控制这个项目。
+几位创建者在 2025 年 11 月创立了 **Inferact**。2026 年 1 月，它融资 1.5 亿美元，领投方中有 a16z。[第 3.1 页](../../part-3-frameworks/deep-dives/3.01-vllm.md)说明今天由谁控制这个项目。
 
 ## 后来被什么取代或改进
 
@@ -99,7 +99,7 @@ Anyscale 公司在发布两天后的一次测试与较小的数字一致：在�
 
 ## 相关页面
 
-- [3.1 vLLM](../../../docs/part-3-frameworks/deep-dives/3.01-vllm.md)
+- [3.1 vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md)
 - [1.3 KV 缓存](../../part-1-foundations/1.3-kv-cache.md)
 - [2.18.2 连续批处理](02-continuous-batching.md)
 - [2.18.7 RadixAttention 与缓存词元的价格](07-radixattention.md), which came from the same laboratory

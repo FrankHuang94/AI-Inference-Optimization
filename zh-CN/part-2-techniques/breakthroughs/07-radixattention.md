@@ -4,7 +4,7 @@
 
 <!-- source: docs/part-2-techniques/breakthroughs/07-radixattention.md sha256:1386d88b5a09778b -->
 
-**类型：** 突破故事 2.18.7 · **核对日期：** 2026-12-30 · **Mechanism：** [卡片 2.3](../cards/2.03-prefix-caching.md) · **阅读时间：** 8 分钟
+**类型：** 突破故事 2.18.7 · **核对日期：** 2026-12-30 · **原理：** [卡片 2.3](../cards/2.03-prefix-caching.md) · **阅读时间：** 8 分钟
 
 > **一句话概括：** 2023 年 12 月，一个引擎不再丢掉笔记；一年之内，模型以前见过的文字在价目表上有了自己的一行。
 
@@ -102,7 +102,7 @@ Sheng 来自另一个领域，即用证明来检验程序。2023 年初，Sheng 
 
 ## 相关页面
 
-- [3.2 SGLang](../../../docs/part-3-frameworks/deep-dives/3.02-sglang.md), the engine today
+- [3.2 SGLang](../../part-3-frameworks/deep-dives/3.02-sglang.md), the engine today
 - [2.3 前缀缓存与缓存复用](../cards/2.03-prefix-caching.md)
 - [2.19.5 API 供应商的提示词缓存：一个系统技巧如何变成一种价格](../case-studies/05-prompt-caching-pricing.md)
 - [2.18.4 PagedAttention 与 vLLM 的诞生](04-pagedattention.md)

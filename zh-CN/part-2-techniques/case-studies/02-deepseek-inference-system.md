@@ -4,7 +4,7 @@
 
 <!-- source: docs/part-2-techniques/case-studies/02-deepseek-inference-system.md sha256:b33937ef9909e0ff -->
 
-**类型：** 案例研究 2.19.2 · **核对日期：** 2026-12-29 · **Main source：** 主要来源：一篇公司博文，等级 C · **阅读时间：** 12 分钟
+**类型：** 案例研究 2.19.2 · **核对日期：** 2026-12-29 · **主要来源：** 主要来源：一篇公司博文，等级 C · **阅读时间：** 12 分钟
 
 ## 要点
 
@@ -37,7 +37,7 @@ DeepSeek-V3 有 6,710 亿个参数。在每一层的 256 个专门子网络（�
 
 **图 1. 读取和写出在不同的机器组上运行，磁盘缓存省去了一半以上的读取。** 来源：[DeepSeek 第 6 天博文](https://github.com/deepseek-ai/open-infra-index)，2025 年 3 月 1 日，重绘；平均机器数由我们计算。
 
-**第 1 步：把读取与写出分开。** *预填充*读提示词，* 解码*写答案。它们需要不同的设置，所以各有自己的机器组。
+**第 1 步：把读取与写出分开。** *预填充*读提示词，*解码*写答案。它们需要不同的设置，所以各有自己的机器组。
 
 **第 2 步：把专家铺得很薄。** 一个解码单元在 144 块 GPU 上共享一套专家。每块 GPU 每层存两个路由专家和一个共享专家。由此腾出的内存用于用户请求，而每个专家现在能同时从多得多的用户那里收集词元。
 
@@ -140,7 +140,7 @@ DeepSeek-V3 有 6,710 亿个参数。在每一层的 256 个专门子网络（�
 ## 相关页面
 
 - [2.7 推测解码与多词元预测](../cards/2.07-speculative-decoding.md)
-- [3.1 vLLM](../../../docs/part-3-frameworks/deep-dives/3.01-vllm.md), the engine DeepSeek's own system grew from
+- [3.1 vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md), the engine DeepSeek's own system grew from
 - [rules](../../reference/evidence-rules.md)
 
 ## 来源（保留原文）

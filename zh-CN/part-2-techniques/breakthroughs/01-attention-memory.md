@@ -4,7 +4,7 @@
 
 <!-- source: docs/part-2-techniques/breakthroughs/01-attention-memory.md sha256:d7a6f7fd2a9964b6 -->
 
-**类型：** 突破故事 2.18.1 · **核对日期：** 2026-12-30 · **Mechanism：** [卡片 2.2](../cards/2.02-efficient-attention.md) · **阅读时间：** 8 分钟
+**类型：** 突破故事 2.18.1 · **核对日期：** 2026-12-30 · **原理：** [卡片 2.2](../cards/2.02-efficient-attention.md) · **阅读时间：** 8 分钟
 
 > **一句话概括：** 模型写得慢，是因为每写一个词都要重读笔记。先共享笔记，再压缩笔记，最后只在少数几层保存笔记，让它们缩小到百分之一。
 

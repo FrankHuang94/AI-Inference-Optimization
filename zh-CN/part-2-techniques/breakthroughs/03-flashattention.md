@@ -4,7 +4,7 @@
 
 <!-- source: docs/part-2-techniques/breakthroughs/03-flashattention.md sha256:c0c3081a5e0a626f -->
 
-**类型：** 突破故事 2.18.3 · **核对日期：** 2026-12-30 · **Mechanism：** [卡片 2.1](../cards/2.01-kernels-compilers-graph.md) · **阅读时间：** 9 分钟
+**类型：** 突破故事 2.18.3 · **核对日期：** 2026-12-30 · **原理：** [卡片 2.1](../cards/2.01-kernels-compilers-graph.md) · **阅读时间：** 9 分钟
 
 > **一句话概括：** 2022 年 5 月，以两位博士生为核心的一个团队，靠少搬数据而不是少做计算，让注意力快了好几倍，而且不改变答案。
 
