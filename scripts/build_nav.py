@@ -1,4 +1,5 @@
-"""Rebuild the contents tables in README.md and docs/README.md from data/outline.yml, and the counts of words and pictures in PROGRESS.md. --check fails if the contents tables are stale."""
+"""Rebuild the contents tables in README.md and docs/README.md from data/outline.yml, and the counts of words, pictures and rows in PROGRESS.md. --check fails if the contents tables are stale."""
+import csv
 import re
 import sys
 from pathlib import Path
@@ -42,6 +43,8 @@ def progress():
         t = (ROOT / page[m[2]]["path"]).read_text()
         pics = len(re.findall(r"!\[[^\]]*\]\([^)]*\)", t)) + sum(b[0].startswith("```mermaid") for b in FENCE.finditer(t))
         return f"{m[1]}| {words(t):,} |{m[4]}| {pics} |"
+    size = lambda n: f"{sum(1 for _ in csv.DictReader((ROOT / 'data' / n).open(encoding='utf-8'))):,}"
+    s = re.sub(r"^\| ((?:[a-z_]+\.csv(?:, )?)+) \| [\d, ]+ \|", lambda m: f"| {m[1]} | {', '.join(size(n) for n in m[1].split(', '))} |", s, flags=re.M)
     f.write_text(re.sub(r"^(\| (\d[\d.]*) [^|]*)\| ([\d,]+) \|([^|]*)\| (\d+) \|", lambda m: row(m) if m[2] in page else m[0], s, flags=re.M))
     return [i for i, p in page.items() if p["status"] != "planned" and i not in known]
 

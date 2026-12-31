@@ -1,6 +1,6 @@
 # Progress
 
-**Last session:** 8 (30 December 2026) · **State:** Parts 0 to 3 and the audit are finished; Part 4 has 12 of its 35 pages · **Data refreshed:** 30 December 2026
+**Last session:** 8 (30 and 31 December 2026) · **State:** Parts 0 to 3 and the audit are finished; Part 4 has 12 of its 35 pages · **Data refreshed:** 30 and 31 December 2026
 
 ## Exact next step
 
@@ -119,6 +119,19 @@ Also done: 10 interactive pages of 14 and the offline company database, 24 anima
 
 ## Independent reviews
 
+**Session 8, the new pages and Part 4 as a whole.** Five reviewers who had not seen the drafting notes worked on 30 and 31 December 2026. They reported 209 material points, some of them more than once: 37 on 4.0 and 4.2, 55 on 4.1, 41 on Fireworks, Together, Modal and fal, 39 on DeepInfra, Inferact, RadixArk and Tensormesh, and 37 on Part 4 as one book, with Baseten. The largest changes:
+
+- **Scores:** like evidence had received different scores. There is now one table for all nine companies, and the rule says what counts. Inferact, Tensormesh, RadixArk and fal lost points, DeepInfra gained two.
+- **Outside tests:** each page had shown the test that suited it. The five token sellers now print the same tests.
+- **4.0, founding years:** 41 of 172 were missing. They were looked up, and 2023 became by far the largest class. Money raised in 2026 is $13.6 billion, without targets that were only named.
+- **4.0, first products:** four of the five richest hosts replaced theirs, not all five.
+- **4.1, margins:** the loss of SiliconFlow is on tokens *and* reserved chips. 18 margins in five groups replace nine.
+- **Inferact:** a word in its contract had been misread as "the engine comes as a binary". It was neither first nor alone with a new model.
+- **RadixArk:** the 18 people on SGLang's list are not all who may merge, and there are no votes.
+- **Tensormesh:** its "customer case" is a test with a partner, and 1.10 times is the ceiling of that test.
+
+**A second check of the fixes.** Four fresh checkers read all 209 corrections on a frozen copy. 165 were right, 33 were incomplete, ten had brought a new error, and one finding had rightly been refused. They also found about sixty open or new material points, some of them twice. All were corrected, each checked at its source first. The largest: fal's places in the neutral test mostly measure its partners; Together's claimed lead for one user had been about 3 times in 2024, not 4; Fireworks had three bad runs in one test, not one; Inferact's founders did not all write the first engine; and the market map put large firms into years in which they did not have this business.
+
 **Session 7, the new pages and Part 3 as a whole.** Four reviewers who had not seen the drafting notes worked on 30 December 2026. They reported 119 material errors: 35 on 3.8 to 3.11, 23 on 3.12 to 3.16, 33 on the six cases, and 28 on 3.18 and on contradictions inside Part 3. All were addressed in the same session, with most of the smaller ones. The largest changes:
 
 - **3.18 and card 2.8, the mixed pair:** its rivals had been read at "this speed or faster", so each side ran at another speed. At equal speed the pair does 3.2 and 1.8 times the work of its readers alone, not 4.2 and 2.1, and 0.47 and 0.23 of a rack of GPUs, not 0.62 and 0.43.
@@ -216,12 +229,12 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 
 | File | Rows | Final target | Note |
 |---|---|---|---|
-| companies.csv | 273 | 140 | Target passed. 91% software or services. 97 no longer stand alone; `calc/company_life.csv` has the kind of each firm and the source of its founding year |
+| companies.csv | 273 | 140 | Target passed. 91% software or services. 91 no longer stand alone, five more have agreed to a sale; `calc/company_life.csv` has the kind of each firm and the source of its founding year |
 | funding.csv | 370 | 200 | Target passed. Some rows are parts of others; `notes` says "do not sum" |
-| revenue.csv | 161 | 40 | Target passed. 89 are run rates, 54 are recognized revenue |
+| revenue.csv | 161 | 40 | Target passed. 85 are run rates, 53 are recognized revenue |
 | deals.csv | 140 | 50 | Target passed |
-| benchmarks.csv | 1,773 | 200 | Target passed |
-| milestones.csv | 1,253 | 120 | Target passed. 1,090 of them stand on the timeline page |
+| benchmarks.csv | 1,774 | 200 | Target passed |
+| milestones.csv | 1,258 | 120 | Target passed. 1,090 of them stand on the timeline page |
 | curves.csv | 1,008 | | Measured speed-against-throughput points, mostly InferenceX. Output is divided by all GPUs, also in split runs |
 | workloads.csv | 268 | | Traffic shapes with population and period |
 | models.csv | 11 | | Configurations and cache sizes of open models |
@@ -233,7 +246,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 | hardware_generations.csv | 27 | 20 | One chip for each row, dense figures |
 | frameworks.csv | 109 | 40 | One pinned commit for each |
 | framework_features.csv | 490 | 250 | Target passed. All sixteen techniques for the four main engines, and others where relevant |
-| prices.csv, gpu_prices.csv | 341, 135 | 200 | Target passed |
+| prices.csv, gpu_prices.csv | 342, 135 | 200 | Target passed |
 | techniques.csv, case_studies.csv | 16, 18 | 16, 38 | Added as pages are written |
 | seller_quality.csv | 111 | | New. Epoch AI's test of one model at many sellers, counted again from the raw logs |
 | native_formats.csv | 20 | | New. Number format in which the most used open models are published |
@@ -250,6 +263,8 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 - **4.6 cases:** the raw material is on page 4.0 (compilers, price war, what a sale meant for customers) and in `data/calc/raised_vs_sold.csv`, `mixtral_prices.csv` and `shakeout.csv`. Cursor and Notion moved away from Fireworks (page 4.3.2).
 - **4.7 in-house teams:** `data/calc/lab_engines.csv`, twelve labs with a source for each.
 - **4.8 deals:** 140 rows in `data/deals.csv`. NVIDIA and Hugging Face, Amazon and Decart, and Palo Alto Networks and Applied Compute had not closed on 30 December 2026.
+- **Three questions for the owner,** open since Session 1 or found by a reviewer: early commits show a private email address; `BUILD_SPEC_inference.md` (line 53) and `CLAUDE.md` (the reader line) describe the reader's profession in a public repository; `CLAUDE.md` in `data_tech_db_claude` names an employer. We changed nothing, because these are the owner's files.
+- **Company pages are tied to tables by tests:** `tests/test_companies.py` compares scores, counts and conflict notes. New companies must be added to its list and to `calc/outside_tests.csv` if they sell tokens.
 - **Check first:** whether those deals have closed, Anthropic's first quarterly report as a listed company, results of Cerebras, whether SiliconFlow is listed, and Modal's price list.
 - **Name Anthropic's ties** with a source on every page, in the short note under the snapshot.
 
@@ -309,3 +324,6 @@ See the [verification log](docs/reference/verify-log.md) for every caution, conf
 18. **Case 3.19.6 rests on one benchmark.** The mix of models and chips changed during the year, so "the gap" is a range and not a line.
 19. One claim on 3.8, vLLM without its compiler, is marked `[VERIFY]`.
 20. Results previewed on 21 December for AI-written kernels cannot be repeated by outsiders yet.
+21. **Part 4 rests largely on the companies' own words.** 45% of the revenue figures and 44% of the funding rounds are grade E, and no host has published a margin or a profit. Filings on sec.gov refused automated reading in this session, so facts from them rest on rows read earlier.
+22. **The advantage scores are judgments by one rule.** Firms with a public price list are measured more often than others, and a private deployment is measured by nobody. The scores should not be added up.
+23. **Nearly half of the founding years** on page 4.0 come from directories or the press and may be off by one.

@@ -601,7 +601,7 @@ pages:
   path: docs/part-4-companies/4.00-history.md
   target_words: 4000
   session: 8
-  status: draft
+  status: final
 - id: '4.1'
   part: 4
   type: market_map
@@ -609,7 +609,7 @@ pages:
   path: docs/part-4-companies/4.01-market-map.md
   target_words: 6000
   session: 8
-  status: draft
+  status: final
 - id: '4.2'
   part: 4
   type: database
@@ -617,7 +617,7 @@ pages:
   path: docs/part-4-companies/4.02-database.md
   target_words: 500
   session: 8
-  status: draft
+  status: final
 - id: 4.3.1
   part: 4
   type: company_deep_dive
@@ -633,7 +633,7 @@ pages:
   path: docs/part-4-companies/deep-dives/fireworks-ai.md
   target_words: 1800
   session: 8
-  status: draft
+  status: final
 - id: 4.3.3
   part: 4
   type: company_deep_dive
@@ -641,7 +641,7 @@ pages:
   path: docs/part-4-companies/deep-dives/together-ai.md
   target_words: 1800
   session: 8
-  status: draft
+  status: final
 - id: 4.3.4
   part: 4
   type: company_deep_dive
@@ -649,7 +649,7 @@ pages:
   path: docs/part-4-companies/deep-dives/modal.md
   target_words: 1800
   session: 8
-  status: draft
+  status: final
 - id: 4.3.5
   part: 4
   type: company_deep_dive
@@ -657,7 +657,7 @@ pages:
   path: docs/part-4-companies/deep-dives/fal.md
   target_words: 1800
   session: 8
-  status: draft
+  status: final
 - id: 4.3.6
   part: 4
   type: company_deep_dive
@@ -665,7 +665,7 @@ pages:
   path: docs/part-4-companies/deep-dives/deepinfra.md
   target_words: 1800
   session: 8
-  status: draft
+  status: final
 - id: 4.3.7
   part: 4
   type: company_deep_dive
@@ -673,7 +673,7 @@ pages:
   path: docs/part-4-companies/deep-dives/inferact.md
   target_words: 1800
   session: 8
-  status: draft
+  status: final
 - id: 4.3.8
   part: 4
   type: company_deep_dive
@@ -681,7 +681,7 @@ pages:
   path: docs/part-4-companies/deep-dives/radixark.md
   target_words: 1800
   session: 8
-  status: draft
+  status: final
 - id: 4.3.9
   part: 4
   type: company_deep_dive
@@ -689,7 +689,7 @@ pages:
   path: docs/part-4-companies/deep-dives/tensormesh.md
   target_words: 1800
   session: 8
-  status: draft
+  status: final
 - id: 4.3.10
   part: 4
   type: company_deep_dive

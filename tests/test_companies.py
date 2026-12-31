@@ -43,6 +43,22 @@ class Companies(unittest.TestCase):
         for p in sorted((ROOT / "data/calc").glob("*.csv")):
             self.assertIn(p.name, text, f"{p.name} is named by no page and no script")
 
+    def test_counts_on_the_pages_are_those_of_the_tables(self):
+        page = lambda n: (ROOT / f"docs/part-4-companies/{n}").read_text(encoding="utf-8")
+        db = page("4.02-database.md"); n = {k: len(rows(f"{k}.csv")) for k in ("companies", "funding", "revenue", "deals", "prices")}
+        self.assertIn(f"**{n['companies']} companies**", db)
+        self.assertIn(f"{n['funding']} funding rounds, {n['revenue']} revenue figures, {n['deals']} deals and {n['prices']} token prices", db)
+        kinds = {k: sum(r["type"] == k for r in rows("revenue.csv")) for k in ("run_rate", "recognized", "bookings", "forecast", "not_stated")}
+        self.assertIn(f"{kinds['run_rate']} of {n['revenue']}, are *run rates*", db)
+        self.assertIn(f"{kinds['recognized']} are *recognized*", db)
+        h = page("4.00-history.md"); year = {r["year"]: r for r in rows("calc/industry_by_year.csv")}; b = rows("calc/industry_buyers_check.csv")[0]; yc = {r["batch_year"]: r["in_this_field"] for r in rows("calc/yc_by_year.csv")}
+        self.assertIn(f"{b['of_firms_counted_as_left']} of these {b['purchases']} deals", h)
+        self.assertIn(f"The {b['of_others']} remaining deals", h)
+        self.assertIn(f"took {yc['2023']} firms of this field in 2023, {yc['2024']} in 2024, {yc['2025']} in 2025 and {yc['2026']} in 2026", h)
+        self.assertIn(f"{year['2023']['founded']} of the 172 were founded in 2023, and {int(year['2026']['sold']) + int(year['2026']['closed']) + int(year['2026']['team_hired_away'])} left in 2026", h)
+        left = sum(int(r[k]) for r in year.values() for k in ("sold", "closed", "team_hired_away"))
+        self.assertIn(f"among the {left} leavers", h)
+
 
 if __name__ == "__main__":
     unittest.main()

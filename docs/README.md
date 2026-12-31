@@ -114,18 +114,18 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
-| 4.0 | [How the industry formed](../docs/part-4-companies/4.00-history.md) | draft | 8 |
-| 4.1 | [Market map and 12 category briefs](../docs/part-4-companies/4.01-market-map.md) | draft | 8 |
-| 4.2 | [The company database](../docs/part-4-companies/4.02-database.md) | draft | 8 |
+| 4.0 | [How the industry formed](../docs/part-4-companies/4.00-history.md) | finished | 8 |
+| 4.1 | [Market map and 12 category briefs](../docs/part-4-companies/4.01-market-map.md) | finished | 8 |
+| 4.2 | [The company database](../docs/part-4-companies/4.02-database.md) | finished | 8 |
 | 4.3.1 | [Baseten](../docs/part-4-companies/deep-dives/baseten.md) | finished | 1 |
-| 4.3.2 | [Fireworks AI](../docs/part-4-companies/deep-dives/fireworks-ai.md) | draft | 8 |
-| 4.3.3 | [Together AI](../docs/part-4-companies/deep-dives/together-ai.md) | draft | 8 |
-| 4.3.4 | [Modal](../docs/part-4-companies/deep-dives/modal.md) | draft | 8 |
-| 4.3.5 | [fal](../docs/part-4-companies/deep-dives/fal.md) | draft | 8 |
-| 4.3.6 | [DeepInfra](../docs/part-4-companies/deep-dives/deepinfra.md) | draft | 8 |
-| 4.3.7 | [Inferact (vLLM)](../docs/part-4-companies/deep-dives/inferact.md) | draft | 8 |
-| 4.3.8 | [RadixArk (SGLang)](../docs/part-4-companies/deep-dives/radixark.md) | draft | 8 |
-| 4.3.9 | [Tensormesh (LMCache)](../docs/part-4-companies/deep-dives/tensormesh.md) | draft | 8 |
+| 4.3.2 | [Fireworks AI](../docs/part-4-companies/deep-dives/fireworks-ai.md) | finished | 8 |
+| 4.3.3 | [Together AI](../docs/part-4-companies/deep-dives/together-ai.md) | finished | 8 |
+| 4.3.4 | [Modal](../docs/part-4-companies/deep-dives/modal.md) | finished | 8 |
+| 4.3.5 | [fal](../docs/part-4-companies/deep-dives/fal.md) | finished | 8 |
+| 4.3.6 | [DeepInfra](../docs/part-4-companies/deep-dives/deepinfra.md) | finished | 8 |
+| 4.3.7 | [Inferact (vLLM)](../docs/part-4-companies/deep-dives/inferact.md) | finished | 8 |
+| 4.3.8 | [RadixArk (SGLang)](../docs/part-4-companies/deep-dives/radixark.md) | finished | 8 |
+| 4.3.9 | [Tensormesh (LMCache)](../docs/part-4-companies/deep-dives/tensormesh.md) | finished | 8 |
 | 4.3.10 | Modular | planned | 9 |
 | 4.3.11 | Gimlet Labs | planned | 9 |
 | 4.3.12 | Anyscale (Ray) | planned | 9 |
