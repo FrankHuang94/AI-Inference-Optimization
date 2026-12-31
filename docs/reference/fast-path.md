@@ -16,13 +16,13 @@
 
 **Figure 1. Stop where your time ends. Each line builds on the one before it.** Source: this repo, `data/fast_path.csv`, December 2026.
 
-### Half an hour (28 minutes)
+### Half an hour (30 minutes)
 
 | Stop | Page | Minutes | Why |
 |---|---|---|---|
 | 1 | [0.1 The one-page map](../part-0-start-here/0.1-one-page-map.md) | 9 | The map: eight layers and who sits where |
 | 2 | [0.2 The life of one request](../part-0-start-here/0.2-life-of-one-request.md) | 10 | One question followed from the keyboard to the chip |
-| 3 | [6.5 The nine answers on one page](../part-6-synthesis/6.5-nine-answers.md) | 9 | The nine answers with their confidence. On the first pass read numbers 1, 6, 7 and 9. The words of the others come in the evening |
+| 3 | [6.5 The nine answers on one page](../part-6-synthesis/6.5-nine-answers.md) | 11 | The nine answers with their confidence. On the first pass read numbers 1, 6, 7 and 9. The words of the others come in the evening |
 
 ### One evening (98 minutes)
 
@@ -54,7 +54,7 @@
 | 11 | [4.6.5 A price war](../part-4-companies/case-studies/05-price-war.md) | 10 | A price war with the books open |
 | 12 | [5.1 Cost per token from first principles](../part-5-economics/5.1-cost-per-token.md) | 11 | The cost of a token from the chip upward |
 | 13 | [5.2 Prices over time](../part-5-economics/5.2-prices.md) | 13 | Prices over time |
-| 14 | [6.3 Scenarios to 2030](../part-6-synthesis/6.3-scenarios.md) | 10 | Four futures and how to notice them |
+| 14 | [6.3 Scenarios to 2030](../part-6-synthesis/6.3-scenarios.md) | 14 | Four futures and how to notice them |
 
 ## By question
 

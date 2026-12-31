@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 419" width="960" height="419" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
-<title id="t">The higher the rung, the thinner the proof</title>
-<desc id="d">Grid of five rungs with the best evidence, what stands against it, and use in service. One kernel: 6.5 times in an outside test; 18 of 20 contest leaders failed on other inputs; common. One model&#x27;s fast path: 1.4 to 6.2 times at InferenceX; no code and no run record; OpenAI says yes. A whole engine: 1.09 to 3.4 times by its authors; no code; no. Another chip: 127 programs moved at AMD, 38 accepted; no speed given; some. A lab&#x27;s serving code: 25 percent of tasks done alone.</desc>
+<title id="t">What AI agents have written, and what stands against it</title>
+<desc id="d">Grid of five rungs with the best evidence, what stands against it, and use in service. One kernel: 1.6 to 1.8 times by four of five agents in an outside test; 18 of 20 contest leaders failed on other inputs; common in service. One model&#x27;s fast path: 1.3 to 1.9 times in vLLM for Kimi K3 with public code; GPT-Ada 1.4 to 6.2 times without code or a run link; partly in service. A whole engine: KDA 4.4 times stock SGLang, rerun by a contest, code public; the rival was not the best one; Amazon says it runs one. Another chip: 127 programs moved at AMD, 38 accepted and 77 open; some in service. A lab&#x27;s serving code: 36 percent of tasks done alone.</desc>
 <defs></defs>
 <rect width="960" height="419" fill="#ffffff"/>
-<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The higher the rung, the thinner the proof</text>
-<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Five things that AI agents have written, December 2026</text>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >What AI agents have written, and what stands against it</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Five rungs from one kernel to a lab&#x27;s own code, December 2026</text>
 <text x="349.3" y="92.0" font-size="13" fill="#555555" text-anchor="middle" font-weight="700" >Best evidence</text>
 <text x="584.0" y="92.0" font-size="13" fill="#555555" text-anchor="middle" font-weight="700" >What stands against it</text>
 <text x="818.7" y="92.0" font-size="13" fill="#555555" text-anchor="middle" font-weight="700" >In real service?</text>
 <text x="28.0" y="126.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >One kernel</text>
 <text x="28.0" y="142.0" font-size="11.5" fill="#555555" text-anchor="start" >one operation</text>
 <rect x="236.0" y="104.0" width="226.7" height="48.0" rx="7" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
-<text x="349.3" y="125.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >up to 6.5 times</text>
-<text x="349.3" y="140.2" font-size="11.5" fill="#555555" text-anchor="middle" >outside test, 11 models</text>
+<text x="349.3" y="125.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >1.6 to 1.8 times</text>
+<text x="349.3" y="140.2" font-size="11.5" fill="#555555" text-anchor="middle" >4 of 5 agents, outside test</text>
 <rect x="470.7" y="104.0" width="226.7" height="48.0" rx="7" fill="#fce1e1" stroke="#ec4647" stroke-width="1.3" ></rect>
 <text x="584.0" y="125.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >18 of 20 failed</text>
 <text x="584.0" y="140.2" font-size="11.5" fill="#555555" text-anchor="middle" >contest leaders, other inputs</text>
@@ -22,44 +22,45 @@
 <text x="28.0" y="181.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >One model&#x27;s fast path</text>
 <text x="28.0" y="197.0" font-size="11.5" fill="#555555" text-anchor="start" >all kernels of a model</text>
 <rect x="236.0" y="159.0" width="226.7" height="48.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
-<text x="349.3" y="180.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >1.4 to 6.2 times</text>
-<text x="349.3" y="195.2" font-size="11.5" fill="#555555" text-anchor="middle" >GPT-Ada at InferenceX, preview</text>
+<text x="349.3" y="180.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >1.3 to 1.9 times</text>
+<text x="349.3" y="195.2" font-size="11.5" fill="#555555" text-anchor="middle" >vLLM for Kimi K3, code public</text>
 <rect x="470.7" y="159.0" width="226.7" height="48.0" rx="7" fill="#fce1e1" stroke="#ec4647" stroke-width="1.3" ></rect>
-<text x="584.0" y="180.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >no code, no run record</text>
-<text x="584.0" y="195.2" font-size="11.5" fill="#555555" text-anchor="middle" >0 of 18 rows have a link</text>
+<text x="584.0" y="180.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >GPT-Ada: 1.4 to 6.2</text>
+<text x="584.0" y="195.2" font-size="11.5" fill="#555555" text-anchor="middle" >no code, 0 of 18 runs linked</text>
 <rect x="705.3" y="159.0" width="226.7" height="48.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
-<text x="818.7" y="180.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >OpenAI says yes</text>
-<text x="818.7" y="195.2" font-size="11.5" fill="#555555" text-anchor="middle" >nobody has checked</text>
+<text x="818.7" y="180.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >partly</text>
+<text x="818.7" y="195.2" font-size="11.5" fill="#555555" text-anchor="middle" >vLLM: on in unreleased code</text>
 <text x="28.0" y="236.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >A whole engine</text>
-<text x="28.0" y="252.0" font-size="11.5" fill="#555555" text-anchor="start" >for one model, one chip</text>
-<rect x="236.0" y="214.0" width="226.7" height="48.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
-<text x="349.3" y="235.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >1.09 to 3.4 times</text>
-<text x="349.3" y="250.2" font-size="11.5" fill="#555555" text-anchor="middle" >same layout, authors only</text>
+<text x="28.0" y="252.0" font-size="11.5" fill="#555555" text-anchor="start" >for one model</text>
+<rect x="236.0" y="214.0" width="226.7" height="48.0" rx="7" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
+<text x="349.3" y="235.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >4.4 times stock SGLang</text>
+<text x="349.3" y="250.2" font-size="11.5" fill="#555555" text-anchor="middle" >KDA, rerun by a contest</text>
 <rect x="470.7" y="214.0" width="226.7" height="48.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
-<text x="584.0" y="235.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >no code</text>
-<text x="584.0" y="250.2" font-size="11.5" fill="#555555" text-anchor="middle" >4 to 22 days of search</text>
-<rect x="705.3" y="214.0" width="226.7" height="48.0" rx="7" fill="#fce1e1" stroke="#ec4647" stroke-width="1.3" ></rect>
-<text x="818.7" y="242.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >no</text>
+<text x="584.0" y="235.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >not the best rival</text>
+<text x="584.0" y="250.2" font-size="11.5" fill="#555555" text-anchor="middle" >521 messages from people</text>
+<rect x="705.3" y="214.0" width="226.7" height="48.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
+<text x="818.7" y="235.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Amazon says yes</text>
+<text x="818.7" y="250.2" font-size="11.5" fill="#555555" text-anchor="middle" >another account doubts it</text>
 <text x="28.0" y="291.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >The move to another chip</text>
 <text x="28.0" y="307.0" font-size="11.5" fill="#555555" text-anchor="start" >from NVIDIA to AMD</text>
 <rect x="236.0" y="269.0" width="226.7" height="48.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
 <text x="349.3" y="290.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >127 programs moved</text>
 <text x="349.3" y="305.2" font-size="11.5" fill="#555555" text-anchor="middle" >by AMD&#x27;s agents in six months</text>
 <rect x="470.7" y="269.0" width="226.7" height="48.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
-<text x="584.0" y="290.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >38 accepted so far</text>
+<text x="584.0" y="290.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >38 accepted, 77 open</text>
 <text x="584.0" y="305.2" font-size="11.5" fill="#555555" text-anchor="middle" >no speed was given</text>
 <rect x="705.3" y="269.0" width="226.7" height="48.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
 <text x="818.7" y="297.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >some</text>
 <text x="28.0" y="346.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >A lab&#x27;s own serving code</text>
 <text x="28.0" y="362.0" font-size="11.5" fill="#555555" text-anchor="start" >OpenAI&#x27;s agents alone</text>
 <rect x="236.0" y="324.0" width="226.7" height="48.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
-<text x="349.3" y="345.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >25% of tasks done</text>
-<text x="349.3" y="360.2" font-size="11.5" fill="#555555" text-anchor="middle" >OpenAI&#x27;s own count</text>
+<text x="349.3" y="345.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >36% of tasks done</text>
+<text x="349.3" y="360.2" font-size="11.5" fill="#555555" text-anchor="middle" >kernels 46%, OpenAI&#x27;s count</text>
 <rect x="470.7" y="324.0" width="226.7" height="48.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
 <text x="584.0" y="345.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >among its weakest fields</text>
-<text x="584.0" y="360.2" font-size="11.5" fill="#555555" text-anchor="middle" >79% for watching training</text>
+<text x="584.0" y="360.2" font-size="11.5" fill="#555555" text-anchor="middle" >75% for watching runs</text>
 <rect x="705.3" y="324.0" width="226.7" height="48.0" rx="7" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
 <text x="818.7" y="352.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >yes, with people</text>
-<text x="28.0" y="393.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: FastKernels, an audit of GPU MODE&#x27;s contests, InferenceX, NVIDIA with the University of Toronto, AMD and OpenAI, February to December 2026;</text>
-<text x="28.0" y="407.0" font-size="11" fill="#8a8a8a" text-anchor="start" >data/calc/ai_code_evidence.csv, grades A to D.</text>
+<text x="28.0" y="393.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: FastKernels, an audit of GPU MODE&#x27;s contests, vLLM, InferenceX, KDA, AMD and OpenAI, October to December 2026; data/calc/ai_code_evidence.csv, grades A to</text>
+<text x="28.0" y="407.0" font-size="11" fill="#8a8a8a" text-anchor="start" >E.</text>
 </svg>

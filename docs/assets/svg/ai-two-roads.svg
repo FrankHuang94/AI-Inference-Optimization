@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 298" width="960" height="298" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
 <title id="t">Two older machines that wrote code, and how far they got</title>
-<desc id="d">Two rows of four boxes. FORTRAN: fear in 1954, first delivery in April 1957, in April 1958 more than half of 26 sites use it for most problems, by autumn 1958 it writes more than half of all machine instructions. ATLAS: first release in 1997, in 2003 one man&#x27;s hand-made kernels run on 7 of the 10 fastest computers, in 2005 ATLAS is behind the hand on 7 of 10 machines, in 2011 Intel&#x27;s library holds 3,984 functions made by a similar program.</desc>
+<desc id="d">Two rows of four boxes. FORTRAN: fear for its success at the start, first delivery in April 1957, in April 1958 more than half of 26 sites use it for most problems, by autumn 1958 it writes more than half of all machine instructions. ATLAS: first release in 1997, in 2003 one man&#x27;s hand-made kernels run on 7 of the 10 fastest computers, in 2005 its machine-made code is behind the best hand-made code on 9 of 10 machines, twice by little; by 2015 Intel stops tuning 3,984 functions that a similar program had written.</desc>
 <defs></defs>
 <rect width="960" height="298" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Two older machines that wrote code, and how far they got</text>
-<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >The first replaced the hand within 18 months. The second was still behind the best hand after seven years</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >The first wrote more than half of all code within 18 months. The second never fully replaced the hand</text>
 <text x="28.0" y="119.5" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Compiler:</text>
 <text x="28.0" y="136.7" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >FORTRAN</text>
 <rect x="178.0" y="80.0" width="181.8" height="86.0" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
-<text x="268.9" y="101.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >1954</text>
-<text x="268.9" y="120.8" font-size="12" fill="#555555" text-anchor="middle" >Its makers fear: at half the</text>
-<text x="268.9" y="136.6" font-size="12" fill="#555555" text-anchor="middle" >speed of the hand nobody</text>
-<text x="268.9" y="152.4" font-size="12" fill="#555555" text-anchor="middle" >will use it</text>
+<text x="268.9" y="101.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >At the start</text>
+<text x="268.9" y="120.8" font-size="12" fill="#555555" text-anchor="middle" >Its makers fear for it if it</text>
+<text x="268.9" y="136.6" font-size="12" fill="#555555" text-anchor="middle" >runs at half the speed of</text>
+<text x="268.9" y="152.4" font-size="12" fill="#555555" text-anchor="middle" >the hand</text>
 <rect x="368.8" y="80.0" width="181.8" height="86.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
 <text x="459.6" y="117.3" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >April 1957</text>
 <text x="459.6" y="136.6" font-size="12" fill="#555555" text-anchor="middle" >First delivery</text>
@@ -35,13 +35,14 @@
 <text x="459.6" y="230.6" font-size="12" fill="#555555" text-anchor="middle" >kernels run on 7 of the 10</text>
 <text x="459.6" y="246.4" font-size="12" fill="#555555" text-anchor="middle" >fastest computers</text>
 <rect x="559.5" y="174.0" width="181.8" height="86.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.6" ></rect>
-<text x="650.4" y="203.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >2005</text>
-<text x="650.4" y="222.7" font-size="12" fill="#555555" text-anchor="middle" >Behind the hand on 7 of 10</text>
-<text x="650.4" y="238.5" font-size="12" fill="#555555" text-anchor="middle" >machines, level on 1</text>
-<rect x="750.2" y="174.0" width="181.8" height="86.0" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
-<text x="841.1" y="195.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >2011</text>
-<text x="841.1" y="214.8" font-size="12" fill="#555555" text-anchor="middle" >A similar program wrote</text>
-<text x="841.1" y="230.6" font-size="12" fill="#555555" text-anchor="middle" >3,984 functions of Intel&#x27;s</text>
-<text x="841.1" y="246.4" font-size="12" fill="#555555" text-anchor="middle" >own library</text>
-<text x="28.0" y="286.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Backus (1978, 1981), Yotov and others (2005), The New York Times (2005), Carnegie Mellon (2011); data/calc/ai_code_evidence.csv, grades B, C and E.</text>
+<text x="650.4" y="195.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >2005</text>
+<text x="650.4" y="214.8" font-size="12" fill="#555555" text-anchor="middle" >Behind the best hand on 9</text>
+<text x="650.4" y="230.6" font-size="12" fill="#555555" text-anchor="middle" >of 10 machines, twice by</text>
+<text x="650.4" y="246.4" font-size="12" fill="#555555" text-anchor="middle" >little</text>
+<rect x="750.2" y="174.0" width="181.8" height="86.0" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.6" ></rect>
+<text x="841.1" y="195.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >By 2015</text>
+<text x="841.1" y="214.8" font-size="12" fill="#555555" text-anchor="middle" >Intel stops tuning 3,984</text>
+<text x="841.1" y="230.6" font-size="12" fill="#555555" text-anchor="middle" >functions by a similar</text>
+<text x="841.1" y="246.4" font-size="12" fill="#555555" text-anchor="middle" >program</text>
+<text x="28.0" y="286.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Backus (1978, 1981), Yotov and others (2005), The New York Times (2005), Carnegie Mellon (2011), Intel (2015); data/calc/ai_code_evidence.csv, grades A to E.</text>
 </svg>

@@ -43,7 +43,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.5 KV cache offloading | 2,750 | 2,800 | 9 | 8 |
 | 2.6 Quantization | 2,542 | 2,800 | 12 | 8 |
 | 2.7 Speculative decoding | 2,715 | 2,800 | 13 | 8 |
-| 2.8 Splitting prefill from decode | 2,915 | 2,800 | 10 | 8 |
+| 2.8 Splitting prefill from decode | 2,937 | 2,800 | 10 | 8 |
 | 2.9 Serving expert models | 2,634 | 2,800 | 12 | 8 |
 | 2.10 Parallelism and racks | 2,679 | 2,800 | 13 | 8 |
 | 2.11 Scheduling and cache-aware routing | 2,718 | 2,800 | 11 | 8 |
@@ -51,7 +51,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.13 Pruning and distillation | 2,604 | 2,800 | 13 | 8 |
 | 2.14 Pictures, video and voice | 2,767 | 2,800 | 12 | 8 |
 | 2.15 Structured output and agents | 2,718 | 2,800 | 11 | 8 |
-| 2.16 AI-written inference code | 2,958 | 2,800 | 12 | 8 |
+| 2.16 AI-written inference code | 3,034 | 2,800 | 12 | 8 |
 | 2.17 How techniques combine | 2,934 | 3,000 | 6 | 6 |
 | 2.18.1 Shrinking attention memory | 1,136 | 1,200 | 5 | 5 |
 | 2.18.2 Continuous batching | 1,086 | 1,200 | 6 | 5 |
@@ -64,7 +64,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.18.9 The cache as the center | 1,125 | 1,200 | 5 | 5 |
 | 2.18.10 Giant expert models on a rack | 1,107 | 1,200 | 6 | 5 |
 | 2.18.11 Reasoning models and agents | 1,129 | 1,200 | 6 | 5 |
-| 2.18.12 AI-written inference code | 1,155 | 1,200 | 6 | 5 |
+| 2.18.12 AI-written inference code | 1,167 | 1,200 | 6 | 5 |
 | 2.19.1 Character.AI | 1,395 | 1,500 | 5 | 5 |
 | 2.19.2 DeepSeek case study | 1,502 | 1,500 | 8 | 5 |
 | 2.19.3 Moonshot and Mooncake | 1,579 | 1,500 | 6 | 5 |
@@ -77,8 +77,8 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.19.10 Same model, different answers | 1,446 | 1,500 | 6 | 5 |
 | 3.0 History of the engines | 3,874 | 4,000 | 10 | 8 |
 | 3.1 vLLM | 3,015 | 3,000 | 14 | 8 |
-| 3.2 SGLang | 2,898 | 3,000 | 11 | 8 |
-| 3.3 TensorRT-LLM | 3,022 | 3,000 | 10 | 8 |
+| 3.2 SGLang | 2,909 | 3,000 | 11 | 8 |
+| 3.3 TensorRT-LLM | 3,046 | 3,000 | 10 | 8 |
 | 3.4 NVIDIA Dynamo | 3,049 | 3,000 | 10 | 8 |
 | 3.5 llm-d and Kubernetes | 2,768 | 3,000 | 10 | 8 |
 | 3.6 The cache layer | 2,818 | 3,000 | 9 | 8 |
@@ -90,10 +90,10 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 3.12 Structured output and agent runtimes | 1,895 | 2,000 | 6 | 5 |
 | 3.13 Media frameworks | 1,725 | 2,000 | 6 | 5 |
 | 3.14 One framework, many chips | 1,877 | 2,000 | 5 | 5 |
-| 3.15 Framework comparison | 2,067 | 2,000 | 5 | 4 |
+| 3.15 Framework comparison | 2,081 | 2,000 | 5 | 4 |
 | 3.16 Measuring performance | 1,799 | 2,000 | 6 | 4 |
 | 3.17 The tiny engine | 2,359 | 3,000 | 6 | 4 |
-| 3.18 Hardware | 3,872 | 4,000 | 7 | 6 |
+| 3.18 Hardware | 3,874 | 4,000 | 7 | 6 |
 | 3.19.1 vLLM's redesign | 1,451 | 1,500 | 5 | 5 |
 | 3.19.2 SGLang's language | 1,306 | 1,500 | 5 | 5 |
 | 3.19.3 The end of TGI | 1,374 | 1,500 | 5 | 5 |
@@ -101,7 +101,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 3.19.5 A new model on release day | 1,295 | 1,500 | 6 | 5 |
 | 3.19.6 AMD's software gap | 1,716 | 1,500 | 6 | 5 |
 | 4.0 How the industry formed | 4,313 | 4,000 | 10 | 8 |
-| 4.1 Market map and twelve briefs | 7,065 | 6,000 | 11 | 8 |
+| 4.1 Market map and twelve briefs | 7,082 | 6,000 | 11 | 8 |
 | 4.2 The database | 589 |  | 4 | 4 |
 | 4.3.1 Baseten | 2,299 | 1,800 | 8 | 5 |
 | 4.3.2 Fireworks AI | 2,268 | 1,800 | 10 | 5 |
@@ -121,7 +121,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.3.16 OpenRouter (the wild card) | 2,300 | 1,800 | 8 | 5 |
 | 4.4 Thirty-five short profiles | 1,700 | 600 | 4 | 4 |
 | 4.4.1 Chip makers judged by their software | 2,125 | 2,400 | 9 | 5 |
-| 4.4.2 Large clouds and GPU clouds | 2,201 | 1,800 | 7 | 5 |
+| 4.4.2 Large clouds and GPU clouds | 2,214 | 1,800 | 7 | 5 |
 | 4.4.3 Token sellers and platforms | 1,744 | 1,800 | 6 | 5 |
 | 4.4.4 Agents, gateways and local programs | 1,623 | 1,500 | 5 | 5 |
 | 4.4.5 Pictures, video and voice | 1,460 | 1,500 | 5 | 5 |
@@ -135,11 +135,11 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.6.2 Turning an open-source engine into a company | 1,042 | 900 | 5 | 5 |
 | 4.6.3 The compiler startups | 1,269 | 900 | 5 | 5 |
 | 4.6.4 Why chip makers buy inference software companies | 923 | 900 | 5 | 5 |
-| 4.6.5 A price war | 1,400 | 900 | 5 | 5 |
+| 4.6.5 A price war | 1,403 | 900 | 5 | 5 |
 | 4.6.6 One customer moved in-house, one moved out | 1,143 | 900 | 5 | 5 |
 | 4.6.7 A lost lead | 958 | 900 | 5 | 5 |
-| 4.7 In-house teams | 1,621 | 2,000 | 4 | 4 |
-| 4.8 Deals | 1,829 | 2,000 | 6 | 4 |
+| 4.7 In-house teams | 1,623 | 2,000 | 4 | 4 |
+| 4.8 Deals | 1,838 | 2,000 | 6 | 4 |
 | 4.9 People and origins | 1,433 | 1,500 | 7 | 4 |
 | 5.1 Cost per token from first principles | 1,642 | 1,300 | 5 | 4 |
 | 5.2 Prices over time | 2,003 | 1,300 | 6 | 4 |
@@ -147,17 +147,17 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 5.4 Business models | 1,400 | 1,300 | 4 | 4 |
 | 5.5 Demand | 1,735 | 1,300 | 5 | 4 |
 | 5.6 Build, rent or buy an API | 1,823 | 1,300 | 4 | 4 |
-| 6.1 Which layer captures value? | 2,050 | 1,400 | 5 | 4 |
-| 6.2 What AI-written optimization changes | 1,620 | 1,400 | 5 | 4 |
-| 6.3 Scenarios to 2030 | 1,500 | 1,400 | 5 | 4 |
-| 6.4 One hundred diligence questions | 2,447 | 1,400 | 4 | 4 |
-| 6.5 The nine answers on one page | 1,390 | 1,400 | 4 | 4 |
+| 6.1 Which layer captures value? | 2,058 | 1,400 | 5 | 4 |
+| 6.2 What AI-written optimization changes | 2,219 | 1,400 | 5 | 4 |
+| 6.3 Scenarios to 2030 | 2,223 | 1,400 | 5 | 4 |
+| 6.4 One hundred diligence questions | 2,511 | 1,400 | 4 | 4 |
+| 6.5 The nine answers on one page | 1,762 | 1,400 | 4 | 4 |
 | R.1 Glossary | 6,155 |  | 1 | 1 |
-| R.2 Sixty key papers | 3,041 |  | 1 | 1 |
-| R.3 Master timeline | 1,797 |  | 1 | 1 |
-| R.4 Conversation guide | 1,363 |  | 2 | 1 |
+| R.2 Sixty key papers | 3,122 |  | 1 | 1 |
+| R.3 Master timeline | 1,962 |  | 1 | 1 |
+| R.4 Conversation guide | 1,451 |  | 2 | 1 |
 | R.5 Fast path | 781 |  | 1 | 1 |
-| R.6 Flashcards | 5,343 |  | 1 | 1 |
+| R.6 Flashcards | 5,519 |  | 1 | 1 |
 
 Most pages of Parts 0 to 3 run a tenth to a fifth below their targets. The company pages of Sessions 8 and 9 run up to a quarter above them, because the reviews added tests and conditions. 4.7 to 4.9 stay below the target. The pages of Part 5 are about as long as planned, those of Part 6 a little longer.
 
@@ -297,7 +297,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 | revenue.csv | 204 | 40 | Target passed. 101 are run rates, 69 are recognized revenue |
 | deals.csv | 186 | 50 | Target passed |
 | benchmarks.csv | 1,981 | 200 | Target passed |
-| milestones.csv | 1,474 | 120 | Target passed. 1,306 of them stand on the timeline page |
+| milestones.csv | 1,478 | 120 | Target passed. 1,306 of them stand on the timeline page |
 | curves.csv | 1,008 | | Measured speed-against-throughput points, mostly InferenceX. Output is divided by all GPUs, also in split runs |
 | workloads.csv | 268 | | Traffic shapes with population and period |
 | models.csv | 11 | | Configurations and cache sizes of open models |
@@ -315,7 +315,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 | native_formats.csv | 20 | | New. Number format in which the most used open models are published |
 | citations.csv | 8 | | New. How often the 2018 paper on guessing ahead was cited, by year |
 | audit_pages.csv, audit_findings.csv | 147, 445 | | Source of the audit page |
-| glossary.csv, key_papers.csv, master_timeline.csv | 390, 60, 91 | 300, 60 | New. Sources of the reference pages |
+| glossary.csv, key_papers.csv, master_timeline.csv | 390, 60, 94 | 300, 60 | New. Sources of the reference pages |
 | diligence.csv, fast_path.csv, flashcards.csv | 100, 25, 200 | 100, 200 | New. Questions of page 6.4, reading routes, cards |
 | visuals.csv | 886 | 480 | Target passed. Every one viewed in its final form |
 

@@ -88,10 +88,11 @@ def papers():
                 f"**Short of time?** Start with the {sum(x['effort'] == '1' for x in r)} marked \"easy\". They need no background in programming.",
                 "**The choice is ours:** first of its kind, or in use today, or a needed doubt. It is no ranking. Titles, first authors and dates come from the publishers' own records.",
                 "A paper's headline number holds for its own test. The pages here give the conditions."])
+    own = " and ".join(str(i) for i, x in enumerate(r, 1) if "Claude" in x["showed"]); out += [f"(Conflict note: Anthropic made the author of this page. Its products are in papers {own}.)", ""]; yr = lambda a, b: sum(a <= int(x["date"][:4]) <= b for x in r)
     n = {}
     for x in r:
         n.setdefault(x["section"], []).append(x)
-    out += ["## When they appeared", "", f"![Timeline of the sixty papers by year and group. One in 2008, one in 2015, four from 2017 to 2019, and most from 2022 to 2024, when batching, paging, guessing ahead and the split of reading and writing were all published.]({to('docs/assets/charts/key-papers-timeline.svg')})", "",
+    out += ["## When they appeared", "", f"![Timeline of the sixty papers by year and group. {yr(2008, 2008)} in 2008, {yr(2015, 2015)} in 2015, {yr(2017, 2019)} from 2017 to 2019, and {yr(2022, 2024)} from 2022 to 2024, when batching, paging, guessing ahead and the split of reading and writing were all published.]({to('docs/assets/charts/key-papers-timeline.svg')})", "",
             "**Figure 1. Most of today's engine was published within three years.** Source: arXiv, USENIX and ACM records, `data/key_papers.csv`, December 2026.", ""]
     k = 0
     for sec, xs in n.items():
@@ -115,7 +116,7 @@ def timeline():
                 f"**★ marks {star} turning points.** The choice is ours.",
                 "Each date is that of the first public source that we found, and each row links to it. A date with only a year or month means that the source gives no day.",
                 f"To search and filter all events, open the offline [breakthrough timeline]({to('docs/interactive/breakthrough-timeline.html')})."])
-    out += ["## The shape of it", "", f"![Timeline of six lanes, techniques, engines, models, prices, companies and chips, from 2015 to 2026. The turning points are named. Before 2022 the lanes are thin; from 2023 on all six are crowded.]({to('docs/assets/charts/master-timeline.svg')})", "",
+    out += ["(Conflict note: Anthropic made the author of this page. It or its tool Claude Code is in five rows: cached text of August 2024, Claude Code of February 2025, the prices of Claude Fable 5.1, its listing in November 2026, and µSmith.)", "", "## The shape of it", "", f"![Timeline of six lanes, techniques, engines, models, prices, companies and chips, from 2015 to 2026. The turning points are named. Before 2022 the lanes are thin; from 2023 on most are crowded.]({to('docs/assets/charts/master-timeline.svg')})", "",
             "**Figure 1. Ideas first, engines next, then prices and purchases.** Source: `data/master_timeline.csv`, December 2026.", ""]
     year = ""
     for x in t:
@@ -130,8 +131,9 @@ def timeline():
 def flashcards():
     r = rows("flashcards.csv")
     out = head("Flashcards", "reference", "can you explain it without looking?", "about 90 minutes for all, or ten minutes a day",
-               [f"**{len(r)} cards** in the order of the book. Say your answer aloud, then open the card.", "Every answer has a page number. If you miss a card, read that page's short version.",
-                "Numbers carry their date. Prices and ranks will change first."])
+               [f"**{len(r)} cards** in the order of the book. Say your answer aloud, then open the card.", "Every answer has a page number. If you miss a card, read the start of that page.",
+                "Numbers are of the end of 2026 if no date is given. Prices and ranks will change first."])
+    own = ", ".join(str(i) for i, x in enumerate(r, 1) if re.search("Anthropic|Claude", x["question"] + x["answer"])); out += [f"(Conflict note: Anthropic made the author of these cards. It is in cards {own}.)", ""]
     out += ["## How to use them", "", f"![Five boxes in a row: new, after one day, three days, one week, one month. A right answer moves a card one box on, a wrong answer sends it back to the first box.]({to('docs/assets/svg/flashcards-boxes.svg')})", "",
             "**Figure 1. A right answer moves the card on, a wrong one sends it back.** Source: this repo, after the box method of Sebastian Leitner (1972), December 2026.", ""]
     sec = ""
@@ -149,9 +151,10 @@ def diligence():
     out = ["# 6.4 One hundred diligence questions", "", "**Type:** page 6.4 · **Checked:** 2026-12-31 · **Question:** what should anybody ask who wants to understand a company in this field? · **Reading time:** 12 minutes", "", "## The short version", "",
            f"- **{len(r)} questions for {len(types) - 2} kinds of companies,** with a first group for all of them and a last one for a firm that is being sold. The {len(keys)} most important come with a strong and an evasive answer.",
            "- **A strong answer has a number, a date and a limit.** An evasive one has an adjective.",
-           "- **Half of the work can be done before the talk,** from price lists, code, status pages and lists of suppliers.",
+           "- **Much of the work can be done before the talk,** from price lists, code, status pages and lists of suppliers.",
            "- The list is for anybody who wants to understand a firm: a customer, a job seeker, a partner, a journalist. It is no advice to buy or to invest, and it is written for no particular reader.",
-           "- Behind each question stands a page with the facts that led to it.", "",
+           "- Behind nearly every question stands a page with the facts that led to it.", "",
+           f"(Conflict note: Anthropic made the author of this page. It is a model maker and would have to answer the questions to model makers. The case behind question 6 is its own.)", "",
            "## If there is time for only five", "", f"![Five boxes in a row: what a free engine cannot do, which paid hours earn, which costs are in the margin, how bad answers are noticed, and what customers would use instead.]({rel('docs/assets/svg/dd-five.svg')})", "",
            "**Figure 1. Five questions that cannot be answered with a slogan.** Source: this repo, our choice, December 2026.", "",
            "The first tests the advantage, the second and third the business, the fourth the craft, and the last one the need.", "",
@@ -178,7 +181,7 @@ def diligence():
     out += ["## What a list cannot do", "", "A list finds gaps. It does not weigh them. A young firm may answer ten of these badly and still be right about the one thing that counts. And a firm with perfect answers may simply have had practice.", "",
             "In chips the same talk would turn on yield, on the number of design wins and on the age of the process. The nearest thing to yield here is the share of paid hours that earn money (question 15). The comparison breaks on time: a chip design is fixed for years, an engine changes every two weeks. So date every answer.", "",
             "## Related pages", "", "- " + " · ".join(f"[{PAGE[i]['title'].rstrip('.')}]({rel(PAGE[i]['path'])})" for i in ("4.2", "5.3", "6.1", "0.3", "R.4") if PAGE[i]["status"] != "planned"), "",
-            "## Sources", "", "- The pages named at each question, with their own sources and grades", "- The choice of questions and the sample answers are this repo's judgment. The evasive answers are invented examples and quote no company"]
+            "## Sources", "", "- The pages named at each question, with their own sources and grades", "- The choice of questions and the sample answers are this repo's judgment. The evasive answers are in our own words. Some come close to real slogans, for example of Modal and Baseten. That is no judgment on these firms"]
     return out
 
 

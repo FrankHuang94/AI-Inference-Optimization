@@ -3,7 +3,7 @@
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="410.4pt" viewBox="0 0 691.2 410.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
 <title>Money and advantage make up most of the list</title>
-<desc>Heat map. Any company in this field: money 3, advantage 3, service and quality 2, risk and rules 4, people and code 2; Hosts that sell tokens: money 9, advantage 4, service and quality 5; Platforms that run a customer's program: money 3, advantage 2, service and quality 2, risk and rules 1; Pictures, video and voice: money 2, advantage 3, service and quality 1, risk and rules 1; Companies behind an engine: money 3, advantage 3, service and quality 1, risk and rules 1, people and code 3; Software for caches and memory: money 1, advantage 3, service and quality 1, risk and rules 1; Kernels, compilers, smaller models, code written by AI: money 4, advantage 3, service and quality 3, risk and rules 1, people and code 1; Marketplaces, gateways and routers: money 2, service and quality 1, risk and rules 3; Chip makers and clouds: money 1, advantage 4, service and quality 2, people and code 2; Model makers with an engine of their own: money 2, advantage 1, service and quality 1, people and code 1; A firm that is being sold: money 1, service and quality 2, people and code 1.</desc>
+<desc>Heat map. Any company in this field: money 3, advantage 3, service and quality 2, risk and rules 4, people and code 2; Hosts that sell tokens: money 9, advantage 4, service and quality 5; Platforms that run a customer's program: money 3, advantage 2, service and quality 2, risk and rules 1; Pictures, video and voice: money 2, advantage 3, service and quality 1; Companies behind an engine: money 3, advantage 3, service and quality 1, risk and rules 1, people and code 3; Software for caches and memory: money 1, advantage 3, service and quality 1, risk and rules 1; Kernels, compilers, smaller models, code written by AI: money 4, advantage 3, service and quality 3, risk and rules 1, people and code 1; Marketplaces, gateways and routers: money 2, service and quality 1, risk and rules 3; Chip makers and clouds: money 1, advantage 4, service and quality 2, people and code 2; Model makers with an engine of their own: money 3, advantage 1, service and quality 1, people and code 1; A firm that is being sold: money 1, service and quality 2, people and code 1.</desc>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -1173,7 +1173,7 @@ L 358.483968 333.241581
 L 358.483968 313.130372
 L 285.714432 313.130372
 z
-" clip-path="url(#pfb3f431ff5)" style="fill: #257de0; opacity: 0.262222"/>
+" clip-path="url(#pfb3f431ff5)" style="fill: #257de0; opacity: 0.353333"/>
    </g>
    <g id="patch_9">
     <path d="M 363.128832 333.241581
@@ -1437,7 +1437,7 @@ L 590.727168 196.119699
 L 590.727168 176.008489
 L 517.957632 176.008489
 z
-" clip-path="url(#pfb3f431ff5)" style="fill: #257de0; opacity: 0.171111"/>
+" clip-path="url(#pfb3f431ff5)" style="fill: #257de0; opacity: 0.03"/>
    </g>
    <g id="patch_42">
     <path d="M 595.372032 196.119699
@@ -1626,9 +1626,43 @@ z
     </g>
    </g>
    <g id="text_15">
-    <!-- 2 -->
+    <!-- 3 -->
     <g style="fill: #191919" transform="translate(318.272403 326.043398) scale(0.11 -0.11)">
-     <use xlink:href="#DejaVuSans-Bold-15"/>
+     <defs>
+      <path id="DejaVuSans-Bold-16" d="M 2981 2516
+Q 3453 2394 3698 2092
+Q 3944 1791 3944 1325
+Q 3944 631 3412 270
+Q 2881 -91 1863 -91
+Q 1503 -91 1142 -33
+Q 781 25 428 141
+L 428 1069
+Q 766 900 1098 814
+Q 1431 728 1753 728
+Q 2231 728 2486 893
+Q 2741 1059 2741 1369
+Q 2741 1688 2480 1852
+Q 2219 2016 1709 2016
+L 1228 2016
+L 1228 2791
+L 1734 2791
+Q 2188 2791 2409 2933
+Q 2631 3075 2631 3366
+Q 2631 3634 2415 3781
+Q 2200 3928 1806 3928
+Q 1516 3928 1219 3862
+Q 922 3797 628 3669
+L 628 4550
+Q 984 4650 1334 4700
+Q 1684 4750 2022 4750
+Q 2931 4750 3382 4451
+Q 3834 4153 3834 3553
+Q 3834 3144 3618 2883
+Q 3403 2622 2981 2516
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#DejaVuSans-Bold-16"/>
     </g>
    </g>
    <g id="text_16">
@@ -1709,40 +1743,6 @@ z
    <g id="text_25">
     <!-- 3 -->
     <g style="fill: #191919" transform="translate(550.515603 280.336104) scale(0.11 -0.11)">
-     <defs>
-      <path id="DejaVuSans-Bold-16" d="M 2981 2516
-Q 3453 2394 3698 2092
-Q 3944 1791 3944 1325
-Q 3944 631 3412 270
-Q 2881 -91 1863 -91
-Q 1503 -91 1142 -33
-Q 781 25 428 141
-L 428 1069
-Q 766 900 1098 814
-Q 1431 728 1753 728
-Q 2231 728 2486 893
-Q 2741 1059 2741 1369
-Q 2741 1688 2480 1852
-Q 2219 2016 1709 2016
-L 1228 2016
-L 1228 2791
-L 1734 2791
-Q 2188 2791 2409 2933
-Q 2631 3075 2631 3366
-Q 2631 3634 2415 3781
-Q 2200 3928 1806 3928
-Q 1516 3928 1219 3862
-Q 922 3797 628 3669
-L 628 4550
-Q 984 4650 1334 4700
-Q 1684 4750 2022 4750
-Q 2931 4750 3382 4451
-Q 3834 4153 3834 3553
-Q 3834 3144 3618 2883
-Q 3403 2622 2981 2516
-z
-" transform="scale(0.015625)"/>
-     </defs>
      <use xlink:href="#DejaVuSans-Bold-16"/>
     </g>
    </g>
@@ -1849,36 +1849,30 @@ z
     </g>
    </g>
    <g id="text_43">
-    <!-- 1 -->
-    <g style="fill: #191919" transform="translate(550.515603 188.921516) scale(0.11 -0.11)">
-     <use xlink:href="#DejaVuSans-Bold-14"/>
-    </g>
-   </g>
-   <g id="text_44">
     <!-- 3 -->
     <g style="fill: #191919" transform="translate(318.272403 166.067869) scale(0.11 -0.11)">
      <use xlink:href="#DejaVuSans-Bold-16"/>
     </g>
    </g>
-   <g id="text_45">
+   <g id="text_44">
     <!-- 2 -->
     <g style="fill: #191919" transform="translate(395.686803 166.067869) scale(0.11 -0.11)">
      <use xlink:href="#DejaVuSans-Bold-15"/>
     </g>
    </g>
-   <g id="text_46">
+   <g id="text_45">
     <!-- 2 -->
     <g style="fill: #191919" transform="translate(473.101203 166.067869) scale(0.11 -0.11)">
      <use xlink:href="#DejaVuSans-Bold-15"/>
     </g>
    </g>
-   <g id="text_47">
+   <g id="text_46">
     <!-- 1 -->
     <g style="fill: #191919" transform="translate(550.515603 166.067869) scale(0.11 -0.11)">
      <use xlink:href="#DejaVuSans-Bold-14"/>
     </g>
    </g>
-   <g id="text_48">
+   <g id="text_47">
     <!-- 9 -->
     <g style="fill: #ffffff" transform="translate(318.272403 143.214222) scale(0.11 -0.11)">
      <defs>
@@ -1916,13 +1910,13 @@ z
      <use xlink:href="#DejaVuSans-Bold-1c"/>
     </g>
    </g>
-   <g id="text_49">
+   <g id="text_48">
     <!-- 4 -->
     <g style="fill: #191919" transform="translate(395.686803 143.214222) scale(0.11 -0.11)">
      <use xlink:href="#DejaVuSans-Bold-17"/>
     </g>
    </g>
-   <g id="text_50">
+   <g id="text_49">
     <!-- 5 -->
     <g style="fill: #191919" transform="translate(473.101203 143.214222) scale(0.11 -0.11)">
      <defs>
@@ -1955,37 +1949,37 @@ z
      <use xlink:href="#DejaVuSans-Bold-18"/>
     </g>
    </g>
-   <g id="text_51">
+   <g id="text_50">
     <!-- 3 -->
     <g style="fill: #191919" transform="translate(318.272403 120.360575) scale(0.11 -0.11)">
      <use xlink:href="#DejaVuSans-Bold-16"/>
     </g>
    </g>
-   <g id="text_52">
+   <g id="text_51">
     <!-- 3 -->
     <g style="fill: #191919" transform="translate(395.686803 120.360575) scale(0.11 -0.11)">
      <use xlink:href="#DejaVuSans-Bold-16"/>
     </g>
    </g>
-   <g id="text_53">
+   <g id="text_52">
     <!-- 2 -->
     <g style="fill: #191919" transform="translate(473.101203 120.360575) scale(0.11 -0.11)">
      <use xlink:href="#DejaVuSans-Bold-15"/>
     </g>
    </g>
-   <g id="text_54">
+   <g id="text_53">
     <!-- 4 -->
     <g style="fill: #191919" transform="translate(550.515603 120.360575) scale(0.11 -0.11)">
      <use xlink:href="#DejaVuSans-Bold-17"/>
     </g>
    </g>
-   <g id="text_55">
+   <g id="text_54">
     <!-- 2 -->
     <g style="fill: #191919" transform="translate(627.930003 120.360575) scale(0.11 -0.11)">
      <use xlink:href="#DejaVuSans-Bold-15"/>
     </g>
    </g>
-   <g id="text_56">
+   <g id="text_55">
     <!-- Money -->
     <g style="fill: #555555" transform="translate(305.852637 94.452771) scale(0.098 -0.098)">
      <use xlink:href="#DejaVuSans-30"/>
@@ -1995,14 +1989,14 @@ z
      <use xlink:href="#DejaVuSans-5c" transform="translate(272.375 0)"/>
     </g>
    </g>
-   <g id="text_57">
-    <!-- 31 -->
+   <g id="text_56">
+    <!-- 32 -->
     <g style="fill: #191919" transform="translate(314.445606 368.322645) scale(0.11 -0.11)">
      <use xlink:href="#DejaVuSans-Bold-16"/>
-     <use xlink:href="#DejaVuSans-Bold-14" transform="translate(69.578125 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-15" transform="translate(69.578125 0)"/>
     </g>
    </g>
-   <g id="text_58">
+   <g id="text_57">
     <!-- Advantage -->
     <g style="fill: #555555" transform="translate(373.078866 94.453154) scale(0.098 -0.098)">
      <use xlink:href="#DejaVuSans-24"/>
@@ -2016,7 +2010,7 @@ z
      <use xlink:href="#DejaVuSans-48" transform="translate(477.953125 0)"/>
     </g>
    </g>
-   <g id="text_59">
+   <g id="text_58">
     <!-- 26 -->
     <g style="fill: #191919" transform="translate(391.860006 368.322645) scale(0.11 -0.11)">
      <defs>
@@ -2055,7 +2049,7 @@ z
      <use xlink:href="#DejaVuSans-Bold-19" transform="translate(69.578125 0)"/>
     </g>
    </g>
-   <g id="text_60">
+   <g id="text_59">
     <!-- Service and -->
     <g style="fill: #555555" transform="translate(448.040969 88.571814) scale(0.098 -0.098)">
      <use xlink:href="#DejaVuSans-36"/>
@@ -2109,14 +2103,14 @@ z
      <use xlink:href="#DejaVuSans-5c" transform="translate(282.90625 0)"/>
     </g>
    </g>
-   <g id="text_61">
+   <g id="text_60">
     <!-- 21 -->
     <g style="fill: #191919" transform="translate(469.274406 368.322645) scale(0.11 -0.11)">
      <use xlink:href="#DejaVuSans-Bold-15"/>
      <use xlink:href="#DejaVuSans-Bold-14" transform="translate(69.578125 0)"/>
     </g>
    </g>
-   <g id="text_62">
+   <g id="text_61">
     <!-- Risk and -->
     <g style="fill: #555555" transform="translate(533.410212 88.571814) scale(0.098 -0.098)">
      <defs>
@@ -2167,14 +2161,14 @@ z
      <use xlink:href="#DejaVuSans-56" transform="translate(193.796875 0)"/>
     </g>
    </g>
-   <g id="text_63">
-    <!-- 12 -->
+   <g id="text_62">
+    <!-- 11 -->
     <g style="fill: #191919" transform="translate(546.688806 368.322645) scale(0.11 -0.11)">
      <use xlink:href="#DejaVuSans-Bold-14"/>
-     <use xlink:href="#DejaVuSans-Bold-15" transform="translate(69.578125 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-14" transform="translate(69.578125 0)"/>
     </g>
    </g>
-   <g id="text_64">
+   <g id="text_63">
     <!-- People and -->
     <g style="fill: #555555" transform="translate(604.700378 88.571814) scale(0.098 -0.098)">
      <use xlink:href="#DejaVuSans-33"/>
@@ -2196,7 +2190,7 @@ z
      <use xlink:href="#DejaVuSans-48" transform="translate(179.65625 0)"/>
     </g>
    </g>
-   <g id="text_65">
+   <g id="text_64">
     <!-- 10 -->
     <g style="fill: #191919" transform="translate(624.103206 368.322645) scale(0.11 -0.11)">
      <defs>
@@ -2227,7 +2221,7 @@ z
     </g>
    </g>
   </g>
-  <g id="text_66">
+  <g id="text_65">
    <!-- Money and advantage make up most of the list -->
    <g style="fill: #191919" transform="translate(20.736 26.807168) scale(0.145 -0.145)">
     <defs>
@@ -2693,7 +2687,7 @@ z
     <use xlink:href="#DejaVuSans-Bold-57" transform="translate(2612.1875 0)"/>
    </g>
   </g>
-  <g id="text_67">
+  <g id="text_66">
    <!-- 100 questions by kind of company and subject -->
    <g style="fill: #555555" transform="translate(20.736 47.367949) scale(0.105 -0.105)">
     <defs>
@@ -2798,7 +2792,7 @@ z
     <use xlink:href="#DejaVuSans-57" transform="translate(2301.375 0)"/>
    </g>
   </g>
-  <g id="text_68">
+  <g id="text_67">
    <!-- Source: data/diligence.csv, December 2026. -->
    <g style="fill: #8a8a8a" transform="translate(20.736 398.9995) scale(0.08 -0.08)">
     <defs>

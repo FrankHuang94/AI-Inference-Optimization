@@ -1,0 +1,17 @@
+technique_id,name,usual_low,usual_high,usual_case,loss_elsewhere,loss_case
+2.1,Kernels and compilers,1.03,1.4,one change in a real engine,,
+2.2,Designs with few notes,,,,,
+2.3,Reuse of known text,,,,0.92,"first word 8.8% later although everything was stored (GPT-4o, card 2.3)"
+2.4,Smaller notes,0.96,1.41,"one service at equal load and at its peak (Cloudflare, Kimi K2.6)",,
+2.5,Loading stored notes,0.94,5.6,recorded agent sessions at InferenceX,,
+2.6,Smaller numbers,1.6,2.0,half the bits on half the chips,,
+2.7,Guessing ahead,1.2,2.0,under load,,
+2.8,Reading and writing apart,0.85,1.13,"highest work of a whole system, five pairs at InferenceX",,
+2.9,Spread experts,1.1,2.0,"from 8 to 32 or 64 chips on a fast rack, slow to fast service",,
+2.10,More chips for one answer,,,,0.93,"8 H200 instead of 4, on 23 of 23 days (card 2.10)"
+2.11,Sending text to the right server,2.0,2.0,"long shared openings, about",,
+2.12,A small model first,,,,0.15,"a router that was 6.6 times dearer on a coding test (card 2.12)"
+2.13,"A smaller, cut model",1.10,1.51,"outside test of cutting experts",,
+2.14,Steps of a picture model,1.5,2.0,reusing steps at 50 steps,,
+2.15,Forced form,0.94,1.0,cost of good masks in a server,,
+2.16,AI-written kernels,0.94,1.06,"language models in whole servers, outside test",,

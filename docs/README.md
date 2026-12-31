@@ -162,10 +162,10 @@ Every page with the question that it answers and its reading time. New here? The
 | Page | Title | What it answers | Minutes |
 |---|---|---|---|
 | 6.1 | [Which layer captures value?](../docs/part-6-synthesis/6.1-value-capture.md) (draft) | Which layer of inference keeps the money, and what does the chip industry teach about it? | 13 |
-| 6.2 | [What AI-written optimization changes](../docs/part-6-synthesis/6.2-ai-written-optimization.md) (draft) | If AI can write fast inference code itself, what happens to the firms whose product is optimization? | 11 |
-| 6.3 | [Scenarios to 2030](../docs/part-6-synthesis/6.3-scenarios.md) (draft) | How could the business of inference look in 2030, and what would show it early? | 10 |
-| 6.4 | [One hundred diligence questions](../docs/part-6-synthesis/6.4-diligence-questions.md) (draft) | What should anybody ask who wants to understand a company in this field? | 14 |
-| 6.5 | [The nine answers on one page](../docs/part-6-synthesis/6.5-nine-answers.md) (draft) | What does this whole repo say, in ten minutes, and how sure is it? | 9 |
+| 6.2 | [What AI-written optimization changes](../docs/part-6-synthesis/6.2-ai-written-optimization.md) (draft) | If AI can write fast inference code itself, what happens to the firms whose product is optimization? | 14 |
+| 6.3 | [Scenarios to 2030](../docs/part-6-synthesis/6.3-scenarios.md) (draft) | How could the business of inference look in 2030, and what would show it early? | 14 |
+| 6.4 | [One hundred diligence questions](../docs/part-6-synthesis/6.4-diligence-questions.md) (draft) | What should anybody ask who wants to understand a company in this field? | 15 |
+| 6.5 | [The nine answers on one page](../docs/part-6-synthesis/6.5-nine-answers.md) (draft) | What does this whole repo say, in ten minutes, and how sure is it? | 11 |
 
 ### Reference
 
@@ -173,7 +173,7 @@ Every page with the question that it answers and its reading time. New here? The
 |---|---|---|---|
 | R.1 | [Glossary](../docs/reference/glossary.md) (draft) | What does this word mean, in one plain sentence? |  |
 | R.2 | [Sixty key papers](../docs/reference/key-papers.md) (draft) | Which papers made the field, what did each show, and which are worth your evening? | 16 |
-| R.3 | [Master timeline](../docs/reference/master-timeline.md) (draft) | What happened when, across techniques, engines, models, prices, companies and chips? | 9 |
+| R.3 | [Master timeline](../docs/reference/master-timeline.md) (draft) | What happened when, across techniques, engines, models, prices, companies and chips? | 10 |
 | R.4 | [Conversation guide](../docs/reference/conversation-guide.md) (draft) | How do I follow, and steer, a talk about AI inference with an engineer, a founder, a cloud seller, a buyer or an investor? | 8 |
 | R.5 | [Fast path](../docs/reference/fast-path.md) (draft) | What should I read first if I do not have time for everything? | 4 |
 | R.6 | [Flashcards](../docs/reference/flashcards.md) (draft) | Can you explain it without looking? | 90 |

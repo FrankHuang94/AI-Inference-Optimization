@@ -22,7 +22,7 @@
 
 The three that remain raised $3.1 billion after that week. Fireworks added training, Together clusters of chips, DeepInfra machines of its own. Nobody sells the two models of 2023 on the marketplace OpenRouter any more.
 
-**Round two, China, May 2024.** On 6 May the maker DeepSeek asked 1 yuan for a million tokens read, about 14 cents. Within sixteen days Zhipu cut a price by 80%, Alibaba Cloud one by 97%, and Baidu gave small models away ([press](https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray), grade E). One firm refused at first: 01.AI stayed at 20 yuan in May. In October it asked [0.99](https://www.bjnews.com.cn/detail/1729084422168236.html) for its new top model (grade E).
+**Round two, China, May 2024.** On 6 May the maker DeepSeek asked 1 yuan for a million tokens read, about 14 cents. Within sixteen days Zhipu cut a price by 80%, Alibaba Cloud one by 97%, and Baidu gave small models away ([press](https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray), grade E). One firm refused at first: 01.AI stayed at 20 yuan in May. In October it asked [0.99 yuan](https://www.bjnews.com.cn/detail/1729084422168236.html) for its new top model (grade E).
 
 ![Bar chart of the gross margin of Zhipu's interface business: 76.1% in 2022, 31.0% in 2023, 28.6% in the first half of 2024, minus 11.7% in the second half, minus 0.4% in the first half of 2025, 22.4% in the second half and 24.6% in the first half of 2026.](../../assets/charts/pricewar-margin.svg)
 
@@ -89,7 +89,7 @@ Both chips are priced with one text, the mix of the B200 test. (The older one wa
 ## What was not disclosed
 
 - The cost of a token at any American seller. None has published one.
-- Why Anyscale stopped in August 2024 and Perplexity between May 2024 and August 2025, and why both came back in 2026.
+- Why Anyscale stopped in mid-2024 and Perplexity between May 2024 and August 2025, and why both returned in 2026.
 - How long the discounts run.
 
 ## The lesson

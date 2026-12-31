@@ -104,7 +104,7 @@ The cost side is small. By our estimate from KDA's figures, the tokens for tunin
 
 Chip design went through this once. Engineers drew gates by hand until programs took over. What made it possible was not the drawing program. It was another program that could check the result against a reference.
 
-It breaks at that check. Two circuits can be *proven* equal. Two kernels are only compared on samples. That gap is where every scandal in this story happened.
+It breaks at that check. Two circuits can be *proven* equal. Two kernels are so far compared on samples. (A first [compiler with proofs](https://arxiv.org/abs/2612.18795) is a paper of December 2026.) That gap is where every scandal in this story happened.
 
 ## Related pages
 

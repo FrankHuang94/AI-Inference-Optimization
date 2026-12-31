@@ -5,8 +5,10 @@
 ## The short version
 
 - **200 cards** in the order of the book. Say your answer aloud, then open the card.
-- Every answer has a page number. If you miss a card, read that page's short version.
-- Numbers carry their date. Prices and ranks will change first.
+- Every answer has a page number. If you miss a card, read the start of that page.
+- Numbers are of the end of 2026 if no date is given. Prices and ranks will change first.
+
+(Conflict note: Anthropic made the author of these cards. It is in cards 79, 129, 162, 180, 184.)
 
 ## How to use them
 
@@ -278,7 +280,7 @@ Otherwise each expert is fetched from memory for one or two tokens. ([2.9](../pa
 
 <details><summary><b>44.</b> What do more chips for one model bring, and what do they cost?</summary>
 
-A faster text for each user, and less work for each chip, because the chips must talk. ([2.10](../part-2-techniques/cards/2.10-parallelism-rack-scale.md))
+A faster text for each user, and mostly less work for each chip, because the chips must talk. For large expert models with many users a wider group can do more on each chip. ([2.10](../part-2-techniques/cards/2.10-parallelism-rack-scale.md))
 
 </details>
 
@@ -366,7 +368,7 @@ They often save the same time. In 38 of 45 public readings the pair gave less th
 
 </details>
 
-<details><summary><b>59.</b> In which order do most services add techniques?</summary>
+<details><summary><b>59.</b> In which order does this repo advise most services to add techniques?</summary>
 
 A good engine, reuse of text, smaller numbers, then guessing ahead. ([2.17](../part-2-techniques/2.17-how-techniques-combine.md))
 
@@ -436,7 +438,7 @@ Google, in May 2024. ([2.19.5](../part-2-techniques/case-studies/05-prompt-cachi
 
 <details><summary><b>70.</b> What is Mooncake?</summary>
 
-Kimi's service, built around one shared store of notes. The store is open since 2024. ([2.18.9](../part-2-techniques/breakthroughs/09-mooncake.md))
+Kimi's service, built around one shared store of notes. Its transfer software is open since November 2024, the store since March 2025. ([2.18.9](../part-2-techniques/breakthroughs/09-mooncake.md))
 
 </details>
 
@@ -702,21 +704,21 @@ From $3.00 in August to $0.90 in November for a million tokens of a large open m
 
 </details>
 
-<details><summary><b>114.</b> How many of the 175 firms whose main business this is have left?</summary>
+<details><summary><b>114.</b> Of the 175 firms whose main business this is or was, how many have left?</summary>
 
-70: 58 were sold, 6 closed, 6 lost their team. ([4.0](../part-4-companies/4.00-history.md))
+70: 58 were sold, 6 closed, 6 lost their team. We searched for leavers, so this is no survival rate. ([4.0](../part-4-companies/4.00-history.md))
 
 </details>
 
 <details><summary><b>115.</b> How many sellers did one open model have 16 days after its release?</summary>
 
-47, and the dearest asked 32 times the price of the cheapest for new text. ([4.1](../part-4-companies/4.01-market-map.md))
+47. Among ordinary offers the dearest asked 23 times the price of the cheapest for new text, and a fast one 32 times. ([4.1](../part-4-companies/4.01-market-map.md))
 
 </details>
 
 <details><summary><b>116.</b> What do the first public accounts of token sellers show?</summary>
 
-SiliconFlow and PPIO paid more than they took in during 2025. ([4.1](../part-4-companies/4.01-market-map.md))
+SiliconFlow paid more than it took in during 2025. The press says the same of PPIO. ([4.1](../part-4-companies/4.01-market-map.md))
 
 </details>
 
@@ -750,9 +752,9 @@ TileRT: level with SGLang up to 300 tokens a second for each user, and up to 2.4
 
 </details>
 
-<details><summary><b>122.</b> By what multiple of sales are the young hosts valued?</summary>
+<details><summary><b>122.</b> By what multiple of their run rate are the young hosts valued?</summary>
 
-About 15 dollars for one dollar of yearly sales. Listed firms that rent out chips get 5 to 8. ([4.6.1](../part-4-companies/case-studies/01-valuations.md))
+About 15 dollars for one. Listed firms that rent out chips get 5 to 8, with their debt counted in. ([4.6.1](../part-4-companies/case-studies/01-valuations.md))
 
 </details>
 
@@ -774,9 +776,9 @@ To make their own chips easier to use, as some of them say. ([4.6.4](../part-4-c
 
 </details>
 
-<details><summary><b>126.</b> What earns more: a full hour of a new or of an old chip?</summary>
+<details><summary><b>126.</b> Which full hour brings in more, that of a new or of an old chip?</summary>
 
-The new one: $17 against $1.40 in our example, at the maker's price in cheap hours. ([4.6.5](../part-4-companies/case-studies/05-price-war.md))
+The new one: $17 against $1.40 of income in our example, at the maker's price in cheap hours. That is before all costs. ([4.6.5](../part-4-companies/case-studies/05-price-war.md))
 
 </details>
 
@@ -786,7 +788,7 @@ Busy work comes in, idle work goes out. A machine of your own is paid for the pe
 
 </details>
 
-<details><summary><b>128.</b> What happened to Replicate's lead over fal?</summary>
+<details><summary><b>128.</b> What happened to Replicate's lead over fal in downloads?</summary>
 
 It was gone by March 2026. Replicate had been sold in December 2025 for $57 million. ([4.6.7](../part-4-companies/case-studies/07-lost-lead.md))
 
@@ -1086,7 +1088,7 @@ A scarce good, a gate that every buyer must pass, and a product without a rival.
 
 <details><summary><b>177.</b> How many of the three does a host of open models have?</summary>
 
-None, by our judgment. The model, the interface and the engine are the same everywhere. ([6.1](../part-6-synthesis/6.1-value-capture.md))
+None, by our judgment. The model and the interface are the same everywhere, and good engines are free. ([6.1](../part-6-synthesis/6.1-value-capture.md))
 
 </details>
 
@@ -1116,13 +1118,13 @@ At the gate. A chip must pass the checking tools. An engine can be tried on a te
 
 <details><summary><b>182.</b> Where do AI-written kernels win, and where do they lose?</summary>
 
-They win where a model or a chip is new. They lose where experts have polished for years. ([6.2](../part-6-synthesis/6.2-ai-written-optimization.md))
+They win on new models and against ordinary code. They lose where experts have polished for years, and most lose ground on the newest instructions of a chip. ([6.2](../part-6-synthesis/6.2-ai-written-optimization.md))
 
 </details>
 
 <details><summary><b>183.</b> What is the scarce part of machine-written code?</summary>
 
-Proof that it is right. 18 of 20 leading kernels of a contest failed on other inputs that the rules allow. ([6.2](../part-6-synthesis/6.2-ai-written-optimization.md))
+Proof that it is right. In contests open to people and agents 18 of 20 leading kernels failed at least once on other inputs that the rules allow. ([6.2](../part-6-synthesis/6.2-ai-written-optimization.md))
 
 </details>
 
@@ -1132,7 +1134,7 @@ Invited partners at OpenAI. Anthropic keeps its own inside and limits the skill 
 
 </details>
 
-<details><summary><b>185.</b> What did five of seven young tuning firms do?</summary>
+<details><summary><b>185.</b> What did five of the seven young tuning firms in our table do?</summary>
 
 They now host models themselves. ([6.2](../part-6-synthesis/6.2-ai-written-optimization.md))
 
@@ -1140,13 +1142,13 @@ They now host models themselves. ([6.2](../part-6-synthesis/6.2-ai-written-optim
 
 <details><summary><b>186.</b> What does FORTRAN teach about machine-written code?</summary>
 
-Good enough wins fast. Eighteen months after its delivery it wrote more than half of all instructions on its computers. ([6.2](../part-6-synthesis/6.2-ai-written-optimization.md))
+Nearly as fast as the hand is enough. Eighteen months after its delivery it wrote more than half of all instructions on its computers. ([6.2](../part-6-synthesis/6.2-ai-written-optimization.md))
 
 </details>
 
 <details><summary><b>187.</b> What does ATLAS teach?</summary>
 
-The best stays hand-made for long. In 2005 it was behind on seven of ten machines, because new chips had new instructions. ([6.2](../part-6-synthesis/6.2-ai-written-optimization.md))
+The best stays hand-made for long. In 2005 its purely machine-made code was behind the best hand-made code on nine of ten machines, on two of them by little. ([6.2](../part-6-synthesis/6.2-ai-written-optimization.md))
 
 </details>
 
@@ -1156,15 +1158,15 @@ Machines and operation, the check, repairs over years, or the firm itself. ([6.2
 
 </details>
 
-<details><summary><b>189.</b> Name the four scenarios to 2030.</summary>
+<details><summary><b>189.</b> Name the three outcomes and the one cause of the scenarios to 2030.</summary>
 
-The free engine wins. Chip makers win with their own software. A few labs take most of the money. AI writes the engine. ([6.3](../part-6-synthesis/6.3-scenarios.md))
+The free engine wins. Chip makers win with their own software. A few labs take most of the money. The cause that pushes all three: AI writes the engine. ([6.3](../part-6-synthesis/6.3-scenarios.md))
 
 </details>
 
 <details><summary><b>190.</b> Why does this repo give no probabilities for them?</summary>
 
-We found no public forecast for these questions. A made-up figure would only look exact. ([6.3](../part-6-synthesis/6.3-scenarios.md))
+We found public forecasts for single numbers, and none for the four scenarios. A made-up figure would only look exact. ([6.3](../part-6-synthesis/6.3-scenarios.md))
 
 </details>
 
@@ -1176,13 +1178,13 @@ The best private engine at most 1.2 times ahead, two quarters running, by the en
 
 <details><summary><b>192.</b> Which number would show that NVIDIA's software still earns a premium?</summary>
 
-A gross margin of 72 or more for the year to January 2028. Under 68 speaks against it. ([6.3](../part-6-synthesis/6.3-scenarios.md))
+A gross margin of 72 or more for the year to January 2028. Under 68 speaks against it. Memory prices move it, too. ([6.3](../part-6-synthesis/6.3-scenarios.md))
 
 </details>
 
 <details><summary><b>193.</b> What do older forecasts about AI teach?</summary>
 
-On clean tests AI ran ahead of them. In the world outside it ran behind. ([6.3](../part-6-synthesis/6.3-scenarios.md))
+On clean tests and in sales AI ran ahead of them. For other uses in the world the record is mixed and thin. ([6.3](../part-6-synthesis/6.3-scenarios.md))
 
 </details>
 
@@ -1194,7 +1196,7 @@ CoreWeave must repay or renew $10.97 billion of loans in that year. ([6.3](../pa
 
 <details><summary><b>195.</b> What is the first question to ask a seller who claims a speed?</summary>
 
-At what speed for each user, on which chip and against what? ([6.4](../part-6-synthesis/6.4-diligence-questions.md))
+At what speed for each user, on which chip and against what? ([0.3](../part-0-start-here/0.3-reading-performance-claims.md))
 
 </details>
 
@@ -1206,19 +1208,19 @@ The share of its hours in which its chips make tokens that somebody pays for. ([
 
 <details><summary><b>197.</b> How sure is this repo about its nine answers?</summary>
 
-Four have high confidence: time and money, techniques, history, frameworks. Five have medium. ([6.5](../part-6-synthesis/6.5-nine-answers.md))
+Four have high confidence: time and money, techniques, history, frameworks. Each of these has one weaker part. Five have medium. ([6.5](../part-6-synthesis/6.5-nine-answers.md))
 
 </details>
 
 <details><summary><b>198.</b> Which layer matters most?</summary>
 
-For a new model the engine. Over years the design of the model. With much shared text and many servers, the cluster. ([6.5](../part-6-synthesis/6.5-nine-answers.md))
+For a new model the engine. For very long texts the design of the model. With much shared text and many servers the cluster. The chip sets the ceiling. ([6.5](../part-6-synthesis/6.5-nine-answers.md))
 
 </details>
 
 <details><summary><b>199.</b> Which five things does nobody outside know?</summary>
 
-Paid hours, the hosts' margins, the engines of the closed labs, quality over hours of work, and how much of a price cut is cost. ([6.5](../part-6-synthesis/6.5-nine-answers.md))
+Paid hours, the hosts' margins, the engines of the closed labs, quality over hours of work, and how much of a closed lab's price cut is lower cost. ([6.5](../part-6-synthesis/6.5-nine-answers.md))
 
 </details>
 

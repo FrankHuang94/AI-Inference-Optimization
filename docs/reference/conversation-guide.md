@@ -9,6 +9,8 @@
 - **Numbers without a date are gossip.** Prices, ranks and speeds in this field are out of date within weeks.
 - **Asking "what would make this fail?" shows more knowledge than any term of art.**
 
+(Conflict note: Anthropic made the author of this page. Its tool Claude Code is behind number 3 below.)
+
 ## Two minutes, in plain words
 
 This is the whole field, short enough to say aloud.
@@ -17,13 +19,13 @@ This is the whole field, short enough to say aloud.
 >
 > A chip is cheap for each answer only if many people share it. But sharing makes it slower for each of them. So there is a curve between speed and cost, and every seller picks a point on it.
 >
-> Nearly all the tricks do one of four things. They reuse notes, use smaller numbers, guess ahead, or put each job on the right machine. Most are free in open programs such as vLLM and SGLang.
+> The best known tricks do one of four things. They reuse notes, use smaller numbers, guess ahead, or put each job on the right machine. Most are free in open programs such as vLLM and SGLang.
 >
 > So the technique alone is rarely the business. The business is running it well for customers, or owning the chip, the model or the customer.
 
-![Three drawings for a napkin. One, a falling curve: fast for few on the left, cheap for many on the right. Two, reading and writing as two boxes with notes between them. Three, a chain of five sellers with what is left of 100 dollars of their own sales: application from a loss to 58, host not published, cloud 6, chip maker 67, memory maker 72 to 83.](../assets/svg/talk-napkin.svg)
+![Three drawings for a napkin. One, a falling curve: fast for few on the left, cheap for many on the right. Two, reading and writing as two boxes with notes between them. Three, a chain of five sellers with what is left of 100 dollars of their own sales: application not published, one case from near zero to 58 before research and sales; host not published, cloud 6, chip maker 67, memory maker 72 to 83.](../assets/svg/talk-napkin.svg)
 
-**Figure 1. Three drawings that carry most conversations.** Source: this repo, after pages 1.1, 1.4 and 5.3, December 2026.
+**Figure 1. Three drawings that carry most conversations.** The third shows operating margins of autumn 2026. Only the application is a gross margin, by its own count. Source: this repo, after pages 1.1, 1.4 and 5.3, December 2026.
 
 ## Twelve sentences you will hear
 
@@ -63,8 +65,7 @@ This is the whole field, short enough to say aloud.
 | Word | Meaning one | Meaning two |
 |---|---|---|
 | Kernel | A small program for one calculation on a chip | The core of an operating system |
-| Router | Sends a request to a server that has its notes | Chooses which model shall answer |
-| Router, again | | Inside a model: picks the experts for a word |
+| Router | Sends a request to a server that has its notes | Chooses which model shall answer. Or, inside a model, picks the experts for a word |
 | Throughput | Work of a whole server | Speed of one user's text, used wrongly |
 | Latency | Time to the first word | Time between two words, or of the whole answer |
 | Utilization | Share of time in which anything runs | Share of the arithmetic that is really used |
@@ -75,17 +76,17 @@ This is the whole field, short enough to say aloud.
 
 ## Ten numbers worth knowing
 
-They are easier to remember as a story: how a request spends its time, what sharing brings, and what the tricks add.
+They are easier to remember as a story: how a request spends its time, what sharing brings, and what the tricks add. All are the state of December 2026, from tests of 2025 and 2026.
 
-1. **96%.** The share of time that writing takes for a typical question on an idle server ([0.2](../part-0-start-here/0.2-life-of-one-request.md)).
+1. **96%.** The share of time that writing takes for one long question on an idle server ([0.2](../part-0-start-here/0.2-life-of-one-request.md)).
 2. **21 and 12.** On one measured machine 256 users at once brought 21 times the work, and each stream was 12 times slower ([1.4](../part-1-foundations/1.4-batching-speed-cost.md)).
-3. **291 to 1.** What a coding agent reads for each token that it writes, in a public trace ([2.19.6](../part-2-techniques/case-studies/06-coding-agent-traffic.md)).
+3. **291 to 1.** What a coding agent reads for each token that it writes, in a public trace of Claude Code and Codex from 2026. On one marketplace it is about 100 to 1 ([2.19.6](../part-2-techniques/case-studies/06-coding-agent-traffic.md)).
 4. **2% to 50%.** What a cached token costs, compared with a new one, at the sellers that give a discount ([2.19.5](../part-2-techniques/case-studies/05-prompt-caching-pricing.md)).
 5. **1.2 to 2 times.** The usual gain from guessing ahead under load. Famous figures are higher ([2.7](../part-2-techniques/cards/2.07-speculative-decoding.md)).
 6. **1.6 to 2 times.** The usual gain from half the bits, when half the chips are enough as well ([2.6](../part-2-techniques/cards/2.06-quantization.md)).
 7. **1.5 times.** The typical gap between vLLM and SGLang on one server. Either can win ([3.15](../part-3-frameworks/3.15-comparison-guide.md)).
 8. **1.46 times.** What a newer version of the same engine brought on the same chip after 7 to 14 months ([3.15](../part-3-frameworks/3.15-comparison-guide.md)).
-9. **47 sellers.** So many offered one open model 16 days after its release. The dearest asked 32 times the price of the cheapest for new text ([4.1](../part-4-companies/4.01-market-map.md)).
+9. **47 sellers.** So many offered one open model 16 days after its release. Among ordinary offers the dearest asked 23 times the price of the cheapest for new text. A fast one asked 32 times ([4.1](../part-4-companies/4.01-market-map.md)).
 10. **One in seventeen.** The share of machine-written kernels that passed their tests and were still unsafe, in a study by NVIDIA ([2.16](../part-2-techniques/cards/2.16-ai-written-inference.md)).
 
 ## Eight things better not said
@@ -94,10 +95,10 @@ They are easier to remember as a story: how a request spends its time, what shar
 - **"Two times and three times make six."** Gains that attack the same delay overlap ([2.17](../part-2-techniques/2.17-how-techniques-combine.md)).
 - **"vLLM invented continuous batching."** A Korean team did, with Orca. A paper on older networks had the idea four years earlier ([2.18.2](../part-2-techniques/breakthroughs/02-continuous-batching.md)).
 - **"NVIDIA bought Groq."** It paid for a license and hired people. The company stayed behind ([4.8](../part-4-companies/4.08-deals.md)).
-- **"NVIDIA owns Hugging Face."** It has agreed to buy it. The deal was not closed on 31 December 2026.
+- **"NVIDIA owns Hugging Face."** It has agreed to buy it. The deal was not closed on 31 December 2026 ([4.8](../part-4-companies/4.08-deals.md)).
 - **"Prices only fall."** In 2026 chip rents rose, and some old models became dearer ([5.2](../part-5-economics/5.2-prices.md)).
-- **"DeepSeek earns 545%."** That was profit divided by the rent of chips, at list prices that few paid ([2.19.2](../part-2-techniques/case-studies/02-deepseek-inference-system.md)).
-- **"AI writes all that now."** It writes kernels that win tests. Whether they hold in service, outsiders cannot yet check ([6.2](../part-6-synthesis/6.2-ai-written-optimization.md)).
+- **"DeepSeek earns 545%."** That was profit divided by the rent of chips, for one day. It counted every token at the list price of the dearer model, free use included. DeepSeek itself said that real sales were much lower ([2.19.2](../part-2-techniques/case-studies/02-deepseek-inference-system.md)).
+- **"AI writes all that now."** It writes kernels that run in real services, and it still loses where experts have polished for years. The largest claim, GPT-Ada, has no public code ([6.2](../part-6-synthesis/6.2-ai-written-optimization.md)).
 
 ## If you are lost
 

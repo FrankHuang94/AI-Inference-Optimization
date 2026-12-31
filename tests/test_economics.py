@@ -99,7 +99,10 @@ class Numbers(unittest.TestCase):
         self.assertAlmostEqual(whole, 363, delta=4)
 
     def test_synthesis_pages(self):
-        t = rows("techniques.csv"); self.assertEqual((sum(float(r["gain_low_x"]) < 1 for r in t), len(t)), (11, 16)); self.has("part-6-synthesis/6.5-nine-answers.md", "We follow 278 firms in twelve groups"); self.assertEqual(len(rows("companies.csv")), 278)
+        t = rows("techniques.csv"); u = {r["technique_id"]: r for r in rows("calc/usual_gains.csv")}; self.assertEqual((sum(float(r["gain_low_x"]) < 1 or bool(u[r["technique_id"]]["loss_elsewhere"]) for r in t), len(t)), (14, 16))
+        p = rows("technique_pairs.csv"); n = lambda *v: sum(r["verdict"] in v for r in p); self.assertEqual((len(p), n("depends"), n("helps", "adds", "needs"), n("overlaps"), n("fights")), (35, 12, 11, 6, 3)); self.assertEqual(len(rows("companies.csv")), 278)
+        self.has("part-6-synthesis/6.5-nine-answers.md", "We list 278 businesses in twelve groups", "Of the 35 pairs with public evidence twelve depend on the load or the model. Eleven get along, six overlap, and three spoil each other")
+        f = rows("calc/forecasts.csv"); self.has("part-6-synthesis/6.3-scenarios.md", f"Our table holds {sum(r['checkable_now'] == 'no' or r['result'].startswith('open') for r in f)} that are open"); self.assertEqual(sum(r["checkable_now"] in ("yes", "partly") for r in f), 10)
         self.has("part-6-synthesis/6.3-scenarios.md", f"All {len(rows('calc/signposts.csv'))} signposts", f"{len(rows('calc/forecasts.csv'))} forecasts")
         self.has("part-6-synthesis/6.2-ai-written-optimization.md", f"All {len(rows('calc/ai_code_evidence.csv'))} facts")
         self.has("part-4-companies/comparisons/04-private-vs-open-engines.md", f"Of {len(rows('calc/engine_comparisons.csv'))} comparisons since 2023")

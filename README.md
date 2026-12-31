@@ -58,8 +58,8 @@ The full rules are [here](docs/reference/evidence-rules.md).
 | 3 | Frameworks and software systems ★ | 25 | 56,000 |
 | 4 | Company landscape ★ | 41 | 76,000 |
 | 5 | Economics | 6 | 10,000 |
-| 6 | Synthesis | 5 | 9,000 |
-| Reference | Glossary, papers, timeline, conversation guide, flashcards | 6 | 18,000 |
+| 6 | Synthesis | 5 | 11,000 |
+| Reference | Glossary, papers, timeline, conversation guide, flashcards | 6 | 19,000 |
 <!-- nav:end -->
 
 ★ marks the three main parts. [All pages by question](docs/README.md).
@@ -80,7 +80,7 @@ Ten small [labs](labs) in Python run on a laptop processor. The [tiny engine](la
 
 ## The data
 
-`data/` holds the facts behind the pages: 278 companies, 381 funding rounds, 204 revenue figures, 186 deals, 1,981 measurements, 454 token prices, 1,474 dated events and 113 programs with their versions. Every row has a source, a date and a grade. Start with the [data guide](docs/reference/data-schema.md).
+`data/` holds the facts behind the pages: 278 companies, 381 funding rounds, 204 revenue figures, 186 deals, 1,981 measurements, 454 token prices, 1,478 dated events and 113 programs with their versions. Every row has a source, a date and a grade. Start with the [data guide](docs/reference/data-schema.md).
 
 ## For contributors
 

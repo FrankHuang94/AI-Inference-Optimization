@@ -8,14 +8,14 @@ Z.flow("svg/dd-five.svg", "Five questions that cannot be answered with a slogan"
        [("1. The free engine", "What do you sell that it could not do within six months?", C.COMPUTE), ("2. Paid hours", "Which share of them makes tokens that somebody pays for?", C.MONEY), ("3. The margin", "Which costs are in it, and which are not?", C.MONEY),
         ("4. Worse answers", "How do you notice them before your customers do?", C.BAD), ("5. The need", "What would customers use if you closed tomorrow?", C.GOOD)],
        "Source: this repo, our choice, December 2026.")
-Z.grid("svg/dd-evasive.svg", "Five ways not to answer, and the way back", "All examples are invented",
+Z.grid("svg/dd-evasive.svg", "Five ways not to answer, and the way back", "The examples are in our own words",
        "Grid with five patterns. The best case: up to ten times faster; ask for the middle case. A share without its base: 90% use; ask of what. A word instead of a number: software-like margins; ask which month and what percentage. The answer to another question: we have great investors; repeat the question. A number without a date: 200 customers; ask since when and how many pay.",
        ["It sounds like", "Bring it back with"],
        [("The best case", "", [("\"Up to ten times faster\"", "", C.BAD), ("What is the middle of all your tests?", "", C.GOOD)]), ("A share without its base", "", [("\"90% use\"", "", C.BAD), ("90% of what, and who paid for it?", "", C.GOOD)]),
         ("A word, not a number", "", [("\"Software-like margins\"", "", C.BAD), ("What percentage, in which quarter?", "", C.GOOD)]), ("Another question's answer", "", [("\"We have excellent investors\"", "", C.BAD), ("The same question again, slowly", "", C.GOOD)]),
         ("A number without a date", "", [("\"200 customers\"", "", C.BAD), ("Since when, and how many pay today?", "", C.GOOD)])],
        "Source: patterns from the claims checked in this repo, December 2026.", first=235)
-Z.grid("svg/dd-before.svg", "Eight public traces", "Half of the work can be done before the talk",
+Z.grid("svg/dd-before.svg", "Eight public traces", "Much of the work can be done before the talk",
        "Table of eight traces. Status page: what broke, as far as the firm reports it. List of subcontractors: clouds and rivals behind the service. Price list and its history: price cuts and rises. Code of the open engines: who really contributes. Package index: use and age of versions. Public speed tests: strong and weak models. Job advertisements: what is being built. Filings of customers and suppliers: contracts, rents and shares of sales.",
        ["What it shows", "What it hides"],
        [("Status page", "", [("what broke, and how often", "", C.GOOD), ("what the firm did not report", "", C.WAIT)]), ("List of subcontractors", "", [("clouds and rivals behind the service", "", C.GOOD), ("who does how much", "", C.WAIT)]),

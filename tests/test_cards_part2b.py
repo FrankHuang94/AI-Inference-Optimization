@@ -97,7 +97,7 @@ class TestTechniquePairs(unittest.TestCase):
 
 class TestTimelinePage(unittest.TestCase):
     def test_event_count_on_the_history_page(self):
-        n = (ROOT / "docs/interactive/breakthrough-timeline.html").read_text(encoding="utf-8").count('{"id":"'); self.assertTrue(f"{n} dated events" in (CARDS.parent / "2.00-history.md").read_text(encoding="utf-8"), n)
+        n = (ROOT / "docs/interactive/breakthrough-timeline.html").read_text(encoding="utf-8").count('{"id":"'); self.assertTrue(f"{n:,} dated events" in (CARDS.parent / "2.00-history.md").read_text(encoding="utf-8"), n)
 
 
 if __name__ == "__main__":
