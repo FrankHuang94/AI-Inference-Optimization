@@ -71,7 +71,7 @@ h2{margin-top:34px}.fit{display:grid;gap:8px;margin:14px 0}.fit div{border:1px s
 <details><summary>What this page cannot tell</summary><p>"On" says nothing about quality. Two features can work alone and fail together. Large projects bring a release about every two weeks, so check the version first. Speed tests come from one public site. How we grade evidence: docs/reference/evidence-rules.md in the repo.</p></details>
 </main>
 <script>
-// Rules of step 1 follow page 3.15; tests/test_part5.py checks them.
+// Rules of step 1 follow page 3.15; tests/test_reference.py checks them.
 const E=['vllm','sglang','tensorrt-llm','llama-cpp'],RUN={vllm:['nvidia','amd','tpu','trainium','ascend','apple','mix'],sglang:['nvidia','amd','tpu','trainium','ascend','apple','mix'],'tensorrt-llm':['nvidia'],'llama-cpp':['nvidia','amd','ascend','apple','mix']},PLUG={vllm:['tpu','trainium','ascend','apple'],sglang:['tpu','trainium']};
 function fits(c){const out=[];const add=(id,s,why)=>out.push({id,s,why});
 for(const e of E){let s='y',w=[];if(!RUN[e].includes(c.chip)){add(e,'n','Does not run on this chip, by its documents.');continue}

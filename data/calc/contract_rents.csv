@@ -1,0 +1,8 @@
+contract_id,seller,buyer,chip,chips,value_usd,years,usd_per_chip_hour,source_url,source_type,as_of,evidence,notes
+con-whitefiber,WhiteFiber,Baseten,B300,1392,165200000,3,4.52,https://www.sec.gov/Archives/edgar/data/2042022/000121390026088026/ea0300877-10q_whitefiber.htm,filing,2026-08-12,A,Row whitefiber-01 in gpu_prices.csv
+con-forum,Forum Edge AI,Fireworks AI,B300,768,94400000,3,4.68,https://www.sec.gov/Archives/edgar/data/1690080/000121390026112303/ea030957801ex99-1.htm,filing,2026-10-26,A,"Row fw8-gpu-08. Ended on 11 November 2026: the return was no longer adequate, says the seller"
+con-sharon-esds,SharonAI,ESDS,B300,8208,1250000000,5,3.48,https://www.amcompute.com/offtake-tracker,filing,2026-04-01,B,
+con-sharon-platform,SharonAI,an AI platform,B300,2048,373000000,5,4.16,https://www.amcompute.com/offtake-tracker,filing,2026-08-06,B,
+con-hive,HIVE,a firm with a good credit rating,GB300,2016,350000000,5,3.96,https://www.amcompute.com/offtake-tracker,filing,2026-08-17,B,Release opened
+con-sharon-nvidia,SharonAI,NVIDIA,GB300,40000,4900000000,6,2.33,https://www.amcompute.com/offtake-tracker,filing,2026-06,B,'Up to' in both numbers
+con-digi-modal,Digi Power X,Modal,Rubin,576,171600000,5,6.8,https://www.sec.gov/Archives/edgar/data/0001854368/000121390026132452/ea0316074-8k_digi.htm,filing,2026-12-17,A,Row md8-gpu-modal-lease-rubin

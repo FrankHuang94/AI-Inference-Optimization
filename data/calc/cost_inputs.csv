@@ -1,0 +1,21 @@
+input,value,kind,source,source_url,as_of,evidence
+server_usd,466000,source,"Middle of B200 server orders of Dec 2025 to Oct 2026, American Compute",https://www.amcompute.com/insights/ai-cluster-cost-breakdown-capex,2026-10,C
+all_in_usd_chip,77000,source,"Same source: server, network (14%), storage (4%), racks, installation and three years of support, for 576 chips",https://www.amcompute.com/insights/ai-cluster-cost-breakdown-capex,2026-10,C
+life_years,5,source,"Nebius, IREN, WhiteFiber and a part of Amazon's servers; CoreWeave, Microsoft, Alphabet and Oracle take 6",https://www.amcompute.com/gpu-depreciation-schedules,2026-12-31,C
+resale_share,0.0,our assumption,Nothing left after the last year; American Compute expects 6% to 24% for a B200 in 2030,,2026-12-31,E
+interest,0.09,source,"Fixed rate of loans to IREN and HIVE without a strong customer, Aug to Oct 2026; 5.9% with one",https://www.amcompute.com/gpulenders/gpu-financing-rates,2026-12-01,C
+kw_rated,1.7875,source,"NVIDIA, DGX B200, most that the server may draw",https://www.nvidia.com/en-us/data-center/dgx-b200/,2026-12-31,B
+kw_average,1.5,source,American Compute's figure for an air-cooled B200 server; the chips alone drew 0.85 kW in the test,https://www.amcompute.com/insights/ai-cluster-cost-breakdown-opex-tco-payback,2026-10,C
+pue,1.3,source,Uptime Institute 2026: new halls often reach 1.3; the average is 1.52,https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/UptimeInstitute.GlobalDataCenterSurvey.2026.pdf,2026-07,B
+usd_kwh,0.0916,source,"EIA, US industry, October 2026",https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a,2026-10,A
+space_usd_kw_month,183.75,source,"CBRE asking rent H1 2026 for 500 kW to 3 MW, power extra, as quoted by Data Center Scouts",https://datacenterscouts.com/data-center-lease-rates/,2026-06,E
+parts_share,0.015,source,American Compute: 1% to 5% a year; Lenovo reckons 12%,https://www.amcompute.com/insights/ai-cluster-cost-breakdown-opex-tco-payback,2026-10,C
+insurance_share,0.0075,source,American Compute: 0.5% to 1% a year,https://www.amcompute.com/insights/ai-cluster-cost-breakdown-opex-tco-payback,2026-10,C
+hands_usd_server_month,825,source,"American Compute: $450 for hands and watching, $375 for lines and software",https://www.amcompute.com/insights/ai-cluster-cost-breakdown-opex-tco-payback,2026-10,C
+people,5,our assumption,"Two for the machines, three for the engine, so that somebody is always on call",,2026-12-31,E
+person_usd_year,324000,our assumption,"$240,000, the middle of four job ads, plus 35% for taxes, benefits and tools; no shares counted",,2026-12-31,E
+fleet_chips,576,source,Size of the cluster in the capital cost above,https://www.amcompute.com/insights/ai-cluster-cost-breakdown-capex,2026-10,C
+use,0.5,our assumption,Tokens served in a year divided by what the machine could serve; see use_rate.csv for the range,,2026-12-31,E
+contract,4.09,source,"B200 for three years, middle of 5 sellers, American Compute; row in rent_by_term.csv",https://www.amcompute.com/gpu-cloud-prices/data.csv,2026-12-20,C
+contract_one_year,4.67,source,"B200 for one year, middle of 5 sellers, American Compute; row in rent_by_term.csv",https://www.amcompute.com/gpu-cloud-prices/data.csv,2026-12-20,C
+hourly,7.5,source,"B200 by the hour, middle of 39 sellers, American Compute; row in rent_by_term.csv",https://www.amcompute.com/gpu-cloud-prices/data.csv,2026-12-20,C

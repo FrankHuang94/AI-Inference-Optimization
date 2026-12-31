@@ -1,0 +1,16 @@
+group,company,gross_margin_pct,operating_margin_pct,sales_last_quarter_x4_usd_bn,market_value_usd_bn,value_date,value_to_sales,kind_of_business,source_url,source_type,as_of,evidence,notes
+AI chain,NVIDIA,74.8,66.9,463.4,3280,2026-12-30,7.1,AI chips,https://www.fool.com/research/largest-tech-companies/,press,2026-12-30,E,"Margins from margins.csv (A); value from the page of The Motley Fool, close of 30 December"
+AI chain,SK hynix,,79.7,313.0,798,2026-12-30,2.5,memory,https://www.fool.com/research/largest-tech-companies/,press,2026-12-30,E,"104.6 trillion won x 4 at 1,337 won. US listing"
+AI chain,Micron,86.7,82.9,254.5,789.4,2026-12-30,3.1,memory,https://www.fool.com/research/largest-tech-companies/,press,2026-12-30,E,
+AI chain,TSMC,66.4,58.7,186.9,1770,2026-12-30,9.5,foundry,https://www.fool.com/research/largest-tech-companies/,press,2026-12-30,E,US listing
+AI chain,Broadcom,73,54.8,141.8,1880,2026-12-30,13.3,AI chips and software,https://www.fool.com/research/largest-tech-companies/,press,2026-12-30,E,
+AI chain,AMD,54,21.2,53.5,775.8,2026-12-30,14.5,chips,https://www.fool.com/research/largest-tech-companies/,press,2026-12-30,E,
+AI chain,Anthropic,,-3.3,68.0,2050,2026-12-30,30.1,model maker,https://www.fool.com/research/largest-tech-companies/,press,2026-12-30,E,"85.5% or 43% gross, by the rule used. Listed since 2026-11-19. Disclosure: Anthropic made the author of this repository."
+AI chain,CoreWeave,67.7,5.7,14.6,29.9,2026-12-30,2.0,chip cloud,https://investingnews.com/coreweave-reports-strong-third-quarter-2026-results/,press_release,2026-12-30,A,data/calc/valuation_listed.csv; with debt 5.0 times
+AI chain,Nebius,77.6,5.1,3.9,25.8,2026-12-30,6.6,chip cloud,https://assets.nebius.com/assets/721c566e-9ba5-4935-ad24-b1209116a4cc/Nebius-SHL-2026-Q3.pdf,filing,2026-12-30,A,data/calc/valuation_listed.csv; with debt 8.3 times
+yardstick,Synopsys,74.4,13.3,10.4,81,2026-12-24,7.8,design software,https://stockanalysis.com/stocks/SNPS/,press,2026-12-24,E,Value seen in search results only. Own operating measure 43.6%
+yardstick,Cadence,85.6,26.2,6.5,84.6,2026-12-14,13.0,design software,https://markets.chroniclejournal.com/chroniclejournal/quote?Symbol=nq%3Acdns,press,2026-12-14,E,Value seen in search results only. Own operating measure 44.1%
+yardstick,Arm,97.2,14.0,5.76,203,2026-12-21,35.2,licenses for chip designs,https://247wallst.com/investing/2026/12/22/arm-holdings-is-building-toward-its-next-big-stock-market-moment/,press,2026-12-21,E,"Value seen in search results only: $198 to $208 billion, middle ours. Own operating measure 44%"
+yardstick,GlobalFoundries,30.1,12.1,7.6,21,2026-12-01,2.8,foundry,https://stockanalysis.com/stocks/gfs/market-cap/,press,2026-12-01,E,Value seen in search results only
+yardstick,ASML,57.5,44.4,,,,,machines for chip factories,https://www.storagenewsletter.com/2026/10/27/asml-fiscal-3q26-financial-results/,press_release,2026-12-31,A,No value of December found; about $634 billion in July 2026 (seen in search results only)
+yardstick,"Red Hat, sold in 2019",85.2,15.2,3.36,34,2018-10-28,10.1,support for free software,https://www.redhat.com/en/about/press-releases/ibm-acquire-red-hat-completely-changing-cloud-landscape-and-becoming-worlds-1-hybrid-cloud-provider,press_release,2018-10-28,A,Price of the purchase against the sales of its last full year

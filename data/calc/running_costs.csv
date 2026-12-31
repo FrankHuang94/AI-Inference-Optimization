@@ -1,0 +1,31 @@
+what,where,value,unit,who_and_when,source_url,source_type,as_of,evidence,notes
+power_rated,"8 x H100 server, most",10.2,kW,NVIDIA DGX H100,https://docs.nvidia.com/dgx/dgxh100-user-guide/introduction-to-dgxh100.html,official_docs,2026-12-31,B,
+power_measured,"8 x H100 server, most seen under load",8.4,kW,"arXiv 2412.08602, training",https://arxiv.org/abs/2412.08602,paper,2024-12,B,18% below the rated 10.2 kW
+power_rated,"8 x B200 server, most",14.3,kW,NVIDIA DGX B200,https://www.nvidia.com/en-us/data-center/dgx-b200/,official_docs,2026-12-31,B,
+power_rated,"8 x B300 server, most",14.5,kW,NVIDIA DGX B300,https://docs.nvidia.com/dgx/dgxb300-user-guide/introduction-to-dgxb300.html,official_docs,2026-12-31,B,
+power_rated,"GB300 rack, 72 chips",135,kW,Lenovo; 155 at most,https://lenovopress.lenovo.com/lp2357-lenovo-nvidia-gb300-nvl72-rack-scale-ai,official_docs,2026-08-30,B,
+power_rated,"Vera Rubin rack, 72 chips",227,kW,Lenovo; 187 in the saving mode,https://lenovopress.lenovo.com/lp2527-lenovo-nvidia-vera-rubin-nvl72,official_docs,2026-12-10,B,
+power_all_in,"one B200 with its share of server, network, cooling",1.71,kW,InferenceX,https://inferencex.semianalysis.com/chips/b200,estimate,2026-12-31,D,"GB300 2.12, B300 1.90, GB200 1.87, H100 and H200 1.37, MI355X 2.09"
+power_measured,"one B200 chip, serving agents at full load",848,W,"InferenceX result 449744, average",https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,benchmark,2026-12-17,A,"85% of the rated 1,000 W; 811 W at the point of our example (449742); 327 to 356 W with 1 to 4 sessions on 4 chips. Chip only."
+power_measured,"one GB300 chip, serving agents at full load",1235,W,"InferenceX result 450390, average",https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,benchmark,2026-12-23,A,"88% of the rated 1,400 W; 276 to 303 W with one session (three runs with 4 or 8 chips: 276, 292, 303)"
+electricity,"United States, industry",9.16,US cents/kWh,"EIA, October 2026 (8.53 a year before)",https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a,official_docs,2026-10,A,
+electricity,"Texas, industry",7.19,US cents/kWh,"EIA, October 2026 (6.45)",https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a,official_docs,2026-10,A,
+electricity,"Virginia, commercial",11.85,US cents/kWh,"EIA, October 2026 (10.51)",https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a,official_docs,2026-10,A,Industry in Virginia: 10.27
+electricity,"California, industry",22.65,US cents/kWh,"EIA, October 2026",https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a,official_docs,2026-10,A,
+electricity,"Germany, 70 to 150 GWh a year, no VAT",13.79,euro cents/kWh,"Eurostat nrg_pc_205, first half of 2026",https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table,official_docs,2026-S1,A,A hall of 10 MW uses about 88 GWh a year
+electricity,"European Union, same size",12.12,euro cents/kWh,"Eurostat, first half of 2026",https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table,official_docs,2026-S1,A,
+electricity,"Norway, same size",7.12,euro cents/kWh,"Eurostat, first half of 2026 (4.44 a year before)",https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205/default/table,official_docs,2026-S1,A,"Finland 7.93, Sweden 8.97, France 7.94, Ireland 17.99"
+pue,average of 644 answers to the survey,1.52,ratio,Uptime Institute survey 2026,https://datacenter.uptimeinstitute.com/rs/711-RIA-145/images/UptimeInstitute.GlobalDataCenterSurvey.2026.pdf,official_docs,2026-07,B,1.45 at the largest site of each firm; new ones 'routinely' 1.3 or better. Total power divided by power of the computers
+pue,"Google, all large sites",1.09,ratio,"Google, 2025",https://www.datacenters.google/efficiency/,official_docs,2025,C,Own measurement
+space,250 to 500 kW,204.69,USD/kW/month,"CBRE asking rent, first half of 2026, eight US markets, power extra",https://datacenterscouts.com/data-center-lease-rates/,press,2026-06,E,CBRE's own report refuses scripts. 163.44 in 2023
+space,500 kW to 3 MW,183.75,USD/kW/month,"CBRE, as above",https://datacenterscouts.com/data-center-lease-rates/,press,2026-06,E,140.00 in 2023
+space,10 MW and more,165.31,USD/kW/month,"CBRE, as above",https://datacenterscouts.com/data-center-lease-rates/,press,2026-06,E,117.19 in 2023
+space,"under 250 kW, power included",337,USD/kW/month,"JLL midyear 2026, in a note of the CRE Finance Council",https://datacenterscouts.com/data-center-lease-rates/,press,2026-11,E,
+space,"all in, power included, offers for GPU servers",280,USD/kW/month,"American Compute, middle of 240 to 325",https://www.amcompute.com/insights/ai-cluster-cost-breakdown-opex-tco-payback,company_post,2026-10,C,
+parts_and_support,after three years of support in the price,1.5,percent of the purchase a year,American Compute; operators budget 1 to 5,https://www.amcompute.com/insights/ai-cluster-cost-breakdown-opex-tco-payback,company_post,2026-10,C,
+parts_and_support,service contract,12,percent of the purchase a year,Lenovo's cost model,https://lenovopress.lenovo.com/lp2368.pdf,official_docs,2026-07-15,C,Eight times the other figure
+insurance,"fire, theft, water",0.75,percent of the purchase a year,American Compute; 0.5 to 1,https://www.amcompute.com/insights/ai-cluster-cost-breakdown-opex-tco-payback,company_post,2026-10,C,It places such insurance itself
+interest,"loan backed by chips and a strong customer, middle of 5 floating",6.36,percent,SOFR 3.98 plus 2.375,https://www.amcompute.com/gpulenders/gpu-financing-rates,company_post,2026-12-01,C,Fixed: 5.90 to 6.78
+interest,"loan backed by chips without a strong customer, fixed",9.5,percent,"Middle of 6 deals, 9.00 to 10.00",https://www.amcompute.com/gpulenders/gpu-financing-rates,company_post,2026-12-01,C,CoreWeave's first in 2023: 14.9
+share_network,of the price of a 576-chip cluster,14,percent,"American Compute, B200",https://www.amcompute.com/insights/ai-cluster-cost-breakdown-capex,company_post,2026-10,C,"Servers 76, storage 4, the rest 7 (rounded by the source)"
+share_power_space,of the whole cost of owning,20,"percent, less than","SemiAnalysis, October 2025",https://newsletter.semianalysis.com/p/inferencemax-open-source-inference,company_post,2025-10-09,C,'typically make up less than 20%'

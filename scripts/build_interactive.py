@@ -126,7 +126,59 @@ def pairs():
     return out
 
 
-DATA = {"MATRIX": matrix, "FEATURES": features, "FRAMEWORKS": frameworks, "PAIRS": pairs, "COMPANIES": companies, "GRIDS": grids, "READ": read_time, "CURVE": curve, "MODELS": models, "CHIPS": chips, "EVENTS": events}
+MACHINES = [("B200, vLLM, 17 December", "b200", "vllm", "2026-12-17", ("4", "8")), ("B300, vLLM, 10 November", "b300", "vllm", "2026-11-10", ("4", "8")), ("GB300 rack, reading split off, Dynamo with SGLang, 23 December", "gb300", "dynamo-sglang", "2026-12-23", None), ("GB300, four chips, vLLM, 10 November", "gb300", "vllm", "2026-11-10", None),
+            ("AMD MI355X, vLLM, 21 December", "mi355x", "vllm", "2026-12-21", None), ("H200, vLLM, 12 December", "h200", "vllm", "2026-12-12", None), ("H100, vLLM, 16 December", "h100", "vllm", "2026-12-16", None)]
+OFFPEAK = [.15, .003, .60]            # DeepSeek's own price for V4.1 Flash 1214 outside its peak hours, row w-pr-ds-02 of prices.csv
+
+
+def work():
+    """Measured work of one chip, coding sessions with DeepSeek V4.1 Flash. A point that another one beats in speed and in work is left out."""
+    out = []; q = [r for r in rows("calc/work_points.csv") if r["load"] == "coding agent"]
+    for name, chip, engine, date, _ in MACHINES:
+        pts, most = [], 0
+        for r in sorted((r for r in q if (r["chip"], r["engine"], r["date"]) == (chip, engine, date)), key=lambda r: -num(r["speed_9_of_10"])):
+            if num(r["total_tps_chip"]) > most:
+                most = num(r["total_tps_chip"]); pts.append(dict(s=round(num(r["speed_9_of_10"])), n=num(r["new_tps_chip"]), c=num(r["cached_tps_chip"]), w=num(r["written_tps_chip"]), i=num(r["mean_input"]), o=num(r["mean_output"]), f=num(r["found_share"]), id=r["result_id"]))
+        out.append(dict(name=name, chip=chip, model="DeepSeek V4.1 Flash", date=f"{int(date[8:])} {'November' if date[5:7] == '11' else 'December'} 2026", price=OFFPEAK, pts=pts[::-1]))
+    return out
+
+
+def cost_inputs():
+    v = {r["input"]: num(r["value"]) for r in rows("calc/cost_inputs.csv")}; g = {r["gpu_price_id"]: num(r["usd_per_gpu_hour"]) for r in rows("gpu_prices.csv")}
+    sys.path.insert(0, str(ROOT / "scripts/calc")); from token_cost import example
+    h = example(); return dict(v, old_rent=g["di8-gpu-h200"], old=[m[1] for m in MACHINES].index("h200"), own_no_people=round(sum(h.values()) - h["people"], 2))
+
+
+def offers():
+    """Five price tags for DeepSeek V4.1 Flash 1214 on 30 December 2026: cheapest, the one in the middle, the maker's two prices, a fast lane."""
+    r = [x for x in rows("calc/flash_offers.csv") if x["model"] == "DeepSeek V4.1 Flash 1214" and "own list" not in x["seller"]]; tag = lambda x: [num(x["input_usd_per_mtok"]), num(x["cached_usd_per_mtok"] or x["input_usd_per_mtok"]), num(x["output_usd_per_mtok"])]
+    order = [x["offer"] for x in rows("calc/price_war_offers.csv")]; r.sort(key=lambda x: order.index(x["offer"])); best = {}
+    for x in r:                                                              # the cheapest offer of each seller, then the seller in the middle
+        best.setdefault(x["seller"], x)
+    best = list(best.values()); mid = best[len(best) // 2]
+    return [dict(n=f"Cheapest offer: {r[0]['seller']}", p=tag(r[0])), dict(n=f"In the middle of {len(best)} sellers: {mid['seller']}", p=tag(mid)), dict(n="The maker, cheap hours", p=OFFPEAK), dict(n="The maker, dear hours", p=[2 * x for x in OFFPEAK]), dict(n=f"Dearest offer: {r[-1]['seller']}", p=tag(r[-1]))]
+
+
+def price_history():
+    """Dated list prices of 13 sellers since November 2021. An empty end means: still on the list, or the end is not known."""
+    out = []; top = {r["price_id"] for r in rows("calc/frontier_prices.csv")}
+    for r in rows("calc/price_history.csv"):
+        if not r["input_usd_per_mtok"] or not r["output_usd_per_mtok"] or r["date_from"] > "2026-12-31":
+            continue
+        out.append([r["provider"].replace(" (international)", ""), r["model"], r["kind"], r["date_from"] or r["as_of"], r["date_to"] or (r["as_of"] if "END NOT KNOWN" in r["notes"] else ""), num(r["input_usd_per_mtok"]), num(r["cached_input_usd_per_mtok"]), num(r["output_usd_per_mtok"]), r["change_note"], r["source_url"], r["evidence"], int(r["price_id"] in top)])
+    return sorted(out, key=lambda r: (r[3], r[0], r[1]))
+
+
+def abilities():
+    """The cheapest model that reached a fixed share of right answers, by date (Epoch AI 2026)."""
+    g = {}
+    for r in rows("calc/same_ability.csv"):
+        if r["study"] == "Epoch AI 2026":
+            g.setdefault((r["test"], r["level"]), []).append([r["date"], num(r["price"]), r["model"]])
+    return [dict(t=t, l=l, p=sorted(p)) for (t, l), p in g.items() if len(p) > 1]
+
+
+DATA = {"PRICES": price_history, "ABILITY": abilities, "WORK": work, "COSTIN": cost_inputs, "OFFERS": offers, "MATRIX": matrix, "FEATURES": features, "FRAMEWORKS": frameworks, "PAIRS": pairs, "COMPANIES": companies, "GRIDS": grids, "READ": read_time, "CURVE": curve, "MODELS": models, "CHIPS": chips, "EVENTS": events}
 
 
 def build(p):

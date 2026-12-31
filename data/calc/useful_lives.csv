@@ -1,0 +1,15 @@
+company,years_for_servers,years_before,changed,effect,source_url,source_type,as_of,evidence,notes
+CoreWeave,6,5,2023-01,$20 million lower cost in 2023,https://s205.q4cdn.com/133937190/files/doc_financials/2025/q4/CoreWeave-Inc-FY25-10-K-7.pdf,filing,2025-12-31,A,"Line 'Technology equipment 6 years', opened"
+Microsoft,2 to 6,4,2022-07,$3.7 billion more operating income in fiscal 2023,https://www.microsoft.com/investor/reports/ar26/index.html,filing,2026-06-30,A,"'servers and network equipment, two to six years', opened. For buildings the press reports 25 years instead of 15 since July 2026 (search result only)"
+Alphabet,6,4,2023-01,$3.9 billion less wear in 2023,https://www.amcompute.com/gpu-depreciation-schedules,company_post,2025-12-31,C,10-K for 2025 linked there
+Oracle,6,5,2024-06,$733 million lower costs in fiscal 2025,https://www.amcompute.com/gpu-depreciation-schedules,company_post,2026-05-31,C,
+DigitalOcean,6,5,2024-10,$8.4 million less wear in 2024,https://www.amcompute.com/gpu-depreciation-schedules,company_post,2025-12-31,C,
+Meta,5.5,5,2025-01,$2.92 billion less wear in 2025,https://www.amcompute.com/gpu-depreciation-schedules,company_post,2025-12-31,C,
+Amazon,5 to 6,6,2025-01,$1.4 billion MORE wear in 2025,https://www.amcompute.com/gpu-depreciation-schedules,company_post,2025-12-31,C,The only shortening among 17 changes since 2020 in the list of 22 firms; a part of its servers; reason given: the pace of AI
+Nebius,5,4,2026-01,$167.6 million less wear in 2026,https://assets.nebius.com/assets/721c566e-9ba5-4935-ad24-b1209116a4cc/Nebius-SHL-2026-Q3.pdf,filing,2026-09-30,A,Letter to shareholders: five years 'based on usage patterns and current utilization commitments'. The effect is from the list of American Compute
+IREN,5,,,,https://www.amcompute.com/gpu-depreciation-schedules,company_post,2026-06-30,C,GPUs
+WhiteFiber,5,3,2025-01,$10.0 million less wear in 2025,https://www.amcompute.com/gpu-depreciation-schedules,company_post,2025-12-31,C,GPU servers
+Nscale,5 to 6,,,,https://www.amcompute.com/gpu-depreciation-schedules,company_post,2026,C,S-1
+Bitdeer,4,,,,https://www.amcompute.com/gpu-depreciation-schedules,company_post,2025-12-31,C,GPU equipment
+Anthropic,3 to 5,,,,https://www.amcompute.com/gpu-depreciation-schedules,company_post,2026-11,C,Prospectus of November 2026. Anthropic made the author of the repository
+SharonAI,2 to 5,,,,https://www.amcompute.com/gpu-depreciation-schedules,company_post,2026,C,Used machines 1 year
