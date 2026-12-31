@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 221" width="960" height="221" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">A right answer moves the card on, a wrong one sends it back</title>
+<desc id="d">Five boxes from left to right: new cards today, then after one day, three days, one week and one month. Right answers move a card one box to the right. A wrong answer sends it back to the first box.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="221" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >A right answer moves the card on, a wrong one sends it back</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Five boxes, or five folders on a phone</text>
+<rect x="28.0" y="80.0" width="134.4" height="74.6" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.6" ></rect>
+<text x="95.2" y="103.8" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Box 1</text>
+<text x="95.2" y="123.3" font-size="12" fill="#555555" text-anchor="middle" >new or missed:</text>
+<text x="95.2" y="139.1" font-size="12" fill="#555555" text-anchor="middle" >today</text>
+<path d="M165.4,117.3 L217.4,117.3" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="191.4" y="109.3" font-size="11" fill="#555555" text-anchor="middle" >right</text>
+<rect x="220.4" y="80.0" width="134.4" height="74.6" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
+<text x="287.6" y="111.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Box 2</text>
+<text x="287.6" y="131.2" font-size="12" fill="#555555" text-anchor="middle" >after 1 day</text>
+<path d="M357.8,117.3 L409.8,117.3" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="383.8" y="109.3" font-size="11" fill="#555555" text-anchor="middle" >right</text>
+<rect x="412.8" y="80.0" width="134.4" height="74.6" rx="8" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.6" ></rect>
+<text x="480.0" y="111.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Box 3</text>
+<text x="480.0" y="131.2" font-size="12" fill="#555555" text-anchor="middle" >after 3 days</text>
+<path d="M550.2,117.3 L602.2,117.3" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="576.2" y="109.3" font-size="11" fill="#555555" text-anchor="middle" >right</text>
+<rect x="605.2" y="80.0" width="134.4" height="74.6" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="672.4" y="111.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Box 4</text>
+<text x="672.4" y="131.2" font-size="12" fill="#555555" text-anchor="middle" >after 1 week</text>
+<path d="M742.6,117.3 L794.6,117.3" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="768.6" y="109.3" font-size="11" fill="#555555" text-anchor="middle" >right</text>
+<rect x="797.6" y="80.0" width="134.4" height="74.6" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="864.8" y="111.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Box 5</text>
+<text x="864.8" y="131.2" font-size="12" fill="#555555" text-anchor="middle" >after 1 month</text>
+<text x="28.0" y="178.6" font-size="12.5" fill="#555555" text-anchor="start" >Wrong in any box: back to Box 1. That is the whole method.</text>
+<text x="28.0" y="209.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: this repo, after the box method of Sebastian Leitner (1972), December 2026. The intervals are our suggestion.</text>
+</svg>

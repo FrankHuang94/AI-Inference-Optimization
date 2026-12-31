@@ -97,7 +97,36 @@ def companies():
     return out
 
 
-DATA = {"COMPANIES": companies, "GRIDS": grids, "READ": read_time, "CURVE": curve, "MODELS": models, "CHIPS": chips, "EVENTS": events}
+SIX = ("vllm", "sglang", "tensorrt-llm", "llama-cpp", "dynamo", "llm-d")
+
+
+def matrix():
+    return [dict(t=r["technique_id"], n=r["short_name"], **{i: r[i] for i in SIX}) for r in rows("calc/engine_matrix.csv")]
+
+
+def features():
+    return [dict(e=r["framework_id"], t=r["technique_id"], f=r["feature"], s=r["supported"], v="" if r["since_version"] == "not checked" else r["since_version"], m=r["maturity"], u=r["doc_link"]) for r in rows("framework_features.csv") if r["framework_id"] in SIX and r["technique_id"]]
+
+
+def frameworks():
+    return [dict(id=r["framework_id"], n=r["name"], l=r["layer"], f=r["first_release"][:7], v=r["latest_version"], d=r["latest_version_date"], p=r["pinned_version"] or r["latest_version"], i=r["licence"], o=r["lead_organization"], c=r["chips_supported"], s=r["status"], u=r["repo_url"])
+            for r in sorted(rows("frameworks.csv"), key=lambda r: r["name"].lower())]
+
+
+def pairs():
+    """Pairs of public runs of two engines: work of the first divided by work of the second at a low, a middle and a high speed for each user."""
+    out = [dict(k="SGLang against vLLM", m=r["model"], c=r["chip"].upper(), l=r["layout"], v=[round(num(r[x + "_speed_tps"])) for x in ("low", "middle", "high")], r=[num(r[x + "_ratio"]) for x in ("low", "middle", "high")], d=f"{r['sglang_run']} and {r['vllm_run']}")
+           for r in rows("calc/sglang_vllm_pairs.csv")]
+    g = {}
+    for r in rows("calc/trt_ratios.csv"):
+        g.setdefault((r["test"], r["trt_series"], r["rival"] if r["rival"] in ("vLLM", "SGLang") else "SGLang" if "sglang" in r["rival_series"] else "vLLM", r["trt_date"], r["rival_date"]), []).append((num(r["speed_per_user"]), num(r["ratio"])))
+    for (test, series, rival, d1, d2), v in g.items():
+        v.sort(); q = (v[0], v[len(v) // 2], v[-1]); model, *rest = test.split(", ")
+        out.append(dict(k=f"TensorRT-LLM against {rival}", m=model + (", chat" if "k in" in test else ""), c=series.split("_")[0].upper() + (", no guessing" if "no speculation" in test else ", guessing" if "MTP" in test else ""), l="split" if "dynamo" in series else "one server", v=[round(x[0]) for x in q], r=[x[1] for x in q], d=f"{d1} and {d2}"))
+    return out
+
+
+DATA = {"MATRIX": matrix, "FEATURES": features, "FRAMEWORKS": frameworks, "PAIRS": pairs, "COMPANIES": companies, "GRIDS": grids, "READ": read_time, "CURVE": curve, "MODELS": models, "CHIPS": chips, "EVENTS": events}
 
 
 def build(p):

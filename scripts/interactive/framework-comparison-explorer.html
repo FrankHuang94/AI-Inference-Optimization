@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Framework comparison explorer</title>
+<style>
+/*BASE*/
+h2{margin-top:34px}.fit{display:grid;gap:8px;margin:14px 0}.fit div{border:1px solid var(--line);border-left:5px solid var(--wait);border-radius:8px;padding:9px 13px;font-size:14.5px}.fit .y{border-left-color:var(--good)}.fit .m{border-left-color:var(--draft)}.fit .n{color:var(--ink2)}
+.mx td,.mx th{text-align:left;vertical-align:middle}.mx button{border:0;padding:4px 0;background:none;color:var(--compute);text-align:left;font-size:14px}.mx button:hover{text-decoration:underline}
+.st{display:inline-block;padding:3px 10px;border-radius:12px;font-size:13px;background:var(--panel)}.st.default{background:var(--compute);color:#fff}.st.option{box-shadow:inset 0 0 0 2px var(--compute)}.st.model{background:var(--memory);color:#000}.st.early{background:var(--draft);color:#000}.st.no{color:var(--ink2);text-decoration:line-through}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;margin:12px 0}.two ul{margin:6px 0;padding-left:18px;font-size:14px}.two li{margin:5px 0;overflow-wrap:anywhere}
+#q{width:100%;margin-top:4px}#all th{position:sticky;top:0;background:var(--bg)}#all td,#all th{text-align:left;vertical-align:top}#all td{overflow-wrap:anywhere;min-width:70px}
+</style>
+</head>
+<body>
+<main>
+<h1>Compare inference frameworks</h1>
+<p class="sub">Four steps: which programs can fit, what two of them offer, how fast they were in public tests, and the full list. Versions: <span id="ver"></span>. Read from code and documents in December 2026.</p>
+
+<h2 style="margin-top:10px">1. What can fit?</h2>
+<div class="controls">
+<label>Where does it run?<select id="where"><option value="one">On one person's computer</option><option value="server" selected>On one server for many users</option><option value="many">On many servers</option></select></label>
+<label>On which chips?<select id="chip"><option value="nvidia" selected>NVIDIA</option><option value="amd">AMD</option><option value="tpu">Google TPU</option><option value="trainium">Amazon Trainium</option><option value="ascend">Huawei Ascend</option><option value="apple">Apple</option><option value="mix">More than one maker</option></select></label>
+<label>What is the traffic?<select id="load"><option value="chat">Chat with short prompts</option><option value="agent" selected>Agents that send the same text again</option><option value="fixed">One fixed model at very large scale</option></select></label>
+<label><input id="owner" type="checkbox"> A neutral foundation must own it<small>No single company can close it or change its license.</small></label>
+</div>
+<div class="fit" id="fit" aria-live="polite"></div>
+<p class="sub">Rules of thumb from page 3.15 of this repo. They leave candidates, not a winner. Test two on your own traffic.</p>
+
+<h2>2. Two programs side by side</h2>
+<div class="controls"><label>Left<select id="a"></select></label><label>Right<select id="b"></select></label></div>
+<div class="key" style="margin-top:12px"><span><b class="st default">on</b> without asking</span><span><b class="st option">switch</b> you turn it on</span><span><b class="st model">model</b> follows the model file</span><span><b class="st early">early</b> there, not mature</span><span><b class="st engine">engine</b> left to the engine below</span><span><b class="st no">no</b> not there</span></div>
+<div class="scroll"><table class="mx" id="mx"></table></div>
+<p class="sub">Press a technique to see the single features, the version that brought them and a link.</p>
+<div id="feat" aria-live="polite"></div>
+
+<h2>3. Public speed tests</h2>
+<div class="controls"><label>Pair<select id="pair"></select></label><label>Setup<select id="lay"></select></label></div>
+<p class="verdict" id="pv" style="margin-top:14px"></p>
+<div class="scroll"><svg id="pc" style="min-width:640px" role="img" aria-label="Ratio of the two engines in each public test"></svg></div>
+<p class="sub">Each row is one pair of runs with the same model, chip and number format. Dots show the work of the first engine divided by that of the second at the same speed for each user: small dot at a low speed, middle dot, large dot at a high speed. Right of the line the first engine did more. Runs differ in date and often in the helper that guesses ahead. Source: InferenceX, read with its own way of drawing curves.</p>
+
+<h2>4. All programs in the database</h2>
+<div class="controls"><label>Kind<select id="layer"></select></label><label>Search<input id="q" type="search" placeholder="name, company, chip or license"></label></div>
+<p id="cnt" class="sub" style="margin:10px 0 0"></p>
+<div class="scroll" style="max-height:620px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:0 8px"><table id="all"></table></div>
+<details><summary>What this page cannot tell</summary><p>"On" says nothing about quality. Two features can work alone and fail together. Large projects bring a release about every two weeks, so check the version first. Speed tests come from one public site. How we grade evidence: docs/reference/evidence-rules.md in the repo.</p></details>
+</main>
+<script>
+// Rules of step 1 follow page 3.15; tests/test_part5.py checks them.
+const E=['vllm','sglang','tensorrt-llm','llama-cpp'],RUN={vllm:['nvidia','amd','tpu','trainium','ascend','apple','mix'],sglang:['nvidia','amd','tpu','trainium','ascend','apple','mix'],'tensorrt-llm':['nvidia'],'llama-cpp':['nvidia','amd','ascend','apple','mix']},PLUG={vllm:['tpu','trainium','ascend','apple'],sglang:['tpu','trainium']};
+function fits(c){const out=[];const add=(id,s,why)=>out.push({id,s,why});
+for(const e of E){let s='y',w=[];if(!RUN[e].includes(c.chip)){add(e,'n','Does not run on this chip, by its documents.');continue}
+if(PLUG[e]&&PLUG[e].includes(c.chip)){s='m';w.push('Runs there through an extra part of its own, which can lag behind the main program.')}
+if(c.owner&&e!=='vllm'){add(e,'n','No foundation with a steering committee owns it.');continue}
+if(c.where==='one'){if(e==='llama-cpp')w.push('Made for this: one file, no Python, also offline.');else{s='m';w.push('Possible, but made for servers with many users.')}}
+else{if(e==='llama-cpp'){s=c.where==='many'?'n':'m';w=[c.where==='many'?'It does not split reading from writing and spreads no experts over many chips.':'Serves a few users well. Made first for single computers.'];}
+if(e==='vllm')w.push('The widest use and the most chips.');if(e==='sglang')w.push(c.load==='agent'?'Strong with text that comes again; by default a new prompt pauses the writers.':'By default a new prompt pauses the writers.');
+if(e==='tensorrt-llm'){w.push(c.load==='fixed'?'Worth a test: some of its best results are with one model, set up by hand.':'By default it refuses prompts over 8,192 tokens. Set this first.');if(c.load!=='fixed')s='m'}}
+add(e,s,w.join(' '))}
+if(c.where==='many'){add('dynamo',c.owner?'n':c.chip==='nvidia'?'y':'m',c.owner?'NVIDIA leads it.':'Steers requests over many engines and splits reading from writing.'+(c.chip==='nvidia'?'':' Made first for NVIDIA chips.'));add('llm-d',c.chip==='apple'?'n':'y',c.chip==='apple'?'Made for Kubernetes on servers.':'The same task on Kubernetes, with vLLM below it. Hosted by a foundation.')}
+return out}
+if(typeof module!=='undefined')module.exports={fits,RUN};
+if(typeof document!=='undefined'){
+/*LIB*/
+const M=/*MATRIX*/,F=/*FEATURES*/,P=/*PAIRS*/,A=/*FRAMEWORKS*/,NAME=Object.fromEntries(A.map(r=>[r.id,r.n])),SIX=['vllm','sglang','tensorrt-llm','llama-cpp','dynamo','llm-d'],WORD={default:'on',option:'switch',model:'model',early:'early',engine:'engine',no:'no'},S={a:'vllm',b:'sglang',t:'2.3'};
+$('ver').textContent=SIX.map(i=>NAME[i]+' '+A.find(r=>r.id===i).p.replace(/^v/,'')).join(', ');
+function one(){const c={where:$('where').value,chip:$('chip').value,load:$('load').value,owner:$('owner').checked},r=fits(c),o={y:0,m:1,n:2};
+$('fit').innerHTML=r.sort((x,y)=>o[x.s]-o[y.s]).map(x=>`<div class="${x.s}"><b>${esc(NAME[x.id])}</b>: ${x.s==='y'?'a candidate':x.s==='m'?'possible':'falls out'}. ${esc(x.why)}</div>`).join('')}
+function two(){for(const k of ['a','b'])$(k).value=S[k];
+$('mx').innerHTML=`<tr><th>Technique</th><th>${esc(NAME[S.a])}</th><th>${esc(NAME[S.b])}</th></tr>`+M.map(r=>`<tr><td><button data-t="${r.t}">${r.t} ${esc(r.n)}</button></td>${[S.a,S.b].map(i=>`<td><span class="st ${r[i]}">${WORD[r[i]]}</span></td>`).join('')}</tr>`).join('');
+$('mx').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{S.t=b.dataset.t;feat()}));feat()}
+function feat(){const n=M.find(r=>r.t===S.t).n;$('feat').innerHTML=`<h2 style="margin-top:18px;font-size:16px">${S.t} ${esc(n)}: single features</h2><div class="two">`+[S.a,S.b].map(i=>{const f=F.filter(x=>x.e===i&&x.t===S.t);
+return `<div><b>${esc(NAME[i])}</b>${f.length?'<ul>'+f.map(x=>`<li>${x.u?`<a href="${esc(x.u)}">${esc(x.f)}</a>`:esc(x.f)}: ${x.s==='yes'?'yes':x.s==='no'?'no':'in part'}${x.v?', since '+esc(x.v):''}${x.m&&x.m!=='not_stated'?', '+esc(x.m):''}</li>`).join('')+'</ul>':'<p class="sub">No single feature in the table.</p>'}</div>`}).join('')+'</div>'}
+const PAIR=[...new Set(P.map(p=>p.k))];
+function three(){const all=P.filter(p=>p.k===$('pair').value),lay=[...new Set(all.map(p=>p.l))];if(!lay.includes($('lay').value)&&$('lay').value!=='all'||!$('lay').options.length){$('lay').innerHTML='<option value="all">All setups</option>'+lay.map(l=>`<option>${esc(l)}</option>`).join('')}
+const q=all.filter(p=>$('lay').value==='all'||p.l===$('lay').value).sort((x,y)=>y.r[1]-x.r[1]),[f,s]=$('pair').value.split(' against '),mid=q.map(p=>p.r[1]).sort((x,y)=>x-y),med=mid.length%2?mid[(mid.length-1)/2]:(mid[mid.length/2-1]+mid[mid.length/2])/2,win=q.filter(p=>p.r[1]>1.05).length,lose=q.filter(p=>p.r[1]<.95).length;
+$('pv').textContent=`${q.length} pairs. At the middle speed ${f} did more work in ${win}, ${s} in ${lose}, and ${q.length-win-lose} were level within 5%. The middle ratio is ${sig(med)}.`;
+const H=q.length*24+54,x=v=>276+(Math.log10(Math.max(.035,Math.min(6,v)))+1.46)/2.24*352;let h='';[.05,.1,.25,.5,1,2,4].forEach(v=>h+=`<line x1="${x(v)}" x2="${x(v)}" y1="8" y2="${H-34}" stroke="${col(v===1?'ink2':'grid')}" ${v===1?'stroke-width="1.6"':''}/><text x="${x(v)}" y="${H-16}" text-anchor="middle" font-size="12" fill="${col('ink2')}">${v}×</text>`);
+q.forEach((p,i)=>{const y=22+i*24;h+=`<text x="4" y="${y+4}" font-size="12" fill="${col('ink')}">${esc(p.m+', '+p.c+($('lay').value==='all'?(p.l==='split'?', split':', 1 server'):''))}</text><line x1="${x(Math.min(...p.r))}" x2="${x(Math.max(...p.r))}" y1="${y}" y2="${y}" stroke="${col('line')}" stroke-width="3"/>`+p.r.map((v,j)=>`<circle cx="${x(v)}" cy="${y}" r="${[3.5,5,6.5][j]}" fill="${col(v>1?'compute':'network')}" stroke="${col('bg')}" stroke-width="1.2"><title>${p.v[j]} tokens a second for each user: ${sig(v)} times (${esc(p.d)})</title></circle>`).join('')});
+$('pc').setAttribute('viewBox',`0 0 640 ${H}`);$('pc').innerHTML=h}
+function four(){const l=$('layer').value,t=$('q').value.toLowerCase().trim(),r=A.filter(x=>(l==='all'||x.l===l)&&(!t||[x.n,x.o,x.c,x.i,x.l].join(' ').toLowerCase().includes(t)));$('cnt').textContent=`${r.length} of ${A.length} programs`;
+$('all').innerHTML='<tr><th>Name</th><th>Kind</th><th>Newest version</th><th>First release</th><th>License</th><th>Who leads it</th><th>State</th></tr>'+r.map(x=>`<tr><td>${x.u?`<a href="${esc(x.u)}">${esc(x.n)}</a>`:esc(x.n)}</td><td>${esc(x.l.replace(/_/g,' '))}</td><td>${esc(x.v)}${x.d?', '+esc(x.d):''}</td><td>${esc(x.f)}</td><td>${esc(x.i)}</td><td>${esc(x.o)}</td><td>${esc(x.s)}</td></tr>`).join('')}
+for(const k of ['a','b']){$(k).innerHTML=SIX.map(i=>`<option value="${i}">${esc(NAME[i])}</option>`).join('');$(k).addEventListener('change',e=>{S[k]=e.target.value;two()})}
+for(const k of ['where','chip','load','owner'])$(k).addEventListener('change',one);
+$('pair').innerHTML=PAIR.map(p=>`<option>${esc(p)}</option>`).join('');$('pair').addEventListener('change',()=>{$('lay').innerHTML='';three()});$('lay').addEventListener('change',three);
+$('layer').innerHTML='<option value="all">All kinds</option>'+[...new Set(A.map(r=>r.l))].sort().map(l=>`<option value="${l}">${esc(l.replace(/_/g,' '))}</option>`).join('');$('layer').addEventListener('change',four);$('q').addEventListener('input',four);
+one();two();three();four()}
+</script>
+</body>
+</html>

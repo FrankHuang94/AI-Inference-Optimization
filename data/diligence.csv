@@ -1,0 +1,101 @@
+question_id,company_type,theme,key,question,strong_answer,evasive_answer,page
+q001,Any company in this field,Advantage,yes,What do you sell that a customer could not get from a free engine within six months?,"One named part, the date it was ready, and who has tried to copy it","""Our full stack""",4.5.4
+q002,Any company in this field,Money,yes,Which costs are inside your gross margin?,"Rent or wear of the chips, power, network and support, with free use shown apart","""Software-like margins""",5.3
+q003,Any company in this field,Money,yes,"Which month stands behind the run rate, and what were the best and the worst month of the year?","Twelve months in a row, with contracts and use apart","""We tripled""",4.6.1
+q004,Any company in this field,Money,yes,"What share of sales comes from the largest customer, and from the five largest?","Percentages, with the end dates of the contracts","""Hundreds of leading companies""",4.2
+q005,Any company in this field,Advantage,no,"Which customers buy from two of your rivals as well, and why do they keep you?",,,4.5.1
+q006,Any company in this field,Service and quality,yes,"What was your worst incident of the past year, and who noticed it first?","Date, length, cause, customers hit, and what was changed. The report is public","""We are at 99.9%""",2.19.9
+q007,Any company in this field,People and code,no,"Which people could you least afford to lose, and what keeps them?",,,4.9
+q008,Any company in this field,Advantage,no,"Which of your results did an outsider measure, and may we see the bad ones, too?",,,3.16
+q009,Any company in this field,People and code,no,"Which open projects do you rest on, and what do you give back?",,,3.0
+q010,Any company in this field,Service and quality,yes,How do you find out that answers have become worse?,"A fixed test every day against a reference, and the size of the loss that it can see","""We monitor everything""",2.19.10
+q011,Any company in this field,Risk and rules,no,"Who can see the text of customers, where, and for how long? Which subcontractors?",,,4.5.1
+q012,Any company in this field,Risk and rules,no,Who else has rights to your code?,,,4.6.2
+q013,Any company in this field,Risk and rules,no,"Which security holes were reported in the past year, and how long did each repair take?",,,4.4
+q014,Any company in this field,Risk and rules,no,Which part of the plan depends on one supplier of chips?,,,3.18
+q015,Hosts that sell tokens,Money,yes,What share of the hours that you pay for produces tokens that somebody else pays for?,"A figure for each month, with nights and weekends, and its definition","""Our GPUs run at 90%""",5.1
+q016,Hosts that sell tokens,Money,yes,"How much of your fleet is rented, until when, and at what price compared with today's?","A table by end date, and what happens if rents rise or fall by a third","""Flexible capacity""",5.6
+q017,Hosts that sell tokens,Money,yes,"For your three largest models: what does an hour of a chip bring, and what does it cost?","By model and chip, with cached text counted apart",One average over everything,4.6.5
+q018,Hosts that sell tokens,Money,yes,"What share of your tokens is cached text, and who gets the saving?","Share, price and cost of a cached token, side by side","""Our hit rate is excellent""",2.19.5
+q019,Hosts that sell tokens,Service and quality,no,"At which speed for each user do you run the standard service, and who chose that point?",,,1.4
+q020,Hosts that sell tokens,Money,yes,What happens to your margin if the maker of the model halves its own price?,"It names a day on which this happened, and the margin before and after","""We compete on quality""",4.6.5
+q021,Hosts that sell tokens,Service and quality,no,"How long after release was each of the last five large models right, and not only running?",,,3.19.5
+q022,Hosts that sell tokens,Money,no,"How do your sales divide into shared models, machines for one customer, and training?",,,5.4
+q023,Hosts that sell tokens,Money,no,What do you do with the quiet hours?,,,5.1
+q024,Hosts that sell tokens,Advantage,no,How many customers bring a model of their own?,,,4.3.1
+q025,Hosts that sell tokens,Advantage,no,"Why did the last ten customers leave, and where did they go?",,,4.6.6
+q026,Hosts that sell tokens,Service and quality,no,Which requests do you pass on to other sellers?,,,4.5.1
+q027,Hosts that sell tokens,Service and quality,no,"In which number format do you serve each model, and where can a customer read that?",,,2.19.10
+q028,Hosts that sell tokens,Service and quality,no,How many requests did you refuse in the busiest week?,,,2.11
+q029,Hosts that sell tokens,Advantage,no,What must a customer change in order to leave you?,,,4.5.1
+q030,Hosts that sell tokens,Money,no,"What does the largest customer pay, compared with the list?",,,5.4
+q031,Hosts that sell tokens,Advantage,no,How long does it take you to move a model to another kind of chip?,,,3.14
+q032,Hosts that sell tokens,Money,no,What are your older chips worth on the day a new one halves the cost?,,,5.1
+q033,Platforms that run a customer's program,Money,yes,Who pays for the minutes in which a program waits?,"The rule in one sentence, and a sample bill for a small job","""You pay only for what you use""",4.5.2
+q034,Platforms that run a customer's program,Service and quality,yes,"How long does a real start take, from nothing to the first word, for a large model?","The middle and the slowest tenth, with date and size of the model","""Under a second"", for an empty container",4.5.2
+q035,Platforms that run a customer's program,Money,no,"What share of sales comes from models, and what share from rooms for agents?",,,4.0
+q036,Platforms that run a customer's program,Risk and rules,yes,How do you keep the program of one customer away from that of another?,"The kind of wall, who tested it, and the last hole in it","""Enterprise-grade security""",3.12
+q037,Platforms that run a customer's program,Service and quality,no,What happens when no chip is free?,,,3.11
+q038,Platforms that run a customer's program,Advantage,no,Which cloud below you could sell the same thing itself?,,,4.5.2
+q039,Platforms that run a customer's program,Advantage,no,How much of the work could move away within a week?,,,4.6.7
+q040,Platforms that run a customer's program,Money,no,How do you reserve chips for customers who only might come?,,,3.11
+q041,"Pictures, video and voice",Advantage,yes,"Which of your models run on your own machines, and which do you pass on?","A list, with the share of sales for each kind","""We offer a thousand models""",4.5.5
+q042,"Pictures, video and voice",Money,no,What is left when you resell a model at its maker's price?,,,4.5.5
+q043,"Pictures, video and voice",Service and quality,yes,"How many steps does your fast version use, and who compared the results?","Steps, the original beside it, and judges who did not know which was which","""Same quality, ten times faster""",2.14
+q044,"Pictures, video and voice",Advantage,no,"How old is your newest improvement of your own, and when did a rival match it?",,,4.3.5
+q045,"Pictures, video and voice",Risk and rules,no,Who is liable for a picture or a voice that breaks the law?,,,4.5.5
+q046,"Pictures, video and voice",Advantage,no,What do customers do on the day a better model opens at another shop?,,,4.6.7
+q047,"Pictures, video and voice",Money,no,How much of the load comes in peaks?,,,1.5
+q048,Companies behind an engine,Money,yes,"What do you sell, when the engine is free?","A product with a price list, and customers who pay and say so","""Enterprise""",4.6.2
+q049,Companies behind an engine,People and code,yes,"What share of the changes comes from your own people, and what if the largest outside group stops?","Shares by employer for the last six months, and a name for each important part","""A thriving community""",4.5.3
+q050,Companies behind an engine,People and code,no,"Who owns the name of the project, and who may accept changes?",,,3.1
+q051,Companies behind an engine,Money,no,"What do you keep back from the free version, and why?",,,4.6.2
+q052,Companies behind an engine,Advantage,no,Who would notice tomorrow if the company closed and the project went on?,,,4.6.2
+q053,Companies behind an engine,Money,no,Who pays for the work on each kind of chip?,,,3.14
+q054,Companies behind an engine,Risk and rules,no,What do you do with a hole that an outsider reports?,,,4.5.3
+q055,Companies behind an engine,Service and quality,no,For how long do you repair an old version?,,,4.3.13
+q056,Companies behind an engine,Advantage,yes,What will you do when a large cloud sells your engine as its own service?,"It has happened already, and here is what customers still pay for","""They would partner with us""",4.6.2
+q057,Companies behind an engine,People and code,no,"How much of the support for the last new model did machines write, and who read it?",,,3.19.5
+q058,Companies behind an engine,Advantage,no,Which of your speed tests can an outsider repeat this week?,,,3.16
+q059,Software for caches and memory,Advantage,yes,What is left of your gain when the engine's own store is switched on?,"The same test with it on, and the range over several loads",A comparison with no cache at all,3.6
+q060,Software for caches and memory,Advantage,no,"What share of the stored text is ever used again, and after how long?",,,2.5
+q061,Software for caches and memory,Risk and rules,no,"What happens if a stored note is wrong, or belongs to somebody else?",,,2.3
+q062,Software for caches and memory,Service and quality,no,At what speed of the network is reading again faster than loading?,,,2.5
+q063,Software for caches and memory,Advantage,yes,What becomes of your product when models keep much smaller notes?,"It names such a model, its size of notes, and what still pays","""Contexts will only get longer""",2.2
+q064,Software for caches and memory,Money,no,Who pays for the drives and for their wear?,,,2.5
+q065,"Kernels, compilers, smaller models, code written by AI",Advantage,yes,How long does your lead over the best free kernel last?,"Days, for each of the last three leads","""We are always ahead""",4.5.4
+q066,"Kernels, compilers, smaller models, code written by AI",Service and quality,yes,"Who checked your answers, and not only your speed?","An outsider, a list of cases at the edge, and the faults found","""All tests pass""",2.16
+q067,"Kernels, compilers, smaller models, code written by AI",Advantage,no,"With which version of the free engine did you compare, and of what date?",,,4.5.4
+q068,"Kernels, compilers, smaller models, code written by AI",Money,no,What does it cost to do the work again for the next model and the next chip?,,,4.6.3
+q069,"Kernels, compilers, smaller models, code written by AI",Money,no,"How many tries, chip-hours and people did the last kernel take?",,,2.16
+q070,"Kernels, compilers, smaller models, code written by AI",Risk and rules,no,Does the tool still run on the chips of your investors' rivals?,,,4.6.4
+q071,"Kernels, compilers, smaller models, code written by AI",Advantage,yes,Why does the maker of the chip not give this away?,A reason that lies in the maker's own interest,"""They move slowly""",4.6.3
+q072,"Kernels, compilers, smaller models, code written by AI",Money,no,"Do customers pay for the tool, for the result, or for a share of the saving?",,,5.4
+q073,"Kernels, compilers, smaller models, code written by AI",Money,no,How do you prove a saving to a customer?,,,4.6.3
+q074,"Kernels, compilers, smaller models, code written by AI",Service and quality,no,Which of your results hold on a busy server with real traffic?,,,3.16
+q075,"Kernels, compilers, smaller models, code written by AI",Service and quality,no,What did the smaller model forget?,,,3.10
+q076,"Kernels, compilers, smaller models, code written by AI",People and code,no,Who will look after the code in two years?,,,2.16
+q077,"Marketplaces, gateways and routers",Money,yes,What do you keep of each dollar that passes through?,"The fee, who pays it, and sales counted without the sellers' part",The whole sum that passed through,4.3.16
+q078,"Marketplaces, gateways and routers",Risk and rules,no,What happens if the three largest sellers leave?,,,4.3.16
+q079,"Marketplaces, gateways and routers",Risk and rules,yes,"How do you choose the seller of a request, and can a seller buy a better place?","The published rule, its last change, and a no","""Our algorithm finds the best""",4.3.16
+q080,"Marketplaces, gateways and routers",Risk and rules,no,How do you guard the keys of your customers?,,,3.11
+q081,"Marketplaces, gateways and routers",Service and quality,no,"How much quality does your choice of model cost, and who measured it?",,,2.12
+q082,"Marketplaces, gateways and routers",Money,no,"How much of the traffic is free, and who pays for it?",,,4.3.16
+q083,Chip makers and clouds,Advantage,yes,"With public software, on which models does your chip do more work for a dollar today?","A link to runs that others can repeat, with the models where it loses",One bar for one model,3.18
+q084,Chip makers and clouds,Service and quality,yes,How many weeks after the release of a model does your chip reach nine tenths of its later speed?,The figure for each of the last five models,"""Day-zero support""",3.19.6
+q085,Chip makers and clouds,People and code,no,Which faults can only you repair?,,,3.9
+q086,Chip makers and clouds,People and code,no,How many of the people who change the open engines work for you?,,,3.19.6
+q087,Chip makers and clouds,Advantage,no,Can the public load the software of your best result?,,,3.14
+q088,Chip makers and clouds,Money,no,"What do you charge for software, and since when?",,,4.3.14
+q089,Chip makers and clouds,Advantage,no,Which large customer runs your chip without your engineers in the room?,,,3.19.6
+q090,Chip makers and clouds,Service and quality,no,What did your last purchase of a software firm bring its customers?,,,4.6.4
+q091,Chip makers and clouds,Advantage,no,"How much of the gain comes from fewer bits, and how much from the chip?",,,2.6
+q092,Model makers with an engine of their own,Money,yes,"How does your computing cost divide into paying users, free users and training?","Three figures with one definition, for the same period","""Inference is profitable""",5.3
+q093,Model makers with an engine of their own,People and code,no,How many people work on the engine?,,,4.7
+q094,Model makers with an engine of their own,Service and quality,no,How often do you change a model or its number format without telling customers?,,,2.19.10
+q095,Model makers with an engine of their own,Advantage,no,"Which of your models do others host for you, and why?",,,4.7
+q096,Model makers with an engine of their own,Money,no,How does the cost of an answer grow with the length of thinking?,,,2.18.11
+q097,A firm that is being sold,Service and quality,yes,"What happens to the service of the customers after the sale, and how much notice will they get?",A date in a contract,"""Nothing changes""",4.8
+q098,A firm that is being sold,Service and quality,no,Which kinds of chips will the product support a year after the sale?,,,4.6.4
+q099,A firm that is being sold,People and code,no,"How many of the people that matter have signed to stay, and until when?",,,4.8
+q100,A firm that is being sold,Money,no,"How much of the price stands for the product, and how much for people and hope?",,,4.8

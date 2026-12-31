@@ -1,0 +1,92 @@
+milestone_id,lane,turning_point,event,why,page
+c216-ms-superopt87,technique,no,A machine searches for the shortest program that does a job,The idea behind today's AI-written kernels is almost forty years old,2.16
+c216-ms-atlas97,technique,no,ATLAS tunes matrix code by timing it on the machine,Tuning by trial instead of by hand,2.16
+c213-ms-hinton15,technique,no,Distillation gets its name,A small model learns from a large one,2.13
+h8-ms-awsml15,price,no,"Amazon sells predictions at $0.10 per 1,000",The first simple price for inference that we found,4.0
+h-tfserving16,engine,no,Google opens TensorFlow Serving,The first widely used server for finished models,3.0
+h-tensorrt16,engine,no,"NVIDIA announces its GPU Inference Engine, later TensorRT",The chip maker enters inference software,3.0
+c29-shazeer17,technique,no,Google builds a layer of many small experts,The root of today's large open models,2.9
+h8-ms-sagemaker17,company,no,Amazon opens SageMaker,"Train a model, then rent an address for it",4.0
+c21-ms-tvm18,technique,no,TVM: a compiler searches for fast code for many chips,Started the compiler wave,3.8
+h-batchmaker18,technique,no,BatchMaker lets requests join and leave a running batch,"Continuous batching, four years early and for other networks",2.18.2
+ms-sd-stern18,technique,no,Google researchers guess several words and check them at once,The first full form of guessing ahead,2.18.5
+h-octoml19,company,no,OctoML starts with TVM,The first well-funded optimization firm,4.6.3
+h-mqa19,technique,no,One set of notes for all readers in a layer,"Smaller notes, ignored for three years",2.18.1
+h-mlperf19,technique,no,"MLPerf Inference, the first shared test",Claims can be compared,3.16
+h-gpt3api20,model,yes,OpenAI opens an API to GPT-3,A model is sold by the token,4.0
+h-tritonlang21,engine,no,OpenAI releases Triton 1.0,Kernels in a language close to Python,3.9
+h-h100fp8-22,chip,no,NVIDIA announces the H100,The first NVIDIA chip with 8-bit floating point,3.18
+h-flashattention22,technique,yes,FlashAttention avoids trips to slow memory,Showed that moving data is the limit,2.18.3
+h-orca22,technique,yes,Orca plans one word at a time,Continuous batching for Transformers,2.18.2
+h-llmint8-22,technique,no,Large models in 8 bits,"Half the memory, not yet faster",2.18.6
+h8-ms-stablediffusion22,model,no,Stable Diffusion opens its weights,Starts the market for picture serving,4.4.5
+h-gptq22,technique,no,GPTQ rounds weights to 4 bits in one pass,Large models on private machines,2.18.6
+ms-sd-lev22,technique,yes,Google's rule for guessing ahead without changing the answer,The form that engines use,2.18.5
+t10-ms-chatgpt22,model,yes,OpenAI opens ChatGPT,The great demand starts here,4.0
+h-tgitag23,engine,no,"Hugging Face tags its engine, Text Generation Inference",The first popular open engine,3.19.3
+h-llamacpp23,engine,no,llama.cpp runs Llama on a laptop,Starts local use as a mass hobby,3.7
+t10-ms-gpt4-23,model,no,OpenAI releases GPT-4,The yardstick for later and cheaper models,5.2
+h-gqa23,technique,no,Groups of readers share notes,The usual form in open models today,2.2
+vllm-m05,engine,yes,vLLM comes out,"Notes in small pages, open to all",3.1
+h8-ms-togetherapi23,company,no,Together opens its API,Tokens of open models become a product,4.3.2
+h-llama2-23,model,no,Llama 2 comes with open weights,Gives hosts something to sell,4.0
+tg8-ms-price23,price,no,First simple token prices for open models: $3.00 per million,The start of the price curve,5.2
+h-sarathi23,technique,no,Long prompts are read in pieces,No more waiting behind a long text,2.11
+h-trtllm23,engine,no,NVIDIA announces TensorRT-LLM,Its own answer to the open engines,3.3
+vllm-m07,technique,yes,The PagedAttention paper,2 to 4 times the throughput of the systems of 2022,2.18.4
+h-splitwise23,technique,yes,Reading and writing on separate machines,The first full paper on the split,2.18.8
+h-mixtral23,model,no,"Mixtral 8x7B, the first popular open expert model",Sets off the first price war over one model,2.18.10
+h-radixattention23,technique,yes,SGLang finds shared beginnings by itself,"Made long, repeated prompts cheap",2.18.7
+h-sglang24,engine,no,SGLang can be installed,vLLM gets its closest rival,3.2
+c210-ms-nvl72-24,chip,no,NVIDIA announces GB200 NVL72,72 chips that act as one,2.10
+b01-ms-dsv2price,price,yes,DeepSeek-V2 for 1 yuan in and 2 yuan out,Sets off China's price war,5.2
+h-mla24,technique,yes,DeepSeek-V2 stores its notes compressed,The model itself does the work of cache software,2.18.1
+h-gcache24,price,no,Google prices stored text,The first price for cached tokens,2.19.5
+h-characterai24,model,no,"Character.AI tells how it serves 20,000 questions a second","Model, engine and product designed together",2.19.1
+h-mooncake24,technique,yes,Kimi's service around one shared store of notes,The split proves itself in live use,2.18.9
+h8-ms-anyscaleend24,company,no,Anyscale stops selling tokens,The first host to give up the token business,4.3.12
+h-dscache24,price,no,"DeepSeek stores prompts on disk, 90% off",Caching becomes automatic,2.19.5
+h-ancache24,price,no,Anthropic sells cached text at a tenth of the price,The discount that agents live on,2.19.5
+h-o1-24,model,yes,"OpenAI releases o1-preview, a model that thinks first",Writing becomes the main cost,2.18.11
+h-octoai24,company,no,NVIDIA buys OctoAI,The first great optimization firm ends inside a chip maker,4.6.3
+rh9-ms-nmdeal24,company,no,Red Hat agrees to buy Neural Magic,vLLM gets a corporate home,4.3.13
+ms-sd-dsv3-24,model,no,DeepSeek-V3 brings its own guesser,"Design across model, engine and chip",2.19.2
+h-r1-25,model,yes,DeepSeek releases R1 with open weights,Anybody can now sell a reasoning model,4.0
+h-claudecode25,model,no,Anthropic shows Claude Code,Coding agents become a main load,2.19.6
+h-dsinfra25,technique,no,DeepSeek publishes its serving design and a theoretical margin,The most detailed account of a live service,2.19.2
+h-dynamo25,engine,no,NVIDIA launches Dynamo,An open layer above all engines,3.4
+f30-ms-sglfree25,engine,no,SGLang no longer needs vLLM,After fourteen months on the shoulders of its rival,3.19.2
+h-lmsysep25,engine,no,SGLang's team repeats DeepSeek's design in the open,Expert models become normal for hosts,2.19.7
+vllm-m19,engine,no,The PyTorch Foundation takes vLLM,Its name belongs to no company,3.1
+h-alphaevolve25,technique,no,Google shows AlphaEvolve,A model improves the software that it runs on,2.16
+h-llmd25,engine,no,"Red Hat, Google and others launch llm-d",Routing and the split for Kubernetes,3.5
+h-gb200-25,engine,no,SGLang's team shows DeepSeek on a rack of 72 chips,"2.7 times the output for each chip, by its makers",2.19.7
+h-nvfp4-25,chip,no,NVIDIA describes its 4-bit format NVFP4,"Half the bits again, with scales in the chip",2.6
+h-gptoss25,model,no,OpenAI releases gpt-oss in 4 bits,An American open model from a large lab,2.6
+h-dsa25,price,no,DeepSeek adds sparse attention and halves its prices the same day,A new model design is passed on as a price,5.2
+h-inferencemax25,technique,no,"InferenceMAX, later InferenceX, goes online",Public tests that never stop,3.16
+h-tgimaint25,engine,no,Hugging Face stops developing its engine,Two open engines are left,3.19.3
+h-groqnvidia25,company,yes,NVIDIA licenses Groq's technology and hires its founder,Not a purchase: a license with people,4.8
+c319-6-ms-firstclass,chip,no,AMD chips become a standard target of vLLM,93% of the test groups pass,3.19.6
+vllm-m25,company,no,Inferact starts with $150 million,The makers of vLLM found a firm,4.3.7
+h-agentcross26,model,no,Agents send more tokens than people on OpenRouter,On this marketplace the main customer is a program,1.5
+c21-ms-fa4-26,technique,no,FlashAttention-4 for Blackwell chips,Kernels are written anew for each chip,3.9
+c28-ms-lpx26,chip,no,NVIDIA announces racks with Groq's chips,Two kinds of chip share one answer,3.18
+h-radixark26,company,no,RadixArk starts with $100 million,The makers of SGLang found a firm,4.3.8
+h-kimik3-26,model,no,Kimi K3 with 2.8 trillion weights,Most layers without growing notes,2.2
+h8-ms-modular26,company,no,Qualcomm completes the purchase of Modular,$3.1 billion in shares for a compiler and engine,4.3.10
+e04-ms-spacex26,company,no,SpaceX completes the purchase of Cursor's maker,A large customer of hosts joins a lab,2.19.4
+fw8-ms-gpuprice26,price,no,GPU-hours get 11% to 30% dearer at Fireworks,Chips are scarce again,5.2
+c23-ms-19,price,no,Anthropic prices cached text at 2.5% of input on Claude Fable 5.1,Reading the same text again is almost free,2.19.5
+h8-ms-hfnvidia26,company,yes,NVIDIA agrees to buy Hugging Face,$11.9 billion; not closed at the end of the year,4.8
+c22-ms-dsv41-26,model,no,DeepSeek V4.1 Flash stores 890 bytes a token,"Small notes, low price",2.18.1
+c25-ms-deepinfer26,engine,no,DeepSeek opens the core of its engine,And names vLLM as its origin,4.7
+rt8-ms-stripeclose26,company,no,Stripe completes the purchase of OpenRouter,The cash desk of the token trade changes hands,4.3.16
+lb8-ms-ant-ipo,company,no,Anthropic lists on Nasdaq,A lab shows its costs by the quarter,5.3
+h-trtremoved26,engine,no,TensorRT-LLM drops the TensorRT compiler,The compiler wave ends where it began,3.3
+l314-ms-trn3ix26,chip,no,First public results for Amazon's Trainium3,Another chip can be compared,3.18
+ih9-ms-musmith26,technique,no,µSmith: agents write whole engines,Built with Claude; no code is public,2.18.12
+di8-ms-price-up,price,no,Some sellers raise the price of an old open model,Token prices do not only fall,5.2
+c216-ms-weave26,technique,no,WeaveLayer: one engineer and agents write a general engine,Small teams can own an engine,2.16
+tg8-ms-h100renew,price,no,"Together renews 3,072 H100 chips at a price 72% higher",Chips of 2022 gain value as they age,4.3.2
+vllm-m36,technique,yes,Kernels written by OpenAI's GPT-Ada lead a public test,Outsiders cannot repeat them yet,2.18.12
