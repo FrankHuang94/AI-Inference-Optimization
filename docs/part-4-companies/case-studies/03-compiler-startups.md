@@ -4,15 +4,17 @@
 
 ## The short version
 
-- **Four firms, one ending.** OctoAI, Deci and CentML went to NVIDIA, Modular to Qualcomm. We found no fifth of this kind that grew large on its own.
+- **Four firms, one ending, and one exception.** OctoAI, Deci and CentML went to NVIDIA, Modular to Qualcomm. Neural Magic went to a seller of software, [Red Hat](../deep-dives/red-hat.md), and its tools still serve several makers of chips. We found none that grew large on its own.
 - **All four changed what they sold,** from a tool that makes models faster to the running of models.
-- **Speed was hard to sell.** The founders say why: customers feel the cost late, and each one needs work by hand. The largest build the software themselves.
+- **Speed was hard to sell.** Remarks of the founders point to reasons: customers feel the cost late, and each one needs work by hand. The largest build the software themselves.
 - **NVIDIA's own accounts put a limit on the famous prices.** For OctoAI the press gives up to $250 million. In that quarter NVIDIA paid $147 million in cash for all its purchases together.
 - **The people live on in the buyer's software.** The services were closed within weeks or months, with Modular as the exception so far.
 
-(Conflict note: Anthropic made the author of this page. NVIDIA, buyer of three of the four, has invested in Anthropic. So have Insight Partners, an investor in Deci, and General Catalyst, an investor in Modular.)
+(Conflict note: Anthropic made the author of this page. NVIDIA, buyer of three of the four, has invested in Anthropic. So have Insight Partners, an investor in Deci, and General Catalyst, an investor in Modular. Google, which owns a part of Anthropic, backed two of the four through its funds. GV was the largest seller of Modular's shares, and Gradient [led a round](https://betakit.com/nvidia-acquires-canadian-ai-efficiency-startup-centml/) of CentML.)
 
 A *compiler* turns a finished model into fast instructions for one chip. [Page 3.8](../../part-3-frameworks/layers/3.08-compilers.md) explains how.
+
+**How the four were chosen.** They sold faster models as their main product, had raised at least $30 million, and were bought by a maker of chips. So the question of this page starts from the ending. Neural Magic had raised $50 million with a fast engine for ordinary processors.
 
 ## What happened
 
@@ -38,7 +40,7 @@ A *compiler* turns a finished model into fast instructions for one chip. [Page 3
 | Price | $165M to $250M (press) | About $300M (press estimate) | $300M to $400M (press) | $3,100M at closing, $2,615M in the books (filings) |
 | Price divided by money raised | 1.3 to 1.9 | 5.4 | 9.8 to 13.1 | 6.9 to 8.2 |
 | Grade of the price | E | E | E | A |
-| Service after the sale | Closed after 36 days | Gone | Closed after 17 days | Goes on |
+| Service after the first news | Closed after 36 days | Gone | Closed after 20 days | Goes on |
 
 ![Bar chart of money raised and price for four firms in millions of dollars. OctoAI 132 and 165 to 250, Deci 55 and 300, CentML 30.5 and 300 to 400, Modular 380 and 2,615 to 3,100.](../../assets/charts/speed-prices.svg)
 
@@ -53,12 +55,12 @@ A *compiler* turns a finished model into fast instructions for one chip. [Page 3
 **Figure 3. The line leaves no room for the higher prices, unless part was paid in another way.** Source: NVIDIA's quarterly results, 2024 to 2026, grade A, `data/calc/nvidia_purchase_cash.csv`.
 
 - *OctoAI.* It is the only purchase of that quarter which we know. $147 million fits the lower report of $165 million, if the firm still held some cash of its own.
-- *Deci.* The same quarter holds two more purchases, one of them for about $100 million by the press. So less than $200 million in cash was left for Deci, not 300.
+- *Deci.* The same quarter holds two more purchases, one of them for about $100 million by the press. If that figure is right, less than $200 million in cash was left for Deci, not 300.
 - *CentML.* $294 million is close to the lower report.
 
 The line does not contain shares, pay for staying or later payments. So the press can be right about a total that counts these too.
 
-**Second check: what is speed worth to a customer?** An example with round numbers of ours (`scripts/calc/speed_sale.py`). A tool saves 30% of the machine time, and the customer pays a third of the saving. The seller must send an engineer for four weeks.
+**Second check: what is speed worth to a customer?** An example with round numbers of ours (`scripts/calc/speed_sale.py`). A tool saves 30% of the machine time, and the customer pays a third of the saving. The seller must send an engineer for four weeks. We count $300,000 a year for an engineer, so $23,000 for the four weeks and $1.8 million a year for a team of six.
 
 | Customer's bill for machines | $10,000 a month | $200,000 a month | $5 million a month |
 |---|---|---|---|
@@ -73,9 +75,9 @@ At the small customer the work costs more than it brings for two years. The larg
 
 ![Four quotes on cards. Deci 2021: customers start to scale and see the costs. OctoML 2022: deployment is still too hard. CentML 2024: very important not to become another service company. Modular 2025: CUDA is already free.](../../assets/svg/speed-quotes.svg)
 
-**Figure 4. Four founders on the same wall.** Source: interviews, 2021 to 2025, grades C and E; links under Sources.
+**Figure 4. Four remarks, read as parts of one wall.** The sorting is ours. Source: interviews, 2021 to 2025, grades C and E; links under Sources.
 
-Each names another part. Customers notice the bill [late](https://practicalai.show/148) (Deci). The faster file does not solve the customer's problem (OctoML). Every customer needs hands (CentML). And the chip maker gives its software [away](https://www.latent.space/p/modular-2025) (Modular).
+Each names another part. Customers notice the bill [late](https://practicalai.show/148) (Deci). The faster file does not solve the customer's problem (OctoML). Every customer needs hands (CentML). And Modular gives its tools away on NVIDIA's chips, because the software of the chip maker is [free](https://www.latent.space/p/modular-2025), too.
 
 An investor that counted such sales found that 15 of 17 went to a chip maker or a firm close to one. Its sentence on the reason: ["none of these vendors reached scale as a standalone software business first"](https://activantcapital.com/research/pytorch-runs-everywhere-who-gets-paid) (grade E).
 

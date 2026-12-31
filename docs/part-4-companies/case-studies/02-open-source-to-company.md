@@ -4,15 +4,15 @@
 
 ## The short version
 
-- **None of the five older firms sold the free program itself.** They sold something beside it: extra functions, a hosted service, or calm.
+- **Selling the free program itself lasts for nobody.** Red Hat did it, in boxes, until 2001, and then gave it up for subscriptions. The four younger firms never lived from it. They sell something beside it: extra functions, a hosted service, or years of repairs.
 - **It took time.** From the first release to the company 2 to 4 years, from there to a known revenue 4 to 6 more.
 - **Hosting came late and then won.** At Elastic and Confluent it brings about half of the money today, at their first filings 10% to 16%.
-- **Three of five closed a part of their license.** Two of them name the clouds that sold their work as the reason. The new engine firms can hardly do that. Foundations hold the names, and many outsiders wrote the code.
-- **The new firms start with 15 times the money and half the share of the code.** None of the three has shown a revenue figure.
+- **Three of five closed a part of their license.** A fourth, Red Hat, kept the license, and since June 2023 it gives its [exact sources](https://www.redhat.com/en/blog/furthering-evolution-centos-stream) to customers only. Two of the three name the clouds that sold their work as the reason. The new engine firms can hardly do that. Foundations hold the names, and many outsiders wrote the code.
+- **Two of the three new firms started with 14 and 15 times the money.** All three write a smaller share of the code than most of the older ones did. None has shown a revenue figure.
 
-(Conflict note: Anthropic made the author of this page. IBM, which bought three of the five older firms, has been a [partner of Anthropic](https://newsroom.ibm.com/2025-10-07-2025-ibm-and-anthropic-partner-to-advance-enterprise-software-development-with-proven-security-and-governance) since October 2025. Several investors of the new firms hold shares of Anthropic, see the pages of [Inferact](../deep-dives/inferact.md) and [RadixArk](../deep-dives/radixark.md).)
+(Conflict note: Anthropic made the author of this page. IBM, which bought three of the five older firms, has been a [partner of Anthropic](https://newsroom.ibm.com/2025-10-07-2025-ibm-and-anthropic-partner-to-advance-enterprise-software-development-with-proven-security-and-governance) since October 2025. Databricks, another of the five, has sold Claude under a [five-year contract](https://www.databricks.com/company/newsroom/press-releases/databricks-and-anthropic-sign-landmark-deal-bring-claude-models) since March 2025, and it has invested in Inferact and RadixArk. Several investors of the new firms hold shares of Anthropic, see the pages of [Inferact](../deep-dives/inferact.md) and [RadixArk](../deep-dives/radixark.md).)
 
-**The yardsticks:** Elastic (search), Confluent (data streams), HashiCorp (tools for clouds), Databricks (data processing) and Red Hat (Linux). Three of them filed audited numbers for years. Databricks comes from the same laboratory at Berkeley as vLLM. Red Hat is the one firm that grew large on support alone.
+**The yardsticks:** Elastic (search), Confluent (data streams), HashiCorp (tools for clouds), Databricks (data processing) and Red Hat (Linux). Three of them filed audited numbers for years. Databricks comes from the same line of laboratories at Berkeley as vLLM. Red Hat is the one firm that grew large on support alone.
 
 ## What happened
 
@@ -24,9 +24,9 @@
 
 **Then the clouds came.** Amazon sold the free programs as services of its own.
 
-![Dates from 2018 to 2024. Confluent closes its own additions in December 2018. Elastic leaves the open license in January 2021, and Amazon answers within days with its own copy. HashiCorp leaves the open license in August 2023, and a foundation takes in a free copy in September. Elastic adds an open license again in August 2024.](../../assets/svg/oss-licenses.svg)
+![Dates from 2018 to 2024. Confluent closes its own additions in December 2018. Elastic leaves the open license in January 2021, and Amazon answers within days with its own copy. HashiCorp leaves the open license in August 2023, and a foundation takes in a free copy in September. In June 2023 Red Hat gives its exact sources to customers only. Elastic adds an open license again in August 2024.](../../assets/svg/oss-licenses.svg)
 
-**Figure 2. Every closing brought a copy, or left the core open.** Source: posts of the firms, Amazon and the Linux Foundation, 2018 to 2024, `data/calc/open_source_events.csv`.
+**Figure 2. Every closing brought a copy, or left the core open.** Red Hat's step was no change of license. Source: posts of the firms, Amazon and the Linux Foundation, 2018 to 2024, `data/calc/open_source_events.csv`.
 
 Jay Kreps of Confluent [wrote](https://www.confluent.io/blog/license-changes-confluent-platform/) that small communities should not be "free and unsustainable R&D for tech giants". Kafka itself he could not close. It belongs to a foundation. Shay Banon of Elastic [looked back](https://www.elastic.co/blog/elasticsearch-is-open-source-again) in 2024: "while it was painful, it worked."
 
@@ -42,7 +42,7 @@ Jay Kreps of Confluent [wrote](https://www.confluent.io/blog/license-changes-con
 | Confluent | $65.2M, 2018 | [$1,167M](https://www.sec.gov/Archives/edgar/data/1699838/000169983826000006/cflt-20251231.htm), 2025 | IBM, March 2026, $11 billion |
 | HashiCorp | $53.9M, year to January 2019 | $583M, year to January 2024 | IBM, February 2025, $6.4 billion |
 | Databricks | $200M, run rate, October 2019 | above $8 billion, run rate, December 2026 (company, grade D) | Private |
-| Red Hat | above $1 billion, 2012 | $7,327M, 2025 | IBM, July 2019, $34 billion |
+| Red Hat | [$10.8M](https://www.linuxtoday.com/infrastructure/cnet-news-com-red-hat-files-to-go-public/), year to February 1999; above $1 billion in 2012 | $7,327M, 2025 | IBM, July 2019, $34 billion |
 
 **Who writes the free program?** That decides who can steer it.
 
@@ -50,16 +50,16 @@ Jay Kreps of Confluent [wrote](https://www.confluent.io/blog/license-changes-con
 
 **Figure 4. The young firms write less of their engine than the older ones do.** Source: code histories of 2026, all changes of a person whose last company address is the firm's, our count, grade A. People who never used such an address are missing, so all shares are at least that large.
 
-In their first full year Databricks, Elastic and Confluent stood at 33% to 42%, Anyscale at 16%. The new three stand at 14% to 23%. In the second half of 2026 AMD alone wrote 15% of vLLM.
+In their first full year HashiCorp stood at 16%, perhaps too low because of private addresses, Confluent at 33%, Elastic at 35% and Databricks at 42%. Anyscale, not one of the five, had 16%. The new three stand at 14% to 23%. So they are lower, but not by a clear factor. In the second half of 2026 AMD alone wrote 15% of vLLM.
 
 ## Checking the arithmetic
 
 All sums are in `scripts/calc/open_source_companies.py`.
 
-- **Years.** Elasticsearch came out in February 2010, the firm was founded in 2012: about 2 years. Kafka: January 2011 to September 2014, 3.6 years. VLLM: June 2023 to November 2025, 2.4 years.
+- **Years.** Elasticsearch came out in February 2010, the firm was founded in 2012: about 2 years. Kafka: January 2011 to September 2014, 3.7 years. VLLM: June 2023 to November 2025, 2.4 years.
 - **Growth.** Confluent 1,166.7 / 65.2 = 18 times in seven years. Elastic 1,739 / 88.2 = 20 times in nine.
 - **What IBM paid** for each dollar of the last full year's sales: Confluent $9.4, HashiCorp $11, Red Hat $10.
-- **First rounds.** Inferact $150 million against Elastic's $10 million: 15 times. RadixArk $100 million against Confluent's $6.9 million: 14 times. Eleven to thirteen years lie between them, and prices rose.
+- **First rounds.** Inferact $150 million against Elastic's $10 million: 15 times. RadixArk $100 million against Confluent's [$6.9 million](https://globalventuring.com/blog/2014/11/12/linkedin-makes-first-venture-investment-backing-confluent/): 14 times. Eleven to thirteen years lie between them, and prices rose. The third new firm does not fit. Tensormesh began with $4.5 million.
 
 ![Where the firms ended. IBM: Red Hat for 34 billion dollars, HashiCorp 6.4, Confluent 11. Stock market: Elastic. Private: Databricks. Open: Inferact, RadixArk, Tensormesh.](../../assets/svg/oss-ends.svg)
 
@@ -76,7 +76,7 @@ All sums are in `scripts/calc/open_source_companies.py`.
 
 ## The lesson
 
-**The free program is the advertisement, not the product.** That held for all five.
+**The free program is the advertisement, not the product.** The one of the five that sold it for a while, Red Hat, grew large only after it had stopped.
 
 **One defense is gone.** Closing the license protected three of them for a while. For vLLM and SGLang the name lies with a foundation or a charity, and hundreds of outsiders keep their rights. The license does allow everybody, the makers too, to sell a closed version. So the way of Databricks remains: host it, and keep better parts private (our reading). Inferact and RadixArk say that they give their engine work [away](../comparisons/03-inferact-radixark.md).
 

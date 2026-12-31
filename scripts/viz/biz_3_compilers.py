@@ -32,9 +32,9 @@ def turns():
 def prices():
     q = [r for n in ("OctoAI", "Deci", "CentML", "Modular") for r in calc("raised_vs_sold.csv") if r["company"].startswith(n)]; H = 4.2; fig, ax = K.figure("What was put in, and what came out", "Millions of dollars. Gray: raised from investors. Orange: price, from the lower to the higher report", h=H, left=.05, right=.97, top=.78, bottom=.2); alt = []
     for i, r in enumerate(q):
-        a, lo, hi = (float(r[k]) for k in ("raised_usd_m", "price_low_usd_m", "price_high_usd_m")); ax.bar(i - .2, a, width=.36, color=C.WAIT); ax.bar(i + .2, hi, width=.36, color=C.TINT[M], edgecolor=M, lw=1.2); ax.bar(i + .2, lo, width=.36, color=M)
-        ax.text(i - .2, a * 1.08, f"{a:g}" if a < 100 else f"{a:,.0f}", ha="center", fontweight="bold"); ax.text(i + .2, hi * 1.08, f"{lo:,.0f}" if lo == hi else f"{lo:,.0f} to {hi:,.0f}", ha="center", fontweight="bold"); alt.append(f"{r["company"]}: raised {a:g}, price {lo:,.0f} to {hi:,.0f}")
-    ax.set_yscale("log"); ax.set_ylim(15, 9000); ax.set_yticks([]); ax.yaxis.set_minor_locator(K.matplotlib.ticker.NullLocator()); ax.grid(False); ax.spines["left"].set_visible(False)
+        a, lo, hi = (float(r[k]) for k in ("raised_usd_m", "price_low_usd_m", "price_high_usd_m")); ax.plot([i - .14, i + .14], [a, (lo + hi) / 2], color=C.GRID, lw=3, zorder=1); ax.scatter([i - .14], [a], s=120, color=C.WAIT, zorder=3, edgecolors="white"); ax.plot([i + .14] * 2, [lo, hi], color=M, lw=6, alpha=.45, solid_capstyle="round", zorder=2); ax.scatter([i + .14] * 2, [lo, hi], s=120, color=M, zorder=3, edgecolors="white")
+        ax.text(i - .14, a / 1.3, f"{a:g}" if a < 100 else f"{a:,.0f}", ha="center", va="top", fontweight="bold"); ax.text(i + .14, hi * 1.28, f"{lo:,.0f}" if lo == hi else f"{lo:,.0f} to {hi:,.0f}", ha="center", va="bottom", fontweight="bold"); alt.append(f"{r["company"]}: raised {a:g}, price {lo:,.0f} to {hi:,.0f}")
+    ax.set_yscale("log"); ax.set_ylim(15, 9000); ax.set_xlim(-.5, len(q) - .5); ax.set_yticks([]); ax.yaxis.set_minor_locator(K.matplotlib.ticker.NullLocator()); ax.grid(False); ax.spines["left"].set_visible(False)
     ax.set_xticks(range(len(q)), [f"{r['company']}, {r['year']}\n{float(r['price_over_raised_low']):g} times" if r["price_over_raised_low"] == r["price_over_raised_high"] else f"{r['company']}, {r['year']}\n{float(r['price_over_raised_low']):g} to {float(r['price_over_raised_high']):g} times" for r in q])
     K.save(fig, "charts/speed-prices.svg", "Source: data/calc/raised_vs_sold.csv. Prices of the first three from the press, grade E; Modular from filings, grade A: value in the books and value on the day of closing. Each step up multiplies.", "Money raised and price of four compiler startups", "; ".join(alt))
 
@@ -46,7 +46,7 @@ def cash():
 
 
 def quotes():
-    Z.layers("svg/speed-quotes.svg", "Four founders name four parts of the same wall", "Why speed alone is hard to sell, in their own words", "Deci, 2021: then they're starting to scale and see the costs. OctoML, 2022: AI/ML deployment is still too hard. CentML, 2024: very important not to become another service company. Modular, 2025: it turns out CUDA is already free.",
+    Z.layers("svg/speed-quotes.svg", "Four remarks of founders, read as parts of one wall", "The words are theirs. That they explain why speed alone is hard to sell is our reading", "Deci, 2021: then they're starting to scale and see the costs. OctoML, 2022: AI/ML deployment is still too hard. CentML, 2024: very important not to become another service company. Modular, 2025: it turns out CUDA is already free.",
              [("The cost comes late", [("Yonatan Geifman, Deci, 2021", "\"then they're starting to scale and see the costs\"", M)]), ("Speed is not the pain", [("Luis Ceze, OctoML, 2022", "\"AI/ML deployment is still too hard\"", N)]),
               ("Each customer needs hands", [("Gennady Pekhimenko, CentML, 2024", "\"very important not to become another service company\"", C.WAIT)]), ("The rival costs nothing", [("Chris Lattner, Modular, 2025", "\"it turns out CUDA is already free\"", B)])],
              "Source: Practical AI, September 2021; press, June 2022; Machine Learning Street Talk, November 2024; Latent Space, June 2025.", first=210)

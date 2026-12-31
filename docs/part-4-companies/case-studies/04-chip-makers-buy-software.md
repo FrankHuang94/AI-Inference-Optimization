@@ -5,8 +5,8 @@
 ## The short version
 
 - **We count 40 purchases, licenses and hires since 2018,** 31 of them of firms whose main work was to run, shrink or compile models. NVIDIA made eleven, AMD six.
-- **The buyers say it plainly:** the software shall make their own chips easier to use. "I want to sell CPUs, and this will help us do it", said one.
-- **The team stays more often than the product.** Of the 21 products whose fate we could see, 9 live on and 11 have ended or been folded in. One sale is not closed.
+- **Some buyers say it plainly:** the software shall make their own chips easier to use. "I want to sell CPUs, and this will help us do it", said one. Of 20 statements that we found, 6 name the buyer's own chips, 4 promise openness, and 10 say neither.
+- **Most products end.** Of the 26 whose fate we could see, 7 live on and 19 have ended or been folded in. What became of the teams we could follow only in part.
 - **Support for rivals' chips rarely survives.** In eight cases there is a document. It ended in four, was restricted in one, was kept in two, and one product never had it.
 - **Buying is only one way.** AMD sends more people into the open engines than any rival. Nobody can buy these engines.
 
@@ -26,7 +26,7 @@
 
 ![Six quotes in two rows. For the buyer's own chips: Ampere on OnSpecta, AMD on Nod.ai, Infineon on Imagimob. For many kinds of chips: Qualcomm on Modular, AMD on Brium, NVIDIA on Hugging Face.](../../assets/svg/buys-words.svg)
 
-**Figure 2. Two kinds of reasons.** In our list the first kind is more common. Source: releases and interviews, 2021 to 2026, quoted in `data/calc/chipmaker_buys.csv`, grades C to E.
+**Figure 2. Two kinds of reasons.** In our list 6 buyers name the first kind and 4 the second. Ten statements fit neither, and for 20 deals we found none. Source: releases and interviews, 2021 to 2026, quoted in `data/calc/chipmaker_buys.csv`, grades C to E.
 
 | Price | Deals | Grade |
 |---|---|---|
@@ -44,16 +44,16 @@ For a small maker the sum looks different. Ampere, Nordic or d-Matrix sell far l
 
 ## What happens to the product
 
-![Two stacked bars. Products: 9 live on, 11 ended or folded in, 1 pending, 10 not checked. Support for other makers' chips in the eight documented cases: ended 4, restricted 1, kept 2, never there 1.](../../assets/charts/buys-fate.svg)
+![Two stacked bars. Products: 7 live on, 19 ended or folded in, 2 sales not closed, 3 not checked. Support for other makers' chips in the eight documented cases: ended 4, restricted 1, kept 2, never there 1.](../../assets/charts/buys-fate.svg)
 
-**Figure 3. Two of eight kept the door open.** Source: `data/calc/chipmaker_buys.csv`, state of December 2026, 31 core cases.
+**Figure 3. Two of eight kept the door open.** Source: `data/calc/chipmaker_buys.csv`, state of December 2026, 31 core cases. The end of the old service counts as the end, also where the buyer uses its name again (Lepton) or gives its program away (CentML). The labels are those of [page 4.8](../4.08-deals.md).
 
 ![Table of before and after. OctoAI: NVIDIA, AMD and Amazon chips before, closed after. Deci: models for Qualcomm and Intel before, gone after. Codeplay: plug-ins for NVIDIA and AMD before, no longer supported after. Nexa AI: any hardware before, only Snapdragon after. Cartesiam: many small chips before, others only with a special license after. Edge Impulse: many makers before and after. Modular: NVIDIA and AMD before and after.](../../assets/svg/buys-neutral.svg)
 
-**Figure 4. Before the sale "any hardware", after it one maker.** Source: code, documentation and releases, 2024 to 2026, grades A to E.
+**Figure 4. Four of seven tools lost the chips of other makers, one limited them, two kept them so far.** Source: code, documentation and releases, 2024 to 2026, grades A to E.
 
 - **Ended.** Codeplay let programs for Intel's tools run on NVIDIA and AMD chips. Intel bought it in 2022. In December 2026 an Intel project wrote: ["The plugins are no longer supported"](https://github.com/IntelPython/dpctl/commit/4a5c43e5892b40fc8f4c97cd30218e9e2c0fccde). Nexa AI promised speed "on any hardware" in January 2026. Under Qualcomm its engine ["runs only on Qualcomm Snapdragon"](https://raw.githubusercontent.com/qualcomm/GenieX/main/README.md).
-- **Kept.** [Edge Impulse](https://docs.edgeimpulse.com/hardware), also bought by Qualcomm, still lists boards of a dozen makers. The planner Slurm got a new plug-in for AMD chips from NVIDIA's own people.
+- **Kept so far.** [Edge Impulse](https://docs.edgeimpulse.com/hardware), also bought by Qualcomm, still lists boards of a dozen makers, and Modular still serves NVIDIA and AMD. Outside these eight the planner Slurm got a new plug-in for AMD chips from NVIDIA's own people.
 
 ## Other ways to the same goal
 

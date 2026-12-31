@@ -29,10 +29,10 @@ def years():
 
 def licenses():
     ev = {(r["date"], r["who"]): r for r in calc("open_source_events.csv")}
-    pick = [("2018-12-14", "Confluent", "14 Dec 2018", "Confluent closes its own additions. Kafka stays free", M), ("2021-01-14", "Elastic", "14 Jan 2021", "Elastic leaves the open license", B), ("2021-01", "Amazon", "Jan 2021", "Amazon answers with a copy of its own", X), ("2023-08", "HashiCorp", "Aug 2023", "HashiCorp leaves the open license", B), ("2023-09-20", "Linux Foundation", "20 Sep 2023", "A foundation takes in a free copy, OpenTofu", X), ("2024-08-29", "Elastic", "29 Aug 2024", "Elastic adds an open license again", G)]
+    pick = [("2018-12-14", "Confluent", "14 Dec 2018", "Confluent closes its own additions. Kafka stays free", B), ("2021-01-14", "Elastic", "14 Jan 2021", "Elastic leaves the open license", B), ("2021-01", "Amazon", "Jan 2021", "Amazon answers with a copy of its own", X), ("2023-06-21", "Red Hat", "21 Jun 2023", "Red Hat gives exact sources to customers only", B), ("2023-08", "HashiCorp", "Aug 2023", "HashiCorp leaves the open license", B), ("2023-09-20", "Linux Foundation", "20 Sep 2023", "A foundation takes in a free copy, OpenTofu", X), ("2024-08-29", "Elastic", "29 Aug 2024", "Elastic adds an open license again", G)]
     for d, w, *_ in pick:
         if (d, w) not in ev: raise SystemExit(f"open_source_events.csv: no row {d} {w}")
-    Z.strip("svg/oss-licenses.svg", "Every closing brought a copy, or left the core open", "Red: license closed. Violet: answer of the others. Green: opened again", "; ".join(f"{t}: {e}" for *_, t, e, _ in pick), [(t, e, c) for _, _, t, e, c in pick], "Source: posts of Confluent, Elastic, Amazon and the Linux Foundation, 2018 to 2024, data/calc/open_source_events.csv.")
+    Z.strip("svg/oss-licenses.svg", "Every closing brought a copy, or left the core open", "Red: something closed. Violet: answer of the others. Green: opened again", "; ".join(f"{t}: {e}" for *_, t, e, _ in pick), [(t, e, c) for _, _, t, e, c in pick], "Source: posts of Confluent, Elastic, Amazon, Red Hat and the Linux Foundation, 2018 to 2024, data/calc/open_source_events.csv.")
 
 
 def mix():

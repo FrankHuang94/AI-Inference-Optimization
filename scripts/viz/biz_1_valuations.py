@@ -26,14 +26,14 @@ def multiples():
 
 
 def growth():
-    q = sorted(calc("valuation_growth.csv"), key=lambda r: -float(r["value_times"])); n = len(q); H = 1.75 + .86 * n; fig, ax = K.figure("The values rose mostly because sales rose", "How many times larger at the last dated round than at the first", h=H, left=.24, right=.95, bottom=.5 / H, top=1 - 1.2 / H); alt = []
+    q = sorted(calc("valuation_growth.csv"), key=lambda r: -float(r["value_times"])); n = len(q); H = 1.75 + .86 * n; fig, ax = K.figure("The values rose mostly because sales rose", "How many times larger at the last round with known sales than about a year before", h=H, left=.24, right=.95, bottom=.5 / H, top=1 - 1.2 / H); alt = []
     for i, r in enumerate(reversed(q)):
         for k, (key, c, off) in enumerate((("value_times", M, .26), ("sales_times", G, 0), ("multiple_times", C.WAIT, -.26))):
             v = float(r[key]); ax.barh(i + off, v, height=.22, color=c); ax.text(max(v, 1) * 1.06 if .5 < v < 1 else v * 1.06, i + off, f"{v:g}×", va="center", fontsize=10, fontweight="bold" if k < 2 else "normal")
         alt.append(f"{r['company']}, {r['first']} to {r['last']}: value {r['value_times']} times, sales {r['sales_times']}, price for a dollar of sales {r['multiple_times']}")
     ax.set_yticks(range(n), [f"{r['company']}\n{K.MONTH(r['first'])} to {K.MONTH(r['last'])}" for r in reversed(q)], fontsize=9.8); ax.set_xscale("log"); ax.set_xlim(.1, 90); ax.axvline(1, color=C.INK, lw=1.2); ax.set_xticks([]); ax.xaxis.set_minor_locator(K.matplotlib.ticker.NullLocator()); ax.grid(False); ax.spines["bottom"].set_visible(False); ax.set_ylim(-.5, n - .5)
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=c, label=t) for c, t in ((M, "value"), (G, "yearly run rate"), (C.WAIT, "price for a dollar of sales"))], loc="upper left", bbox_to_anchor=(.02, 1 - .76 / H), ncols=3, fontsize=10)
-    K.save(fig, "charts/value-growth.svg", "Source: data/calc/valuation_growth.csv, from the first and the last pair of each company. The line marks 1, no change; bars to its left mean less than before. Scale: each step to the right multiplies.", "Growth in value taken apart", "; ".join(alt))
+    K.save(fig, "charts/value-growth.svg", "Source: data/calc/valuation_growth.csv, from the last pair of each company and its last one of 2025 (Baseten: January 2026). The line marks 1, no change; bars to its left mean less than before. Scale: each step to the right multiplies.", "Growth in value taken apart", "; ".join(alt))
 
 
 def values():

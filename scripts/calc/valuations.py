@@ -4,7 +4,7 @@
 
 1. A pair is a funding round with a published value and a run rate from the same three months, both from data/funding.csv and data/revenue.csv. Rounds that are only
    talks, outside estimates of revenue (Sacra), bookings, and pairs further apart are left out. The grade of a pair is the worse one of its two halves.
-2. Growth in value = growth in run rate x growth in the multiple. First against last pair of each company.
+2. Growth in value = growth in run rate x growth in the multiple. The last pair of each company against its last one of 2025 (for Baseten January 2026, its first pair).
 3. What the price needs: an investor who wants 25% a year for five years needs 3.05 times the value. If the firm is then worth 20 times its yearly operating
    profit, the profit must be value x 3.05 / 20, and sales that profit divided by the margin. A model with round numbers, no forecast. It starts from the newest
    round. For Baseten that is December 2026, and the newest published run rate is from March 2026, so its last column is left empty.
@@ -21,6 +21,7 @@ PAIRS = [("Fireworks AI", "fund_fireworks_ai_2025-10-28_02", "rev_fireworks_ai_2
          ("Together AI", "fund_together_ai_2024-03-13_07", "tg8-rev-bbg24"), ("Together AI", "fund_together_ai_2025-02-20_08", "tg8-rev-bbg25"), ("Together AI", "fund_together_ai_2026-07-01_09", "tg8-rev-nyt26"),
          ("Baseten", "bt-fund-07", "bt-rev-06"), ("Baseten", "bt-fund-09", "bt-rev-07")]
 YEARS, RATE, TIMES = 5, .25, 20
+START = {"Fireworks AI": "2025-10", "Modal": "2025-09", "fal": "2025-12", "Together AI": "2025-02", "Baseten": "2026-01"}
 NEWEST = {"Fireworks AI": "fund_fireworks_ai_2026-07-16_03", "Modal": "fund_modal_2026-10-14_13", "fal": "fund_fal_2026-11-03_19", "Together AI": "fund_together_ai_2026-07-01_09", "Baseten": "bt-fund-13"}
 END_2025 = {"Fireworks AI": "fund_fireworks_ai_2025-10-28_02", "Modal": "fund_modal_2025-09-29_11", "fal": "fund_fal_2025-12-09_17", "Together AI": "fund_together_ai_2025-02-20_08", "Baseten": "bt-fund-06"}
 
@@ -44,7 +45,7 @@ def multiples():
 def growth():
     m = multiples(); out = []
     for c in dict.fromkeys(r["company"] for r in m):
-        q = [r for r in m if r["company"] == c]; a, b = q[0], q[-1]
+        q = [r for r in m if r["company"] == c]; a, b = next(r for r in q if r["date"] == START[c]), q[-1]
         out.append(dict(company=c, first=a["date"], last=b["date"], value_times=round(b["value_usd_m"] / a["value_usd_m"], 1), sales_times=round(b["run_rate_usd_m"] / a["run_rate_usd_m"], 1), multiple_times=round((b["value_usd_m"] / b["run_rate_usd_m"]) / (a["value_usd_m"] / a["run_rate_usd_m"]), 2)))
     return out
 
