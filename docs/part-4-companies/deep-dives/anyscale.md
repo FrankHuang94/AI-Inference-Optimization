@@ -167,7 +167,7 @@ The nearest semiconductor comparison is a maker of design tools that gives away 
 ## Related pages
 
 - [Serverless platforms compared](../comparisons/02-serverless-platforms.md) · [Inferact](inferact.md) · [Modal](modal.md)
-- [Orchestration](../../part-3-frameworks/layers/3.11-orchestration.md) · [turning an open engine into a company](../case-studies/02-open-source-to-company.md)
+- [Orchestration](../../part-3-frameworks/layers/3.11-orchestration-routing.md) · [turning an open engine into a company](../case-studies/02-open-source-to-company.md)
 - [Deals](../4.08-deals.md)
 
 ## Sources

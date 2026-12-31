@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 215" width="960" height="215" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Every closing brought a copy, or left the core open</title>
+<desc id="d">14 Dec 2018: Confluent closes its own additions. Kafka stays free; 14 Jan 2021: Elastic leaves the open license; Jan 2021: Amazon answers with a copy of its own; Aug 2023: HashiCorp leaves the open license; 20 Sep 2023: A foundation takes in a free copy, OpenTofu; 29 Aug 2024: Elastic adds an open license again</desc>
+<defs></defs>
+<rect width="960" height="215" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Every closing brought a copy, or left the core open</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Red: license closed. Violet: answer of the others. Green: opened again</text>
+<path d="M28.0,88.0 L795.3,88.0" fill="none" stroke="#e4e6ea" stroke-width="3" stroke-linejoin="round" />
+<circle cx="35.0" cy="88.0" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="28.0" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >14 Dec 2018</text>
+<text x="28.0" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >Confluent closes its</text>
+<text x="28.0" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >own additions. Kafka</text>
+<text x="28.0" y="166.0" font-size="12.5" fill="#555555" text-anchor="start" >stays free</text>
+<circle cx="185.7" cy="88.0" r="7" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="178.7" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >14 Jan 2021</text>
+<text x="178.7" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >Elastic leaves the</text>
+<text x="178.7" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >open license</text>
+<circle cx="336.3" cy="88.0" r="7" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="329.3" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Jan 2021</text>
+<text x="329.3" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >Amazon answers with</text>
+<text x="329.3" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >a copy of its own</text>
+<circle cx="487.0" cy="88.0" r="7" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="480.0" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Aug 2023</text>
+<text x="480.0" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >HashiCorp leaves the</text>
+<text x="480.0" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >open license</text>
+<circle cx="637.7" cy="88.0" r="7" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="630.7" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >20 Sep 2023</text>
+<text x="630.7" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >A foundation takes in</text>
+<text x="630.7" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >a free copy, OpenTofu</text>
+<circle cx="788.3" cy="88.0" r="7" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="781.3" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >29 Aug 2024</text>
+<text x="781.3" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >Elastic adds an open</text>
+<text x="781.3" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >license again</text>
+<text x="28.0" y="203.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: posts of Confluent, Elastic, Amazon and the Linux Foundation, 2018 to 2024, data/calc/open_source_events.csv.</text>
+</svg>
