@@ -100,20 +100,20 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 3.19.4 NVIDIA opens its software | 1,361 | 1,500 | 5 | 5 |
 | 3.19.5 A new model on release day | 1,294 | 1,500 | 6 | 5 |
 | 3.19.6 AMD's software gap | 1,715 | 1,500 | 6 | 5 |
-| 4.0 How the industry formed | 4,186 | 4,000 | 10 | 8 |
-| 4.1 Market map and twelve briefs | 6,056 | 6,000 | 10 | 8 |
+| 4.0 How the industry formed | 4,208 | 4,000 | 10 | 8 |
+| 4.1 Market map and twelve briefs | 6,077 | 6,000 | 10 | 8 |
 | 4.2 The database | 589 | | 4 | 4 |
-| 4.3.1 Baseten | 2,299 | 1,800 | 8 | 5 |
-| 4.3.2 Fireworks AI | 2,223 | 1,800 | 10 | 5 |
-| 4.3.3 Together AI | 2,052 | 1,800 | 9 | 5 |
-| 4.3.4 Modal | 1,958 | 1,800 | 10 | 5 |
-| 4.3.5 fal | 1,867 | 1,800 | 9 | 5 |
-| 4.3.6 DeepInfra | 2,117 | 1,800 | 10 | 5 |
+| 4.3.1 Baseten | 2,298 | 1,800 | 8 | 5 |
+| 4.3.2 Fireworks AI | 2,234 | 1,800 | 10 | 5 |
+| 4.3.3 Together AI | 2,063 | 1,800 | 9 | 5 |
+| 4.3.4 Modal | 1,963 | 1,800 | 10 | 5 |
+| 4.3.5 fal | 1,873 | 1,800 | 9 | 5 |
+| 4.3.6 DeepInfra | 2,121 | 1,800 | 10 | 5 |
 | 4.3.7 Inferact | 1,913 | 1,800 | 8 | 5 |
 | 4.3.8 RadixArk | 1,782 | 1,800 | 8 | 5 |
-| 4.3.9 Tensormesh | 1,786 | 1,800 | 8 | 5 |
+| 4.3.9 Tensormesh | 1,791 | 1,800 | 8 | 5 |
 
-Most pages run a tenth to a fifth below their targets. The build spec calls the word count a ceiling, so they were not padded.
+Most pages of Parts 0 to 3 run a tenth to a fifth below their targets. The pages of Part 4 run up to a quarter above them, because the reviews added tests and conditions. Session 9 should shorten them when it reviews Part 4 as a whole.
 
 Also done: 10 interactive pages of 14 and the offline company database, 24 animations of 24, and 10 labs, two more than planned.
 
@@ -131,6 +131,8 @@ Also done: 10 interactive pages of 14 and the offline company database, 24 anima
 - **Tensormesh:** its "customer case" is a test with a partner, and 1.10 times is the ceiling of that test.
 
 **A second check of the fixes.** Four fresh checkers read all 209 corrections on a frozen copy. 165 were right, 33 were incomplete, ten had brought a new error, and one finding had rightly been refused. They also found about sixty open or new material points, some of them twice. All were corrected, each checked at its source first. The largest: fal's places in the neutral test mostly measure its partners; Together's claimed lead for one user had been about 3 times in 2024, not 4; Fireworks had three bad runs in one test, not one; Inferact's founders did not all write the first engine; and the market map put large firms into years in which they did not have this business.
+
+**A last check of that round.** One more fresh checker read only the 215 lines that this second round of corrections had changed. 176 were right. It reported 26 findings, six of them material: the site gives no time for the maker's own offers of one video model, so fal had been compared with itself; a table head promised more sellers than its numbers cover; two comparisons did not have the same basis; a share divided two dates; and a tie of Baseten to the tester was missing. All 26 were corrected, each checked at its source first. Nobody has checked these last corrections.
 
 **Session 7, the new pages and Part 3 as a whole.** Four reviewers who had not seen the drafting notes worked on 30 December 2026. They reported 119 material errors: 35 on 3.8 to 3.11, 23 on 3.12 to 3.16, 33 on the six cases, and 28 on 3.18 and on contradictions inside Part 3. All were addressed in the same session, with most of the smaller ones. The largest changes:
 

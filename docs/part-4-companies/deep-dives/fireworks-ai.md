@@ -79,16 +79,16 @@ The engine is closed. In 2026 its addresses made five commits to vLLM, SGLang, T
 
 **Figure 6. The fast tiers are second or third for speed. Two of the three are the dearest offer of all.** Source: [Artificial Analysis](https://artificialanalysis.ai/providers/fireworks), 30 December 2026; ranks are our count, grade B.
 
-Four more outside tests cover several sellers. The pages on Baseten, Fireworks, Together, Modal and DeepInfra print the same four (`data/calc/outside_tests.csv`).
+Four more outside tests, printed alike on the pages of all five hosts (`data/calc/outside_tests.csv`):
 
-| Test | Fireworks | The others in the same test |
+| Test | Fireworks | Our other four hosts, where tested |
 |---|---|---|
 | [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also sells its tests to vendors) | 1.95 seconds for the typical answer, last of ten, and 10.5 for the slowest 1%, sixth; 99.5% right, none failed | 0.33 to 1.83 and 3.2 to 17 seconds; 95.5% to 99.3% right, up to 4% failed |
 | [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, six tests on four models (B) | Own service: 0.4 to 3.5 points behind the best seller. Through a marketplace 1.8 to 5.4 in three tests, and **11, 21 and 72** in three others, mostly because answers never came | 0 to 6.8 points; Modal not in it. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines as downloaded: 73% and 76%) | 100% and 100% | 72% to 100%; Modal not in it |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines SGLang and vLLM as downloaded: 73% and 76% on the older model, 96% and 87% on the newer) | 100% and 100% | 72% to 100%; Modal not in it |
 | [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 98.6%, and 75.4% | 98.0% to 100%, and 73.5% to 76.4%; DeepInfra not in it |
 
-Moonshot makes these models and is a partner of [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal), by their own posts. In its coding test all eleven results lie within about three tasks, so their order means little.
+Moonshot makes these models. It gave [Baseten](https://www.baseten.co/blog/how-to-build-a-day-zero-api-for-kimi-k3/) the weights of Kimi K3 early, and [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal) call themselves its partners. In its coding test all eleven results lie within about three tasks, so their order means little.
 
 **Reliability.** The [status page](https://status.fireworks.ai/history) shows 189 notices of trouble from October to 30 December 2026, most of them one slow model for about 14 minutes. Rivals post by other rules, so the number cannot be compared (`data/calc/status_pages.csv`).
 

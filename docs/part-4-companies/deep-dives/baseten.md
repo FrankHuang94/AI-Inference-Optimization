@@ -21,7 +21,7 @@ Baseten calls itself the "operating system for intelligence". It rents GPUs from
 
 Tuhin Srivastava, Philip Howes and Amir Haghighat [met at Gumroad](https://greylock.com/portfolio-news/baseten-self-serve-apps-for-ml/), an online store for creators, in 2012. They built models to catch fraud and struggled to run them in production. Srivastava and Howes later founded Shape, [bought by Reflektive](https://www.prnewswire.com/news-releases/reflektive-acquires-shape-leveraging-people-analytics-innovation-for-real-time-performance-management-and-growth-300669954.html) in 2018. Pankaj Gupta, a former Uber engineer, is the fourth founder.
 
-The first product, in 2021, was a tool for building machine-learning apps, complete with a drag-and-drop screen editor. It did not take off. Haghighat has said that for three years ["the company wasn't working"](https://www.baseten.co/blog/building-the-future-of-ai-infrastructure-amir-haghighat/). The change came around 2022. Customers began putting AI models in front of users, where slow answers lose sales. Baseten dropped the app builder and kept the part that ran the models.
+The first product, in 2021, was a tool for building machine-learning apps, complete with a drag-and-drop screen editor. Haghighat has said that for three years ["the company wasn't working"](https://www.baseten.co/blog/building-the-future-of-ai-infrastructure-amir-haghighat/). The change came around 2022. Customers began putting AI models in front of users, where slow answers lose sales. Baseten dropped the app builder and kept the part that ran the models.
 
 ## Timeline
 
@@ -93,16 +93,16 @@ Baseten leads none of the main engines. Inferact, RadixArk and NVIDIA do.
 
 The site times how long an offer takes to finish a set of tasks. The figure shows every open model with at least eight measured offers, as on the pages of its rivals. On GLM-5.4 Baseten was 16th of 21 for speed but fourth cheapest per task. These are public APIs. Much of Baseten's business is private deployments that nobody outside can measure.
 
-Four more outside tests cover several sellers. The pages on Baseten, Fireworks, Together, Modal and DeepInfra print the same four (`data/calc/outside_tests.csv`).
+Four more outside tests, printed alike on the pages of all five hosts (`data/calc/outside_tests.csv`):
 
-| Test | Baseten | The others in the same test |
+| Test | Baseten | Our other four hosts, where tested |
 |---|---|---|
 | [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also sells its tests to vendors) | 0.33 seconds for the typical answer and 3.2 for the slowest 1%, **first of ten** in both; 95.8% right, none failed | 0.57 to 1.95 and 3.3 to 17 seconds; 95.5% to 99.5% right, up to 4% failed |
-| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, one model (B) | 4.7 points behind the best seller, ninth of twelve, through a marketplace | 0 to 6.8 points; Fireworks through a marketplace also 11, 21 and 72, mostly because answers never came. Modal not in it. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines as downloaded: 73% and 76%) | **72%** on the older one; not in the table of the newer | 72% to 100%; Modal not in it |
+| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, one model (B) | 4.7 points behind the best seller, ninth of twelve, through a marketplace | 0.1 to 2.4 points on this model; Modal not in it. The other tests stand on [their pages](fireworks-ai.md). Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines SGLang and vLLM as downloaded: 73% and 76% on the older model, 96% and 87% on the newer) | **72%** on the older one; not in the table of the newer | 72% to 100%; Modal not in it |
 | [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 98.0%, and 74.6% | 98.6% to 100%, and 73.5% to 76.4%; DeepInfra not in it |
 
-Moonshot makes these models and is a partner of Fireworks, Together and Modal, by their own posts.
+Moonshot makes these models. It gave [Baseten](https://www.baseten.co/blog/how-to-build-a-day-zero-api-for-kimi-k3/) the weights of Kimi K3 early, and [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal) call themselves its partners.
 
 ## Customer case study
 
@@ -136,7 +136,7 @@ Harvey [also works with Fireworks](https://harvey.ai/blog/post-training-update-h
 
 **Figure 7. Baseten lists a B300 at $15.00 an hour; one three-year order works out at about $4.52 if every hour is billed.** Source: provider price pages, 29 and 30 December 2026; WhiteFiber filing, August 2026; `data/gpu_prices.csv`.
 
-The two prices are for different things: a three-year order for 1,392 chips, or by the minute with software, support and idle time included. For comparison, a B300 without a contract costs $5.62 to $18.80 an hour at 28 sellers, $9.25 in the middle ([page 4.3.6](deepinfra.md)). None of these gaps is a margin. They show where a margin must come from: keeping rented chips busy.
+The two prices are for different things: a three-year order for 1,392 chips, or by the minute with software, support and idle time included. For comparison, a B300 without a contract costs $5.62 to $18.80 an hour at 28 sellers, $9.25 in the middle ([page 4.3.6](deepinfra.md)). None of these gaps is a margin. A margin must come from keeping rented chips busy.
 
 Modal bills processor and memory on top. For the same whole machine with an H100 it asks $5.61 and Baseten $6.50, a gap of 14% and not of 34%.
 

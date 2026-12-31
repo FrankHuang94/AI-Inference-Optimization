@@ -81,15 +81,15 @@ The platform is closed. Around it Modal gives more than most:
 
 **Figure 6. Second for speed on one model, 26th on another.** Source: [Artificial Analysis](https://artificialanalysis.ai/leaderboards/providers), 30 December 2026; ranks are our count, grade B.
 
-Four more outside tests cover several sellers. Modal is in two of them. The pages on Baseten, Fireworks, Together, Modal and DeepInfra print the same four (`data/calc/outside_tests.csv`).
+Four more outside tests, printed alike on the pages of all five hosts (`data/calc/outside_tests.csv`). Modal is in two of them.
 
-| Test | Modal | The others in the same test |
+| Test | Modal | Our other four hosts, where tested |
 |---|---|---|
 | [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also sells its tests to vendors) | 0.57 seconds for the typical answer and 3.3 for the slowest 1%, second of ten in both; 99.3% right, none failed | 0.33 to 1.95 and 3.2 to 17 seconds; 95.5% to 99.5% right, up to 4% failed |
 | Epoch AI, December 2025, and Moonshot, November 2025 | Not in them | See the other pages |
 | [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 100%, and 76.4% | 98.0% to 99.8%, and 73.5% to 75.4%; DeepInfra not in it |
 
-Moonshot makes these models and is a partner of [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal), by their own posts. In its coding test all eleven results lie within about three tasks, so their order means little.
+Moonshot makes these models. It gave [Baseten](https://www.baseten.co/blog/how-to-build-a-day-zero-api-for-kimi-k3/) the weights of Kimi K3 early, and [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal) call themselves its partners. In its coding test all eleven results lie within about three tasks, so their order means little.
 
 From 3 to 30 December Modal carried [40% of the tokens](https://openrouter.ai/provider/modal) of GLM-5.4 on the marketplace OpenRouter (our count, `data/calc/glm54_openrouter_share.csv`), much of it on three days. On 30 and 31 December it was 18% to 22%. In all models together it is small there, with about a seventh of DeepInfra's volume.
 
@@ -173,7 +173,7 @@ We found no named customer who left.
 |---|---|---|
 | Speed or cost lead | 2 | Second on one model, near the end on another |
 | Workflow lock-in | 3 | Code is written around its library |
-| Influence over open source | 2 | Helps to maintain gVisor; small in the engines |
+| Influence over open source | 2 | Many changes to gVisor, and a promise to help maintain it; small in the engines |
 | Access to chips | 3 | Many landlords, one contract over five years |
 | Customer relationships | 4 | Customers speak for themselves; about 24 [engineers](https://www.latent.space/p/modal-d) tune models together with them |
 | Proprietary workload data | 2 | Learns for one customer at a time |

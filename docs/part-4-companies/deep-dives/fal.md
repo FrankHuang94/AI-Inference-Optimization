@@ -78,7 +78,8 @@ The best neutral test that we found is by [Artificial Analysis](https://artifici
 | Model | fal's place for speed | Run by |
 |---|---|---|
 | Wan 2.2 | 1st, 2nd and 4th of 6, with three versions | Not in the catalog; two versions are shortened, so probably fal |
-| Vidu Q3 Pro and Turbo | As fast as the maker's own offer, to a tenth of a second | A partner |
+| Vidu Q3 Pro | 3rd of 4, all four within 9 seconds | A partner |
+| Vidu Q3 Turbo | 2nd of 2 | A partner |
 | LTX-2.3 Fast and Pro | 4th of 5, both | A partner |
 | MiniMax H3 | Last of 9 | A partner |
 
@@ -86,7 +87,7 @@ So only the first line says something about fal's own engine. fal's own version 
 
 ![Bar chart of seconds for a clip of 5 seconds of MiniMax H3. H3 Max: under 3 by fal's own figure, 23.5 through Runware. H3 as published: 111 at its maker, 4 at MachGen. Listed as shortened: 4 at Nunchux, 183 at fal, where a partner runs it.](../../assets/charts/fal-clip.svg)
 
-**Figure 5. Plain H3 bought at fal is the slowest of nine offers, and two far smaller companies are first.** Source: Artificial Analysis, 30 December 2026, grade B; Runware's example run and fal's own figure, grade D.
+**Figure 5. H3 bought at fal is the slowest of nine offers, although the site lists it as shortened.** Two far smaller companies are first. Source: Artificial Analysis, 30 December 2026, grade B; Runware's example run and fal's own figure, grade D.
 
 **Quality of H3 Max.** fal wrote in August 2026 that it ranked first in two outside votes. On the site's newer list of December it is 13th, level with the original within the error (grade B).
 
@@ -170,7 +171,7 @@ fal rents. In late 2025 it worked with [about 35 data centers](https://sequoiaca
 | Influence over open source | 2 | One useful tool |
 | Access to chips | 3 | Many landlords, first chips of its own |
 | Customer relationships | 3 | Cases with numbers, few independent voices |
-| Proprietary workload data | 1 | Knows what sells. We found no sign that it learns from requests; its [terms](https://fal.ai/legal/terms-of-service) allow it |
+| Proprietary workload data | 1 | Knows what sells. We found no sign that it learns from requests; its [terms](https://fal.ai/legal/terms-of-service) allow it with anonymous or summed data |
 | Talent | 3 | A small, strong kernel team |
 | Neutrality | 3 | Sells almost everybody, on NVIDIA only |
 | Access to capital | 3 | $1.65B raised in 2026 |

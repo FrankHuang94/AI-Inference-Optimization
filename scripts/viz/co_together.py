@@ -48,7 +48,7 @@ def stack():
 
 def lead():
     r = Q.calc("together_lead.csv"); num = lambda v: float(v) if v else None; col = {"speed for each user": C.COMPUTE, "work of the machine": M, "not stated": C.INK2}
-    fig, ax = K.figure("For one user the claimed lead is small. For many it is still up to 3 times", "How many times faster than an open engine, by Together's own tests. The tests are not alike.", h=5.2, bottom=.26, left=.08, top=.76)
+    fig, ax = K.figure("For each user the claimed lead is small. For the machine it is up to 3 times", "How many times faster than an open engine, by Together's own tests. The tests are not alike.", h=5.2, bottom=.26, left=.08, top=.76)
     for i, q in enumerate(r):
         lo, mid, hi, c = num(q["low"]), num(q["middle"]), num(q["high"]), col[q["kind"]]
         if lo and hi:

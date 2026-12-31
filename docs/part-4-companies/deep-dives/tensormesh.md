@@ -142,7 +142,7 @@ Tensormesh owns no chips that we know of. Who supplied the token service was nev
 | NVIDIA | Comes with the chips. It is an investor as well | Not bound to one maker |
 | WEKA, VAST, DDN, MinIO | Shelf and software from one hand | Works with many shelves |
 
-**Security.** In October 2026 a [hole](https://osv.dev/vulnerability/CVE-2026-105192) became public through which one message could run any program on the cache server. LMCache closed it after 8 days (7 to 15 October), the paid platform after 11.
+**Security.** In October 2026 a [hole](https://osv.dev/vulnerability/CVE-2026-105192) became public through which one message could run any program on the cache server. LMCache closed it after about a week (14 or 15 October, by the source), the paid platform after 11 days.
 
 ## Advantage test
 

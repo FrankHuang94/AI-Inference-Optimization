@@ -65,7 +65,7 @@ The first figures are for a cluster that the customer owns and DeepInfra runs. S
 
 ## Contributions to open source
 
-DeepInfra changes the open engines a lot and sends almost nothing back. Its public copies of TensorRT-LLM, Dynamo and vLLM hold about 900 different changes of its own, or 1,800 if each version branch counts again. Three from its addresses were accepted by TensorRT-LLM and LMCache in 2026 (`data/calc/company_commits.csv`), at least five with the private addresses of its staff. Four of five of its changes to Dynamo name Claude as a co-author.
+DeepInfra changes the open engines a lot and sends almost nothing back. Its public copies of TensorRT-LLM, Dynamo and vLLM hold about 900 different changes of its own, or 1,800 if each version branch counts again. Three from its addresses were accepted by TensorRT-LLM and LMCache in 2026 (`data/calc/company_commits.csv`), at least five with the private addresses of its staff. Three of four of its changes to Dynamo name Claude as a co-author.
 
 ## Independent performance evidence
 
@@ -73,19 +73,19 @@ DeepInfra changes the open engines a lot and sends almost nothing back. Its publ
 
 **Figure 5. Cheap on DeepSeek and GLM-5.4, dear on Kimi, rarely quick.** Source: [Artificial Analysis](https://artificialanalysis.ai/providers/deepinfra), 30 December 2026; ranks are our count, grade B.
 
-Four more outside tests cover several sellers. The pages on Baseten, Fireworks, Together, Modal and DeepInfra print the same four (`data/calc/outside_tests.csv`).
+Four more outside tests, printed alike on the pages of all five hosts (`data/calc/outside_tests.csv`):
 
-| Test | DeepInfra | The others in the same test |
+| Test | DeepInfra | Our other four hosts, where tested |
 |---|---|---|
 | [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also sells its tests to vendors) | 1.83 seconds for the typical answer, ninth of ten, and 17 for the slowest 1%, last; 95.5% of all 600 right, **4% never came**, above the site's limit of 1% | 0.33 to 1.95 and 3.2 to 12 seconds; 95.8% to 99.5% right, up to 1% failed |
 | [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, seven tests on five models (B) | 0.6 to 6.7 points behind the best seller, through a marketplace | 0 to 6.8 points; Fireworks through a marketplace also 11, 21 and 72, mostly because answers never came. Modal not in it. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines as downloaded: 73% and 76%) | 100% and 87% | 72% to 100%; Modal not in it |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines SGLang and vLLM as downloaded: 73% and 76% on the older model, 96% and 87% on the newer) | 100% and 87% | 72% to 100%; Modal not in it |
 | Moonshot, late 2026, Kimi K3.1 Pro | Not in it | See the other pages |
 
-Moonshot makes these models and is a partner of Fireworks, Together and Modal, by their own posts.
+Moonshot makes these models. It gave [Baseten](https://www.baseten.co/blog/how-to-build-a-day-zero-api-for-kimi-k3/) the weights of Kimi K3 early, and [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal) call themselves its partners.
 
 - **Price and quality.** [Four universities](https://arxiv.org/html/2609.37902v1) compared sellers in a paper of September 2026. DeepInfra was the cheapest in 12 of 17 cases. Its answers were at the top for one Llama model and at the bottom for a small one, a gap that the authors do not count as proven. Their finding for the whole market: a higher price buys speed, not better answers.
-- **Broken orders to tools.** An agent starts a program by writing an order in a fixed form. On 10 October 2025 26% of the orders written at DeepInfra with one Kimi model were broken, about as many as at Baseten, Fireworks and Together. Two weeks later none were. On the next model, in November, 13% were broken again. In December 2026 its offers stand in the middle on average, from 5th of 20 to 34th of 36 ([.txt](https://providers.dottxt.ai/providers/deepinfra.json), grade B; .txt sells a cure for broken calls).
+- **Broken orders to tools.** An agent starts a program by writing an order in a fixed form. On 10 October 2025 26% of the orders written at DeepInfra with one Kimi model were broken, about as many as at Baseten, Fireworks and Together. Two weeks later none were. On the next model, in November, 13% were broken again. In December 2026, on models with 20 or more offers, its places run from 5th of 20 to 34th of 36 ([.txt](https://providers.dottxt.ai/providers/deepinfra.json), grade B; .txt sells a cure for broken calls).
 - **A trap for agents.** On two GLM models it [loses the whole saved prompt](https://raw.githubusercontent.com/sst/models.dev/26e745ff8de22d2cc5ee9e5ee2847da82b8e6a27/providers/deepinfra/models/zai-org/GLM-5.3.toml) when a system message, a hidden instruction to the model, arrives in the middle of a chat. Baseten and Fireworks keep it (grade B).
 
 **Reliability.** Its status page is written by its own probes, not by hand. It shows 41 major outages of single models from October to December 2026, half of them shorter than 53 minutes. The longest lasted ten and a half days: [Hy4-flash](https://status.deepinfra.com/models/hy4-flash), from 23 November to 4 December. Of the 114 models that were measured for more than 60 days, the middle one was up 99.998% of the time. Hy4-flash was newer and is not among them (`data/calc/status_pages.csv`).
@@ -116,7 +116,7 @@ Keln does not print the total. The 59 million are 1,440 turns of the middle leng
 | Named in the customer's legal list of suppliers | 10 companies in [one index](https://thirdpartyindex.com/vendors/deepinfra), among them LiveKit, Telnyx and Requesty |
 | Joint case, numbers by the sellers | Latitude |
 | Quoted or named by DeepInfra | Venice AI, OpenCode. LiveKit speaks of ["many billions of tokens per day"](https://www.financialcontent.com/article/gnwcq-2026-9-29-deepinfra-surpasses-100m-arr-triples-token-volume). humans& [ordered](https://finance.yahoo.com/technology/ai/articles/deepinfra-humans-partner-power-next-130000366.html) a cluster of more than 1,000 B300; its co-founder Georges Harik was a lead investor in DeepInfra's last round and had co-founded imo |
-| Through marketplaces | Between about 39% and 71% of its tokens come through OpenRouter, depending on which of its two totals is right, 40 or 22 trillion a week (our division) |
+| Through marketplaces | About 39% of its tokens come through OpenRouter, if its 40 trillion a week of December hold (our division) |
 
 Over the last 30 days it sold more tokens of other makers' models on [OpenRouter](https://openrouter.ai/provider/deepinfra) than anyone else: 71 trillion, or 10% of all such tokens (`data/calc/openrouter_sellers.csv`). In the last week Morph passed it, 18 trillion against 16.
 

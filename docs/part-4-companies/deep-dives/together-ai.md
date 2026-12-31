@@ -66,7 +66,7 @@ The research is real. What it is worth as a lead can be read in Together's own p
 
 ![Dots and bars from 2023 to 2026. The claimed lead in speed for each user: about 3 times in 2024, 1.24 in 2025, 1.31 and 1.24 in 2026. In the work of the machine: up to 4.5 times in 2024, 2.5 to 3 in 2025, 1.3 to 3 in 2026. One claim of 2023, up to 3 times, does not say which.](../../assets/charts/together-lead.svg)
 
-**Figure 5. The claimed lead depends on what is measured.** Source: Together posts, 2023 to 2026, all grade D. In speed for one user it has shrunk from about 3 times in 2024 to about 1.2 or 1.3. For the work of a machine with many users Together still [claims](https://www.together.ai/polymorphic-inference) 1.3 to 3 times the best open engines. We found no outside test of that.
+**Figure 5. The claimed lead depends on what is measured.** Source: Together posts, 2023 to 2026, all grade D. In speed for each user it has shrunk from about 3 times in 2024 to about 1.2 or 1.3. For the work of the whole machine Together still [claims](https://www.together.ai/polymorphic-inference) 1.3 to 3 times the best open engines on NVIDIA's Blackwell chips, and up to 3.7 on one of AMD's. We found no outside test of that.
 
 Together also reports its failures. In 2026 it deleted the giant kernels that it had written by hand. They had served ["one model, one batch size, and one customer"](https://www.together.ai/blog/road-to-together-compiler).
 
@@ -80,16 +80,16 @@ FlashAttention and Mamba come from its scientists, but the code belongs to unive
 
 **Figure 6. No clear place: 6th of 22 on one model, 19th of 22 on another.** Source: [Artificial Analysis](https://artificialanalysis.ai/providers/togetherai), 30 December 2026; ranks are our count, grade B.
 
-Four more outside tests cover several sellers. The pages on Baseten, Fireworks, Together, Modal and DeepInfra print the same four (`data/calc/outside_tests.csv`).
+Four more outside tests, printed alike on the pages of all five hosts (`data/calc/outside_tests.csv`):
 
-| Test | Together | The others in the same test |
+| Test | Together | Our other four hosts, where tested |
 |---|---|---|
 | [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also sells its tests to vendors) | 0.61 seconds for the typical answer, third of ten, but 12.4 for the slowest 1%, eighth; 98.5% right, 1% failed | 0.33 to 1.95 and 3.2 to 17 seconds; 95.5% to 99.5% right, up to 4% failed |
 | [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, seven tests on five models (B) | Own service: 0 to 3.4 points behind the best seller. Through a marketplace 1.4 to 6.8 | 0.4 to 6.7 points; Fireworks through a marketplace also 11, 21 and 72, mostly because answers never came. Modal not in it. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines as downloaded: 73% and 76%) | 72% and 85%, through a marketplace | 72% to 100%; Modal not in it |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines SGLang and vLLM as downloaded: 73% and 76% on the older model, 96% and 87% on the newer) | 72% and 85%, through a marketplace | 72% to 100%; Modal not in it |
 | [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 99.8%, and 73.5% | 98.0% to 100%, and 74.6% to 76.4%; DeepInfra not in it |
 
-Moonshot makes these models and is a partner of [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal), by their own posts. In its coding test all eleven results lie within about three tasks, so their order means little. Its two tests are not the same, so they do not prove that Together repaired anything.
+Moonshot makes these models. It gave [Baseten](https://www.baseten.co/blog/how-to-build-a-day-zero-api-for-kimi-k3/) the weights of Kimi K3 early, and [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal) call themselves its partners. In its coding test all eleven results lie within about three tasks, so their order means little. Its two tests are not the same, so they do not prove that Together repaired anything.
 
 **Clusters.** SemiAnalysis rents and tests GPU clusters. It rated Together Gold in March 2025, Silver in November, and [Bronze](https://newsletter.semianalysis.com/p/clustermax-30-the-industry-standard) in September 2026, mainly for reliability (grade B). It adds that clusters are not Together's main source of revenue.
 

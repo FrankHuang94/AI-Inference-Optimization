@@ -65,7 +65,7 @@ def gift():
     P = {r["price_id"]: r for r in K.rows("prices.csv")}; share = lambda i: float(P[i]["cached_input_usd_per_mtok"]) / float(P[i]["input_usd_per_mtok"]); day = "2026-12-30"
     new, cached, out = 5000, 45000, 500; p, o = .15, .60; base = (new * p + out * o) / 1e6; dec = sorted(float(r["cached_input_usd_per_mtok"]) / float(r["input_usd_per_mtok"]) for r in P.values() if r["as_of"] >= "2026-12" and r["cached_input_usd_per_mtok"] and float(r["input_usd_per_mtok"] or 0) > 0); mid = dec[len(dec) // 2]
     q = [r for r in Q.calc("fixed_model_gpt_oss_120b.csv") if r[day + " input"]]; none = sum(not r[day + " cached"] or float(r[day + " cached"]) >= float(r[day + " input"]) for r in q); apr = share("c22-pr-v4f")
-    t = [("free\n(Tensormesh)", 0, C.MEMORY), ("2%: DeepSeek\nsince 27 April", .02, C.WAIT), (f"{mid:.0%}: middle of\n{len(dec)} prices, Dec.", mid, C.WAIT), (f"{apr:.0%}: DeepSeek,\n24 to 26 April", apr, C.WAIT), (f"100%: {none} of {len(q)} sellers\nof this very model", 1, C.WAIT)]
+    t = [("free\n(Tensormesh)", 0, C.MEMORY), ("2%: DeepSeek,\n27 April and today", .02, C.WAIT), (f"{mid:.0%}: middle of\n{len(dec)} prices, Dec.", mid, C.WAIT), (f"{apr:.0%}: DeepSeek,\n24 to 26 April", apr, C.WAIT), (f"100%: {none} of {len(q)} sellers\nof this very model", 1, C.WAIT)]
     fig, ax = K.figure("How much the gift is worth depends on the rival", "Cost of the same call if cached text costs a share of the price of new text. Free = 1.", h=4.5, bottom=.21)
     for i, (n, s, c) in enumerate(t):
         v = (base + cached * p * s / 1e6) / base; ax.bar(i, v, width=.52, color=c); ax.text(i, v + .1, f"{v:.2f}" if s else "1", ha="center", fontweight="bold", fontsize=12)
