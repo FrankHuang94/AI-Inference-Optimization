@@ -43,7 +43,7 @@ Two smaller shops go below the maker even with closed models. Nunchux takes 10% 
 
 The shops also buy from each other. Replicate lists models that WaveSpeedAI runs. MiniMax, Runware and Runway resell fal's H3 Max.
 
-**Being first is no longer an advantage.** We followed five new models of the second half of 2026. All five stood at fal and at Runware on the same day, and three of them on the day of their release. The general cloud DeepInfra lists one of the five, and that one came 112 days later.
+**Being first is no longer an advantage.** We followed five new models of the second half of 2026. All five stood at fal and at Runware on the same day, and three of them on the day of their release. The general cloud DeepInfra lists one of the five, and that one came 112 days later (`data/calc/media_listing_days.csv`).
 
 ## What the tests say
 

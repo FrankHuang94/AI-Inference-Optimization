@@ -23,7 +23,7 @@ There is no founder here, but a slow turn. In 2006 NVIDIA gave programmers CUDA,
 
 Around 2023 software was to become a business of its own. In November of that year the chief financial officer promised [a run rate of $1 billion](https://www.fool.com/investing/2023/11/28/nvda-stock-earnings-call-q3-ai-stocks/) for software and support by January. In March 2024 NVIDIA packed models with their engines into one container, called NIM, and sold it. In August it aimed for nearly $2 billion a year.
 
-**Then the direction changed.** In March 2025 Dynamo appeared, free, and the core of TensorRT-LLM was opened. In March 2026 NIM dropped NVIDIA's own engine for the free vLLM. Since about August 2026 NIM itself is [free of charge](https://docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings). In October NVIDIA opened [Run:ai](https://developer.nvidia.com/blog/nvidia-runai-is-now-open-source-as-part-of-nvidia-dsx-ai-factory-platform/), the program for sharing chips that it had bought for a reported $700 million. We found no public statement that explains the turn.
+**Then the direction changed.** In March 2025 Dynamo appeared, free, and the core of TensorRT-LLM was opened. In March 2026 NIM dropped NVIDIA's own engine for the free vLLM (versions in `data/calc/nim_engine_versions.csv`). Since about August 2026 NIM itself is [free of charge](https://docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings). In October NVIDIA opened [Run:ai](https://developer.nvidia.com/blog/nvidia-runai-is-now-open-source-as-part-of-nvidia-dsx-ai-factory-platform/), the program for sharing chips that it had bought for a reported $700 million. We found no public statement that explains the turn.
 
 ## Timeline
 

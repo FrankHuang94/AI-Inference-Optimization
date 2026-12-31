@@ -72,7 +72,7 @@ The comparison with LLVM breaks at one point. LLVM belongs to a foundation. MAX 
 
 ## Contributions to open source
 
-Mojo and its kernels stand in one [large public repository](https://github.com/modular/modular), with 275 names of authors in the second half of 2026. Outsiders may change the compiler since September. The use is still small. In December the package of MAX was loaded 14,000 times in thirty days, vLLM 3 million times. (Machines are included in both.)
+Mojo and its kernels stand in one [large public repository](https://github.com/modular/modular), with 275 names of authors in the second half of 2026. Outsiders may change the compiler since September. The use is still small. In December the package of MAX was loaded 14,000 times in thirty days, vLLM 3 million times (`data/calc/modular_downloads.csv`, machines included).
 
 ## Independent performance evidence
 

@@ -67,7 +67,7 @@ A visual, sourced knowledge base. Software comes first: techniques, engines, fra
 | [Case: AMD's software gap](docs/part-3-frameworks/case-studies/06-rocm-amd.md) | Why does the gap open again with every new model? |
 | [How the industry formed](docs/part-4-companies/4.00-history.md) | Who tried to live from running models, and what became of them? |
 | [Market map and twelve briefs](docs/part-4-companies/4.01-market-map.md) | Who sells what between a user and a chip, and what does it earn? |
-| [The company database](docs/part-4-companies/4.02-database.md) | Which 273 companies do we know, and how well? |
+| [The company database](docs/part-4-companies/4.02-database.md) | Which 278 companies do we know, and how well? |
 
 ## The companies, one page each
 

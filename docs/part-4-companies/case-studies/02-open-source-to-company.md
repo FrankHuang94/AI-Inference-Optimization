@@ -88,7 +88,7 @@ All sums are in `scripts/calc/open_source_companies.py`.
 
 - [Inferact](../deep-dives/inferact.md) · [RadixArk](../deep-dives/radixark.md) · [Tensormesh](../deep-dives/tensormesh.md) · [Anyscale](../deep-dives/anyscale.md) · [Red Hat](../deep-dives/red-hat.md)
 - [The compiler startups](03-compiler-startups.md), a group that went another way
-- [History of the frameworks](../../part-3-frameworks/3.00-framework-history.md)
+- [History of the frameworks](../../part-3-frameworks/3.00-history.md)
 
 ## Sources
 

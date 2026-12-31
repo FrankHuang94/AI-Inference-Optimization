@@ -3,7 +3,7 @@
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="331.2pt" viewBox="0 0 691.2 331.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
 <title>Money raised by year</title>
-<desc>2018: 21 million dollars in 3 rounds; 2019: 87 million dollars in 6 rounds; 2020: 69 million dollars in 4 rounds; 2021: 499 million dollars in 14 rounds; 2022: 497 million dollars in 17 rounds; 2023: 681 million dollars in 25 rounds; 2024: 601 million dollars in 28 rounds; 2025: 2473 million dollars in 41 rounds; 2026: 13582 million dollars in 52 rounds</desc>
+<desc>2018: 21 million dollars in 3 rounds; 2019: 87 million dollars in 6 rounds; 2020: 69 million dollars in 4 rounds; 2021: 504 million dollars in 15 rounds; 2022: 497 million dollars in 17 rounds; 2023: 733 million dollars in 26 rounds; 2024: 601 million dollars in 28 rounds; 2025: 2473 million dollars in 41 rounds; 2026: 13595 million dollars in 54 rounds</desc>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -417,8 +417,8 @@ z
    <g id="patch_6">
     <path d="M 280.242875 274.896
 L 318.383087 274.896
-L 318.383087 268.389845
-L 280.242875 268.389845
+L 318.383087 268.320728
+L 280.242875 268.320728
 z
 " clip-path="url(#p25330b4e54)" style="fill: #f47230"/>
    </g>
@@ -433,8 +433,8 @@ z
    <g id="patch_8">
     <path d="M 407.376913 274.896
 L 445.517125 274.896
-L 445.517125 266.015079
-L 407.376913 266.015079
+L 445.517125 265.334339
+L 407.376913 265.334339
 z
 " clip-path="url(#p25330b4e54)" style="fill: #f47230"/>
    </g>
@@ -465,8 +465,8 @@ z
    <g id="patch_12">
     <path d="M 598.07797 146.31174
 L 636.218182 146.31174
-L 636.218182 97.774442
-L 598.07797 97.774442
+L 636.218182 97.608821
+L 598.07797 97.608821
 z
 " clip-path="url(#p25330b4e54)" style="fill: #fdeadf; stroke: #f47230; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
@@ -716,7 +716,7 @@ z
    </g>
    <g id="text_13">
     <!-- $0.5B -->
-    <g style="fill: #191919" transform="translate(281.551418 265.129595) scale(0.11 -0.11)">
+    <g style="fill: #191919" transform="translate(281.551418 265.060478) scale(0.11 -0.11)">
      <defs>
       <path id="DejaVuSans-Bold-13" d="M 2944 2338
 Q 2944 3213 2780 3570
@@ -823,7 +823,7 @@ z
    </g>
    <g id="text_15">
     <!-- $0.7B -->
-    <g style="fill: #191919" transform="translate(408.685457 262.754829) scale(0.11 -0.11)">
+    <g style="fill: #191919" transform="translate(408.685457 262.074089) scale(0.11 -0.11)">
      <use xlink:href="#DejaVuSans-Bold-7"/>
      <use xlink:href="#DejaVuSans-Bold-13" transform="translate(69.578125 0)"/>
      <use xlink:href="#DejaVuSans-Bold-11" transform="translate(139.15625 0)"/>
@@ -1117,7 +1117,7 @@ z
    </g>
    <g id="text_19">
     <!-- all others: -->
-    <g style="fill: #191919" transform="translate(539.135956 118.469605) scale(0.105 -0.105)">
+    <g style="fill: #191919" transform="translate(539.135956 118.386794) scale(0.105 -0.105)">
      <defs>
       <path id="DejaVuSans-44" d="M 2194 1759
 Q 1497 1759 1228 1600
@@ -1234,7 +1234,7 @@ z
      <use xlink:href="#DejaVuSans-1d" transform="translate(467.125 0)"/>
     </g>
     <!-- $3.7B -->
-    <g style="fill: #191919" transform="translate(561.138378 131.072476) scale(0.105 -0.105)">
+    <g style="fill: #191919" transform="translate(561.138378 130.989665) scale(0.105 -0.105)">
      <defs>
       <path id="DejaVuSans-1a" d="M 525 4666
 L 3525 4666
@@ -1256,7 +1256,7 @@ z
    </g>
    <g id="text_20">
     <!-- $13.6B -->
-    <g style="fill: #191919" transform="translate(595.559717 94.514192) scale(0.11 -0.11)">
+    <g style="fill: #191919" transform="translate(595.559717 94.348571) scale(0.11 -0.11)">
      <defs>
       <path id="DejaVuSans-Bold-16" d="M 2981 2516
 Q 3453 2394 3698 2092

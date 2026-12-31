@@ -51,7 +51,7 @@
 | [WEKA](06-optimizers-and-stores.md#weka) | One store for many machines | None. It is not its trade | Yes | 1.5 or 76 times better, by the rival chosen |
 | [VAST Data](06-optimizers-and-stores.md#vast-data) | One store for AI clouds | None. It is not its trade | None found | Fourteen customers carry the firm |
 
-*Engine* means the program that computes the answers which customers buy. *Outside test* counts tests of speed, right answers or walls by somebody without a share in the sale. State of 31 December 2026, our sorting.
+*Engine* means the program that computes the answers which customers buy. *Outside test* counts tests of speed, right answers or walls by somebody without a share in the sale. 31 December 2026, our sorting.
 
 ![Four groups of the 35 firms by engine. Own and closed: Groq, Cerebras, Etched, d-Matrix, AWS, Nebius, FriendliAI, Runware, WaveSpeedAI, Decart, Deepgram, ElevenLabs. On open engines: SambaNova, AMD, Tenstorrent, Huawei, Google, Microsoft, CoreWeave, DigitalOcean, Cloudflare, Hugging Face, Runpod, Ollama, LM Studio, Unsloth, Wafer. None: Vercel, E2B, Daytona, LiteLLM, WEKA, VAST Data. Not stated: Novita AI, Multiverse Computing.](../../assets/svg/short-engines.svg)
 
@@ -73,7 +73,7 @@
 
 **Figure 4. Nearly half are younger than six years.** Source: company pages, filings and directories, `data/calc/company_life.csv`, read in December 2026, grades A to E.
 
-**Two patterns (our reading).** The free engine is the floor. Whoever sells speed must beat it every month, whoever sells something around it must only keep up. And a demo is not a service. Many fast starts and first places come from one request at a time, or from the firm itself.
+**Two patterns (our reading).** The free engine is the floor. Whoever sells speed must beat it every month. Whoever sells something else must only keep up. And a demo is not a service. Many first places come from one request at a time, or from the firm itself.
 
 ## Related pages
 

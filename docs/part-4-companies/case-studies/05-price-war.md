@@ -34,7 +34,7 @@ The company names the reason itself. It ["continued to lower service prices stra
 
 ![Dot chart of 71 offers of one model. Baidu is cheapest at 0.04 cents for an agent's call, Inferact's fast lane dearest at 1.85 cents and 791 tokens a second. The largest dots, Together's spare capacity and Morph, lie between 0.1 and 0.25 cents. The maker asks 0.43 cents in its dear hours.](../../assets/charts/pricewar-offers.svg)
 
-**Figure 3. Most of the crowd undercuts the maker.** Source: [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), 31 December 2026, `data/calc/price_round_offers.csv`.
+**Figure 3. Most of the crowd undercuts the maker.** Source: [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), 31 December 2026, `data/calc/price_round_offers.csv` and `price_round_summary.csv`. Two sellers ask less there than on their own list, Perplexity 0.35 and Cloudflare 0.4 times as much for one call of an agent (`price_two_doors.csv`).
 
 ## The numbers
 

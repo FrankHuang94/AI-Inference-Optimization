@@ -41,7 +41,7 @@ ChatGPT ended that plan. Large language models needed GPUs. "It was tough", chie
 
 **Figure 3. We found no closed part of the engine.** Source: documentation, code and packages, December 2026.
 
-**We checked the word "open".** Red Hat's build of vLLM can be downloaded without a login. We compared the check sums of all its Python files with the free version of the same number. In version 3.6 [97.3% of 2,772 files](https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cuda13.0-ubi9/simple/vllm/) are identical. Most of the rest are repairs taken over early.
+**We checked the word "open".** Red Hat's build of vLLM can be downloaded without a login. We compared the check sums of all its Python files with the free version of the same number. In four versions 97% to 99% were identical (`data/calc/redhat_build_diff.csv`). In version 3.6 it is [97.3% of 2,772 files](https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cuda13.0-ubi9/simple/vllm/). Most of the rest are repairs taken over early.
 
 ## Technical approach
 
@@ -61,7 +61,7 @@ ChatGPT ended that plan. Large language models needed GPUs. "It was tough", chie
 
 **Figure 4. A free version lives two weeks. A bank cannot change its engine that often.** Source: [Red Hat's rules](https://access.redhat.com/support/policy/updates/rhaii), [NVIDIA's](https://docs.nvidia.com/ai-enterprise/lifecycle/latest/application-software.html) and release dates of vLLM in 2026 (middle, our count).
 
-The price of calm is age. At the first sale of eight versions the vLLM inside was 25 to 67 days old. On 31 December 2026 Red Hat's newest held vLLM 0.31.0, while the free one stood at 0.36.0.
+The price of calm is age. At the first sale of eight versions the vLLM inside was 25 to 67 days old (`data/calc/redhat_lag.csv`). On 31 December 2026 Red Hat's newest held vLLM 0.31.0, while the free one stood at 0.36.0.
 
 **And calm is not the same as safe.** Red Hat rates 52 security holes in vLLM as important or critical. For 42 of them there is a repaired version.
 
@@ -118,7 +118,7 @@ Red Hat prints no price. Resellers and clouds do.
 
 **Figure 8. Cheaper than NVIDIA, by a factor of 1.4 to 20.** Source: AWS Marketplace, [CDW](https://www.cdw.com/product/red-hat-ai-inference-server-premium-subscription-1-year-1-physical-vi/8441002) and [NVIDIA's list](https://docs.nvidia.com/ai-enterprise/planning-resource/licensing-guide/pricing/), December 2026, our division, `data/calc/support_prices.csv`.
 
-Beside a rented chip at $2.90 an hour this care costs 2% to 26% on top. The list also steers the buyer. By the prices of a [Japanese reseller](https://redhat.sios.jp/price_list) care for eight chips costs 3.2 million yen a year on Red Hat's Linux, 8.9 million on its Kubernetes, and 6.0 million as the full package with everything inside (December 2026, grade A, our sums). So whoever wants Kubernetes ends up with the full package. On IBM Cloud the same software sells tokens: gpt-oss-120b for $0.10 read and $0.45 written.
+Beside a rented chip at $2.90 an hour this care costs 2% to 26% on top. The list also steers the buyer. By the prices of a [Japanese reseller](https://redhat.sios.jp/price_list) care for eight chips costs 3.2 million yen a year on Red Hat's Linux, 8.9 million on its Kubernetes, and 6.0 million as the full package with everything inside (`data/calc/redhat_server_of_8.csv`, December 2026, grade A). So whoever wants Kubernetes ends up with the full package. On IBM Cloud the same software sells tokens: gpt-oss-120b for $0.10 read and $0.45 written.
 
 ## Revenue
 
@@ -131,7 +131,7 @@ For AI there is no figure, no number of customers and no number of staff.
 
 ## Compute
 
-Customers bring the chips. The promise is "any model on any accelerator". The [catalog](https://catalog.redhat.com/api/containers/v1/repositories?filter=repository=regex=.*rhaii.*) is more careful: on sale for NVIDIA, AMD, ordinary processors and IBM's chips. Google's, Intel's and Amazon's chips are previews, and Amazon's build holds a vLLM of February 2026.
+Customers bring the chips. The promise is "any model on any accelerator". The [catalog](https://catalog.redhat.com/api/containers/v1/repositories?filter=repository=regex=.*rhaii.*) is more careful: on sale for NVIDIA, AMD, ordinary processors and IBM's chips. Google's, Intel's and Amazon's chips are previews, and Amazon's build holds a vLLM of February 2026 (`data/calc/redhat_chips.csv`).
 
 ## Competitors
 
@@ -177,7 +177,7 @@ The nearest semiconductor comparison is a chip for cars: frozen, tested and prom
 
 ## Related pages
 
-- [vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md) · [llm-d and KServe](../../part-3-frameworks/deep-dives/3.05-llm-d-kserve.md)
+- [vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md) · [llm-d and KServe](../../part-3-frameworks/deep-dives/3.05-llm-d.md)
 - [Inferact](inferact.md) · [vLLM with Inferact, and SGLang with RadixArk](../comparisons/03-inferact-radixark.md)
 - [Turning an open-source engine into a company](../case-studies/02-open-source-to-company.md)
 

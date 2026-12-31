@@ -6,13 +6,13 @@ Google,plug-in,"Rented TPUs, whole systems since 2026",,https://github.com/vllm-
 Huawei,plug-in,"Chips, racks, cloud",Has an engine of its own as well,https://github.com/vllm-project/vllm-ascend,A
 Qualcomm,plug-in,"Cards, racks, custom chips",Owns Modular since July 2026,https://github.com/qualcomm/vllm-qaic,A
 Moore Threads,plug-in,Chips and clusters,,https://github.com/MooreThreads/vllm_musa,A
-Tenstorrent,plug-in,"Cards, designs",,https://github.com/tenstorrent/vllm-tt-plugin,A
+Tenstorrent,plug-in,"Cards, designs, tokens",,https://github.com/tenstorrent/vllm-tt-plugin,A
 Rebellions,plug-in,"Cards, racks",,https://pypi.org/project/vllm-rbln/,A
 Cambricon,plug-in,Cards,Two changes in public,https://github.com/Cambricon/vllm-mlu,A
 Axelera AI,plug-in,Small cards,Marked experimental,https://github.com/axelera-ai-hub/vllm-axelera,A
 FuriosaAI,own engine,"Cards, servers",Understands vLLM's interface,https://developer.furiosa.ai/latest/en/furiosa_llm/intro.html,B
 Cerebras,own engine,Mostly tokens from its own cloud,67% of revenue in the third quarter of 2026,https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073366/cbrsannouncesfinancialresu.htm,A
-SambaNova,own engine,"Cloud, racks",,https://sambanova.ai/,D
+SambaNova,own engine,"Cloud, racks; vLLM with a private plug-in",,https://sambanova.ai/,D
 Etched,own engine,Racks,First rack to Jane Street in August 2026,https://www.etched.com/progress/from-zero-to-one,D
 Positron AI,own engine,Racks,,https://www.positron.ai/,D
 Groq,left,Tokens; its old technology is licensed to NVIDIA,,https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud,D

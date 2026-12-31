@@ -73,7 +73,7 @@ One popular test page with the numbers 1.8, 4.2 and 6.5 seconds gives no records
 | Must stay in an existing cloud account | Cloud Run, Lambda, Container Apps | Rights, network and bill are already there |
 | Demo of a known public model | Replicate | Nothing to build, and waiting is not billed for public models |
 
-This table is our reading, not a test.
+This table is our reading, not a test. The price of a room alone differs even more, from $0.03 to $0.25 an hour (`data/calc/serverless_sandbox_price.csv`). How many firms name each seller as a supplier is in `serverless_customers.csv`: Modal 72, Replicate 11, Runpod 9, the others fewer.
 
 **One weakness each.** Modal may interrupt a job with a chip at any time. Runpod's machines wait when the site has no free chip. At Beam the machine around the chip costs more than the chip. Koyeb's future under Mistral is open. Google decides how long the customer pays for waiting.
 

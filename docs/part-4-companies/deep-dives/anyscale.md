@@ -35,7 +35,7 @@ The [paper](https://arxiv.org/abs/1712.05889) came in 2017, the company in 2019.
 
 **Figure 2. The fee follows the price of the machine, not the work.** Source: [price list](https://www.anyscale.com/pricing-detail) and AWS price feed, December 2026, 618 machine types, our division, `data/calc/anyscale_fee.csv`.
 
-A customer with 40% off at AWS pays the fee on the full price. So 25% becomes 42% of the real bill, unless the contract says otherwise (our arithmetic).
+A customer with 40% off at AWS pays the fee on the full price. So 25% becomes 42% of the real bill, unless the contract says otherwise (our arithmetic). For the same machine with one H100 in the customer's own cloud the fee is $1.72 an hour at Anyscale, $0.44 at Northflank and $2.61 at Beam (`data/calc/byoc_fees.csv`).
 
 ## Software stack
 
@@ -43,13 +43,13 @@ A customer with 40% off at AWS pays the fee on the full price. So 25% becomes 42
 
 **Figure 3. A closed version of its own free program, on engines of others.** Source: Anyscale [documentation](https://docs.anyscale.com/runtime) and Ray at commit de9edcc, December 2026.
 
-**Ray is no engine.** vLLM computes the answers. Ray Serve starts copies of vLLM, places them on machines, sends them the requests and changes their number. So it does the same work as [llm-d](../../part-3-frameworks/deep-dives/3.05-llm-d-kserve.md) and [Dynamo](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md). The difference: Ray also runs the data and the training, in one Python program.
+**Ray is no engine.** vLLM computes the answers. Ray Serve starts copies of vLLM, places them on machines, sends them the requests and changes their number. So it does the same work as [llm-d](../../part-3-frameworks/deep-dives/3.05-llm-d.md) and [Dynamo](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md). The difference: Ray also runs the data and the training, in one Python program.
 
 ## Technical approach
 
 | Technique | What it does | Its number and what is missing | Grade |
 |---|---|---|---|
-| [2.11 Scheduling](../../part-2-techniques/cards/2.11-serving-scheduling.md) | Sends a request to the copy that already knows the text | 24.8 times faster than its own older version, and [level with vLLM's free router](https://www.anyscale.com/blog/high-performance-distributed-inference-ray-serve-llm-vllm-google-kubernetes-gke): 355 against 389 thousandths of a second to the first word | C |
+| [2.11 Scheduling](../../part-2-techniques/cards/2.11-scheduling-routing.md) | Sends a request to the copy that already knows the text | 24.8 times faster than its own older version, and [level with vLLM's free router](https://www.anyscale.com/blog/high-performance-distributed-inference-ray-serve-llm-vllm-google-kubernetes-gke): 355 against 389 thousandths of a second to the first word | C |
 | [2.8 Prefill and decode split](../../part-2-techniques/cards/2.08-prefill-decode-split.md) | Separate chips for reading and writing | [1.3 to 2.3 times](https://www.anyscale.com/blog/ray-vllm-prefill-decode-disaggregation-amd-mi325x-67-percent-savings) more requests on equal chips, AMD MI325X. If only the first word counts, it loses | C |
 | [2.5 Moving the cache](../../part-2-techniques/cards/2.05-kv-cache-offloading.md) | Stores what was read in the server's memory | [3.8 times](https://www.anyscale.com/blog/run-coding-agents-on-your-own-gpus) more requests with 58 real prompts from Claude sessions, one machine, one copy of the model | C |
 
@@ -71,7 +71,7 @@ The name went to the PyTorch Foundation in October 2025. More than 67% of the co
 
 **The paid lead flows into the free version.** One switch, advertised for the paid version with "up to 54%" more requests, already lies in the free code. It is off, and anybody can turn it on.
 
-In the second half of 2026 45% of the changes to Ray name an AI tool, nearly always Claude. In December it was 57%.
+In the second half of 2026 45% of the changes to Ray name an AI tool, nearly always Claude. In December it was 57% (`data/calc/anyscale_ai_share.csv`).
 
 ## Independent performance evidence
 
@@ -112,7 +112,7 @@ All three sums are right (`scripts/calc/anyscale_case.py`). The post names one c
 
 ## Pricing
 
-Tokens came back on 15 December 2026, after more than two years. On the marketplace OpenRouter its DeepSeek V4.1 Flash is the 24th cheapest of 72 offers. The first service had started in September 2023 at $1 for a million tokens and closed in August 2024. We found no published reason. Prices had fallen below cost by then ([page 4.0](../4.00-history.md)).
+Tokens came back on 15 December 2026, after more than two years. On the marketplace OpenRouter its DeepSeek V4.1 Flash is the 24th cheapest of 72 offers. Its volume there is small, 41st of 122 sellers (`data/calc/anyscale_openrouter_daily.csv`). The first service had started in September 2023 at $1 for a million tokens and closed in August 2024. We found no published reason. Prices had fallen below cost by then ([page 4.0](../4.00-history.md)).
 
 ## Revenue
 

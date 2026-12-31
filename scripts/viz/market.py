@@ -119,13 +119,14 @@ def cloud():
 
 
 def labs():
-    q = calc("lab_engines.csv"); g = [("Built on an open engine", G, lambda r: r["base"].startswith(("Built", "Partly"))), ("Left an open base for their own", X, lambda r: r["base"].startswith("Own, ")), ("No open base named", C.INK, lambda r: r["base"].startswith(("Own;", "Nothing")))]
-    t0 = f"{sum(g[0][2](r) or g[1][2](r) for r in q)} of {len(q)} labs name an open engine as a base, today or earlier".replace("7 of 13", "Seven of thirteen")
+    q = calc("lab_engines.csv"); kind = lambda r: "none" if r["base"].startswith("Own;") else "left" if r["base"].startswith("Own") or "today not stated" in r["base"] else "open"
+    g = [("On an open engine", G, lambda r: kind(r) == "open"), ("Left an open base for their own", X, lambda r: kind(r) == "left"), ("No open base named", C.INK, lambda r: kind(r) == "none")]; n = sum(kind(r) != "none" for r in q)
+    t0 = f"{n} of {len(q)} labs name an open engine as a base, today or earlier".replace("9 of 15", "Nine of fifteen")
     h = 62; most = max(sum(f(r) for r in q) for *_, f in g); s = SVG(960, 118 + most * (h + 8) + 34, t0, "; ".join(f"{t}: " + ", ".join(f"{r['lab']} ({r['engine']}, {r['base']})" for r in q if f(r)) for t, _, f in g)); s.heading(t0, "Name of the engine and its origin, as far as the labs say so in public")
     for k, (t, c, f) in enumerate(g):
         x = 28 + k * 306; s.text(x + 146, 102, t, 13.5, bold=True, anchor="middle")
         for i, r in enumerate([z for z in q if f(z)]):
-            y = 114 + i * (h + 8); s.box(x, y, 292, h, r["lab"], r["engine"] if r["base"].startswith(("Own; no", "Nothing")) else f"{r['engine']}. {r['base']}", c, size=13, body_size=11.5, fill=C.TINT.get(c, C.PANEL))
+            y = 114 + i * (h + 8); s.box(x, y, 292, h, r["lab"], r["engine"] if kind(r) == "none" else f"{r['engine']}. {r['base']}", c, size=13, body_size=11.5, fill=C.TINT.get(c, C.PANEL))
     s.source("Source: papers, filings, code and job advertisements of the labs, 2023 to 2026; data/calc/lab_engines.csv with a link for each. DeepSeek published the core of its engine in October 2026."); s.save("svg/market-labs.svg")
 
 
@@ -140,12 +141,16 @@ def chips():
 
 
 def support():
-    v = [(r["what"], float(r["usd_per_h100_hour"]), r["kind"]) for r in calc("market_support.csv")]
-    fig, ax = K.figure("Support for a free engine is cheap beside the chip", "US dollars for one H100 and one hour", h=3.7, left=.31, bottom=.17, top=.76)
+    price = {}
+    for r in calc("support_prices.csv"):                 # the first row of each offer and way is the usual one; longer terms follow
+        if r["usd_per_chip_hour"]: price.setdefault((r["offer"].split(",")[0].split(" (")[0], r["way"]), float(r["usd_per_chip_hour"]))
+    rent = [(r["what"], float(r["usd_per_h100_hour"]), "rent") for r in calc("market_support.csv") if r["kind"] == "rent"]
+    v = [("Red Hat's Linux with the engine, by the hour", price["RHEL AI", "by the hour"], "support"), ("Red Hat's engine, by the year", price["Red Hat AI Inference", "by the year"], "support"), ("Red Hat's full platform, by the hour", price["Red Hat AI Enterprise", "by the hour"], "support"), ("NVIDIA, by the year", price["NVIDIA AI Enterprise", "by the year"], "support"), ("NVIDIA, by the hour", price["NVIDIA AI Enterprise", "by the hour"], "support")] + rent
+    fig, ax = K.figure("Support for a free engine is cheap beside the chip", "US dollars for one H100 and one hour", h=4.6, left=.4, bottom=.14, top=.81)
     for i, (n, p, k) in enumerate(reversed(v)):
         ax.barh(i, p, height=.55, color=M if k == "support" else C.WAIT); ax.text(p + .1, i, f"\\${p:.2f}", va="center", fontweight="bold")
-    ax.set_yticks(range(4), [q[0] for q in reversed(v)]); ax.set_xlim(0, 9); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
-    K.save(fig, "charts/market-support.svg", "Source: AWS Marketplace, December 2026 (\\$0.40 an hour for a server with eight H100: Red Hat's Linux for AI, vLLM inside); NVIDIA, \\$4,500 a year for each chip, spread over all hours; rents: list prices on demand, data/gpu_prices.csv. data/calc/market_support.csv.", "Price of engine support against chip rent", "; ".join(f"{n} {p:.2f} dollars" for n, p, _ in v))
+    ax.set_yticks(range(len(v)), [q[0] for q in reversed(v)]); ax.set_xlim(0, 9); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
+    K.save(fig, "charts/market-support.svg", "Source: AWS Marketplace, CDW and NVIDIA's list, December 2026, a year counted as 8,760 hours, data/calc/support_prices.csv; rents: list prices on demand, data/gpu_prices.csv.", "Price of engine support against chip rent", "; ".join(f"{n} {p:.2f} dollars" for n, p, _ in v))
 
 
 if __name__ == "__main__":
