@@ -1,6 +1,6 @@
-# Serving giant expert models across many machines
+# 2.18.10 Serving giant expert models across many machines
 
-**Type:** breakthrough story 2.18.10 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.9](../cards/2.09-moe-serving.md) · **Reading time:** 6 minutes
+**Type:** breakthrough story 2.18.10 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.9](../cards/2.09-moe-serving.md) · **Reading time:** 9 minutes
 
 > **In one sentence:** in early 2025 DeepSeek showed that a very large model gets *cheaper* to run when it is spread over more machines, if enough users share it.
 

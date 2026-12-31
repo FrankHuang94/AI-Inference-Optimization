@@ -1,6 +1,6 @@
-# RadixArk (SGLang)
+# 4.3.8 RadixArk (SGLang)
 
-**Type:** company deep dive 4.3.8 · **Checked:** 2026-12-31 · **Group:** engine company · **Sources:** company posts and terms, a long interview with the chief executive, SGLang's list of maintainers and git history, tax data of a charity · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.8 · **Checked:** 2026-12-31 · **Group:** engine company · **Sources:** company posts and terms, a long interview with the chief executive, SGLang's list of maintainers and git history, tax data of a charity · **Reading time:** 13 minutes
 
 ## Snapshot
 

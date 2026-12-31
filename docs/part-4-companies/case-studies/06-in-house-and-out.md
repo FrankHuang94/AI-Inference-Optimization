@@ -1,6 +1,6 @@
-# One customer moved in-house, one moved out
+# 4.6.6 One customer moved in-house, one moved out
 
-**Type:** business case 4.6.6 · **Checked:** 2026-12-31 · **Question:** when does it pay to run a model oneself, and when to give it away? · **Reading time:** 7 minutes
+**Type:** business case 4.6.6 · **Checked:** 2026-12-31 · **Question:** when does it pay to run a model oneself, and when to give it away? · **Reading time:** 8 minutes
 
 ## The short version
 
@@ -82,6 +82,7 @@ The post says "up to 40%", probably for the whole group (our reading). If it hel
 - [In-house teams](../4.07-in-house-teams.md) · [private engines against open ones](../comparisons/04-private-vs-open-engines.md)
 - [Baseten](../deep-dives/baseten.md) · [AWS in short](../profiles/02-clouds.md)
 - [The engine change](../../part-2-techniques/case-studies/08-engine-migration.md)
+- [5.6 Build, rent or buy the tokens](../../part-5-economics/5.6-build-rent-buy.md)
 
 ## Sources
 

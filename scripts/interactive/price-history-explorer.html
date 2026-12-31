@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Price-history explorer</title>
+<style>
+/*BASE*/
+h2{margin-top:32px}#t td,#t th,#w td,#w th{text-align:right}#t td:nth-child(-n+3),#t th:nth-child(-n+3),#w td:nth-child(-n+2),#w th:nth-child(-n+2){text-align:left}#t th{position:sticky;top:0;background:var(--bg)}#t td{overflow-wrap:anywhere}#c1 line[data-n],#c2 circle[data-n]{cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+<h1>What did a token cost, and when?</h1>
+<p class="sub">Dated list prices of <span id="n1"></span> since November 2021, in dollars for a million tokens. List prices are not bills: large customers pay less.</p>
+<h2 style="margin-top:10px">1. The price lists</h2>
+<div class="controls">
+<label>Seller in color<select id="a"></select></label>
+<label>Compare with<select id="b"></select></label>
+<label>Kind of model<select id="k"><option value="all">All kinds</option><option value="frontier" selected>Best models of their day</option><option value="small">Small models</option><option value="open">Open models at hosts and makers</option><option value="reasoning">Models that think first</option></select></label>
+<label>Price of<select id="y"><option value="mix">Chat: 3 read, 1 written</option><option value="in">New text</option><option value="st">Stored text</option><option value="out">Written text</option><option value="call">One call of an agent, in cents</option></select><small>The call: 94,000 tokens read, 91% of them stored, 1,000 written.</small></label>
+</div>
+<p class="verdict" id="v1" style="margin-top:14px" aria-live="polite"></p>
+<div class="scroll"><svg id="c1" viewBox="0 0 900 430" style="min-width:680px" role="img" aria-label="List prices over time on a multiplying scale"></svg></div>
+<div class="key" id="key"></div>
+<p class="sub">Each bar runs from the first to the last day of a price. Press one to see it. A bar that reaches the right edge is still on the list. Where the end is not known, the bar stops at the last day on which we saw the price.</p>
+<div class="scroll" style="max-height:330px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:0 8px"><table id="t"></table></div>
+<h2>2. What would this job have cost?</h2>
+<div class="controls">
+<label>Month <output id="om"></output><input id="m" type="range" min="0" max="61" step="1"></label>
+<label>Tokens read <output id="or"></output><input id="r" type="range" min="2" max="6" step="0.05"></label>
+<label>Of them stored <output id="os"></output><input id="s" type="range" min="0" max="98" step="1"><small>Counts only where the seller had such a price.</small></label>
+<label>Tokens written <output id="ow"></output><input id="wr" type="range" min="1" max="5" step="0.05"></label>
+</div>
+<div class="scroll" style="margin-top:12px"><table id="w" aria-live="polite"></table></div>
+<h2>3. The same ability, year by year</h2>
+<div class="controls"><label>Test and share of right answers<select id="q"></select></label></div>
+<p class="verdict" id="v2" style="margin-top:14px" aria-live="polite"></p>
+<div class="scroll"><svg id="c2" viewBox="0 0 900 330" style="min-width:680px" role="img" aria-label="Cost of one question at a fixed ability"></svg></div>
+<p class="sub">Each dot is a model that reached the level for less than any before it. The price is that of one question, with all the tokens that the model wrote. Data: Epoch AI, September 2026.</p>
+<details><summary>What this page cannot tell</summary><p>Prices of the first years come from posts and archived price pages (grade B). Many prices of open models come from two public lists kept by volunteers (grade D), which can miss a change for months. A cheaper token is not a cheaper task: newer models often write more. Page 5.2 of this repo takes that apart. In the test GPQA the source counts far fewer tokens for the trial version of Gemini 2.5 Pro than for the finished one; that step is probably no true fall.</p></details>
+</main>
+<script>
+const jobCost=(p,read,stored,out)=>(read*(1-(p[6]===null?0:stored))*p[5]+(p[6]===null?0:read*stored*p[6])+out*p[7])/1e6;
+const priceOf=(p,k)=>k==='in'?p[5]:k==='st'?p[6]:k==='out'?p[7]:k==='call'?100*jobCost(p,94000,.91,1000):(3*p[5]+p[7])/4;
+if(typeof module!=='undefined')module.exports={jobCost,priceOf};
+if(typeof document!=='undefined'){
+/*LIB*/
+const P=/*PRICES*/,TOPS=/*TOPS*/,A=/*ABILITY*/,END='2026-12-31',day=s=>{const[y,m,d]=(s+'-07-01').split('-');return +y+((+m||7)-1)/12+((+d||1)-1)/365},SELL=[...new Set(P.map(p=>p[0]))].sort(),S={a:'OpenAI',b:'DeepSeek',k:'frontier',y:'mix',m:61,r:4.97,s:91,wr:3},money=x=>x>=100?'$'+fmt(x):x>=1?'$'+x.toFixed(2):x>=.01?'$'+x.toFixed(3):'$'+x.toPrecision(2),MON='January February March April May June July August September October November December'.split(' ');
+$('n1').textContent=`${SELL.length} sellers`;$('a').innerHTML=SELL.map(s=>`<option>${esc(s)}</option>`).join('');$('b').innerHTML='<option value="">nobody</option>'+$('a').innerHTML;
+function axis(id,X0,X1,lo,hi,H,unit){const x=v=>60+(v-X0)/(X1-X0)*825,y=v=>H-34-(Math.log10(v)-Math.log10(lo))/(Math.log10(hi)-Math.log10(lo))*(H-50);let h='';for(let e=Math.ceil(Math.log10(lo));e<=Math.log10(hi);e++){const v=Math.pow(10,e);h+=`<line x1="60" x2="885" y1="${y(v)}" y2="${y(v)}" stroke="${col('grid')}"/><text x="53" y="${y(v)+4}" text-anchor="end" font-size="12.5" fill="${col('ink2')}">${unit(v)}</text>`}
+for(let q=Math.ceil(X0);q<=X1;q++)h+=`<line x1="${x(q)}" x2="${x(q)}" y1="16" y2="${H-34}" stroke="${col('grid')}"/><text x="${x(q)}" y="${H-14}" text-anchor="middle" font-size="12.5" fill="${col('ink2')}">${q}</text>`;return{h,x,y}}
+function one(){const q=P.filter(p=>S.k==='all'||p[2]===S.k||(S.k==='frontier'&&p[2]==='reasoning'&&['OpenAI'].includes(p[0]))).map(p=>[p,priceOf(p,S.y)]).filter(z=>z[1]>0),v=q.map(z=>z[1]);if(!v.length){$('v1').textContent='No price of this kind.';$('c1').innerHTML='';$('t').innerHTML='';return}
+const u=S.y==='call'?v=>sig(v)+'¢':v=>'$'+v,g=axis('c1',2021.7,2027.05,Math.min(...v)*.8,Math.max(...v)*1.25,430,u);let h=g.h;const bar=(z,c,w,i)=>`<line data-n="${i}" x1="${g.x(day(z[0][3]))}" x2="${Math.max(g.x(day(z[0][3]))+5,g.x(day(z[0][4]||END)))}" y1="${g.y(z[1])}" y2="${g.y(z[1])}" stroke="${col(c)}" stroke-width="${w}" stroke-linecap="round"><title>${esc(z[0][0]+', '+z[0][1])}</title></line>`;
+q.forEach((z,i)=>{if(z[0][0]!==S.a&&z[0][0]!==S.b)h+=bar(z,'line',3,i)});q.forEach((z,i)=>{if(z[0][0]===S.b)h+=bar(z,'money',5,i)});q.forEach((z,i)=>{if(z[0][0]===S.a)h+=bar(z,'compute',5,i)});$('c1').innerHTML=h;
+const tell=i=>{const[p,x]=q[i];$('v1').textContent=`${p[0]}, ${p[1]}: $${p[5]} new${p[6]===null?'':', $'+p[6]+' stored'}, $${p[7]} written, from ${p[3]}${p[4]?' to '+p[4]:''}. ${p[8]||''}`};$('c1').querySelectorAll('[data-n]').forEach(e=>e.addEventListener('click',()=>tell(+e.dataset.n)));
+const mine=q.filter(z=>z[0][0]===S.a&&!/off-peak/.test(z[0][1])),amt=x=>S.y==='call'?sig(x)+' cents':money(x);if(mine.length){const f=mine[0],l=mine.filter(z=>!z[0][4]||z[0][4]>='2026-12-31').sort((a,b)=>b[1]-a[1])[0],e=mine[mine.length-1],T=TOPS.filter(t=>t[0]===S.a),t0=T[T.length-1],std=S.k==='frontier'&&t0?` Its top standard model costs ${amt(priceOf([0,0,0,0,0,...t0.slice(3)],S.y))} (${t0[1]}).`:'';$('v1').textContent=`${S.a}: from ${amt(f[1])} (${f[0][1]}, ${f[0][3]}) `+(l?`to ${amt(l[1])} for its dearest of this kind at the end of 2026 (${l[0][1]}).`+(std&&l[0][1]!==t0[1]?std:''):S.k==='reasoning'?`to ${amt(e[1])} (${e[0][1]}, until ${e[0][4]}), its last model of this separate kind. Its newer models think as well and stand under the other kinds.`:`to ${amt(e[1])} (${e[0][1]}, until ${e[0][4]}). The list has none of this kind from it at the end of 2026.`)}else $('v1').textContent=`No price of ${S.a} of this kind in the list.`;
+$('key').innerHTML=`<span><i style="background:${col('compute')}"></i>${esc(S.a)}</span>`+(S.b?`<span><i style="background:${col('money')}"></i>${esc(S.b)}</span>`:'')+`<span><i style="background:${col('line')}"></i>all others</span>`;
+const rows=q.filter(z=>z[0][0]===S.a||z[0][0]===S.b);$('t').innerHTML='<tr><th>Since</th><th>Seller</th><th>Model</th><th>New</th><th>Stored</th><th>Written</th><th>Grade</th></tr>'+rows.map(([p])=>`<tr><td>${esc(p[3])}</td><td>${esc(p[0])}</td><td><a href="${esc(p[9])}">${esc(p[1])}</a></td><td>${p[5]}</td><td>${p[6]===null?'':p[6]}</td><td>${p[7]}</td><td>${esc(p[10])}</td></tr>`).join('')}
+function two(){const y=2021+Math.floor((S.m+10)/12),mo=(S.m+10)%12,d=`${y}-${String(mo+1).padStart(2,'0')}-28`,read=Math.pow(10,S.r),out=Math.pow(10,S.wr);$('om').value=MON[mo]+' '+y;$('or').value=fmt(read);$('os').value=S.s+'%';$('ow').value=fmt(out);
+const live=P.filter(p=>p[3]<=d&&(!p[4]||p[4]>=d)),labs=[...new Set(TOPS.map(t=>t[0]))],out2=[],room=p=>{if(p[11])return p[11];const z=/up to (\d+)K/.exec(p[1])||/\((\d+)K\)/.exec(p[1]);return z?+z[1]*1000:1e9};for(const l of labs){const c=TOPS.filter(t=>t[0]===l&&t[2]<=d);if(c.length){const t=c[c.length-1];out2.push([l+', top model',[l,t[1],'',t[2],'',t[3],t[4],t[5],'','','',t[6]]])}}
+const cheap=live.filter(p=>p[7]>0&&room(p)>=read).sort((a,b)=>jobCost(a,read,S.s/100,out)-jobCost(b,read,S.s/100,out))[0];if(cheap)out2.push(['Cheapest of all in the list',cheap]);
+$('w').innerHTML='<tr><th>Who</th><th>Model</th><th>This job</th><th>A thousand such jobs</th></tr>'+(out2.length?out2.map(([l,p])=>{const c=jobCost(p,read,S.s/100,out);return `<tr><td>${esc(l)}</td><td>${esc(p[1])}${room(p)<read?' (cannot read that much at once)':''}</td><td>${money(c)}</td><td>${money(1000*c)}</td></tr>`}).join(''):'<tr><td>No price in the list for this month.</td></tr>')}
+function three(){const s=A[$('q').value],v=s.p.map(p=>p[1]),g=axis('c2',Math.floor(day(s.p[0][0]))-.05,2027,Math.min(...v)*.6,Math.max(...v)*1.6,330,v=>'$'+v);let h=g.h,d='';s.p.forEach((p,i)=>{const x=g.x(day(p[0])),y=g.y(p[1]);d+=i?`H${x}V${y}`:`M${x},${y}`});d+=`H${g.x(2026.75)}`;h+=`<path d="${d}" fill="none" stroke="${col('compute')}" stroke-width="2.2"/>`;
+s.p.forEach((p,i)=>{const x=g.x(day(p[0])),y=g.y(p[1]),r=x>700;h+=`<circle data-n="${i}" cx="${x}" cy="${y}" r="6" fill="${col('compute')}" stroke="${col('bg')}" stroke-width="2"/><text x="${x+(r?-9:9)}" y="${y-8}" text-anchor="${r?'end':'start'}" font-size="12.5" fill="${col('ink')}">${esc(p[2])}</text>`});$('c2').innerHTML=h;
+const a=s.p[0],z=s.p[s.p.length-1],yr=day(z[0])-day(a[0]),t=a[1]/z[1];$('v2').textContent=`${s.t}, level ${s.l}: from ${money(a[1])} a question (${a[2]}, ${a[0]}) to ${money(z[1])} (${z[2]}, ${z[0]}). That is ${sig(t)} times less`+(yr>.8?`, or about ${sig(Math.pow(t,1/yr))} times a year.`:' within '+Math.round(yr*12)+' months.')}
+$('q').innerHTML=A.map((s,i)=>`<option value="${i}">${esc(s.t)}, ${esc(s.l)}</option>`).join('');const start=A.findIndex(s=>/GPQA/.test(s.t)&&s.p.length>2);if(start>0)$('q').value=start;
+for(const k of ['a','b','k','y']){$(k).value=S[k];$(k).addEventListener('change',e=>{S[k]=e.target.value;one()})}for(const k of ['m','r','s','wr']){$(k).value=S[k];$(k).addEventListener('input',e=>{S[k]=+e.target.value;two()})}$('q').addEventListener('change',three);one();two();three()}
+</script>
+</body>
+</html>

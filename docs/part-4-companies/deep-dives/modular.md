@@ -1,6 +1,6 @@
-# Modular
+# 4.3.10 Modular
 
-**Type:** company deep dive 4.3.10 · **Checked:** 2026-12-31 · **Group:** compiler and engine company, owned by a chip maker · **Sources:** filings of the buyer, company posts and license, source code, two long interviews with the founders, one customer's post, a public marketplace · **Reading time:** 11 minutes
+**Type:** company deep dive 4.3.10 · **Checked:** 2026-12-31 · **Group:** compiler and engine company, owned by a chip maker · **Sources:** filings of the buyer, company posts and license, source code, two long interviews with the founders, one customer's post, a public marketplace · **Reading time:** 15 minutes
 
 ## Snapshot
 

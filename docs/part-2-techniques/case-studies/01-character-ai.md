@@ -1,4 +1,4 @@
-# Character.AI: redesigning the model and its cache
+# 2.19.1 Character.AI: redesigning the model and its cache
 
 **Type:** case study 2.19.1 · **Checked:** 2026-12-30 · **Main sources:** the company's posts, grades C and D, and a sworn court filing, grade A · **Reading time:** 9 minutes
 
@@ -16,7 +16,7 @@ Character.AI lets people chat with invented characters. Former Google researcher
 
 The [technical post](https://blog.character.ai/optimizing-ai-inference-at-character-ai-2/) of 20 June 2024 names two facts about the work. There were more than 20,000 questions a second. And the average message came with a history of **180 messages**. In ordinary chat traffic of the time, the middle conversation had two questions. The two figures are not counted the same way, but the distance is large.
 
-(The post has moved, and its pictures are lost. The company's website is being sold, so the address may disappear.)
+(The post has moved, and its pictures are lost. A court approved the sale of the company's app in December 2026, so the address may disappear.)
 
 ## The constraint
 

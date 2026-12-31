@@ -16,7 +16,7 @@ def layers():
              [("Conductors", "many servers", C.NETWORK, [("NVIDIA Dynamo", "routes, plans, splits"), ("llm-d", "the same for Kubernetes"), ("Ray Serve, KServe", "start, watch and scale any model")], "requests", "load, notes held"),
               ("Engines", "one server, or one group of chips", C.COMPUTE, [("vLLM", "widest choice of chips and models"), ("SGLang", "very large models, training"), ("TensorRT-LLM", "NVIDIA's chips only"), ("llama.cpp", "one person's computer")], "old notes", "notes that return"),
               ("Shared notes", "memory outside the chip", C.MEMORY, [("The engine's own", "the first thing to try"), ("LMCache", "between engines and disks"), ("Mooncake Store", "one pool for a cluster")])],
-             "Source: pages 3.1 to 3.7 of this book, December 2026. Simplified: some engines can also split and route by themselves.")
+             "Source: pages 3.1 to 3.7 of this repo, December 2026. Simplified: some engines can also split and route by themselves.")
 
 
 LOOK = {"default": ("on", C.INK, "#ffffff"), "model": ("by model", C.INK2, "#ffffff"), "option": ("switch", C.TINT[C.INK], C.INK), "early": ("early", C.SURFACE, C.INK), "engine": ("engine", C.SURFACE, C.INK3), "no": ("no", C.SURFACE, C.INK3)}

@@ -1,6 +1,6 @@
-# Moonshot: a chat service built around its memory
+# 2.19.3 Moonshot: a chat service built around its memory
 
-**Type:** case study 2.19.3 · **Checked:** 2026-12-30 · **Main sources:** the company's papers of 2024 and 2025, grades B to D, and its published traffic trace, which we recounted · **Reading time:** 9 minutes
+**Type:** case study 2.19.3 · **Checked:** 2026-12-30 · **Main sources:** the company's papers of 2024 and 2025, grades B to D, and its published traffic trace, which we recounted · **Reading time:** 11 minutes
 
 ## The short version
 

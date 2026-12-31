@@ -1,6 +1,6 @@
-# A production team changes its engine: Superhuman
+# 2.19.8 A production team changes its engine: Superhuman
 
-**Type:** case study 2.19.8 · **Checked:** 2026-12-30 · **Main sources:** the customer's own post and two talks, grade C; speed claims from sellers, grade D · **Reading time:** 8 minutes
+**Type:** case study 2.19.8 · **Checked:** 2026-12-30 · **Main sources:** the customer's own post and two talks, grade C; speed claims from sellers, grade D · **Reading time:** 10 minutes
 
 ## The short version
 

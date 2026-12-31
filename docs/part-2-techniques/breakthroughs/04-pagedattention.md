@@ -1,6 +1,6 @@
-# PagedAttention and the birth of vLLM
+# 2.18.4 PagedAttention and the birth of vLLM
 
-**Type:** breakthrough story 2.18.4 · **Checked:** 2026-12-30 · **Mechanism:** [vLLM deep dive](../../part-3-frameworks/deep-dives/3.01-vllm.md) · **Reading time:** 6 minutes
+**Type:** breakthrough story 2.18.4 · **Checked:** 2026-12-30 · **Mechanism:** [vLLM deep dive](../../part-3-frameworks/deep-dives/3.01-vllm.md) · **Reading time:** 8 minutes
 
 > **In one sentence:** in 2023 a Berkeley team managed a model's notes the way an operating system manages memory, and what began after an embarrassing demo became the most used open engine.
 

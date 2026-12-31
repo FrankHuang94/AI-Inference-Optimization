@@ -1,6 +1,6 @@
-# Smaller models, faster kernels, shelves for notes: five short profiles
+# 4.4.6 Smaller models, faster kernels, shelves for notes: five short profiles
 
-**Type:** short profiles 4.4.6 · **Checked:** 2026-12-31 · **Question:** who makes a living from making models smaller, chips faster, or memory larger? · **Reading time:** 9 minutes
+**Type:** short profiles 4.4.6 · **Checked:** 2026-12-31 · **Question:** who makes a living from making models smaller, chips faster, or memory larger? · **Reading time:** 10 minutes
 
 ## How to read these profiles
 

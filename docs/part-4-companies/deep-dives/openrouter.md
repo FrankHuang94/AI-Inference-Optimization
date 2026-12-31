@@ -1,6 +1,6 @@
-# OpenRouter (the wild card)
+# 4.3.16 OpenRouter (the wild card)
 
-**Type:** company deep dive 4.3.16 · **Checked:** 2026-12-31 · **Group:** routing · **Sources:** its posts, documentation, public statistics and code, a long interview with its chief executive, Stripe, the press · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.16 · **Checked:** 2026-12-31 · **Group:** routing · **Sources:** its posts, documentation, public statistics and code, a long interview with its chief executive, Stripe, the press · **Reading time:** 16 minutes
 
 **Why this company?** One of our sixteen places was kept for a surprise. OpenRouter runs no model and owns no chip. But it is the one shop in which nearly all sellers of this field stand side by side, with price, speed and errors in public. Much of what this repository knows about prices comes from there. Whoever steers that shop has a say in who of the others lives.
 
@@ -70,7 +70,7 @@ Until October 2026 the cheapest seller got most of the work. OpenRouter admits t
 
 **A model does not explain itself.** It has no label that tells what it is good for. So developers look at what others use. OpenRouter prints that list every day, and the list brings the customers. The second insight is commercial: with dozens of sellers for one model, somebody neutral must choose.
 
-![Three bars, January to November 2026: paid tokens 52 times, paid spending 8.4 times, price of a token down by 84%.](../../assets/charts/openrouter-growth.svg)
+![Three bars, first week of January to last week of November 2026: paid tokens 52 times, paid spending 8.4 times, price of a token down by 84%.](../../assets/charts/openrouter-growth.svg)
 
 **Figure 6. A percentage of a falling price.** Source: [State of AI](https://openrouter.ai/state-of-ai), December 2026, grade C.
 
@@ -182,13 +182,14 @@ What speaks for a lasting lead is the fee. OpenRouter still takes 5.5% where oth
 
 **The fact that would settle it:** the fee on its price page at the end of 2027, set beside Vercel's traffic and the weekly spending that OpenRouter's own reports print.
 
-The nearest semiconductor comparison is a distributor that also publishes how often each maker's parts fail. Buyers come for the table and stay for the single invoice. The comparison breaks on stock. A distributor buys parts and carries the risk. OpenRouter never owns a token.
+The nearest semiconductor comparison is a distributor that publishes how often each maker's parts fail. Buyers come for the table and stay for the single invoice. The comparison breaks on stock. A distributor buys parts and carries the risk. OpenRouter never owns a token.
 
 ## Related pages
 
 - [Orchestration and routing](../../part-3-frameworks/layers/3.11-orchestration-routing.md) and [model routing](../../part-2-techniques/cards/2.12-model-routing-cascades.md)
 - [A price war](../case-studies/05-price-war.md), with prices from its shelves
 - [Market map, brief 7](../4.01-market-map.md#7-routing-and-orchestration)
+- [5.5 Demand](../../part-5-economics/5.5-demand.md)
 
 ## Sources
 

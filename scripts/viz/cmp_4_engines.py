@@ -1,4 +1,5 @@
 """Pictures for comparison 4.5.4 (private against open engines). Data: data/calc/engine_comparisons.csv, tilert_vs_open.csv, engine_leads.csv, profile_facts.csv (musmith); rules in scripts/calc/private_vs_open.py."""
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -13,15 +14,16 @@ COL = {"seller": (M, "seller, maker or user alone"), "public": (C.WAIT, "its own
 
 
 def forty():
-    q = E.rows(); fig, ax = K.figure(f"Only {sum(E.side(r) in ('audited', 'neutral') for r in q)} of {len(q)} comparisons had a judge", "Work or speed of the private engine, the open one = 1. Lines run from the lowest to the highest claim", h=4.7, left=.07, right=.97, top=.75, bottom=.15); seen = set()
+    q = E.rows(); n = len(q); fig, ax = K.figure(f"Only {sum(E.side(r) in ('audited', 'neutral') for r in q)} of {n} comparisons had a judge", "Private engine · open engine, by date. The open one = 1. Lines run from the lowest to the highest claim", h=9.4, left=.335, right=.965, top=.885, bottom=.075); seen = set()
+    open_name = lambda t: "best public" if t.startswith("best") else "not named" if "not named" in t else t.replace(" and ", ", ")
+    short = lambda r: re.split(r", engine|, engines| with | \(", r["private_side"])[0].replace(" FireAttention", "").replace("muSmith", "µSmith").replace(" Mooncake platform", "").replace(" Tulip and ROSE", "").replace(" LLMBoost", "") + " · " + open_name(r["open_engine"])
     for i, r in enumerate(q):
-        v = [float(r[k]) for k in ("low", "middle", "high") if r[k]]; s = E.side(r); c = COL[s][0]; ax.plot([i, i], [min(v), max(v)], color=c, lw=3.4, alpha=.55, solid_capstyle="round", zorder=2); ax.scatter([i], [max(v)], s=52, color=c, edgecolors="white", linewidths=.9, zorder=3); seen.add(s)
-        if max(v) > 9.5: ax.text(i - .7, max(v), "machine-written engines" if "Smith" in r["private_side"] or "smith" in r["private_side"] else r["private_side"].split()[0] + ", tiny load", ha="right", va="center", fontsize=9.6)
-    ax.axhline(1, color=C.INK2, lw=1.4, ls=(0, (6, 4))); ax.set_yscale("log"); ax.yaxis.set_minor_locator(K.matplotlib.ticker.NullLocator()); ax.set_yticks([1, 2, 4, 8, 16], ["equal", "2x", "4x", "8x", "16x"]); ax.set_ylim(.85, 20)
-    first = {}
-    for i, r in enumerate(q): first.setdefault(r["date"][:4], i)
-    ax.set_xticks(list(first.values()), list(first)); ax.set_xlim(-.8, len(q) - .2); ax.grid(axis="x", visible=False)
-    fig.legend(handles=[K.plt.Line2D([], [], marker="o", color=COL[k][0], ls="", ms=8, label=COL[k][1]) for k in COL if k in seen], loc="upper left", bbox_to_anchor=(.02, .85), ncols=4, fontsize=10, handletextpad=.2)
+        y = n - 1 - i; v = [float(r[k]) for k in ("low", "middle", "high") if r[k]]; s = E.side(r); c = COL[s][0]; seen.add(s)
+        ax.plot([min(v), max(v)], [y, y], color=c, lw=3.4, alpha=.55, solid_capstyle="round", zorder=2); ax.scatter([max(v)], [y], s=46, color=c, edgecolors="white", linewidths=.9, zorder=3)
+        ax.text(max(v) * 1.07, y, f"{max(v):g}", va="center", fontsize=8.6, color=C.INK2)
+    ax.axvline(1, color=C.INK2, lw=1.4, ls=(0, (6, 4))); ax.set_xscale("log"); ax.xaxis.set_minor_locator(K.matplotlib.ticker.NullLocator()); ax.set_xticks([1, 2, 4, 8, 16], ["equal", "2x", "4x", "8x", "16x"]); ax.set_xlim(.85, 22)
+    ax.set_yticks(range(n), [f"{short(r)}, {r['date'][:4]}" for r in q[::-1]], fontsize=9); ax.set_ylim(-.8, n - .2); ax.grid(axis="y", visible=False); ax.tick_params(axis="y", length=0)
+    fig.legend(handles=[K.plt.Line2D([], [], marker="o", color=COL[k][0], ls="", ms=8, label=COL[k][1]) for k in COL if k in seen], loc="upper left", bbox_to_anchor=(.02, .935), ncols=4, fontsize=10, handletextpad=.2)
     K.save(fig, "charts/eng-forty.svg", "Source: published comparisons, 30 October 2023 to 29 December 2026, by one rule, data/calc/engine_comparisons.csv, grades A to D. Different kinds of gains.", "Claimed gains of private engines over open ones, by tester", "; ".join(f"{k}: {sum(E.side(r) == k for r in q)}" for k in COL))
 
 

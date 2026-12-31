@@ -1,6 +1,6 @@
-# Low-precision inference, from 8-bit to 4-bit
+# 2.18.6 Low-precision inference, from 8-bit to 4-bit
 
-**Type:** breakthrough story 2.18.6 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.6](../cards/2.06-quantization.md) · **Reading time:** 7 minutes
+**Type:** breakthrough story 2.18.6 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.6](../cards/2.06-quantization.md) · **Reading time:** 8 minutes
 
 > **In one sentence:** students, hobbyists and chip makers wanted three different things from smaller numbers, and together they changed the form in which models are published.
 

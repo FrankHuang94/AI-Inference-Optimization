@@ -1,6 +1,6 @@
-# Together AI
+# 4.3.3 Together AI
 
-**Type:** company deep dive 4.3.3 · **Checked:** 2026-12-31 · **Group:** inference cloud · **Sources:** company posts and documentation, filings of suppliers, six outside tests, two customers' own accounts · **Reading time:** 10 minutes
+**Type:** company deep dive 4.3.3 · **Checked:** 2026-12-31 · **Group:** inference cloud · **Sources:** company posts and documentation, filings of suppliers, six outside tests, two customers' own accounts · **Reading time:** 15 minutes
 
 ## Snapshot
 
@@ -86,8 +86,8 @@ Four more outside tests, printed alike on the pages of all five hosts (`data/cal
 |---|---|---|
 | [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also sells its tests to vendors) | 0.61 seconds for the typical answer, third of ten, but 12.4 for the slowest 1%, eighth; 98.5% right, 1% failed | 0.33 to 1.95 and 3.2 to 17 seconds; 95.5% to 99.5% right, up to 4% failed |
 | [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, seven tests on five models (B) | Own service: 0 to 3.4 points behind the best seller. Through a marketplace 1.4 to 6.8 | 0.4 to 6.7 points; Fireworks through a marketplace also 11, 21 and 72, mostly because answers never came. Modal not in it. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines SGLang and vLLM as downloaded: 73% and 76% on the older model, 96% and 87% on the newer) | 72% and 85%, through a marketplace | 72% to 100%; Modal not in it |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 99.8%, and 73.5% | 98.0% to 100%, and 74.6% to 76.4%; DeepInfra not in it |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/0bc5061be1a7b5667c2ec71a546a6b1c9ff5af9a/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines SGLang and vLLM as downloaded: 73% and 76% on the older model, 96% and 87% on the newer) | 72% and 85%, through a marketplace | 72% to 100%; Modal not in it |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/28399351e21dfb5ed94d509c7fb1874b1fea7d20/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 99.8%, and 73.5% | 98.0% to 100%, and 74.6% to 76.4%; DeepInfra not in it |
 
 **Rooms for agents.** With 100 rooms opened at once, CodeSandbox, which Together owns, needed 10.3 seconds, 51st of 55 ([ComputeSDK](https://www.computesdk.com/benchmarks/sandboxes/burst-tti), 25 December 2026; C, for the tester sells a router). Together's documentation calls this kit its older one. We found no test of the new one.
 
@@ -123,7 +123,7 @@ Moonshot makes the Kimi models. It gave [Baseten](https://www.baseten.co/blog/ho
 
 ## Pricing
 
-Token prices mostly follow the maker's list. We found nine models at both Together and Fireworks on 30 December 2026. Six cost the same. Together is cheaper on two (GLM-5.3 by 10%, and the input of one NVIDIA model) and 60% dearer on DeepSeek V4.1 Flash 1214, $0.24 against $0.15 for input. DeepInfra is cheaper than both on most of the models that it sells (`data/prices.csv`).
+Token prices mostly follow the maker's list. We found nine models at both Together and Fireworks on 30 December 2026. Six cost the same. Together is cheaper on two (GLM-5.3 by 10%, and the input of one NVIDIA model) and 60% dearer on DeepSeek V4.1 Flash 1214 (of 14 December), $0.24 against $0.15 for input. DeepInfra is cheaper than both on most of the models that it sells (`data/prices.csv`).
 
 Chips got dearer. An H100 in a cluster rose from $2.99 in September 2025 to $3.99, a B200 from $5.50 to $9.29. An H100 behind a managed model jumped from $3.99 to $5.49 in one day, 1 October 2026.
 

@@ -53,7 +53,7 @@ def columns(rel, title, sub, items, source, desc, fmt="{:g}", h=3.6, ylabel="", 
     K.save(fig, rel, source, title.replace("$", ""), desc)
 
 
-def dots(rel, title, sub, lines, source, desc, left=.27, h=None, log=False, ticks=None, fmt="{:g}", legend=None, xlabel=""):
+def dots(rel, title, sub, lines, source, desc, left=.27, h=None, log=False, ticks=None, fmt="{:g}", legend=None, xlabel="", xlim=None):
     """One line for each item with several marked values. lines: (label, [(value, color, marker, text)]). A text that begins with "_" stands below its mark."""
     n = len(lines); H = h or 1.9 + .5 * n; fig, ax = K.figure(esc(title), esc(sub), h=H, left=left, bottom=.62 / H, right=.95, top=1 - (1.22 if legend else .95) / H)
     for i, (lab, pts) in enumerate(reversed(lines)):
@@ -72,6 +72,8 @@ def dots(rel, title, sub, lines, source, desc, left=.27, h=None, log=False, tick
     ax.xaxis.set_major_formatter(lambda v, _: esc(fmt(v) if callable(fmt) else fmt.format(v)))
     if xlabel:
         ax.set_xlabel(esc(xlabel), fontsize=10)
+    if xlim:
+        ax.set_xlim(*xlim)
     if legend:
         fig.legend(handles=[K.plt.Line2D([], [], marker=m, color=c, ls="", ms=8, label=t) for c, m, t in legend], loc="upper left", bbox_to_anchor=(.02, 1 - .76 / H), ncols=6, fontsize=9.8, handletextpad=.2, columnspacing=1.2)
     K.save(fig, rel, source, title.replace("$", ""), desc)

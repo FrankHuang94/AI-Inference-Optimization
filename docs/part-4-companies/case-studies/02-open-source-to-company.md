@@ -1,4 +1,4 @@
-# Turning an open-source engine into a company
+# 4.6.2 Turning an open-source engine into a company
 
 **Type:** business case 4.6.2 · **Checked:** 2026-12-31 · **Question:** how did older firms earn money with a program that is free, and can the firms behind vLLM and SGLang do the same? · **Reading time:** 8 minutes
 

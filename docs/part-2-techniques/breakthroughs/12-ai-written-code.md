@@ -1,6 +1,6 @@
-# AI systems that write inference code
+# 2.18.12 AI systems that write inference code
 
-**Type:** breakthrough story 2.18.12 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.16](../cards/2.16-ai-written-inference.md) · **Reading time:** 7 minutes
+**Type:** breakthrough story 2.18.12 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.16](../cards/2.16-ai-written-inference.md) · **Reading time:** 9 minutes
 
 > **In one sentence:** machines have searched for faster code since 1987, but only when a language model proposed the code and an honest test judged it did the search reach the programs that serve AI itself.
 
@@ -104,7 +104,7 @@ The cost side is small. By our estimate from KDA's figures, the tokens for tunin
 
 Chip design went through this once. Engineers drew gates by hand until programs took over. What made it possible was not the drawing program. It was another program that could check the result against a reference.
 
-It breaks at that check. Two circuits can be *proven* equal. Two kernels are only compared on samples. That gap is where every scandal in this story happened.
+It breaks at that check. Two circuits can be *proven* equal. Two kernels are so far compared on samples. (A first [compiler with proofs](https://arxiv.org/abs/2612.18795) is a paper of December 2026.) That gap is where every scandal in this story happened.
 
 ## Related pages
 
@@ -112,6 +112,7 @@ It breaks at that check. Two circuits can be *proven* equal. Two kernels are onl
 - [2.1 Kernels, compilers and graph optimization](../cards/2.01-kernels-compilers-graph.md)
 - [FlashAttention](03-flashattention.md), written by hand
 - [When optimization goes wrong](../case-studies/09-when-optimization-goes-wrong.md)
+- [6.2 What AI-written optimization changes](../../part-6-synthesis/6.2-ai-written-optimization.md)
 
 ## Sources
 

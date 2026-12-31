@@ -1,6 +1,6 @@
-# fal
+# 4.3.5 fal
 
-**Type:** company deep dive 4.3.5 · **Checked:** 2026-12-31 · **Group:** media inference · **Sources:** company posts and prices, four interviews with the founders (most of them on the channels of investors), makers' price pages, two outside tests, press on money · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.5 · **Checked:** 2026-12-31 · **Group:** media inference · **Sources:** company posts and prices, four interviews with the founders (most of them on the channels of investors), makers' price pages, two outside tests, press on money · **Reading time:** 15 minutes
 
 ## Snapshot
 
@@ -156,7 +156,7 @@ fal rents. The list of suppliers that see customers' data, [read through an inde
 | The makers themselves | Lower or equal prices | One contract for all |
 | Routers such as Lumenfall | Switch sellers by themselves | One seller fewer in the chain |
 
-**One rival leaves.** Together AI ends all its picture and video models on 4 January 2027. On 31 December 2026 its shop already offered none.
+**One rival leaves.** Together AI has announced the end of all its picture and video models for 4 January 2027. On 31 December 2026 its shop already offered none.
 
 The shops for clips and pictures side by side are on [a page of their own](../comparisons/05-media-inference.md).
 

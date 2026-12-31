@@ -1,6 +1,6 @@
-# NVIDIA's inference software
+# 4.3.14 NVIDIA's inference software
 
-**Type:** company deep dive 4.3.14 · **Checked:** 2026-12-31 · **Group:** chip maker, its software business · **Sources:** filings, documentation, release notes, price pages, code history, a customer's post, press · **Reading time:** 10 minutes
+**Type:** company deep dive 4.3.14 · **Checked:** 2026-12-31 · **Group:** chip maker, its software business · **Sources:** filings, documentation, release notes, price pages, code history, a customer's post, press · **Reading time:** 15 minutes
 
 **What this page covers.** Only the software that runs, packages and spreads models, and only as a business. The engine [TensorRT-LLM](../../part-3-frameworks/deep-dives/3.03-tensorrt-llm.md) and the traffic director [Dynamo](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md) have pages of their own. So has the [opening of the closed core](../../part-3-frameworks/case-studies/04-nvidia-opens-software.md).
 
@@ -176,6 +176,7 @@ The nearest semiconductor comparison is the design kit that a chip factory gives
 - [TensorRT-LLM](../../part-3-frameworks/deep-dives/3.03-tensorrt-llm.md), [Dynamo](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md), [NVIDIA opens its software](../../part-3-frameworks/case-studies/04-nvidia-opens-software.md)
 - [Why chip makers buy software companies](../case-studies/04-chip-makers-buy-software.md), [deals](../4.08-deals.md)
 - [Where the hardware matters](../../part-3-frameworks/3.18-hardware.md)
+- [6.3 Scenarios to 2030](../../part-6-synthesis/6.3-scenarios.md)
 
 ## Sources
 

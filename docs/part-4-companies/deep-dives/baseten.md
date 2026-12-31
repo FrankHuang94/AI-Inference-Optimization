@@ -1,6 +1,6 @@
-# Baseten
+# 4.3.1 Baseten
 
-**Type:** company deep dive 4.3.1 · **Checked:** 2026-12-31 · **Group:** inference cloud · **Sources:** company posts, SEC filings, suppliers' filings, five outside tests · **Reading time:** 10 minutes
+**Type:** company deep dive 4.3.1 · **Checked:** 2026-12-31 · **Group:** inference cloud · **Sources:** company posts, SEC filings, suppliers' filings, five outside tests · **Reading time:** 15 minutes
 
 ## Snapshot
 
@@ -97,8 +97,8 @@ Four more outside tests, printed alike for all five hosts:
 |---|---|---|
 | [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also sells its tests to vendors) | 0.33 seconds for the typical answer and 3.2 for the slowest 1%, **first of ten** in both; 95.8% right, none failed | 0.57 to 1.95 and 3.3 to 17 seconds; 95.5% to 99.5% right, up to 4% failed |
 | [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, one model (B) | 4.7 points behind the best seller, ninth of twelve, through a marketplace | 0.1 to 2.4 points on this model; Modal not in it. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines SGLang and vLLM as downloaded: 73% and 76% on the older model, 96% and 87% on the newer) | **72%** on the older one; not in the table of the newer | 72% to 100%; Modal not in it |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 98.0%, and 74.6% | 98.6% to 100%, and 73.5% to 76.4%; DeepInfra not in it |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/0bc5061be1a7b5667c2ec71a546a6b1c9ff5af9a/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines SGLang and vLLM as downloaded: 73% and 76% on the older model, 96% and 87% on the newer) | **72%** on the older one; not in the table of the newer | 72% to 100%; Modal not in it |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/28399351e21dfb5ed94d509c7fb1874b1fea7d20/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 98.0%, and 74.6% | 98.6% to 100%, and 73.5% to 76.4%; DeepInfra not in it |
 
 **Rooms for agents.** With 100 rooms opened at once, Baseten's Blaxel needed 0.32 seconds, 9th of 55 ([ComputeSDK](https://www.computesdk.com/benchmarks/sandboxes/burst-tti), 25 December 2026; C, for the tester sells a router).
 

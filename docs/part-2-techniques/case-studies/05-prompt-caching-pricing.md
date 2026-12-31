@@ -1,4 +1,4 @@
-# Prompt caching at API providers: how a systems trick became a price
+# 2.19.5 Prompt caching at API providers: how a systems trick became a price
 
 **Type:** case study 2.19.5 · **Checked:** 2026-12-30 · **Main sources:** the sellers' price pages, grade A to B; the cost of serving is our estimate, grade E · **Reading time:** 9 minutes
 
@@ -135,6 +135,7 @@ The nearest semiconductor comparison is a wafer bank. A customer pays the foundr
 - [RadixAttention and the price of a cached token](../breakthroughs/07-radixattention.md)
 - [Coding-agent traffic](06-coding-agent-traffic.md)
 - [DeepSeek's inference system](02-deepseek-inference-system.md)
+- [5.2 Prices over time](../../part-5-economics/5.2-prices.md)
 
 ## Sources
 

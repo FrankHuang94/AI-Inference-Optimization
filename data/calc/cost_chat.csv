@@ -1,0 +1,17 @@
+model,result_id,speed_9_of_10,tokens_at_list_price_usd_per_hour,cost_share_of_list_pct
+"MiniMax M3, 4-bit, no guesses",438420,19.4,16.79,42
+"MiniMax M3, 4-bit, no guesses",438408,31.4,13.34,53
+"MiniMax M3, 4-bit, no guesses",438410,48.1,10.12,70
+"MiniMax M3, 4-bit, no guesses",438416,70.3,7.25,98
+"MiniMax M3, 4-bit, no guesses",438406,100.0,5.08,140
+"MiniMax M3, 4-bit, no guesses",438409,132.8,3.31,214
+"MiniMax M3, 4-bit, no guesses",438404,160.2,2.03,350
+"MiniMax M3, 4-bit, no guesses",438412,190.9,1.18,601
+"Qwen3.5 397B, 8-bit, guesses",442562,20.4,32.01,22
+"Qwen3.5 397B, 8-bit, guesses",442559,35.9,27.98,25
+"Qwen3.5 397B, 8-bit, guesses",442560,59.5,22.9,31
+"Qwen3.5 397B, 8-bit, guesses",442561,93.9,17.7,40
+"Qwen3.5 397B, 8-bit, guesses",442563,140.7,13.01,55
+"Qwen3.5 397B, 8-bit, guesses",442558,202.5,9.25,77
+"Qwen3.5 397B, 8-bit, guesses",442556,267.0,6.31,113
+"Qwen3.5 397B, 8-bit, guesses",442557,343.6,3.95,180

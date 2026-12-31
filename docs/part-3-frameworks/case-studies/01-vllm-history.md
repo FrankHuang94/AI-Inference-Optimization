@@ -1,6 +1,6 @@
-# Replacing the engine in flight: vLLM
+# 3.19.1 Replacing the engine in flight: vLLM
 
-**Type:** case study 3.19.1 · **Checked:** 2026-12-30 · **Main sources:** vLLM's code at each version, grade A; its own posts and issues, grade B to D · **Reading time:** 8 minutes
+**Type:** case study 3.19.1 · **Checked:** 2026-12-30 · **Main sources:** vLLM's code at each version, grade A; its own posts and issues, grade B to D · **Reading time:** 10 minutes
 
 ## The short version
 

@@ -1,6 +1,6 @@
-# Cursor and Fireworks: when the old file is the guess
+# 2.19.4 Cursor and Fireworks: when the old file is the guess
 
-**Type:** case study 2.19.4 · **Checked:** 2026-12-30 · **Main source:** posts by the two companies, grade D for speed · **Reading time:** 8 minutes
+**Type:** case study 2.19.4 · **Checked:** 2026-12-30 · **Main source:** posts by the two companies, grade D for speed · **Reading time:** 9 minutes
 
 ## The short version
 
@@ -8,7 +8,7 @@
 - The trick: most of a changed file is the old file. So let the old file be the guess, and check it in long pieces.
 - **The numbers rebuild.** They also suggest something the company did not say. On average at least 92% of the tokens were copied, if checking a piece takes as long as writing one token.
 - The method was not new. The same loop had been published in 2021, for correcting grammar.
-- **A year later Cursor needed it less.** Better models learned to write only the changed lines. Others still sell the trick. OpenAI ends its version in January 2027, together with the last models that support it.
+- **A year later Cursor needed it less.** Better models learned to write only the changed lines. Others still sell the trick. OpenAI has said that its version ends in January 2027, together with the last models that support it.
 
 ## The organization and its workload
 

@@ -97,7 +97,97 @@ def companies():
     return out
 
 
-DATA = {"COMPANIES": companies, "GRIDS": grids, "READ": read_time, "CURVE": curve, "MODELS": models, "CHIPS": chips, "EVENTS": events}
+SIX = ("vllm", "sglang", "tensorrt-llm", "llama-cpp", "dynamo", "llm-d")
+
+
+def matrix():
+    return [dict(t=r["technique_id"], n=r["short_name"], **{i: r[i] for i in SIX}) for r in rows("calc/engine_matrix.csv")]
+
+
+def features():
+    return [dict(e=r["framework_id"], t=r["technique_id"], f=r["feature"], s=r["supported"], v="" if r["since_version"] == "not checked" else r["since_version"], m=r["maturity"], u=r["doc_link"]) for r in rows("framework_features.csv") if r["framework_id"] in SIX and r["technique_id"]]
+
+
+def frameworks():
+    return [dict(id=r["framework_id"], n=r["name"], l=r["layer"], f=r["first_release"][:7], v=r["latest_version"], d=r["latest_version_date"], p=r["pinned_version"] or r["latest_version"], i=r["licence"], o=r["lead_organization"], c=r["chips_supported"], s=r["status"], u=r["repo_url"])
+            for r in sorted(rows("frameworks.csv"), key=lambda r: r["name"].lower())]
+
+
+def pairs():
+    """Pairs of public runs of two engines: work of the first divided by work of the second at a low, a middle and a high speed for each user."""
+    out = [dict(k="SGLang against vLLM", m=r["model"], c=r["chip"].upper(), l=r["layout"], v=[round(num(r[x + "_speed_tps"])) for x in ("low", "middle", "high")], r=[num(r[x + "_ratio"]) for x in ("low", "middle", "high")], d=f"{r['sglang_run']} and {r['vllm_run']}")
+           for r in rows("calc/sglang_vllm_pairs.csv")]
+    g = {}
+    for r in rows("calc/trt_ratios.csv"):
+        g.setdefault((r["test"], r["trt_series"], r["rival"] if r["rival"] in ("vLLM", "SGLang") else "SGLang" if "sglang" in r["rival_series"] else "vLLM", r["trt_date"], r["rival_date"]), []).append((num(r["speed_per_user"]), num(r["ratio"])))
+    for (test, series, rival, d1, d2), v in g.items():
+        v.sort(); q = (v[0], v[len(v) // 2], v[-1]); model, *rest = test.split(", ")
+        out.append(dict(k=f"TensorRT-LLM against {rival}", m=model + (", chat" if "k in" in test else ""), c=series.split("_")[0].upper() + (", no guessing" if "no speculation" in test else ", guessing" if "MTP" in test else ""), l="split" if "dynamo" in series else "one server", v=[round(x[0]) for x in q], r=[x[1] for x in q], d=f"{d1} and {d2}"))
+    return out
+
+
+MACHINES = [("B200, vLLM, 17 December", "b200", "vllm", "2026-12-17", ("4", "8")), ("B300, vLLM, 10 November", "b300", "vllm", "2026-11-10", ("4", "8")), ("GB300 rack, Dynamo with SGLang, 23 December", "gb300", "dynamo-sglang", "2026-12-23", None), ("GB300, four chips, vLLM, 10 November", "gb300", "vllm", "2026-11-10", None),
+            ("AMD MI355X, vLLM, 21 December", "mi355x", "vllm", "2026-12-21", None), ("H200, vLLM, 12 December", "h200", "vllm", "2026-12-12", None), ("H100, vLLM, 16 December", "h100", "vllm", "2026-12-16", None)]
+OFFPEAK = [.15, .003, .60]            # DeepSeek's own price for V4.1 Flash 1214 outside its peak hours, row w-pr-ds-02 of prices.csv
+
+
+def work():
+    """Measured work of one chip, coding sessions with DeepSeek V4.1 Flash. A point that another one beats in speed and in work is left out."""
+    out = []; q = [r for r in rows("calc/work_points.csv") if r["load"] == "coding agent"]; sys.path.insert(0, str(ROOT / "scripts/calc")); from token_cost import example, machine; know = {r["chip"]: r for r in rows("calc/machine_defaults.csv")}
+    for name, chip, engine, date, _ in MACHINES:
+        pts, most = [], 0
+        for r in sorted((r for r in q if (r["chip"], r["engine"], r["date"]) == (chip, engine, date)), key=lambda r: -num(r["speed_9_of_10"])):
+            if num(r["total_tps_chip"]) > most:
+                most = num(r["total_tps_chip"]); pts.append(dict(s=round(num(r["speed_9_of_10"])), n=num(r["new_tps_chip"]), c=num(r["cached_tps_chip"]), w=num(r["written_tps_chip"]), i=num(r["mean_input"]), o=num(r["mean_output"]), f=num(r["found_share"]), k=int(num(r["chips"])), id=r["result_id"]))
+        h = example(**machine(chip)); m = know[chip]; d = dict(price=num(m["all_in_usd_chip"]), kw=num(m["kw_average"]), rated=num(m["kw_rated"]), hour=num(m["by_the_hour"]), three=num(m["three_years"]), own=round(sum(h.values()) - h["people"], 2), left=m["worth_2030"], note=f"{m['price_from']} (grade {m['evidence']}). Rents: {m['rents_from'][0].lower() + m['rents_from'][1:]}.")
+        out.append(dict(name=name, chip=chip, model="DeepSeek V4.1 Flash", date=f"{int(date[8:])} {'November' if date[5:7] == '11' else 'December'} 2026", price=OFFPEAK, d=d, pts=pts[::-1]))
+    return out
+
+
+def cost_inputs():
+    return dict({r["input"]: num(r["value"]) for r in rows("calc/cost_inputs.csv")}, old=[m[1] for m in MACHINES].index("h200"))
+
+
+def offers():
+    """Price tags for DeepSeek V4.1 Flash 1214 at OpenRouter on 31 December 2026, each with its measured speed and discount."""
+    q = {r["offer"]: r for r in rows("calc/price_round_offers.csv")}; tag = lambda r: [num(r["input"]), num(r["cached"] or r["input"]), num(r["output"])]; cut = lambda r: num(r["discount"] or 0); speed = lambda r: num(r["tokens_per_s"] or 0)
+    order = [q[x["offer"]] for x in rows("calc/price_war_offers.csv") if x["offer"] in q]; best = {}
+    for r in order:                                                         # the cheapest offer of each seller, then the seller in the middle
+        best.setdefault(r["seller"], r)
+    best = list(best.values()); mid = best[len(best) // 2]; low = order[0]; steady = next(r for r in order if not cut(r) and not re.search("spot|flex|batch", r["offer"])); fast = next(r for r in order if speed(r) >= 390 and not cut(r)); top = order[-1]
+    one = lambda n, r: dict(n=n, p=tag(r), s=round(speed(r)))
+    return [one(f"Cheapest offer: {low['seller']}, {100 * cut(low):.0f}% off for now", low), one(f"Cheapest firm price: {steady['seller']}", steady), one(f"In the middle of {len(best)} sellers: {mid['seller']}", mid), dict(n="The maker, cheap hours", p=OFFPEAK, s=round(speed(q["deepseek"]))), dict(n="The maker, dear hours", p=[2 * x for x in OFFPEAK], s=round(speed(q["deepseek"]))),
+            one(f"Cheapest firm price above 390 tokens a second: {fast['seller']}", fast), one(f"Dearest offer: {top['seller']}", top)]
+
+
+def price_history():
+    """Dated list prices of 13 sellers since November 2021. An empty end means: still on the list, or the end is not known."""
+    out = []
+    for r in rows("calc/price_history.csv"):
+        if not r["input_usd_per_mtok"] or not r["output_usd_per_mtok"] or not r["date_from"] or r["date_from"] > "2026-12-31":
+            continue
+        out.append([r["provider"].replace(" (international)", ""), r["model"], r["kind"], r["date_from"], r["date_to"] or (r["as_of"] if "END NOT KNOWN" in r["notes"] else ""), num(r["input_usd_per_mtok"]), num(r["cached_input_usd_per_mtok"]), num(r["output_usd_per_mtok"]), r["change_note"], r["source_url"], r["evidence"], int(r["reads_up_to"] or 0)])
+    return sorted(out, key=lambda r: (r[3], r[0], r[1]))
+
+
+def tops():
+    """The top standard model of nine labs by date, as on page 5.2: [lab, model, first day, new, stored, written, most tokens that it reads if fewer than 100,000]. Google had none before May 2024."""
+    most = {r["price_id"]: int(r["reads_up_to"] or 0) for r in rows("calc/price_history.csv")}
+    return [[r["lab"].replace(" (international)", ""), r["model"], r["date_from"], num(r["input_usd_per_mtok"]), num(r["cached_input_usd_per_mtok"]), num(r["output_usd_per_mtok"]), most.get(r["price_id"], 0)] for r in rows("calc/frontier_prices.csv") if not r["model"].startswith("Gemini 1.0")]
+
+
+def abilities():
+    """The cheapest model that reached a fixed share of right answers, by date (Epoch AI 2026)."""
+    g = {}
+    for r in rows("calc/same_ability.csv"):
+        if r["study"] == "Epoch AI 2026":
+            g.setdefault((r["test"], r["level"]), []).append([r["date"], num(r["price"]), r["model"]])
+    for k, p in g.items():                                                 # only what was the cheapest of its day
+        p.sort(); g[k] = [x for i, x in enumerate(p) if all(x[1] < y[1] for y in p[:i])]
+    return [dict(t=t, l=l, p=p) for (t, l), p in g.items() if len(p) > 1]
+
+
+DATA = {"PRICES": price_history, "TOPS": tops, "ABILITY": abilities, "WORK": work, "COSTIN": cost_inputs, "OFFERS": offers, "MATRIX": matrix, "FEATURES": features, "FRAMEWORKS": frameworks, "PAIRS": pairs, "COMPANIES": companies, "GRIDS": grids, "READ": read_time, "CURVE": curve, "MODELS": models, "CHIPS": chips, "EVENTS": events}
 
 
 def build(p):

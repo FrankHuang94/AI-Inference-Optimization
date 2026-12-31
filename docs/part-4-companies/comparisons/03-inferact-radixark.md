@@ -1,6 +1,6 @@
-# vLLM with Inferact, SGLang with RadixArk
+# 4.5.3 vLLM with Inferact, SGLang with RadixArk
 
-**Type:** comparison 4.5.3 · **Checked:** 2026-12-31 · **Question:** two free engines, each with a company built around it. Does the company matter when you choose the engine? · **Reading time:** 5 minutes
+**Type:** comparison 4.5.3 · **Checked:** 2026-12-31 · **Question:** two free engines, each with a company built around it. Does the company matter when you choose the engine? · **Reading time:** 7 minutes
 
 ## The short version
 

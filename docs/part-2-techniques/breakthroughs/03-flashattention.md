@@ -1,6 +1,6 @@
-# FlashAttention
+# 2.18.3 FlashAttention
 
-**Type:** breakthrough story 2.18.3 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.1](../cards/2.01-kernels-compilers-graph.md) · **Reading time:** 6 minutes
+**Type:** breakthrough story 2.18.3 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.1](../cards/2.01-kernels-compilers-graph.md) · **Reading time:** 9 minutes
 
 > **In one sentence:** in May 2022 a team around two doctoral students moved less data instead of calculating less, and made attention several times faster without changing its answer.
 

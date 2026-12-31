@@ -1,6 +1,6 @@
-# vLLM and SGLang on racks: what each step contributed
+# 2.19.7 vLLM and SGLang on racks: what each step contributed
 
-**Type:** case study 2.19.7 · **Checked:** 2026-12-30 · **Main sources:** posts by both projects, mostly grade D, checked against an independent benchmark, grades A and B · **Reading time:** 9 minutes
+**Type:** case study 2.19.7 · **Checked:** 2026-12-30 · **Main sources:** posts by both projects, mostly grade D, checked against an independent benchmark, grades A and B · **Reading time:** 11 minutes
 
 ## The short version
 

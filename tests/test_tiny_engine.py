@@ -34,6 +34,17 @@ class TestTinyEngine(unittest.TestCase):
             with self.subTest(**k):
                 self.same(**k)
 
+    def test_text_with_the_old_and_the_new_library(self):
+        """Version 1.0 of `tokenizers` moved encode and decode into a compiled object. The lab must run with both."""
+        import types
+        ready = types.SimpleNamespace(encode=lambda s, add_special_tokens: types.SimpleNamespace(ids=[len(s)]), decode=lambda ids: "ok")
+        new = types.SimpleNamespace(compile=lambda: ready); saved = sys.modules.get("tokenizers")
+        try:
+            for made in (ready, new):
+                sys.modules["tokenizers"] = types.SimpleNamespace(Tokenizer=types.SimpleNamespace(from_file=lambda f, made=made: made)); w = T.Words(); self.assertGreater(w.chat("Why?")[0], 4); self.assertEqual(w.text([1]), "ok")
+        finally:
+            sys.modules.pop("tokenizers"); sys.modules.update({"tokenizers": saved} if saved else {})
+
     def test_notes_save_reading(self):
         e, q = self.same(); self.assertEqual(sum(x[1] for x in e.log), sum(r.prompt + len(r.answer) - 1 for r in q))
 

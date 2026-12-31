@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build-against-buy calculator</title>
+<style>
+/*BASE*/
+h2{margin-top:30px}.way{display:grid;grid-template-columns:230px 1fr;gap:9px 12px;align-items:center;font-size:14.5px;margin:14px 0}.way div{display:flex;align-items:center;gap:9px}.way i{display:block;height:22px;border-radius:0 4px 4px 0}.way b{font-variant-numeric:tabular-nums;white-space:nowrap}
+</style>
+</head>
+<body>
+<main>
+<h1>Buy tokens, rent chips, or own them?</h1>
+<p class="sub">One open model, four ways to run it. Say how much traffic you have and how uneven it is. The page counts the chips and shows where the lines cross. It is a model with public prices of December 2026, not advice.</p>
+<div class="presets" role="group" aria-label="Example settings"><button data-p="team">A team of 50 with coding agents</button><button data-p="firm">A firm of 2,000</button><button data-p="product">A product with day and night traffic</button><button data-p="steady">Steady work around the clock</button><button data-p="fast">Text must be very fast</button></div>
+<h2 style="margin-top:10px">1. Your traffic</h2>
+<div class="controls">
+<label>Calls of an agent in a month <output id="o_calls"></output><input id="calls" type="range" min="4.5" max="9.5" step="0.05"><small id="cn"></small></label>
+<label>Busiest hour against the average hour <output id="o_peak"></output><input id="peak" type="range" min="1" max="10" step="0.25"><small>1 is steady, 2.5 our assumption for a service with customers day and night. An office that works by day reaches 4 to 5.</small></label>
+<label>Room kept free <output id="o_spare"></output><input id="spare" type="range" min="0" max="100" step="5"><small>For surprises and broken machines.</small></label>
+<label>Speed for each user <output id="o_p"></output><input id="p" type="range" min="0" max="10" step="1"><small>Nine of ten users get at least this many tokens a second.</small></label>
+</div>
+<h2>2. Prices</h2>
+<div class="controls">
+<label>Bought by the token<select id="offer"></select><small id="on"></small><small>A firm price is neither a discount nor for spare chips.</small></label>
+<label>Machine<select id="m"></select><small id="mn"></small></label>
+<label>Chip by the hour <output id="o_hourly"></output><input id="hourly" type="range" min="1" max="20" step="0.01"></label>
+<label>Chip on a contract of three years <output id="o_contract"></output><input id="contract" type="range" min="1" max="20" step="0.01"></label>
+<label>Own chip over five years, people not counted <output id="o_own"></output><input id="own" type="range" min="1" max="12" step="0.01"></label>
+<label>People for the engine <output id="o_people"></output><input id="people" type="range" min="0" max="20" step="0.5"><small id="pn"></small></label>
+<label>More people for the machines, with own chips or a contract <output id="o_more"></output><input id="more" type="range" min="0" max="10" step="0.5"><small>An adviser and a host reckon with one to three, at about $150,000 a year each.</small></label>
+<label>Smallest number of chips <output id="o_least"></output><input id="least" type="range" min="1" max="96" step="1"><small id="ln"></small></label>
+</div>
+<h2>3. A month</h2>
+<div class="way" id="bars" aria-live="polite"></div>
+<p class="verdict" id="v"></p>
+<div class="charts">
+<figure><h2 style="margin-top:0">Where the lines cross</h2><svg id="c1" viewBox="0 0 460 300" role="img" aria-label="Monthly cost of four ways against the number of calls"></svg><div class="key" id="key"></div><figcaption>Both axes multiply by ten at each step. The dashed line is your traffic.</figcaption></figure>
+<figure><h2 style="margin-top:0">Cost of one call</h2><div class="scroll"><table id="t"></table></div><figcaption>In cents, at your traffic and at ten and a hundred times as much.</figcaption></figure>
+</div>
+<details open><summary>What the model leaves out</summary>
+<p><b>Too kind to chips by the hour:</b> the model lets them follow the load exactly and find a free chip at any time.</p>
+<p><b>In favor of buying:</b> months of work before the first answer, faults at night, a new model every few weeks that must be brought up again, chips that lose value when a newer one appears.</p>
+<p><b>In favor of your own machines:</b> text that no seller may see, a model tuned by yourself, a price that nobody can raise, spare hours for other work.</p>
+<p>The work of a machine comes from public tests of November and December 2026 with recorded coding sessions. They keep the machine full and find 94% to 98% of the text in the store. With less stored text every way gets dearer. At 85% a call costs about 2.5 times as much on chips, and 1.1 to 2.6 times as much at the 48 sellers, because their prices for stored text differ. When you choose another machine, its own prices and the number of chips in the test are set. For the H100, the H200 and the MI355X the price of an owned chip is our estimate. Prices and their sources are on page 5.6 of this repo.</p>
+<p>The sessions were recorded with Claude Code, a tool of Anthropic, which also made the author of this page and sells tokens.</p></details>
+</main>
+<script>
+// Same formulas as scripts/calc/token_cost.py; tests/test_economics.py compares the two.
+const callsPerHour=p=>3600*(p.n+p.c)/p.i,income=(p,q)=>(p.i*(1-p.f)*q[0]+p.i*p.f*q[1]+p.o*q[2])/1e6;
+function ways(calls,p,price,o){const mean=calls/730/callsPerHour(p),top=Math.max(o.least,o.unit*Math.ceil(mean*o.peak*(1+o.spare)/o.unit)),follow=Math.max(o.least,mean*(1+o.spare));
+return{api:calls*income(p,price),hourly:follow*o.hourly*730+o.people,contract:top*o.contract*730+o.people+o.more,own:top*o.own*730+o.people+o.more,chips:top,use:mean/top}}
+if(typeof module!=='undefined')module.exports={callsPerHour,income,ways};
+if(typeof document!=='undefined'){
+/*LIB*/
+const W=/*WORK*/,I=/*COSTIN*/,B=/*OFFERS*/,PERSON=I.person_usd_year/12,WAY=[['api','Bought by the token','compute'],['hourly','Chips by the hour','network'],['contract','Chips on contract','money'],['own','Own chips','memory']];
+const best=(m,s)=>W[m].pts.reduce((b,q,i)=>Math.abs(q.s-s)<Math.abs(W[m].pts[b].s-s)?i:b,0),big=x=>x>=1e6?'$'+fmt(x/1e6,x<1e7?2:1)+' million':'$'+fmt(x),num=x=>x>=1e9?fmt(x/1e9,1)+' billion':x>=1e6?fmt(x/1e6,1)+' million':fmt(x);
+const prices=(m,p)=>({hourly:W[m].d.hour,contract:W[m].d.three,own:W[m].d.own,least:Math.max(8,W[m].pts[p].k)}),D={calls:Math.log10(5e6),peak:I.peak,spare:100*I.spare,p:best(0,148),offer:2,m:0,...prices(0,best(0,148)),people:I.people-I.people_machines,more:I.people_machines};let S={...D};
+const opt=s=>({peak:s.peak,spare:s.spare/100,least:s.least,hourly:s.hourly,contract:s.contract,own:s.own,people:s.people*PERSON,more:s.more*I.machine_person_usd_year/12,unit:8});
+function draw(){S.p=Math.min(S.p,W[S.m].pts.length-1);for(const k in D)$(k).value=S[k];const w=W[S.m],q=w.pts[S.p],n=Math.pow(10,S.calls),b=B[S.offer],r=ways(n,q,b.p,opt(S));$('p').max=w.pts.length-1;
+$('o_calls').value=num(n);$('cn').textContent=`A call reads ${fmt(q.i)} tokens and writes ${fmt(q.o)}. In a public record of 52 people with coding agents each made about 1,300 calls a month on average.`;$('o_peak').value=S.peak+' times';$('o_spare').value=S.spare+'%';$('o_p').value=fmt(q.s);
+for(const k of ['hourly','contract','own'])$('o_'+k).value='$'+(+S[k]).toFixed(2);$('o_people').value=S.people;$('pn').textContent=`${big(S.people*PERSON)} a month, needed with all chips. Buying by the token needs almost none.`;$('o_more').value=S.more;$('ln').textContent=`The test at this speed filled ${q.k} chips. A second copy doubles that.`;$('o_least').value=S.least;$('on').textContent=`$${b.p[0]} new, $${b.p[1]} stored, $${b.p[2]} written, for a million tokens.${b.s?` It wrote ${fmt(b.s)} tokens a second in the middle.`:''}`;$('mn').textContent=`${w.model}, ${w.date}. Price of an own chip: ${w.d.note}`;
+const mx=Math.max(...WAY.map(z=>r[z[0]])),mn=Math.min(...WAY.map(z=>r[z[0]]));$('bars').innerHTML=WAY.map(([k,t,c])=>`<span>${t}</span><div><i style="width:${Math.max(.6,68*r[k]/mx)}%;background:${col(c)}"></i><b>${big(r[k])}</b></div>`).join('');
+const win=WAY.find(z=>r[z[0]]===mn),cross=k=>{let c=0;for(let l=9.5;l>=4.5;l-=.01){const z=ways(Math.pow(10,l),q,b.p,opt(S));if(z[k]>=z.api)return c;c=Math.pow(10,l)}return c},won=[['hourly','chips by the hour'],['contract','a contract'],['own','own chips']].map(([k,n])=>[n,cross(k)]),yes=won.filter(z=>z[1]),no=won.filter(z=>!z[1]).map(z=>z[0]),none=no.join(' and ');
+$('v').textContent=`Cheapest here: ${win[1].toLowerCase()}. Machines of your own would need ${fmt(r.chips)} chips, and do ${r.use<.01?'less than 1':Math.round(100*r.use)}% of their full work. `+(yes.length?`The token price is beaten by ${yes.map(([n,c])=>`${n} from about ${num(+c.toPrecision(2))} calls a month`).join(', ')}. `:'')+(no.length===3?'No way with chips beats the token price, not even at three billion calls a month.':no.length?`${none[0].toUpperCase()+none.slice(1)} ${no.length>1||no[0]==='own chips'?'do':'does'} not beat it, not even at three billion calls.`:'');
+const xs=[],L=Object.fromEntries(WAY.map(z=>[z[0],[]]));for(let l=4.5;l<=9.5;l+=.05){const z=ways(Math.pow(10,l),q,b.p,opt(S));for(const k in L)L[k].push([Math.pow(10,l),z[k]])}const all=Object.values(L).flat().map(z=>z[1]),lo=Math.min(...all),hi=Math.max(...all),tk=[1e2,1e4,1e6,1e8,1e10].filter(v=>v>=lo&&v<=hi);
+plot('c1',{x:{log:1,min:Math.pow(10,4.5),max:Math.pow(10,9.5),ticks:[1e5,1e6,1e7,1e8,1e9],f:v=>v>=1e9?'1 bn':v>=1e6?fmt(v/1e6)+' m':fmt(v/1e3)+' k',label:'Calls a month'},y:{min:lo*.8,max:hi*1.2,log:1,ticks:tk,f:v=>'$'+(v>=1e6?fmt(v/1e6)+'m':v>=1e3?fmt(v/1e3)+'k':v)},v:[{x:n,t:'you',left:n>1e8}],lines:WAY.map(([k,,c])=>({pts:L[k],c}))});
+$('key').innerHTML=WAY.map(z=>`<span><i style="background:${col(z[2])}"></i>${z[1]}</span>`).join('');
+$('t').innerHTML='<tr><th>Way</th><th>Now</th><th>10 times</th><th>100 times</th></tr>'+WAY.map(([k,t])=>`<tr><td>${t}</td>${[1,10,100].map(f=>`<td>${sig(100*ways(n*f,q,b.p,opt(S))[k]/(n*f))}</td>`).join('')}</tr>`).join('')}
+$('m').innerHTML=W.map((w,i)=>`<option value="${i}">${esc(w.name)}</option>`).join('');$('offer').innerHTML=B.map((b,i)=>`<option value="${i}">${esc(b.n)}</option>`).join('');
+for(const k in D)$(k).addEventListener('input',e=>{const s=W[S.m].pts[S.p].s;S[k]=+e.target.value;if(k==='m')S.p=best(S.m,s);if(k==='m')S={...S,...prices(S.m,S.p)};if(k==='p')S.least=Math.max(8,W[S.m].pts[S.p].k);draw()});
+const PRE={team:{calls:Math.log10(65000),peak:4.5},firm:{calls:Math.log10(2.6e6),peak:4.5},product:{calls:Math.log10(6e7)},steady:{calls:Math.log10(6e7),peak:1.25,spare:15},fast:{calls:Math.log10(6e6),p:best(0,394),offer:5}};
+document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{S={...D,...PRE[b.dataset.p]};draw()}));draw()}
+</script>
+</body>
+</html>

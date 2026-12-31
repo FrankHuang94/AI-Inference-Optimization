@@ -1,6 +1,6 @@
-# Gimlet Labs
+# 4.3.11 Gimlet Labs
 
-**Type:** company deep dive 4.3.11 · **Checked:** 2026-12-31 · **Group:** software that splits one model over chips of several makers · **Sources:** company posts, papers and job ads, its public code copies, statements of its suppliers, a public benchmark for scale, press on money and customers · **Reading time:** 10 minutes
+**Type:** company deep dive 4.3.11 · **Checked:** 2026-12-31 · **Group:** software that splits one model over chips of several makers · **Sources:** company posts, papers and job ads, its public code copies, statements of its suppliers, a public benchmark for scale, press on money and customers · **Reading time:** 12 minutes
 
 ## Snapshot
 
@@ -33,7 +33,7 @@ All five founders had worked together before. Their firm Pixie watched running p
 
 **Figure 2. Everything on request, nothing with a price.** Source: company release, March 2026; The Information, May 2026 (grade E); The Register, December 2026.
 
-There is no sign-up, and the documentation needs a password. The newest service, NVIDIA racks together with Cerebras wafers, is in [private preview](https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845). General sale is planned for early 2027.
+There is no sign-up, and the documentation needs a password. The newest service, NVIDIA racks together with Cerebras wafers, was in [private preview](https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845) at the end of 2026. The firm planned general sale for early 2027.
 
 ## Software stack
 

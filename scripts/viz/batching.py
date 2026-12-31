@@ -84,7 +84,8 @@ def tradeoff():
     for n, u, t, *_ in d:
         ax.text(u + 2.5, t + 130, f"{n}" if n > 1 else "1 request", fontsize=10.5, fontweight="bold")
     ax.text(47, 5200, "more requests at once", fontsize=10.5, color=C.INK2); ax.annotate("", xy=(24, 5950), xytext=(46, 5330), arrowprops=dict(arrowstyle="->", color=C.INK3, lw=1.4))
-    ax.set_xlim(0, 142); ax.set_ylim(0, 6900); ax.set_xlabel("Tokens a second for each user (right is faster service)"); ax.yaxis.set_major_formatter(lambda v, _: f"{v / 1000:.0f}K" if v else "0")
+    ax.text(6, 6560, "the cheap end", fontsize=11.5, fontweight="bold", color=C.INK2); ax.text(141, 1000, "the fast end", fontsize=11.5, fontweight="bold", color=C.INK2, ha="right")
+    ax.set_xlim(0, 142); ax.set_ylim(0, 6900); ax.set_xlabel("Tokens a second for each user (right is faster service)"); ax.set_ylabel("Tokens a second for each chip"); ax.yaxis.set_major_formatter(lambda v, _: f"{v / 1000:.0f}K" if v else "0")
     K.save(fig, "charts/batching-tradeoff.svg", "Source: InferenceX, 5 June 2026: vLLM 0.22.0, 8-bit, about 8,000 tokens in and 1,000 out, no reuse and no guessing ahead. Tokens a second for each chip, input included. Data in data/curves.csv.",
            "Throughput against speed per user as concurrency rises", "; ".join(f"{n} at once: {u:.0f} tokens per second each, {t:,.0f} per chip" for n, u, t, *_ in d))
 

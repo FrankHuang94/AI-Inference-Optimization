@@ -1,6 +1,6 @@
-# Baseten, Fireworks and Together
+# 4.5.1 Baseten, Fireworks and Together
 
-**Type:** comparison 4.5.1 · **Checked:** 2026-12-31 · **Question:** three companies sell answers of the same open models. What is the difference? · **Reading time:** 5 minutes
+**Type:** comparison 4.5.1 · **Checked:** 2026-12-31 · **Question:** three companies sell answers of the same open models. What is the difference? · **Reading time:** 8 minutes
 
 ## The short version
 
@@ -28,7 +28,7 @@ A *run rate* is one month times twelve. *Bookings* are orders signed. The two ca
 
 ![Table of eight models at three hosts. Four cost the same everywhere. Two DeepSeek versions differ by 2%. For one call of an agent GLM-5.3 is cheapest at Baseten, and DeepSeek V4.1 Flash 1214 at Fireworks. The dearest of the three asks 36% and 67% more.](../../assets/svg/hosts-bill.svg)
 
-**Figure 1. For an agent, two models out of eight are worth a look at the price list.** One call: 94,000 tokens in, nine tenths of them read before. For a short chat GLM-5.3 is cheapest at Together, by 10%. Source: price pages, 29 and 30 December 2026, `data/calc/host_bill.csv`.
+**Figure 1. For an agent, two models out of eight are worth a look at the price list.** One call: 94,000 tokens in, nine tenths of them read before. For a short chat GLM-5.3 is cheapest at Together, by 10%. *1214* is DeepSeek's version of 14 December, *1017* the one before it. Source: price pages, 29 and 30 December 2026, `data/calc/host_bill.csv`.
 
 **Why the same price?** Each of the three mostly copies the list of the model's maker. The gaps come from *cached* text, text that the host has read before. An agent sends nine tenths of its text again. For GLM-5.3 a million cached tokens cost 14 cents at Baseten, 23 at Together and 26 at Fireworks.
 
@@ -50,7 +50,7 @@ Even *training* follows one list. Baseten and Fireworks sell it for three models
 | The same test, slowest 1% | **3.2 s** | 10.5 s | 12.4 s | B |
 | The same test, answers right | 95.8% | **99.5%** | 98.5% | B |
 | [Hard questions](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), one model that all three sold, points behind the best seller, December 2025 | 4.7, through a marketplace | 1.1, own service | **0.1**, own service | B |
-| [Orders to tools](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md) in the right form, Kimi K3.1 Pro, late 2026, test by the model's maker | 98.0% | 98.6% | **99.8%** | C |
+| [Orders to tools](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/28399351e21dfb5ed94d509c7fb1874b1fea7d20/README.md) in the right form, Kimi K3.1 Pro, late 2026, test by the model's maker | 98.0% | 98.6% | **99.8%** | C |
 | [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), half an hour on 31 December 2026, one model, 71 offers | Best tier 12th by speed, cheapest 58th by price | **3rd** by speed, **3rd** by price, with two different tiers | 13th by speed, 10th by price (level with three others), with two different tiers | B, the price A |
 
 In the first test Baseten was quickest and had the fewest right answers of the three. Together leads with hard questions and orders to tools, by little. On hard questions a gap below about four points [means nothing certain](../../part-2-techniques/case-studies/10-same-model-different-answers.md). With orders to tools all three are above the maker's own 97.2%. The one large gap is in the first test: Fireworks took about six times as long as Baseten for a typical short answer. That is one model in one test.
@@ -84,7 +84,7 @@ Our reading, from public facts of December 2026. Large customers negotiate, and 
 ## What would change this answer
 
 - **A margin.** None of the three has published one. If one host earned money at these prices and another did not, the equal price list would not last.
-- **Chips of their own.** Fireworks wants to own some from January 2027. Then its cost no longer follows the rental market, for better or worse.
+- **Chips of their own.** In December 2026 Fireworks said that it wants to own some from January 2027. Then its cost no longer follows the rental market, for better or worse.
 - **A price below the maker's.** As long as all copy the same list, the sellers compete with speed classes, discounts and people. [DeepInfra](../deep-dives/deepinfra.md) already asks less for several models.
 - **Another break-in.** Two well-known customers [left Fireworks](../deep-dives/fireworks-ai.md#customers) within about two weeks. At a host with a standard interface that is all the time it takes.
 
@@ -95,6 +95,7 @@ The nearest semiconductor comparison is three assembly houses that package the s
 - [Baseten](../deep-dives/baseten.md), [Fireworks AI](../deep-dives/fireworks-ai.md), [Together AI](../deep-dives/together-ai.md), [DeepInfra](../deep-dives/deepinfra.md)
 - [Same model, different answers](../../part-2-techniques/case-studies/10-same-model-different-answers.md)
 - [Private engines against open ones](04-private-vs-open-engines.md)
+- [5.4 Business models](../../part-5-economics/5.4-business-models.md)
 
 ## Sources
 

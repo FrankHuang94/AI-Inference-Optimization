@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 232" width="960" height="232" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Four years in six dates</title>
+<desc id="d">Six dated events. 11 Jul 2022: Orca plans one word at a time; 20 Jun 2023: vLLM keeps notes in small pages, open to all; 12 Dec 2023: SGLang reuses text that it knows; 1 Mar 2025: DeepSeek opens the plan of a whole service; 6 Feb 2026: Agents send more tokens than people at one marketplace; 21 Dec 2026: Kernels written by a model lead a public test, unrepeated so far.</desc>
+<defs></defs>
+<rect width="960" height="232" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Four years in six dates</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Six that we would keep. The last one still waits for a repeat</text>
+<path d="M28.0,88.0 L795.3,88.0" fill="none" stroke="#e4e6ea" stroke-width="3" stroke-linejoin="round" />
+<circle cx="35.0" cy="88.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="28.0" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Jul 2022</text>
+<text x="28.0" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >Orca plans one word</text>
+<text x="28.0" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >at a time</text>
+<circle cx="185.7" cy="88.0" r="7" fill="#00b894" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="178.7" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Jun 2023</text>
+<text x="178.7" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >vLLM keeps notes in</text>
+<text x="178.7" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >small pages, open to</text>
+<text x="178.7" y="166.0" font-size="12.5" fill="#555555" text-anchor="start" >all</text>
+<circle cx="336.3" cy="88.0" r="7" fill="#00b894" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="329.3" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Dec 2023</text>
+<text x="329.3" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >SGLang reuses text</text>
+<text x="329.3" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >that it knows</text>
+<circle cx="487.0" cy="88.0" r="7" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="480.0" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Mar 2025</text>
+<text x="480.0" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >DeepSeek opens the</text>
+<text x="480.0" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >plan of a whole</text>
+<text x="480.0" y="166.0" font-size="12.5" fill="#555555" text-anchor="start" >service</text>
+<circle cx="637.7" cy="88.0" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="630.7" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Feb 2026</text>
+<text x="630.7" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >Agents send more</text>
+<text x="630.7" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >tokens than people at</text>
+<text x="630.7" y="166.0" font-size="12.5" fill="#555555" text-anchor="start" >one marketplace</text>
+<circle cx="788.3" cy="88.0" r="7" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="781.3" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Dec 2026</text>
+<text x="781.3" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >Kernels written by a</text>
+<text x="781.3" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >model lead a public</text>
+<text x="781.3" y="166.0" font-size="12.5" fill="#555555" text-anchor="start" >test, unrepeated so</text>
+<text x="781.3" y="182.5" font-size="12.5" fill="#555555" text-anchor="start" >far</text>
+<text x="28.0" y="220.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv, OpenRouter for the share of agents, 2022 to 2026, grades B and C.</text>
+</svg>

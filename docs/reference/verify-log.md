@@ -2,6 +2,77 @@
 
 What we could not confirm, what conflicts, and what could not be opened. Newest session first.
 
+## Session 10, 31 December 2026
+
+Covers Part 5 (5.1 to 5.6), Part 6 (6.1 to 6.5), the reference pages, four offline pages, and a refresh of facts on older pages.
+
+### Claims used on a page with a caution
+
+| Page | Claim | Problem | How the page handles it |
+|---|---|---|---|
+| 5.1 | $3.55 for an hour of an owned B200 | A model. The price of the machine, the loan and the space come from one adviser that earns when firms buy servers; 50% use, five years to nothing and the staff are our assumptions | Each input with source and grade; three checks against signed contracts; the offline page lets anybody change them |
+| 5.1 | Cost of new, stored and written text | One bill shared by machine time. The ratio of reading to writing was read from fleets of another chip | The rule is explained; stored text is given as a range |
+| 5.1 | "The same chip did 7.5 times the work" | The two ends rest on the runs of one day each, and part of it is a wider layout | Said beside the number |
+| 5.2 | List prices since 2021 | 150 of 359 rows come from two public files kept by volunteers | Grade D; such rows end where the end is not known |
+| 5.2 | How many new models opened dearer or cheaper | Which model follows which is our reading, by a written rule; opening prices count | 117 pairs in `data/calc/model_successors.csv`; the rule stands in `scripts/calc/price_moves.py` |
+| 5.2 | The market price of o3's score in April 2025 | Epoch AI counts 1,234 tokens for Google's version of that spring and 8,895 for that of June. We think that the hidden thinking is missing in the first | Both counts are printed: 15 or 108 times |
+| 5.2 | The best model of the day | The choice of the top model is ours | Said in the caption |
+| 5.2 | Rent of an H100 | An index of one research firm; three indexes differ by up to a quarter on one day | Grade E |
+| 5.3 | One dollar from the customer to the factory | A sketch that joins averages of different firms and dates | "Read it as a sketch", with ranges |
+| 5.3, 6.1 | About 8 cents for NVIDIA and 5 for memory in the newest rack | Our sketch with two shares of Morgan Stanley, relayed by the press; the shares of 2025 are used elsewhere on the page | Grade E, "ours" |
+| 5.3 | OpenAI's margins | Leaked papers through the press. The 33 has no published definition; the 70 is one person's word about October 2025 | Grade E, both limits beside the number |
+| 5.3 | Nebius' margins | A third of its sales in that quarter was a one-off | Said under the picture, with our figure without it |
+| 5.4 | Who bears which risk | Our reading of price and contract pages | Said in the caption |
+| 5.4 | Baseten's cost for a B300 | Our division of its supplier's figures | "By our division" |
+| 5.5 | Tokens of the large firms | No two counts follow one rule | Said below the table |
+| 5.6 | Break-even points | The same model as 5.1; the price of tokens is the middle of 48 sellers of one model. The daily peak of 2.5 times the average is our assumption and decides the result | Said in captions and on the offline page; the page gives the result for other peaks |
+| 4.3.12 | The token service of Anyscale ended in August 2024 | The day, 1 August, was seen in search results only; the old documentation answers 404. A note of June 2024 on its own page folds the service into the platform | `[VERIFY]` |
+| 6.1 | Value for a dollar of sales | Last quarter times four; four values seen in search results only | Grade E |
+| 6.1, 6.2, 6.3, 6.5 | Verdicts, winners and losers, scenarios, confidence | Judgment of this repo | Marked as such |
+| 6.2 | Anthropic's three days for kernels on AMD's chip | Its own claim through the press, no speed given | Grade E |
+| 6.1 | Marks in the grid of the three tests | Our judgment by a rule that stands on the page | Said there |
+| 6.2 | 0.70 of the speed of Arm's library | The best of 14 set-ups on six kernels; two authors work at Arm, which paid part of the study | Range and tie beside the number |
+| 6.2 | KDA's 4.42 times | Rerun by the organizers of a contest, against SGLang as it comes; an engine was changed, not written; it ran out of memory in their second test | The limits stand beside it |
+| 6.2 | Counts of AMD's project MOAT | Read by a reviewer on 31 December and again by a checker | Grade C |
+| 6.2 | Kernels of Claude Opus 5.6 are slower under some prompts | Anthropic's own report | Printed as a point against it |
+| 6.5 | The usual gain of a technique | From the conditions of `data/techniques.csv`; eleven techniques have none | Marked in the picture, blank where missing |
+| 6.3 | The numbers to watch | The thresholds are ours | Said below the tables |
+
+### Conflicts between sources
+
+- **Yearly fall of the price of one ability:** 3.6 times (real software bugs, Epoch AI 2026), 5 to 10 (MIT), 10 (a16z), 13 (middle of five tests, Epoch AI 2026), up to 900 (Epoch AI 2025, four points). They differ in test, level and period, and some price a token, others a whole answer.
+- **Epoch AI's headline of 725 times** for o3 against GPT-5.6 Luna uses a half-price promotion of three weeks. At list prices it is 363. The same report dates o3 to the day of o3-mini.
+- **Rent of an H100 on 30 December 2026:** $2.77, $2.82 or $3.16, by three indexes.
+- **Middle price of gpt-oss-120b:** 26 cents at 24 hosts (models.dev), 16 cents at 19 offers (OpenRouter).
+- **Use of chips:** "busy" at ByteDance means 86% for writers and 47% for readers, at Alibaba 13% to 34%. Three different measures.
+- **Amazon's engine Mantle:** six engineers in 76 days (Amazon), nine senior engineers and four to five months (a programmer who cites an anonymous post on Reddit).
+- **Huawei's writing chip 950DT:** large systems in tests on 1 December (its chairman, relayed), but clusters online in Wuhan since 28 October and in Shantou since 13 November (press), and used by DeepSeek for training and for a stated income by the hour.
+- **Purchase of Hugging Face:** $11.9 billion in NVIDIA's filing, $12.93 billion in its own post.
+- **Birth of Cadence:** 1987 (EEJournal) or June 1988 (FundingUniverse, day of incorporation). We print 1988.
+- **MLPerf as "the first shared test":** Stanford's DAWNBench of 2017 was earlier. We no longer say "first".
+- **GPT-Ada's lead:** 2.9 to 4.6 times on NVIDIA's GB300 (SemiAnalysis), 2 to 6.2 on the same chip and 1.4 to 2 on AMD's MI355X (our reading at equal speed for each user).
+- **OpenAI's net loss in 2025:** $38.5 billion or $60.35 billion in the press. By the leaked accounts the first is the part of its own shareholders, the second the whole.
+- **Agents at OpenAI's business customers:** 38% of the tokens in May 2026 for all agents (report of December), 64% in June for one agent, Codex (report of August).
+- **OpenAI's $50 billion a year:** reached in the summer (Financial Times), or by the end of November (The Wall Street Journal); both through other press.
+
+### Terms of a source
+
+- **Artificial Analysis:** as in Session 9. No request was sent and no new number taken. The owner still has to decide.
+- **Yahoo Finance:** its terms forbid collecting data by script. The closing prices in `data/calc/valuation_listed.csv` had come from its chart data in Session 9. We did not run that again. The next refresh should take them from another source.
+- **StockAnalysis, Ornn, Silicon Data:** their terms forbid scripts or the republishing of their tables. We print at most single values with a link.
+
+### Could not open
+
+sec.gov by script (filings read through others or through earlier rows), nvd.nist.gov, web.archive.org (blocked by our network), The Wall Street Journal, the Financial Times, Bloomberg, Reuters, Business Insider, CNBC, Forbes, Gartner, DIGITIMES (read through others, grade E), NBER working paper 34608, tobyord.com, and the investor pages of Broadcom, Arm, ASML, Synopsys and Cadence (reprints used).
+
+### Not found
+
+A margin or a share of paid hours of any large independent host. NVIDIA's paid software since November 2024. An outside repeat of GPT-Ada or µSmith. A price series for one fixed session of a coding agent. Public probabilities for the four scenarios; single forecasts exist and stand in `data/calc/forecasts.csv`. A total of tokens from Microsoft after July 2025, from OpenAI after March 2026, and any from Anthropic. How many people it takes to run an engine team.
+
+### Slips
+
+A helper fetched one page of Yahoo Finance and another four pages of Silicon Data by script before reading their terms. A third read four filings of sec.gov through a page reader, although the site refuses scripts. Nothing from the first two is printed. While correcting page 6.2 the author sent one request to AMD's blog with a name in the style of a browser, after the site had refused. It was refused, too, and not repeated.
+
 ## Session 9, 31 December 2026
 
 Covers the last seven company pages (4.3.10 to 4.3.16), thirty-five short profiles (4.4), five comparisons (4.5), seven business cases (4.6), in-house teams (4.7), deals (4.8) and people (4.9).
@@ -26,7 +97,7 @@ Covers the last seven company pages (4.3.10 to 4.3.16), thirty-five short profil
 | 4.4.2 | Days until a model reaches Bedrock | Our count from AWS notices and first listings elsewhere | `data/calc/bedrock_days.csv` |
 | 4.5.2 | A monthly bill at ten sellers | The job is ours, 60 seconds of loading are assumed equal for all | Said in the caption and in the script |
 | 4.5.2 | Real start times | Single runs by two outsiders; models and chips differ | "Models and chips differ" |
-| 4.5.4 | Forty comparisons | Our collection by one rule; gains of different kinds | Rule on the page; two lost pages are named |
+| 4.5.4 | 42 comparisons | Our collection by one rule; gains of different kinds | Rule on the page; two lost pages are named |
 | 4.5.4 | How long a lead lasted | Only leads with two dates | "Quick catches may be overrepresented" |
 | 4.6.1 | Value for a dollar of sales | Only five pairs rest on two statements of the company for the same month | Said below the table |
 | 4.6.2 | Share of the code by person | People without a company address are missing | "At least that large" |

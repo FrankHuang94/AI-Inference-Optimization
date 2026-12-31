@@ -1,0 +1,17 @@
+technique_id,name,usual_low,usual_high,usual_case,loss_elsewhere,loss_case,source_row,as_of,evidence
+2.1,Kernels and compilers,1.03,1.4,one change in a real engine,,,"techniques.csv, 2.1",2026-12-30,B
+2.2,New attention designs,,,,,,"techniques.csv, 2.2",2026-12-30,C
+2.3,Reuse of known text,,,,0.92,first word 8.8% later although everything was stored (GPT-4o),"benchmarks.csv, c23-bm-13",2026-12-30,B
+2.4,Smaller notes,,,,,,"techniques.csv, 2.4",2026-12-30,C
+2.5,Loading stored notes,,,,,,"techniques.csv, 2.5",2026-12-30,C
+2.6,Smaller numbers,1.6,2.0,half the bits on half the chips,,,"techniques.csv, 2.6",2026-12-30,A
+2.7,Guessing ahead,1.2,2.0,under load,,,"techniques.csv, 2.7",2026-12-29,B
+2.8,Reading and writing apart,,,,,,"techniques.csv, 2.8",2026-12-30,A
+2.9,Spread experts,,,,,,"techniques.csv, 2.9",2026-12-30,A
+2.10,More chips for one answer,,,,0.93,"8 H200 instead of 4, on 23 of 23 days","benchmarks.csv, c210-bm-ix-l70-h200-8slower",2026-12-30,A
+2.11,Sending text to the right server,2.0,2.0,"long shared openings, about",,,"techniques.csv, 2.11",2026-12-30,C
+2.12,A small model first,,,,0.59,a text made to force the dear model,"benchmarks.csv, c212-bm-reroute",2026-12-30,B
+2.13,"A smaller, cut model",,,none; one outside test of cutting experts gave 1.10 to 1.51,,,"techniques.csv, 2.13",2026-12-30,C
+2.14,Steps of a picture model,,,,,,"techniques.csv, 2.14",2026-12-30,B
+2.15,Forced form,0.94,1.0,cost of good masks in a server,,,"techniques.csv, 2.15",2026-12-30,B
+2.16,AI-written kernels,,,,,,"techniques.csv, 2.16",2026-12-31,B

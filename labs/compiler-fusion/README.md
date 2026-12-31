@@ -26,4 +26,4 @@ The compiler joins small steps, so that the numbers pass through the processor o
 
 - A processor, not a GPU. The direction carries over, the size does not.
 - "Step by step" means that every step is a ready program of its own. Real engines already join some steps by hand.
-- Seconds vary from run to run. An earlier run gave 1.79, 5.34 and 1.06.
+- Seconds vary from run to run. An earlier run gave 1.79, 5.34 and 1.06. A run on 31 December 2026, on a machine with other work, gave 1.91, 4.11 and 1.07.

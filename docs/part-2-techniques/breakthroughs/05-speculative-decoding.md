@@ -1,6 +1,6 @@
-# Speculative decoding, from first papers to multi-token prediction
+# 2.18.5 Speculative decoding, from first papers to multi-token prediction
 
-**Type:** breakthrough story 2.18.5 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.7](../cards/2.07-speculative-decoding.md) · **Reading time:** 6 minutes
+**Type:** breakthrough story 2.18.5 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.7](../cards/2.07-speculative-decoding.md) · **Reading time:** 8 minutes
 
 > **In one sentence:** a way to write several words in the time of one was published with open code in 2018, lay almost unused for four years, and is now built into the largest models.
 

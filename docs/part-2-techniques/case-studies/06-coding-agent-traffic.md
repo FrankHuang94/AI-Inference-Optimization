@@ -1,6 +1,6 @@
-# Coding-agent traffic: what 52 people's agents really sent
+# 2.19.6 Coding-agent traffic: what 52 people's agents really sent
 
-**Type:** case study 2.19.6 · **Checked:** 2026-12-30 · **Main source:** a public trace, recounted by us, grade A; costs are a model with list prices · **Reading time:** 9 minutes
+**Type:** case study 2.19.6 · **Checked:** 2026-12-30 · **Main source:** a public trace, recounted by us, grade A; costs are a model with list prices · **Reading time:** 10 minutes
 
 > Claude Code, made by Anthropic, is one of the two tools in this trace. Anthropic also made the author of this page.
 
@@ -109,7 +109,7 @@ With Claude Code there is a cliff at five minutes. With Codex there is a slope. 
 
 The paper's headline was that *cached* text makes up about 60% of the cost. For the models in the trace that still holds at today's prices. On the newer models, which ask a twentieth, *new* text becomes the largest part.
 
-- *A few people.* Five of the 52 make 60% of the bill. The top 1% of sessions make 46%.
+- *A few people.* The record holds 665,186 calls of 52 people in ten months, about 1,300 for each person and month. But five of the 52 make 60% of the bill. The top 1% of sessions make 46%.
 
 **These are not real invoices.** Most such tools are sold as flat plans. The dollar figures show what the tokens would cost at list price.
 

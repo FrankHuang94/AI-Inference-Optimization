@@ -1,6 +1,6 @@
-# Thirty-five short profiles
+# 4.4 Thirty-five short profiles
 
-**Type:** index 4.4 · **Checked:** 2026-12-31 · **Question:** who else sells software for running models, and what is special about each? · **Reading time:** 5 minutes
+**Type:** index 4.4 · **Checked:** 2026-12-31 · **Question:** who else sells software for running models, and what is special about each? · **Reading time:** 10 minutes
 
 ## The short version
 
@@ -33,7 +33,7 @@
 | [Novita AI](03-platforms.md#novita-ai) | Cheap tokens, rooms for agents | Not stated | Yes | A wrong setting sent some texts to another firm for half a year |
 | [Cloudflare](03-platforms.md#cloudflare) | AI as one more switch in its network | Open, by others or with others | Yes | Gave its own engine away after sixteen months |
 | [Hugging Face](03-platforms.md#hugging-face) | The library of open models, chips by the hour | Open, by others or with others | None found | Stopped work on its engine, handed over its router, agreed to sell itself |
-| [Runpod](03-platforms.md#runpod) | Chips by the second | Open, by others or with others | None found | Prints its bad numbers, too |
+| [Runpod](03-platforms.md#runpod) | Chips by the second | Open, by others or with others | None found | Prints its bad numbers |
 | [Vercel](03-platforms.md#vercel) | A kit and a gateway for AI programs | None. It is not its trade | Yes | The kit brings the traffic |
 | [E2B](04-agents-gateways-local.md#e2b) | Closed rooms for agents | None. It is not its trade | Yes | A wall that is free for everybody |
 | [Daytona](04-agents-gateways-local.md#daytona) | Closed rooms, above all for training | None. It is not its trade | Yes | Closed its source code in June 2026 |
@@ -77,7 +77,7 @@
 
 Thirteen of the 35 sell answers of open models and stand in at least one of these tests. (Cloudflare, Tenstorrent, Huawei and Ollama sell tokens, too, and stand in none.) The first three are about right answers, the last about speed.
 
-| Seller | [Math test](https://simonwillison.net/2025/Aug/15/inconsistent-performance/), August 2025: right answers with gpt-oss-120b | [Hard questions](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: points behind the best seller | Orders to tools in the right form, [2025](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md) and [late 2026](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md) | Places by time, December 2026 |
+| Seller | [Math test](https://simonwillison.net/2025/Aug/15/inconsistent-performance/), August 2025: right answers with gpt-oss-120b | [Hard questions](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: points behind the best seller | Orders to tools in the right form, [2025](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/0bc5061be1a7b5667c2ec71a546a6b1c9ff5af9a/README.md) and [late 2026](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/28399351e21dfb5ed94d509c7fb1874b1fea7d20/README.md) | Places by time, December 2026 |
 |---|---|---|---|---|
 | Groq | 26 of 30 | 2.6 to 3.2 (3 results) | 100% in 2025, right moment only 70 points | other models, see its page |
 | Cerebras | 28 of 30 | 1.8 to 26.4 (2 results) | not in it | other models, see its page |
