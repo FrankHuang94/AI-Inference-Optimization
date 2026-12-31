@@ -43,9 +43,9 @@ Erik Bernhardsson 在 Spotify 建立了最早的音乐推荐，并在一家抵�
 
 ## 软件栈
 
-![图 3. Modal 拥有地板，借用引擎。](../../../docs/assets/svg/modal-stack.svg)
+![图 3. Modal 自有的是底层，引擎是借来的。](../../../docs/assets/svg/modal-stack.svg)
 
-**图 3. Modal 拥有地板，借用引擎。** 来源：Modal 的博文及其供应商清单，2026 年。
+**图 3. Modal 自有的是底层，引擎是借来的。** 来源：Modal 的博文及其供应商清单，2026 年。
 
 ## 技术路线
 

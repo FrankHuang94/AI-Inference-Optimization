@@ -143,7 +143,7 @@
 | 4.6.3 | [编译器创业公司](part-4-companies/case-studies/03-compiler-startups.md) | 四家出售速度的公司，为什么最后都归了芯片公司？ | 9 |
 | 4.6.4 | [芯片公司为何收购推理软件公司](part-4-companies/case-studies/04-chip-makers-buy-software.md) | 买家自己给出了哪些理由？ | 7 |
 | 4.6.5 | [一场价格战](part-4-companies/case-studies/05-price-war.md) | 48 家卖家同时提供一个模型，会发生什么？ | 9 |
-| 4.6.6 | [一个客户搬进来，一个客户搬出去](part-4-companies/case-studies/06-in-house-and-out.md) | 什么时候自己运行模型才划算？ | 8 |
+| 4.6.6 | [一个客户收回自办，一个客户转为外购](part-4-companies/case-studies/06-in-house-and-out.md) | 什么时候自己运行模型才划算？ | 8 |
 | 4.6.7 | [丢掉的领先](part-4-companies/case-studies/07-lost-lead.md) | fal 为什么超过了 Replicate？ | 7 |
 | 4.7 | [大公司的自有团队](part-4-companies/4.07-in-house-teams.md) | 大型实验室自己运行什么，还买什么？ | 10 |
 | 4.8 | [交易](part-4-companies/4.08-deals.md) | 厂商被卖掉之后，产品会怎样？ | 12 |

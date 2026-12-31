@@ -57,7 +57,7 @@ Robert Nishihara 和 Philipp Moritz 曾是伯克利的博士生。他们想研�
 | [2.8 预填充与解码分离](../../part-2-techniques/cards/2.08-prefill-decode-split.md) | 读取和写出使用不同的芯片 | 在相同的芯片上，请求数为 [1.3 至 2.3 倍](https://www.anyscale.com/blog/ray-vllm-prefill-decode-disaggregation-amd-mi325x-67-percent-savings)，AMD MI325X。如果只看第一个词，则落败。缺少数值格式 | D |
 | [2.5 KV 缓存卸载与存储分层](../../part-2-techniques/cards/2.05-kv-cache-offloading.md) | 把读过的内容存在服务器内存里 | 使用取自 Claude 会话的 58 段真实提示词，请求数为 [3.8 倍](https://www.anyscale.com/blog/run-coding-agents-on-your-own-gpus)，一台机器，一个模型副本。缺少引擎版本 | D |
 
-**它最好的教训是一个错误。** 在 2026 年 12 月的一次测试中，因为两项设置不匹配，它的新路由器起初丢弃了每一条关于已存文字的消息。而“每一个路由决定”仍被报告为考虑了缓存。只有测量才揭示了这一点。修复之后，能容纳的请求多了 26%。
+**它最好的教训来自一次错误。** 在 2026 年 12 月的一次测试中，因为两项设置不匹配，它的新路由器起初丢弃了每一条关于已存文字的消息。而“每一个路由决定”仍被报告为考虑了缓存。只有测量才揭示了这一点。修复之后，能容纳的请求多了 26%。
 
 ## 公司背后的洞见
 

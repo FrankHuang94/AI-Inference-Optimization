@@ -1,4 +1,4 @@
-# 4.6.6 一个客户搬进来，一个客户搬出去
+# 4.6.6 一个客户收回自办，一个客户转为外购
 
 > 仅供参考的中文译文，以[英文原文](../../../docs/part-4-companies/case-studies/06-in-house-and-out.md)为准。图中文字为英文。
 
@@ -8,10 +8,10 @@
 
 ## 要点
 
-- **收回来：** Intercom 的客服智能体 Fin 把其中一个步骤从 GPT-4.1 移到自己租用机器上的一个小模型。那一步的账单大概是每月 250,000 美元。经理说，“几乎全部”都省了下来。按公司自己的研究，新成本应约为二十分之一。
-- **放出去：** Salesforce 把一些经过调优的小模型移到 Amazon Bedrock。它报告成本最多降低 40%。
+- **收回自办：** Intercom 的客服智能体 Fin 把其中一个步骤从 GPT-4.1 移到自己租用机器上的一个小模型。那一步的账单大概是每月 250,000 美元。经理说，“几乎全部”都省了下来。按公司自己的研究，新成本应约为二十分之一。
+- **转为外购：** Salesforce 把一些经过调优的小模型移到 Amazon Bedrock。它报告成本最多降低 40%。
 - **两者如今是同一家公司。** Salesforce 于 2026 年 9 月 10 日[收购了 Fin](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/)，即 Intercom 今天的名字。搬迁都发生在此之前。
-- **一条规则可以解释两者（我们的解读）。** 自己的机器按峰值付钱，买来的按用量付钱。忙的工作收回来，闲的工作放出去。第三家公司 Speechify 带着非常大的流量放了出去，这条规则只能解释其中一部分。
+- **一条规则可以解释两者（我们的解读）。** 自己的机器按峰值付钱，买来的按用量付钱。忙的工作收回自办，闲的工作转为外购。第三家公司 Speechify 流量非常大，却也转为外购，这条规则只能解释其中一部分。
 - **模型的大小也起决定作用。** 在 Fin 的研究中，自己为大模型提供服务的成本会是 GPT-4.1 的 1.7 至 2.2 倍。
 - **两家都没有公布完整的账单。** 搬迁之后的美元数字由我们计算。
 
@@ -23,9 +23,9 @@
 
 **图 1. 两次搬迁都不是最后一次。** 来源：两家公司的博文和演讲，2025 和 2026 年，等级 C 至 E，大多见 `data/milestones.csv` 中的各行。
 
-**Fin，收回来。** 该智能体替其他公司回答客户的问题。2023 年，它在预留机器上用 GPT-4 运行，公司如今写道，那是[“亏本的！”](https://fin.ai/blog/apex-3)每次对话需要几个步骤，其中一步改写问题，使搜索能找到答案。到 2026 年初，这一步在 Qwen 3 14B 上运行，由 Fin 继续训练，机器在 AWS。Intercom 的 Fergal Reid 说，用 GPT-4.1 时，它[“可能是每月二十五万美元左右”](https://chainofthought.show/podcast/49-how-intercom-cut-250k-month-by-ditching-gpt-for-qwen/)。紧接着又说：“我记不清确切数字了”。据 Reid 说，这次搬迁省下了“几乎全部”。2026 年 3 月，主要步骤也跟着搬了：从 Claude Sonnet 4.0 换到自己的模型。
+**Fin，收回自办。** 该智能体替其他公司回答客户的问题。2023 年，它在预留机器上用 GPT-4 运行，公司如今写道，那是[“亏本的！”](https://fin.ai/blog/apex-3)每次对话需要几个步骤，其中一步改写问题，使搜索能找到答案。到 2026 年初，这一步在 Qwen 3 14B 上运行，由 Fin 继续训练，机器在 AWS。Intercom 的 Fergal Reid 说，用 GPT-4.1 时，它[“可能是每月二十五万美元左右”](https://chainofthought.show/podcast/49-how-intercom-cut-250k-month-by-ditching-gpt-for-qwen/)。紧接着又说：“我记不清确切数字了”。据 Reid 说，这次搬迁省下了“几乎全部”。2026 年 3 月，主要步骤也跟着搬了：从 Claude Sonnet 4.0 换到自己的模型。
 
-**Salesforce，放出去。** 它为专门的工作训练许多小模型。每个模型都由一个团队租用机器并选择引擎。计划必须假设[“最坏情况的流量，结果是昂贵的过度配置”](https://engineering.salesforce.com/how-amazon-bedrock-cmi-cut-ai-model-onboarding-time-by-75/)。2025 年，它把一些模型移到 Amazon Bedrock 的一项服务，该服务运行客户自己的模型，并按分钟计费。
+**Salesforce，转为外购。** 它为专门的工作训练许多小模型。每个模型都由一个团队租用机器并选择引擎。计划必须假设[“最坏情况的流量，结果是昂贵的过度配置”](https://engineering.salesforce.com/how-amazon-bedrock-cmi-cut-ai-model-onboarding-time-by-75/)。2025 年，它把一些模型移到 Amazon Bedrock 的一项服务，该服务运行客户自己的模型，并按分钟计费。
 
 ## 数字
 
@@ -77,7 +77,7 @@
 
 **图 5. 两家公司都摆脱了错误的付费单位。** 来源：我们对两个案例的解读，2026 年 12 月。
 
-**有两个案例标出了这条规则的边界。** Speechify 曾在 18 个区域运行最多 1,500 块芯片。它[搬了出去](https://www.baseten.co/resources/customers/speechify-real-time-text-to-speech/)，交给 Baseten，放弃了自己的约 940 块。一百万个字符如今便宜 44%，而它的流量增长了 7%（卖家的页面，等级 D）。卖家举出三个原因：随流量增减的机器、更快的模型，以及模型周围更好的软件。第一个符合规则，另外两个不符合。Thinking Machines Lab 满是引擎专家，却每年付给 Crusoe [6,500 万美元](https://www.crusoe.ai/resources/newsroom/crusoe-thinking-machines-lab-inference-partnership)。它买的是省事，以及芯片。
+**有两个案例标出了这条规则的边界。** Speechify 曾在 18 个区域运行最多 1,500 块芯片。它[转为外购](https://www.baseten.co/resources/customers/speechify-real-time-text-to-speech/)，交给 Baseten，放弃了自己的约 940 块。一百万个字符如今便宜 44%，而它的流量增长了 7%（卖家的页面，等级 D）。卖家举出三个原因：随流量增减的机器、更快的模型，以及模型周围更好的软件。第一个符合规则，另外两个不符合。Thinking Machines Lab 满是引擎专家，却每年付给 Crusoe [6,500 万美元](https://www.crusoe.ai/resources/newsroom/crusoe-thinking-machines-lab-inference-partnership)。它买的是省事，以及芯片。
 
 **而且没有什么是最终的。** 据[一份关于演讲的报道](https://www.zenml.io/llmops-database/productionizing-fine-tuned-open-weight-models-for-crm-agents)（没有日期，等级 E），Salesforce 在向 Amazon 租用的机器上用 vLLM 运行较新的调优模型。它们取代了对大型实验室模型的调用，成本低 23%。报道提到每月数十亿次调用，所以忙的工作又收了回来。它没有说芯片用得有多满。
 

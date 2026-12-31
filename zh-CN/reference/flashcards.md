@@ -788,7 +788,7 @@ OctoAI、Deci 和 CentML 归了 NVIDIA，Modular 归了 Qualcomm。Neural Magic 
 
 <details><summary><b>127.</b> 哪些工作收回来，哪些放出去？</summary>
 
-忙的工作收回来，闲的工作放出去。自己的机器按峰值付钱。（[4.6.6 一个客户搬进来，一个客户搬出去](../part-4-companies/case-studies/06-in-house-and-out.md)）
+忙的工作收回自办，闲的工作转为外购。自己的机器按峰值付钱。（[4.6.6 一个客户收回自办，一个客户转为外购](../part-4-companies/case-studies/06-in-house-and-out.md)）
 
 </details>
 

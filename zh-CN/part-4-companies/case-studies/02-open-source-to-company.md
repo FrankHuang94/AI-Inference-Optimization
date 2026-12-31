@@ -28,9 +28,9 @@
 
 **然后云来了。** Amazon 把这些免费程序作为自己的服务出售。
 
-![图 2. 每一次封闭，要么招来一个副本，要么核心仍然开放。](../../../docs/assets/svg/oss-licenses.svg)
+![图 2. 每一次封闭，要么招来一个分支版本，要么核心仍然开放。](../../../docs/assets/svg/oss-licenses.svg)
 
-**图 2. 每一次封闭，要么招来一个副本，要么核心仍然开放。** Red Hat 的举措不是更改许可证。来源：各公司、Amazon 和 Linux 基金会的博文，2018 至 2024 年，`data/calc/open_source_events.csv`。
+**图 2. 每一次封闭，要么招来一个分支版本，要么核心仍然开放。** Red Hat 的举措不是更改许可证。来源：各公司、Amazon 和 Linux 基金会的博文，2018 至 2024 年，`data/calc/open_source_events.csv`。
 
 Confluent 的 Jay Kreps [写道](https://www.confluent.io/blog/license-changes-confluent-platform/)，小社区不应成为“科技巨头免费而不可持续的研发”。Kafka 本身他无法封闭，因为它属于一个基金会。Elastic 的 Shay Banon 在 2024 年[回顾](https://www.elastic.co/blog/elasticsearch-is-open-source-again)说：“虽然痛苦，但它奏效了。”
 

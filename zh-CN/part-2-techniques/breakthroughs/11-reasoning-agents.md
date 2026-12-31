@@ -46,9 +46,9 @@
 
 ## 最初的结果
 
-![图 2. 一次大跃进，然后为剩下的部分付出一千倍的工作。](../../../docs/assets/charts/think-tries.svg)
+![图 2. 先有一次巨大的飞跃，然后为剩下的部分付出一千倍的工作。](../../../docs/assets/charts/think-tries.svg)
 
-**图 2. 一次大跃进，然后为剩下的部分付出一千倍的工作。** 来源：[OpenAI](https://openai.com/index/learning-to-reason-with-llms/)，2024 年 9 月，等级 D。
+**图 2. 先有一次巨大的飞跃，然后为剩下的部分付出一千倍的工作。** 来源：[OpenAI](https://openai.com/index/learning-to-reason-with-llms/)，2024 年 9 月，等级 D。
 
 从 12% 到 74% 的跃进改变了这个领域。OpenAI 没有说明用了多少隐藏词元、花了多久或多少钱。最后 19 分需要尝试一千次。
 
