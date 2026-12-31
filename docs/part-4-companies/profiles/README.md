@@ -5,7 +5,7 @@
 ## The short version
 
 - **Own engines and open ones are level.** Of 35 firms 13 sell from a closed engine of their own. Thirteen build mainly on vLLM, SGLang, llama.cpp or another open engine, and five of these have or had their own beside it. Six need none, because they sell rooms, gateways or storage. Three do not say.
-- **A third has not been measured by a neutral outsider.** For 24 we found a neutral test, for 4 only one by an interested party or second hand, for 7 none.
+- **A third has not been measured by a neutral outsider.** For 24 we found a neutral test, for 4 one by an interested party or second hand, for 7 none.
 - **More than half had a security case in 2026.** For twenty we found a hole, a leak or a break-in in the software or service of these pages, told by the firm or by the finder. None found for the others proves little.
 - **One prints sales for this business alone in its filings:** Cerebras. Large firms hide them in a bigger number, young ones give a rate or nothing.
 

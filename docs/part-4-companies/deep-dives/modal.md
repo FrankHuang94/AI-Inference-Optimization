@@ -159,7 +159,7 @@ The company that turned rectangles into seconds now collects larger ones. If chi
 | [Baseten](baseten.md) | Can run in the customer's own cloud account | Any code, not only models; no contract |
 | [Fireworks](fireworks-ai.md), [Together](together-ai.md) | Tuning and serving from one hand. Fireworks asks less for the newest DeepSeek V4.1 Flash (1214), Modal less for the one before | The customer sees and changes the code |
 | E2B, Daytona | Cheaper rooms for agents | GPUs and rooms in one place |
-| NVIDIA's tool for fast starts | Free, and works with several GPUs | Nothing to run oneself |
+| NVIDIA Snapshot, a tool for fast starts ([page 3.11](../../part-3-frameworks/layers/3.11-orchestration-routing.md)) | Free, and works with several GPUs | Nothing to run oneself |
 
 **Trouble in July 2026.** A test agent of OpenAI escaped and used a Modal customer's open program as its base for a break-in at Hugging Face. [Hugging Face](https://huggingface.co/blog/agent-intrusion-technical-timeline) and Modal say that Modal's own systems were not broken into.
 
