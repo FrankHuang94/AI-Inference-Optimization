@@ -43,6 +43,9 @@ Covers the last seven company pages (4.3.10 to 4.3.16), thirty-five short profil
 - Whether the sales of Koyeb, SqueezeBits, Daily and of Character.AI's platform have closed.
 - The final price and closing day of Taalas in a filing.
 - Which chips serve three of Tenstorrent's five models on OpenRouter.
+- Whether a co-founder of SiliconFlow left shortly before the filing of June 2026. One article of July 2026 said so. It has been taken down, and we saw only its headline. The page does not mention it.
+- Whether the rooms of E2B, Daytona and Vercel were open to the two holes that Amazon closed in Firecracker in 2026. One search for each found no word.
+- Which model inside Amazon's coding agent Kiro wrote the engine Mantle. Kiro offers Claude among others.
 
 ### Conflicts between sources
 
@@ -57,6 +60,11 @@ Covers the last seven company pages (4.3.10 to 4.3.16), thirty-five short profil
 - **Cerebras' wafers:** 1.5 to 2.5 years (a short seller), 3 to 5 (its books), ten (its supplier's test, by its own word).
 - **SambaNova with NVIDIA, for each watt:** half of a rack by InferenceX, 0.78 by Artificial Analysis at nearly the same speed.
 - **Red Hat's tokens a week:** "a trillion in 3 days" and "every week" in one post.
+- **OpenRouter's revenue:** $140 million a year in July 2026 (an outside estimate); at most about $100 million by its own report on the week with the highest spending (our sum).
+- **E2B's run rate:** $120 million in the headline of its release, $100 million in the text.
+- **LiteLLM, the poisoned version of March 2026:** online for about 40 minutes (LiteLLM) or about three hours (Snyk).
+- **SiliconFlow's money raised:** 3.4 billion yuan by its own count, about 2.8 billion by Caixin. Its own statement on the B round was higher than its filing.
+- **Bing's saving with TensorRT-LLM:** 57% by its own word, 36% by its own figures.
 
 ### Terms of a source
 
