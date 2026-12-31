@@ -260,12 +260,12 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 
 | File | Rows | Final target | Note |
 |---|---|---|---|
-| companies.csv | 278 | 140 | Target passed. 91% software or services. 91 no longer stand alone, five more have agreed to a sale; `calc/company_life.csv` has the kind of each firm and the source of its founding year |
+| companies.csv | 278 | 140 | Target passed. 92% software or services. 92 no longer stand alone, five more have agreed to a sale; `calc/company_life.csv` has the kind of each firm and the source of its founding year |
 | funding.csv | 381 | 200 | Target passed. Some rows are parts of others; `notes` says "do not sum" |
-| revenue.csv | 203 | 40 | Target passed. 85 are run rates, 53 are recognized revenue |
+| revenue.csv | 203 | 40 | Target passed. 100 are run rates, 70 are recognized revenue |
 | deals.csv | 182 | 50 | Target passed |
 | benchmarks.csv | 1,979 | 200 | Target passed |
-| milestones.csv | 1,470 | 120 | Target passed. 1,090 of them stand on the timeline page |
+| milestones.csv | 1,470 | 120 | Target passed. 1,302 of them stand on the timeline page |
 | curves.csv | 1,008 | | Measured speed-against-throughput points, mostly InferenceX. Output is divided by all GPUs, also in split runs |
 | workloads.csv | 268 | | Traffic shapes with population and period |
 | models.csv | 11 | | Configurations and cache sizes of open models |
@@ -278,7 +278,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 | frameworks.csv | 109 | 40 | One pinned commit for each |
 | framework_features.csv | 490 | 250 | Target passed. All sixteen techniques for the four main engines, and others where relevant |
 | prices.csv, gpu_prices.csv | 450, 208 | 200 | Target passed |
-| techniques.csv, case_studies.csv | 16, 18 | 16, 38 | Added as pages are written |
+| techniques.csv, case_studies.csv | 16, 40 | 16, 38 | Target passed |
 | seller_quality.csv | 111 | | New. Epoch AI's test of one model at many sellers, counted again from the raw logs |
 | native_formats.csv | 20 | | New. Number format in which the most used open models are published |
 | citations.csv | 8 | | New. How often the 2018 paper on guessing ahead was cited, by year |
