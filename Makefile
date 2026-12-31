@@ -3,7 +3,7 @@ SHELL := /bin/bash
 PY ?= python3
 VIZ := $(filter-out scripts/viz/svgkit.py scripts/viz/chartkit.py scripts/viz/palette.py scripts/viz/timeline.py scripts/viz/story_kit.py scripts/viz/engine_kit.py scripts/viz/company_kit.py scripts/viz/mini_kit.py,$(wildcard scripts/viz/*.py))
 
-.PHONY: setup check data pages links nav-check audit audit-check reference reference-check interactive-check offline mermaid tests visuals-check visuals interactive calc nav labs check-external
+.PHONY: setup check data pages links nav-check audit audit-check reference reference-check interactive-check offline mermaid tests visuals-check visuals interactive calc nav labs zh-status check-external
 
 setup:            ## install what the checks need
 	$(PY) -m pip install -r requirements.txt
@@ -53,5 +53,7 @@ nav:              ## rebuild contents tables
 	@$(PY) scripts/build_nav.py
 labs:
 	@for f in labs/*/lab.py; do echo "== $$f"; $(PY) $$f || exit 1; done
+zh-status:        ## which Chinese reference pages are older than their English page
+	@$(PY) scripts/checks/zh_status.py
 check-external:   ## open every outside link (slow, needs the network)
 	@$(PY) scripts/checks/check_links.py --external
