@@ -91,72 +91,55 @@ This repo was written by Claude, made by Anthropic, a large inference user that 
 
 ## Lessons from reviews
 
-- **Session 1 (29 December 2026): the four samples are approved as the pattern.** Copy their depth, tone, grading and picture density. No changes were asked for.
-- Strict grading stays, even when it leaves most company claims at D.
+The four samples of Session 1 were approved as the pattern on 29 December 2026: copy their depth, tone, grading and picture density. Add lasting feedback here after each review.
+
+**Numbers**
+
 - Charts read results with `K.bench(id)` or `K.rows(file)`. A number typed into a chart script is a bug unless it is a labeled model.
-- **Never type a link, a version number or a unit from memory.** Copy it from the row in `data/`. In Session 3 several typed from memory were wrong.
-- **"Since version" means the tagged code, not the release title.** A feature can be supported in one version and become the default two versions later. Check the default in the code at both tags.
-- When two cards touch the same fact, compare them before the review.
-- **Before comparing "on" with "off", check that both runs used the same chips.** In Session 4 most 4-bit runs used half as many.
-- **Say where in the range a number sits.** One load out of ten is not the result. Give the middle and the ends.
-- **Read what the test text is.** Random or artificial text changes cache, expert and guesser results.
-- **Use average lengths for cost sums, not a sample request.**
-- **Reread a quote in its paragraph.** One was used against its author's meaning.
-- **When Anthropic or its models took part in something on the page, say so there.** Name the model, too. "One model of December" hid that it was Claude.
-- **State the price behind every dollar figure, and check that it is the price of the thing used.** In Session 5 a whole case was priced as another model.
-- **Before you call one number "sober" and another "famous", check that both are the same kind of number.**
-- **Compare steps only if they contain the same changes.** Two ladders to one rack disagreed because they were cut in different places.
-- **"Nobody", "never", "no engine", "the first" need a search and a source, or the words "that we found".**
-- **A reason for what people did or missed is our reading unless they said it.** Say so in the sentence.
-- **Show the whole table.** If a paper prints twelve settings, do not print the best six.
-- **Have the fixes checked, too.** Nine of the 62 fixes of Session 4 were incomplete or wrong.
-- **Mark a picture as viewed only after opening its final form.** In Session 6 a helper script marked redrawn pictures on its own. Registering and viewing are two separate steps.
-- **When a test says "failed", read the failures.** The tiny engine's form test counted a capital letter as an error that the question had never ruled out.
-- **Two counts of the same thing that disagree are a finding.** Open the items one by one before printing either number.
-- **Check every link into source code by script:** the file must exist at the pinned commit, and the line must show what the page says.
-- **Read the author list before calling a test independent or outside.** Session 6 had printed two tests as neutral that came from authors with a rival system or from the maker of the tool.
-- **A series compared by its first and last day rests on two runs.** Give the middle of three days at each end as well.
-- **A corrected sentence is a new sentence.** Nine of 73 corrections in Session 6 were wrong again. Check the new wording at the source, not only the old one.
-- **One address of a benchmark can return two models.** InferenceX's address for GLM-5.2 also holds GLM-5.3. Read the name in each row.
-- **Give each script its own prefix for picture names.** In Session 7 a new picture overwrote an older one. `make visuals-check` now stops this.
-- **Read the result of the tests before you commit, and check that a failing test really stops `make`.** Until Session 7 a pipe in the Makefile hid failures.
-- **When a claim has no newer figure, print the date beside it.** NVIDIA's last software figure is two years old.
-- **Compare two curves at the same speed for each user, and take the best public run of each rival, whatever its engine or date.** "The best result at this speed or faster" is a different speed for each side. In Session 7 that shortcut, and a rival run picked without a reason, had flattered a chip on three pages. InferenceX's own calculator reads all runs at one speed (`scripts/calc/pairing.py`, `cloud_chips.py`).
-- **Before you print one middle, look for two groups inside.** "vLLM and SGLang differ by 1.2 times" hid 1.5 on one server and 1.15 on a split.
-- **When a few long jobs carry the sum, give the typical case as well.** Tools take 60% of an agent's hours and almost nothing of its typical request.
-- **Read release dates from the package index, not from a tag.** One vLLM tag had been moved by three weeks.
-- **Every count needs its rule beside it:** which folders, which dates, which words. Three counts of one thing had three rules.
-- **Before you explain a difference between two results, look at the date and the model on both sides.** Trainium3 did not fall behind through its price. Its rival had new runs with a newer model.
-- **List what you left out.** A count such as "seven of thirteen" needs the rule and the cases that did not fit it.
-- **"Public" has two meanings.** A result can be public while the software behind it is not. Check the image name.
-- **Rivals get the same tests.** In Session 8 each company page had shown the outside test that suited its story. Print the same tests, ranks and counts on every page that compares firms, the bad results as well (`data/calc/outside_tests.csv`, `seller_ranks.csv`, `status_pages.csv`).
-- **Like evidence, like score.** Lay the facts for all companies side by side before you print a score.
-- **A reviewer's wording needs the source, too.** Several wrong sentences of Session 8 were word for word the proposals of the first review.
-- **Look up a missing value before you draw a conclusion around it.** 41 of 172 founding years were missing. With them 2023 became by far the largest class.
-- **Ask who runs the thing that was measured.** Five of the six fal offers in a neutral test were passed on to partners. And a test of a free engine is no test of the service that its makers sell.
-- **Give one seller's whole range.** "Once 72 points behind" had hidden 21 and 11.
-- **"Most" means more than half.** The largest group may be a quarter.
-- **A test with a fixed schedule has a ceiling.** If the faster side ran out of work, write "at least".
-- **No case study without a customer.** A test with a partner is a test.
-- **Private people stay out of the data,** also when a public court paper names them.
-- **Counts of our own tables go stale.** Tie them to the files in a test (`tests/test_companies.py`).
-- **Read a data site's terms before the first scripted request.** The terms of Artificial Analysis forbid scripts and the republishing of its tables. Send it no request. Keep only places, counts and a few ratios, with its name.
-- **One table for the same tests.** In Session 9 each short profile had told the test that suited it. Now all sellers of tokens stand in one table (`profiles/README.md`), with "not in it" where a test is missing.
-- **Look inside the "private" engine.** In one comparison both sides ran vLLM.
-- **Read who wants what in a customer's quote.** One page had said the opposite of its customer. And do not cut the half of a quote that weakens the claim.
-- **Compare like prices:** by the hour with by the hour, by the year with by the year. The maker's list price is not the market price.
-- **Say "by address" or "by person"** beside every count of code changes. The order can turn round.
-- **A license with hiring is not a purchase, and a hire without a license is neither.** Count the three apart, count only what is closed, and check that every page sorts a deal the same way. Two pages that sort the same things must read one table.
-- **Search for every tie of Anthropic first:** its purchases, talks that ended, bans, reports of holes, authors on leave.
-- **"Durable" needs rivals who tried and failed.** A rival that grows has not failed.
-- **No bars on a scale that multiplies.** Use dots with an axis.
-- **Check that a drawing script ended without an error before you look at its picture.** Otherwise you look at the old one.
-- **When a security count is made, search every firm by name, in the public databases, too.** Seven of 35 had been missed in two rounds. Keep the case and a link in the table, so that others can count again.
-- **A line between two runs is not a run.** Compare two sides only where both have results.
-- **Ask which program ran on which chips.** In the one neutral test of a closed engine the free vLLM ran on the reading chips.
-- **Read two curves in the same way on every page.** One page had used straight lines where the others use the benchmark's own calculator, and an engine looked ahead that is level.
-- **Count a hole for all or for nobody.** A hole in Linux itself hit nearly every firm.
-- **Name the scale of a score.** One hole has 6.3 on the older scale and 2.1 on the newer.
-- **Print both halves of a test.** Three sellers had failed the half that no page told.
-- **The margin of one line of business is not that of the firm.** Say which line.
-- Add lasting feedback here after each review.
+- **Never type a link, a version number or a unit from memory.** Copy it from the row in `data/`.
+- Print the same digits in text, picture, table and flashcard.
+- **Say where in the range a number sits:** the middle and the ends, not the best load of ten. If a paper prints twelve settings, do not print the best six.
+- Before you print one middle, look for two groups inside. When a few long jobs carry the sum, give the typical case as well. Use average lengths for cost sums, not a sample request.
+- A series compared by its first and last day rests on two runs. Give the middle of three days at each end.
+- **Every count needs its rule beside it:** which folders, dates and words, by address or by person. List what you left out. Two counts of one thing that disagree are a finding: open the items one by one.
+- Counts of our own tables go stale. Tie them to the files in a test. After a change search for the old number in pages, captions, cards and pictures.
+- "Most" means more than half. **"Nobody", "never", "no engine", "the first" need a search and a source, or "that we found".**
+- When a claim has no newer figure, print the date beside it. Look up a missing value before you draw a conclusion around it.
+- No bars on a scale that multiplies. Use dots with an axis.
+
+**Comparisons**
+
+- **Check that both sides used the same chips, model, date and set of changes** before you compare or explain a difference.
+- Compare two curves at the same speed for each user, by the benchmark's own calculator on every page (`scripts/calc/pairing.py`), and only where both sides have runs. Take the best public run of each rival. A line between two runs is not a run.
+- Read the name in each row: one address of InferenceX can return two models. A result can be public while the software behind it is not; check the image name.
+- **Ask who runs the thing that was measured, and which program ran on which chips.** In one "private" engine both sides ran vLLM. A test of a free engine is no test of the service that its makers sell.
+- Read what the test text is: random text changes cache, expert and guesser results. A test with a fixed schedule has a ceiling, so write "at least".
+- **Rivals get the same tests,** in one table, both halves of a test, the bad results as well.
+- Compare like prices: by the hour with by the hour. State the price behind every dollar figure, and that it is the price of the thing used. A maker's list price is not the market price.
+- Before you call one number "sober" and another "famous", check that both are the same kind of number. Say a share *of what*: of a firm's own sales, of all profit, or of one customer's dollar.
+
+**Sources and words**
+
+- **"Since version" means the tagged code, not the release title.** Check the default in the code at both tags. Read release dates from the package index.
+- Check every link into source code by script: the file must exist at the pinned commit, and the line must show what the page says. Only programs with a row in `frameworks.csv` are checked, so give each one a row.
+- Read the author list before calling a test independent.
+- Reread a quote in its paragraph, and who wants what in it. Do not cut the half that weakens the claim.
+- **A reason for what people did or missed is our reading unless they said it.**
+- A reviewer's wording needs the source, too. A corrected sentence is a new sentence.
+- **Read a site's terms before the first scripted request.** Artificial Analysis, Yahoo Finance and StockAnalysis forbid scripts: send them none. From the first keep only places, counts and a few ratios, with its name.
+- When two pages touch the same fact, compare them before the review.
+
+**Companies**
+
+- Strict grading stays, even when it leaves most company claims at D. Like evidence, like score: lay the facts for all side by side first.
+- **A license with hiring is not a purchase, and a hire without a license is neither.** Count the three apart, only what is closed, from one table.
+- "Durable" needs rivals who tried and failed. No case study without a customer. The margin of one line of business is not that of the firm.
+- Security: search every firm by name, also in the public databases, and keep a link for each case. Count a hole for all or for nobody. Name the scale of a score.
+- Private people stay out of the data, also when a court paper names them.
+- **When Anthropic or its models took part in something on the page, say so there and name the model.** Search for every tie first: purchases, ended talks, bans, reports of holes, authors on leave.
+
+**Work**
+
+- Mark a picture as viewed only after opening its final form, and check first that its script ended without an error. Give each script its own prefix for picture names.
+- **Have the fixes checked, too.** Wherever they were checked again, at least one in ten was incomplete or wrong.
+- Read the result of the tests before you commit, and check that a failing test really stops `make`. When a test says "failed", read the failures: the test itself may be wrong.

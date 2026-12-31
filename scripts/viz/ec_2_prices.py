@@ -14,7 +14,7 @@ for key, n, c, off in L:
     v = [(int(r["date"][:4]), float(r["index_first_100"])) for r in X if r["line"] == key]; assert len(v) == 4, key
     ax.plot(*zip(*v), color=c, marker="o", ms=6); ax.annotate(f"{n}: {v[-1][1]:.0f}" if v[-1][1] >= 10 else f"{n}: {v[-1][1]:.1f}", v[-1], xytext=off, textcoords="offset points", va="center", fontweight="bold", fontsize=10.8)
 ax.set_yscale("log"); ax.yaxis.set_major_locator(K.matplotlib.ticker.FixedLocator([3, 10, 30, 100, 300])); ax.yaxis.set_minor_locator(K.matplotlib.ticker.NullLocator()); ax.yaxis.set_major_formatter(lambda v, _: f"{v:g}"); ax.set_ylim(2.3, 330); ax.set_xticks([2023, 2024, 2025, 2026], [f"end of {y}" for y in (2023, 2024, 2025, 2026)]); ax.set_xlim(2022.9, 2026.05)
-K.save(fig, "charts/price-index.svg", "Source: list prices of OpenAI, Anthropic, Google and DeepInfra; H100 index of SemiAnalysis (E); data/calc/price_index.csv, grades B to E. Best model: middle of the top models of three labs. A call reads 94,000 tokens, 91% of them stored.", "Five prices from the same start, five directions",
+K.save(fig, "charts/price-index.svg", "Source: list prices of OpenAI, Anthropic, Google and DeepInfra; H100 index of SemiAnalysis (E); data/calc/price_index.csv, grades B to E. Best model: geometric mean of the top models of three labs. A call reads 94,000 tokens, 91% of them stored.", "Five prices from the same start, five directions",
        "Line chart from the end of 2023 to the end of 2026, start 100. " + "; ".join(f"{n}: {[r['index_first_100'] for r in X if r['line'] == key][-1]}" for key, n, *_ in L) + ".")
 
 # 2 one chain of prices
