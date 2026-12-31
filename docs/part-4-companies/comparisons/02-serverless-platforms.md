@@ -45,7 +45,7 @@ Prices include processor and memory of a machine of similar size, 31 December 20
 
 **No outside test covers all ten, or even Modal's start with a chip, that we found.**
 
-![Bars of seconds to a start with a model, on a scale where each step multiplies. Advertised: Runpod 0.2, Beam 2 to 3. Measured by the seller itself: Runpod 68 to 98, and 110 to 591 for the first start of a new endpoint. Measured by others: Google 191 to 452, AWS 484.](../../assets/charts/sls-starts.svg)
+![Dots for the seconds to a start with a model, on a scale where each line is ten times the one before. Advertised: Runpod 0.2, Beam 2 to 3. Measured by the seller itself: Runpod 68 to 98, and 110 to 591 for the first start of a new endpoint. Measured by others: Google 191 to 452, AWS 484.](../../assets/charts/sls-starts.svg)
 
 **Figure 3. The advertised start and the real one are minutes apart.** Source: company pages and own tests (grades C and D), two outsiders with single runs (grades C and E), 2026, `data/calc/serverless_starts.csv`. Models and chips differ.
 

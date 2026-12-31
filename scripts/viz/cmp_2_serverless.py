@@ -27,8 +27,8 @@ def h100():
 def starts():
     q = calc("serverless_starts.csv"); pick = lambda p, w, what: next(r for r in q if r["platform"] == p and r["told_by"].startswith(w) and r["what_started"].startswith(what)); rng = lambda r: (float(r["seconds_low"]), float(r["seconds_high"] or r["seconds_low"]))
     rows = [("Runpod, advertised", (.2, .2), M), ("Beam, its own ranking", rng(pick("Beam", "itself", "model")), M), ("Modal, from a copy of memory", rng(pick("Modal", "itself", "model, woken")), M), ("Runpod, full start, its own test", rng(pick("Runpod", "itself", "model, full start")), N), ("Runpod, first start of a new endpoint", rng(pick("Runpod", "itself", "model, first start")), N), ("Google Cloud Run, one outsider", rng(pick("Google Cloud Run", "outside", "model")), X), ("AWS Lambda, one outsider", rng(pick("AWS Lambda", "volunteer", "from publishing")), X)]
-    items = [(n, b, c, f"{a:g} to {b:g}" if a != b else f"{b:g}" + (" seconds" if b < 1 else "")) for n, (a, b), c in rows]
-    Z.bars("charts/sls-starts.svg", "The advertised start and the real one are minutes apart", "Seconds until a model on a chip answers. Each step to the right multiplies", items, "Source: Runpod, Beam and Modal, 2026, own claims (orange, grade D) and own test (blue, grade C); two outsiders with single runs (violet, grades C and E). Models and chips differ.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.36, log=True)
+    items = [(n, b, c, f"{a:g} to {b:g}" if a != b else f"{b:g}") for n, (a, b), c in rows]
+    Z.dots("charts/sls-starts.svg", "The advertised start and the real one are minutes apart", "Seconds until a model on a chip answers. Each line to the right is ten times as long", [(a, [(v, c, "o", t)]) for a, v, c, t in items], "Source: Runpod, Beam and Modal, 2026, own claims (orange, grade D) and own test (blue, grade C); two outsiders with single runs (violet, grades C and E). Models and chips differ.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.36, log=True, ticks=[1, 10, 100], fmt="{:g} s")
 
 
 def security():

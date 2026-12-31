@@ -24,7 +24,7 @@ def doors():
     Q.doors("svg/fal-doors.svg", "Pay for the picture, not for the chip", "List prices of 30 December 2026",
             [("Models", "1,457 ways to make a picture, a clip or a sound, behind one interface", "Pay per picture or second", "MiniMax H3: $0.06 a second. Nano Banana 3: $0.04 a picture"), ("Serverless", "The customer's own model on fal's machines", "Pay per GPU-second", "H100 at $4.50 an hour, from $2.49 with a commitment"),
              ("Compute", "Whole clusters for training", "By contract", "Usually 16 machines or more"), ("Shop window", "A maker shows its model at fal and is paid for each use", "The maker sets the price with fal", "50 names besides fal's own")],
-            "Source: fal.ai and its public list of models, opened 30 December 2026.")
+            "Source: fal.ai, 30 December 2026; count from its public list of models, 31 December 2026.")
 
 
 def stack():

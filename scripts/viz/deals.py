@@ -19,7 +19,7 @@ def prices():
     for r in D.priced():                                                     # the price in the buyer's books where a filing gives one
         v = books.get(r["deal_id"], float(r["price"])); name = SHORT.get(r["target"], r["target"].split(" (")[0]); (items if v >= 100 else small).append((f"{r['buyer'].split(' (')[0]}: {name}, {r['day'][:4]}", v, M if r["deal_id"] in books else C.WAIT, ("up to " if name == "OctoAI" else "") + usd(v)))
     items.sort(key=lambda t: -t[1]); small.sort(key=lambda t: -t[1]); low = min(v for _, v, *_ in small)
-    Z.bars("charts/deals-prices.svg", f"{len(items)} purchases above $100 million, one of them far above all others", "Price in millions or billions of dollars. Each step to the right multiplies", items, f"Source: data/deals.csv and data/calc/deal_accounts.csv, completed purchases of 2023 to 2026. Orange: in the buyer's books or its filing. Gray: from the press or the firm. Not drawn: {len(small)} smaller ones, down to ${low:g} million.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.33, log=True, h=1.5 + .37 * len(items))
+    Z.dots("charts/deals-prices.svg", f"{len(items)} purchases above $100 million, one of them far above all others", "Price in dollars. Each line to the right is ten times as much", [(a, [(v, c, "o", t)]) for a, v, c, t in items], f"Source: data/deals.csv and data/calc/deal_accounts.csv, completed purchases of 2023 to 2026. Orange: in the buyer's books or its filing. Gray: from the press or the firm. Not drawn: {len(small)} smaller ones, down to ${low:g} million.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.33, log=True, ticks=[100, 1000, 10000], fmt=lambda v: f"${v / 1000:g}B" if v >= 1000 else f"${v:g}M", h=1.6 + .37 * len(items))
 
 
 def license_():

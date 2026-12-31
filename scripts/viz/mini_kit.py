@@ -69,7 +69,7 @@ def dots(rel, title, sub, lines, source, desc, left=.27, h=None, log=False, tick
         ax.set_xscale("log"); ax.xaxis.set_minor_locator(K.matplotlib.ticker.NullLocator())
     if ticks:
         ax.xaxis.set_major_locator(K.matplotlib.ticker.FixedLocator(ticks))
-    ax.xaxis.set_major_formatter(lambda v, _: esc(fmt.format(v)))
+    ax.xaxis.set_major_formatter(lambda v, _: esc(fmt(v) if callable(fmt) else fmt.format(v)))
     if xlabel:
         ax.set_xlabel(esc(xlabel), fontsize=10)
     if legend:
