@@ -1,0 +1,191 @@
+# Red Hat
+
+**Type:** company deep dive 4.3.13 · **Checked:** 2026-12-31 · **Group:** paid care for free engines · **Sources:** IBM's reports, life-cycle rules, price lists of resellers and clouds, Red Hat's own security database, code histories, MLPerf tables, company posts · **Reading time:** 11 minutes
+
+## Snapshot
+
+| | |
+|---|---|
+| What it does | Sells care for free programs: a tested, slowly changing version of vLLM and llm-d, with repairs and somebody to call |
+| Founded | 1993. The inference business came with Neural Magic (2018, from MIT), bought in January 2025 |
+| Owner | IBM, since 2019, for [$34 billion](https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future) |
+| Revenue | No figure for AI. All of Red Hat: [$7,327 million](https://www.ibm.com/downloads/documents/us-en/15db52348fc203a4) in 2025 (recognized, grade A) |
+| Chips | The customer's |
+| Verdict | **A copyable product, sold by a trusted name.** The engine is the free one. What it sells is time |
+
+(Conflict note: Anthropic made the author of this page. IBM, Red Hat's owner, has been a [partner of Anthropic](https://newsroom.ibm.com/2025-10-07-2025-ibm-and-anthropic-partner-to-advance-enterprise-software-development-with-proven-security-and-governance) since October 2025. Red Hat's engineers buy Claude, and 40% of their changes to vLLM since July 2026 name Claude as co-author.)
+
+## Founding story
+
+Nir Shavit, a professor at MIT, was mapping the brain of a mouse and could not program GPUs. An ordinary processor had to do. His lesson was that ["a CPU can do what a GPU does"](https://www.technologyreview.com/2020/06/18/1003989/ai-deep-learning-startup-neural-magic-uses-cpu-not-gpu/), if one programs it well. From this grew Neural Magic, with a closed engine that skipped the zeros in thinned-out models.
+
+ChatGPT ended that plan. Large language models needed GPUs. "It was tough", chief executive Brian Stevens [says](https://www.redhat.com/en/technically-speaking/scaling-AI-inference). The firm had 42 people and no experience with NVIDIA's chips. It bet on vLLM, which was then two months old. For eight months of 2024 it tried to sell a closed version of it ([package](https://pypi.org/project/nm-vllm/)). Then Red Hat bought the firm. The price was never published. Stevens had been Red Hat's chief of technology before.
+
+**Why Red Hat bought:** two of its products already ran on vLLM. Our reading: it bought the people on whom its own product depended.
+
+## Timeline
+
+![Timeline from 2018 to December 2026: Neural Magic starts, a free engine for processors, a closed vLLM, sale to Red Hat, the inference server and llm-d, a package with NVIDIA, llm-d to a foundation, tokens on IBM Cloud, 18 months of support, version 3.6.](../../assets/svg/redhat-timeline.svg)
+
+**Figure 1. From a closed engine for processors to care for an open one.** Source: `data/milestones.csv` and `data/deals.csv`, 2018 to 2026.
+
+## What customers buy
+
+![Four offers: the engine by the chip and year, Linux with the engine by the hour, the full platform by the server, tokens on IBM Cloud.](../../assets/svg/redhat-doors.svg)
+
+**Figure 2. By the chip, by the server or by the token.** Source: Red Hat, [guide of July 2026](https://www.redhat.com/en/resources/ai-subscription-guide-detail); CDW, AWS Marketplace and IBM Cloud, December 2026.
+
+## Software stack
+
+![Four layers: doors and platform (OpenShift, gateway), fleet (llm-d, KServe), engine (vLLM, LLM Compressor, Speculators), base (Red Hat Linux). All open. NVIDIA's and AMD's own programs are not Red Hat's.](../../assets/svg/redhat-stack.svg)
+
+**Figure 3. We found no closed part of the engine.** Source: documentation, code and packages, December 2026.
+
+**We checked the word "open".** Red Hat's build of vLLM can be downloaded without a login. We compared the check sums of all its Python files with the free version of the same number. In version 3.6 [97.3% of 2,772 files](https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cuda13.0-ubi9/simple/vllm/) are identical. Most of the rest are repairs taken over early.
+
+## Technical approach
+
+| Technique | What it does | Its number and what is missing | Grade |
+|---|---|---|---|
+| [2.3 Prefix caching](../../part-2-techniques/cards/2.03-prefix-caching.md) | Its own service for its engineers | [96%](https://www.redhat.com/en/blog/serving-trillions-tokens-week-red-hat-ai) of the text read came from the cache in one week. After one restart the slowest tenth waited 18 seconds instead of 1.4 | D |
+| [2.5 Moving the cache](../../part-2-techniques/cards/2.05-kv-cache-offloading.md) | A server keeps 20 million tokens in ordinary memory, 2.75 million on the chips | Same post, engine version missing | D |
+| [2.6 Quantization](../../part-2-techniques/cards/2.06-quantization.md) | 838 ready models with tests | Only 1.1% of downloads are models with zeros, the idea of 2018 | A |
+
+**One sentence to read with care.** IBM's chief executive said that llm-d runs large models ["at 5 to 10 times lower cost"](https://www.fool.com/earnings/call-transcripts/2026/10/21/ibm-ibm-q3-2026-earnings-call-transcript/). The yardstick was the price of bought tokens, not another engine.
+
+## The insight behind the company
+
+**One layer over all chips, as Linux was one layer over all computers.** That is the message. What Red Hat really sells is time (our reading).
+
+![Bars for how long one version is cared for: free vLLM 14 days, Red Hat 7 months for a normal and 18 months for a chosen version, NVIDIA 9 months.](../../assets/charts/redhat-time.svg)
+
+**Figure 4. A free version lives two weeks. A bank cannot change its engine that often.** Source: [Red Hat's rules](https://access.redhat.com/support/policy/updates/rhaii), [NVIDIA's](https://docs.nvidia.com/ai-enterprise/lifecycle/latest/application-software.html) and release dates of vLLM in 2026 (middle, our count).
+
+The price of calm is age. At the first sale of eight versions the vLLM inside was 25 to 67 days old. On 31 December 2026 Red Hat's newest held vLLM 0.31.0, while the free one stood at 0.36.0.
+
+**And calm is not the same as safe.** Red Hat rates 52 security holes in vLLM as important or critical. For 42 of them there is a repaired version.
+
+![Dots for 42 security holes: days from the publication of a hole to Red Hat's first repaired version, from 3 to 111, 40 in the middle.](../../assets/charts/redhat-repairs.svg)
+
+**Figure 5. Half of the repairs took 40 days or more.** Source: Red Hat's [security database](https://access.redhat.com/hydra/rest/securitydata/cve.json?package=vllm&per_page=1000) and container catalog, August 2025 to December 2026, our count, grade A.
+
+The free project usually had the repair in a new version before the hole was made public. For the ten repaired holes that let a stranger run programs, the middle was 23 days.
+
+## Contributions to open source
+
+It holds 12 of 62 seats in vLLM and 4 of 11 leads. It also has one of three leads of llm-d. It writes about half of the changes to LLM Compressor and KServe.
+
+![Lines for the share of changes to vLLM by person: Red Hat from 18.5% in the first half of 2025 to 5.3% in the second half of 2026, Inferact from 10.6% to 16.2%, AMD from 3.2% to 15.1%.](../../assets/charts/redhat-share.svg)
+
+**Figure 6. The largest employer in vLLM until June 2026, the fourth since.** Source: history of vLLM, January 2025 to December 2026, all changes of a person whose last company address is the firm's, our count, grade A.
+
+Its developer page still calls Red Hat the ["largest corporate contributor"](https://developers.redhat.com/articles/2026/10/14/vllm-vs-sglang-choosing-the-right-inference-engine-for-your-workload). By our count that was true until the summer. One known engineer, Nick Hill, went to [Inferact](inferact.md).
+
+## Independent performance evidence
+
+**Of the product as sold we found none.** Its engine build runs in the public contest MLPerf. There Red Hat enters it itself, and rivals check it.
+
+![Dots for four comparisons with NVIDIA's engine on the same card in MLPerf: 1.08 and 0.82 on the B200, 1.20 and 1.01 on the GB200.](../../assets/charts/redhat-duels.svg)
+
+**Figure 7. Ahead when all questions lie ready, behind or level when people wait.** Source: MLPerf Inference [6.0](https://raw.githubusercontent.com/mlcommons/inference_results_v6.0/main/summary_results.json) and [6.1](https://raw.githubusercontent.com/mlcommons/inference_results_v6.1/main/summary.csv), 2026, gpt-oss-120b, for each chip, our division, grade A. The number formats differ.
+
+Its own post does not mention the 0.82. The [product page](https://www.redhat.com/en/products/ai/inference) still promises "24x higher throughput compared to competitors". The footnote leads to vLLM's first post of June 2023.
+
+## Customer case study
+
+**Ziraat Teknoloji, the computer firm of a Turkish bank.** Its manager [says](https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36) in Red Hat's release that it went "from 300 million to over 7 billion daily tokens" on its own premises, for 1,200 developers and analysts (grade D).
+
+- 7,000 / 300 = 23 times more.
+- 7 billion / 1,200 = 5.8 million tokens for each person and day.
+- 7 billion / 86,400 seconds = 81,000 tokens a second, spread over the whole day.
+
+**Is 5.8 million plausible?** Only if coding agents send the same text again and again (our reading). At Red Hat itself 96% of the text came from the cache. Missing are the models, the chips, the share of the cache and the bill.
+
+## Customers
+
+| Evidence level | Who |
+|---|---|
+| Customer's own words | Ziraat Teknoloji, Airbus Helicopters, Turkish Airlines, ARSAT of Argentina, all in Red Hat's own material |
+| Users of the free llm-d, not customers | Cohere, DigitalOcean, JetBrains, Mistral |
+
+Nobody that we found names the inference product, its price or its chips.
+
+## Pricing
+
+Red Hat prints no price. Resellers and clouds do.
+
+![Prices for care of one chip and hour. By the hour: Red Hat Linux with the engine 0.05 dollars, its full platform 0.74, NVIDIA 1.00. By the year: Red Hat's engine 0.29, NVIDIA 0.51.](../../assets/charts/redhat-price.svg)
+
+**Figure 8. Cheaper than NVIDIA, by a factor of 1.4 to 20.** Source: AWS Marketplace, [CDW](https://www.cdw.com/product/red-hat-ai-inference-server-premium-subscription-1-year-1-physical-vi/8441002) and [NVIDIA's list](https://docs.nvidia.com/ai-enterprise/planning-resource/licensing-guide/pricing/), December 2026, our division, `data/calc/support_prices.csv`.
+
+Beside a rented chip at $2.90 an hour this care costs 2% to 26% on top. On IBM Cloud the same software sells tokens: gpt-oss-120b for $0.10 read and $0.45 written.
+
+## Revenue
+
+| Statement, all of Red Hat | Type | Said by | Grade |
+|---|---|---|---|
+| $5,827M, $6,490M, $7,327M in 2023, 2024 and 2025 | Recognized | IBM's annual report | A |
+| $2,086M in the third quarter of 2026 | Recognized | [IBM's quarterly report](https://www.sec.gov/Archives/edgar/data/0000051143/000005114326000095/ibm-20260930.htm) | A |
+
+For AI there is no figure, no number of customers and no number of staff.
+
+## Compute
+
+Customers bring the chips. The promise is "any model on any accelerator". The [catalog](https://catalog.redhat.com/api/containers/v1/repositories?filter=repository=regex=.*rhaii.*) is more careful: on sale for NVIDIA, AMD, ordinary processors and IBM's chips. Google's, Intel's and Amazon's chips are previews, and Amazon's build holds a vLLM of February 2026.
+
+## Competitors
+
+| Rival | Why a customer might choose it | Why a customer might choose Red Hat |
+|---|---|---|
+| The free projects | Everything, and newer | Somebody to call, and a version that stands still |
+| [NVIDIA](nvidia.md) | The same vLLM 0.31.0, frozen for nine months | Other makers' chips, a lower price |
+| [Inferact](inferact.md) | The people who lead the engine | Linux, platform and contract from one hand |
+
+**Trouble.** In December 2026 it closed two holes of 9.9 out of 10 in its platform OpenShift AI. Any user with a login could have become master of the machines.
+
+## Advantage test
+
+![Bar chart of nine scores from 0 to 5. Capital scores 5. Neutrality, influence over open source and customers score 4. Lock-in and talent score 3. Data, chips and speed score 1.](../../assets/charts/red-hat-advantage.svg)
+
+**Figure 9. Trust, money and a voice in open source, but no lead in speed.** Source: this repo's judgment, December 2026, by [one written rule](../../reference/evidence-rules.md#the-advantage-test-on-company-pages); evidence in `data/calc/advantage_scores.csv`.
+
+| Factor | Score | What set the score |
+|---|---|---|
+| Speed or cost lead | 1 | Level with NVIDIA's engine, and older than the free one |
+| Workflow lock-in | 3 | 18 months of calm, tied to its platform |
+| Influence over open source | 4 | Many seats, a shrinking share |
+| Access to chips | 1 | Only the customer's chips |
+| Customer relationships | 4 | Large firms speak, without a number of their own |
+| Proprietary workload data | 1 | Only its own engineers |
+| Talent | 3 | Four leads of vLLM; one well-known loss |
+| Neutrality | 4 | Four kinds of chips on sale, three as previews |
+| Access to capital | 5 | IBM |
+
+**Could a well-funded rival copy this in 12 months?** NVIDIA already sells the same care for the same version. The trust of banks and airlines takes longer.
+
+**Verdict: copyable product, sold by a trusted name.** It needs no lead in speed. It needs customers who fear change more than they fear old software.
+
+## Bull case, bear case
+
+**Bull.** Linux again. Whoever may not send data out needs an engine that stands still, somebody who repairs it and a name on the contract.
+
+**Bear.** Nobody has to pay. The engine is the free one, its lead developers can leave, and the repairs come weeks after the free ones.
+
+**The fact that would settle it:** IBM prints a yearly figure for Red Hat's AI, as it does for OpenShift. Or vLLM itself starts to care for old versions. Then the main thing that Red Hat sells would be free.
+
+The nearest semiconductor comparison is a chip for cars: frozen, tested and promised for years, while phones get the new ones. The comparison breaks because a chip in the field cannot be repaired. This can.
+
+## Related pages
+
+- [vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md) · [llm-d and KServe](../../part-3-frameworks/deep-dives/3.05-llm-d-kserve.md)
+- [Inferact](inferact.md) · [vLLM with Inferact, and SGLang with RadixArk](../comparisons/03-inferact-radixark.md)
+- [Turning an open-source engine into a company](../case-studies/02-open-source-to-company.md)
+
+## Sources
+
+- [A] IBM, annual report for 2025. <https://www.ibm.com/downloads/documents/us-en/15db52348fc203a4>
+- [A] Red Hat, security data for vLLM, 31 December 2026. <https://access.redhat.com/hydra/rest/securitydata/cve.json?package=vllm&per_page=1000>
+- [A] MLCommons, MLPerf Inference 6.0 and 6.1. <https://github.com/mlcommons/inference_results_v6.1>
+- [B] Red Hat, life cycle of its inference product. <https://access.redhat.com/support/policy/updates/rhaii>
+- [C] MIT Technology Review (2020-06-18). Neural Magic. <https://www.technologyreview.com/2020/06/18/1003989/ai-deep-learning-startup-neural-magic-uses-cpu-not-gpu/>
+- [D] Red Hat (2026-12-22). Its own service. <https://www.redhat.com/en/blog/serving-trillions-tokens-week-red-hat-ai>

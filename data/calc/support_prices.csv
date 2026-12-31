@@ -1,0 +1,25 @@
+offer,seller,price,currency,unit,chips,usd_per_chip_hour,way,needs_besides,date,evidence,source_url,note
+RHEL AI (Linux with the engine inside),AWS Marketplace,0.4,USD,"hour, server with 8 GPUs",8,0.05,by the hour,the rented server,2026-12-31,A,https://aws.amazon.com/marketplace/pp/prodview-vc3qboqpcobr6,"p5.48xlarge, p4d.24xlarge, g6e.48xlarge"
+"Red Hat AI Inference, Premium",CDW (reseller),2505.99,USD,accelerator and year,1,0.2861,by the year,Linux or Kubernetes,2026-12-30,A,https://www.cdw.com/product/red-hat-ai-inference-server-premium-subscription-1-year-1-physical-vi/8441002,part number MCT4848
+Red Hat AI Enterprise (whole platform),AWS Marketplace,5.94,USD,"hour, server with 8 GPUs",8,0.7425,by the hour,the rented server,2026-12-31,A,https://aws.amazon.com/marketplace/pp/prodview-oyw7m32au45me,"p5en, p6-b200, p5, p4d"
+"OpenShift AI, Premium, bare metal",CDW (reseller),17015.99,USD,server and year,8,0.2428,by the year,OpenShift and the add-on for each accelerator,2026-12-30,A,https://www.cdw.com/product/red-hat-openshift-ai-bmn-premium/8333754,8 chips assumed
+"AI Accelerator, Premium (add-on)",CDW (reseller),1389.99,USD,accelerator and year,1,0.1587,by the year,OpenShift AI and OpenShift,2026-12-30,A,https://www.cdw.com/product/red-hat-ai-accelerator-premium-subscription-1-year-1-accelerator/8261671,
+"NVIDIA AI Enterprise, 1 year","NVIDIA, list price",4500,USD,GPU and year,1,0.5137,by the year,,2026-12-31,B,https://docs.nvidia.com/ai-enterprise/planning-resource/licensing-guide/pricing/,Business Standard support is in the price
+"NVIDIA AI Enterprise, 5 years","NVIDIA, list price",18000,USD,GPU and 5 years,1,0.411,by the year,,2026-12-31,B,https://docs.nvidia.com/ai-enterprise/planning-resource/licensing-guide/pricing/,five years for the price of four
+"NVIDIA AI Enterprise, by the hour","cloud marketplaces, list price of NVIDIA",1.0,USD,GPU and hour,1,1.0,by the hour,the rented server,2026-12-31,B,https://docs.nvidia.com/ai-enterprise/planning-resource/licensing-guide/pricing/,support limited to 3 calls
+Ubuntu Pro,"Canonical, list price",500,USD,machine and year,8,0.0071,by the year,,2026-12-31,B,https://ubuntu.com/pricing/pro,covers no inference engine by name; 8 chips assumed
+"Ubuntu Pro with full support, 24 hours a day","Canonical, list price",3400,USD,server and year,8,0.0485,by the year,,2026-12-31,B,https://ubuntu.com/pricing/pro,the same
+"Red Hat AI Inference, Premium","SIOS (Japanese reseller), standard price",375000,JPY,accelerator and year,1,,by the year,,2026-12-28,A,https://redhat.sios.jp/price_list,
+"Red Hat AI Inference, Standard","SIOS (Japanese reseller), standard price",255000,JPY,accelerator and year,1,,by the year,,2026-12-28,A,https://redhat.sios.jp/price_list,
+"RHEL AI, Premium","SIOS (Japanese reseller), standard price",300000,JPY,accelerator and year,1,,by the year,,2026-12-28,A,https://redhat.sios.jp/price_list,
+"RHEL AI, Standard","SIOS (Japanese reseller), standard price",180000,JPY,accelerator and year,1,,by the year,,2026-12-28,A,https://redhat.sios.jp/price_list,
+"Red Hat AI Enterprise, Premium","SIOS (Japanese reseller), standard price",6000000,JPY,server and year,1,,by the year,,2026-12-28,A,https://redhat.sios.jp/price_list,
+"Red Hat AI Enterprise, Standard","SIOS (Japanese reseller), standard price",4050000,JPY,server and year,1,,by the year,,2026-12-28,A,https://redhat.sios.jp/price_list,
+"OpenShift Container Platform, bare metal, Premium","SIOS (Japanese reseller), standard price",5940000,JPY,server and year,1,,by the year,,2026-12-28,A,https://redhat.sios.jp/price_list,
+"OpenShift Container Platform, bare metal, Standard","SIOS (Japanese reseller), standard price",3960000,JPY,server and year,1,,by the year,,2026-12-28,A,https://redhat.sios.jp/price_list,
+"OpenShift AI, bare metal, Premium","SIOS (Japanese reseller), standard price",2970000,JPY,server and year,1,,by the year,,2026-12-28,A,https://redhat.sios.jp/price_list,
+"OpenShift AI, bare metal, Standard","SIOS (Japanese reseller), standard price",1980000,JPY,server and year,1,,by the year,,2026-12-28,A,https://redhat.sios.jp/price_list,
+"AI Accelerator (add-on), Premium","SIOS (Japanese reseller), standard price",165000,JPY,accelerator and year,1,,by the year,,2026-12-28,A,https://redhat.sios.jp/price_list,
+"AI Accelerator (add-on), Standard","SIOS (Japanese reseller), standard price",111400,JPY,accelerator and year,1,,by the year,,2026-12-28,A,https://redhat.sios.jp/price_list,
+"Red Hat Enterprise Linux Server, Premium","SIOS (Japanese reseller), standard price",214300,JPY,server and year,1,,by the year,,2026-12-28,A,https://redhat.sios.jp/price_list,
+"Red Hat Enterprise Linux Server, Standard","SIOS (Japanese reseller), standard price",131800,JPY,server and year,1,,by the year,,2026-12-28,A,https://redhat.sios.jp/price_list,

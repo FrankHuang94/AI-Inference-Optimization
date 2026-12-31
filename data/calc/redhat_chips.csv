@@ -1,0 +1,11 @@
+chip,label_in_catalog,image,versions_built,first_image,newest_version,newest_image,vllm_in_3_6_0,vllm_in_newest,source_url
+NVIDIA GPUs,Generally Available,rhaii/vllm-cuda-rhel9,15,2026-05-13,3.6.2,2026-12-17,0.31.0,0.31.0,https://catalog.redhat.com/api/containers/v1/repositories?filter=repository=regex=.*rhaii.*
+AMD GPUs,Generally Available,rhaii/vllm-rocm-rhel9,14,2026-05-13,3.6.2,2026-12-17,0.31.0,0.31.0,https://catalog.redhat.com/api/containers/v1/repositories?filter=repository=regex=.*rhaii.*
+"x86 processors (Intel, AMD)",Generally Available,rhaii/vllm-cpu-rhel9,14,2026-05-13,3.6.2,2026-12-17,0.31.0,0.31.0,https://catalog.redhat.com/api/containers/v1/repositories?filter=repository=regex=.*rhaii.*
+IBM Power and Z processors,Generally Available,rhaii/vllm-cpu-pz-rhel9,2,2026-11-24,3.6.2,2026-12-17,0.31.0,0.31.0,https://catalog.redhat.com/api/containers/v1/repositories?filter=repository=regex=.*rhaii.*
+IBM Spyre,Generally Available,rhaii/vllm-spyre-rhel9,13,2026-05-13,3.6.2,2026-12-17,0.28.0,0.28.0,https://catalog.redhat.com/api/containers/v1/repositories?filter=repository=regex=.*rhaii.*
+Google TPU,Tech Preview,rhaii/vllm-tpu-rhel9,3,2026-05-13,3.6.0,2026-11-24,0.31.0,0.31.0,https://catalog.redhat.com/api/containers/v1/repositories?filter=repository=regex=.*rhaii.*
+Amazon Trainium and Inferentia,Tech Preview,rhaii/vllm-neuron-rhel9,3,2026-05-13,3.6.0,2026-11-24,0.16.0,0.16.0,https://catalog.redhat.com/api/containers/v1/repositories?filter=repository=regex=.*rhaii.*
+Intel Gaudi,Tech Preview,rhaii/vllm-gaudi-rhel9,7,2026-05-13,3.6.2,2026-12-17,0.30.0,0.30.0,https://catalog.redhat.com/api/containers/v1/repositories?filter=repository=regex=.*rhaii.*
+"NVIDIA GPUs, pictures and speech (vLLM-Omni)",Generally Available,rhaii/vllm-omni-cuda-rhel9,1,2026-11-24,3.6.0,2026-11-24,0.30.0,0.30.0,https://catalog.redhat.com/api/containers/v1/repositories?filter=repository=regex=.*rhaii.*
+NVIDIA Rubin (fast line),Generally Available,rhaii-fast/vllm-rubin-rhel9,1,2026-11-30,3.7-fast1,2026-11-30,,0.34.0,https://catalog.redhat.com/api/containers/v1/repositories?filter=repository=regex=.*rhaii.*

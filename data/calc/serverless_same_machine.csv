@@ -1,0 +1,27 @@
+machine,seller,chip,gpu_usd,cpu_usd,memory_usd,all_in_usd,vcpu,gib,note,source_url
+H100 80 GB,Koyeb,H100,,,,2.5,15,180,fixed machine; one region group (North America); new accounts need a $29 plan,https://app.koyeb.com/v1/catalog/instances
+H100 80 GB,Northflank,H100,2.74,0.2667,0.9829,3.99,16,118,page does not say whether processor and memory are included; assumed not,https://northflank.com/pricing
+H100 80 GB,Cerebrium,H100,3.3984,0.3773,0.9431,4.72,16,118,may be interrupted; protected costs twice as much; closed to new customers,https://www.cerebrium.ai/pricing
+H100 80 GB,Replicate,H100,,,,5.49,13,144,fixed machine,https://replicate.com/pricing
+H100 80 GB,Modal,H100,4.2912,0.3773,0.9431,5.61,16,118,may be interrupted at any time; a named region costs 1.15 or 1.75 times as much,https://modal.com/pricing
+H100 80 GB,Runpod,H100,,,,5.89,,,"processor and memory included, size not stated; its documents print $4.18",https://www.runpod.io/pricing
+H100 80 GB,Beam,H100,3.4992,3.0355,2.3364,8.87,16,118,,https://www.beam.cloud/pricing.md
+H100 80 GB,AWS Lambda,none,,,,,,,"no H100 in Lambda; the plain EC2 machine p5.4xlarge (16 vCPU, 256 GiB) costs $6.88",https://aws.amazon.com/lambda/pricing/
+H100 80 GB,Google Cloud Run,none,,,,,,,no H100; nearest is RTX PRO 6000,https://cloud.google.com/run/pricing
+H100 80 GB,Azure Container Apps,A100 80 GB,1.9044,2.0736,2.376,6.35,24,220,no H100; the A100 comes only with this machine,https://prices.azure.com/api/retail/prices
+RTX PRO 6000 96 GB,Koyeb,RTX PRO 6000,,,,2.2,15,220,fixed machine,https://app.koyeb.com/v1/catalog/instances
+RTX PRO 6000 96 GB,Google Cloud Run,RTX PRO 6000,1.3148,1.296,0.576,3.19,20,80,"smallest machine allowed; without zonal redundancy, which must be switched off; with it, the default, $3.92",https://cloud.google.com/run/pricing
+RTX PRO 6000 96 GB,Cerebrium,RTX PRO 6000,2.4984,0.4716,0.6394,3.61,20,80,may be interrupted; closed to new customers,https://www.cerebrium.ai/pricing
+RTX PRO 6000 96 GB,Runpod,RTX PRO 6000,,,,3.69,,,size not stated,https://www.runpod.io/pricing
+RTX PRO 6000 96 GB,Northflank,RTX PRO 6000,3.0,0.3334,0.6664,4.0,20,80,as above,https://northflank.com/pricing
+RTX PRO 6000 96 GB,Modal,RTX PRO 6000,3.3912,0.4716,0.6394,4.5,20,80,as above,https://modal.com/pricing
+L4 24 GB,Koyeb,L4,,,,0.7,6,32,fixed machine; marked as restricted on that day,https://app.koyeb.com/v1/catalog/instances
+L4 24 GB,Runpod,"L4, A5000 or RTX 3090",,,,0.75,,,price of a class of chips; size not stated,https://www.runpod.io/pricing
+L4 24 GB,AWS Lambda,L4,,,,1.07,4,16,"EC2 g6.2xlarge plus 9.75%: Lambda keeps a part of the machine for itself, so its own example uses this size for 4 vCPU and 16 GiB; the smaller g6.xlarge costs $0.88",https://aws.amazon.com/lambda/pricing/
+L4 24 GB,Modal,L4,0.7416,0.0943,0.1279,0.96,4,16,,https://modal.com/pricing
+L4 24 GB,Northflank,L4,0.8,0.0667,0.1333,1.0,4,16,as above,https://northflank.com/pricing
+L4 24 GB,Cerebrium,L4,0.7992,0.0943,0.1279,1.02,4,16,as above,https://www.cerebrium.ai/pricing
+L4 24 GB,Google Cloud Run,L4,0.6721,0.2592,0.1152,1.05,4,16,"smallest machine allowed; without zonal redundancy, which must be switched off; with it, the default, $1.42",https://cloud.google.com/run/pricing
+L4 24 GB,Replicate,T4 16 GB,,,,0.81,4,16,no L4; older and smaller chip,https://replicate.com/pricing
+L4 24 GB,Azure Container Apps,T4 16 GB,0.2628,0.6912,0.6048,1.56,8,56,no L4; the T4 comes only with this machine,https://prices.azure.com/api/retail/prices
+L4 24 GB,Beam,RTX 4090 24 GB,0.69,0.7589,0.3168,1.77,4,16,no L4 that starts on demand; a faster gaming chip,https://www.beam.cloud/pricing.md

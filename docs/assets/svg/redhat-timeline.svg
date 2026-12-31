@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="960" height="310" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">From a closed engine for processors to care for an open one</title>
+<desc id="d">Timeline of Neural Magic and Red Hat&#x27;s inference business from 2018 to December 2026.</desc>
+<defs></defs>
+<rect width="960" height="310" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >From a closed engine for processors to care for an open one</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: technology. Orange: business. Violet: open projects. Green: the promise of care.</text>
+<path d="M34.0,92.0 L34.0,235.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >2018</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Neural Magic starts at MIT</text>
+<circle cx="34.0" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >4 Feb 2021</text>
+<text x="50.0" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Closed engine for processors</text>
+<circle cx="34.0" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >2 Mar 2024</text>
+<text x="50.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Closed version of vLLM</text>
+<circle cx="34.0" cy="230.5" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >13 Jan 2025</text>
+<text x="50.0" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >Red Hat buys Neural Magic</text>
+<path d="M335.3,92.0 L335.3,235.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >20 May 2025</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Inference server on sale; llm-d starts</text>
+<circle cx="335.3" cy="137.5" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >2 Jun 2025</text>
+<text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Old engine ends</text>
+<circle cx="335.3" cy="184.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >24 Feb 2026</text>
+<text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >One package with NVIDIA</text>
+<circle cx="335.3" cy="230.5" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >12 Mar 2026</text>
+<text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >llm-d goes to a foundation</text>
+<path d="M636.7,92.0 L636.7,235.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >22 May 2026</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >By the token on IBM Cloud</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >27 Aug 2026</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >First version with 18 months of care</text>
+<circle cx="636.7" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >20 Oct 2026</text>
+<text x="652.7" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >llm-d 1.0</text>
+<circle cx="636.7" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >8 Dec 2026</text>
+<text x="652.7" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >Red Hat AI 3.6</text>
+<text x="28.0" y="298.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv, with a link for each date, 2018 to 2026.</text>
+</svg>

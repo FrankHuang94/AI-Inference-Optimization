@@ -1,0 +1,8 @@
+what,of_which_anyscale,total,share_pct,rule,as_of,source_url,evidence
+Seats on Ray's steering committee,5,7,71,founders and employees; the others work at the University of Washington and at Google,2026-12-28,https://github.com/ray-project/ray/blob/de9edcc0d6f3c7c83b96275e75bf95c51c827bfb/doc/source/ray-governance/people.md,A
+"Lead maintainers, who break a tie",3,3,100,all three are founders,2026-12-30,https://github.com/ray-project/ray/blob/de9edcc0d6f3c7c83b96275e75bf95c51c827bfb/doc/source/ray-governance/people.md,A
+Committers with a change of their own in twelve months,23,37,62,"company address in the change; 12 of the others show no company, some of them founders and employees; 82 names on the list",2026-12-30,https://github.com/ray-project/ray,A
+"Changes to Ray, July to December 2026, by address",963,2238,43.0,author address ends with the name of the company,2026-12-30,https://github.com/ray-project/ray,A
+"The same, by address or signature",1141,2238,51.0,also the author's own line Signed-off-by,2026-12-30,https://github.com/ray-project/ray,A
+"The same, by person",1319,2238,58.9,every change of a person who used a company address in 2026,2026-12-30,https://github.com/ray-project/ray,A
+"Google, by person",70,2238,3.1,"as above, second largest",2026-12-30,https://github.com/ray-project/ray,A

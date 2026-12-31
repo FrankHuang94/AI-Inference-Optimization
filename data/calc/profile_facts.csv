@@ -235,3 +235,20 @@ huawei,changes_2026,Plug-in for vLLM (vllm-ascend),6971,changes on the main bran
 huawei,changes_2026,Framework MindSpore,2553,changes on the main branch in 2026,2026-12-31,https://github.com/mindspore-ai/mindspore,A,Main branch
 huawei,changes_2026,"Own engine MindIE, three parts",2255,changes on the main branch in 2026,2026-12-31,https://github.com/Ascend/MindIE-LLM,A,"MindIE-LLM 578, MindIE-Motor 1,117, MindIE-SD 560; the home is GitCode, the GitHub copy of MindIE-LLM stopped in autumn"
 huawei,changes_2026,Kernels for SGLang (sgl-kernel-npu),536,changes on the main branch in 2026,2026-12-31,https://github.com/sgl-project/sgl-kernel-npu,A,Main branch
+runpod,starts,Advertised: a paused program wakes up,0.2,seconds,2026-12-31,https://www.runpod.io/product/serverless,D,Only if the host still holds it
+runpod,starts,Requests that got such a start,3;8,"of; requests, 7 minutes after the one before",2026-11-24,https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu,C,"Qwen2.5 7B, RTX 4090, vLLM 0.33.0"
+runpod,starts,"Full start, weights on a network disk",68,"seconds, median of 10",2026-11-24,https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu,C,same setup
+runpod,starts,"Full start, weights downloaded",98,"seconds, median",2026-11-24,https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu,C,same setup
+runpod,starts,"First start of a new endpoint, small chip",110;187,"seconds, low; high of three",2026-11-24,https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu,C,"RTX 4090, seen by the client"
+runpod,starts,"First start of a new endpoint, H100",591,"seconds, one run",2026-11-24,https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu,C,seen by the client
+runpod,models,Qwen (all versions),74.2,percent of text endpoints,2026-07,https://resources.runpod.io/hubfs/eBooks%20and%20Whitepapers/State-of-AI-Compute-Fall-2026.pdf,C,Serverless endpoints of its customers; an endpoint can count for more than one family
+runpod,models,Gemma,12.4,percent of text endpoints,2026-07,https://resources.runpod.io/hubfs/eBooks%20and%20Whitepapers/State-of-AI-Compute-Fall-2026.pdf,C,
+runpod,models,Llama,7.6,percent of text endpoints,2026-07,https://resources.runpod.io/hubfs/eBooks%20and%20Whitepapers/State-of-AI-Compute-Fall-2026.pdf,C,"""led open-weight text usage two years ago"""
+runpod,models,Mistral,3.0,percent of text endpoints,2026-07,https://resources.runpod.io/hubfs/eBooks%20and%20Whitepapers/State-of-AI-Compute-Fall-2026.pdf,C,
+runpod,agents,Share of users who are agents or use them to order machines,8.4,"percent of users, August 2026",2026-08-31,https://resources.runpod.io/hubfs/eBooks%20and%20Whitepapers/State-of-AI-Compute-Fall-2026.pdf,C,4.2 and 2.4 in the two months before
+runpod,agents,Share of revenue from machines ordered by agents,24,"percent of revenue, August 2026",2026-08-31,https://resources.runpod.io/hubfs/eBooks%20and%20Whitepapers/State-of-AI-Compute-Fall-2026.pdf,C,12 and 10 in the two months before
+runpod,prices_2026,B200;H200;H100;L40S;RTX PRO 6000;A100,31;28;22;15;14;7,"percent dearer from 1 January to 31 August 2026, its own list for whole machines",2026-08-31,https://resources.runpod.io/hubfs/eBooks%20and%20Whitepapers/State-of-AI-Compute-Fall-2026.pdf,C,No data-center chip got cheaper in that time
+red_hat,life,Free vLLM,14,days,2026-12-31,https://pypi.org/project/vllm/,A,"Middle of the days between two versions in 2026, by the package index"
+red_hat,life,"Red Hat, a normal version",213,days,2026-12-31,https://access.redhat.com/support/policy/updates/rhaii,B,7 months
+red_hat,life,"NVIDIA, production branch",274,days,2026-12-31,https://docs.nvidia.com/ai-enterprise/lifecycle/latest/application-software.html,B,9 months
+red_hat,life,"Red Hat, a chosen version",548,days,2026-12-31,https://access.redhat.com/support/policy/updates/rhaii,B,18 months

@@ -1,0 +1,5 @@
+product,redhat_wheel,free_wheel,python_files_redhat,identical,different,only_redhat,only_free,identical_pct,rule,source_url
+3.3,vllm-0.13.0+rhai11,vllm-0.13.0,1179,1152,27,0,0,97.7,"Python files of the package compared by check sum (CRC-32) in the tables of contents of both archives, x86_64, CUDA; compiled files not compared; read 2026-12-31",https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.3/cuda13.0-ubi9/simple/vllm/
+3.4,vllm-0.18.0+rhaiv.4,vllm-0.18.0,1510,1467,41,2,0,97.2,same,https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.4/cuda13.0-ubi9/simple/vllm/
+3.5,vllm-0.24.0+rhaiv.2,vllm-0.24.0,2047,2026,16,5,0,99.0,same,https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.5/cuda13.0-ubi9/simple/vllm/
+3.6,vllm-0.31.0+rhaiv.8,vllm-0.31.0,2772,2698,72,2,1,97.3,"same; of 1,505 added lines longer than 8 signs 1,175 (78%) stand in the same file of a later free version (0.32 to 0.36), 199 of the rest are one small added model",https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cuda13.0-ubi9/simple/vllm/
