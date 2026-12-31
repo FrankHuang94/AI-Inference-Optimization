@@ -19,7 +19,7 @@
 
 ## Founding story
 
-Alex Atallah had co-founded OpenSea, a market for digital collectibles. On 18 March 2023, at 43 minutes past midnight in California, the first code of [Window AI](https://github.com/alexanderatallah/window.ai) was saved. It was a small add-on for the browser: the user picks a model once, and every website may ask it. The fourth change, 53 minutes later, reads "add button for stripe". Louis Vichy, who had written the kit for such add-ons, sent in changes, and so the two met.
+Alex Atallah had co-founded OpenSea, a market for digital collectibles. On 18 March 2023, at 43 minutes past midnight in California, the first code of [Window AI](https://github.com/alexanderatallah/window.ai) was saved. It was a small add-on for the browser: the user picks a model once, and every website may ask it. The fourth change, 52 minutes later, reads "add button for stripe". Louis Vichy, who had written the kit for such add-ons, sent in changes, and so the two met.
 
 The add-on had no room to show which model is good at what. It was ["not the right form factor for LLMs"](https://latent.space/p/openrouter), Atallah said later. In May 2023 the shop behind it became the product.
 
@@ -166,7 +166,7 @@ A seller can also reach the top tier through a check by Stripe, OpenRouter's own
 
 **Could a well-funded rival copy this in 12 months?** The software, yes. Vercel and Cloudflare have it. The crowd on both sides of the counter, less quickly. Sellers go where the buyers are, and buyers look where most sellers are.
 
-**Verdict: durable, so far.** It is the only one of our sixteen company pages that ends with this word, and here is why. Vercel has offered the [same service without a cut](https://vercel.com/blog/ai-gateway-is-now-generally-available) since August 2025. In November 2026 it carried [more than 100 trillion tokens a month](https://vercel.com/i/what-is-an-ai-gateway), about a tenth of OpenRouter's 1,100 trillion (both by their own count). Hugging Face opened a counter without a fee in January 2025. After 22 months it [handed the routing to OpenRouter](https://openrouter.ai/blog/announcements/hugging-face-inference-providers/). OpenRouter has never had to cut its fee. The word applies to the lead in traffic. It does not say that a share of a falling price is a good business.
+**Verdict: durable, so far.** It is the only one of our sixteen company pages that ends with this word, and here is why. Vercel has offered the [same service without a cut](https://vercel.com/blog/ai-gateway-is-now-generally-available) since August 2025. In November 2026 it carried [more than 100 trillion tokens a month](https://vercel.com/i/what-is-an-ai-gateway), about a tenth of OpenRouter's 1,100 trillion (both by their own count). Hugging Face opened a counter without a fee in January 2025. After 22 months it [handed the routing to OpenRouter](https://openrouter.ai/blog/announcements/hugging-face-inference-providers/). On credits OpenRouter has never cut its fee. For customers with keys of their own it did: since October 2025 the first part of each month is free. The word applies to the lead in traffic. It does not say that a share of a falling price is a good business.
 
 ## Bull case, bear case
 

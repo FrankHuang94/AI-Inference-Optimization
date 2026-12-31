@@ -28,7 +28,7 @@ This page covers Amazon, Google, Microsoft, Nebius, CoreWeave and DigitalOcean. 
 
 ![Bar chart of days from the first sale of an open model to Bedrock: DeepSeek V3.2 71, Kimi K2.5 14, GLM 5 35, DeepSeek V4 not there after 251, Kimi K3 64, GLM 5.3 48, DeepSeek V4.1 Flash not there after 112, Kimi K3.1 Pro 12, GLM 5.4 2.](../../assets/charts/clouds-aws.svg)
 
-**Figure 2. Two days, or never.** Source: AWS notices and first listings at OpenRouter, 2025 and 2026, our count, grade B.
+**Figure 2. Two days, or never.** Source: AWS notices and first listings at OpenRouter, 2025 and 2026, our count, `data/calc/bedrock_days.csv`, grade B.
 
 **Trouble.** The chief information officer of Capitec Bank speaks of ["Bedrock lag"](https://andrewbaker.ninja/2026/08/21/aws-bedrock-model-lag-when-your-ai-platform-leaves-you-a-generation-behind/). And what comes may soon go: [Kimi K3](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3.html) and GLM 5.3 end on 30 January 2027, after 134 and 117 days. In June 2026 AWS cut off two models of Anthropic, Claude Fable 5 and Claude Mythos 5, for everybody. Anthropic had asked for it, because of a [US export order](https://health.aws.amazon.com/health/status).
 

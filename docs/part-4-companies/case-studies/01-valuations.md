@@ -41,7 +41,7 @@
 | Baseten, June 2026 | $13B | $0.6B, in March | 21.7 | E |
 | Together, July 2026 | $8.3B | $1.2B | 6.9 | E |
 
-Baseten's newest value, $30 billion of December 2026, came without a sales figure. So it is not in the table. Together's low price has a likely reason, and it is our reading: much of its business is renting out whole clusters.
+Three cautions. Baseten's sales are from March and its value from June, so its true price was lower. Its newest value, $30 billion of December 2026, came without a sales figure. And where both halves come from the company itself, at Fireworks and Modal, the range is narrower: 14 to 18. Together's low price has a likely reason, and it is our reading: much of its business is renting out whole clusters. Its run rate comes from the press; the company itself speaks of orders.
 
 ## Checking the arithmetic
 

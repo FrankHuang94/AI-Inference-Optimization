@@ -155,7 +155,7 @@ It pays with shares and loans. Borisov calls [debt](https://palebluenexus.com/tr
 
 | Rival | Why a customer might choose it | Why a customer might choose DeepInfra |
 |---|---|---|
-| Parasail, ModelRun and dozens of young sellers | Lower prices on new models | A longer list, and a record of years |
+| Parasail, ModelRun ([Modular](modular.md)) and dozens of young sellers | Lower prices on new models | A longer list, and a record of years |
 | [Fireworks](fireworks-ai.md), [Baseten](baseten.md) | Speed, tuning, engineers | About half the price on some models |
 | [Together AI](together-ai.md) | Training, clusters | Cheaper tokens and chips |
 | The model's maker | First with new versions | Many makers behind one address |

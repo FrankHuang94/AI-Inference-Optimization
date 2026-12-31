@@ -24,12 +24,12 @@ def income():
 
 
 def sellers():
-    q = calc("price_war_sellers.csv"); rows = []; order = (("independent", "Still independent, still sell the models of others", G), ("maker", "Maker that now also sells the models of others", N), ("cloud", "Part of a large cloud, goes on", N), ("bought", "Bought, or emptied by a license", X), ("left", "Left this trade", C.WAIT), ("silent", "No sign of life", C.WAIT))
+    q = calc("price_war_sellers.csv"); rows = []; order = (("independent", "Still independent, still sell the models of others", G), ("maker", "Maker that now also sells the models of others", N), ("cloud", "Part of a large cloud, goes on", N), ("bought", "Bought, or emptied by a license", X), ("left", "Left this trade in 2024, came back in 2026", C.WAIT), ("silent", "No sign of life", C.WAIT))
     for k, name, c in order:
         z = [r for r in q if r["fate_kind"] == k]
         for i in range(0, len(z), 3):
             rows.append((f"{name} ({len(z)})" if i == 0 else " ", [(r["seller"], r["short"], c) for r in z[i:i + 3]]))
-    Z.layers("svg/pricewar-sellers.svg", f"Of {len(q)} sellers of 2023 three still do the same thing on their own", "Everybody who sold Llama 2 70B or Mixtral by the token or the second to the public in 2023, by our three lists", "; ".join(f"{r['seller']}: {r['short']}" for r in q), rows,
+    Z.layers("svg/pricewar-sellers.svg", f"Of {len(q)} sellers of 2023 three have done the same thing without a break", "Everybody who sold Llama 2 70B or Mixtral by the token or the second to the public in 2023, by our three lists", "; ".join(f"{r['seller']}: {r['short']}" for r in q), rows,
              "Source: data/calc/price_war_sellers.csv, with a link for each; lists of October 2023 to January 2024. State: 31 December 2026.", first=214)
 
 

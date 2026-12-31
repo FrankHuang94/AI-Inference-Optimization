@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = {"baseten": "baseten", "fireworks_ai": "fireworks-ai", "together_ai": "together-ai", "modal": "modal", "fal": "fal", "deepinfra": "deepinfra", "inferact": "inferact", "radixark": "radixark", "tensormesh": "tensormesh",
-         "openrouter": "openrouter"}
+         "openrouter": "openrouter", "siliconflow": "siliconflow", "nvidia": "nvidia", "modular": "modular"}
 ROW = re.compile(r"^\| (Speed or cost lead|Workflow lock-in|Influence over open source|Access to chips|Customer relationships|Proprietary workload data|Talent|Neutrality|Access to capital) \| (\d) \|", re.M)
 
 

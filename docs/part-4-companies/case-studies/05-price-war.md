@@ -4,8 +4,8 @@
 
 ## The short version
 
-- **Of fourteen sellers of 2023, three still do the same thing on their own:** Fireworks, Together and DeepInfra. Six were bought or emptied by a license, two left the trade.
-- **We found nobody who names the price as the reason.** The cheapest seller lives, and so does the dearest.
+- **Of fourteen sellers of 2023, three have done the same thing on their own without a break:** Fireworks, Together and DeepInfra. Six were bought or emptied by a license. Two left the trade and came back in 2026.
+- **We found nobody who names the price as the reason.** The cheapest that took money lives, and so does the dearest.
 - **One set of books shows the cost.** A Chinese maker kept 31% of its sales in 2023. After the price cuts of 2024 it lost 12%. It took a year to come back.
 - **The newest round is the largest:** 48 sellers of one model in December 2026, at prices that lie 44 times apart.
 - **The price list does not decide who earns. The chip does.** By our calculation one full hour of a newer chip brings $17 at the maker's price, and an older one $2, at the same speed for the user.
@@ -16,7 +16,7 @@
 
 **Round one, December 2023.** On 11 December the French firm Mistral presented its open model Mixtral. A week later eight sellers offered it, from $1.96 for a million written tokens down to nothing ([page 4.0](../4.00-history.md) has the chart). We looked up what became of them, and of everybody else on three lists who sold the largest Llama 2 model to the public in those months.
 
-![Fourteen sellers by what became of them. Independent and still selling others' models: Fireworks, Together, DeepInfra. Maker that now also sells others' models: Mistral. Part of a cloud: Amazon Bedrock. Bought or emptied by a license: Groq, Lepton, OctoAI, Replicate, MosaicML, OpenRouter. Left: Perplexity, Anyscale. No sign of life: neets.ai.](../../assets/svg/pricewar-sellers.svg)
+![Fourteen sellers by what became of them. Independent and still selling others' models: Fireworks, Together, DeepInfra. Maker that now also sells others' models: Mistral. Part of a cloud: Amazon Bedrock. Bought or emptied by a license: Groq, Lepton, OctoAI, Replicate, MosaicML, OpenRouter. Left in 2024 and came back in 2026: Perplexity, Anyscale. No sign of life: neets.ai.](../../assets/svg/pricewar-sellers.svg)
 
 **Figure 1. NVIDIA alone took three of the fourteen.** Source: `data/calc/price_war_sellers.csv`, from three lists of October 2023 to January 2024.
 
@@ -75,7 +75,7 @@ That also helps to explain the lowest prices. An offer that looks absurd may com
 ## What was not disclosed
 
 - The cost of a token at any American seller. None has published one.
-- Why Anyscale and Perplexity stopped. Neither named the price.
+- Why Anyscale and Perplexity stopped in 2024, and why both came back in 2026. Neither named the price.
 - How long the discounts run, and which offers lose money on purpose.
 - Who gave up selling the older models. The marketplace prints no list of leavers.
 
