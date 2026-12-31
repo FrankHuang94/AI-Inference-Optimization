@@ -135,7 +135,7 @@ Token prices mostly equal the model maker's. For agents one column decides, beca
 | Fireworks | $1.40 | $0.26 | $4.40 |
 | Baseten | $1.40 | $0.14 | $4.40 |
 
-| DeepSeek V4.1 Flash 1214, per million tokens | Input | Cached input | Output |
+| DeepSeek V4.1 Flash 1214 (of 14 December), per million tokens | Input | Cached input | Output |
 |---|---|---|---|
 | Fireworks | $0.15 | $0.003 | $0.60 |
 | Baseten | $0.25 | $0.005 | $1.00 |

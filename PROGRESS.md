@@ -4,7 +4,7 @@
 
 ## Exact next step
 
-**Merge the pull request of Session 10 into `main`.** That ends the build. After that the repo needs a monthly refresh: use the prompt in Appendix A of `BUILD_SPEC_inference.md`, start with "What ages first" below, then with the 46 signposts in `data/calc/signposts.csv`.
+**Merge the pull request of Session 10 into `main`.** That ends the build. After that the repo needs a monthly refresh: use the prompt in Appendix A of `BUILD_SPEC_inference.md`, start with "What ages first" below, then with the 49 signposts in `data/calc/signposts.csv`.
 
 ## Session log
 
@@ -104,9 +104,9 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.1 Market map and twelve briefs | 7,082 | 6,000 | 11 | 8 |
 | 4.2 The database | 589 |  | 4 | 4 |
 | 4.3.1 Baseten | 2,299 | 1,800 | 8 | 5 |
-| 4.3.2 Fireworks AI | 2,268 | 1,800 | 10 | 5 |
-| 4.3.3 Together AI | 2,122 | 1,800 | 9 | 5 |
-| 4.3.4 Modal | 2,029 | 1,800 | 10 | 5 |
+| 4.3.2 Fireworks AI | 2,271 | 1,800 | 10 | 5 |
+| 4.3.3 Together AI | 2,125 | 1,800 | 9 | 5 |
+| 4.3.4 Modal | 2,032 | 1,800 | 10 | 5 |
 | 4.3.5 fal | 2,012 | 1,800 | 9 | 5 |
 | 4.3.6 DeepInfra | 2,123 | 1,800 | 10 | 5 |
 | 4.3.7 Inferact | 1,964 | 1,800 | 8 | 5 |
@@ -135,7 +135,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.6.2 Turning an open-source engine into a company | 1,042 | 900 | 5 | 5 |
 | 4.6.3 The compiler startups | 1,269 | 900 | 5 | 5 |
 | 4.6.4 Why chip makers buy inference software companies | 923 | 900 | 5 | 5 |
-| 4.6.5 A price war | 1,403 | 900 | 5 | 5 |
+| 4.6.5 A price war | 1,399 | 900 | 5 | 5 |
 | 4.6.6 One customer moved in-house, one moved out | 1,143 | 900 | 5 | 5 |
 | 4.6.7 A lost lead | 958 | 900 | 5 | 5 |
 | 4.7 In-house teams | 1,623 | 2,000 | 4 | 4 |
@@ -147,7 +147,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 5.4 Business models | 1,400 | 1,300 | 4 | 4 |
 | 5.5 Demand | 1,735 | 1,300 | 5 | 4 |
 | 5.6 Build, rent or buy an API | 1,823 | 1,300 | 4 | 4 |
-| 6.1 Which layer captures value? | 2,058 | 1,400 | 5 | 4 |
+| 6.1 Which layer captures value? | 2,061 | 1,400 | 5 | 4 |
 | 6.2 What AI-written optimization changes | 2,219 | 1,400 | 5 | 4 |
 | 6.3 Scenarios to 2030 | 2,223 | 1,400 | 5 | 4 |
 | 6.4 One hundred diligence questions | 2,511 | 1,400 | 4 | 4 |
@@ -297,7 +297,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 | revenue.csv | 204 | 40 | Target passed. 101 are run rates, 69 are recognized revenue |
 | deals.csv | 186 | 50 | Target passed |
 | benchmarks.csv | 1,981 | 200 | Target passed |
-| milestones.csv | 1,478 | 120 | Target passed. 1,306 of them stand on the timeline page |
+| milestones.csv | 1,478 | 120 | Target passed. 1,310 of them stand on the timeline page |
 | curves.csv | 1,008 | | Measured speed-against-throughput points, mostly InferenceX. Output is divided by all GPUs, also in split runs |
 | workloads.csv | 268 | | Traffic shapes with population and period |
 | models.csv | 11 | | Configurations and cache sizes of open models |

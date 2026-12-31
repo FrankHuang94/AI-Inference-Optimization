@@ -157,7 +157,7 @@ The company that turned rectangles into seconds now collects larger ones. If chi
 | Rival | Why a customer might choose it | Why a customer might choose Modal |
 |---|---|---|
 | [Baseten](baseten.md) | Can run in the customer's own cloud account | Any code, not only models; no contract |
-| [Fireworks](fireworks-ai.md), [Together](together-ai.md) | Tuning and serving from one hand. Fireworks asks less for the newest DeepSeek V4.1 Flash (1214), Modal less for the one before | The customer sees and changes the code |
+| [Fireworks](fireworks-ai.md), [Together](together-ai.md) | Tuning and serving from one hand. Fireworks asks less for the newest DeepSeek V4.1 Flash (1214, of 14 December), Modal less for the one before | The customer sees and changes the code |
 | E2B, Daytona | Cheaper rooms for agents | GPUs and rooms in one place |
 | NVIDIA Snapshot, a tool for fast starts ([page 3.11](../../part-3-frameworks/layers/3.11-orchestration-routing.md)) | Free, and works with several GPUs | Nothing to run oneself |
 

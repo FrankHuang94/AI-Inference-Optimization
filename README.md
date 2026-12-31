@@ -24,9 +24,9 @@
 
 New to the subject? These three come first: [the one-page map](docs/part-0-start-here/0.1-one-page-map.md), [the life of one request](docs/part-0-start-here/0.2-life-of-one-request.md) and [how to read a performance claim](docs/part-0-start-here/0.3-reading-performance-claims.md).
 
-![Animation of static and continuous batching: the same eight requests finish in 16 steps or 12, because continuous batching refills a free seat at once.](docs/assets/anim/batching-seats.svg)
+![Eight stacked layers from application to chip: application, gateway, inference service, cluster control, engine, cache, compilers and kernels, chips and links. Each lists its job, the technique cards that live there and example products.](docs/assets/svg/map-layers.svg)
 
-*One idea of many: refill a free seat at once. From [page 1.4](docs/part-1-foundations/1.4-batching-speed-cost.md).*
+*Where the pieces sit, from the app at the top to the chip at the bottom. From [the one-page map](docs/part-0-start-here/0.1-one-page-map.md).*
 
 ## How far can you trust it?
 

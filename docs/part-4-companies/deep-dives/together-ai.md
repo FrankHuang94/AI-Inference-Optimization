@@ -123,7 +123,7 @@ Moonshot makes the Kimi models. It gave [Baseten](https://www.baseten.co/blog/ho
 
 ## Pricing
 
-Token prices mostly follow the maker's list. We found nine models at both Together and Fireworks on 30 December 2026. Six cost the same. Together is cheaper on two (GLM-5.3 by 10%, and the input of one NVIDIA model) and 60% dearer on DeepSeek V4.1 Flash 1214, $0.24 against $0.15 for input. DeepInfra is cheaper than both on most of the models that it sells (`data/prices.csv`).
+Token prices mostly follow the maker's list. We found nine models at both Together and Fireworks on 30 December 2026. Six cost the same. Together is cheaper on two (GLM-5.3 by 10%, and the input of one NVIDIA model) and 60% dearer on DeepSeek V4.1 Flash 1214 (of 14 December), $0.24 against $0.15 for input. DeepInfra is cheaper than both on most of the models that it sells (`data/prices.csv`).
 
 Chips got dearer. An H100 in a cluster rose from $2.99 in September 2025 to $3.99, a B200 from $5.50 to $9.29. An H100 behind a managed model jumped from $3.99 to $5.49 in one day, 1 October 2026.
 
