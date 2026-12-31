@@ -1,10 +1,10 @@
 # Progress
 
-**Last session:** 9 (31 December 2026) · **State:** Parts 0 to 4 and the audit are finished · **Data refreshed:** 30 and 31 December 2026
+**Last session:** 10 (31 December 2026) · **State:** all parts are written · **Data refreshed:** 31 December 2026
 
 ## Exact next step
 
-**Merge the Session 9 pull request into `main`, then start Session 10:** Parts 5 and 6, the reference pages, the fast path, a fresh-reader test, a refresh of old facts and the final checks. Read "Ready for Session 10" below first.
+**Merge the pull request of Session 10 into `main`.** That ends the build. After that the repo needs a monthly refresh: use the prompt in Appendix A of `BUILD_SPEC_inference.md`, start with "What ages first" below, then with the 46 signposts in `data/calc/signposts.csv`.
 
 ## Session log
 
@@ -18,8 +18,8 @@
 | **6** | 3.0; 3.2 to 3.7; 3.17 tiny engine | Done; merged on 30 December 2026 |
 | **7** | 3.8 to 3.16; 3.18; 3.19; review Part 3 | Done; merged on 30 December 2026 |
 | **8** | Company database; 4.0; 4.1; first eight deep dives | Done; merged on 31 December 2026 |
-| **9** | Remaining deep dives; 4.4 to 4.9; review Part 4 | Done; pull request to merge |
-| 10 | Parts 5 and 6; reference; fast path; final checks | Not started |
+| **9** | Remaining deep dives; 4.4 to 4.9; review Part 4 | Done; merged on 31 December 2026 |
+| **10** | Parts 5 and 6; reference; fast path; fresh-reader test; refresh; final checks | Done; pull request to merge |
 
 ## Pages against target
 
@@ -117,7 +117,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.3.12 Anyscale (Ray) | 2,112 | 1,800 | 7 | 5 |
 | 4.3.13 Red Hat inference (Neural Magic, llm-d) | 1,797 | 1,800 | 9 | 5 |
 | 4.3.14 NVIDIA's inference software business | 2,251 | 1,800 | 7 | 5 |
-| 4.3.15 SiliconFlow | 2,307 | 1,800 | 9 | 5 |
+| 4.3.15 SiliconFlow | 2,300 | 1,800 | 9 | 5 |
 | 4.3.16 OpenRouter (the wild card) | 2,298 | 1,800 | 8 | 5 |
 | 4.4 Thirty-five short profiles | 1,700 | 600 | 4 | 4 |
 | 4.4.1 Chip makers judged by their software | 2,124 | 2,400 | 9 | 5 |
@@ -135,16 +135,33 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.6.2 Turning an open-source engine into a company | 1,041 | 900 | 5 | 5 |
 | 4.6.3 The compiler startups | 1,268 | 900 | 5 | 5 |
 | 4.6.4 Why chip makers buy inference software companies | 917 | 900 | 5 | 5 |
-| 4.6.5 A price war | 1,451 | 900 | 5 | 5 |
+| 4.6.5 A price war | 1,400 | 900 | 5 | 5 |
 | 4.6.6 One customer moved in-house, one moved out | 1,135 | 900 | 5 | 5 |
 | 4.6.7 A lost lead | 957 | 900 | 5 | 5 |
 | 4.7 In-house teams | 1,616 | 2,000 | 4 | 4 |
 | 4.8 Deals | 1,823 | 2,000 | 6 | 4 |
 | 4.9 People and origins | 1,432 | 1,500 | 7 | 4 |
+| 5.1 Cost per token from first principles | 1,408 | 1,300 | 5 | 4 |
+| 5.2 Prices over time | 1,403 | 1,300 | 6 | 4 |
+| 5.3 Where the margin goes | 1,204 | 1,300 | 5 | 4 |
+| 5.4 Business models | 1,235 | 1,300 | 4 | 4 |
+| 5.5 Demand | 1,287 | 1,300 | 5 | 4 |
+| 5.6 Build, rent or buy an API | 1,344 | 1,300 | 4 | 4 |
+| 6.1 Which layer captures value? | 1,487 | 1,400 | 5 | 4 |
+| 6.2 What AI-written optimization changes | 1,619 | 1,400 | 5 | 4 |
+| 6.3 Scenarios to 2030 | 1,498 | 1,400 | 5 | 4 |
+| 6.4 One hundred diligence questions | 2,446 | 1,400 | 4 | 4 |
+| 6.5 The nine answers on one page | 1,380 | 1,400 | 4 | 4 |
+| R.1 Glossary | 5,422 |  | 1 | 1 |
+| R.2 Sixty key papers | 3,041 |  | 1 | 1 |
+| R.3 Master timeline | 1,797 |  | 1 | 1 |
+| R.4 Conversation guide | 1,363 |  | 2 | 1 |
+| R.5 Fast path | 729 |  | 1 | 1 |
+| R.6 Flashcards | 5,196 |  | 1 | 1 |
 
-Most pages of Parts 0 to 3 run a tenth to a fifth below their targets. The company pages of Sessions 8 and 9 run up to a quarter above them, because the reviews added tests and conditions. 4.7 to 4.9 stay below the target.
+Most pages of Parts 0 to 3 run a tenth to a fifth below their targets. The company pages of Sessions 8 and 9 run up to a quarter above them, because the reviews added tests and conditions. 4.7 to 4.9 stay below the target. The pages of Part 5 are about as long as planned, those of Part 6 a little longer.
 
-Also done: 10 interactive pages of 14 and the offline company database, 24 animations of 24, and 10 labs, two more than planned.
+Also done: 14 offline pages of 14 and the offline company database, 24 animations of 24, and 10 labs, two more than planned.
 
 ## Independent reviews
 
@@ -277,10 +294,10 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 |---|---|---|---|
 | companies.csv | 278 | 140 | Target passed. 92% software or services. 92 no longer stand alone, five more have agreed to a sale; `calc/company_life.csv` has the kind of each firm and the source of its founding year |
 | funding.csv | 381 | 200 | Target passed. Some rows are parts of others; `notes` says "do not sum" |
-| revenue.csv | 204 | 40 | Target passed. 100 are run rates, 69 are recognized revenue |
+| revenue.csv | 204 | 40 | Target passed. 101 are run rates, 69 are recognized revenue |
 | deals.csv | 186 | 50 | Target passed |
 | benchmarks.csv | 1,981 | 200 | Target passed |
-| milestones.csv | 1,474 | 120 | Target passed. 1,304 of them stand on the timeline page |
+| milestones.csv | 1,474 | 120 | Target passed. 1,306 of them stand on the timeline page |
 | curves.csv | 1,008 | | Measured speed-against-throughput points, mostly InferenceX. Output is divided by all GPUs, also in split runs |
 | workloads.csv | 268 | | Traffic shapes with population and period |
 | models.csv | 11 | | Configurations and cache sizes of open models |
@@ -290,7 +307,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 | media_prices.csv | 201 | | Price and wait of picture, video and voice services |
 | model_teachers.csv | 20 | | New. What the makers of the most used open models say about teachers and pruning |
 | hardware_generations.csv | 27 | 20 | One chip for each row, dense figures |
-| frameworks.csv | 109 | 40 | One pinned commit for each |
+| frameworks.csv | 113 | 40 | One pinned commit for each |
 | framework_features.csv | 490 | 250 | Target passed. All sixteen techniques for the four main engines, and others where relevant |
 | prices.csv, gpu_prices.csv | 454, 208 | 200 | Target passed |
 | techniques.csv, case_studies.csv | 16, 40 | 16, 38 | Target passed |
@@ -298,38 +315,49 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 | native_formats.csv | 20 | | New. Number format in which the most used open models are published |
 | citations.csv | 8 | | New. How often the 2018 paper on guessing ahead was cited, by year |
 | audit_pages.csv, audit_findings.csv | 147, 445 | | Source of the audit page |
+| glossary.csv, key_papers.csv, master_timeline.csv | 377, 60, 91 | 300, 60 | New. Sources of the reference pages |
+| diligence.csv, fast_path.csv, flashcards.csv | 100, 25, 200 | 100, 200 | New. Questions of page 6.4, reading routes, cards |
+| visuals.csv | 886 | 480 | Target passed. Every one viewed in its final form |
 
-## Ready for Session 10
+## Definition of done
 
-- **Scope:** Part 5 (six pages on economics), Part 6 (five pages of synthesis), the reference pages, the fast path, a fresh-reader test, a refresh of facts older than 30 days, final checks and the final report.
-- **5.1 and 5.3, cost and margin:** `data/calc/market_margins.csv` (18 public margins), `scripts/calc/price_war.py` (what a million tokens costs a seller), `scripts/calc/valuations.py`, `data/calc/valuation_listed.csv` (listed clouds and software firms), the accounts of SiliconFlow (page 4.3.15).
-- **5.2, prices over time:** `data/prices.csv` (452 rows), `data/calc/price_weekly.csv`, `price_70b.csv`, `mixtral_prices.csv`.
-- **5.4, business models:** the comparisons 4.5.1 and 4.5.2, support prices in `data/calc/support_prices.csv`, `data/calc/serverless_bill.csv`.
-- **5.5, demand:** Vercel's and OpenRouter's shares by month (pages 4.4.3 and 4.3.16).
-- **5.6, build, rent or buy:** case 4.6.6 gives two break-even sums (`scripts/calc/inhouse_cases.py`), page 4.3.12 a third (`scripts/calc/anyscale_case.py`).
-- **6.1 and 6.3:** the sixteen score tables (`data/calc/advantage_scores.csv`), the deals (`data/calc/deal_results.csv`), the engine leads (`data/calc/engine_leads.csv`).
-- **6.2, AI-written optimization:** card 2.16, µSmith on page 4.5.4, AMD's agents on 4.4.1, Gimlet on 4.3.11.
-- **Check first:** whether the European Commission has decided on Hugging Face, whether Decart, Applied Compute and Koyeb have closed, whether Anthropic has reported as a listed company, and new releases of vLLM, SGLang and Dynamo since the pinned ones.
-- **Decisions for the owner:** what to do with numbers from Artificial Analysis (see the [verification log](docs/reference/verify-log.md), "Terms of a source"). Open since Session 1: early commits show a private email address; `BUILD_SPEC_inference.md` and `CLAUDE.md` describe the reader's profession; `CLAUDE.md` in `data_tech_db_claude` names an employer. We changed nothing, because these are the owner's files.
+The list of section 9 of the build spec, item by item, on 31 December 2026.
 
-## Findings that affect later sessions
+| Item | State |
+|---|---|
+| Nine questions answered, with confidence levels | Yes, on [page 6.5](docs/part-6-synthesis/6.5-nine-answers.md): four high, five medium |
+| Part 2: history, 16 cards, 12 stories, 10 cases | Yes, 40 pages |
+| Part 3: history, 7 deep dives, 7 layer chapters, comparison, benchmarking, hardware, 6 cases | Yes, 25 pages with the tiny engine |
+| The tiny engine runs on a laptop processor and its tests pass | Yes, `labs/tiny-engine`, `tests/test_tiny_engine.py` |
+| Every framework page names its version, every code link opens at that version | Yes. `make links` checks the pin. The reviews opened the links and lines |
+| At least 90% of the words of Parts 2 to 4 about software | Yes. The one page whose subject is chips, 3.18, holds 2% of the words |
+| Part 4: history, 12 briefs, 16 deep dives, 35 profiles, 5 comparisons, 7 cases, 140 companies | Yes, 41 pages and 278 companies |
+| Every historical date and "first" traced to a primary source | Mostly. Every date has a link; some rest on the press (grade E), and "first" stands with "that we found" where the search was ours |
+| Every case study recalculated, with undisclosed facts listed | Yes, all 40 rows of `data/case_studies.csv`; the sums are in `scripts/calc/` |
+| Every performance claim with conditions and a grade | Yes, as far as the sources give conditions; gaps are marked "not stated" |
+| Every revenue, funding and deal figure with type, date and source | Yes, checked by `make data` |
+| 480 pictures, 24 animations, 14 offline pages, 8 labs, all viewed or run | Yes: 886 with animations and offline pages, 24, 14 and 10 |
+| `make check` passes | Yes |
+| Errors in the earlier repos documented | Yes, 445 findings in the [audit](docs/reference/audit-of-earlier-repos.md) |
+| No personal information about the reader, no non-public information | In the pages, yes. Three older points are open, see "Decisions for the owner" |
+| An honest report of weak areas | The last section of this file |
 
-- **NVIDIA signed to buy Hugging Face** (2 September 2026; not closed on 30 December, the European Commission has the case). Affects 4.8.
-- **Groq:** a non-exclusive license plus hiring, $17B in NVIDIA's filing. Not an acquisition. Affects 4.4 and 4.8.
-- **Modular belongs to Qualcomm** since July 2026 ($3.9B announced, $3.1B at closing). Deep dive 4.3.10 follows it there unless the owner prefers another firm.
-- **Nscale dropped its purchase of Anyscale** (December 2026). Many sites still call it done.
-- **Character.AI filed for bankruptcy** (October 2026). Its 2024 engineering post has moved to a new address on the same site, which is being sold. Case 2.19.1 links it. The link may die.
-- **The engines move on.** Page 3.1 is pinned to vLLM 0.36.0, page 3.2 to SGLang after 1.0.0 (on the package index since 1 December 2026), page 3.4 to Dynamo 1.8.0. Session 10 should say what changed since.
-- **NVIDIA's people work inside the rival engines:** 760 changes to vLLM and SGLang in the second half of 2026, against 7 in all of 2024 (case 3.19.4). Affects 4.7 and 4.9.
-- **Rented rooms for agents are a market of their own.** E2B names a run rate of more than $100 million, Daytona a value of $1 billion (chapter 3.12). A candidate for the wild card.
-- **Eight compiler companies of our list went to chip makers** (page 4.1). Affects 4.6 and 4.8.
-- **OpenAI's GPT-Ada kernels** lead the best public software by 2 to 6 times on one site, by speed for each user. Nobody outside can repeat it yet. Check again in Session 10.
-- **Makers of open models now shape how others serve them.** Moonshot tests the sellers of its Kimi models, and DeepSeek opened its serving software. Affects 4.7.
-- **Few sellers publish both halves of a stack.** Of 120 pairs of techniques, nine have complete public numbers. Company pages should not repeat stacked totals without this warning.
-- **Agents change what matters.** 79% of tokens on one marketplace, with nine tenths reused. Part 5 should lead with agents.
-- **Cloudflare opened its engine, Infire, and will not use it for new models** (December 2026). Useful for 4.7.
-- **InferenceX has a public interface** that returns results with settings and dates. It is the best source for matched pairs; `lab.gain_at` in `labs/prefill-decode-split` reads two curves at equal speed.
-- **Cursor belongs to SpaceX** and **OpenRouter to Stripe** since the second half of 2026. Affects 4.6 and 4.8.
+## What ages first
+
+Sentences that will be wrong soon, with the day. The pages name their date.
+
+| From | What changes | Where |
+|---|---|---|
+| 1 January 2027 | Two Gemini Flash models cost twice as much | `data/prices.csv`, page 5.2 |
+| 4 January 2027 | Together AI ends its picture and video models | 2.14, 4.1, 4.3.3, 4.3.5 |
+| About 10 January 2027 | vLLM 0.37: the web server in Rust starts by itself | 3.1, case 3.19.1 |
+| 12 January 2027 | Google charges for storing text | 2.3, case 2.19.5 |
+| 14 January 2027 | OpenAI ends its own form of guessing for edits | case 2.19.4 |
+| Early 2027 | TensorRT-LLM 1.4: the newer memory manager for every model | 3.3 |
+| January 2027 | Fireworks owns chips, by its plan | 4.3.2, 4.5.1 |
+| February 2027 | First report of Anthropic as a listed company; results of all clouds and memory makers for the fourth quarter | 5.3, 5.5, 6.1, 6.3 |
+| First half of 2027 | Decision on NVIDIA and Hugging Face; Decart, Applied Compute and Koyeb may close | ten pages; search for "had not closed" |
+| Any day | An outside repeat of GPT-Ada's kernels | 2.16, 4.1, 4.5.4, 6.2, 6.3 |
 
 ## Decisions made
 

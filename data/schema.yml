@@ -418,3 +418,70 @@ files:
       as_of: {req: true, type: date}
       viewed: {type: date}
       viewed_hash: {}
+  glossary.csv:                    # sources of the reference pages, built by scripts/build_reference.py
+    min_rows: 300
+    key: term_id
+    common: false
+    columns:
+      term_id: {req: true}
+      term: {req: true}
+      theme: {req: true}
+      meaning: {req: true}
+      page: {}
+  key_papers.csv:
+    min_rows: 60
+    key: paper_id
+    columns:
+      paper_id: {req: true}
+      section: {req: true}
+      title: {req: true}
+      first_author: {req: true}
+      authors: {req: true, type: int}  # how many
+      organization: {}
+      date: {req: true, type: date}    # first version
+      showed: {req: true}
+      read_for: {}
+      effort: {}
+      page: {req: true}
+  master_timeline.csv:
+    min_rows: 80
+    key: milestone_id
+    common: false
+    columns:
+      milestone_id: {req: true, fk: milestones.csv.milestone_id}
+      lane: {req: true, enum: [technique, engine, model, price, company, chip]}
+      turning_point: {req: true, enum: ["yes", "no"]}
+      event: {req: true}
+      why: {req: true}
+      page: {req: true}
+  diligence.csv:
+    min_rows: 100
+    key: question_id
+    common: false
+    columns:
+      question_id: {req: true}
+      company_type: {req: true}
+      theme: {req: true}
+      key: {req: true, enum: ["yes", "no"]}
+      question: {req: true}
+      strong_answer: {}
+      evasive_answer: {}
+      page: {req: true}
+  fast_path.csv:
+    min_rows: 20
+    key: page
+    common: false
+    columns:
+      route: {req: true}
+      step: {req: true, type: int}
+      page: {req: true}
+      why: {req: true}
+  flashcards.csv:
+    min_rows: 200
+    key: question
+    common: false
+    columns:
+      section: {req: true}
+      question: {req: true}
+      answer: {req: true}
+      page: {req: true}
