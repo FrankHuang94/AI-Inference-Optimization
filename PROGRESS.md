@@ -359,6 +359,12 @@ Sentences that will be wrong soon, with the day. The pages name their date.
 | First half of 2027 | Decision on NVIDIA and Hugging Face; Decart, Applied Compute and Koyeb may close | ten pages; search for "had not closed" |
 | Any day | An outside repeat of GPT-Ada's kernels | 2.16, 4.1, 4.5.4, 6.2, 6.3 |
 
+## Decisions for the owner
+
+1. **Artificial Analysis.** Its terms forbid automated reading and the republishing of its tables. No script goes there any more. About 230 data rows with places, counts and a few ratios remain, with its name, and 30 pages mention it. Options: ask the site for permission (recommended), keep the rows as short quotations, or remove them.
+2. **Three older points about personal information** were reported to the owner directly in Session 1. They touch files or a history that this work may not change without a word from the owner.
+3. **The monthly refresh.** Nobody has set a date for it. "What ages first" says what goes wrong in which order.
+
 ## Decisions made
 
 - Registering a picture and marking it as viewed are two separate steps since Session 6. A helper script had done both at once.
@@ -396,9 +402,14 @@ See the [verification log](docs/reference/verify-log.md) for every caution, conf
 18. **Case 3.19.6 rests on one benchmark.** The mix of models and chips changed during the year, so "the gap" is a range and not a line.
 19. One claim on 3.8, vLLM without its compiler, is marked `[VERIFY]`.
 20. Results previewed on 21 December for AI-written kernels cannot be repeated by outsiders yet.
-21. **Part 4 rests largely on the companies' own words.** 40% of the revenue figures and 43% of the funding rounds are grade E, and no American host has published a margin or a profit. Filings on sec.gov refused automated reading in this session, so facts from them rest on rows read earlier.
+21. **Part 4 rests largely on the companies' own words.** 41% of the revenue figures and 43% of the funding rounds are grade E. Among American sellers of open models we found one published margin, that of Cerebras' cloud, and no profit. Filings on sec.gov refuse scripts, so facts from them rest on rows read earlier or on others.
 22. **The advantage scores are judgments by one rule.** Firms with a public price list are measured more often than others, and a private deployment is measured by nobody. The scores should not be added up.
 23. **Nearly half of the founding years** on page 4.0 come from directories or the press and may be off by one.
 24. **The short profiles are short.** For most of the 35 firms two or three outside facts carry the judgment. The index sorts them by our reading.
-25. **Small numbers.** What becomes of a product after a sale (74 purchases, 6 licenses with hiring, 6 hires), how long an engine's lead lasts (7) and what an origin in a laboratory is worth (41 firms) are patterns, not proofs.
+25. **Small numbers.** What becomes of a product after a sale (75 purchases, 6 licenses with hiring, 6 hires), how long an engine's lead lasts (7) and what an origin in a laboratory is worth (41 firms) are patterns, not proofs.
 26. **Case 4.6.6 has no bill after the move.** The saving is our arithmetic from the customer's own study.
+27. **The cost of a token on 5.1 and 5.6 is a model.** The price of the machine, the loan and the space come from one adviser that earns when firms buy servers. The hours in use, the staff and the five years are assumptions. Both offline calculators let a reader change them.
+28. **Prices over time rest partly on volunteers.** 150 of the 346 rows behind page 5.2 come from two public price files kept by volunteers, and the choice of "the best model of the day" is ours.
+29. **Margins follow different rules.** The 62 rows behind page 5.3 mix audited books, leaks and estimates. The dollar that is followed from customer to factory is a sketch.
+30. **Demand is seen through two windows,** one marketplace and one payment firm. The large labs count tokens by rules that do not match, or do not count in public.
+31. **Part 6 is judgment.** The verdict on who keeps the profit, the four scenarios, the thresholds of the signposts and the confidence in the nine answers are this repo's own reading. No probabilities are given, because we have none to give.
