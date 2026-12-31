@@ -67,7 +67,7 @@ Fireworks 像航空公司那样，按耐心给客户分类：
 | [2.7 推测解码与多词元预测](../../part-2-techniques/cards/2.07-speculative-decoding.md) | 用客户的文字训练猜测器，即为后续词语写草稿的小模型 | 一位客户：猜对 76% 时速度为 [2 倍](https://fireworks.ai/blog/fireoptimizer-adaptive-speculative-decoding)，猜对 29% 时反而*慢* 1.5 倍 | D |
 | [2.16 由 AI 编写的推理软件](../../part-2-techniques/cards/2.16-ai-written-inference.md) | 由智能体提出、测试并交付引擎改动 | 没有给出 | D |
 
-描述得最清楚的结果是超快模式：每秒约 1,200 词元对 250，价格是四倍。在智能体的循环中，收益缩小了。等待模型的时间从 14.8 分钟降到 6.0 分钟，即 2.5 倍。智能体得到的是许多短答案，而每个答案第一个词之前的等待只缩短了 1.4 倍（公司测试，等级 D）。
+描述得最清楚的结果是超快模式：每秒约 1,200 词元对 250，价格是四倍。在智能体的循环中，收益缩小了。等待模型的时间从 14.8 分钟降到 6.0 分钟，即 2.5 倍。智能体得到的是许多短答案，而每个答案第一个词之前的等待只缩短到 1.4 分之一（公司测试，等级 D）。
 
 ## 公司背后的洞见
 
@@ -213,7 +213,7 @@ Fireworks 从[超过 20 家供应商](https://www.cnbc.com/2026/07/16/fireworks-
 
 - [4.3.1 Baseten](baseten.md), [4.3.3 Together AI](together-ai.md), [4.3.6 DeepInfra](deepinfra.md)
 - [2.19.4 Cursor 与 Fireworks：旧文件就是猜测](../../part-2-techniques/case-studies/04-cursor-fireworks-speculative-edits.md)
-- [2.19.10 同一个模型，不同的答案](../../part-2-techniques/case-studies/10-same-model-different-answers.md), a test of sellers
+- [2.19.10 同一个模型，不同的答案](../../part-2-techniques/case-studies/10-same-model-different-answers.md)，对各卖家的一项测试
 
 ## 来源（保留原文）
 

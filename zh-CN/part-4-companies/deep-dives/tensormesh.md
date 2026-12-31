@@ -186,7 +186,7 @@ Tensormesh 在 2026 年 4 月 15 日让缓存文字免费。4 月 24 日 V4 Flas
 
 - [3.6 LMCache、Mooncake Store 与缓存层](../../part-3-frameworks/deep-dives/3.06-cache-layer.md)
 - [2.5 KV 缓存卸载与存储分层](../../part-2-techniques/cards/2.05-kv-cache-offloading.md) 与 [2.3 前缀缓存与缓存复用](../../part-2-techniques/cards/2.03-prefix-caching.md)
-- [2.18.9 以缓存为系统的中心](../../part-2-techniques/breakthroughs/09-mooncake.md), the free rival
+- [2.18.9 以缓存为系统的中心](../../part-2-techniques/breakthroughs/09-mooncake.md)，免费的对手
 
 ## 来源（保留原文）
 

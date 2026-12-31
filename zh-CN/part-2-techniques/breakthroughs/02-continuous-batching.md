@@ -54,7 +54,7 @@
 
 对手可以把最多八个请求编成一组。在这个点上，它**根本没有编组**，最好的设置是一次一个请求。论文解释了原因：组更大时，长度不同的请求互相拖累。而这正是 Orca 消除的浪费。
 
-约 2.9 倍在编组之前就有了。让两台服务器都保持忙碌最多带来 2 倍，而 Orca 自己的引擎最多快 1.5 倍。约 13 倍来自每一步服务更多请求。
+约 2.9 倍在编组之前就有了。让两台服务器都保持忙碌最多带来 2 倍，而 Orca 自己引擎的速度最多为 1.5 倍。约 13 倍来自每一步服务更多请求。
 
 ![图 4. 从 42 倍降到 2 倍，随模型、负载和测试者而变。](../../../docs/assets/charts/orca-sizes.svg)
 
@@ -104,7 +104,7 @@ FriendliAI 出售模型的使用权，融资约 2,600 万美元。2025 年 8 月
 
 ## 相关页面
 
-- [3.17 自己动手写一个微型推理引擎](../../part-3-frameworks/3.17-tiny-engine.md): the idea in code, with measured steps
+- [3.17 自己动手写一个微型推理引擎](../../part-3-frameworks/3.17-tiny-engine.md)：用代码写出这个想法，附实测的步骤
 - [1.4 批处理与速度—成本曲线](../../part-1-foundations/1.4-batching-speed-cost.md)
 - [2.18.4 PagedAttention 与 vLLM 的诞生](04-pagedattention.md)
 - [2.11 调度与缓存感知路由](../cards/2.11-scheduling-routing.md)

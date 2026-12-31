@@ -201,8 +201,8 @@ DeepInfra 在美国八处机房拥有服务器。建筑归运营商所有。2026
 ## 相关页面
 
 - [4.3.2 Fireworks AI](fireworks-ai.md), [4.3.3 Together AI](together-ai.md), [4.3.1 Baseten](baseten.md)
-- [2.19.10 同一个模型，不同的答案](../../part-2-techniques/case-studies/10-same-model-different-answers.md), a test of sellers
-- [2.3 前缀缓存与缓存复用](../../part-2-techniques/cards/2.03-prefix-caching.md), which decides an agent's bill
+- [2.19.10 同一个模型，不同的答案](../../part-2-techniques/case-studies/10-same-model-different-answers.md)，对各卖家的一项测试
+- [2.3 前缀缓存与缓存复用](../../part-2-techniques/cards/2.03-prefix-caching.md)，它决定智能体的账单
 
 ## 来源（保留原文）
 

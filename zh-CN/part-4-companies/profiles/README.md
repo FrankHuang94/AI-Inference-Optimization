@@ -52,7 +52,7 @@
 | [Unsloth](06-optimizers-and-stores.md#unsloth) | 新模型的免费小文件 | 开源，他人开发或合作开发 | 只由对手或二手来源给出 | 缩到五分之一损失很小，缩到九分之一则损失大半 |
 | [Multiverse Computing](06-optimizers-and-stores.md#multiverse-computing) | 按词元出售减半的模型 | 未说明 | 是 | 在十一项外部测试的中间，保住原版的 73% |
 | [Wafer](06-optimizers-and-stores.md#wafer) | AMD 芯片上的便宜词元 | 开源，他人开发或合作开发 | 是 | 靠更好的设置，同样的芯片多做百分之八十的工作 |
-| [WEKA](06-optimizers-and-stores.md#weka) | 供许多机器使用的一个存储 | 无，这不是它的业务 | 是 | 好 1.5 倍或 76 倍，取决于与什么相比 |
+| [WEKA](06-optimizers-and-stores.md#weka) | 供许多机器使用的一个存储 | 无，这不是它的业务 | 是 | 提升为 1.5 倍或 76 倍，取决于与什么相比 |
 | [VAST Data](06-optimizers-and-stores.md#vast-data) | 供 AI 云使用的一个存储 | 无，这不是它的业务 | 未发现 | 十四位客户在三个季度里承诺了超过 100 亿美元 |
 
 *引擎*指计算客户所购答案的程序。*外部测试*计入对速度、答案正确与否，或智能体房间墙壁的测试，由与销售没有利益关系的人进行。2026 年 12 月 31 日，由我们分类。
@@ -108,7 +108,7 @@
 ## 相关页面
 
 - [4.1 市场地图与十二个类别简介](../4.01-market-map.md) · [4.2 公司数据库](../4.02-database.md)
-- Deep dives, among them [4.3.1 Baseten](../deep-dives/baseten.md), [4.3.2 Fireworks AI](../deep-dives/fireworks-ai.md) 与 [4.3.14 NVIDIA 的推理软件](../deep-dives/nvidia.md)
+- 深度解析，其中有 [4.3.1 Baseten](../deep-dives/baseten.md)、[4.3.2 Fireworks AI](../deep-dives/fireworks-ai.md) 和 [4.3.14 NVIDIA 的推理软件](../deep-dives/nvidia.md)
 - [4.8 交易](../4.08-deals.md)
 
 ## 来源（保留原文）

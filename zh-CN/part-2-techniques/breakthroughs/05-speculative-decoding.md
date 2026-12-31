@@ -20,7 +20,7 @@
 
 **图 1. 一个想法，由三群人分三块找到。** 来源：arXiv 上的首个版本，2018 至 2022 年。
 
-**2018 年。** 伯克利的 Mitchell Stern 在 Google Brain 实习期间，与 Transformer 的两位作者 Noam Shazeer 和 Jakob Uszkoreit 合作。他们的[论文](https://arxiv.org/abs/1811.03115)让翻译的写出快了三倍。一个月后，代码进入一个开源库。
+**2018 年。** 伯克利的 Mitchell Stern 在 Google Brain 实习期间，与 Transformer 的两位作者 Noam Shazeer 和 Jakob Uszkoreit 合作。他们的[论文](https://arxiv.org/abs/1811.03115)让翻译的写出速度达到三倍。一个月后，代码进入一个开源库。
 
 **2021 和 2022 年。** 北京大学和 Microsoft 的 Xin Sun、Heming Xia 和 Tao Ge。他们想在你打字时就完成语法纠正。
 

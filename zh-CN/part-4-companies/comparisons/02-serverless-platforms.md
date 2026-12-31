@@ -94,7 +94,7 @@
 
 - [4.3.4 Modal](../deep-dives/modal.md) · [4.3.12 Anyscale](../deep-dives/anyscale.md) · [4.4.3 平台与词元卖家：六家短简介](../profiles/03-platforms.md)
 - [3.11 编排与路由](../../part-3-frameworks/layers/3.11-orchestration-routing.md) · [3.12 结构化输出与智能体运行时](../../part-3-frameworks/layers/3.12-structured-output-runtimes.md)
-- [4.6.7 丢掉的领先](../case-studies/07-lost-lead.md), the story of Replicate
+- [4.6.7 丢掉的领先](../case-studies/07-lost-lead.md)，Replicate 的故事
 
 ## 来源（保留原文）
 

@@ -112,8 +112,8 @@ Shazeer 的人生与巨额资金有过交集，但不是因为这篇论文。Sha
 
 - [2.2 高效注意力设计](../cards/2.02-efficient-attention.md)
 - [1.3 KV 缓存](../../part-1-foundations/1.3-kv-cache.md)
-- [2.5 KV 缓存卸载与存储分层](../cards/2.05-kv-cache-offloading.md), which small notes made cheap
-- [2.19.1 Character.AI：重新设计模型及其缓存](../case-studies/01-character-ai.md), an early user
+- [2.5 KV 缓存卸载与存储分层](../cards/2.05-kv-cache-offloading.md)，小笔记使它变便宜
+- [2.19.1 Character.AI：重新设计模型及其缓存](../case-studies/01-character-ai.md)，早期的使用者
 
 ## 来源（保留原文）
 

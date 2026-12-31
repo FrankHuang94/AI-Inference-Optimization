@@ -94,7 +94,7 @@
 
 - [4.3.5 fal](../deep-dives/fal.md) 与 [4.3.6 DeepInfra](../deep-dives/deepinfra.md)
 - [4.4.5 图片、视频与语音：五家短简介](../profiles/05-media-and-voice.md)
-- [4.6.7 丢掉的领先](../case-studies/07-lost-lead.md), the story of Replicate
+- [4.6.7 丢掉的领先](../case-studies/07-lost-lead.md)，Replicate 的故事
 - [3.13 媒体与多模态框架](../../part-3-frameworks/layers/3.13-media-frameworks.md) 与 [2.14 多模态与媒体生成](../../part-2-techniques/cards/2.14-multimodal-media.md)
 
 ## 来源（保留原文）

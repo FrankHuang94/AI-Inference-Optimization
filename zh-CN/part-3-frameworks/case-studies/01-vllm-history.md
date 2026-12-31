@@ -48,19 +48,19 @@ vLLM 是一个免费项目。它的用户是公开的程序、云和芯片厂商
 def use_v2_model_runner(self) -> bool:
     use_v2_model_runner = envs.VLLM_USE_V2_MODEL_RUNNER
     if use_v2_model_runner is not None:
-        return use_v2_model_runner                       # did the user choose? Obey
+        return use_v2_model_runner                       # 用户自己选了吗？照办
     if not self._is_default_v2_model_runner_model():
-        return False                                     # not yet a model that we trust
+        return False                                     # 还不是我们信任的模型
     ...
     unsupported = self._get_v2_model_runner_unsupported_features()
-    if unsupported:                                      # something missing? Say what, and go back
+    if unsupported:                                      # 缺了什么？说明原因，退回去
         logger.warning_once(
             "Model runner v2 does not yet support %s; using the v1 model "
             "runner instead.",
             ", ".join(unsupported),
         )
         return False
-    return True                                          # otherwise: the new one
+    return True                                          # 否则：用新的
 ```
 
 取自 0.22.0 版的 [`config/vllm.py`](https://github.com/vllm-project/vllm/blob/0b3ba88f165976e77ca5e6a7a3f5bba4562b80af/vllm/config/vllm.py#L493-L516)，Apache 2.0；有删减，注释为我们所加。

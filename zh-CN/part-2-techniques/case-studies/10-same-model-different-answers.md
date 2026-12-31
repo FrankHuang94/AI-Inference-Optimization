@@ -137,8 +137,8 @@
 
 ## 相关页面
 
-- [2.19.9 当优化出错：三个基础设施故障](09-when-optimization-goes-wrong.md), the same problem from inside one company
-- [2.6 量化与数值格式](../cards/2.06-quantization.md), with one model, two 4-bit files 与 two verdicts
+- [2.19.9 当优化出错：三个基础设施故障](09-when-optimization-goes-wrong.md)，从一家公司内部看同样的问题
+- [2.6 量化与数值格式](../cards/2.06-quantization.md)，附一个模型、两份 4 位文件和两种结论
 - [2.15 结构化输出、工具调用与智能体](../cards/2.15-structured-output-agents.md)
 - [0.3 如何看懂一条性能宣称](../../part-0-start-here/0.3-reading-performance-claims.md)
 

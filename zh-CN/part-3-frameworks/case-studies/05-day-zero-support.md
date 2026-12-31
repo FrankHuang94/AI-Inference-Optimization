@@ -88,8 +88,8 @@
 **修复是什么样子。** 有两周时间，如果最大长度不是一个规整的数，DeepSeek V4 在 vLLM 上可能给出错误的答案。药方是改动两个地方的一个词：
 
 ```diff
--  const int64_t stride = logits.size(1);     // wrong: the width of the table
-+  const int64_t stride = logits.stride(0);   // right: the distance between two rows
+-  const int64_t stride = logits.size(1);     // 错误：表的宽度
++  const int64_t stride = logits.stride(0);   // 正确：两行之间的距离
 ```
 
 取自 vLLM 的 [`csrc/topk.cu`](https://github.com/vllm-project/vllm/blob/986edc858a13d92aa9bd2731710bd95e9e5c672d/csrc/topk.cu#L23)，2026 年 5 月的第 42169 号改动，Apache 2.0，注释为我们所加。

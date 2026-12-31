@@ -88,7 +88,7 @@ Anyscale 公司在发布两天后的一次测试与较小的数字一致：在�
 
 有两个对手检验了这个想法本身。
 
-- **让芯片来分页。** [vAttention](https://arxiv.org/abs/2405.04437)（2024 年 5 月）使用 GPU 的内存硬件，让笔记连成一片。它在长文档上快 1.1 至 1.2 倍，写出时持平。它需要改动 NVIDIA 的驱动程序。
+- **让芯片来分页。** [vAttention](https://arxiv.org/abs/2405.04437)（2024 年 5 月）使用 GPU 的内存硬件，让笔记连成一片。它在长文档上的速度为 1.1 至 1.2 倍，写出时持平。它需要改动 NVIDIA 的驱动程序。
 - **使用几种大小的页。** 较新的模型为不同的层保留不同种类的笔记，单一的页大小会浪费空间。部分作者相同的 Jenga 在这类模型上提升了 1.8 倍。
 
 ## 与半导体的类比
@@ -102,7 +102,7 @@ Anyscale 公司在发布两天后的一次测试与较小的数字一致：在�
 - [3.1 vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md)
 - [1.3 KV 缓存](../../part-1-foundations/1.3-kv-cache.md)
 - [2.18.2 连续批处理](02-continuous-batching.md)
-- [2.18.7 RadixAttention 与缓存词元的价格](07-radixattention.md), which came from the same laboratory
+- [2.18.7 RadixAttention 与缓存词元的价格](07-radixattention.md)，出自同一个实验室
 
 ## 来源（保留原文）
 

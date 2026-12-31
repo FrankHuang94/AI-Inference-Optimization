@@ -200,9 +200,9 @@ SemiAnalysis 知道有几位[“极度不满的客户”](https://newsletter.sem
 
 ## 相关页面
 
-- [2.18.3 FlashAttention](../../part-2-techniques/breakthroughs/03-flashattention.md), the paper behind its kernels
-- [2.16 由 AI 编写的推理软件](../../part-2-techniques/cards/2.16-ai-written-inference.md), with its compiler as the case
-- [3.8 编译器与图优化](../../part-3-frameworks/layers/3.08-compilers.md), on the giant kernels that it deleted
+- [2.18.3 FlashAttention](../../part-2-techniques/breakthroughs/03-flashattention.md)，其内核背后的论文
+- [2.16 由 AI 编写的推理软件](../../part-2-techniques/cards/2.16-ai-written-inference.md)，以它的编译器为案例
+- [3.8 编译器与图优化](../../part-3-frameworks/layers/3.08-compilers.md)，关于它删除的巨型内核
 - [4.3.1 Baseten](baseten.md), [4.3.2 Fireworks AI](fireworks-ai.md), [4.3.4 Modal](modal.md)
 
 ## 来源（保留原文）

@@ -65,7 +65,7 @@ Baseten 说它使用[“TensorRT-LLM、SGLang 和 vLLM 等开源框架”](https
 | [2.6 量化与数值格式](../../part-2-techniques/cards/2.06-quantization.md) | 自制的 4 位格式 | 在同一篇 GLM-5.2 博文中，列为几项改动之一 | D |
 | [2.16 由 AI 编写的推理软件](../../part-2-techniques/cards/2.16-ai-written-inference.md) | 由智能体编写用于生产的 GPU 代码 | 图片每一步的时间，在 Qwen-Image 上减少 42.3%，在 FLUX.2 上减少 15.2%；在 MiniMax M3 上每秒词元数提高 5.5%（[2026 年 8 月](https://www.baseten.co/blog/agentic-kernels-in-production/)） | D |
 
-其中大多数缺少测试条件。Baseten 也公布局限：它的[技术栈指南](https://www.baseten.co/resources/guide/the-baseten-inference-stack/)说，服务器繁忙时会关闭推测。另一篇博文说，[EAGLE 猜测器](https://www.baseten.co/blog/how-to-train-custom-eagle-3-heads-for-speculative-decoding)在生产中通常使延迟降低 1.5 至 2.5 倍，而论文报告的是 4 至 6 倍。
+其中大多数缺少测试条件。Baseten 也公布局限：它的[技术栈指南](https://www.baseten.co/resources/guide/the-baseten-inference-stack/)说，服务器繁忙时会关闭推测。另一篇博文说，[EAGLE 猜测器](https://www.baseten.co/blog/how-to-train-custom-eagle-3-heads-for-speculative-decoding)在生产中通常使延迟降到 1.5 至 2.5 分之一，而论文报告的是 4 至 6 分之一。
 
 ## 公司背后的洞见
 
@@ -227,10 +227,10 @@ Baseten 是租用的。它自己的指南说，GPU 必须向云成批、长期�
 ## 相关页面
 
 - [2.7 推测解码与多词元预测](../../part-2-techniques/cards/2.07-speculative-decoding.md)
-- [3.1 vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md) 与 [3.3 NVIDIA TensorRT-LLM](../../part-3-frameworks/deep-dives/3.03-tensorrt-llm.md), engines that it builds on
+- [3.1 vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md) 与 [3.3 NVIDIA TensorRT-LLM](../../part-3-frameworks/deep-dives/3.03-tensorrt-llm.md)，它所依靠的引擎
 - [4.3.2 Fireworks AI](fireworks-ai.md), [4.3.3 Together AI](together-ai.md), [4.3.4 Modal](modal.md), [4.3.6 DeepInfra](deepinfra.md)
 - [4.5.1 Baseten、Fireworks 与 Together](../comparisons/01-baseten-fireworks-together.md)
-- [2.19.2 DeepSeek：V3/R1 推理系统及其账目复算](../../part-2-techniques/case-studies/02-deepseek-inference-system.md), for unit costs at full load
+- [2.19.2 DeepSeek：V3/R1 推理系统及其账目复算](../../part-2-techniques/case-studies/02-deepseek-inference-system.md)，看满载时的单位成本
 
 ## 来源（保留原文）
 

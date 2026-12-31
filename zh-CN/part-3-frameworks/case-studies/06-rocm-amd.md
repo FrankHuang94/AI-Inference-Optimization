@@ -55,13 +55,13 @@ AMD 出售与 NVIDIA 竞争的加速器。它的大客户有能力自己编写�
 ```python
         self._needs_head_repeat = num_heads < 16
         self._head_repeat_factor = 16 // num_heads if num_heads < 16 else 1
-        # ... before the kernel runs:
+        # …… 内核运行之前：
         if self._needs_head_repeat:
-            q = q.repeat_interleave(self._head_repeat_factor, dim=1)   # each head twice
+            q = q.repeat_interleave(self._head_repeat_factor, dim=1)   # 每个头重复两次
             kernel_num_heads = 16
-        # ... after it:
+        # …… 运行之后：
         if self._needs_head_repeat:
-            o = o[:, :: self._head_repeat_factor, :]                   # keep every second one
+            o = o[:, :: self._head_repeat_factor, :]                   # 每两个保留一个
 ```
 
 有删减地取自 vLLM 的 [`rocm_aiter_mla.py`](https://github.com/vllm-project/vllm/blob/c188749bcdaa2c72cc3c8a4a28e722af2abc4bb8/vllm/v1/attention/backends/mla/rocm_aiter_mla.py#L233)，2026 年 3 月 6 日的第 35850 号改动，Apache 2.0，注释为我们所加。此后代码已有变化。

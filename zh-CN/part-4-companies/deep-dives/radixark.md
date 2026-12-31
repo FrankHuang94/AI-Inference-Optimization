@@ -94,7 +94,7 @@ vLLM 的规则说，席位属于个人，而不是公司。SGLang 没有这样�
 
 ## 客户案例
 
-**Periodic Labs，2026 年 8 月。** 该实验室用 Miles 在“几千块 GPU”上训练用于科学的超大模型。RadixArk 在自己的博文中[写道](https://www.radixark.com/blog/announcing-miles-v0-1)，模型的练习运行快了 3 倍，权重复制快了 10 倍，权重转换快了 30 倍。Periodic Labs 自己只有赞扬，没有数字（等级 D）。
+**Periodic Labs，2026 年 8 月。** 该实验室用 Miles 在“几千块 GPU”上训练用于科学的超大模型。RadixArk 在自己的博文中[写道](https://www.radixark.com/blog/announcing-miles-v0-1)，模型的练习运行达到 3 倍的速度，权重复制达到 10 倍，权重转换达到 30 倍。Periodic Labs 自己只有赞扬，没有数字（等级 D）。
 
 **核对算术。** 无法核对。缺少基线、芯片、模型和成本。三个步骤的三个倍数，不等于整体的倍数。
 
@@ -172,8 +172,8 @@ RadixArk 是租用的。DigitalOcean [称它为](https://www.digitalocean.com/cu
 ## 相关页面
 
 - [3.2 SGLang](../../part-3-frameworks/deep-dives/3.02-sglang.md) 与 [3.19.2 造出引擎又退居幕后的语言：SGLang](../../part-3-frameworks/case-studies/02-sglang-history.md)
-- [2.18.7 RadixAttention 与缓存词元的价格](../../part-2-techniques/breakthroughs/07-radixattention.md), the idea in its name
-- [4.3.7 Inferact（vLLM）](inferact.md), the same question for vLLM
+- [2.18.7 RadixAttention 与缓存词元的价格](../../part-2-techniques/breakthroughs/07-radixattention.md)，它的名称所含的想法
+- [4.3.7 Inferact（vLLM）](inferact.md)，对 vLLM 提出同样的问题
 
 ## 来源（保留原文）
 

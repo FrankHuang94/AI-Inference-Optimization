@@ -91,7 +91,7 @@ Confluent 的 Jay Kreps [写道](https://www.confluent.io/blog/license-changes-c
 ## 相关页面
 
 - [4.3.7 Inferact（vLLM）](../deep-dives/inferact.md) · [4.3.8 RadixArk（SGLang）](../deep-dives/radixark.md) · [4.3.9 Tensormesh（LMCache）](../deep-dives/tensormesh.md) · [4.3.12 Anyscale](../deep-dives/anyscale.md) · [4.3.13 Red Hat](../deep-dives/red-hat.md)
-- [4.6.3 编译器创业公司](03-compiler-startups.md), a group that went another way
+- [4.6.3 编译器创业公司](03-compiler-startups.md)，走了另一条路的一群公司
 - [3.0 推理软件的发展历程](../../part-3-frameworks/3.00-history.md)
 
 ## 来源（保留原文）

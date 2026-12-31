@@ -96,7 +96,7 @@ Mojo 及其内核放在一个[大型公开代码库](https://github.com/modular/
 | InferenceX 和 MLPerf，即引擎的公开测试 | 没有 MAX 的结果 |  |
 | 两家芯片出租商的测试，一块芯片，Llama 3.1 8B | [Spheron](https://www.spheron.network/blog/modular-max-mojo-gpu-cloud-llm-inference/)，2026 年 5 月：比 vLLM 多做 7% 至 16% 的工作，与 NVIDIA 的引擎持平。[Vast.ai](https://vast.ai/article/modular-max-vs-vllm-performance-comparison-on-vast-ai)，2025 年 7 月：多 18%，依次提出五个问题 | 两者都是 D。Spheron 没有写明 NVIDIA 引擎的版本 |
 
-**这种语言经过外部人士测试。** [橡树岭国家实验室](https://arxiv.org/abs/2509.21039)的科学家用 Mojo 编写了四个科学程序（2025 年 9 月，等级 A）。在由内存决定上限的地方，Mojo 与 AMD 的语言持平，达到 NVIDIA 语言的 78% 至 102%。在繁重的运算中，它在 NVIDIA 芯片上达到 59% 和 82%，在 AMD 芯片上达到 38%。第四个程序在三种尺寸上比 NVIDIA 的版本快一倍以上，在最大的尺寸上慢 50 倍以上。在 AMD 芯片上，凡是跑完的尺寸都慢 100 倍以上。四个程序中没有语言模型。
+**这种语言经过外部人士测试。** [橡树岭国家实验室](https://arxiv.org/abs/2509.21039)的科学家用 Mojo 编写了四个科学程序（2025 年 9 月，等级 A）。在由内存决定上限的地方，Mojo 与 AMD 的语言持平，达到 NVIDIA 语言的 78% 至 102%。在繁重的运算中，它在 NVIDIA 芯片上达到 59% 和 82%，在 AMD 芯片上达到 38%。第四个程序在三种尺寸上比 NVIDIA 的版本快一倍以上，在最大的尺寸上速度不到其 50 分之一。在 AMD 芯片上，凡是跑完的尺寸，速度都不到 100 分之一。四个程序中没有语言模型。
 
 **可靠性。** ModelRun 在 2026 年 11 月 11 日至 15 日以及 12 月 5 日至 7 日完全没有提供服务。12 月，在那几天前后有流量的 85 家卖家中，它是唯一出现这种空档的（我们的统计）。我们没有找到解释。
 

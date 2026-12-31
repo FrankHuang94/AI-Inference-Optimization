@@ -106,10 +106,10 @@
 
 ## 相关页面
 
-- [4.0 这个行业如何形成](../4.00-history.md), with the price chart of 2023
-- [4.3.16 OpenRouter（外卡）](../deep-dives/openrouter.md), the shop of the third round
+- [4.0 这个行业如何形成](../4.00-history.md)，附 2023 年的价格图
+- [4.3.16 OpenRouter（外卡）](../deep-dives/openrouter.md)，第三轮所在的商店
 - [4.3.6 DeepInfra](../deep-dives/deepinfra.md) 与 [4.5.1 Baseten、Fireworks 与 Together](../comparisons/01-baseten-fireworks-together.md)
-- [4.3.15 硅基流动（SiliconFlow）](../deep-dives/siliconflow.md), with public books
+- [4.3.15 硅基流动（SiliconFlow）](../deep-dives/siliconflow.md)，附公开的账目
 - [5.2 价格的变迁](../../part-5-economics/5.2-prices.md)
 
 ## 来源（保留原文）

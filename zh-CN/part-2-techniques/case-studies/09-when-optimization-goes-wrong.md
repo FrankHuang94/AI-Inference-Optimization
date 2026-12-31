@@ -64,7 +64,7 @@ Anthropic 通过自己的服务、Amazon Bedrock 和 Google 的云平台（当�
 | 低于 0.0004% | Google Vertex 上的请求 | C |
 | 未告知 | 受故障 2 和 3 影响的请求比例 |  |
 
-其中两个数字常在报道中混淆。0.0004% 只是 Google 平台的。在 Amazon 的平台上，峰值至少高 450 倍。
+其中两个数字常在报道中混淆。0.0004% 只是 Google 平台的。在 Amazon 的平台上，峰值至少是 450 倍。
 
 **测试为什么没有发现？** 复盘给出了自己的理由。测试没有捕捉到损害，部分原因是 Claude 常常能从单次失误中恢复。隐私规则限制工程师何时可以阅读对话。而且各平台的症状不同，看起来像随机噪声。
 
@@ -136,9 +136,9 @@ Z.ai 的说明最有用，因为它给出了前后的比率。单项测试重复
 
 ## 相关页面
 
-- [2.19.10 同一个模型，不同的答案](10-same-model-different-answers.md), on how large a test must be
+- [2.19.10 同一个模型，不同的答案](10-same-model-different-answers.md)，看测试必须有多大
 - [2.11 调度与缓存感知路由](../cards/2.11-scheduling-routing.md)
-- [2.15 结构化输出、工具调用与智能体](../cards/2.15-structured-output-agents.md), with the case of Kimi K2
+- [2.15 结构化输出、工具调用与智能体](../cards/2.15-structured-output-agents.md)，附 Kimi K2 的案例
 - [0.2 一个请求的一生](../../part-0-start-here/0.2-life-of-one-request.md)
 
 ## 来源（保留原文）

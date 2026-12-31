@@ -72,7 +72,7 @@
 
 **图 3. 部分的价格将高于整体。** 来源：新闻报道，2026 年，等级 E；出售尚未完成。价格的一部分是给留任五年的人的报酬。
 
-**外部证据。** 我们没有找到。最好的数字来自买方：Decart 的视频在 Amazon 的芯片上[快四倍，成本为 GPU 的一半](https://www.aboutamazon.com/news/aws/trainium-3-ultraserver-faster-ai-training-lower-cost)。没有写明模型和对比的芯片。
+**外部证据。** 我们没有找到。最好的数字来自买方：Decart 的视频在 Amazon 的芯片上[速度是 GPU 的四倍，成本为其一半](https://www.aboutamazon.com/news/aws/trainium-3-ultraserver-faster-ai-training-lower-cost)。没有写明模型和对比的芯片。
 
 **麻烦。** 悬而未决的问题是，DOS 是否会继续支持 NVIDIA 和 Google 的芯片。Amazon 对此没有说法。
 

@@ -85,7 +85,7 @@
 ## 相关页面
 
 - [4.3.7 Inferact（vLLM）](../deep-dives/inferact.md) 与 [4.3.8 RadixArk（SGLang）](../deep-dives/radixark.md)
-- [3.1 vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md) 与 [3.2 SGLang](../../part-3-frameworks/deep-dives/3.02-sglang.md), the engines
+- [3.1 vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md) 与 [3.2 SGLang](../../part-3-frameworks/deep-dives/3.02-sglang.md)，这两个引擎
 - [3.15 框架比较与选型指南](../../part-3-frameworks/3.15-comparison-guide.md)
 - [4.6.2 把开源引擎变成一家公司](../case-studies/02-open-source-to-company.md)
 

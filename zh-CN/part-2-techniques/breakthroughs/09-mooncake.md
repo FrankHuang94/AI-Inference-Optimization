@@ -96,8 +96,8 @@
 
 ## 相关页面
 
-- [3.6 LMCache、Mooncake Store 与缓存层](../../part-3-frameworks/deep-dives/3.06-cache-layer.md): Mooncake Store 与 LMCache today
-- [2.19.3 月之暗面：围绕内存构建的聊天服务](../case-studies/03-moonshot-mooncake.md), with the numbers rebuilt
+- [3.6 LMCache、Mooncake Store 与缓存层](../../part-3-frameworks/deep-dives/3.06-cache-layer.md)：今天的 Mooncake Store 与 LMCache
+- [2.19.3 月之暗面：围绕内存构建的聊天服务](../case-studies/03-moonshot-mooncake.md)，附重新计算的数字
 - [2.5 KV 缓存卸载与存储分层](../cards/2.05-kv-cache-offloading.md)
 - [2.11 调度与缓存感知路由](../cards/2.11-scheduling-routing.md)
 - [2.18.7 RadixAttention 与缓存词元的价格](07-radixattention.md)

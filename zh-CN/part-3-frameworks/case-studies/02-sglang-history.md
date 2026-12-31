@@ -37,7 +37,7 @@ def tip_suggestion(s):
         "Here are two tips for staying healthy: "
         "1. Balanced Diet. 2. Regular Exercise.\n\n"
     )
-    forks = s.fork(2)                                    # two branches with the same beginning
+    forks = s.fork(2)                                    # 开头相同的两个分支
     for i, f in enumerate(forks):
         f += f"Now, expand tip {i+1} into a paragraph:\n"
         f += sgl.gen(f"detailed_tip", max_tokens=256, stop="\n\n")

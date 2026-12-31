@@ -147,7 +147,7 @@
 
 - [4.4 三十五家公司短简介](README.md) · [4.4.3 平台与词元卖家：六家短简介](03-platforms.md)
 - [4.1 市场地图与十二个类别简介](../4.01-market-map.md) · [3.14 一个框架，多种芯片](../../part-3-frameworks/layers/3.14-one-framework-many-chips.md)
-- [4.8 交易](../4.08-deals.md), with the purchases of Nebius, CoreWeave 与 DigitalOcean
+- [4.8 交易](../4.08-deals.md)，附 Nebius、CoreWeave 和 DigitalOcean 的收购
 
 ## 来源（保留原文）
 

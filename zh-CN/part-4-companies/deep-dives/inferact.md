@@ -173,9 +173,9 @@ Inferact 租用 GPU，为客户运行 AMD 芯片，并使用 Google 的 TPU。20
 ## 相关页面
 
 - [3.1 vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md) 与 [3.19.1 飞行途中换引擎：vLLM](../../part-3-frameworks/case-studies/01-vllm-history.md)
-- [3.14 一个框架，多种芯片](../../part-3-frameworks/layers/3.14-one-framework-many-chips.md), with the plug-in for TPU
-- [4.3.8 RadixArk（SGLang）](radixark.md), the same question for SGLang
-- [3.19.3 守着大门，屋里已空：Hugging Face 的 TGI](../../part-3-frameworks/case-studies/03-tgi-maintenance.md), an engine whose owner found no business in it
+- [3.14 一个框架，多种芯片](../../part-3-frameworks/layers/3.14-one-framework-many-chips.md)，附用于 TPU 的插件
+- [4.3.8 RadixArk（SGLang）](radixark.md)，对 SGLang 提出同样的问题
+- [3.19.3 守着大门，屋里已空：Hugging Face 的 TGI](../../part-3-frameworks/case-studies/03-tgi-maintenance.md)，一个连所有者都没有从中找到生意的引擎
 
 ## 来源（保留原文）
 

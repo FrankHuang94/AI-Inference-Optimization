@@ -102,7 +102,7 @@ NVIDIA 的路线说明事情变化得有多快。2025 年 9 月，它宣布了�
 
 ## 相关页面
 
-- [3.4 NVIDIA Dynamo](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md) 与 [3.5 llm-d 与基于 Kubernetes 的服务](../../part-3-frameworks/deep-dives/3.05-llm-d.md), which run such splits
+- [3.4 NVIDIA Dynamo](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md) 与 [3.5 llm-d 与基于 Kubernetes 的服务](../../part-3-frameworks/deep-dives/3.05-llm-d.md)，它们运行这样的分离部署
 - [2.8 预填充与解码分离](../cards/2.08-prefill-decode-split.md)
 - [1.1 预填充与解码](../../part-1-foundations/1.1-prefill-and-decode.md)
 - [2.18.9 以缓存为系统的中心](09-mooncake.md)

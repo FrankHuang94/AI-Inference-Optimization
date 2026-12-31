@@ -140,7 +140,7 @@ DeepSeek-V3 有 6,710 亿个参数。在每一层的 256 个专门子网络（�
 ## 相关页面
 
 - [2.7 推测解码与多词元预测](../cards/2.07-speculative-decoding.md)
-- [3.1 vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md), the engine DeepSeek's own system grew from
+- [3.1 vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md)，DeepSeek 自己的系统就源自这个引擎
 - [rules](../../reference/evidence-rules.md)
 
 ## 来源（保留原文）

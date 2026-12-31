@@ -122,7 +122,7 @@
 ## 相关页面
 
 - [4.4 三十五家公司短简介](README.md) · [4.3.16 OpenRouter（外卡）](../deep-dives/openrouter.md) · [4.3.4 Modal](../deep-dives/modal.md)
-- [3.12 结构化输出与智能体运行时](../../part-3-frameworks/layers/3.12-structured-output-runtimes.md) with the comparison of eleven sellers of rooms
+- [3.12 结构化输出与智能体运行时](../../part-3-frameworks/layers/3.12-structured-output-runtimes.md)，附对十一家房间卖家的比较
 - [3.7 llama.cpp、ggml 与本地软件栈](../../part-3-frameworks/deep-dives/3.07-llama-cpp-local.md)
 
 ## 来源（保留原文）

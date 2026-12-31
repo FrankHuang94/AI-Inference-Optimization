@@ -120,7 +120,7 @@ Llama 3.1 70B（2024 年）为 33 GB，DeepSeek V4.1 Flash（2026 年）为 89 M
 
 <details><summary><b>17.</b> 在第 1.4 页那台受测机器上，同时 256 个用户带来了什么？</summary>
 
-21 倍的工作量，而每个用户的文字慢了 12 倍。（[1.4 批处理与速度—成本曲线](../part-1-foundations/1.4-batching-speed-cost.md)）
+21 倍的工作量，而每个用户的文字速度降到 12 分之一。（[1.4 批处理与速度—成本曲线](../part-1-foundations/1.4-batching-speed-cost.md)）
 
 </details>
 
@@ -806,7 +806,7 @@ OpenAI、Anthropic、Google、Amazon 等。Meta、DeepSeek、Mistral 和 Z.ai �
 
 <details><summary><b>130.</b> 75 个被收购的产品，有多少仍在提供？</summary>
 
-33. ([4.8 交易](../part-4-companies/4.08-deals.md))
+33. （[4.8 交易](../part-4-companies/4.08-deals.md)）
 
 </details>
 
@@ -940,7 +940,7 @@ NVIDIA 收购 Hugging Face，Amazon 收购 Decart 的软件，Palo Alto Networks
 
 <details><summary><b>152.</b> 按最好的研究，固定的能力变便宜有多快？</summary>
 
-每年约 13 倍。对真实的软件缺陷只有 3.6 倍。（[5.2 价格的变迁](../part-5-economics/5.2-prices.md)）
+每年降到约 13 分之一。对真实的软件缺陷只降到 3.6 分之一。（[5.2 价格的变迁](../part-5-economics/5.2-prices.md)）
 
 </details>
 
@@ -964,7 +964,7 @@ NVIDIA 收购 Hugging Face，Amazon 收购 Decart 的软件，Palo Alto Networks
 
 <details><summary><b>156.</b> 在一家卖家那里，同样大小的模型三年里便宜了多少？</summary>
 
-在 DeepInfra 是 4.9 倍，在我们跟踪的另外三家几乎没有变化。芯片租金按宽口径指数下降 2.3 倍。（[5.2 价格的变迁](../part-5-economics/5.2-prices.md)）
+在 DeepInfra 降到 4.9 分之一，在我们跟踪的另外三家几乎没有变化。芯片租金按宽口径指数降到 2.3 分之一。（[5.2 价格的变迁](../part-5-economics/5.2-prices.md)）
 
 </details>
 
@@ -1036,7 +1036,7 @@ NVIDIA 收购 Hugging Face，Amazon 收购 Decart 的软件，Palo Alto Networks
 
 <details><summary><b>168.</b> 2026 年，词元在 OpenRouter 上便宜了许多。账单怎样了？</summary>
 
-增长 6.6 倍，因为付费词元增长约 36 倍（1 月至 11 月，两端各取四周）。（[5.5 需求：推理变便宜，账单会变大吗？](../part-5-economics/5.5-demand.md)）
+增长到 6.6 倍，因为付费词元增长到约 36 倍（1 月至 11 月，两端各取四周）。（[5.5 需求：推理变便宜，账单会变大吗？](../part-5-economics/5.5-demand.md)）
 
 </details>
 

@@ -201,8 +201,8 @@ OneDiff 和 BizyAir 让图片模型更快、更易用。OneDiff 自 2025 年 5 �
 
 - [2.19.3 月之暗面：围绕内存构建的聊天服务](../../part-2-techniques/case-studies/03-moonshot-mooncake.md) 与 [3.14 一个框架，多种芯片](../../part-3-frameworks/layers/3.14-one-framework-many-chips.md)
 - [4.4.1 以软件论芯片公司：八家短简介](../profiles/01-chip-makers.md)
-- [4.6.5 一场价格战](../case-studies/05-price-war.md), with the books of a second Chinese seller
-- [4.0 这个行业如何形成](../4.00-history.md), on the team's first company
+- [4.6.5 一场价格战](../case-studies/05-price-war.md)，附第二家中国卖家的账目
+- [4.0 这个行业如何形成](../4.00-history.md)，关于该团队的第一家公司
 
 ## 来源（保留原文）
 
