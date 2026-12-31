@@ -1,7 +1,7 @@
 seller,chip,usd_per_hour,default_wait_s,billed_hours_low,billed_hours_high,usd_month_low,usd_month_high,usd_month_always_on,rule,source_url
 Runpod,"L4, A5000 or RTX 3090",0.75,5,15.8,15.8,11.9,11.9,540,"default 5 s in the console, 10 s through the interface",https://www.runpod.io/pricing
 Replicate,T4 16 GB,0.81,,15.0,,12.2,,583,"waiting time of private models is billed; its length is not stated, so this is the least",https://replicate.com/pricing
-Google Cloud Run,L4,1.05,600,15.0,115.0,15.8,120.8,756,"the platform decides, up to 10 minutes for GPUs; whole life of the machine is billed",https://cloud.google.com/run/pricing
+Google Cloud Run,L4,1.42,600,15.0,115.0,21.3,163.3,1022,"the platform decides, up to 10 minutes for GPUs; whole life of the machine is billed; price with a reserve in a second zone, which is the default ($1.05 without it)",https://cloud.google.com/run/pricing
 Cerebrium,L4,1.02,10,16.7,16.7,17.0,17.0,734,default 10 s,https://www.cerebrium.ai/pricing
 Modal,L4,0.96,60,25.0,25.0,24.0,24.0,691,"default 60 s, can be set from 2 s to 1 hour",https://modal.com/pricing
 Koyeb,L4,0.7,300,65.0,65.0,45.5,45.5,504,default 5 minutes,https://app.koyeb.com/v1/catalog/instances

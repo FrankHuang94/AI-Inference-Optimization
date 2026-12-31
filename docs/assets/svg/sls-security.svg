@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 474" width="960" height="474" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 525" width="960" height="525" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
 <title id="t">Four of ten had a security case in half a year</title>
-<desc id="d">Northflank October 2026: Break-in, customers&#x27; stored keys taken; Runpod September 2026: Hole at one site, other customers&#x27; storage could be reached; Beam November 2026: Three critical holes, in its open engine beta9; Modal July 2026: A customer&#x27;s program misused, by a test agent of OpenAI; Modal itself not entered; Replicate, Google, Azure 2024 and 2025: Older holes, found and closed by researchers or the seller; Koyeb, Cerebrium, AWS Lambda : None found, one search by name</desc>
+<desc id="d">Northflank October 2026: Break-in, customers&#x27; stored keys taken; Runpod September 2026: Hole at one site, other customers&#x27; storage could be reached; Beam November 2026: Three critical holes, in its open engine beta9; Modal July 2026: A customer&#x27;s program misused, by a test agent of OpenAI; Modal itself not entered; Replicate, Google, Azure 2024 and 2025: Older holes, found and closed by researchers or the seller; Cloudflare, Google parents, September and December: Cases at the parent, not at Replicate or Cloud Run, by the notices; Koyeb, Cerebrium, AWS Lambda : None found, one search by name</desc>
 <defs></defs>
-<rect width="960" height="474" fill="#ffffff"/>
+<rect width="960" height="525" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Four of ten had a security case in half a year</text>
 <text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Sellers that run strangers&#x27; programs, July to December 2026</text>
 <rect x="28.0" y="74.0" width="12.0" height="12.0" rx="3" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
@@ -35,9 +35,14 @@
 <rect x="286.0" y="332.0" width="646.0" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
 <text x="609.0" y="351.0" font-size="13" fill="#191919" text-anchor="middle" >Older holes</text>
 <text x="609.0" y="366.2" font-size="11.5" fill="#555555" text-anchor="middle" >found and closed by researchers or the seller</text>
-<text x="28.0" y="410.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Koyeb, Cerebrium, AWS Lambda</text>
+<text x="28.0" y="403.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Cloudflare, Google</text>
+<text x="28.0" y="419.0" font-size="11.5" fill="#555555" text-anchor="start" >parents, September and December</text>
 <rect x="286.0" y="383.0" width="646.0" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
-<text x="609.0" y="402.0" font-size="13" fill="#191919" text-anchor="middle" >None found</text>
-<text x="609.0" y="417.2" font-size="11.5" fill="#555555" text-anchor="middle" >one search by name</text>
-<text x="28.0" y="462.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: notices of the sellers, finders and the public list of holes, to 31 December 2026, data/calc/host_security.csv.</text>
+<text x="609.0" y="402.0" font-size="13" fill="#191919" text-anchor="middle" >Cases at the parent</text>
+<text x="609.0" y="417.2" font-size="11.5" fill="#555555" text-anchor="middle" >not at Replicate or Cloud Run, by the notices</text>
+<text x="28.0" y="461.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Koyeb, Cerebrium, AWS Lambda</text>
+<rect x="286.0" y="434.0" width="646.0" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
+<text x="609.0" y="453.0" font-size="13" fill="#191919" text-anchor="middle" >None found</text>
+<text x="609.0" y="468.2" font-size="11.5" fill="#555555" text-anchor="middle" >one search by name</text>
+<text x="28.0" y="513.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: notices of the sellers, finders and the public list of holes, to 31 December 2026, data/calc/host_security.csv.</text>
 </svg>

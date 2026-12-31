@@ -1,8 +1,8 @@
-lead,since,caught_by,caught_on,days,how,source_url,evidence,notes
-"µSmith: DeepSeek V4.1 Flash, one user, four GB300",2026-10-16,SGLang nightly,2026-11-03,18,four weeks before the paper came out,https://arxiv.org/abs/2612.02898,B,Records of InferenceX; number of guessed tokens not compared
-"TileRT: GLM-5.3 on AMD MI355X, one user",2026-10-07,SGLang,2026-12-19,73,with 4 instead of 8 bits and half the chips,https://inferencex.semianalysis.com/,B,Records of InferenceX
-"DeepSeek's private system, output of a server",2025-03-01,SGLang,2025-05-05,65,near its output for each server,https://www.lmsys.org/blog/2025-05-05-large-scale-ep/,C,See case 2.19.2
-Fireworks' engine for 8-bit numbers,2024-01-08,vLLM 0.4.1,2024-04-24,107,reads such files,https://pypi.org/project/vllm/0.4.1/,A,Release dates by the package index
-Moonshot's split with a shared store,2024-06-24,vLLM 0.6.5,2024-12-18,177,as an experiment; SGLang in April 2025,https://pypi.org/project/vllm/0.6.5/,A,Paper of 24 June 2024
-Orca's joining at every step,2022-07,vLLM 0.1.0,2023-06-20,340,after TGI in February 2023,https://pypi.org/project/vllm/0.1.0/,A,"Paper at OSDI, July 2022"
-TileRT: the whole step of writing as one program,2025-11-20,vLLM 0.33.0,2026-11-02,347,as a switch; SGLang on 1 December 2026,https://pypi.org/project/vllm/0.33.0/,A,
+lead,since,caught_by,caught_on,days,how,kind,source_url,evidence,notes
+"µSmith: DeepSeek V4.1 Flash, one user, four GB300",2026-10-16,SGLang nightly,2026-11-03,18,four weeks before the paper came out,result,https://arxiv.org/abs/2612.02898,B,Records of InferenceX; number of guessed tokens not compared
+"TileRT: GLM-5.3 on AMD MI355X, one user",2026-10-07,SGLang,2026-12-19,73,with 4 instead of 8 bits and half the chips,result,https://inferencex.semianalysis.com/,B,Records of InferenceX
+"DeepSeek's private system, output of a server",2025-03-01,SGLang,2025-05-05,65,near its output for each server,result,https://www.lmsys.org/blog/2025-05-05-large-scale-ep/,C,See case 2.19.2
+Fireworks' engine for 8-bit numbers,2024-01-08,vLLM 0.4.1,2024-04-24,107,reads such files,feature,https://pypi.org/project/vllm/0.4.1/,A,Release dates by the package index
+Moonshot's split with a shared store,2024-06-24,vLLM 0.6.5,2024-12-18,177,as an experiment; SGLang in April 2025,feature,https://pypi.org/project/vllm/0.6.5/,A,Paper of 24 June 2024
+Orca's joining at every step,2022-07,vLLM 0.1.0,2023-06-20,340,after TGI in February 2023,feature,https://pypi.org/project/vllm/0.1.0/,A,"Paper at OSDI, July 2022"
+TileRT: the whole step of writing as one program,2025-11-20,vLLM 0.33.0,2026-11-02,347,as a switch; SGLang on 1 December 2026,feature,https://pypi.org/project/vllm/0.33.0/,A,

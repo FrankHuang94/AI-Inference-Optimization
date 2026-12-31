@@ -5,12 +5,12 @@
 ## The short version
 
 - **The lead was large.** In December 2023 programmers loaded Replicate's client program 139,000 times a month, fal's 11,000 times.
-- **It ended in March 2026.** By then fal's was loaded more often. In money fal had passed much earlier.
+- **It ended in March 2026.** By then fal's was loaded more often. In sales fal had probably passed much earlier (our reading; Replicate never gave a figure).
 - **Replicate was sold in December 2025 for $57 million,** about what investors had put in and a sixth of its last value.
-- **It was not slow or dear at the end.** Of five open picture models that both sell, it was faster than fal on four in the last quarter of 2026.
+- **A year after the sale it is quick, but its chips are dear.** It is ahead of fal on five of six open picture models that both sell, and behind on two of three video models. How it stood at the sale we do not know.
 - **Our reading:** Replicate sold a shelf with every model from anybody. fal sold chosen models for pictures and clips, tuned by its own engineers. Customers with heavy traffic paid for the second.
 
-(Conflict note: Anthropic made the author of this page. Sequoia has invested in Replicate, fal and Anthropic.)
+(Conflict note: Anthropic made the author of this page. Sequoia and NVIDIA have invested in [Replicate](https://replicate.com/blog/series-b), [fal](../deep-dives/fal.md) and Anthropic, Google in fal and Anthropic. Cloudflare, owner of Replicate, resells Claude.)
 
 ## What happened
 
@@ -20,9 +20,9 @@
 
 **The idea.** Ben Firshman had made Docker Compose, a well-known tool that starts several programs in boxes at once. Andreas Jansson had worked on machine learning at Spotify. Their first product, version control for experiments, failed: ["other people didn't really want this"](https://latent.space/p/replicate). The second was Cog, a free program that packs a model with all it needs. On top came a website: any packed model runs with one line, and nobody pays while it sleeps.
 
-**The break.** In August 2022 the picture model Stable Diffusion came out. Suddenly thousands of programmers wanted to run an open model. In December 2023 Replicate counted [2 million sign-ups and 30,000 paying customers](https://replicate.com/blog/series-b) (its own figures, grade D). It had raised [$40 million](https://www.sec.gov/Archives/edgar/data/1984806/000198480623000001/xslFormDX01/primary_doc.xml) that summer (grade A).
+**The break.** In August 2022 the picture model Stable Diffusion came out. Suddenly thousands of programmers wanted to run an open model. In December 2023 Replicate counted [2 million sign-ups and 30,000 paying customers](https://replicate.com/blog/series-b) (its own figures, grade D). It had sold [$32.4 million of shares](https://www.sec.gov/Archives/edgar/data/1984806/000198480623000001/xslFormDX01/primary_doc.xml) by 12 July (filing, grade A) and announced $40 million in December.
 
-**The cracks.** A packed model of a stranger sleeps until somebody calls it. "Yeah, our cold boots suck", Firshman [wrote](https://news.ycombinator.com/item?id=39414222) in February 2024. [A user](https://news.ycombinator.com/item?id=39413466) told of 2 to 3 minutes for a start, at worst 30, and the time was billed. Many models on the shelf had ["not been optimized very well"](https://latent.space/p/replicate), he said the same month. Tuning of language models ended in December 2024. In January 2025 came ["official models"](https://replicate.com/changelog/2025-01-29-official-models), always on and paid by the picture. That was a year after the admission.
+**The cracks.** A packed model of a stranger sleeps until somebody calls it. "Yeah, our cold boots suck", Firshman [wrote](https://news.ycombinator.com/item?id=39414222) in February 2024. [A user](https://news.ycombinator.com/item?id=39413466) told of 2 to 3 minutes for a start, at worst 30, and thought that all of it was billed. Firshman answered that only a part is, the setup. Many models on the shelf had ["not been optimized very well"](https://latent.space/p/replicate), Firshman said the same month. Tuning of language models ended in December 2024. In January 2025 came ["official models"](https://replicate.com/changelog/2025-01-29-official-models), always on and paid by the picture. That was a year after the admission.
 
 **The end.** On 1 December 2025 Cloudflare bought the firm. The founders gave this reason: ["AI apps are no longer just about running models."](https://blog.cloudflare.com/why-replicate-joining-cloudflare/)
 
@@ -35,20 +35,20 @@
 | | Replicate | fal |
 |---|---|---|
 | Money raised after summer 2023 | None that we found, for 29 months | $49M, $125M and $140M in 2025 alone |
-| Sales | Only outside estimates, and they contradict each other | [Above $95M](../deep-dives/fal.md) a year in July 2025 (an investor, grade E) |
+| Sales | Only outside estimates, and they contradict each other | [Above $95M](https://techcrunch.com/2025/10/21/sources-multimodal-ai-startup-fal-ai-already-raised-at-4b-valuation) a year in July 2025 (an investor, grade E) |
 | Shelf | About 50,000 models (Cloudflare, November 2025) | Selected models |
-| People | 37 (outside estimate, end of 2024) | Over 150 (December 2026) |
+| People | 37 (outside estimate, end of 2024) | Over 150, two years later (December 2026) |
 
 ![Bars of the price of a chip hour in December 2026: A100 at Replicate 5.04 dollars, unchanged since August 2023, Modal 2.69, Runware 2.50, DeepInfra 1.49.](../../assets/charts/lost-price.svg)
 
-**Figure 3. One price has not moved for forty months.** Source: price lists of [Replicate](https://replicate.com/pricing), Modal, Runware and DeepInfra, 30 and 31 December 2026, one A100 with 80 gigabytes, grade B. Modal charges the processor on top.
+**Figure 3. One price has not moved for forty months.** Source: price lists of [Replicate](https://replicate.com/pricing), Modal, Runware and DeepInfra, 30 and 31 December 2026, one A100 with 80 gigabytes, grade B. Modal charges the processor on top. fal lists no A100. For an H100 it asks $4.50, Replicate $5.49.
 
 Finished models are another matter. They cost about the same at both. Of 29 models that both sell, Replicate was cheaper on 11 and fal on 3 ([an outside list](https://www.teamday.ai/blog/fal-ai-vs-replicate-comparison), December 2026, grade E).
 
 ## Checking the arithmetic
 
 - **Downloads.** December 2023: 139,000 / 11,000 = 13 times as many for Replicate. December 2026: 9.49 million / 3.00 million = 3.2 times as many for fal.
-- **The sale.** $57.4 million against $57.8 million that investors had put in: they got back about their money, before the terms of their shares. Against the last value of $350 million (press, grade E) it is 16%, about a sixth.
+- **The sale.** The $57.4 million has three parts: $44.4 million at the closing, after $3.6 million of the firm's own cash, $9.5 million held back for 5 to 36 months, and $3.5 million of unpaid bills. So the owners got about $48 million at once, and about $57.5 million if the rest is paid. Investors had put in $57.8 million. Founders and staff held shares, too. Against the last value of $350 million (press, grade E) it is 16%, about a sixth.
 - **The wait for money.** The last round began on 28 June 2023. The sale came on 1 December 2025. That is 29 months.
 
 ![Bars in millions of dollars: last value 350 in 2023, money put in 57.8, price of the sale 57.4.](../../assets/charts/lost-sale.svg)
@@ -71,7 +71,7 @@ Finished models are another matter. They cost about the same at both. Of 29 mode
 
 **Focus paid.** The founders of fal [refused](https://latent.space/p/fal) to host language models: "not a good business". Replicate saw its strongest week with Llama 2 in 2023, sold language models by the token months after its rivals, and gave up tuning them a year later.
 
-**What speaks against this story.** Replicate's use kept growing, also after the sale. The sale may have been a choice, not a defeat. The founders name neither fal nor money. And in the last quarter of 2026 it was quicker than fal on four of five open models in the daily tests of Artificial Analysis.
+**What speaks against this story.** Replicate's use kept growing, also after the sale. The sale may have been a choice, not a defeat. The founders name neither fal nor money. And in December 2026 it is quicker than fal on five of six open picture models in the tests of Artificial Analysis, partly with changed versions of the models (`data/calc/media_seller_ranks.csv`, places only). With video it is behind on two of three.
 
 **The test for the next leader:** what does the customer with the largest bill need, and does the easy product give it?
 

@@ -1,3 +1,3 @@
-chip,speed_per_user_tps,total_tps_per_chip,test_date,rent_usd_per_hour,offers,offers_above_the_rent,cheapest_income,middle_income,income_at_the_makers_price,busy_share_needed_at_the_makers_price_pct
-B200,191.6,373930.8,2026-12-17,4.89,72,70,3.45,16.13,17.25,28
-H200,188.0,56567.8,2026-12-12,3.49,72,15,0.4,2.0,2.02,173
+chip,speed_nine_of_ten_users_tps,speed_middle_user_tps,total_tps_per_chip,test_date,rent_usd_per_hour,offers,offers_above_the_rent,cheapest_income,middle_income,income_at_the_makers_price,income_in_its_dear_hours,busy_share_needed_at_the_makers_price_pct
+B200,148.4,191.6,373930.8,2026-12-17,4.89,72,70,3.45,16.13,17.25,34.5,28
+H200,151.3,263.2,30450.9,2026-12-12,3.49,72,9,0.21,1.06,1.07,2.14,326

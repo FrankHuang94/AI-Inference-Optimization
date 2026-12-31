@@ -18,8 +18,8 @@ def income():
         v = sorted(float(r[f"{c.lower()}_income_usd_per_hour"]) for r in q); rent = float(s[c]["rent_usd_per_hour"]); up = sum(x > rent for x in v)
         ax.bar(range(len(v)), [min(x, 60) for x in v], width=.8, color=[M if x > rent else C.WAIT for x in v]); ax.axhline(rent, color=C.INK, lw=1.6, ls=(0, (5, 3))); ax.annotate(f"rent \\${rent:.2f}", (1, rent), xytext=(4.5, 21), fontsize=10.5, fontweight="bold", ha="center", arrowprops=dict(arrowstyle="-", color=C.INK, lw=1.2))
         ax.set_title(f"{c}: {up} of {len(v)} offers bring more than the rent", loc="left", fontsize=11, fontweight="bold"); ax.set_xticks([]); ax.set_ylim(0, 62); ax.set_yticks([0, 20, 40, 60], ["0", "\\$20", "\\$40", "\\$60"]); ax.grid(axis="x", visible=False)
-        m = float(s[c]["income_at_the_makers_price"]); ax.annotate(f"at the maker's price\n\\${m:.2f}", (min(range(len(v)), key=lambda i: abs(v[i] - m)), m), xytext=(30, 33), fontsize=10, ha="center", arrowprops=dict(arrowstyle="-", color=C.INK2, lw=1)); alt.append(f"{c}: rent {rent} dollars, {up} of {len(v)} offers bring more, {m} at the maker's price")
-    K.save(fig, "charts/pricewar-income.svg", "Source: offers of DeepSeek V4.1 Flash 1214 on OpenRouter, 31 December 2026; work of each chip from InferenceX, December 2026, about 190 tokens a second for each user; rent at DeepInfra. Our calculation, scripts/calc/price_war.py: a chip that is never idle. Bars above \\$60 are cut.",
+        m = float(s[c]["income_at_the_makers_price"]); ax.annotate(f"at the maker's price,\ncheap hours: \\${m:.2f}", (min(range(len(v)), key=lambda i: abs(v[i] - m)), m), xytext=(30, 33), fontsize=10, ha="center", arrowprops=dict(arrowstyle="-", color=C.INK2, lw=1)); alt.append(f"{c}: rent {rent} dollars, {up} of {len(v)} offers bring more, {m} at the maker's price")
+    K.save(fig, "charts/pricewar-income.svg", "Source: offers of DeepSeek V4.1 Flash 1214 on OpenRouter, 31 December 2026; work of each chip from InferenceX, December 2026, nine of ten users get about 150 tokens a second or more; rent at DeepInfra. Our calculation, scripts/calc/price_war.py: a chip that is never idle. Bars above \\$60 are cut.",
            "Income of a full chip-hour at 72 list prices", "; ".join(alt))
 
 
@@ -34,7 +34,7 @@ def sellers():
 
 
 def margin():
-    q = calc("price_war_margin.csv"); H = 4.2; v = [float(r["gross_margin_pct"]) for r in q]; fig, ax = K.figure("One seller's books: the price war ate the margin, and it took a year to come back", "What was left of 100 yuan of sales after the direct costs: Zhipu, models sold through its interface", h=H, left=.05, bottom=.2, top=.78, right=.98)
+    q = calc("price_war_margin.csv"); H = 4.2; v = [float(r["gross_margin_pct"]) for r in q]; fig, ax = K.figure("One seller's books: the margin came back above zero, not to where it was", "What was left of 100 yuan of sales after the direct costs: Zhipu, models sold through its interface", h=H, left=.05, bottom=.2, top=.78, right=.98)
     for i, x in enumerate(v):
         ax.bar(i, x, width=.6, color=G if x > 0 else B); ax.text(i, x + (3 if x >= 0 else -3), f"{x:g}", ha="center", va="bottom" if x >= 0 else "top", fontweight="bold")
     ax.axhline(0, color=C.INK, lw=1.2); ax.axvspan(2.5, 4.5, color=C.PANEL, zorder=0); ax.text(3.5, 62, "after the cuts\nof May 2024", ha="center", fontsize=10, color=C.INK2)
@@ -56,12 +56,12 @@ def offers():
 
 
 def weekly():
-    q = calc("price_weekly.csv"); H = 4.0; fig, ax = K.figure("The middle price slides within weeks, at a different pace for each model", "Middle price of one agent's call, by week, where the first week is 100", h=H, left=.07, bottom=.14, top=.8, right=.78); alt = []; import datetime as D
-    d = lambda s: D.date.fromisoformat(s); col = {"DeepSeek V4.1 Flash": C.WAIT, "DeepSeek V4.1 Flash 1017": M, "GLM-5.3-Flash": N}
+    q = calc("price_weekly.csv"); H = 4.0; fig, ax = K.figure("Three of four models got cheaper within weeks. The newest one began cheap", "Middle price of one agent's call, by week, where the first week is 100", h=H, left=.07, bottom=.14, top=.8, right=.78); alt = []; import datetime as D
+    d = lambda s: D.date.fromisoformat(s); col = {"DeepSeek V4.1 Flash": C.WAIT, "DeepSeek V4.1 Flash 1017": M, "GLM-5.3-Flash": N, "DeepSeek V4.1 Flash 1214": X}
     for m, c in col.items():
-        z = [r for r in q if r["model"] == m]; b = float(z[0]["middle"]); x = [d(r["date"]) for r in z]; y = [100 * float(r["middle"]) / b for r in z]; ax.plot(x, y, color=c, lw=2.4, marker="o", ms=4.5); ax.annotate(f"{m.replace('DeepSeek ', '')}\n{y[-1]:.0f}, {z[-1]['offers']} offers", (x[-1], y[-1]), xytext=(9, {"GLM-5.3-Flash": 6, "DeepSeek V4.1 Flash": -20}.get(m, -8)), textcoords="offset points", fontsize=9.8, fontweight="bold"); alt.append(f"{m}: {b:.3f} cents on {z[0]['date']} with {z[0]['offers']} offers, {float(z[-1]['middle']):.3f} on {z[-1]['date']} with {z[-1]['offers']}")
+        z = [r for r in q if r["model"] == m]; b = float(z[0]["middle"]); x = [d(r["date"]) for r in z]; y = [100 * float(r["middle"]) / b for r in z]; ax.plot(x, y, color=c, lw=2.4, marker="o", ms=4.5); ax.annotate(f"{m.replace('DeepSeek ', '')}\n{y[-1]:.0f}, {z[-1]['offers']} offers", (x[-1], y[-1]), xytext=(9, {"GLM-5.3-Flash": -14, "DeepSeek V4.1 Flash": -20, "DeepSeek V4.1 Flash 1214": 2}.get(m, -8)), textcoords="offset points", fontsize=9.8, fontweight="bold"); alt.append(f"{m}: {b:.3f} cents on {z[0]['date']} with {z[0]['offers']} offers, {float(z[-1]['middle']):.3f} on {z[-1]['date']} with {z[-1]['offers']}")
     ax.set_ylim(0, 112); ax.set_yticks([0, 50, 100]); ax.xaxis.set_major_locator(K.matplotlib.dates.MonthLocator()); ax.xaxis.set_major_formatter(K.matplotlib.dates.DateFormatter("%b")); ax.grid(axis="x", visible=False)
-    K.save(fig, "charts/pricewar-weekly.svg", "Source: price histories on OpenRouter, October to December 2026, data/calc/price_weekly.csv, grade A. Only offers that still stand have a history, so sellers that gave up are missing.", "Middle price of three open models by week", "; ".join(alt))
+    K.save(fig, "charts/pricewar-weekly.svg", "Source: price histories on OpenRouter, October to December 2026, data/calc/price_weekly.csv, grade A. Only offers that still stand have a history, so sellers that gave up are missing.", "Middle price of four open models by week", "; ".join(alt))
 
 
 if __name__ == "__main__":

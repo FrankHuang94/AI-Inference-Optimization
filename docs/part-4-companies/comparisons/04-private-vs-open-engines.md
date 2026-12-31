@@ -4,15 +4,16 @@
 
 ## The short version
 
-- **The private side wins nearly every published test, because it nearly always runs the test.** Of 40 comparisons since 2023 the seller or maker ran 31 alone. Five more set such a run beside public ones.
+- **The private side wins nearly every published test, and it nearly always runs the test itself.** Of 40 comparisons since 2023 the seller or maker ran 31 alone. Five more set such a run beside public ones.
 - **By how much:** on the same chips the middle of the highest claims was 4 times in 2023 and 2024, and 1.9 times since.
-- **Under a judge the gap is small.** Two audited rounds: level within 3%. The one neutral pair on a rack: 1% to 16% at normal speeds, up to 2.3 times at the highest speed for one user.
-- **For how long:** 18 days to one year, where we can date both ends.
+- **Only two closed products were run by a neutral party.** TileRT did 1% to 16% more work than SGLang at normal speeds and 1.7 to 3.0 times at high ones. OpenAI's kernels, inside a copy of vLLM, did 1.4 to 6.2 times the best public run, but without code or a record of the run.
+- **The audited contest does not help.** The one paid product in it ran vLLM itself.
+- **For how long:** three leads were matched after 18 to 73 days. For four others we can only date when the open engine got the same feature, after 107 to 347 days.
 - **Most comparisons cannot be checked.** Only 11 of 40 name the version of the open engine.
 
 *Private* means: outsiders cannot run the engine from public code. *Open* means vLLM, SGLang or TensorRT-LLM.
 
-(Conflict note: Anthropic made the author of this page. Anthropic runs a private engine and has published no comparison. One study below let Claude Code with Claude Opus 5.5 write all its engines.)
+(Conflict note: Anthropic made the author of this page. Anthropic runs a private engine and has published no comparison. Two of the forty comparisons, µSmith and Together's compiler, were made with Claude Code and Claude Opus 5.5. OpenAI, one of the engine makers here, is a rival of Anthropic. NVIDIA, co-author of µSmith, has [invested in Anthropic](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation).)
 
 ## Side by side
 
@@ -20,49 +21,53 @@
 |---|---|---|
 | Who has one | Fireworks, Together, FriendliAI, OpenAI, Google, Anthropic, Amazon and others | Everybody |
 | Speed for one user | Often ahead for months | Catches up |
-| Work of a full machine | Little or nothing ahead in audited tests | Level |
+| Work of a full machine | Little ahead in the one neutral test, at speeds up to 350 tokens a second for each user | Nearly level |
 | A new model | When the owner's team is ready | Often on the first day ([case 3.19.5](../../part-3-frameworks/case-studies/05-day-zero-support.md)) |
 | Upkeep | The owner pays for everything | Shared with rivals and chip makers |
 | Can outsiders check it? | No | Yes |
 
-![Forty comparisons as lines from the lowest to the highest claimed gain, 2023 to 2026, on a scale where each step multiplies. Orange: run by the seller or maker. Gray: seller's run beside public ones. Blue: audited contest. Green: neutral site. The audited ones lie at 1.](../../assets/charts/eng-forty.svg)
+![Forty comparisons as lines from the lowest to the highest claimed gain, 2023 to 2026, on a scale where each step multiplies. Orange: run by the seller or maker. Gray: seller's run beside public ones. Blue: audited contest. Green: neutral site. The audited ones lie at 1, because there vLLM met vLLM.](../../assets/charts/eng-forty.svg)
 
-**Figure 1. Only four of forty comparisons had a judge, and the audited ones ended level.** Source: 40 published comparisons, October 2023 to December 2026, collected by one rule, `data/calc/engine_comparisons.csv` with a link for each, grades A to D. Two pages that are gone are left out.
+**Figure 1. Only four of forty comparisons had a judge.** In the two audited ones the paid product had vLLM inside. Source: 40 published comparisons, October 2023 to December 2026, collected by one rule, `data/calc/engine_comparisons.csv` with a link for each, grades A to D. Two pages that are gone are left out.
 
-**How we chose them.** One side is an engine that a firm keeps closed, the other an open one. There is a number, and we could open the page. The gains are of different kinds: speed for one user, work of a machine, or time to an answer. Modular's engine counts as private, because its core was closed until October 2026.
+**How we chose them.** One side is an engine that a firm keeps closed, the other an open one. There is a number, and we could open the page. The gains are of different kinds: speed for one user, work of a machine, or time to an answer. Modular's engine counts as private, because its core was closed until October 2026. So does MangoBoost's paid product, although its core is vLLM.
 
 ## What the tests say
 
-**The nearest thing to a neutral test is little more than a week old.** TileRT is a closed engine of the team Tile-AI. In December 2026 InferenceX ran it on a rack of NVIDIA GB300, one day before SGLang on the same kind of rack, with the same model and the same guesser.
+**The nearest thing to a neutral test is little more than a week old.** TileRT is a closed engine of the team Tile-AI. In December 2026 InferenceX ran it on a rack of NVIDIA GB300, one day before SGLang on the same kind of rack, with the same model and the same guesser, a small model that proposes the next words. Some of the chips only read the question, the others only write the answer.
 
-![Line of TileRT's work divided by SGLang's at equal speed for each user: 1.01 at 230 tokens a second, 1.04 at 250, 1.12 at 300, 1.16 at 350, 1.71 at 400, 2.34 at 442.](../../assets/charts/eng-tilert.svg)
+![Line of TileRT's work divided by SGLang's at equal speed for each user: 1.01 at 230 tokens a second, 1.04 at 250, 1.12 at 300, 1.16 at 350, 1.71 at 400, 2.34 at 442. Then, against SGLang without the split: 2.45 at 450, 2.80 at 500, 3.03 at 550, 2.74 at 600.](../../assets/charts/eng-tilert.svg)
 
-**Figure 2. For many users nothing, for the fastest user twice the work.** Source: InferenceX, 22 and 23 December 2026, DeepSeek V4.1 Flash, 4 bits, recorded coding sessions, 32 writing chips on each side, our reading of both curves at equal speed, `data/calc/tilert_vs_open.csv`, grade B. The number of reading chips differs.
+**Figure 2. At normal speeds nearly level, at high ones two to three times the work.** Source: InferenceX, 22 and 23 December 2026, DeepSeek V4.1 Flash, 4 bits, recorded coding sessions, our reading of both curves at equal speed, `data/calc/tilert_vs_open.csv`, grade B. Up to 442 both sides had 32 writing chips, and the number of reading chips differs. Above that SGLang has only runs without the split.
+
+**What the picture does not show.** Slower than 229 tokens a second TileRT was not tested. There SGLang has four runs, each with more work for each chip than any run of TileRT. And with a single user on the machine TileRT wrote 1,724 tokens a second with 28 chips, SGLang 1,370 with 8, so 1.26 times.
 
 | Test | Private against open | Who ran it | Grade |
 |---|---|---|---|
-| MLPerf 5.1 and 6.1, MangoBoost's paid engine and vLLM on eight AMD chips | 0.97 to 1.05 | Each side its own, rivals check | A |
-| TileRT and SGLang on one rack | 1.01 to 2.34 | Neutral site | B |
+| MLPerf [5.1](https://raw.githubusercontent.com/mlcommons/inference_results_v5.1/main/summary_results.json) and [6.1](https://raw.githubusercontent.com/mlcommons/inference_results_v6.1/main/summary.csv), MangoBoost's paid product with vLLM inside, against vLLM, on eight AMD chips | 0.97 to 1.05. It says nothing about closed engines | Each side its own, rivals check | A |
+| MLPerf 6.1, AMD's own entry, engine not named, against the best vLLM entry on the same chips | 1.03 | The same | A |
+| TileRT and SGLang on one rack | 1.01 to 2.34; up to 3.03 against SGLang without the split | Neutral site | B |
 | OpenAI's machine-written kernels and the best public run | 1.39 to 6.18 | Neutral site, but no code and no record of the run | B |
-| µSmith, engines written by Claude | 1.09 to 16; with the same layout on both sides 1.09 to 3.4 | [The authors](https://arxiv.org/abs/2612.02898), NVIDIA and Toronto | C |
+| µSmith, engines written by Claude | 1.09 to 16; with the same layout on both sides 1.09 to 5.2 | [The authors](https://arxiv.org/abs/2612.02898), NVIDIA and Toronto | C |
 | Friendli against vLLM, October 2026 | 2.1 to 3.1 | The seller | D |
 
 **Tests of services are not tests of engines.** Fireworks has one engine. Its fastest tier is 2nd or 3rd by speed at Artificial Analysis, its standard tier 9th to 19th. How many users share a machine moves the place more than the engine (our reading).
 
-![Bars for how long a lead lasted. µSmith 18 days, DeepSeek's private system 65, TileRT on AMD 73, Fireworks' 8-bit engine 107, Moonshot's split 177, Orca 340, TileRT's whole step as one program 347 days.](../../assets/charts/eng-leads.svg)
+![Bars for how long a lead lasted. About the same result: µSmith 18 days, DeepSeek's private system 65, TileRT on AMD 73. The same feature: Fireworks' 8-bit engine 107, Moonshot's split 177, Orca 340, TileRT's whole step as one program 347 days.](../../assets/charts/eng-leads.svg)
 
-**Figure 3. One lead was gone four weeks before its paper came out.** Source: papers, posts, release dates and InferenceX, 2022 to 2026, `data/calc/engine_leads.csv`, grades A to C. We chose leads for which both ends have a date, so quick catches may be overrepresented.
+**Figure 3. One lead was gone four weeks before its paper came out.** Blue: an open engine reached about the same result, once with 4 instead of 8 bits. Gray: it got the same feature; whether it was as fast, nobody showed. Source: papers, posts, release dates and InferenceX, 2022 to 2026, `data/calc/engine_leads.csv`, grades A to C. We chose leads for which both ends have a date, so quick catches may be overrepresented.
 
-An open engine alone does 1.46 times more work after 7 to 14 months on the same chip and model (middle of 18 pairs, InferenceX). So a lead of 1.5 is worth about a year of the open side's normal progress (our reading).
+An open engine alone does 1.46 times the work after 7 to 14 months on the same chip and model. That is the middle of [18 pairs](../../part-3-frameworks/3.15-comparison-guide.md) at InferenceX, all with two older models. They run from 0.35 to 2.06, and three did less. So a lead of 1.5 is worth about a year of the open side's normal progress (our reading).
 
-**Speed is not all.** LithosAI promises "full model quality". A [neutral test](../../part-2-techniques/case-studies/10-same-model-different-answers.md) gave its fastest tier 73.3% of the reference in October 2026. The open side has its own faults. In Moonshot's test of November 2025 the free engines got the form of a tool call right in only 73% and 76% of cases.
+**Speed is not all.** A [neutral test](../../part-2-techniques/case-studies/10-same-model-different-answers.md) of October 2026 gave the fastest tier of LithosAI 73.3% of the reference for GLM-5.3, which it sells openly with 4 bits. Its normal tier got 98.1%. The open side has its own faults. In [Moonshot's test](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md) of November 2025 vLLM and SGLang got the form of a tool call right in 76% and 73% of cases with Kimi K2 0905, and in 87% and 96% with the newer Kimi K2 Thinking.
 
 ## Which one for which job
 
 | Job | Our reading |
 |---|---|
 | Many users, up to about 350 tokens a second for each | Open. The neutral gap is 1% to 16% |
-| One user at the highest speed | Private or specialized. 1.7 to 2.3 times in the neutral pair |
+| More than 400 tokens a second for each of many users | Private or specialized. 1.7 to 3.0 times in the neutral pair |
+| One user alone at the highest speed | Test it. 1.26 times in the neutral pair, with 28 chips against 8 |
 | Very short requests, such as search | Test it. [Perplexity's](https://www.perplexity.ai/hub/blog/fast-embeddings-on-gpus) own engine leads there, and not with long or full loads |
 | A model that is a week old | Open |
 | Buying tokens | The engine does not matter. Compare the tier, the price and the quality |
@@ -73,7 +78,7 @@ An open engine alone does 1.46 times more work after 7 to 14 months on the same 
 
 **Figure 4. Once the work of a team for a year, now perhaps of days.** Source: [µSmith](https://arxiv.org/abs/2612.02898), December 2026, grade C; prices are our assumption, the cost of the agents is not given. No code is public.
 
-This cuts both ways. Labs can stay private with small teams. And the open engines can copy faster. Many "private" engines are changed copies of open ones: MangoBoost's names a vLLM build inside, and OpenAI's preview used a copy of vLLM.
+This cuts both ways. Labs can stay private with small teams. And the open engines can copy faster. Many "private" engines are changed copies of open ones: MangoBoost's has vLLM inside, and OpenAI's preview used a copy of vLLM.
 
 ## What would change this answer
 

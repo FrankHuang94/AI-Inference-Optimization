@@ -6,6 +6,7 @@ Salesforce: price of Bedrock's Custom Model Import for each minute, AWS price pa
 BILL, RATIO = 250_000, .05                      # dollars a month on GPT-4.1; own cost of Qwen 3 14B, GPT-4.1 = 1
 A100, SPEED, HOURS = 1.91, 70_000, 730          # dollars an hour (reserved), tokens a second at full load, hours a month
 UNIT, OWN = .05718 * 60, 2.6054                 # Bedrock: one copy for an hour; own machine for an hour
+RESERVED = (3, 2)                               # "2-3x cheaper" than on demand, Fin's study
 CUT, FASTER, P95 = .40, .44, 7.2                # "up to 40%" lower cost; 44% lower wait; 7.2 seconds on Bedrock, slowest 5%
 
 
@@ -15,9 +16,9 @@ def fin():
 
 
 def salesforce():
-    return dict(ratio=UNIT / OWN, break_even=OWN / UNIT, busy_at_cut=(1 - CUT) * OWN / UNIT, own_wait=P95 / (1 - FASTER), warm_low=UNIT * 5 / 14 / OWN)
+    return dict(ratio=UNIT / OWN, break_even=OWN / UNIT, even_reserved=[OWN / n / UNIT for n in RESERVED], busy_reserved=[(1 - CUT) * OWN / n / UNIT for n in RESERVED], busy_at_cut=(1 - CUT) * OWN / UNIT, own_wait=P95 / (1 - FASTER), warm_low=UNIT * 5 / 14 / OWN)
 
 
 if __name__ == "__main__":
     f = fin(); print(f"Fin: about ${f['after']:,.0f} a month after (MODEL: ratio of the study times the bill), saving ${f['saving_year'] / 1e6:.2f}M a year"); print(f"  pays for {f['machines']:.0f} A100 all month; use of their capacity if the old bill was all written, new or stored text: " + ", ".join(f"{100 * v:.0f}% ({k})" for k, v in f["use"].items())); print(f"  a million tokens at full load: ${f['full_load']:.4f}")
-    s = salesforce(); print(f"Salesforce: bought hour {s['ratio']:.2f} times the own machine; cheaper only below {100 * s['break_even']:.0f}% of the hours; a cut of 40% fits {100 * s['busy_at_cut']:.0f}% busy; slowest 5% before: {s['own_wait']:.1f} seconds"); print(f"  kept awake by a call every 14 minutes: at least {100 * s['warm_low']:.0f}% of the own machine's price")
+    s = salesforce(); print(f"Salesforce: bought hour {s['ratio']:.2f} times the own machine; cheaper only below {100 * s['break_even']:.0f}% of the hours; a cut of 40% fits {100 * s['busy_at_cut']:.0f}% busy; slowest 5% before: {s['own_wait']:.1f} seconds"); print(f"  kept awake by a call every 14 minutes: at least {100 * s['warm_low']:.0f}% of the own machine's price"); print("  against a machine reserved for years: cheaper only below " + " to ".join(f"{100 * v:.0f}%" for v in s["even_reserved"]) + "; 40% cheaper at " + " to ".join(f"{100 * v:.0f}%" for v in s["busy_reserved"]))

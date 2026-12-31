@@ -2,8 +2,10 @@
 
     python scripts/calc/price_war.py       # prints the summary and writes data/calc/price_war_offers.csv and price_war_summary.csv
 
-Work: two points of the public benchmark InferenceX with recorded coding sessions, December 2026, free engine vLLM, at nearly the same speed for each user
-(191.6 and 188.0 tokens a second): curves.csv f-cv-v41-b200-09 (B200, 17 December) and f-cv-v41-h200-06 (H200, 12 December). Their totals count cached text.
+Work: two points of the public benchmark InferenceX with recorded coding sessions, December 2026, free engine vLLM, at nearly the same speed for each user:
+nine of ten users get at least 148.4 and 151.3 tokens a second (field "headline" of the results 449742 and 449422 at InferenceX). In curves.csv they are f-cv-v41-b200-09
+(B200, 8 chips, vLLM build of 17 December) and f-cv-v41-h200-14 (H200, 8 chips, vLLM 0.35.0, 12 December). Their totals count cached text.
+The maker has two prices. The list has the one of its cheap hours; in its dear hours every price is twice as high.
 Income = 3,600 s x (new text x its price + cached text x its price + written text x its price). An offer without a price for cached text pays the full one.
 Rent: list prices of one seller for both chips, DeepInfra, 30 December 2026: $4.89 and $3.49 an hour (gpu_prices.csv).
 What this leaves out: idle hours, staff, network, failed requests, discounts, the fee of a marketplace. The test keeps the chip full and has 96% to 98% cached text; the
@@ -14,7 +16,8 @@ import statistics
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2] / "data"
-POINTS = {"B200": ("f-cv-v41-b200-09", "di8-gpu-b200"), "H200": ("f-cv-v41-h200-06", "di8-gpu-h200")}
+POINTS = {"B200": ("f-cv-v41-b200-09", "di8-gpu-b200"), "H200": ("f-cv-v41-h200-14", "di8-gpu-h200")}
+P90 = {"B200": 148.4, "H200": 151.3}       # tokens a second that nine of ten users get at least
 
 
 def rows(name):
@@ -42,8 +45,8 @@ def summary():
     maker = next(r for r in t if r["offer"] == "deepseek")
     for c, (k, g) in POINTS.items():
         v = [r[f"{c.lower()}_income_usd_per_hour"] for r in t]; m = maker[f"{c.lower()}_income_usd_per_hour"]
-        out.append(dict(chip=c, speed_per_user_tps=curve[k]["speed_per_user_tps"], total_tps_per_chip=curve[k]["total_tps_per_gpu"], test_date=curve[k]["as_of"], rent_usd_per_hour=rent[g], offers=len(v), offers_above_the_rent=sum(x > rent[g] for x in v),
-                        cheapest_income=min(v), middle_income=round(statistics.median(v), 2), income_at_the_makers_price=m, busy_share_needed_at_the_makers_price_pct=round(100 * rent[g] / m)))
+        out.append(dict(chip=c, speed_nine_of_ten_users_tps=P90[c], speed_middle_user_tps=curve[k]["speed_per_user_tps"], total_tps_per_chip=curve[k]["total_tps_per_gpu"], test_date=curve[k]["as_of"], rent_usd_per_hour=rent[g], offers=len(v), offers_above_the_rent=sum(x > rent[g] for x in v),
+                        cheapest_income=min(v), middle_income=round(statistics.median(v), 2), income_at_the_makers_price=m, income_in_its_dear_hours=round(2 * m, 2), busy_share_needed_at_the_makers_price_pct=round(100 * rent[g] / m)))
     return out
 
 
