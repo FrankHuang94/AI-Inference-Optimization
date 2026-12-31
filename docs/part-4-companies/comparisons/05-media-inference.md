@@ -6,7 +6,7 @@
 
 - **For closed models the shops are middlemen.** Of eleven closed models Runware sells nine at the maker's price. fal sells seven of them dearer than the maker, 18% in the middle and up to twice as much.
 - **For open models the price list is wild.** The same small picture costs 0.1 cent at one shop and 1.4 cents at another.
-- **The widest shops are the slowest.** In the neutral test small firms with a dozen models come first.
+- **The widest shops are the slowest.** In the neutral test small shops with about a hundred entries come first.
 - **Most video models in these shops run somewhere else.** At fal it is 80% of the entries, at Runware 97%.
 - **So the choice depends on the kind of model,** not on the best shop.
 
@@ -20,7 +20,7 @@
 | Marks who runs a model | Yes | No | Yes | No | Partly | Yes |
 | New account may run at once | 2 | 600 requests a minute | No fixed limit | 2 | Not found | 200 for each model |
 | Keeps finished files | 7 days or more | 1 hour | 7 days | Up to 7 days | Not found | A short time |
-| Trouble notices, October to December 2026 | 1 | Not tracked | 19 | 2 | Not tracked | Not tracked |
+| Trouble notices, October to December 2026 | 1 | Not found | 19 | 2 | Not found | 41, written by its own probes |
 | Money raised | $1.65B in 2026 alone | $58M, then sold for $57M | $66M | One small round | $15M | $133M, for all its business |
 
 Each shop counts its shelf in another way, and each decides itself what to report as trouble. Together AI is missing here. Since the end of December 2026 it sells [no picture or video model](https://docs.together.ai/docs/serverless-models) any more.
@@ -30,6 +30,8 @@ Each shop counts its shelf in another way, and each decides itself what to repor
 **Figure 1. Whoever passes a model on can add a surcharge, or not.** Source: price pages, 31 December 2026, `data/calc/media_seller_ratio.csv`.
 
 The surcharge sits on the models of ByteDance and Google. For Seedance 2.5 fal asks 47 cents a second, ByteDance itself 23. For Veo 3.1 all six ask what Google asks. What large customers pay is not public anywhere.
+
+Two smaller shops go below the maker even with closed models. Nunchux takes 10% less for two of the seven that it sells, MachGen half price for Google's pictures (`data/calc/media_two_more_sellers.csv`). How they do that is not told.
 
 ![Bar chart of the price of one small picture with an open model. Replicate 0.1 cent, Runware 0.11, Prodia 0.3, fal 0.5, WaveSpeedAI 0.8, the maker and DeepInfra 1.4.](../../assets/charts/media-open.svg)
 
@@ -47,11 +49,11 @@ The shops also buy from each other. Replicate lists models that WaveSpeedAI runs
 
 ![Bar chart. Share of rivals that are faster, middle of all models: Nunchux 0%, Prodia 14%, MachGen 20%, DeepInfra 25%, Replicate 40%, fal 75%, Runware 80%, WaveSpeedAI 100%.](../../assets/charts/media-speed.svg)
 
-**Figure 4. A dozen well-kept models beat a thousand.** Source: [Artificial Analysis](https://artificialanalysis.ai/video/models), 31 December 2026, our count of places, `data/calc/media_seller_ranks.csv`.
+**Figure 4. A list of a hundred beats a list of a thousand.** Source: [Artificial Analysis](https://artificialanalysis.ai/video/models), 31 December 2026, our count of places, `data/calc/media_seller_ranks.csv`.
 
 | Seller | Models measured | First | Last | Who runs them | Grade |
 |---|---|---|---|---|---|
-| Nunchux | 10 | 10 | 0 | It runs all itself | B |
+| Nunchux | 10 | 10 | 0 | All ten are its own faster versions | B |
 | Prodia | 3 | 0 | 0 | It runs all three itself | B |
 | Replicate | 10 | 0 | 1 | Not marked | B |
 | fal | 12 | 1 | 4 | It runs the six picture models itself. There 69% of the rivals are faster, in the middle | B |
@@ -66,11 +68,11 @@ Our reading of the facts above. List prices only.
 
 | The job | Look first at | Because |
 |---|---|---|
-| Many closed models, one bill | Runware | Nine of eleven at the maker's price. Against it: the most notices of trouble |
+| Many closed models, one bill | Runware | Of the six the nearest to the makers' prices. Against it: 19 notices of trouble in three months |
 | The widest choice, and fast versions that nobody else has made | fal | 1,457 entries, and H3 Max. You pay for it with closed models |
-| One open model, as fast as possible | Nunchux, MachGen, Prodia | First places in the test, few models |
-| A model of your own | Replicate, or the machines that fal and Runware rent by the second | They bill computing time, not pictures |
-| Files that must disappear soon | Replicate, DeepInfra | One hour, or less |
+| One open model, as fast as possible | Nunchux, then MachGen and Prodia | Nunchux is first with all ten that were measured |
+| A model of your own | Replicate, or the machines that fal and Runware rent by the second | They bill computing time, not pictures. Runware first wants a request |
+| Files that must disappear soon | Replicate | It deletes them after one hour |
 | Two sellers at once | Any pair | Figma names fal and Replicate in its [list of suppliers](https://www.figma.com/sub-processors/), and so do five more of the eleven firms that name Replicate |
 
 ## What would change this answer

@@ -94,3 +94,55 @@ hugging_face,year,break-in by escaped test agents told,2026-07-16,day,2026-07-16
 hugging_face,year,NVIDIA agrees to buy it,2026-09-02,day,2026-09-02,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm,A,
 hugging_face,year,router handed to OpenRouter,2026-11-16,day,2026-11-16,https://openrouter.ai/blog/announcements/hugging-face-inference-providers/,C,
 hugging_face,year,European Commission takes the case,2026-12-21,day,2026-12-21,https://www.heise.de/en/news/Competition-EU-reviews-Nvidia-s-multibillion-dollar-Hugging-Face-deal-11568587.html,E,
+e2b,billions,first billion rooms,39,"months, March 2023 to 3 June 2026",2026-06-03,https://e2b.dev/about,D,"The company says 'about three years'. Rooms started, not rooms paid for"
+e2b,billions,second billion,4 to 5,"months, to October 2026",2026-10,https://e2b.dev/about,D,CzechCrunch: five months
+e2b,billions,third billion,1,"month, to November 2026",2026-11-23,https://dealroom.co/news/174941-e2b-passes-3b-agent-sandboxes-on-120m-revenue-run-rate/,E,Company figure relayed by Dealroom
+daytona,wall,flaw in Linux (Copy Fail) reachable from a room; machines patched in 12 hours,2026-04-29,date,2026-04-29,https://www.daytona.com/blog/updates/security-update-cve-2026-31431-copy-fail,C,
+daytona,wall,source closed,2026-06-11,date,2026-06-11,https://www.daytona.com/blog/updates/daytona-is-going-closed-source,C,
+daytona,wall,virtual machines on request,2026-07-10,date,2026-07-10,https://www.daytona.com/blog/vms-pause-and-fork,C,
+daytona,wall,outside testers get full rights on eight machines,2026-09-26,date,2026-12-20,https://codeant.ai/security-research/syncjack-daytona-sysbox-container-escape,C,Fixed 2026-10-05
+daytona,wall,version 2: a kernel for each Linux room,2026-11-01,date,2026-11-01,https://www.daytona.com/changelog,B,
+daytona,wall,break-in: data of about 600 organizations read,2026-11-28,date,2026-11-30,https://status.app.daytona.io/,C,
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-05,1,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,"May counts from 29 May, when Ollama went back to llama.cpp"
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-06,8,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-07,3,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-08,6,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-09,6,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-10,8,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-11,6,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-12,8,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,
+lm_studio,wrapper,small model (0.8B) on a server chip,66,percent of the speed of llama.cpp alone,2026-09-17,https://blog.mozilla.ai/benchmarking-local-llm-servers-llama-cpp-llamafile-lm-studio-and-ollama/,B,Ollama 62
+lm_studio,wrapper,middle model (9B) on a server chip,88,percent of the speed of llama.cpp alone,2026-09-17,https://blog.mozilla.ai/benchmarking-local-llm-servers-llama-cpp-llamafile-lm-studio-and-ollama/,B,Ollama 87
+lm_studio,wrapper,"large model (27B), guessing ahead, on a server chip",78,percent of the speed of llama.cpp alone,2026-09-17,https://blog.mozilla.ai/benchmarking-local-llm-servers-llama-cpp-llamafile-lm-studio-and-ollama/,B,Ollama 103
+lm_studio,wrapper,cost of the wrapper on a server chip,1.8,"milliseconds a word, about",2026-09-17,https://blog.mozilla.ai/benchmarking-local-llm-servers-llama-cpp-llamafile-lm-studio-and-ollama/,B,The testers' figure for the spread among four programs
+lm_studio,wrapper,cost of the wrapper on a Mac,0.4,"milliseconds a word, about",2026-09-17,https://blog.mozilla.ai/benchmarking-local-llm-servers-llama-cpp-llamafile-lm-studio-and-ollama/,B,The testers' figure for the spread among four programs
+weka,baseline,"replayed coding sessions, against server memory",1.5,times sooner (34% shorter wait),2026-12-31,https://www.weka.io/customer/firmus,D,1 / 0.66
+weka,baseline,"replayed coding sessions, against chip memory only",3.7,times the words written; 2.4 times the requests,2026-09-24,https://nebius.com/blog/posts/nebius-weka-shared-kv-cache-benchmark-hgx-b300,C,
+weka,baseline,"many returning users, against server memory cut to 250 GiB",4.2,times the words,2025-10-16,https://www.weka.io/article/agents-at-scale-escaping-upside-down-tokenomics-with-up-to-4-2x-efficiency,C,
+weka,baseline,"more work than fits, against server memory a thirty-third of the size",10,times the words,2026-06-09,https://www.prnewswire.com/news-releases/weka-and-oracle-cloud-infrastructure-validate-10x-throughput-gains-for-long-context-ai-inference-302793733.html,D,
+weka,baseline,"one long prompt, against reading it again (vLLM)",20,"times sooner, up to",2025-11-18,https://www.prnewswire.com/news-releases/weka-breaks-the-ai-memory-barrier-with-augmented-memory-grid-on-neuralmesh-302618093.html,D,
+weka,baseline,"one long prompt, against reading it again (TensorRT-LLM)",76,times sooner,2025-06-20,https://www.weka.io/article/weka-sets-a-new-bar-with-75x-faster-time-to-first-token-ttft,D,
+vast_data,few_customers,customers in all,1000,"companies, more than",2026-11-05,https://www.vastdata.com/press-releases/leading-ai-builders-massive-commitments-vast-powered-infrastructure,D,
+vast_data,few_customers,customers with more than $100 million each,14,companies,2026-11-05,https://www.vastdata.com/press-releases/leading-ai-builders-massive-commitments-vast-powered-infrastructure,D,"Together more than $10 billion in three quarters, hardware of partners included"
+vast_data,few_customers,of these with more than $1 billion each,4,companies,2026-11-05,https://www.vastdata.com/press-releases/leading-ai-builders-massive-commitments-vast-powered-infrastructure,D,
+runware,pods,goal for 2027,1000,megawatts,2026-08-04,https://runware.ai/sonic-pods,D,"""Targeting 1 GW in 2027"""
+runware,pods,sites in talks,397,megawatts,2026-10-30,https://runware.ai/blog/runware-factory-sonic-pods-nvidia-dsx-pod,D,"""Site pipeline""; 1,200 within six months by the same post"
+runware,pods,built by the end of 2026,41,megawatts,2026-10-30,https://runware.ai/blog/runware-factory-sonic-pods-nvidia-dsx-pod,D,"41 pods ""being assembled by EOY"", counted at 1 megawatt each (our reading)"
+runware,pods,interest from outside,20,"megawatts, more than",2026-10-30,https://dataist.ai/news/runware-targets-30-mw-of-data-center-capacity-a-day-by-2028/,E,"""$1 billion"", relayed from TechCrunch; no signed amount given"
+runware,regions,live; under way; planned,1;1;5,regions on its map,2026-12-31,https://runware.ai/sonic-pods,B,
+wavespeedai,h3_price,passed on to the maker,10,"cents for a second of video, 768p",2026-12-31,https://wavespeed.ai/models/minimax/h3/text-to-video,B,Row fal8-pr-h3-ws
+wavespeedai,h3_price,"own engine, list price",8,"cents for a second of video, 768p",2026-12-31,https://wavespeed.ai/models/wavespeed-ai/minimax-h3/text-to-video,B,
+wavespeedai,h3_price,"own engine, standing sale",4,"cents for a second of video, 768p",2026-12-31,https://wavespeed.ai/models/wavespeed-ai/minimax-h3/text-to-video,B,
+decart,sale,"whole company, May 2026",4,billion dollars,2026-05-18,https://www.techtimes.com/articles/331388/20261124/amazon-decart-acquisition-reported-75b-buys-chip-software-founders-not-lucy-oasis-models.htm,E,Press; $3.96 billion by Forge (row fal8-fu-decart-c)
+decart,sale,"software and team only, November 2026",7.5,billion dollars,2026-11-23,https://www.techtimes.com/articles/331388/20261124/amazon-decart-acquisition-reported-75b-buys-chip-software-founders-not-lucy-oasis-models.htm,E,"Bloomberg, relayed; agreed, not closed; part of it is paid later over five years"
+deepgram,call_minute,language models,31,cents for a minute of a phone call,2026-04-13,https://meduzzen.com/blog/build-ai-voice-agent-backend/,C,"about 20 calls a minute, Groq and OpenAI"
+deepgram,call_minute,machines and phone line,20,cents for a minute of a phone call,2026-04-13,https://meduzzen.com/blog/build-ai-voice-agent-backend/,C,"Total about 62 cents by the customer, 50 to 70 in all"
+deepgram,call_minute,voice (ElevenLabs),10,cents for a minute of a phone call,2026-04-13,https://meduzzen.com/blog/build-ai-voice-agent-backend/,C,only sentences that are not recorded in advance
+deepgram,call_minute,listening (Deepgram),0.92,cents for a minute of a phone call,2026-04-13,https://meduzzen.com/blog/build-ai-voice-agent-backend/,C,"Total about 62 cents by the customer, 50 to 70 in all"
+deepgram,call_minute,second transcript for checks (AssemblyAI),0.35,cents for a minute of a phone call,2026-04-13,https://meduzzen.com/blog/build-ai-voice-agent-backend/,C,"Total about 62 cents by the customer, 50 to 70 in all"
+deepgram,places,speed,1,place among 65 offers,2026-12-31,https://artificialanalysis.ai/speech-to-text,B,Nova-3; our count
+deepgram,places,errors,28,place among 65 offers,2026-12-31,https://artificialanalysis.ai/speech-to-text,B,Nova-3; our count
+deepgram,places,price,41,place among 65 offers,2026-12-31,https://artificialanalysis.ai/speech-to-text,B,Nova-3; our count
+elevenlabs,delay,Flash v2.5,75;100;170,"milliseconds to the first sound; own figure, lowest and highest; measured outside",2026-12-31,https://artificialanalysis.ai/text-to-speech,B,Own figures (price page and documentation of 18 December 2026) leave out the network; outside: mean of 7 days
+elevenlabs,delay,v4 Turbo,100;100;203,"milliseconds to the first sound; own figure, lowest and highest; measured outside",2026-12-31,https://artificialanalysis.ai/text-to-speech,B,Own figures (price page and documentation of 18 December 2026) leave out the network; outside: mean of 7 days
+elevenlabs,delay,v3 Conversational,165;280;315,"milliseconds to the first sound; own figure, lowest and highest; measured outside",2026-12-31,https://artificialanalysis.ai/text-to-speech,B,Own figures (price page and documentation of 18 December 2026) leave out the network; outside: mean of 7 days

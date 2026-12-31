@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 215" width="960" height="215" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">One forgotten key, 136 days later</title>
+<desc id="d">Administrator&#x27;s key in a public file: 2026-05-27 18:53; Key used by the attacker: 2026-10-10 21:13; Poisoned package 1.107.0 on PyPI: 2026-10-21 11:39; An outsider reports it: 2026-10-21 12:06; The company begins to act: 2026-10-21 13:02; Off PyPI: 2026-10-21 13:23; Container images off: 2026-10-21 14:20</desc>
+<defs></defs>
+<rect width="960" height="215" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >One forgotten key, 136 days later</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >The attack on LiteLLM of October 2026</text>
+<path d="M28.0,88.0 L765.2,88.0" fill="none" stroke="#e4e6ea" stroke-width="3" stroke-linejoin="round" />
+<circle cx="35.0" cy="88.0" r="7" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="28.0" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >27 May</text>
+<text x="28.0" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >A key with full rights lands</text>
+<text x="28.0" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >in a public file. Noticed</text>
+<text x="28.0" y="166.0" font-size="12.5" fill="#555555" text-anchor="start" >after hours, not withdrawn</text>
+<circle cx="215.8" cy="88.0" r="7" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="208.8" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >10 Oct</text>
+<text x="208.8" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >An attacker uses the key</text>
+<circle cx="396.6" cy="88.0" r="7" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="389.6" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >21 Oct, 11:39</text>
+<text x="389.6" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >The official package</text>
+<text x="389.6" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >carries malware</text>
+<circle cx="577.4" cy="88.0" r="7" fill="#a9a9a9" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="570.4" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >21 Oct, 12:06</text>
+<text x="570.4" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >An outsider reports it</text>
+<circle cx="758.2" cy="88.0" r="7" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="751.2" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >21 Oct, 13:23</text>
+<text x="751.2" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >Package removed after</text>
+<text x="751.2" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >103 minutes</text>
+<text x="28.0" y="203.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: LiteLLM, report of 23 October 2026, grade C. Times in UTC.</text>
+</svg>
