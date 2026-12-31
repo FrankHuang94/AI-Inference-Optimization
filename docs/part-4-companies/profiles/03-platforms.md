@@ -72,7 +72,7 @@ This page covers FriendliAI, Novita AI, Cloudflare, Hugging Face, Runpod and Ver
 
 **Offer and price.** Chips by the hour on machines of Amazon, Google or Microsoft: an H200 for [$5.00](https://huggingface.co/docs/inference-endpoints/pricing). Or requests to outside sellers at their price, without a cut.
 
-**Software.** Its engine TGI has had [only repairs](../../part-3-frameworks/case-studies/03-huggingface-tgi-maintenance.md) since December 2025. Of 125 text models in its catalog 97 can run on vLLM and none on TGI. Since November 2026 its router is OpenRouter's.
+**Software.** Its engine TGI has had [only repairs](../../part-3-frameworks/case-studies/03-tgi-maintenance.md) since December 2025. Of 125 text models in its catalog 97 can run on vLLM and none on TGI. Since November 2026 its router is OpenRouter's.
 
 ![Six dates of a year of letting go: engine into maintenance in December 2025, the llama.cpp team joins in February, a break-in in July, the sale to NVIDIA signed in September, the router handed to OpenRouter in November, Brussels takes the case in December 2026.](../../assets/svg/plat-huggingface.svg)
 
@@ -124,7 +124,7 @@ This page covers FriendliAI, Novita AI, Cloudflare, Hugging Face, Runpod and Ver
 
 - [Thirty-five short profiles](README.md) · [OpenRouter](../deep-dives/openrouter.md) · [CoreWeave and other clouds](02-clouds.md)
 - [Serverless platforms compared](../comparisons/02-serverless-platforms.md) · [Baseten, Fireworks and Together](../comparisons/01-baseten-fireworks-together.md)
-- [What happened to TGI](../../part-3-frameworks/case-studies/03-huggingface-tgi-maintenance.md)
+- [What happened to TGI](../../part-3-frameworks/case-studies/03-tgi-maintenance.md)
 
 ## Sources
 

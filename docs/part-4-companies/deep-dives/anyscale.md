@@ -112,7 +112,7 @@ All three sums are right (`scripts/calc/anyscale_case.py`). The post names one c
 
 ## Pricing
 
-Tokens came back on 15 December 2026, after more than two years. On the marketplace OpenRouter its DeepSeek V4.1 Flash is the 24th cheapest of 72 offers. The first service had started in September 2023 at $1 for a million tokens and closed in August 2024. We found no published reason. Prices had fallen below cost by then ([page 4.0](../4.00-industry-history.md)).
+Tokens came back on 15 December 2026, after more than two years. On the marketplace OpenRouter its DeepSeek V4.1 Flash is the 24th cheapest of 72 offers. The first service had started in September 2023 at $1 for a million tokens and closed in August 2024. We found no published reason. Prices had fallen below cost by then ([page 4.0](../4.00-history.md)).
 
 ## Revenue
 

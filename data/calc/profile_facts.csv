@@ -252,3 +252,9 @@ red_hat,life,Free vLLM,14,days,2026-12-31,https://pypi.org/project/vllm/,A,"Midd
 red_hat,life,"Red Hat, a normal version",213,days,2026-12-31,https://access.redhat.com/support/policy/updates/rhaii,B,7 months
 red_hat,life,"NVIDIA, production branch",274,days,2026-12-31,https://docs.nvidia.com/ai-enterprise/lifecycle/latest/application-software.html,B,9 months
 red_hat,life,"Red Hat, a chosen version",548,days,2026-12-31,https://access.redhat.com/support/policy/updates/rhaii,B,18 months
+musmith,cost,cheapest of six models on GB300,655,chip-hours; 4 days,2026-12-01,https://arxiv.org/abs/2612.02898,C,Engines written by Claude Code with Claude Opus 5.5; days range from 4 to 22 over the six models
+musmith,cost,dearest of six models on GB300,7971,chip-hours; 22 days,2026-12-01,https://arxiv.org/abs/2612.02898,C,Engines written by Claude Code with Claude Opus 5.5; days range from 4 to 22 over the six models
+musmith,cost,one small model on an A100,138,chip-hours,2026-12-01,https://arxiv.org/abs/2612.02898,C,Engines written by Claude Code with Claude Opus 5.5; days range from 4 to 22 over the six models
+replicate,sale,last value,350,million US dollars,2023-12-05,https://latent.space/wiki/companies/replicate/,E,Press; the company gave no value
+replicate,sale,money put in,57.8,million US dollars,2023-12-05,https://www.sec.gov/Archives/edgar/data/1984806/000198480623000001/xslFormDX01/primary_doc.xml,E,"5.3 + 12.5 + 40.0; the last by Form D (A), the first two by press (E)"
+replicate,sale,price of the sale,57.4,million US dollars,2025-12-01,https://d18rn0p25nwr6d.cloudfront.net/CIK-0001477333/21022618-435a-4199-bb2f-ae4ff7bd8f78.html,A,"44.4 at closing, 9.5 held back, 3.5 of unpaid bills"
