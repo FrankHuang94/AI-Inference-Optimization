@@ -99,7 +99,7 @@
 - [4.3.1 Baseten](../deep-dives/baseten.md), [4.3.2 Fireworks AI](../deep-dives/fireworks-ai.md), [4.3.3 Together AI](../deep-dives/together-ai.md), [4.3.6 DeepInfra](../deep-dives/deepinfra.md)
 - [2.19.10 同一个模型，不同的答案](../../part-2-techniques/case-studies/10-same-model-different-answers.md)
 - [4.5.4 私有引擎对开源引擎](04-private-vs-open-engines.md)
-- [5.4 商业模式](../../../docs/part-5-economics/5.4-business-models.md)
+- [5.4 商业模式](../../part-5-economics/5.4-business-models.md)
 
 ## 来源（保留原文）
 

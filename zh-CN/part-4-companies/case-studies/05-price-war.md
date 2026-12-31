@@ -74,7 +74,7 @@
 
 **图 5. 价格相同、写出速度相同时，较新的芯片赚的钱是十二倍。** 来源：我们的计算，`scripts/calc/price_war.py`，2026 年 12 月。
 
-六天后，另一些免费程序在同样的 B200 上完成的工作略多一些（[第 5.1 页](../../../docs/part-5-economics/5.1-cost-per-token.md)）。
+六天后，另一些免费程序在同样的 B200 上完成的工作略多一些（[第 5.1 页](../../part-5-economics/5.1-cost-per-token.md)）。
 
 | 一块芯片的一小时。十分之九的用户得到约每秒 150 词元或更多 | B200 | H200 |
 |---|---|---|
@@ -110,7 +110,7 @@
 - [4.3.16 OpenRouter（外卡）](../deep-dives/openrouter.md), the shop of the third round
 - [4.3.6 DeepInfra](../deep-dives/deepinfra.md) 与 [4.5.1 Baseten、Fireworks 与 Together](../comparisons/01-baseten-fireworks-together.md)
 - [4.3.15 硅基流动（SiliconFlow）](../deep-dives/siliconflow.md), with public books
-- [5.2 价格的变迁](../../../docs/part-5-economics/5.2-prices.md)
+- [5.2 价格的变迁](../../part-5-economics/5.2-prices.md)
 
 ## 来源（保留原文）
 

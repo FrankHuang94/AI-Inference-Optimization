@@ -180,7 +180,7 @@ NVIDIA 不出售答案，所以其他公司页面上的外部测试不适用。�
 - [3.3 NVIDIA TensorRT-LLM](../../part-3-frameworks/deep-dives/3.03-tensorrt-llm.md), [3.4 NVIDIA Dynamo](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md), [3.19.4 芯片公司为何把软件送出去：TensorRT-LLM 与 Dynamo](../../part-3-frameworks/case-studies/04-nvidia-opens-software.md)
 - [4.6.4 芯片公司为何收购推理软件公司](../case-studies/04-chip-makers-buy-software.md), [4.8 交易](../4.08-deals.md)
 - [3.18 一章讲完硬件](../../part-3-frameworks/3.18-hardware.md)
-- [6.3 通往 2030 年的几种情景](../../../docs/part-6-synthesis/6.3-scenarios.md)
+- [6.3 通往 2030 年的几种情景](../../part-6-synthesis/6.3-scenarios.md)
 
 ## 来源（保留原文）
 

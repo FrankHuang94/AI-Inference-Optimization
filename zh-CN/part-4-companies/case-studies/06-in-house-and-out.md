@@ -86,7 +86,7 @@
 - [4.7 大公司的自有团队](../4.07-in-house-teams.md) · [4.5.4 私有引擎对开源引擎](../comparisons/04-private-vs-open-engines.md)
 - [4.3.1 Baseten](../deep-dives/baseten.md) · [4.4.2 大型云与 GPU 云：六家短简介](../profiles/02-clouds.md)
 - [2.19.8 一个生产团队更换引擎：Superhuman](../../part-2-techniques/case-studies/08-engine-migration.md)
-- [5.6 自建、租用还是买词元](../../../docs/part-5-economics/5.6-build-rent-buy.md)
+- [5.6 自建、租用还是买词元](../../part-5-economics/5.6-build-rent-buy.md)
 
 ## 来源（保留原文）
 

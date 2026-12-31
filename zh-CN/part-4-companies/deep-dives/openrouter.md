@@ -193,7 +193,7 @@ OpenRouter 公布了自己的盈亏平衡点。服务器每月 200 美元时，[
 - [3.11 编排与路由](../../part-3-frameworks/layers/3.11-orchestration-routing.md) 与 [2.12 模型路由、级联与小模型](../../part-2-techniques/cards/2.12-model-routing-cascades.md)
 - [4.6.5 一场价格战](../case-studies/05-price-war.md), with prices from its shelves
 - [4.1 市场地图与十二个类别简介](../4.01-market-map.md#7-routing-and-orchestration)
-- [5.5 需求：推理变便宜，账单会变大吗？](../../../docs/part-5-economics/5.5-demand.md)
+- [5.5 需求：推理变便宜，账单会变大吗？](../../part-5-economics/5.5-demand.md)
 
 ## 来源（保留原文）
 

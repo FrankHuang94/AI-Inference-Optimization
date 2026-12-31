@@ -153,21 +153,21 @@
 
 | 页 | 标题 | 回答什么 | 分钟 |
 |---|---|---|---|
-| 5.1 | [从第一性原理看每个词元的成本](../docs/part-5-economics/5.1-cost-per-token.md)（英文） | 生产一个词元要花多少钱，众多输入里哪些重要？ | 11 |
-| 5.2 | [价格的变迁](../docs/part-5-economics/5.2-prices.md)（英文） | 词元便宜得有多快，其中多少来自更便宜的计算？ | 15 |
-| 5.3 | [利润去了哪里](../docs/part-5-economics/5.3-margins.md)（英文） | 客户为 AI 答案付的一美元里，谁留下多少？ | 12 |
-| 5.4 | [商业模式](../docs/part-5-economics/5.4-business-models.md)（英文） | 公司如何为推理收费，每种方式赚什么，又如何失败？ | 10 |
-| 5.5 | [需求：推理变便宜，账单会变大吗？](../docs/part-5-economics/5.5-demand.md)（英文） | 智能体、长思考和下跌的价格：买家最后花得更多还是更少？ | 12 |
-| 5.6 | [自建、租用还是买词元](../docs/part-5-economics/5.6-build-rent-buy.md)（英文） | 什么时候自己运行模型比买它的词元更划算？ | 13 |
+| 5.1 | [从第一性原理看每个词元的成本](part-5-economics/5.1-cost-per-token.md) | 生产一个词元要花多少钱，众多输入里哪些重要？ | 11 |
+| 5.2 | [价格的变迁](part-5-economics/5.2-prices.md) | 词元便宜得有多快，其中多少来自更便宜的计算？ | 15 |
+| 5.3 | [利润去了哪里](part-5-economics/5.3-margins.md) | 客户为 AI 答案付的一美元里，谁留下多少？ | 12 |
+| 5.4 | [商业模式](part-5-economics/5.4-business-models.md) | 公司如何为推理收费，每种方式赚什么，又如何失败？ | 10 |
+| 5.5 | [需求：推理变便宜，账单会变大吗？](part-5-economics/5.5-demand.md) | 智能体、长思考和下跌的价格：买家最后花得更多还是更少？ | 12 |
+| 5.6 | [自建、租用还是买词元](part-5-economics/5.6-build-rent-buy.md) | 什么时候自己运行模型比买它的词元更划算？ | 13 |
 
 ## 第六部分：综合
 
 | 页 | 标题 | 回答什么 | 分钟 |
 |---|---|---|---|
-| 6.1 | [哪一层拿走价值？](../docs/part-6-synthesis/6.1-value-capture.md)（英文） | 推理的哪一层留住了钱，芯片行业对此有什么启发？ | 14 |
-| 6.2 | [由 AI 编写的优化会改变什么](../docs/part-6-synthesis/6.2-ai-written-optimization.md)（英文） | 如果 AI 自己就能写高速推理代码，以优化为产品的公司会怎样？ | 15 |
-| 6.3 | [通往 2030 年的几种情景](../docs/part-6-synthesis/6.3-scenarios.md)（英文） | 2030 年的推理生意会是什么样，哪些迹象会提前显现？ | 15 |
-| 6.4 | [一百个尽职调查问题](../docs/part-6-synthesis/6.4-diligence-questions.md)（英文） | 想了解这个领域的一家公司，该问什么？ | 15 |
+| 6.1 | [哪一层拿走价值？](part-6-synthesis/6.1-value-capture.md) | 推理的哪一层留住了钱，芯片行业对此有什么启发？ | 14 |
+| 6.2 | [由 AI 编写的优化会改变什么](part-6-synthesis/6.2-ai-written-optimization.md) | 如果 AI 自己就能写高速推理代码，以优化为产品的公司会怎样？ | 15 |
+| 6.3 | [通往 2030 年的几种情景](part-6-synthesis/6.3-scenarios.md) | 2030 年的推理生意会是什么样，哪些迹象会提前显现？ | 15 |
+| 6.4 | [一百个尽职调查问题](part-6-synthesis/6.4-diligence-questions.md) | 想了解这个领域的一家公司，该问什么？ | 15 |
 | 6.5 | [一页纸上的九个答案](part-6-synthesis/6.5-nine-answers.md) | 这个库用一刻钟讲完是什么意思，又有多大把握？ | 13 |
 
 ## 参考

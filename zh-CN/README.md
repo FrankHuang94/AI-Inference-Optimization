@@ -31,7 +31,7 @@
 | 一刻钟 | [一页纸上的九个答案](part-6-synthesis/6.5-nine-answers.md) |
 | 半小时、一个晚上或一个周末 | [快速通道](reference/fast-path.md)：三条逐级加深的路线 |
 | 一个问题 | [按问题列出的所有页面](contents.md)，附阅读时间 |
-| 明天有个会 | [对话指南](../docs/reference/conversation-guide.md)，以及可以向一家公司提的[一百个问题](../docs/part-6-synthesis/6.4-diligence-questions.md) |
+| 明天有个会 | [对话指南](../docs/reference/conversation-guide.md)，以及可以向一家公司提的[一百个问题](part-6-synthesis/6.4-diligence-questions.md) |
 | 一个不认识的词 | [术语表](../docs/reference/glossary.md) |
 
 刚接触这个主题？先读[一页总图](part-0-start-here/0.1-one-page-map.md)和[一个请求的一生](part-0-start-here/0.2-life-of-one-request.md)，再读九个答案。

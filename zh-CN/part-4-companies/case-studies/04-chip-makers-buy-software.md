@@ -85,7 +85,7 @@
 
 - [4.3.14 NVIDIA 的推理软件](../deep-dives/nvidia.md) · [4.3.10 Modular](../deep-dives/modular.md) · [4.6.3 编译器创业公司](03-compiler-startups.md) · [4.8 交易](../4.08-deals.md)
 - [3.19.4 芯片公司为何把软件送出去：TensorRT-LLM 与 Dynamo](../../part-3-frameworks/case-studies/04-nvidia-opens-software.md) · [3.19.6 每出一个新模型就重新拉开的差距：AMD 的软件](../../part-3-frameworks/case-studies/06-rocm-amd.md)
-- [6.1 哪一层拿走价值？](../../../docs/part-6-synthesis/6.1-value-capture.md)
+- [6.1 哪一层拿走价值？](../../part-6-synthesis/6.1-value-capture.md)
 
 ## 来源（保留原文）
 

@@ -100,7 +100,7 @@
 
 - [4.3.1 Baseten](../deep-dives/baseten.md), [4.3.2 Fireworks AI](../deep-dives/fireworks-ai.md), [4.3.3 Together AI](../deep-dives/together-ai.md), [4.3.4 Modal](../deep-dives/modal.md), [4.3.5 fal](../deep-dives/fal.md)
 - [4.5.1 Baseten、Fireworks 与 Together](../comparisons/01-baseten-fireworks-together.md), [4.6.5 一场价格战](05-price-war.md), [4.0 这个行业如何形成](../4.00-history.md)
-- [5.3 利润去了哪里](../../../docs/part-5-economics/5.3-margins.md)
+- [5.3 利润去了哪里](../../part-5-economics/5.3-margins.md)
 
 ## 来源（保留原文）
 

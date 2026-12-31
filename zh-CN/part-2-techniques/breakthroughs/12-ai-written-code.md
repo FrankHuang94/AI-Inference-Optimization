@@ -116,7 +116,7 @@ Massalin 的程序起初*证明*每个候选者，每秒处理 40 个。后来�
 - [2.1 内核、编译器与图优化](../cards/2.01-kernels-compilers-graph.md)
 - [2.18.3 FlashAttention](03-flashattention.md), written by hand
 - [2.19.9 当优化出错：三个基础设施故障](../case-studies/09-when-optimization-goes-wrong.md)
-- [6.2 由 AI 编写的优化会改变什么](../../../docs/part-6-synthesis/6.2-ai-written-optimization.md)
+- [6.2 由 AI 编写的优化会改变什么](../../part-6-synthesis/6.2-ai-written-optimization.md)
 
 ## 来源（保留原文）
 

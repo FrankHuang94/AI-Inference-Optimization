@@ -95,7 +95,7 @@
 - [4.7 大公司的自有团队](../4.07-in-house-teams.md) · [4.3.2 Fireworks AI](../deep-dives/fireworks-ai.md) · [4.3.3 Together AI](../deep-dives/together-ai.md)
 - [2.16 由 AI 编写的推理软件](../../part-2-techniques/cards/2.16-ai-written-inference.md) · [3.1 vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md)
 - [4.5.3 vLLM 与 Inferact，SGLang 与 RadixArk](03-inferact-radixark.md)
-- [6.2 由 AI 编写的优化会改变什么](../../../docs/part-6-synthesis/6.2-ai-written-optimization.md)
+- [6.2 由 AI 编写的优化会改变什么](../../part-6-synthesis/6.2-ai-written-optimization.md)
 
 ## 来源（保留原文）
 

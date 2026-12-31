@@ -139,7 +139,7 @@ OpenAI 在一页上展示了全部三步。
 - [2.18.7 RadixAttention 与缓存词元的价格](../breakthroughs/07-radixattention.md)
 - [2.19.6 编程智能体的流量：52 个人的智能体到底发送了什么](06-coding-agent-traffic.md)
 - [2.19.2 DeepSeek：V3/R1 推理系统及其账目复算](02-deepseek-inference-system.md)
-- [5.2 价格的变迁](../../../docs/part-5-economics/5.2-prices.md)
+- [5.2 价格的变迁](../../part-5-economics/5.2-prices.md)
 
 ## 来源（保留原文）
 
