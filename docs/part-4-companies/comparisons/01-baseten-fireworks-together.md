@@ -51,7 +51,7 @@ Even *training* follows one list. Baseten and Fireworks sell it for three models
 | The same test, answers right | 95.8% | **99.5%** | 98.5% | B |
 | [Hard questions](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), one model that all three sold, points behind the best seller, December 2025 | 4.7, through a marketplace | 1.1, own service | **0.1**, own service | B |
 | [Orders to tools](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md) in the right form, Kimi K3.1 Pro, late 2026, test by the model's maker | 98.0% | 98.6% | **99.8%** | C |
-| [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), half an hour on 31 December 2026, one model, 71 offers | Best tier 12th by speed, cheapest 58th by price | **3rd** by speed, **3rd** by price, with two different tiers | 13th by speed, 11th by price | B, the price A |
+| [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), half an hour on 31 December 2026, one model, 71 offers | Best tier 12th by speed, cheapest 58th by price | **3rd** by speed, **3rd** by price, with two different tiers | 13th by speed, 10th by price (level with three others), with two different tiers | B, the price A |
 
 In the first test Baseten was quickest and had the fewest right answers of the three. Together leads with hard questions and orders to tools, by little. On hard questions a gap below about four points [means nothing certain](../../part-2-techniques/case-studies/10-same-model-different-answers.md). With orders to tools all three are above the maker's own 97.2%. The one large gap is in the first test: Fireworks took about six times as long as Baseten for a typical short answer. That is one model in one test.
 

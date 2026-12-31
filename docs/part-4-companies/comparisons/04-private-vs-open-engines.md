@@ -6,14 +6,14 @@
 
 - **The private side wins nearly every published test, and it nearly always runs the test itself.** Of 40 comparisons since 2023 the seller or maker ran 31 alone. Five more set such a run beside public ones.
 - **By how much:** on the same chips the middle of the highest claims was 4 times in 2023 and 2024, and 1.9 times since, or 2.2 without the two runs in which vLLM met vLLM.
-- **Only two closed products were run by a neutral party.** TileRT did 1% to 16% more work than SGLang at normal speeds and 1.7 to 2.3 times at high ones, with the free vLLM on its reading chips. OpenAI's kernels, inside a copy of vLLM, did 1.4 to 6.2 times the best public run, but without code or a record of the run.
+- **Only two closed products were run by a neutral party.** TileRT, with the free vLLM on its reading chips, was level with SGLang at up to 300 tokens a second for each user. At 350 to 442 it did 1.2 to 2.4 times the work. OpenAI's kernels, inside a copy of vLLM, did 1.4 to 6.2 times the best public run, but without code or a record of the run.
 - **The audited contest does not help.** The one paid product in it ran vLLM itself.
 - **For how long:** three leads were matched after 18 to 73 days. For four others we can only date when the open engine got the same feature, after 107 to 347 days.
 - **Most comparisons cannot be checked.** Only 11 of 40 name the version of the open engine.
 
 *Private* means: outsiders cannot run the engine from public code. *Open* means vLLM, SGLang or TensorRT-LLM.
 
-(Conflict note: Anthropic made the author of this page. Anthropic runs a private engine and has published no comparison. Two of the forty comparisons, µSmith and Together's compiler, were made with Claude Code and Claude Opus 5.5. OpenAI, one of the engine makers here, is a rival of Anthropic. NVIDIA, co-author of µSmith, has [invested in Anthropic](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation). The coding sessions of InferenceX are recorded from Claude Code, a tool of Anthropic. Other models answered them here.)
+(Conflict note: Anthropic made the author of this page. Anthropic runs a private engine and has published no comparison. Two of the forty comparisons, µSmith and Together's compiler, were made with Claude Code and Claude Opus 5.5. OpenAI, one of the engine makers here, is a rival of Anthropic. NVIDIA, co-author of µSmith, has [invested in Anthropic](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation). The coding sessions of InferenceX are recorded from Claude Code, a tool of Anthropic, which [added two functions](https://inferencex.semianalysis.com/blog/brief-overview-of-agentic-workloads) to it for this purpose. Other models answered them here.)
 
 ## Side by side
 
@@ -21,7 +21,7 @@
 |---|---|---|
 | Who has one | Fireworks, Together, FriendliAI, OpenAI, Google, Anthropic, Amazon and others | Everybody |
 | Speed for one user | Often ahead for months | Catches up |
-| Work of a full machine | Little ahead in the one neutral test, at speeds up to 350 tokens a second for each user | Nearly level |
+| Work of a full machine | In the one neutral test level at up to 300 tokens a second for each user, ahead above that | Level at normal speeds |
 | A new model | When the owner's team is ready | Often on the first day ([case 3.19.5](../../part-3-frameworks/case-studies/05-day-zero-support.md)) |
 | Upkeep | The owner pays for everything | Shared with rivals and chip makers |
 | Can outsiders check it? | No | Yes |
@@ -34,19 +34,19 @@
 
 ## What the tests say
 
-**The nearest thing to a neutral test is little more than a week old.** TileRT is a closed engine of the team Tile-AI. In December 2026 InferenceX ran it on a rack of NVIDIA GB300, one day before SGLang on the same kind of rack, with the same model and the same guesser, a small model that proposes the next words. Some of the chips only read the question, the others only write the answer. **On TileRT's side only the writing chips ran TileRT.** The reading chips ran the [free vLLM](https://raw.githubusercontent.com/SemiAnalysisAI/InferenceX/main/inferencex-e2e/benchmarks/multi_node/srt-slurm-recipes/dsv41flash/tilert/gb300-fp4/agentx/disagg-dyn-variants.yaml), by the recipe. So this is a test of a closed half.
+**The nearest thing to a neutral test is little more than a week old.** TileRT is a closed engine of the team Tile-AI. In December 2026 InferenceX ran it on a rack of NVIDIA GB300, one day before SGLang on the same kind of rack, with the same model and the same guesser, a small model that proposes the next words. Some of the chips only read the question, the others only write the answer. **On TileRT's side only the writing chips ran TileRT.** The reading chips ran the [free vLLM](https://raw.githubusercontent.com/SemiAnalysisAI/InferenceX/main/inferencex-e2e/benchmarks/multi_node/srt-slurm-recipes/dsv41flash/tilert/gb300-fp4/agentx/disagg-dyn-variants.yaml). So this is a test of a closed half.
 
-![Line of TileRT's work divided by SGLang's at equal speed for each user: 1.01 at 230 tokens a second, 1.04 at 250, 1.12 at 300, 1.16 at 350, 1.71 at 400, 2.34 at 442.](../../assets/charts/eng-tilert.svg)
+![Line of TileRT's work divided by SGLang's at equal speed for each user: 0.97 at 230 and 250 tokens a second, 1.02 at 300, 1.16 at 350, 1.64 at 400, 2.40 at 442.](../../assets/charts/eng-tilert.svg)
 
-**Figure 2. At normal speeds nearly level, at high ones about twice the work.** Source: InferenceX, 22 and 23 December 2026, DeepSeek V4.1 Flash, 4 bits, recorded coding sessions, our reading of both curves at equal speed, `data/calc/tilert_vs_open.csv`, grade B. Both sides had 32 writing chips; the number of reading chips differs, and on TileRT's side they ran vLLM.
+**Figure 2. At normal speeds level, at high ones up to 2.4 times the work.** Source: InferenceX, 22 and 23 December 2026, DeepSeek V4.1 Flash, 4 bits, recorded coding sessions, both sides at equal speed by the calculator of InferenceX, `data/calc/tilert_vs_open.csv`, grade B. At none of the six speeds did both sides have a run of their own, so the values lie on curves between runs. Both sides had 32 writing chips; the number of reading chips differs, and on TileRT's side they ran vLLM.
 
-**What the picture does not show.** Between 442 and 654 tokens a second for each user SGLang was not tested. Against vLLM's runs there, which do not split the work, TileRT did 5 to 8 times the work. Slower than 229 tokens a second TileRT was not tested. There SGLang has four runs, each with more work for each chip than any run of TileRT. And with a single user on the machine TileRT wrote 1,724 tokens a second with 28 chips, SGLang 1,370 with 8, so 1.26 times. With 12 chips it was 1.11 times.
+**What the picture does not show.** Between 442 and 654 tokens a second for each user SGLang's build of December was not tested. Two runs of its older build of November, on four chips without the split, did far less work there. Against vLLM's runs there, of November and December and also without the split, TileRT did 5 to 8 times the work. Slower than 229 tokens a second TileRT was not tested. There SGLang has four runs of December, each with more work for each chip than any run of TileRT. With a single user TileRT wrote 1,724 tokens a second on 28 chips and SGLang 1,370 on 8, so 1.26 times. On 12 chips it was 1.11.
 
 | Test | Private against open | Who ran it | Grade |
 |---|---|---|---|
 | MLPerf [5.1](https://raw.githubusercontent.com/mlcommons/inference_results_v5.1/main/summary_results.json) and [6.1](https://raw.githubusercontent.com/mlcommons/inference_results_v6.1/main/summary.csv), MangoBoost's paid product with vLLM inside, against vLLM, on eight AMD chips | 0.97 to 1.05. It says nothing about closed engines | Each side its own, rivals check | A |
 | MLPerf 6.1, AMD's own entry, against the best vLLM entry on the same chips. Not one of the forty: whether its engine is closed is not known | 1.03 | The same | A |
-| TileRT on the writing chips and vLLM on the reading ones, against SGLang on one rack | 1.01 to 2.34 | Neutral site | B |
+| TileRT on the writing chips and vLLM on the reading ones, against SGLang on one rack | 0.97 to 2.40 | Neutral site | B |
 | OpenAI's machine-written kernels and the best public run | 1.39 to 6.18 | Neutral site, but no code and no record of the run | B |
 | µSmith, engines written by Claude | 1.09 to 16; with the same layout on both sides 1.09 to 5.2 | [The authors](https://arxiv.org/abs/2612.02898), NVIDIA and Toronto | C |
 | Friendli against vLLM, October 2026 | 2.1 to 3.1 | The seller | D |
@@ -59,15 +59,15 @@
 
 An open engine alone does 1.46 times the work after 7 to 14 months on the same chip and model. That is the middle of [18 pairs](../../part-3-frameworks/3.15-comparison-guide.md) at InferenceX, all with two older models. They run from 0.35 to 2.06, and three did less. So a lead of 1.5 is worth about a year of the open side's normal progress (our reading).
 
-**Speed is not all.** A [neutral test](../../part-2-techniques/case-studies/10-same-model-different-answers.md) of October 2026 gave the fastest tier of LithosAI 73.3% of the reference for GLM-5.3, which it sells openly with 4 bits. Its normal tier got 98.1%. The open side has its own faults. In [Moonshot's test](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md) of November 2025 vLLM and SGLang got the form of a tool call right in 76% and 73% of cases with Kimi K2 0905, and in 87% and 96% with the newer Kimi K2 Thinking.
+**Speed is not all.** A [neutral test](../../part-2-techniques/case-studies/10-same-model-different-answers.md) of October 2026 gave the fastest tier of LithosAI 73.3% of the reference for GLM-5.3, which it sells openly with 4 bits. Its normal tier got 98.1%. In [Moonshot's test](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md) of November 2025 vLLM and SGLang got the form of a tool call right in 76% and 73% of cases with Kimi K2 0905, and in 87% and 96% with the newer Kimi K2 Thinking.
 
 ## Which one for which job
 
 | Job | Our reading |
 |---|---|
-| Many users, up to about 350 tokens a second for each | Open. The neutral gap is 1% to 16% |
-| More than 400 tokens a second for each of many users | Private or specialized. 1.7 to 2.3 times in the neutral pair |
-| One user alone at the highest speed | Test it. 1.26 times in the neutral pair with 28 chips against 8, and 1.11 with 12 |
+| Many users, up to about 300 tokens a second for each | Open. In the neutral pair both are level |
+| More than 400 tokens a second for each of many users | Private or specialized. 1.6 to 2.4 times in the neutral pair |
+| One user alone at the highest speed | Test it. 1.1 to 1.3 times in the neutral pair, on more chips |
 | Very short requests, such as search | Test it. [Perplexity's](https://www.perplexity.ai/hub/blog/fast-embeddings-on-gpus) own engine leads there, and not with long or full loads |
 | A model that is a week old | Open |
 | Buying tokens | The engine does not matter. Compare the tier, the price and the quality |

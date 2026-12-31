@@ -41,7 +41,7 @@
 
 | Question | vLLM | SGLang | Grade |
 |---|---|---|---|
-| More work for each chip on one server, 20 pairs of runs with different dates | Ahead in 11 | Ahead in 7 | A |
+| More work for each chip on one server, 20 pairs of runs, 17 of them with different dates | Ahead in 11 | Ahead in 7 | A |
 | The same with reading split from writing, 11 pairs | Ahead in 2 | Ahead in 7 | A |
 | Typical gap, whoever wins | 1.5 times on one server, 1.15 with the split | the same | A |
 | Days until the main code runs a new model, middle of ten | 3 | 7.5 | A |

@@ -59,7 +59,7 @@ $12,500 pays for nine A100 chips all month. At full load they could do 1.65 tril
 
 **Figure 4. Buying pays below 76% of busy hours, or below 25% to 38% against a machine reserved for years.** Source: AWS price page and price list, December 2026, grade A and B; "2–3× cheaper" when reserved, from Fin's study; our arithmetic. The joint post speaks of "round-the-clock reserved capacity", which points to the band. What it cost is not said.
 
-The 40% are for the whole group. If they held for a single model, it would work 46% of the time, or 15% to 23% against a reserved machine. The prices are of December 2026, a year after the claim. **The catch:** a model that sleeps needs up to minutes to wake. Salesforce recommends a call every 14 minutes to keep it awake. That costs at least 47% of the machine rented by the hour, perhaps more than the whole of it. The rules do not say how the time between two calls is billed.
+The post says "up to 40%", probably for the whole group (our reading). If it held for a single model, it would work 46% of the time, or 15% to 23% against a reserved machine. The prices are of December 2026, a year after the claim. **The catch:** a model that sleeps needs up to minutes to wake. Salesforce recommends a call every 14 minutes to keep it awake. That costs at least 47% of the machine rented by the hour, perhaps more than the whole of it. The rules do not say how the time between two calls is billed.
 
 ## What was not disclosed
 

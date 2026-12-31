@@ -40,7 +40,7 @@ def places():
         alt.append(f"{r['model']}: price {a[0]} of {a[1]}, speed {b[0]} of {b[1]}")
     ax.set_yticks(range(n), [r["model"] for r in reversed(q)]); ax.set_xlim(-.06, 1.06); ax.set_ylim(-.6, n - .4); ax.set_xticks([0, 1], ["first", "last"]); ax.grid(False)
     fig.legend(handles=[K.plt.Line2D([], [], marker="o", color=M, ls="", ms=9, label="by price of an agent's call"), K.plt.Line2D([], [], marker="D", color=N, ls="", ms=8, label="by speed of writing")], loc="upper left", bbox_to_anchor=(.02, .865), ncols=2, fontsize=10)
-    K.save(fig, "charts/modular-places.svg", "Source: OpenRouter, model pages, half an hour on 31 December 2026, between 03:37 and 04:08 UTC, our count, grade A. Offers that answered somebody in that time.", "Places of ModelRun on OpenRouter by price and by speed", "; ".join(alt))
+    K.save(fig, "charts/modular-places.svg", "Source: OpenRouter, model pages, half an hour on 31 December 2026, between 03:37 and 04:08 UTC, our count, grade A for prices and B for speeds. Offers that answered somebody in that time.", "Places of ModelRun on OpenRouter by price and by speed", "; ".join(alt))
 
 
 def volume():

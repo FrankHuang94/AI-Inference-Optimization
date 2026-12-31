@@ -28,7 +28,7 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 
 **Outside evidence.** Slow. Twelve of its models are measured. It is last with three, and first with two that partners run for it. With the nine that it runs itself four fifths of the rivals are faster. We found no test of the containers.
 
-**Trouble.** Nineteen [incidents](https://thirdpartyindex.com/vendors/runware) in ninety days, eight of them large (our count). Its own pages disagree on how many requests it has served: 10 billion or 20.
+**Trouble.** Nineteen [incidents](https://thirdpartyindex.com/vendors/runware) in ninety days, eight of them large by its own mark (count of Third Party Index). Its own pages disagree on how many requests it has served: 10 billion or 20.
 
 **Judgment.** A shop that wants to become a builder. **To watch in 2027:** how many containers stand and work.
 
@@ -46,7 +46,7 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 
 **Outside evidence.** Last with five of eight measured models. Its own version of MiniMax H3 is not in the test.
 
-**Trouble.** Two large [incidents](https://thirdpartyindex.com/vendors/wavespeedai) in ninety days (our count). It does not mark who runs a model.
+**Trouble.** Two [incidents](https://thirdpartyindex.com/vendors/wavespeedai) in ninety days that it calls large, of 22 minutes at most (count of Third Party Index). It does not mark who runs a model.
 
 **Judgment.** A good idea, given away early, brought the first customers. Any rival can use it, too. **To watch in 2027:** a neutral test of its own version of H3.
 
@@ -82,7 +82,7 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 
 **Outside evidence.** Its model Nova-3 is the fastest of 65 offers, 28th for errors and 41st for price. Its own voice stands 88th of 121 in the votes of listeners.
 
-**Trouble.** [Twenty incidents](https://thirdpartyindex.com/vendors/deepgram) in ninety days, four of them large (our count). Two hit the weak spot. Customers' own machines had trouble with the license server for two hours on 29 November 2026 and could not reach it for 14 minutes on 7 December. Amazon had written that moving to its chip gives "11 to 70 percent" more work for a dollar. In November the [post](https://aws.amazon.com/blogs/machine-learning/how-deepgram-optimized-voice-ai-at-scale-with-aws-trainium/) was changed "for accuracy", and the number is gone.
+**Trouble.** [Twenty incidents](https://thirdpartyindex.com/vendors/deepgram) in ninety days, four of them large by its own mark (count of Third Party Index). Two hit the weak spot. Customers' own machines had trouble with the license server for two hours on 29 November 2026 and could not reach it for 14 minutes on 7 December. Amazon had written that moving to its chip gives "11 to 70 percent" more work for a dollar. In November the [post](https://aws.amazon.com/blogs/machine-learning/how-deepgram-optimized-voice-ai-at-scale-with-aws-trainium/) was changed "for accuracy", and the number is gone.
 
 **Judgment.** Speed on cheap cards, in a trade in which open models catch up. **To watch in 2027:** whether Daily closes, and whether the Trainium number returns with a baseline.
 
@@ -100,7 +100,7 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 
 **Outside evidence.** Listeners voted two of its voices 5th and 6th of 121. Its cheap fast one, Flash v2.5, came 71st, and version 3 Conversational 22nd. No other offer was both as good and as fast as its v4 Turbo. Its transcription has the second-fewest errors of 65.
 
-**Trouble.** Forty-eight [incidents](https://thirdpartyindex.com/vendors/elevenlabs) in ninety days, seventeen of them large (our count). In May 2026 journalists, narrators and voice actors filed a [proposed class action](https://www.loevy.com/wp-content/uploads/2026/05/Eleven-Labs-BIPA-Complaint.pdf) in Illinois. They say that ElevenLabs used their voices for training without consent. Similar suits name Amazon, Google and Microsoft ([press](https://capitolnewsillinois.com/news/tech-giants-sued-over-stealing-voices-of-well-known-journalists-voice-actors-to-train-ai/), grade E). Nothing is decided.
+**Trouble.** Forty-eight [incidents](https://thirdpartyindex.com/vendors/elevenlabs) in ninety days, seventeen of them large by its own mark (count of Third Party Index). In May 2026 journalists, narrators and voice actors filed a [proposed class action](https://www.loevy.com/wp-content/uploads/2026/05/Eleven-Labs-BIPA-Complaint.pdf) in Illinois. They say that ElevenLabs used their voices for training without consent. Similar suits name Amazon, Google and Microsoft ([press](https://capitolnewsillinois.com/news/tech-giants-sued-over-stealing-voices-of-well-known-journalists-voice-actors-to-train-ai/), grade E). Nothing is decided.
 
 **Judgment.** The best-loved voices, at falling prices, with rivals close behind at half the price. **To watch in 2027:** whether the outside delay comes down to the advertised one.
 

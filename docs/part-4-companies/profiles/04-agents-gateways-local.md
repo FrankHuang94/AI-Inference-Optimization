@@ -29,7 +29,7 @@ The larger firms of the same trades have their own pages: [Modal](../deep-dives/
 
 **Outside evidence.** One [neutral test](https://aimultiple.com/ai-agent-sandbox) of December 2026: a room starts in 0.48 seconds in the typical case, and one build job took 97 seconds, eighth of eleven sellers. With 100 rooms asked for at once a room took 1.33 seconds, twice as long as at Modal ([ComputeSDK](https://www.computesdk.com/benchmarks/sandboxes/burst-tti), grade C). A [study of the walls](https://arxiv.org/abs/2606.08433) found that none of 28 probes told a guest anything about the host.
 
-**Trouble.** On 24 June 2026 the whole service was [down for 29 minutes](https://status.e2b.dev/incidents/01KVYDD98RNPD48XQ9RREZFPN3/write-up). In January a failed update had stopped new rooms for 23. A [hole in its Python package](https://intel.aikido.dev/cve/AIKIDO-2026-11070), closed in June, let a prepared text run commands inside a room.
+**Trouble.** On 24 June 2026 the whole service was [down for 29 minutes](https://status.e2b.dev/incidents/01KVYDD98RNPD48XQ9RREZFPN3/write-up). In January a failed update had stopped new rooms for 23. A [hole in its Python package](https://intel.aikido.dev/cve/AIKIDO-2026-11070), closed in April and made public in June, let a prepared text run commands inside a room.
 
 **Judgment.** The largest count of rooms that we found, behind a wall that is free for everybody. **To watch in 2027:** whether the ready-made free version gets a second machine back.
 

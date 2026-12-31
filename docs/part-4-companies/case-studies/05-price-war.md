@@ -6,9 +6,9 @@
 
 - **Of fourteen sellers of 2023, three have done the same thing on their own without a break:** Fireworks, Together and DeepInfra. Five were bought later or emptied by a license, a sixth belonged to Databricks already. Two left the trade and came back in 2026.
 - **We found nobody who names the price as the reason.** The cheapest that took money lives, and so does the dearest.
-- **Four Chinese sellers have opened their books, and they disagree.** Of 100 yuan of sales *through its interface* Zhipu kept 76 in 2022, lost 12 after the price cuts of 2024 and kept 25 in the first half of 2026. SiliconFlow's cloud spent 219 for every 100 that it took in. MiniMax's platform kept 69.
+- **Four Chinese sellers have opened their books, and they disagree.** Of 100 yuan of sales *through its interface* Zhipu kept 76 in 2022, lost 12 after the price cuts of 2024 and kept 25 in the first half of 2026. SiliconFlow's cloud spent 219 for every 100 that it took in during 2025. MiniMax's platform kept 69 in nine months of 2025.
 - **The newest round is the largest:** 48 sellers of one model in December 2026, at prices that lie 44 times apart for one call of an agent.
-- **The price list does not decide who earns. The chip does.** By our calculation one full hour of a newer chip brings $17 at the maker's price in its cheap hours and $34 in its dear ones. An older chip brings $1.40 and $2.80, at the same speed for the user.
+- **The price list does not decide who earns. The chip does.** By our calculation one full hour of a newer chip brings $17 at the maker's price in its cheap hours and $34 in its dear ones. An older chip brings $1.40 and $2.81, at the same speed for the user.
 
 (Conflict note: Anthropic made the author of this page. Its own models are closed and are not part of this price war. It shares investors with several of the sellers named here. Amazon, owner of one of the fourteen sellers, holds a part of Anthropic and resells Claude. DeepInfra [resells Claude](../deep-dives/deepinfra.md), too. The coding sessions of the benchmark InferenceX, used below, are recorded from Claude Code, a tool of Anthropic. Another model answered them.)
 
@@ -39,7 +39,7 @@ The company names the reason itself, for 2023 as for 2024: competition and its o
 | SiliconFlow, public cloud | Those of others | Minus 271.6 in 2024 | Minus 119.0 in 2025 | A |
 | PPIO, cloud on idle chips | Those of others | Not given | Minus 10.7 in 2025 | E |
 
-The two that sell models of others, as this page is about, paid more for computing than they took in. The two makers kept a part, before research and staff. As whole firms Zhipu and MiniMax lost several times their sales. Four firms are no rule.
+The two that sell models of others, as this page is about, paid more for computing than they took in. The two makers kept a part, before research and staff. As whole firms [Zhipu](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101539.pdf) and [MiniMax](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf) lost 2.2 and 3.1 times their sales in the first half of 2026.
 
 **Round three, December 2026.** On 14 December DeepSeek published a new version of its small model, V4.1 Flash 1214. Seventeen days later 48 sellers offered it. To compare them we price one call of a coding agent: 94,000 tokens read, 91% of them already stored, and 1,000 written.
 
@@ -80,18 +80,15 @@ Half of all requests go to offers at 0.14 cents a call or less. The dearest quar
 | Rent | $4.89 | $3.49 |
 | Share of the hour in which the chip must be busy, cheap hours | 28% | More than 100% |
 
-Both chips are priced with the same text, the mix of the B200 test. The newer chip costs 1.4 times as much to rent and does 12 times the work. It can calculate with 4-bit numbers, and the older one cannot. The gap depends on the speed. If a third less speed is enough, 104 tokens a second, the older chip does nearly twice as much and brings $2.61 and $5.22. Then it covers its rent in the dear hours.
+Both chips are priced with the same text, the mix of the B200 test. (The older one was tested with a little more stored text. With that it would bring $1.07.) The newer chip costs 1.4 times as much to rent and does 12 times the work. It can calculate with 4-bit numbers, and the older one cannot. The gap depends on the speed. If a third less speed is enough, 104 tokens a second (on 4 chips), the older chip does nearly twice as much and brings $2.61 and $5.22. Then it covers its rent in the dear hours.
 
 **What the sum leaves out:** idle hours, staff, network, failed requests, discounts and the fee of the marketplace. The test keeps the chip full and has more cached text than real traffic. And the older chip was probably tuned less. So $17 is no profit. But a seller with full new chips can earn at prices that ruin a seller with old or idle ones.
-
-That may explain the lowest prices, too: they may come from idle chips.
 
 ## What was not disclosed
 
 - The cost of a token at any American seller. None has published one.
 - Why Anyscale stopped in August 2024 and Perplexity between May 2024 and August 2025, and why both came back in 2026. Neither named the price.
-- How long the discounts run, and which offers lose money on purpose.
-- Who gave up selling the older models.
+- How long the discounts run.
 
 ## The lesson
 

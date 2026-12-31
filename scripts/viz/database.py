@@ -33,7 +33,7 @@ def grades():
                 x += w
     ax.set_yticks(range(len(files)), [f"{name} ({len(K.rows(f))})" for f, name in reversed(files)]); ax.set_xticks([]); ax.set_xlim(0, 100.4); ax.grid(False); [z.set_visible(False) for z in ax.spines.values()]
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=col[g], label=g) for g in "ABCDE"], loc="upper left", bbox_to_anchor=(.02, .82), ncols=5, fontsize=10)
-    K.save(fig, "charts/database-grades.svg", "Source: the files named, 30 December 2026. The grades are explained in docs/reference/evidence-rules.md.", "Evidence grades by file", ". ".join(reversed(alt)))
+    K.save(fig, "charts/database-grades.svg", "Source: the files named, 31 December 2026. The grades are explained in docs/reference/evidence-rules.md.", "Evidence grades by file", ". ".join(reversed(alt)))
 
 
 def gaps():

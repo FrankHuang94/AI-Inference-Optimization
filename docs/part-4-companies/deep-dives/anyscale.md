@@ -39,7 +39,7 @@ A customer with 40% off at AWS pays the fee on the full price. So 25% becomes 42
 
 ## Software stack
 
-![Four layers. Own and closed: Anyscale Runtime, control, tools for teams. Own and open: Ray and Ray Serve. Open, by others: vLLM and SGLang, HAProxy, the index of NVIDIA's Dynamo, and SkyRL of a Berkeley laboratory. Suppliers: the customer's cloud, AWS, Google and Microsoft.](../../assets/svg/anyscale-stack.svg)
+![Four layers. Own and closed: Anyscale Runtime, control, tools for teams. Own and open: Ray and Ray Serve. Open, by others: vLLM and SGLang, HAProxy, and the index of NVIDIA's Dynamo. Suppliers: the customer's cloud, AWS, Google and Microsoft, and first rentals of its own.](../../assets/svg/anyscale-stack.svg)
 
 **Figure 3. A closed version of its own free program, on engines of others.** Source: Anyscale [documentation](https://docs.anyscale.com/runtime) and Ray at commit de9edcc, December 2026.
 

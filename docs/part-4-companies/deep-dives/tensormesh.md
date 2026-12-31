@@ -103,9 +103,9 @@ We found no outside test of the paid software.
 
 The post speaks of "roughly 70% less spend" for each request that is served within two seconds, and that is right.
 
-**The post names one condition itself: the store pays off only over a fast network.** Over an ordinary one the first word came *later* than without any store: after 61 seconds, and 48 with CacheBlend, against 33. There the store also ran out of memory and dropped texts.
+**The post names one condition itself: the store pays off only over a fast network.** Over an ordinary one the first word came *later* than with each server's own memory alone: after 61 seconds against 33, and with CacheBlend after 48 against 20. There the store also ran out of memory and dropped texts.
 
-**Three more stand in the [records](https://raw.githubusercontent.com/Tensormesh-Collaboration/momento-cacheblend/8005d2c0d52b9d8af4703379c49f9577cc5bcb8c/results/60dev-x10/README.md) but not in the post.** The chip's own cache was switched off in all runs. The comparison ran with settings that CacheBlend needs. Nobody checked whether the answers were as good.
+**Three more stand in the [records](https://raw.githubusercontent.com/Tensormesh-Collaboration/momento-cacheblend/8005d2c0d52b9d8af4703379c49f9577cc5bcb8c/README.md) but not in the post.** The chip's own cache was switched off in all runs. The comparison ran with settings that CacheBlend needs. Nobody checked whether the answers were as good.
 
 ## Customers
 

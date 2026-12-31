@@ -1,11 +1,11 @@
 tokens_s_user_p90,tilert_total_tokens_s_chip,sglang_total_tokens_s_chip,vllm_total_tokens_s_chip,tilert_to_sglang,tilert_to_vllm,like_runs,source_url,read
-230,1058291,1049332,849122,1.01,1.25,yes,https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,2026-12-31
-250,987362,948393,758090,1.04,1.3,yes,https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,2026-12-31
-300,848394,760227,591606,1.12,1.43,yes,https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,2026-12-31
-350,729602,630577,,1.16,,yes,https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,2026-12-31
-400,627179,366451,,1.71,,yes,https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,2026-12-31
-442,560106,238912,,2.34,,yes,https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,2026-12-31
-483,489257,,65935,,7.42,vLLM without the split; no run of SGLang between 442 and 654,https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,2026-12-31
-529,388360,,49726,,7.81,vLLM without the split; no run of SGLang between 442 and 654,https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,2026-12-31
-581,271429,,49477,,5.49,vLLM without the split; no run of SGLang between 442 and 654,https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,2026-12-31
-602,223710,,30848,,7.25,vLLM without the split; no run of SGLang between 442 and 654,https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,2026-12-31
+230,1059297,1091651,956314,0.97,1.11,yes,https://inferencex.semianalysis.com/api/v1/views/calculator?model=DeepSeek-V4.1-Flash&scenario=agentic&precisions=fp4&gpus=gb300&percentile=p90&target=230,2026-12-31
+250,999797,1026894,876400,0.97,1.14,yes,https://inferencex.semianalysis.com/api/v1/views/calculator?model=DeepSeek-V4.1-Flash&scenario=agentic&precisions=fp4&gpus=gb300&percentile=p90&target=250,2026-12-31
+300,857612,840496,652233,1.02,1.31,yes,https://inferencex.semianalysis.com/api/v1/views/calculator?model=DeepSeek-V4.1-Flash&scenario=agentic&precisions=fp4&gpus=gb300&percentile=p90&target=300,2026-12-31
+350,737990,637035,422619,1.16,1.75,yes,https://inferencex.semianalysis.com/api/v1/views/calculator?model=DeepSeek-V4.1-Flash&scenario=agentic&precisions=fp4&gpus=gb300&percentile=p90&target=350,2026-12-31
+400,646613,393179,156315,1.64,4.14,yes,https://inferencex.semianalysis.com/api/v1/views/calculator?model=DeepSeek-V4.1-Flash&scenario=agentic&precisions=fp4&gpus=gb300&percentile=p90&target=400,2026-12-31
+442,573692,238619,64158,2.40,8.94,yes,https://inferencex.semianalysis.com/api/v1/views/calculator?model=DeepSeek-V4.1-Flash&scenario=agentic&precisions=fp4&gpus=gb300&percentile=p90&target=442,2026-12-31
+483,489257,,65935,,7.42,vLLM without the split; no run of the December build of SGLang between 442 and 654,https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,2026-12-31
+529,388360,,49726,,7.81,vLLM without the split; no run of the December build of SGLang between 442 and 654,https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,2026-12-31
+581,271429,,49477,,5.49,vLLM without the split; no run of the December build of SGLang between 442 and 654,https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,2026-12-31
+602,223710,,30848,,7.25,vLLM without the split; no run of the December build of SGLang between 442 and 654,https://inferencex.semianalysis.com/api/v1/benchmarks?model=DeepSeek-V4.1-Flash,2026-12-31

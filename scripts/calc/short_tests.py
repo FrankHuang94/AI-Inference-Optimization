@@ -31,7 +31,7 @@ def main():
     rows = []
     for cid, name, ep, tool, m in SELLERS:
         t25 = [r for r in tests if r["test"] == "moonshot-2025" and r["seller"] == tool]; t26 = [r for r in tests if r["test"] == "moonshot-2026" and r["seller"] == tool]; mom = [r for r in tests if r["test"] == "moonshot-2025-moment" and r["seller"] == tool]; pct = "" if not m else math["e10-bm-aime-best"][col] if m == "best" else math[m][col]
-        pl = [f"{LETTER[r['model']]} {r['speed_rank']} of {r['endpoints']}" for r in sorted(ranks, key=lambda r: LETTER[r["model"]]) if r["company_id"] == cid]; v = e.get(ep, []) if ep else []
+        pl = [f"{LETTER[r['model']]} {r['speed_rank']} of {r['endpoints']}" + (" (fast tier)" if "fast" in r["tier"].lower() or "high speed" in r["tier"].lower() else "") for r in sorted(ranks, key=lambda r: LETTER[r["model"]]) if r["company_id"] == cid]; v = e.get(ep, []) if ep else []
         rows.append({"company_id": cid, "name": name, "math_aug_2025_pct": pct, "math_right_of_30": "" if not pct else round(float(pct) * .3),
                      "epoch_dec_2025_points_behind": "" if not v else f"{min(v):g} to {max(v):g}", "epoch_results": len(v) or "",
                      "tools_nov_2025_pct": "; ".join(f"{r['result']} ({r['model']})" for r in t25), "tools_moment_nov_2025": "; ".join(f"{r['result']} ({r['model']})" for r in mom), "tools_late_2026_pct": "; ".join(r["result"] for r in t26),

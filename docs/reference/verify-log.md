@@ -21,7 +21,7 @@ Covers the last seven company pages (4.3.10 to 4.3.16), thirty-five short profil
 | 4.3.14 | What NVIDIA earns with software | Last figure of February 2025 | The date stands beside it |
 | 4.3.15 | Sales of SiliconFlow | A draft prospectus, converted by the yearly average rate | "Draft" and the rate in the note of each row |
 | 4.4.1 to 4.4.6 | Places by speed and cost | Our count of places at Artificial Analysis on 30 and 31 December; the site's terms forbid automated reading (see "Terms of a source") | Only places and a few derived ratios are printed |
-| 4.4.1 | Groq's free plan | A blog; the limits page shows 100 requests a day but does not say for which plan | Grade E, "a blog reports" |
+| 4.4.1 | Groq's free plan before the cut | The limits page proves 100 requests a day today (grade B); the 1,000 of before stand only in a blog | Grade E for the old number |
 | 4.4.1 | Tenstorrent's marks | Its own list and its own meaning of the words | Said in the caption |
 | 4.4.2 | Days until a model reaches Bedrock | Our count from AWS notices and first listings elsewhere | `data/calc/bedrock_days.csv` |
 | 4.5.2 | A monthly bill at ten sellers | The job is ours, 60 seconds of loading are assumed equal for all | Said in the caption and in the script |
@@ -34,7 +34,7 @@ Covers the last seven company pages (4.3.10 to 4.3.16), thirty-five short profil
 | 4.6.6 | Fin's bill after the move | Not public; our arithmetic from its own study | "Our arithmetic" in the text and the picture |
 | 4.6.7 | Why fal overtook Replicate | Nobody says it; the founders name neither fal nor money | "Our reading", with what speaks against it |
 | 4.7 | Changes by company address | Two thirds of all changes show no company | "A zero is no proof" |
-| 4.8 | What became of 85 products (73 purchases, 6 licenses with hiring, 6 hires) | Our look at sites and notices on one day; dead sites count as ended | Rule and links in `data/calc/deal_results.csv` |
+| 4.8 | What became of 86 products (74 purchases, 6 licenses with hiring, 6 hires) | Our look at sites and notices on one day; dead sites count as ended | Rule and links in `data/calc/deal_results.csv` |
 | 4.9 | Founders from a laboratory | A written rule; four weak cases | Counts without and with the weak cases |
 
 ### `[VERIFY]` later
@@ -43,8 +43,7 @@ Covers the last seven company pages (4.3.10 to 4.3.16), thirty-five short profil
 - Whether the sales of Koyeb, SqueezeBits, Daily and of Character.AI's platform have closed.
 - The final price and closing day of Taalas in a filing.
 - Which chips serve three of Tenstorrent's five models on OpenRouter.
-- Whether a co-founder of SiliconFlow left shortly before the filing of June 2026. One article of July 2026 said so. It has been taken down, and we saw only its headline. The page does not mention it.
-- Whether the rooms of E2B, Daytona and Vercel were open to the two holes that Amazon closed in Firecracker in 2026. One search for each found no word.
+- Whether the rooms of E2B, Daytona and Vercel were open to the three holes that Amazon closed in Firecracker in 2026. One search for each found no word. Cloudflare builds on Firecracker, too, and was not searched for this.
 - Which model inside Amazon's coding agent Kiro wrote the engine Mantle. Kiro offers Claude among others.
 
 ### Conflicts between sources

@@ -51,7 +51,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.13 Pruning and distillation | 2,604 | 2,800 | 13 | 8 |
 | 2.14 Pictures, video and voice | 2,762 | 2,800 | 12 | 8 |
 | 2.15 Structured output and agents | 2,718 | 2,800 | 11 | 8 |
-| 2.16 AI-written inference code | 2,865 | 2,800 | 12 | 8 |
+| 2.16 AI-written inference code | 2,868 | 2,800 | 12 | 8 |
 | 2.17 How techniques combine | 2,917 | 3,000 | 6 | 6 |
 | 2.18.1 Shrinking attention memory | 1,135 | 1,200 | 5 | 5 |
 | 2.18.2 Continuous batching | 1,085 | 1,200 | 6 | 5 |
@@ -77,7 +77,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.19.10 Same model, different answers | 1,445 | 1,500 | 6 | 5 |
 | 3.0 History of the engines | 3,865 | 4,000 | 10 | 8 |
 | 3.1 vLLM | 2,991 | 3,000 | 14 | 8 |
-| 3.2 SGLang | 2,864 | 3,000 | 11 | 8 |
+| 3.2 SGLang | 2,878 | 3,000 | 11 | 8 |
 | 3.3 TensorRT-LLM | 2,985 | 3,000 | 10 | 8 |
 | 3.4 NVIDIA Dynamo | 3,041 | 3,000 | 10 | 8 |
 | 3.5 llm-d and Kubernetes | 2,744 | 3,000 | 10 | 8 |
@@ -111,35 +111,35 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.3.6 DeepInfra | 2,122 | 1,800 | 10 | 5 |
 | 4.3.7 Inferact | 1,963 | 1,800 | 8 | 5 |
 | 4.3.8 RadixArk | 1,786 | 1,800 | 8 | 5 |
-| 4.3.9 Tensormesh | 1,857 | 1,800 | 8 | 5 |
-| 4.3.10 Modular | 2,209 | 1,800 | 7 | 5 |
+| 4.3.9 Tensormesh | 1,863 | 1,800 | 8 | 5 |
+| 4.3.10 Modular | 2,211 | 1,800 | 7 | 5 |
 | 4.3.11 Gimlet Labs | 1,683 | 1,800 | 7 | 5 |
 | 4.3.12 Anyscale (Ray) | 2,112 | 1,800 | 7 | 5 |
 | 4.3.13 Red Hat inference (Neural Magic, llm-d) | 1,797 | 1,800 | 9 | 5 |
-| 4.3.14 NVIDIA's inference software business | 2,227 | 1,800 | 7 | 5 |
+| 4.3.14 NVIDIA's inference software business | 2,251 | 1,800 | 7 | 5 |
 | 4.3.15 SiliconFlow | 2,300 | 1,800 | 9 | 5 |
 | 4.3.16 OpenRouter (the wild card) | 2,298 | 1,800 | 8 | 5 |
 | 4.4 Thirty-five short profiles | 1,700 | 600 | 4 | 4 |
-| 4.4.1 Chip makers judged by their software | 2,099 | 2,400 | 9 | 5 |
-| 4.4.2 Large clouds and GPU clouds | 2,123 | 1,800 | 7 | 5 |
-| 4.4.3 Token sellers and platforms | 1,647 | 1,800 | 6 | 5 |
-| 4.4.4 Agents, gateways and local programs | 1,617 | 1,500 | 5 | 5 |
-| 4.4.5 Pictures, video and voice | 1,427 | 1,500 | 5 | 5 |
+| 4.4.1 Chip makers judged by their software | 2,124 | 2,400 | 9 | 5 |
+| 4.4.2 Large clouds and GPU clouds | 2,200 | 1,800 | 7 | 5 |
+| 4.4.3 Token sellers and platforms | 1,732 | 1,800 | 6 | 5 |
+| 4.4.4 Agents, gateways and local programs | 1,622 | 1,500 | 5 | 5 |
+| 4.4.5 Pictures, video and voice | 1,459 | 1,500 | 5 | 5 |
 | 4.4.6 Smaller models, faster kernels, shelves for notes | 1,556 | 1,500 | 5 | 5 |
-| 4.5.1 Baseten, Fireworks and Together | 1,241 | 900 | 4 | 4 |
-| 4.5.2 Modal and other serverless platforms | 1,097 | 900 | 4 | 4 |
-| 4.5.3 vLLM with Inferact, and SGLang with RadixArk | 1,023 | 900 | 4 | 4 |
-| 4.5.4 Private engines against open-source engines | 1,271 | 900 | 4 | 4 |
+| 4.5.1 Baseten, Fireworks and Together | 1,249 | 900 | 4 | 4 |
+| 4.5.2 Modal and other serverless platforms | 1,100 | 900 | 4 | 4 |
+| 4.5.3 vLLM with Inferact, and SGLang with RadixArk | 1,026 | 900 | 4 | 4 |
+| 4.5.4 Private engines against open-source engines | 1,299 | 900 | 4 | 4 |
 | 4.5.5 fal and other media-inference providers | 1,139 | 900 | 4 | 4 |
 | 4.6.1 How inference clouds reached very high valuations | 1,289 | 900 | 6 | 5 |
 | 4.6.2 Turning an open-source engine into a company | 1,041 | 900 | 5 | 5 |
-| 4.6.3 The compiler startups | 1,261 | 900 | 5 | 5 |
+| 4.6.3 The compiler startups | 1,268 | 900 | 5 | 5 |
 | 4.6.4 Why chip makers buy inference software companies | 917 | 900 | 5 | 5 |
 | 4.6.5 A price war | 1,398 | 900 | 5 | 5 |
-| 4.6.6 One customer moved in-house, one moved out | 1,129 | 900 | 5 | 5 |
+| 4.6.6 One customer moved in-house, one moved out | 1,135 | 900 | 5 | 5 |
 | 4.6.7 A lost lead | 957 | 900 | 5 | 5 |
-| 4.7 In-house teams | 1,582 | 2,000 | 4 | 4 |
-| 4.8 Deals | 1,697 | 2,000 | 6 | 4 |
+| 4.7 In-house teams | 1,588 | 2,000 | 4 | 4 |
+| 4.8 Deals | 1,799 | 2,000 | 6 | 4 |
 | 4.9 People and origins | 1,432 | 1,500 | 7 | 4 |
 
 Most pages of Parts 0 to 3 run a tenth to a fifth below their targets. The company pages of Sessions 8 and 9 run up to a quarter above them, because the reviews added tests and conditions. 4.7 to 4.9 stay below the target.
@@ -152,16 +152,16 @@ Also done: 10 interactive pages of 14 and the offline company database, 24 anima
 
 - **Verdicts:** OpenRouter was the only firm called durable. One rival gave up, but another keeps growing, so it is temporary now. No firm of the sixteen has a durable lead. All scores stand side by side in Figure 11 of page 4.1.
 - **Short profiles:** each had told the test that suited it. One table now shows the same tests for all thirteen sellers of tokens, also the half that Groq, Nebius and Novita missed.
-- **Security:** 20 of the 35 firms had a case in 2026, not 13. Each has a link in `data/calc/short_profiles.csv`.
+- **Security:** 19 of the 35 firms had a case in 2026, not 13. Each has a link in `data/calc/short_profiles.csv`.
 - **SiliconFlow:** a customer had been quoted the wrong way round.
 - **NVIDIA:** it is or was a shareholder of eight of the sixteen firms. The page says so now.
-- **4.8, deals:** purchases, licenses with hiring, and hires without a license are counted apart, only completed purchases count, and a dead site counts as an end. 32 of 73 products are still on offer. Where only people were hired, all six products ended.
-- **4.5.4, private engines:** in the neutral test the closed engine ran on the writing chips only, and part of the comparison had rested on a straight line between two runs. It now uses speeds at which both sides have runs.
+- **4.8, deals:** purchases, licenses with hiring, and hires without a license are counted apart, only completed purchases count, and a dead site counts as an end. 32 of 74 products are still on offer. Where only people were hired, all six services ended.
+- **4.5.4, private engines:** in the neutral test the closed engine ran on the writing chips only, and part of the comparison had rested on a straight line between two runs. It now uses the benchmark's own calculator between speeds at which both sides were tested, and finds the two level at normal speeds.
 - **4.6.5, price war:** one hour of a newer chip earns twelve times as much as one of an older chip, not sixteen. The first sum had priced the two with different texts.
 
 **The corrections were checked again.** Four fresh checkers judged them 285 times (some points touch the pages of two checkers): 219 were right, 44 incomplete, 21 had brought a new error, and one had rightly been refused. They found 28 new material points. All were corrected, each at its source.
 
-A last check of only the lines changed after that is under way.
+**A last check.** Two fresh readers read only the 299 lines changed after that. They found 14 material and 46 minor points. The largest: at equal speed the closed engine TileRT is level with SGLang at normal speeds, not ahead; a general hole in Linux had counted against one firm and not against another; two large clouds had been charged with fewer holes than the public database lists; and a rule for the list of deals did not fit its members. All were corrected at the source. Nobody has checked these last corrections.
 
 **Session 8, the new pages and Part 4 as a whole.** Five reviewers who had not seen the drafting notes worked on 30 and 31 December 2026. They reported 209 material points, some of them more than once: 37 on 4.0 and 4.2, 55 on 4.1, 41 on Fireworks, Together, Modal and fal, 39 on DeepInfra, Inferact, RadixArk and Tensormesh, and 37 on Part 4 as one book, with Baseten. The largest changes:
 
@@ -372,5 +372,5 @@ See the [verification log](docs/reference/verify-log.md) for every caution, conf
 22. **The advantage scores are judgments by one rule.** Firms with a public price list are measured more often than others, and a private deployment is measured by nobody. The scores should not be added up.
 23. **Nearly half of the founding years** on page 4.0 come from directories or the press and may be off by one.
 24. **The short profiles are short.** For most of the 35 firms two or three outside facts carry the judgment. The index sorts them by our reading.
-25. **Small numbers.** What becomes of a product after a sale (73 purchases, 6 licenses with hiring, 6 hires), how long an engine's lead lasts (7) and what an origin in a laboratory is worth (41 firms) are patterns, not proofs.
+25. **Small numbers.** What becomes of a product after a sale (74 purchases, 6 licenses with hiring, 6 hires), how long an engine's lead lasts (7) and what an origin in a laboratory is worth (41 firms) are patterns, not proofs.
 26. **Case 4.6.6 has no bill after the move.** The saving is our arithmetic from the customer's own study.

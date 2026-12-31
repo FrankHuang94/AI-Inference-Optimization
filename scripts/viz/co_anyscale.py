@@ -29,7 +29,7 @@ def stack():
              ("Own, open", "led by Anyscale", G, [("Ray", "spreads work over machines"), ("Ray Serve", "copies, places, routes engines")]),
              ("Open, by others", "used inside", C.INK2, [("vLLM, SGLang", "compute the answers"), ("HAProxy", "front door"), ("Dynamo's index", "who knows which text")]),
              ("Suppliers", "machines", M, [("The customer's cloud", "or its own hall"), ("AWS, Google, Microsoft", "for the hosted version"), ("First own rentals", "December 2026")])],
-            "Source: Anyscale documentation; Ray at commit de9edcc, 30 December 2026.", "Own and closed: Anyscale Runtime. Own and open: Ray, Ray Serve. Open by others: vLLM, SGLang, HAProxy, Dynamo's index, SkyRL of a Berkeley laboratory. Suppliers: clouds.")
+            "Source: Anyscale documentation; Ray at commit de9edcc, 30 December 2026.", "Own and closed: Anyscale Runtime. Own and open: Ray, Ray Serve. Open by others: vLLM, SGLang, HAProxy, Dynamo's index. Suppliers: clouds, and first rentals of its own.")
 
 
 def control():

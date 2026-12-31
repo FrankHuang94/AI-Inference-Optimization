@@ -4,7 +4,7 @@
 
 ## The short version
 
-- **None of the five lived for long from selling the free program itself.** Red Hat did it, in boxes, until 2001, and then gave it up for subscriptions. The four younger firms never lived from it. They sell something beside it: extra functions, a hosted service, or years of repairs.
+- **Only one of the five ever lived from selling the free program itself.** Red Hat did it, in boxes, until 2001, and then gave it up for subscriptions. The four younger firms never lived from it. They sell something beside it: extra functions, a hosted service, or years of repairs.
 - **It took time.** From the first release to the company 2 to 4 years, from there to a known revenue 4 to 6 more.
 - **Hosting came late and then won.** At Elastic and Confluent it brings about half of the money today, at their first filings 10% to 16%.
 - **Three of five closed a part of their license.** A fourth, Red Hat, kept the license, and since June 2023 it gives its [exact sources](https://www.redhat.com/en/blog/furthering-evolution-centos-stream) to customers only. Two of the three name the clouds that sold their work as the reason. The new engine firms can hardly do that. Foundations hold the names, and many outsiders wrote the code.

@@ -5,7 +5,7 @@
 ## The short version
 
 - **The waiting rule moves the bill more than the price of the chip.** The same small job costs from $12 to $770 a month.
-- **Most quick figures are not the start of a model.** Six sellers time an empty container. Runpod wakes a program that never left the chip. In outside tests and in Runpod's own a real start took one to ten minutes. Google names 19 seconds for a small model.
+- **Most quick figures are not the start of a model.** Six sellers time an empty container. Runpod wakes a program that never left the chip. In outside tests and in Runpod's own a real start took one to ten minutes. Google named 19 seconds for a small model in June 2025.
 - **The three large clouds have it, too, since November 2026.** But none of them offers an H100, H200 or B200 this way.
 - **The group of start-ups is dissolving.** Of seven two were bought, and the sale of a third is agreed.
 - **Four of the ten had a security case in the second half of 2026,** and so did the parents of two more.
@@ -47,7 +47,7 @@ Prices include processor and memory of a machine of similar size, 31 December 20
 
 ![Dots for the seconds to a start with a model, on a scale where each line is ten times the one before. Advertised: Runpod 0.2, Beam 2 to 3. Measured by the seller itself: Modal 13.8 from a copy of memory, Google 19 for a small model, Runpod 68 to 98, and 110 to 591 for the first start of a new endpoint. Measured by others: Google 191 to 452, AWS 484.](../../assets/charts/sls-starts.svg)
 
-**Figure 3. The advertised start and the real one are minutes apart.** Source: company pages and own tests (grades C and D), two outsiders with single runs (grades C and E), 2026, `data/calc/serverless_starts.csv`. Models and chips differ.
+**Figure 3. The advertised start and the real one are minutes apart.** Source: company pages and own tests (grades C and D), two outsiders with single runs (grades C and E), 2025 and 2026, `data/calc/serverless_starts.csv`. Models and chips differ.
 
 | What | Result | Conditions | Grade |
 |---|---|---|---|

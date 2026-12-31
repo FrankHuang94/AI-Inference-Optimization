@@ -13,7 +13,7 @@ from pathlib import Path
 from statistics import median
 
 ROOT = Path(__file__).resolve().parents[2]
-CHIPS = ("NVIDIA", "AMD", "Qualcomm", "STMicro", "Rebellions", "d-Matrix", "Groq", "Astera", "Intel", "Micron", "Infineon", "Microchip", "Nordic")
+CHIPS = ("NVIDIA", "AMD", "Apple", "Qualcomm", "STMicro", "Rebellions", "d-Matrix", "Groq", "Astera", "Intel", "Micron", "Infineon", "Microchip", "Nordic")
 CLOUDS = ("CoreWeave", "Nebius", "DigitalOcean", "Cloudflare", "Akamai", "OVH", "Together", "Baseten", "Fireworks", "Modal", "fal", "Crusoe", "Voltage", "IREN", "Nscale", "Amazon", "Microsoft", "Google", "Prime", "DeepInfra")
 LABS = ("Anthropic", "OpenAI", "Meta", "Mistral", "SpaceX", "Light Years", "Hugging")
 KINDS = ("kept", "folded_in", "closed", "opened")

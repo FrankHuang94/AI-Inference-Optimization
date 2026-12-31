@@ -152,6 +152,9 @@ This repo was written by Claude, made by Anthropic, a large inference user that 
 - **When a security count is made, search every firm by name, in the public databases, too.** Seven of 35 had been missed in two rounds. Keep the case and a link in the table, so that others can count again.
 - **A line between two runs is not a run.** Compare two sides only where both have results.
 - **Ask which program ran on which chips.** In the one neutral test of a closed engine the free vLLM ran on the reading chips.
+- **Read two curves in the same way on every page.** One page had used straight lines where the others use the benchmark's own calculator, and an engine looked ahead that is level.
+- **Count a hole for all or for nobody.** A hole in Linux itself hit nearly every firm.
+- **Name the scale of a score.** One hole has 6.3 on the older scale and 2.1 on the newer.
 - **Print both halves of a test.** Three sellers had failed the half that no page told.
 - **The margin of one line of business is not that of the firm.** Say which line.
 - Add lasting feedback here after each review.
