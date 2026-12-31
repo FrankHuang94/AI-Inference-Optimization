@@ -16,15 +16,15 @@
 
 **Figure 1. Stop where your time ends. Each line builds on the one before it.** Source: this repo, `data/fast_path.csv`, December 2026.
 
-### Half an hour (30 minutes)
+### Half an hour (32 minutes)
 
 | Stop | Page | Minutes | Why |
 |---|---|---|---|
 | 1 | [0.1 The one-page map](../part-0-start-here/0.1-one-page-map.md) | 9 | The map: eight layers and who sits where |
 | 2 | [0.2 The life of one request](../part-0-start-here/0.2-life-of-one-request.md) | 10 | One question followed from the keyboard to the chip |
-| 3 | [6.5 The nine answers on one page](../part-6-synthesis/6.5-nine-answers.md) | 11 | The nine answers with their confidence. On the first pass read numbers 1, 6, 7 and 9. The words of the others come in the evening |
+| 3 | [6.5 The nine answers on one page](../part-6-synthesis/6.5-nine-answers.md) | 13 | The nine answers with their confidence. On the first pass read numbers 1, 6, 7 and 9. The words of the others come on the two longer routes |
 
-### One evening (98 minutes)
+### One evening (about 1.5 hours)
 
 | Stop | Page | Minutes | Why |
 |---|---|---|---|
@@ -33,8 +33,8 @@
 | 3 | [1.3 The KV cache](../part-1-foundations/1.3-kv-cache.md) | 11 | The notes that a model keeps. Half of the field turns on them |
 | 4 | [1.4 Batching and the speed-against-cost curve](../part-1-foundations/1.4-batching-speed-cost.md) | 10 | Why there is no single cost of a token |
 | 5 | [2.3 Prefix caching and cache reuse](../part-2-techniques/cards/2.03-prefix-caching.md) | 18 | Reuse of known text: the first lever for agents |
-| 6 | [5.3 Where the margin goes](../part-5-economics/5.3-margins.md) | 11 | Who keeps what of a dollar |
-| 7 | [6.1 Which layer captures value?](../part-6-synthesis/6.1-value-capture.md) | 13 | Which layer captures value |
+| 6 | [5.3 Where the margin goes](../part-5-economics/5.3-margins.md) | 12 | Who keeps what of a dollar |
+| 7 | [6.1 Which layer captures value?](../part-6-synthesis/6.1-value-capture.md) | 14 | Which layer captures value |
 | 8 | [3.15 Framework comparison and selection guide](../part-3-frameworks/3.15-comparison-guide.md) | 13 | How the engines really differ |
 
 ### A weekend (about 4 hours)
@@ -51,10 +51,10 @@
 | 8 | [3.1 vLLM](../part-3-frameworks/deep-dives/3.01-vllm.md) | 22 | The most used engine from the inside |
 | 9 | [4.0 How the industry formed](../part-4-companies/4.00-history.md) | 27 | How the companies came and went |
 | 10 | [4.5.4 Private engines against open-source engines](../part-4-companies/comparisons/04-private-vs-open-engines.md) | 8 | Private engines against free ones |
-| 11 | [4.6.5 A price war](../part-4-companies/case-studies/05-price-war.md) | 9 | A price war with the books open |
+| 11 | [4.6.5 A price war](../part-4-companies/case-studies/05-price-war.md) | 10 | A price war with the books open |
 | 12 | [5.1 Cost per token from first principles](../part-5-economics/5.1-cost-per-token.md) | 11 | The cost of a token from the chip upward |
-| 13 | [5.2 Prices over time](../part-5-economics/5.2-prices.md) | 13 | Prices over time |
-| 14 | [6.3 Scenarios to 2030](../part-6-synthesis/6.3-scenarios.md) | 14 | Four futures and how to notice them |
+| 13 | [5.2 Prices over time](../part-5-economics/5.2-prices.md) | 15 | Prices over time |
+| 14 | [6.3 Scenarios to 2030](../part-6-synthesis/6.3-scenarios.md) | 15 | Four futures and how to notice them |
 
 ## By question
 

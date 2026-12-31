@@ -139,7 +139,7 @@ def work():
         for r in sorted((r for r in q if (r["chip"], r["engine"], r["date"]) == (chip, engine, date)), key=lambda r: -num(r["speed_9_of_10"])):
             if num(r["total_tps_chip"]) > most:
                 most = num(r["total_tps_chip"]); pts.append(dict(s=round(num(r["speed_9_of_10"])), n=num(r["new_tps_chip"]), c=num(r["cached_tps_chip"]), w=num(r["written_tps_chip"]), i=num(r["mean_input"]), o=num(r["mean_output"]), f=num(r["found_share"]), k=int(num(r["chips"])), id=r["result_id"]))
-        h = example(**machine(chip)); m = know[chip]; d = dict(price=num(m["all_in_usd_chip"]), kw=num(m["kw_average"]), rated=num(m["kw_rated"]), hour=num(m["by_the_hour"]), three=num(m["three_years"]), own=round(sum(h.values()) - h["people"], 2), note=f"{m['price_from']} (grade {m['evidence']}). Rents: {m['rents_from'][0].lower() + m['rents_from'][1:]}.")
+        h = example(**machine(chip)); m = know[chip]; d = dict(price=num(m["all_in_usd_chip"]), kw=num(m["kw_average"]), rated=num(m["kw_rated"]), hour=num(m["by_the_hour"]), three=num(m["three_years"]), own=round(sum(h.values()) - h["people"], 2), left=m["worth_2030"], note=f"{m['price_from']} (grade {m['evidence']}). Rents: {m['rents_from'][0].lower() + m['rents_from'][1:]}.")
         out.append(dict(name=name, chip=chip, model="DeepSeek V4.1 Flash", date=f"{int(date[8:])} {'November' if date[5:7] == '11' else 'December'} 2026", price=OFFPEAK, d=d, pts=pts[::-1]))
     return out
 
@@ -166,13 +166,14 @@ def price_history():
     for r in rows("calc/price_history.csv"):
         if not r["input_usd_per_mtok"] or not r["output_usd_per_mtok"] or not r["date_from"] or r["date_from"] > "2026-12-31":
             continue
-        out.append([r["provider"].replace(" (international)", ""), r["model"], r["kind"], r["date_from"], r["date_to"] or (r["as_of"] if "END NOT KNOWN" in r["notes"] else ""), num(r["input_usd_per_mtok"]), num(r["cached_input_usd_per_mtok"]), num(r["output_usd_per_mtok"]), r["change_note"], r["source_url"], r["evidence"]])
+        out.append([r["provider"].replace(" (international)", ""), r["model"], r["kind"], r["date_from"], r["date_to"] or (r["as_of"] if "END NOT KNOWN" in r["notes"] else ""), num(r["input_usd_per_mtok"]), num(r["cached_input_usd_per_mtok"]), num(r["output_usd_per_mtok"]), r["change_note"], r["source_url"], r["evidence"], int(r["reads_up_to"] or 0)])
     return sorted(out, key=lambda r: (r[3], r[0], r[1]))
 
 
 def tops():
-    """The top standard model of six labs by date, as on page 5.2: [lab, model, first day, new, stored, written]."""
-    return [[r["lab"], r["model"], r["date_from"], num(r["input_usd_per_mtok"]), num(r["cached_input_usd_per_mtok"]), num(r["output_usd_per_mtok"])] for r in rows("calc/frontier_prices.csv") if r["lab"] in ("OpenAI", "Anthropic", "Google", "DeepSeek", "xAI", "Mistral AI")]
+    """The top standard model of nine labs by date, as on page 5.2: [lab, model, first day, new, stored, written, most tokens that it reads if fewer than 100,000]. Google had none before May 2024."""
+    most = {r["price_id"]: int(r["reads_up_to"] or 0) for r in rows("calc/price_history.csv")}
+    return [[r["lab"].replace(" (international)", ""), r["model"], r["date_from"], num(r["input_usd_per_mtok"]), num(r["cached_input_usd_per_mtok"]), num(r["output_usd_per_mtok"]), most.get(r["price_id"], 0)] for r in rows("calc/frontier_prices.csv") if not r["model"].startswith("Gemini 1.0")]
 
 
 def abilities():

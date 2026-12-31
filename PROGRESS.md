@@ -4,7 +4,7 @@
 
 ## Exact next step
 
-**Merge the pull request of Session 10 into `main`.** That ends the build. After that the repo needs a monthly refresh: use the prompt in Appendix A of `BUILD_SPEC_inference.md`, start with "What ages first" below, then with the 49 signposts in `data/calc/signposts.csv`.
+**Merge the pull request of Session 10 into `main`.** That ends the build. After that the repo needs a monthly refresh: use the prompt in Appendix A of `BUILD_SPEC_inference.md`, start with "What ages first" below, then with the 51 signposts in `data/calc/signposts.csv`.
 
 ## Session log
 
@@ -27,15 +27,15 @@ Words are visible prose and tables, without code, captions or the Sources list (
 
 | Page | Words | Target | Pictures | Minimum |
 |---|---|---|---|---|
-| 0.1 One-page map | 1,487 | 1,500 | 4 | 4 |
+| 0.1 One-page map | 1,491 | 1,500 | 4 | 4 |
 | 0.2 Life of one request | 1,628 | 2,000 | 4 | 4 |
 | 0.3 Reading a performance claim | 1,776 | 2,000 | 5 | 4 |
 | 1.1 Prefill and decode | 1,653 | 1,900 | 5 | 4 |
 | 1.2 Roofline | 1,648 | 1,900 | 4 | 4 |
 | 1.3 KV cache | 1,562 | 1,900 | 6 | 4 |
 | 1.4 Batching | 1,507 | 1,900 | 5 | 4 |
-| 1.5 Workloads | 1,564 | 1,900 | 5 | 4 |
-| 2.0 History | 4,436 | 4,500 | 8 | 8 |
+| 1.5 Workloads | 1,572 | 1,900 | 5 | 4 |
+| 2.0 History | 4,445 | 4,500 | 8 | 8 |
 | 2.1 Kernels and compilers | 2,669 | 2,800 | 11 | 8 |
 | 2.2 Efficient attention | 2,489 | 2,800 | 12 | 8 |
 | 2.3 Prefix caching | 2,694 | 2,800 | 10 | 8 |
@@ -51,7 +51,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.13 Pruning and distillation | 2,604 | 2,800 | 13 | 8 |
 | 2.14 Pictures, video and voice | 2,767 | 2,800 | 12 | 8 |
 | 2.15 Structured output and agents | 2,718 | 2,800 | 11 | 8 |
-| 2.16 AI-written inference code | 3,034 | 2,800 | 12 | 8 |
+| 2.16 AI-written inference code | 3,061 | 2,800 | 12 | 8 |
 | 2.17 How techniques combine | 2,934 | 3,000 | 6 | 6 |
 | 2.18.1 Shrinking attention memory | 1,136 | 1,200 | 5 | 5 |
 | 2.18.2 Continuous batching | 1,086 | 1,200 | 6 | 5 |
@@ -78,7 +78,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 3.0 History of the engines | 3,874 | 4,000 | 10 | 8 |
 | 3.1 vLLM | 3,015 | 3,000 | 14 | 8 |
 | 3.2 SGLang | 2,909 | 3,000 | 11 | 8 |
-| 3.3 TensorRT-LLM | 3,046 | 3,000 | 10 | 8 |
+| 3.3 TensorRT-LLM | 3,059 | 3,000 | 10 | 8 |
 | 3.4 NVIDIA Dynamo | 3,049 | 3,000 | 10 | 8 |
 | 3.5 llm-d and Kubernetes | 2,768 | 3,000 | 10 | 8 |
 | 3.6 The cache layer | 2,818 | 3,000 | 9 | 8 |
@@ -90,10 +90,10 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 3.12 Structured output and agent runtimes | 1,895 | 2,000 | 6 | 5 |
 | 3.13 Media frameworks | 1,725 | 2,000 | 6 | 5 |
 | 3.14 One framework, many chips | 1,877 | 2,000 | 5 | 5 |
-| 3.15 Framework comparison | 2,081 | 2,000 | 5 | 4 |
+| 3.15 Framework comparison | 2,087 | 2,000 | 5 | 4 |
 | 3.16 Measuring performance | 1,799 | 2,000 | 6 | 4 |
 | 3.17 The tiny engine | 2,359 | 3,000 | 6 | 4 |
-| 3.18 Hardware | 3,874 | 4,000 | 7 | 6 |
+| 3.18 Hardware | 3,876 | 4,000 | 7 | 6 |
 | 3.19.1 vLLM's redesign | 1,451 | 1,500 | 5 | 5 |
 | 3.19.2 SGLang's language | 1,306 | 1,500 | 5 | 5 |
 | 3.19.3 The end of TGI | 1,374 | 1,500 | 5 | 5 |
@@ -101,7 +101,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 3.19.5 A new model on release day | 1,295 | 1,500 | 6 | 5 |
 | 3.19.6 AMD's software gap | 1,716 | 1,500 | 6 | 5 |
 | 4.0 How the industry formed | 4,313 | 4,000 | 10 | 8 |
-| 4.1 Market map and twelve briefs | 7,082 | 6,000 | 11 | 8 |
+| 4.1 Market map and twelve briefs | 7,135 | 6,000 | 11 | 8 |
 | 4.2 The database | 589 |  | 4 | 4 |
 | 4.3.1 Baseten | 2,299 | 1,800 | 8 | 5 |
 | 4.3.2 Fireworks AI | 2,271 | 1,800 | 10 | 5 |
@@ -114,7 +114,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.3.9 Tensormesh | 1,864 | 1,800 | 8 | 5 |
 | 4.3.10 Modular | 2,212 | 1,800 | 7 | 5 |
 | 4.3.11 Gimlet Labs | 1,690 | 1,800 | 7 | 5 |
-| 4.3.12 Anyscale (Ray) | 2,113 | 1,800 | 7 | 5 |
+| 4.3.12 Anyscale (Ray) | 2,135 | 1,800 | 7 | 5 |
 | 4.3.13 Red Hat inference (Neural Magic, llm-d) | 1,798 | 1,800 | 9 | 5 |
 | 4.3.14 NVIDIA's inference software business | 2,256 | 1,800 | 7 | 5 |
 | 4.3.15 SiliconFlow | 2,300 | 1,800 | 9 | 5 |
@@ -135,29 +135,29 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.6.2 Turning an open-source engine into a company | 1,042 | 900 | 5 | 5 |
 | 4.6.3 The compiler startups | 1,269 | 900 | 5 | 5 |
 | 4.6.4 Why chip makers buy inference software companies | 923 | 900 | 5 | 5 |
-| 4.6.5 A price war | 1,399 | 900 | 5 | 5 |
+| 4.6.5 A price war | 1,402 | 900 | 5 | 5 |
 | 4.6.6 One customer moved in-house, one moved out | 1,143 | 900 | 5 | 5 |
 | 4.6.7 A lost lead | 958 | 900 | 5 | 5 |
-| 4.7 In-house teams | 1,623 | 2,000 | 4 | 4 |
+| 4.7 In-house teams | 1,627 | 2,000 | 4 | 4 |
 | 4.8 Deals | 1,838 | 2,000 | 6 | 4 |
 | 4.9 People and origins | 1,433 | 1,500 | 7 | 4 |
-| 5.1 Cost per token from first principles | 1,642 | 1,300 | 5 | 4 |
-| 5.2 Prices over time | 2,003 | 1,300 | 6 | 4 |
-| 5.3 Where the margin goes | 1,672 | 1,300 | 5 | 4 |
-| 5.4 Business models | 1,400 | 1,300 | 4 | 4 |
-| 5.5 Demand | 1,735 | 1,300 | 5 | 4 |
-| 5.6 Build, rent or buy an API | 1,823 | 1,300 | 4 | 4 |
-| 6.1 Which layer captures value? | 2,061 | 1,400 | 5 | 4 |
-| 6.2 What AI-written optimization changes | 2,219 | 1,400 | 5 | 4 |
-| 6.3 Scenarios to 2030 | 2,223 | 1,400 | 5 | 4 |
-| 6.4 One hundred diligence questions | 2,511 | 1,400 | 4 | 4 |
-| 6.5 The nine answers on one page | 1,762 | 1,400 | 4 | 4 |
-| R.1 Glossary | 6,155 |  | 1 | 1 |
-| R.2 Sixty key papers | 3,122 |  | 1 | 1 |
-| R.3 Master timeline | 1,962 |  | 1 | 1 |
-| R.4 Conversation guide | 1,451 |  | 2 | 1 |
-| R.5 Fast path | 781 |  | 1 | 1 |
-| R.6 Flashcards | 5,519 |  | 1 | 1 |
+| 5.1 Cost per token from first principles | 1,727 | 1,300 | 5 | 4 |
+| 5.2 Prices over time | 2,260 | 1,300 | 7 | 4 |
+| 5.3 Where the margin goes | 1,837 | 1,300 | 5 | 4 |
+| 5.4 Business models | 1,486 | 1,300 | 4 | 4 |
+| 5.5 Demand | 1,887 | 1,300 | 5 | 4 |
+| 5.6 Build, rent or buy an API | 2,105 | 1,300 | 4 | 4 |
+| 6.1 Which layer captures value? | 2,267 | 1,400 | 5 | 4 |
+| 6.2 What AI-written optimization changes | 2,438 | 1,400 | 5 | 4 |
+| 6.3 Scenarios to 2030 | 2,470 | 1,400 | 5 | 4 |
+| 6.4 One hundred diligence questions | 2,516 | 1,400 | 4 | 4 |
+| 6.5 The nine answers on one page | 2,109 | 1,400 | 4 | 4 |
+| R.1 Glossary | 6,199 |  | 1 | 1 |
+| R.2 Sixty key papers | 3,137 |  | 1 | 1 |
+| R.3 Master timeline | 1,965 |  | 1 | 1 |
+| R.4 Conversation guide | 1,456 |  | 2 | 1 |
+| R.5 Fast path | 784 |  | 1 | 1 |
+| R.6 Flashcards | 5,603 |  | 1 | 1 |
 
 Most pages of Parts 0 to 3 run a tenth to a fifth below their targets. The company pages of Sessions 8 and 9 run up to a quarter above them, because the reviews added tests and conditions. 4.7 to 4.9 stay below the target. The pages of Part 5 are about as long as planned, those of Part 6 a little longer.
 
@@ -317,7 +317,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 | audit_pages.csv, audit_findings.csv | 147, 445 | | Source of the audit page |
 | glossary.csv, key_papers.csv, master_timeline.csv | 390, 60, 94 | 300, 60 | New. Sources of the reference pages |
 | diligence.csv, fast_path.csv, flashcards.csv | 100, 25, 200 | 100, 200 | New. Questions of page 6.4, reading routes, cards |
-| visuals.csv | 886 | 480 | Target passed. Every one viewed in its final form |
+| visuals.csv | 887 | 480 | Target passed. Every one viewed in its final form |
 
 ## Definition of done
 
@@ -336,7 +336,7 @@ The list of section 9 of the build spec, item by item, on 31 December 2026.
 | Every case study recalculated, with undisclosed facts listed | Yes, all 40 rows of `data/case_studies.csv`; the sums are in `scripts/calc/` |
 | Every performance claim with conditions and a grade | Yes, as far as the sources give conditions; gaps are marked "not stated" |
 | Every revenue, funding and deal figure with type, date and source | Yes, checked by `make data` |
-| 480 pictures, 24 animations, 14 offline pages, 8 labs, all viewed or run | Yes: 872 with animations, 24, 14 and 10 |
+| 480 pictures, 24 animations, 14 offline pages, 8 labs, all viewed or run | Yes: 873 with animations, 24, 14 and 10 |
 | `make check` passes | Yes |
 | Errors in the earlier repos documented | Yes, 445 findings in the [audit](docs/reference/audit-of-earlier-repos.md) |
 | No personal information about the reader, no non-public information | In the pages, yes. Three older points are open, see "Decisions for the owner" |

@@ -4,8 +4,8 @@ import chartkit as K
 import mini_kit as Z
 
 Z.flow("svg/dd-five.svg", "Five questions that cannot be answered with a slogan", "If there is time for only five",
-       "Five boxes from left to right. What do you sell that a free engine cannot do? Which paid hours earn money? Which costs are in the margin? How do you notice worse answers? What would customers use instead?",
-       [("1. The free engine", "What do you sell that it could not do within six months?", C.COMPUTE), ("2. Paid hours", "Which share of them makes tokens that somebody pays for?", C.MONEY), ("3. The margin", "Which costs are in it, and which are not?", C.MONEY),
+       "Five boxes from left to right. What do customers pay for that a free engine will not do? Which paid hours earn money? Which costs are in the margin? How do you notice worse answers? What would customers use instead?",
+       [("1. The free engine", "What do customers pay you for that it will not do within six months?", C.COMPUTE), ("2. Paid hours", "Which share of them makes tokens that somebody pays for?", C.MONEY), ("3. The margin", "Which costs are in it, and which are not?", C.MONEY),
         ("4. Worse answers", "How do you notice them before your customers do?", C.BAD), ("5. The need", "What would customers use if you closed tomorrow?", C.GOOD)],
        "Source: this repo, our choice, December 2026.")
 Z.grid("svg/dd-evasive.svg", "Five ways not to answer, and the way back", "The examples are in our own words",

@@ -16,7 +16,7 @@ q014,Any company in this field,Risk and rules,no,Which part of the plan depends 
 q015,Hosts that sell tokens,Money,yes,What share of the hours that you pay for produces tokens that somebody else pays for?,"A figure for each month, with nights and weekends, and its definition","""Our GPUs run at 90%""",5.1
 q016,Hosts that sell tokens,Money,yes,"How much of your fleet is rented, until when, and at what price compared with today's?","A table by end date, and what happens if rents rise or fall by a third","""Flexible capacity""",5.6
 q017,Hosts that sell tokens,Money,yes,"For your three largest models: what does an hour of a chip bring, and what does it cost?","By model and chip, with cached text counted apart",One average over everything,4.6.5
-q018,Hosts that sell tokens,Money,yes,"What share of your tokens is cached text, and who gets the saving?","Share, price and cost of a cached token, side by side","""Our hit rate is excellent""",2.19.5
+q018,Hosts that sell tokens,Money,no,"What share of your tokens is cached text, and who gets the saving?",,,2.19.5
 q019,Hosts that sell tokens,Service and quality,no,"At which speed for each user do you run the standard service, and who chose that point?",,,1.4
 q020,Hosts that sell tokens,Money,yes,What happens to your margin if the maker of the model halves its own price?,"It names a day on which this happened, and the margin before and after","""We compete on quality""",4.6.5
 q021,Hosts that sell tokens,Service and quality,no,"How long after release was each of the last five large models right, and not only running?",,,3.19.5
@@ -94,7 +94,7 @@ q092,Model makers with an engine of their own,People and code,no,How many people
 q093,Model makers with an engine of their own,Service and quality,no,"Do you tell customers when you change a model or its number format, and where can they read it?",,,2.19.10
 q094,Model makers with an engine of their own,Advantage,no,"Which of your models do others host for you, and why?",,,4.7
 q095,Model makers with an engine of their own,Money,no,How does the cost of an answer grow with the length of thinking?,,,2.18.11
-q096,Model makers with an engine of their own,Money,no,How do you tell customers that a new model needs more tokens for the same text or the same task?,,,5.2
+q096,Model makers with an engine of their own,Money,yes,How do you tell customers that a new model needs more tokens for the same text or the same task?,"A number for the same text, with the date, on the price page","""The price for each token has not changed""",5.2
 q097,A firm that is being sold,Service and quality,yes,"What happens to the service of the customers after the sale, and how much notice will they get?",A date in a contract,"""Nothing changes""",4.8
 q098,A firm that is being sold,Service and quality,no,Which kinds of chips will the product support a year after the sale?,,,4.6.4
 q099,A firm that is being sold,People and code,no,"How many of the people that matter for the product have signed to stay, and until when?",,,4.8

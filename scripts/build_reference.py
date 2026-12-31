@@ -55,7 +55,7 @@ def chips():
     for n in rows("calc/chip_names.csv"):
         x = h[n["hardware_id"]]; when = f"announced {day(x['announced'][:7])}" if x["announced"] else f"on sale {day(x['shipped'][:7])}"; r = rent.get(n["rent_row"])
         out.append(f"| {n['short']} | {x['vendor'].split(' (')[0]}, {when} | {n['what_it_is']} | {float(x['memory_gb']):g} GB | {'$%.2f' % float(r['usd_per_chip_hour']) if r else ''} |" if x["memory_gb"] else f"| {n['short']} | {x['vendor']} | {n['what_it_is']} | | |")
-    return ["## Chips by name", "", "From old to new, by maker.", "", "| Name | Maker and date | What it is | Fast memory of one chip | Rent by the hour |", "|---|---|---|---|---|"] + out + ["", "Rents are the middle of public price lists on 20 December 2026 (American Compute, grade C; for the GB300 only four sellers). Blank: we have no such count. More on [page 3.18](../part-3-frameworks/3.18-hardware.md). Source: `data/hardware_generations.csv`.", ""]
+    return ["## Chips by name", "", "By maker, and from old to new. A rack is one machine of many chips.", "", "| Name | Maker and date | What it is | Fast memory of one chip | Rent by the hour |", "|---|---|---|---|---|"] + out + ["", "Rents are the middle of public price lists on 20 December 2026 (American Compute, grade C; for the GB300 only four sellers). Blank: we have no such count. More on [page 3.18](../part-3-frameworks/3.18-hardware.md). Source: `data/hardware_generations.csv`.", ""]
 
 
 def glossary():
@@ -88,7 +88,7 @@ def papers():
                 f"**Short of time?** Start with the {sum(x['effort'] == '1' for x in r)} marked \"easy\". They need no background in programming.",
                 "**The choice is ours:** first of its kind, or in use today, or a needed doubt. It is no ranking. Titles, first authors and dates come from the publishers' own records.",
                 "A paper's headline number holds for its own test. The pages here give the conditions."])
-    own = " and ".join(str(i) for i, x in enumerate(r, 1) if "Claude" in x["showed"]); out += [f"(Conflict note: Anthropic made the author of this page. Its products are in papers {own}.)", ""]; yr = lambda a, b: sum(a <= int(x["date"][:4]) <= b for x in r)
+    own, leave = (" and ".join(str(i) for i, x in enumerate(r, 1) if f(x)) for f in (lambda x: "Claude" in x["showed"], lambda x: x["title"].startswith("GPTQ") or "Disaggregated Quantization" in x["title"])); out += [f"(Conflict note: Anthropic made the author of this page. Its tool Claude Code is in papers {own}, and one author of papers {leave} is [on leave there](https://daslab.ista.ac.at/).)", ""]; yr = lambda a, b: sum(a <= int(x["date"][:4]) <= b for x in r)
     n = {}
     for x in r:
         n.setdefault(x["section"], []).append(x)

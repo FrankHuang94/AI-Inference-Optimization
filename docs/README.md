@@ -1,6 +1,6 @@
 # All pages by question
 
-Every page with the question that it answers and its reading time. New here? The [fast path](reference/fast-path.md) has three routes. Built from `data/outline.yml` and the heads of the pages by `make nav`.
+Every page with the question that it answers and its reading time. New here? The [fast path](reference/fast-path.md) has three routes, and the [glossary](reference/glossary.md) explains the words. Built from `data/outline.yml` and the heads of the pages by `make nav`.
 
 **Pages to play with** (download, then open in a browser): [batching simulator](interactive/batching-simulator.html) · [breakthrough timeline](interactive/breakthrough-timeline.html) · [build-against-buy calculator](interactive/build-against-buy-calculator.html) · [company market map](interactive/company-market-map.html) · [cost-per-token model](interactive/cost-per-token-model.html) · [framework comparison explorer](interactive/framework-comparison-explorer.html) · [KV cache calculator](interactive/kv-cache-calculator.html) · [prefill and decode split simulator](interactive/prefill-decode-split-simulator.html) · [prefix-cache simulator](interactive/prefix-cache-simulator.html) · [price-history explorer](interactive/price-history-explorer.html) · [request lifecycle explorer](interactive/request-lifecycle-explorer.html) · [roofline explorer](interactive/roofline-explorer.html) · [speculative decoding simulator](interactive/speculative-decoding-simulator.html) · [technique-stacking calculator](interactive/technique-stacking-calculator.html) · [company database](database.html)
 
@@ -132,14 +132,14 @@ Every page with the question that it answers and its reading time. New here? The
 | 4.4.6 | [Smaller models, faster kernels, shelves for notes](../docs/part-4-companies/profiles/06-optimizers-and-stores.md) | Who makes a living from making models smaller, chips faster, or memory larger? | 10 |
 | 4.5.1 | [Baseten, Fireworks and Together](../docs/part-4-companies/comparisons/01-baseten-fireworks-together.md) | Three hosts, one market: where do they differ? | 8 |
 | 4.5.2 | [Modal and other serverless platforms](../docs/part-4-companies/comparisons/02-serverless-platforms.md) | Why does the same small job cost $12 or $770 a month? | 8 |
-| 4.5.3 | [vLLM with Inferact, and SGLang with RadixArk](../docs/part-4-companies/comparisons/03-inferact-radixark.md) | VLLM or SGLang, and does the company behind it matter? | 7 |
+| 4.5.3 | [vLLM with Inferact, and SGLang with RadixArk](../docs/part-4-companies/comparisons/03-inferact-radixark.md) | Is it vLLM or SGLang, and does the company behind it matter? | 7 |
 | 4.5.4 | [Private engines against open-source engines](../docs/part-4-companies/comparisons/04-private-vs-open-engines.md) | Who is faster, and who measured it? | 8 |
 | 4.5.5 | [fal and other media-inference providers](../docs/part-4-companies/comparisons/05-media-inference.md) | Six shops sell the same models. What is the difference? | 8 |
 | 4.6.1 | [How inference clouds reached very high valuations](../docs/part-4-companies/case-studies/01-valuations.md) | What must come true for a host to be worth $30 billion? | 9 |
 | 4.6.2 | [Turning an open-source engine into a company](../docs/part-4-companies/case-studies/02-open-source-to-company.md) | How did older firms earn money with a free program? | 8 |
 | 4.6.3 | [The compiler startups](../docs/part-4-companies/case-studies/03-compiler-startups.md) | Why did four firms that sold speed end up with chip makers? | 9 |
 | 4.6.4 | [Why chip makers buy inference software companies](../docs/part-4-companies/case-studies/04-chip-makers-buy-software.md) | Which reasons do the buyers give themselves? | 7 |
-| 4.6.5 | [A price war](../docs/part-4-companies/case-studies/05-price-war.md) | What happens when 48 sellers offer one model? | 9 |
+| 4.6.5 | [A price war](../docs/part-4-companies/case-studies/05-price-war.md) | What happens when 48 sellers offer one model? | 10 |
 | 4.6.6 | [One customer moved in-house, one moved out](../docs/part-4-companies/case-studies/06-in-house-and-out.md) | When does it pay to run a model oneself? | 8 |
 | 4.6.7 | [A lost lead](../docs/part-4-companies/case-studies/07-lost-lead.md) | Why did fal overtake Replicate? | 7 |
 | 4.7 | [In-house teams](../docs/part-4-companies/4.07-in-house-teams.md) | What do the large labs run themselves, and what do they still buy? | 10 |
@@ -151,21 +151,21 @@ Every page with the question that it answers and its reading time. New here? The
 | Page | Title | What it answers | Minutes |
 |---|---|---|---|
 | 5.1 | [Cost per token from first principles](../docs/part-5-economics/5.1-cost-per-token.md) (draft) | What does it cost to make a token, and which of the many inputs matters? | 11 |
-| 5.2 | [Prices over time](../docs/part-5-economics/5.2-prices.md) (draft) | How fast do tokens get cheaper, and how much of that is cheaper computing? | 13 |
-| 5.3 | [Where the margin goes](../docs/part-5-economics/5.3-margins.md) (draft) | Of a dollar that a customer pays for AI answers, who keeps how much? | 11 |
+| 5.2 | [Prices over time](../docs/part-5-economics/5.2-prices.md) (draft) | How fast do tokens get cheaper, and how much of that is cheaper computing? | 15 |
+| 5.3 | [Where the margin goes](../docs/part-5-economics/5.3-margins.md) (draft) | Of a dollar that a customer pays for AI answers, who keeps how much? | 12 |
 | 5.4 | [Business models](../docs/part-5-economics/5.4-business-models.md) (draft) | How do firms charge for inference, what does each way earn, and how does it fail? | 9 |
-| 5.5 | [Demand](../docs/part-5-economics/5.5-demand.md) (draft) | Agents, long thinking and falling prices: do buyers spend more in the end, or less? | 11 |
-| 5.6 | [Build, rent or buy the tokens](../docs/part-5-economics/5.6-build-rent-buy.md) (draft) | When does it pay to run a model yourself instead of buying its tokens? | 11 |
+| 5.5 | [Demand](../docs/part-5-economics/5.5-demand.md) (draft) | Agents, long thinking and falling prices: do buyers spend more in the end, or less? | 12 |
+| 5.6 | [Build, rent or buy the tokens](../docs/part-5-economics/5.6-build-rent-buy.md) (draft) | When does it pay to run a model yourself instead of buying its tokens? | 13 |
 
 ### Part 6. Synthesis
 
 | Page | Title | What it answers | Minutes |
 |---|---|---|---|
-| 6.1 | [Which layer captures value?](../docs/part-6-synthesis/6.1-value-capture.md) (draft) | Which layer of inference keeps the money, and what does the chip industry teach about it? | 13 |
-| 6.2 | [What AI-written optimization changes](../docs/part-6-synthesis/6.2-ai-written-optimization.md) (draft) | If AI can write fast inference code itself, what happens to the firms whose product is optimization? | 14 |
-| 6.3 | [Scenarios to 2030](../docs/part-6-synthesis/6.3-scenarios.md) (draft) | How could the business of inference look in 2030, and what would show it early? | 14 |
+| 6.1 | [Which layer captures value?](../docs/part-6-synthesis/6.1-value-capture.md) (draft) | Which layer of inference keeps the money, and what does the chip industry teach about it? | 14 |
+| 6.2 | [What AI-written optimization changes](../docs/part-6-synthesis/6.2-ai-written-optimization.md) (draft) | If AI can write fast inference code itself, what happens to the firms whose product is optimization? | 15 |
+| 6.3 | [Scenarios to 2030](../docs/part-6-synthesis/6.3-scenarios.md) (draft) | How could the business of inference look in 2030, and what would show it early? | 15 |
 | 6.4 | [One hundred diligence questions](../docs/part-6-synthesis/6.4-diligence-questions.md) (draft) | What should anybody ask who wants to understand a company in this field? | 15 |
-| 6.5 | [The nine answers on one page](../docs/part-6-synthesis/6.5-nine-answers.md) (draft) | What does this whole repo say, in ten minutes, and how sure is it? | 11 |
+| 6.5 | [The nine answers on one page](../docs/part-6-synthesis/6.5-nine-answers.md) (draft) | What does this whole repo say, in ten minutes, and how sure is it? | 13 |
 
 ### Reference
 

@@ -66,9 +66,9 @@ def ways(calls, p, price, peak, spare, least, hourly, contract, own, people, mor
     """Dollars a month of four ways to serve `calls` calls a month.
     peak: busiest hour divided by the average hour; spare: room kept free; least: smallest number of chips that the service may shrink to; unit: chips in one server.
     A contract and an owned machine are paid for the peak, in whole servers. Chips by the hour follow the load, never below `least`; they are given back in every empty hour.
-    people: dollars a month for the engine, needed with all chips; more: for the machines, only if one owns them."""
+    people: dollars a month for the engine, needed with all chips; more: for the machines, needed with own chips and with a contract."""
     mean = calls / 730 / calls_per_hour(p); top = max(least, unit * math.ceil(mean * peak * (1 + spare) / unit)); follow = max(least, mean * (1 + spare))
-    return dict(api=calls * call_income(p, *price), hourly=follow * hourly * 730 + people, contract=top * contract * 730 + people, own=top * own * 730 + people + more, chips=top, use=mean / top)
+    return dict(api=calls * call_income(p, *price), hourly=follow * hourly * 730 + people, contract=top * contract * 730 + people + more, own=top * own * 730 + people + more, chips=top, use=mean / top)
 
 
 SPLIT = ("450337", "450336")          # fleets of B300 servers with separate readers and writers, nine of ten users at 127.2 and 189.8 tokens a second
@@ -99,14 +99,15 @@ def machine(chip):
 
 def middle_seller():
     """What a full B200 hour of these tokens brings, by the cheapest offer of each seller at OpenRouter on 31 December 2026.
-    lowest and middle count discounts and spare capacity that can be taken away; steady_* leave both out."""
-    cut = {r["offer"] for r in rows("calc/price_round_offers.csv") if float(r["discount"] or 0) > 0}; best, firm = {}, {}
+    lowest and middle count discounts and spare capacity that can be taken away; steady_* leave out all offers with either; list_middle is the middle if every discount ended."""
+    off = {r["offer"]: float(r["discount"] or 0) for r in rows("calc/price_round_offers.csv")}; cut = {o for o, d in off.items() if d > 0}; best, firm, full = {}, {}, {}
     for r in rows("calc/price_war_offers.csv"):
         v = float(r["b200_income_usd_per_hour"])
         for d in (best, firm) if r["offer"] not in cut and not re.search("spot|flex|batch", r["offer"]) else (best,):
             d[r["seller"]] = min(v, d.get(r["seller"], 1e9))
+        full[r["seller"]] = min(v / (1 - off.get(r["offer"], 0)), full.get(r["seller"], 1e9))
     mid = lambda d: (sorted(d.values())[(len(d) - 1) // 2] + sorted(d.values())[len(d) // 2]) / 2
-    return dict(sellers=len(best), lowest=min(best.values()), middle=mid(best), steady_sellers=len(firm), steady_lowest=min(firm.values()), steady_middle=mid(firm))
+    return dict(sellers=len(best), lowest=min(best.values()), middle=mid(best), steady_sellers=len(firm), steady_lowest=min(firm.values()), steady_middle=mid(firm), list_middle=mid(full))
 
 
 def sensitivity():
@@ -134,17 +135,17 @@ def breakeven():
     v = inputs(); h = example(); m = middle_seller(); own = sum(h.values()) - h["people"]; bill = by_price(1, point())["bill"]; out = []
     for way, k in TERMS:
         usd = v[k] if k else own
-        out.append(dict(way=way, usd_chip_hour=round(usd, 2), **{f"against_{n}_pct": round(100 * usd / x) for n, x in (("the_middle_seller", m["middle"]), ("the_cheapest_steady_price", m["steady_lowest"]), ("the_largest_discount", m["lowest"]), ("deepseek_cheap_hours", bill), ("deepseek_dear_hours", 2 * bill))}))
+        out.append(dict(way=way, usd_chip_hour=round(usd, 2), **{f"against_{n}_pct": round(100 * usd / x) for n, x in (("the_middle_seller", m["middle"]), ("the_cheapest_without_discount", m["steady_lowest"]), ("the_largest_discount", m["lowest"]), ("deepseek_cheap_hours", bill), ("deepseek_dear_hours", 2 * bill))}))
     return out
 
 
 def team():
-    """API bill a year from which chips with a team of their own cost less. Middle seller's price. engineers: for the engine, needed with all chips; an owner needs two more for the machines (cost_inputs.csv)."""
+    """API bill a year from which chips with a team of their own cost less. Middle seller's price. engineers: for the engine, needed with all chips; own chips and chips on a contract need two more people for the machines, at lower pay (cost_inputs.csv)."""
     v = inputs(); h = example(); m = middle_seller()["middle"]; out = []
-    for way, usd, more in (("rented for one year", v["contract_one_year"], 0), ("rented for three years", v["contract"], 0), ("own chips, five years", sum(h.values()) - h["people"], v["people_machines"])):
+    for way, usd, more in (("rented for one year", v["contract_one_year"], v["people_machines"]), ("rented for three years", v["contract"], v["people_machines"]), ("own chips, five years", sum(h.values()) - h["people"], v["people_machines"])):
         for n in (1, 3, 5):
             for use in (.25, .5, .75):
-                gain = m * use - usd; pay = (n + more) * v["person_usd_year"]                    # dollars that one chip saves in an hour; the people of a year
+                gain = m * use - usd; pay = n * v["person_usd_year"] + more * v["machine_person_usd_year"]                    # dollars that one chip saves in an hour; the people of a year
                 out.append(dict(way=way, engineers=n, people=round(n + more), use_pct=round(100 * use), chips=math.ceil(pay / (gain * HOURS)) if gain > 0 else "", api_bill_usd_year=round(pay / gain * m * use) if gain > 0 else ""))
     return out
 
@@ -152,11 +153,27 @@ def team():
 def crossings(engineers=3, peak=2.5, spare=.25, least=8):
     """Smallest number of calls a month at which each way with chips costs less than tokens of the middle seller, and stays below up to three billion."""
     v = inputs(); p = point(); h = example(); own = sum(h.values()) - h["people"]; one = middle_seller()["middle"] / calls_per_hour(p); month = v["person_usd_year"] / 12
-    cost = lambda x: ways(x, p, (0, 0, 0), peak, spare, least, v["hourly"], v["contract"], own, engineers * month, v["people_machines"] * month); xs = [10 ** (5 + i / 1000) for i in range(4478)]; out = []
+    cost = lambda x: ways(x, p, (0, 0, 0), peak, spare, least, v["hourly"], v["contract"], own, engineers * month, v["people_machines"] * v["machine_person_usd_year"] / 12 if engineers else 0); xs = [10 ** (5 + i / 1000) for i in range(4478)]; out = []
     for k, name in (("hourly", "by the hour, given back in every empty hour"), ("contract", "on contract for three years"), ("own", "own chips")):
         last = max((i for i, x in enumerate(xs) if cost(x)[k] >= x * one), default=-1); x = xs[last + 1] if last + 1 < len(xs) else None; r = cost(x or xs[-1])
         out.append(dict(way=name, calls_a_month=round(x, -6) if x else "never below three billion", chips=r["chips"], use_pct=round(100 * r["use"]), token_bill_usd_year=round(12 * x * one, -5) if x else ""))
     return out
+
+
+def peaks():
+    """The same crossings if the busiest hour is another multiple of the average, with three engineers; and chips by the hour without any people."""
+    out = [dict(peak=x, engineers=3, **{r["way"].split(",")[0].replace("on contract for three years", "contract").replace("by the hour", "hourly").replace("own chips", "own"): r["calls_a_month"] for r in crossings(peak=x)}) for x in (1.5, 2, 2.5, 3, 3.5, 4)]
+    return out + [dict(peak=2.5, engineers=0, **{r["way"].split(",")[0].replace("on contract for three years", "contract").replace("by the hour", "hourly").replace("own chips", "own"): r["calls_a_month"] for r in crossings(engineers=0)})]
+
+
+def three_years():
+    """An owned B200 without people if it is written off over three years and still brings a share of its price then."""
+    return {left: round(sum(x for n, x in example(life_years=3, resale_share=left).items() if n != "people"), 2) for left in (0, .16, .46)}
+
+
+def best_models():
+    """Dollars for one call of the tested size at the top models of OpenAI and Anthropic, without the charge for storing."""
+    last = {r["lab"]: r for r in rows("calc/frontier_prices.csv") if r["lab"] in ("OpenAI", "Anthropic")}; return {r["model"]: call_income(point(), *(float(r[c]) for c in ("input_usd_per_mtok", "cached_input_usd_per_mtok", "output_usd_per_mtok"))) for r in last.values()}
 
 
 def chat():
@@ -189,6 +206,6 @@ if __name__ == "__main__":
     print({k: round(v, 3) for k, v in h.items()}, round(full, 3)); print("calls in a full hour", round(calls_per_hour(p)), "cents a call", round(100 * call_cost(full, use, p), 4), "at DeepSeek's price in cheap hours", round(100 * call_income(p, *OFFPEAK), 4)); print("middle seller", middle_seller())
     a, b = by_time(full / use), by_price(full / use, p); print("by time", {k: round(v, 5) for k, v in a.items()}, "stored, if vLLM's own memory counts:", [round(by_time(full / use, kv_bytes=b)["stored"], 5) for b in KV_BYTES_VLLM]); print("by price", {k: round(v, 5) for k, v in b.items()})
     save("cost_hour.csv", [dict(part=k, usd_per_chip_hour=round(v, 3), share_pct=round(100 * v / full)) for k, v in h.items()])
-    save("cost_for_a_million.csv", [dict(way=n, **{k: round(x[k], 5) for k in ("new", "stored", "written")}) for n, x in (("by machine time, always full", by_time(full)), ("by machine time, 50% use", a), ("by price list, 50% use", b), ("DeepSeek's price, cheap hours", dict(zip(("new", "stored", "written"), OFFPEAK))))])
-    for n, t in (("one_customer.csv", one_customer()), ("cost_chat.csv", chat()), ("cost_sensitivity.csv", sensitivity()), ("breakeven.csv", breakeven()), ("breakeven_team.csv", team()), ("breakeven_volume.csv", crossings())):
+    save("cost_for_a_million.csv", [dict(way=n, **{k: round(x[k], 5) for k in ("new", "stored", "written")}) for n, x in (("by machine time, always full", by_time(full)), ("by machine time, 50% use", a), ("the same, with the memory that vLLM reserved", by_time(full / use, kv_bytes=KV_BYTES_VLLM[1])), ("by price list, 50% use", b), ("DeepSeek's price, cheap hours", dict(zip(("new", "stored", "written"), OFFPEAK))))])
+    for n, t in (("one_customer.csv", one_customer()), ("cost_chat.csv", chat()), ("cost_sensitivity.csv", sensitivity()), ("breakeven.csv", breakeven()), ("breakeven_team.csv", team()), ("breakeven_volume.csv", crossings()), ("breakeven_peak.csv", peaks())):
         save(n, t); [print(r) for r in t]

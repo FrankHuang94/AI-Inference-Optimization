@@ -3,7 +3,7 @@
     python scripts/calc/one_dollar.py       # prints the cents and writes data/calc/one_dollar_model.csv
 
 Steps, each with a low, a middle and a high value (sources in data/calc/one_dollar.csv):
-    rent       share of the customer's dollar that the host hands on for chips: 40 to 70 cents, middle 50 (outside estimates only, grade E). Hosts with published figures lie outside: Cerebras' cloud 76, SiliconFlow 219
+    rent       direct costs of the host, all counted as rent of chips: 40 to 70 cents of the customer's dollar, middle 50 (outside estimates only, grade E). Hosts with published figures lie outside: Cerebras' cloud 76, SiliconFlow 219
     cloud      what the cloud does with a dollar of sales: wear of chips and network 46, buildings 19, power 6, own operating income 5.7, the rest is other costs (CoreWeave, third quarter of 2026, grade A)
     hardware   NVIDIA's part of the hardware that wears out: 63 to 90 cents of a dollar, middle 75 (a guess, grade E)
     maker      what NVIDIA keeps as operating income, 66.9, and what it spends on what it sells, 25.2 (grade A)
@@ -20,9 +20,14 @@ OWED = "Interest that the cloud owes"
 
 
 def dollar(rent, nv):
-    wear, chips = rent * WEAR, rent * WEAR * nv; d = {"Host, before staff and sales": 1 - rent, "NVIDIA, operating income": chips * .669, "Buildings": rent * HALLS, "Power": rent * POWER, "Cloud, before interest": rent * OWN, "Memory makers, operating income": chips * .252 * .45 * .797, "TSMC, operating income": chips * .252 * .31 * .587}
+    wear, chips = rent * WEAR, rent * WEAR * nv; d = {"Host, before research and sales": 1 - rent, "NVIDIA, operating income": chips * .669, "Buildings": rent * HALLS, "Power": rent * POWER, "Cloud, before interest": rent * OWN, "Memory makers, operating income": chips * .252 * .45 * .797, "TSMC, operating income": chips * .252 * .31 * .587}
     d["Other costs of the cloud"] = rent * (1 - WEAR - HALLS - POWER - OWN); d["Other hardware, and costs of NVIDIA and its suppliers"] = wear - sum(d[k] for k in ("NVIDIA, operating income", "Memory makers, operating income", "TSMC, operating income"))
     return d
+
+
+def newest_rack(rent=RENT[1]):
+    """The same dollar with the parts of a Vera Rubin rack: memory 26% of its price, NVIDIA's chips about half (Morgan Stanley, relayed, grade E). Returns NVIDIA's and the memory makers' operating income."""
+    return rent * WEAR * .50 * .669, rent * WEAR * .26 * .797
 
 
 def owed(rent):
@@ -36,4 +41,4 @@ if __name__ == "__main__":
     out.append(dict(who=OWED, cents_middle=round(100 * owed(RENT[1]), 1), cents_low=round(100 * owed(RENT[0]), 1), cents_high=round(100 * owed(RENT[2]), 1)))
     with (ROOT / "one_dollar_model.csv").open("w", newline="") as f:
         w = csv.DictWriter(f, out[0], lineterminator="\n"); w.writeheader(); w.writerows(out)
-    [print(r) for r in out]
+    [print(r) for r in out]; print("newest rack: NVIDIA %.1f, memory %.1f cents" % tuple(100 * x for x in newest_rack()))

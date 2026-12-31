@@ -590,7 +590,7 @@ llama.cpp, or a door to it such as Ollama or LM Studio. ([3.7](../part-3-framewo
 
 <details><summary><b>95.</b> Why do the large engines turn away from compilers?</summary>
 
-Slow starts, extra work for each new kernel, and less speed in use. ([3.8](../part-3-frameworks/layers/3.08-compilers.md))
+SGLang names slow starts, extra work for each new kernel, more code, and less speed in use. NVIDIA and vLLM gave no such list. ([3.8](../part-3-frameworks/layers/3.08-compilers.md))
 
 </details>
 
@@ -674,7 +674,7 @@ A special package runs on the first day. The last repair that changed answers ca
 
 <details><summary><b>109.</b> How far is AMD's MI355X behind NVIDIA's B200 in December 2026?</summary>
 
-Hardly: 0.96 of the work of one server in the middle of twelve pairs. Against newer racks it is far behind. ([3.19.6](../part-3-frameworks/case-studies/06-rocm-amd.md))
+In the middle hardly, 0.96 of the work of one server. But the twelve pairs run from 0.25 to 2.10, and none lies near the middle. Against newer racks it is far behind. ([3.19.6](../part-3-frameworks/case-studies/06-rocm-amd.md))
 
 </details>
 
@@ -686,7 +686,7 @@ Hardly: 0.96 of the work of one server in the middle of twelve pairs. Against ne
 
 <details><summary><b>111.</b> Why did Hugging Face stop developing its engine?</summary>
 
-It brought no business. The scarce thing was the shelf of models, not the engine (our reading). ([3.19.3](../part-3-frameworks/case-studies/03-tgi-maintenance.md))
+It gave no reason. Its own people already worked more on vLLM. In our reading the scarce thing was the shelf of models, not the engine. ([3.19.3](../part-3-frameworks/case-studies/03-tgi-maintenance.md))
 
 </details>
 
@@ -746,9 +746,9 @@ The private side: 33 of 42. ([4.5.4](../part-4-companies/comparisons/04-private-
 
 </details>
 
-<details><summary><b>121.</b> Which closed engine was tested by a neutral party, and how did it do?</summary>
+<details><summary><b>121.</b> Which closed engine of a whole server was tested by a neutral party, and how did it do?</summary>
 
-TileRT: level with SGLang up to 300 tokens a second for each user, and up to 2.4 times ahead above that. ([4.5.4](../part-4-companies/comparisons/04-private-vs-open-engines.md))
+TileRT, with the free vLLM on its reading chips: level with SGLang up to 300 tokens a second for each user, and up to 2.4 times ahead above that. ([4.5.4](../part-4-companies/comparisons/04-private-vs-open-engines.md))
 
 </details>
 
@@ -824,7 +824,7 @@ Hugging Face by NVIDIA, Decart's software by Amazon, Applied Compute by Palo Alt
 
 </details>
 
-<details><summary><b>134.</b> Which two universities stand behind most firms with a laboratory founder?</summary>
+<details><summary><b>134.</b> Which two universities stand behind the most firms with a laboratory founder?</summary>
 
 Berkeley and MIT, five firms each. ([4.9](../part-4-companies/4.09-people-origins.md))
 
@@ -862,7 +862,7 @@ It rents out chips by the second and runs the customer's own program. ([4.3.4](.
 
 <details><summary><b>140.</b> Why is DeepInfra cheap?</summary>
 
-It owns its machines and keeps the product simple. ([4.3.6](../part-4-companies/deep-dives/deepinfra.md))
+It owns its machines, bought early, and runs them with about 30 people. ([4.3.6](../part-4-companies/deep-dives/deepinfra.md))
 
 </details>
 
@@ -918,7 +918,7 @@ Text at 394 tokens a second costs nearly ten times as much as text at 148. ([5.1
 
 <details><summary><b>149.</b> "Our GPUs run at 90%." Why does that say little?</summary>
 
-The usual counter shows "busy" as soon as anything runs. One user is enough. ([5.1](../part-5-economics/5.1-cost-per-token.md))
+The usual counter shows "busy" as soon as anything runs. One user can be enough (our reading). ([5.1](../part-5-economics/5.1-cost-per-token.md))
 
 </details>
 
@@ -948,13 +948,13 @@ Four points. Its range goes from 6 to 117,290. ([5.2](../part-5-economics/5.2-pr
 
 <details><summary><b>154.</b> How often does the list price of one and the same model change?</summary>
 
-Seldom. Of 247 models at 13 sellers we found no second price for 191. ([5.2](../part-5-economics/5.2-prices.md))
+Seldom. Of 242 models at 13 sellers we found no second price for 175. ([5.2](../part-5-economics/5.2-prices.md))
 
 </details>
 
 <details><summary><b>155.</b> OpenAI's price for one test score fell 363 times. How far did the market's price for that score fall, and why?</summary>
 
-108 times, because Google sold the same score for less on the first day. Two cuts on OpenAI's list made 25 times of the 363, shorter answers most of the rest. ([5.2](../part-5-economics/5.2-prices.md))
+15 or 108 times, by two counts of tokens, because Google sold the same score for less on the first day. Two cuts on OpenAI's list made 25 times of the 363, shorter answers most of the rest. ([5.2](../part-5-economics/5.2-prices.md))
 
 </details>
 
@@ -972,7 +972,7 @@ It got 15 times longer, while the written token got 5 times cheaper. ([5.2](../p
 
 <details><summary><b>158.</b> Were there more price rises or price cuts in 2026?</summary>
 
-More cuts. For one and the same model we count 35 cuts and 15 rises. Another 16 new models opened dearer than the ones that they follow. ([5.2](../part-5-economics/5.2-prices.md))
+For one and the same model we count 37 cuts and 22 rises, but 23 of the cuts come from one host. Of the labs' new models 25 opened dearer than the one before and 20 cheaper, 11 of these since September. ([5.2](../part-5-economics/5.2-prices.md))
 
 </details>
 
@@ -1038,7 +1038,7 @@ It grew 6.6 times, because paid tokens grew about 36 times (four weeks at each e
 
 <details><summary><b>169.</b> Did cheaper tokens start the growth of 2026?</summary>
 
-Not alone. From January to July the firms in Ramp's data bought 3.7 times the tokens at a price that hardly moved. We think that agents mattered most. ([5.5](../part-5-economics/5.5-demand.md))
+Not alone. From January to July the firms in Ramp's data bought 3.7 times the tokens, while the price swung and ended a fifth higher. We think that agents mattered most. ([5.5](../part-5-economics/5.5-demand.md))
 
 </details>
 
@@ -1062,7 +1062,7 @@ Thrift can raise total use. Britain spent more on light for a century, and less 
 
 <details><summary><b>173.</b> How large must the yearly token bill be to carry three engineers?</summary>
 
-About $2 to $3 million, if the chips do 50% to 75% of their full work. With a daily peak of 2.5 times the average, own chips need about $7 million. ([5.6](../part-5-economics/5.6-build-rent-buy.md))
+About $2 to $4 million, if the chips do 50% to 75% of their full work. With a daily peak of 2.5 times the average, own chips need about $6 million. ([5.6](../part-5-economics/5.6-build-rent-buy.md))
 
 </details>
 
@@ -1118,7 +1118,7 @@ At the gate. A chip must pass the checking tools. An engine can be tried on a te
 
 <details><summary><b>182.</b> Where do AI-written kernels win, and where do they lose?</summary>
 
-They win on new models and against ordinary code. They lose where experts have polished for years, and most lose ground on the newest instructions of a chip. ([6.2](../part-6-synthesis/6.2-ai-written-optimization.md))
+They win against ordinary code and on new models. They lose where experts have polished for years, and on the newest instructions of a chip. ([6.2](../part-6-synthesis/6.2-ai-written-optimization.md))
 
 </details>
 
@@ -1160,7 +1160,7 @@ Machines and operation, the check, repairs over years, or the firm itself. ([6.2
 
 <details><summary><b>189.</b> Name the three outcomes and the one cause of the scenarios to 2030.</summary>
 
-The free engine wins. Chip makers win with their own software. A few labs take most of the money. The cause that pushes all three: AI writes the engine. ([6.3](../part-6-synthesis/6.3-scenarios.md))
+The free engine wins. Chip makers win with their own software. A few labs take most of the money. The cause behind much of it: AI writes the engine. ([6.3](../part-6-synthesis/6.3-scenarios.md))
 
 </details>
 
@@ -1172,7 +1172,7 @@ We found public forecasts for single numbers, and none for the four scenarios. A
 
 <details><summary><b>191.</b> Which number would show that the free engine has won?</summary>
 
-The best private engine at most 1.2 times ahead, two quarters running, by the end of 2027. ([6.3](../part-6-synthesis/6.3-scenarios.md))
+The best private engine at most 1.2 times ahead at 300 to 450 tokens a second for each user, two quarters running, by the end of 2027. ([6.3](../part-6-synthesis/6.3-scenarios.md))
 
 </details>
 

@@ -28,7 +28,7 @@ A *run rate* is one month times twelve. *Bookings* are orders signed. The two ca
 
 ![Table of eight models at three hosts. Four cost the same everywhere. Two DeepSeek versions differ by 2%. For one call of an agent GLM-5.3 is cheapest at Baseten, and DeepSeek V4.1 Flash 1214 at Fireworks. The dearest of the three asks 36% and 67% more.](../../assets/svg/hosts-bill.svg)
 
-**Figure 1. For an agent, two models out of eight are worth a look at the price list.** One call: 94,000 tokens in, nine tenths of them read before. For a short chat GLM-5.3 is cheapest at Together, by 10%. Source: price pages, 29 and 30 December 2026, `data/calc/host_bill.csv`.
+**Figure 1. For an agent, two models out of eight are worth a look at the price list.** One call: 94,000 tokens in, nine tenths of them read before. For a short chat GLM-5.3 is cheapest at Together, by 10%. *1214* is DeepSeek's version of 14 December, *1017* the one before it. Source: price pages, 29 and 30 December 2026, `data/calc/host_bill.csv`.
 
 **Why the same price?** Each of the three mostly copies the list of the model's maker. The gaps come from *cached* text, text that the host has read before. An agent sends nine tenths of its text again. For GLM-5.3 a million cached tokens cost 14 cents at Baseten, 23 at Together and 26 at Fireworks.
 

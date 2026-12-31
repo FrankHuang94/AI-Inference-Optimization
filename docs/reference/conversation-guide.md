@@ -80,7 +80,7 @@ They are easier to remember as a story: how a request spends its time, what shar
 
 1. **96%.** The share of time that writing takes for one long question on an idle server ([0.2](../part-0-start-here/0.2-life-of-one-request.md)).
 2. **21 and 12.** On one measured machine 256 users at once brought 21 times the work, and each stream was 12 times slower ([1.4](../part-1-foundations/1.4-batching-speed-cost.md)).
-3. **291 to 1.** What a coding agent reads for each token that it writes, in a public trace of Claude Code and Codex from 2026. On one marketplace it is about 100 to 1 ([2.19.6](../part-2-techniques/case-studies/06-coding-agent-traffic.md)).
+3. **291 to 1.** What a coding agent reads for each token that it writes, in a public trace of Claude Code and Codex of September 2025 to July 2026 ([2.19.6](../part-2-techniques/case-studies/06-coding-agent-traffic.md)). On the marketplace OpenRouter it is 94 to 1 ([1.5](../part-1-foundations/1.5-workloads.md)).
 4. **2% to 50%.** What a cached token costs, compared with a new one, at the sellers that give a discount ([2.19.5](../part-2-techniques/case-studies/05-prompt-caching-pricing.md)).
 5. **1.2 to 2 times.** The usual gain from guessing ahead under load. Famous figures are higher ([2.7](../part-2-techniques/cards/2.07-speculative-decoding.md)).
 6. **1.6 to 2 times.** The usual gain from half the bits, when half the chips are enough as well ([2.6](../part-2-techniques/cards/2.06-quantization.md)).

@@ -2,7 +2,7 @@ milestone_id,lane,turning_point,event,why,page
 c216-ms-superopt87,technique,no,A machine searches for the shortest program that does a job,The idea behind today's AI-written kernels is almost forty years old,2.16
 c216-ms-atlas97,technique,no,ATLAS tunes matrix code by timing it on the machine,Tuning by trial instead of by hand,2.16
 c213-ms-hinton15,technique,no,Distillation gets its name,A small model learns from a large one,2.13
-h8-ms-awsml15,price,no,"Amazon sells predictions at $0.10 per 1,000",The first simple price for inference that we found,4.0
+h8-ms-awsml15,price,no,"Amazon sells predictions at $0.10 per 1,000",The first simple price for inference that we found,4.1
 h-tfserving16,engine,no,Google opens TensorFlow Serving,The first widely used server for finished models,3.0
 h-tensorrt16,engine,no,"NVIDIA announces its GPU Inference Engine, later TensorRT",The chip maker enters inference software,3.0
 c29-shazeer17,technique,no,Google builds a layer of many small experts,The root of today's large open models,2.9
@@ -15,7 +15,7 @@ h-mqa19,technique,no,One set of notes for all readers in a layer,"Smaller notes,
 h-mlperf19,technique,no,"MLPerf Inference, the shared test of the industry",Claims can be compared,2.0
 h-gpt3api20,model,yes,OpenAI opens an API to GPT-3 in a closed test,From October it is sold by the token,2.0
 h-tritonlang21,engine,no,OpenAI releases Triton 1.0,Kernels in a language close to Python,3.9
-h-h100fp8-22,chip,no,NVIDIA announces the H100,The first NVIDIA chip with 8-bit floating point,3.18
+h-h100fp8-22,chip,no,NVIDIA announces the H100,The first NVIDIA chip with 8-bit floating point,2.18.6
 h-flashattention22,technique,yes,FlashAttention avoids trips to slow memory,Showed that moving data is the limit,2.18.3
 h-orca22,technique,yes,Orca plans one word at a time,Continuous batching for Transformers,2.18.2
 h-llmint8-22,technique,no,Large models in 8 bits,"Half the memory, not yet faster",2.18.6
@@ -39,7 +39,7 @@ h-mixtral23,model,no,"Mixtral 8x7B, the first popular open expert model",Sets of
 h-radixattention23,technique,yes,SGLang finds shared beginnings by itself,"Made long, repeated prompts cheap",2.18.7
 h-sglang24,engine,no,SGLang can be installed,vLLM gets its closest rival,3.2
 c210-ms-nvl72-24,chip,no,NVIDIA announces GB200 NVL72,72 chips that act as one,2.10
-b01-ms-dsv2price,price,yes,"DeepSeek-V2 for 1 yuan in and 2 yuan out, a million tokens",Sets off China's price war,5.2
+b01-ms-dsv2price,price,yes,"DeepSeek-V2 for 1 yuan in and 2 yuan out, a million tokens",Sets off China's price war,4.6.5
 h-mla24,technique,yes,DeepSeek-V2 stores its notes compressed,The model itself does the work of cache software,2.18.1
 h-gcache24,price,no,Google prices stored text,The first price for cached tokens,2.19.5
 h-characterai24,model,no,"Character.AI tells how it serves 20,000 questions a second","Model, engine and product designed together",2.19.1
@@ -63,7 +63,7 @@ h-llmd25,engine,no,"Red Hat, Google and others launch llm-d",Routing and the spl
 h-gb200-25,engine,no,SGLang's team shows DeepSeek on a rack of 72 chips,"2.7 times the output of an H100 for each chip, by its makers",2.19.7
 h-nvfp4-25,chip,no,NVIDIA describes its 4-bit format NVFP4,"Half the bits again, with scales in the chip",2.6
 h-gptoss25,model,no,OpenAI releases gpt-oss in 4 bits,An American open model from a large lab,2.0
-h-dsa25,price,no,DeepSeek adds sparse attention and halves its prices the same day,A new model design is passed on as a price,5.2
+h-dsa25,price,no,DeepSeek adds sparse attention and halves its prices the same day,A new model design is passed on as a price,2.2
 h-inferencemax25,technique,no,"InferenceMAX, later InferenceX, goes online",Public tests that never stop,3.16
 h-tgimaint25,engine,no,Hugging Face stops developing its engine,It sends its users to vLLM and SGLang,3.19.3
 h-groqnvidia25,company,yes,NVIDIA licenses Groq's technology and hires its founder,Not a purchase: a license with people,4.8
@@ -76,10 +76,10 @@ h-radixark26,company,no,RadixArk starts with $100 million,The makers of SGLang f
 h-kimik3-26,model,no,Kimi K3 with 2.8 trillion weights,Most layers without growing notes,2.2
 h8-ms-modular26,company,no,Qualcomm completes the purchase of Modular,$3.1 billion in shares for a compiler and engine,4.3.10
 e04-ms-spacex26,company,no,SpaceX completes the purchase of Cursor's maker,A large customer of hosts joins a lab,2.19.4
-fw8-ms-gpuprice26,price,no,GPU-hours get 11% to 30% dearer at Fireworks,Chips are scarce again,5.2
+fw8-ms-gpuprice26,price,no,GPU-hours get 11% to 30% dearer at Fireworks,Chips are scarce again,4.3.2
 c23-ms-19,price,no,Anthropic prices cached text at 2.5% of input on Claude Fable 5.1,Reading the same text again is almost free,2.3
 h8-ms-hfnvidia26,company,yes,NVIDIA agrees to buy Hugging Face,"$11.9 billion by the filing, $12.9 billion by its own post; not closed at the end of the year",4.8
-c22-ms-dsv41-26,model,no,DeepSeek V4.1 Flash needs a quarter of the notes in fast memory,"Small notes, low price",2.2
+c22-ms-dsv41-26,model,no,DeepSeek V4.1 Flash needs a quarter of the fast memory for notes that its forerunner needed,"Small notes, low price",2.2
 c25-ms-deepinfer26,engine,no,DeepSeek opens the core of its engine,And names vLLM as its origin,4.7
 rt8-ms-stripeclose26,company,no,Stripe completes the purchase of OpenRouter,The cash desk of the token trade changes hands,4.3.16
 lb8-ms-ant-ipo,company,no,Anthropic lists on Nasdaq,A lab shows its costs by the quarter,5.3
@@ -89,7 +89,7 @@ ih9-ms-musmith26,technique,no,µSmith: agents write whole engines,Built with Cla
 di8-ms-price-up,price,no,Some sellers raise the price of an old open model,Token prices do not only fall,5.2
 tg8-ms-h100renew,price,no,"Together renews 3,072 H100 chips at a price 72% higher",Chips of 2022 gain value as they age,4.3.3
 vllm-m36,technique,no,Kernels written by OpenAI's GPT-Ada lead a public test,Outsiders cannot repeat them yet,2.18.12
-s10-ms-zhipu-ipo,company,no,Zhipu lists in Hong Kong,The first maker of language models with public accounts that we found,5.3
+s10-ms-zhipu-ipo,company,no,Zhipu lists in Hong Kong,"The first firm that lives mainly from language models to open its books, that we found",4.6.5
 s10-ms-cerebras-ipo,company,no,Cerebras lists on Nasdaq,A chip maker with an inference cloud shows its accounts,4.4.1
-s10-ms-gpt35price,price,no,GPT-3.5 Turbo costs a tenth of the model before,The first large price cut of the new age,2.0
+s10-ms-gpt35price,price,no,GPT-3.5 Turbo costs a tenth of the model before,Three months after ChatGPT,2.0
 s10-ms-o3cut,price,no,OpenAI cuts the price of o3 by 80%,"The same model for a fifth of the price, overnight",5.2

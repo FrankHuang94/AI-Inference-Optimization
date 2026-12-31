@@ -2,7 +2,7 @@
 
 **How AI inference is made faster and cheaper, which companies do it, and who keeps the profit.**
 
-*Inference* is running a finished AI model to get an answer. It happens every time somebody asks. This is a visual, sourced book about it: 131 pages, 872 pictures, 14 pages to play with, and the tables behind them. Software comes first. Chips appear where they change the software.
+*Inference* is running a finished AI model to get an answer. It happens every time somebody asks. This is a visual, sourced book about it: 131 pages, 873 pictures, 14 pages to play with, a searchable database of companies, and the tables behind it all. Software comes first. Chips appear where they change the software.
 
 **For whom:** you know business, finance or chips, and you do not write software. Code is explained in plain English first and shown second.
 
@@ -22,7 +22,7 @@
 | A meeting tomorrow | [The conversation guide](docs/reference/conversation-guide.md) and [one hundred questions](docs/part-6-synthesis/6.4-diligence-questions.md) to ask a company |
 | A word you do not know | [The glossary](docs/reference/glossary.md) |
 
-New to the subject? These three come first: [the one-page map](docs/part-0-start-here/0.1-one-page-map.md), [the life of one request](docs/part-0-start-here/0.2-life-of-one-request.md) and [how to read a performance claim](docs/part-0-start-here/0.3-reading-performance-claims.md).
+New to the subject? Start with [the one-page map](docs/part-0-start-here/0.1-one-page-map.md) and [the life of one request](docs/part-0-start-here/0.2-life-of-one-request.md), then read the nine answers.
 
 ![Eight stacked layers from application to chip: application, gateway, inference service, cluster control, engine, cache, compilers and kernels, chips and links. Each lists its job, the technique cards that live there and example products.](docs/assets/svg/map-layers.svg)
 
@@ -30,7 +30,7 @@ New to the subject? These three come first: [the one-page map](docs/part-0-start
 
 ## How far can you trust it?
 
-**Every claim about performance or money carries a grade.** Most company claims get a D.
+**Claims about performance or money carry a grade on the page that holds the evidence.** Short lists such as the flashcards link to it. Most company claims get a D.
 
 | Grade | Meaning |
 |---|---|
@@ -57,8 +57,8 @@ The full rules are [here](docs/reference/evidence-rules.md).
 | 2 | Optimization techniques ★ | 40 | 78,000 |
 | 3 | Frameworks and software systems ★ | 25 | 56,000 |
 | 4 | Company landscape ★ | 41 | 76,000 |
-| 5 | Economics | 6 | 10,000 |
-| 6 | Synthesis | 5 | 11,000 |
+| 5 | Economics | 6 | 11,000 |
+| 6 | Synthesis | 5 | 12,000 |
 | Reference | Glossary, papers, timeline, conversation guide, flashcards | 6 | 19,000 |
 <!-- nav:end -->
 

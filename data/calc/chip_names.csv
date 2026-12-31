@@ -1,18 +1,18 @@
 hardware_id,short,what_it_is,rent_row
-nvidia-a100-80gb,A100,"One chip, the generation before the H100",
+nvidia-a100-80gb,A100,"One chip, the generation before the H100. Here with 80 GB; the first version of May 2020 had 40",
 nvidia-h100-sxm,H100,"One chip, sold in servers of eight",H100
 nvidia-h800-sxm,H800,An H100 for China with slower links between the chips,
 nvidia-h200-sxm,H200,An H100 with 1.76 times the memory,H200
-nvidia-b200-sxm,B200,"One chip of the next generation, sold in servers of eight. The first with 4-bit arithmetic",B200
-nvidia-b300-sxm,B300,A B200 with 1.6 times the memory,B300
+nvidia-b200-sxm,B200,"One chip of the next generation, sold in servers of eight. NVIDIA's first with numbers in 4 bits that have a floating point",B200
 nvidia-gb200-nvl72-gpu,GB200,The generation of the B200 as a rack: 72 chips that work as one machine,
+nvidia-b300-sxm,B300,A B200 with half as much memory again: 288 GB built in against 192 (of these 180 can be used),B300
 nvidia-gb300-nvl72-gpu,GB300,The same rack with the chip of the B300,GB300
 nvidia-rubin,Rubin (Vera Rubin),"The generation after that, again 72 chips in a rack",
+nvidia-groq3-lpu,Groq 3 (LPX),"A chip with memory only on the chip itself. Many of them write for one model, beside a rack of NVIDIA's",
 amd-mi300x,MI300X,"One chip, sold in servers of eight",
 amd-mi355x,MI355X,"One chip, sold in servers of eight. Rival of the B200 and B300",
-amd-mi455x,MI455X,AMD's first rack of 72 chips,
+amd-mi455x,MI455X,The chip of AMD's first rack of 72,
 google-tpu7x-ironwood,TPU 7x (Ironwood),"Google's own chip, for rent in its cloud",
 aws-trainium3,Trainium3,"Amazon's own chip, for rent in its cloud",
-nvidia-groq3-lpu,Groq 3 (LPX),"A chip with memory only on the chip itself. Many of them write for one model, beside a rack of NVIDIA's",
 cerebras-wse3,WSE-3,A whole wafer as one chip,
 huawei-950dt,Ascend 950DT,Huawei's chip for writing. A sister chip reads,

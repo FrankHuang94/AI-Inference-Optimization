@@ -18,25 +18,25 @@
 
 ## Chips by name
 
-From old to new, by maker.
+By maker, and from old to new. A rack is one machine of many chips.
 
 | Name | Maker and date | What it is | Fast memory of one chip | Rent by the hour |
 |---|---|---|---|---|
-| A100 | NVIDIA, announced November 2020 | One chip, the generation before the H100 | 80 GB |  |
+| A100 | NVIDIA, announced November 2020 | One chip, the generation before the H100. Here with 80 GB; the first version of May 2020 had 40 | 80 GB |  |
 | H100 | NVIDIA, announced March 2022 | One chip, sold in servers of eight | 80 GB | $3.88 |
 | H800 | NVIDIA | An H100 for China with slower links between the chips | | |
 | H200 | NVIDIA, announced November 2023 | An H100 with 1.76 times the memory | 141 GB | $4.35 |
-| B200 | NVIDIA, announced March 2024 | One chip of the next generation, sold in servers of eight. The first with 4-bit arithmetic | 180 GB | $7.50 |
-| B300 | NVIDIA, announced March 2025 | A B200 with 1.6 times the memory | 288 GB | $9.00 |
+| B200 | NVIDIA, announced March 2024 | One chip of the next generation, sold in servers of eight. NVIDIA's first with numbers in 4 bits that have a floating point | 180 GB | $7.50 |
 | GB200 | NVIDIA, announced March 2024 | The generation of the B200 as a rack: 72 chips that work as one machine | 186 GB |  |
+| B300 | NVIDIA, announced March 2025 | A B200 with half as much memory again: 288 GB built in against 192 (of these 180 can be used) | 288 GB | $9.00 |
 | GB300 | NVIDIA, announced March 2025 | The same rack with the chip of the B300 | 288 GB | $15.86 |
 | Rubin (Vera Rubin) | NVIDIA, announced January 2026 | The generation after that, again 72 chips in a rack | 288 GB |  |
+| Groq 3 (LPX) | NVIDIA, announced March 2026 | A chip with memory only on the chip itself. Many of them write for one model, beside a rack of NVIDIA's | 0.5 GB |  |
 | MI300X | AMD, on sale December 2023 | One chip, sold in servers of eight | 192 GB |  |
 | MI355X | AMD, on sale June 2025 | One chip, sold in servers of eight. Rival of the B200 and B300 | 288 GB |  |
-| MI455X | AMD, on sale July 2026 | AMD's first rack of 72 chips | 432 GB |  |
+| MI455X | AMD, on sale July 2026 | The chip of AMD's first rack of 72 | 432 GB |  |
 | TPU 7x (Ironwood) | Google, announced April 2025 | Google's own chip, for rent in its cloud | 192 GB |  |
 | Trainium3 | AWS, on sale December 2025 | Amazon's own chip, for rent in its cloud | 144 GB |  |
-| Groq 3 (LPX) | NVIDIA, announced March 2026 | A chip with memory only on the chip itself. Many of them write for one model, beside a rack of NVIDIA's | 0.5 GB |  |
 | WSE-3 | Cerebras, announced March 2024 | A whole wafer as one chip | 44 GB |  |
 | Ascend 950DT | Huawei, announced September 2025 | Huawei's chip for writing. A sister chip reads | 144 GB |  |
 
@@ -116,7 +116,7 @@ Rents are the middle of public price lists on 20 December 2026 (American Compute
 - **Compute-bound.** Arithmetic is the limit. True for reading prompts. ([1.2](../part-1-foundations/1.2-memory-bandwidth-roofline.md))
 - **Compute commitment.** A promise to rent chips for a sum over years. ([4.1](../part-4-companies/4.01-market-map.md))
 - **Compute margin.** Sales less the cost of running models, often for paying users only. Not comparable with the gross margin. ([5.3](../part-5-economics/5.3-margins.md))
-- **Conductor.** Our word for the software above many engines, such as Dynamo or llm-d. Trade word: orchestrator. ([3.4](../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md))
+- **Conductor.** Our word for the software above many engines, such as Dynamo or llm-d. Trade word: orchestrator. ([3.15](../part-3-frameworks/3.15-comparison-guide.md))
 - **Container.** A program packed with all it needs, so that it runs anywhere. ([3.11](../part-3-frameworks/layers/3.11-orchestration-routing.md))
 - **Context.** All text that the model can see at the moment. ([1.3](../part-1-foundations/1.3-kv-cache.md))
 - **Context window.** The longest text that a model can take in, counted in tokens. ([1.3](../part-1-foundations/1.3-kv-cache.md))
@@ -156,7 +156,7 @@ Rents are the middle of public price lists on 20 December 2026 (American Compute
 - **Endpoint.** The address behind which a model answers. ([4.1](../part-4-companies/4.01-market-map.md))
 - **Epoch AI.** A research group that measures models and the price of their answers. ([5.2](../part-5-economics/5.2-prices.md))
 - **Eviction.** Throwing out old notes when the memory is full. ([2.3](../part-2-techniques/cards/2.03-prefix-caching.md))
-- **Evidence grade.** This repo's mark for proof, from A (independent test or public record) to E (press report or estimate).
+- **Evidence grade.** This repo's mark for proof, from A (independent test or public record) to E (press report or estimate). [The rules](evidence-rules.md).
 - **Expert.** One of the many small blocks in a mixture-of-experts model. ([2.9](../part-2-techniques/cards/2.09-moe-serving.md))
 - **Expert parallelism.** Spreading the experts of one model over many chips. ([2.9](../part-2-techniques/cards/2.09-moe-serving.md))
 - **Expert pruning.** Removing whole experts from a model. ([2.13](../part-2-techniques/cards/2.13-pruning-sparsity-distillation.md))
@@ -268,7 +268,7 @@ Rents are the middle of public price lists on 20 December 2026 (American Compute
 - **Marketplace.** A shop in which many sellers offer the same models. ([4.3.16](../part-4-companies/deep-dives/openrouter.md))
 - **Matrix multiplication.** Multiplying two tables of numbers. Most of a model's arithmetic. ([1.2](../part-1-foundations/1.2-memory-bandwidth-roofline.md))
 - **MAX.** Modular's engine. ([4.3.10](../part-4-companies/deep-dives/modular.md))
-- **MCP.** An open standard for offering tools to models, begun by Anthropic. ([3.12](../part-3-frameworks/layers/3.12-structured-output-runtimes.md))
+- **MCP.** An open standard for offering tools to models, begun by Anthropic. ([2.15](../part-2-techniques/cards/2.15-structured-output-agents.md))
 - **Megawatt.** The unit in which data centers are rented and built. One feeds about six racks of 72 chips of the GB300 kind, cooling included. ([5.1](../part-5-economics/5.1-cost-per-token.md))
 - **Memory-bound.** Moving data is the limit. True for writing answers. ([1.2](../part-1-foundations/1.2-memory-bandwidth-roofline.md))
 - **Micro virtual machine.** A very small computer inside a computer with an operating system of its own. A strong wall. ([3.12](../part-3-frameworks/layers/3.12-structured-output-runtimes.md))
@@ -374,7 +374,7 @@ Rents are the middle of public price lists on 20 December 2026 (American Compute
 - **Reference design.** A finished example that a chip maker gives away. ([6.1](../part-6-synthesis/6.1-value-capture.md))
 - **Reinforcement learning.** Training by reward: good answers are strengthened. It needs a great deal of inference. ([1.5](../part-1-foundations/1.5-workloads.md))
 - **Reproducible.** Others can run the same test and get the same result. ([0.3](../part-0-start-here/0.3-reading-performance-claims.md))
-- **Reranker.** A small model that sorts search results by how well they fit. ([4.1](../part-4-companies/4.01-market-map.md))
+- **Reranker.** A small model that sorts search results by how well they fit.
 - **Reserved capacity.** Chips rented for months or years, cheaper and paid also when idle. ([5.6](../part-5-economics/5.6-build-rent-buy.md))
 - **Retrieval.** Fetching fitting documents and putting them into the prompt. Often called RAG. ([2.3](../part-2-techniques/cards/2.03-prefix-caching.md))
 - **Reward hacking.** A model finds a way to pass the test without doing the job. ([2.16](../part-2-techniques/cards/2.16-ai-written-inference.md))

@@ -15,7 +15,7 @@ def op(company, start=""):
 # 1 the chain today
 L = [("Micron, memory", op("Micron", "whole"), C.MEMORY), ("SK hynix, memory", op("SK hynix"), C.MEMORY), ("Samsung, chip division", op("Samsung"), C.MEMORY), ("NVIDIA, AI chips", op("NVIDIA", "whole"), C.COMPUTE), ("TSMC, chip factory", op("TSMC"), C.INK2), ("ASML, machines for factories", op("ASML"), C.INK2),
      ("AWS, large cloud", op("Amazon AWS"), C.NETWORK), ("Google Cloud", op("Google Cloud"), C.NETWORK), ("AMD, whole company", op("AMD", "whole"), C.COMPUTE), ("Supermicro, servers", op("Supermicro"), C.INK2), ("CoreWeave, rents out AI chips", op("CoreWeave"), C.MONEY), ("Nebius, rents out AI chips *", op("Nebius"), C.MONEY), ("Anthropic, model maker", op("Anthropic", "revenue less \"cost"), C.BAD)]
-L = L[::-1]; TITLE = "Memory and the leading AI chip keep the most, landlords the least"; n = len(L); fig, ax = K.figure(TITLE, "From the model maker at the top down to memory. Operating profit left of 100 dollars of sales, autumn 2026", h=6.6, left=.33, bottom=.09, top=.87)
+L = L[::-1]; TITLE = "Memory and the leading AI chip keep the most, landlords the least"; n = len(L); fig, ax = K.figure(TITLE, "Sorted by size. Operating profit left of 100 dollars of sales, autumn 2026", h=6.6, left=.33, bottom=.09, top=.87)
 for i, (lab, v, c) in enumerate(reversed(L)):
     ax.barh(i, v, height=.62, color=c); ax.text(max(v, 0) + 1.2, i, f"{v:.0f}" if abs(v) >= 10 else f"{v:.1f}", va="center", fontweight="bold", fontsize=10.8)
 ax.axvline(0, color=C.INK2, lw=1); ax.set_yticks(range(n), [q[0] for q in reversed(L)]); ax.set_xticks([]); ax.grid(False); ax.set_xlim(-6, 96); [ax.spines[k].set_visible(False) for k in ("bottom", "left")]
@@ -45,16 +45,16 @@ K.save(fig, "charts/margin-quarters.svg", "Source: quarterly accounts, January 2
 
 # 4 one dollar
 D = calc("one_dollar_model.csv"); P = {"Host": C.INK2, "Inte": C.BAD, "NVID": C.COMPUTE, "Buil": C.NETWORK, "Powe": C.WAIT, "Clou": C.MONEY, "Memo": C.MEMORY, "TSMC": C.INK3, "Othe": C.GRID}
-TITLE = "Of a customer's dollar NVIDIA keeps about 12 cents, memory under 2"; n = len(D); fig, ax = K.figure(TITLE, "A sketch for a host that rents its chips. The first nine pieces add up to 100 cents. Lines show the range", h=5.5, left=.47, bottom=.11, top=.855)
+TITLE = "Of a customer's dollar NVIDIA keeps far more than memory"; n = len(D); fig, ax = K.figure(TITLE, "A sketch in cents, with parts at the prices of 2025. The first nine pieces add up to 100. Lines show the range", h=5.5, left=.47, bottom=.11, top=.855)
 for i, r in enumerate(reversed(D)):
-    y = i + (.0 if i == 0 else .45); v, a, b = (float(r[k]) for k in ("cents_middle", "cents_low", "cents_high")); ax.barh(y, v, height=.58, color=P[r["who"][:4]], alpha=.55 if i == 0 else 1); ax.plot([a, b], [y, y], color=C.INK, lw=1.6, solid_capstyle="butt"); ax.text(max(b, v) + 1.2, y, f"{v:.0f}" if v >= 3 else f"{v:.1f}", va="center", fontweight="bold", fontsize=11)
+    y = i + (.0 if i == 0 else .45); v, a, b = (float(r[k]) for k in ("cents_middle", "cents_low", "cents_high")); ax.barh(y, v, height=.58, color=P[r["who"][:4]], alpha=.55 if i == 0 else 1); ax.plot([a, b], [y, y], color=C.INK, lw=1.6, solid_capstyle="butt"); ax.text(max(b, v) + 1.2, y, f"{v:.1f}", va="center", fontweight="bold", fontsize=11)
 ax.set_yticks([i + (.0 if i == 0 else .45) for i in range(n)], [r["who"] + (" (not in the sum)" if i == n - 1 else "") for i, r in enumerate(D)][::-1]); ax.set_xticks([]); ax.grid(False); ax.set_xlim(0, 70); ax.spines["bottom"].set_visible(False)
 K.save(fig, "charts/margin-dollar.svg", "Source: our model, scripts/calc/one_dollar.py, from accounts of CoreWeave, NVIDIA, SK hynix and TSMC (2026) and outside estimates for the first step. Grade E.", TITLE,
        "Bars with ranges. " + "; ".join(f"{r['who']}: {r['cents_middle']} cents, {r['cents_low']} to {r['cents_high']}" for r in D) + ".")
 
 # 5 which costs are in a margin
 X, O, Q = ("counted", "", C.BAD), ("left out", "", None), ("a part", "", C.DRAFT)
-Z.grid("svg/margin-rules.svg", "Read the list of costs before the number", "Which costs each public figure takes off", "Grid of six figures and five kinds of cost. OpenAI's 70 counts paying users only. OpenAI's 33 probably adds free users. Anthropic's 85 counts paying customers. Anthropic's 43 counts all computing with training, but not staff or the cut of the clouds. CoreWeave's 68 leaves out the wear of its chips. An operating margin leaves out interest, taxes and changes in the value of notes and shares.",
+Z.grid("svg/margin-rules.svg", "Read the list of costs before the number", "Which costs each public figure takes off", "Grid of five figures, one rule and five kinds of cost. OpenAI's 70 counts paying users only. OpenAI's 33 probably adds free users. Anthropic's 85 counts paying customers. Anthropic's 43 counts all computing with training, but not staff or the cut of the clouds. CoreWeave's 68 leaves out the wear of its chips. An operating margin leaves out interest, taxes and changes in the value of notes and shares.",
        ["Serving those who pay", "Serving for free", "Training", "Staff and the rest", "Wear of own chips"],
        [("OpenAI 70", "October 2025", [X, O, O, O, ("rented", "", None)]), ("OpenAI 33", "2025, not defined", [X, ("probably", "", C.DRAFT), O, O, ("rented", "", None)]), ("Anthropic 85", "nine months of 2026", [X, O, O, Q, ("mostly rented", "", None)]), ("Anthropic 43", "nine months of 2026", [X, X, X, O, ("mostly rented", "", None)]),
         ("CoreWeave 68", "third quarter 2026", [("its customers'", "", None), ("none", "", None), ("its customers'", "", None), Q, O]), ("Operating margin", "any firm", [X, X, X, X, X])],

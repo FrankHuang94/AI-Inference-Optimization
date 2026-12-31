@@ -27,11 +27,11 @@ Z.dots("charts/models-hour.svg", f"What one hour of a B200 brings. It costs its 
 
 # margins that accounts show
 A = [("License at the customer's site, SiliconFlow, 2025", 82.5, C.GOOD), ("License at the customer's site, Z.ai, 2026", 37.9, C.GOOD), ("Support, Red Hat, year before its sale", 85.2, C.GOOD), ("Chips by the hour, CoreWeave, after wear", 21, C.MONEY), ("Chips by the hour, Nebius, after wear", 41.4, C.MONEY), ("Tokens of its own models, Z.ai, 2026", 24.6, C.COMPUTE), ("Tokens and chips, others' models, SiliconFlow", -119, C.BAD)]
-n = len(A); fig, ax = K.figure("A license can keep far more of each dollar than a machine does", "Gross margin in public accounts, in percent of sales. SiliconFlow sells both", h=4.6, left=.42, bottom=.09, top=.82)
+n = len(A); fig, ax = K.figure("A license can keep far more of each dollar than a machine does", "Gross margin in public accounts, in percent of sales. SiliconFlow sells both", h=4.9, left=.42, bottom=.145, top=.83)
 for i, (lab, v, c) in enumerate(reversed(A)):
     ax.barh(i, v, height=.58, color=c); ax.text(max(v, 0) + 3, i, f"{v:g}", va="center", fontweight="bold", fontsize=11)
 ax.axvline(0, color=C.INK2, lw=1); ax.set_yticks(range(n), [a for a, *_ in reversed(A)]); ax.set_xticks([]); ax.set_xlim(-125, 105); ax.grid(False); [ax.spines[k].set_visible(False) for k in ("bottom", "left")]
-K.save(fig, "charts/models-margin.svg", "Source: accounts of the firms, 2019, 2025 and 2026, data/calc/business_models.csv, chain_margins.csv and margin_conflicts.csv, grade A; Red Hat's gross margin was seen in search results only (E). CoreWeave and Nebius: third quarter 2026. Z.ai: first half. SiliconFlow: 2025.", "A license can keep far more of each dollar than a machine does",
+K.save(fig, "charts/models-margin.svg", "Source: accounts of the firms, 2019, 2025 and 2026, data/calc/business_models.csv, chain_margins.csv and margin_conflicts.csv, grade A; Red Hat's gross margin was seen in search results only (E). CoreWeave and Nebius: third quarter 2026; a third of Nebius' sales was a one-off, without it about 12 (ours). Z.ai: first half. SiliconFlow: 2025.", "A license can keep far more of each dollar than a machine does",
        "Bars: " + "; ".join(f"{a} {v:g}%" for a, v, _ in A) + ".")
 
 # a fee on a falling price

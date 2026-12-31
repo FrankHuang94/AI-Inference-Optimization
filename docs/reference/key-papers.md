@@ -9,7 +9,7 @@
 - **The choice is ours:** first of its kind, or in use today, or a needed doubt. It is no ranking. Titles, first authors and dates come from the publishers' own records.
 - A paper's headline number holds for its own test. The pages here give the conditions.
 
-(Conflict note: Anthropic made the author of this page. Its products are in papers 56 and 60.)
+(Conflict note: Anthropic made the author of this page. Its tool Claude Code is in papers 56 and 60, and one author of papers 27 and 31 is [on leave there](https://daslab.ista.ac.at/).)
 
 ## When they appeared
 
@@ -83,7 +83,7 @@
 | 35 | [Accelerating Large Language Model Decoding with Speculative Sampling](https://arxiv.org/abs/2302.01318)<br>Charlie Chen and others, DeepMind, February 2023 | The same rule, found independently at DeepMind, on a model of 70 billion weights. | Two teams, nine weeks apart. | medium | [2.18.5](../part-2-techniques/breakthroughs/05-speculative-decoding.md) |
 | 36 | [EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty](https://arxiv.org/abs/2401.15077)<br>Yuhui Li and others, Peking University; Microsoft Research; University of Waterloo; Vector Institute, January 2024 | Guess from the large model's inner state and not from the words. | The usual baseline since then. | hard | [2.7](../part-2-techniques/cards/2.07-speculative-decoding.md) |
 | 37 | [Speculative Decoding: Performance or Illusion?](https://arxiv.org/abs/2601.11580)<br>Xiaoxuan Liu and others, UC Berkeley, December 2025 | The methods inside real engines: 1.2 to 2 times, and less with every added user. | The sober view after the headlines. | easy | [2.7](../part-2-techniques/cards/2.07-speculative-decoding.md) |
-| 38 | [Better & Faster Large Language Models via Multi-token Prediction](https://arxiv.org/abs/2404.19737)<br>Fabian Gloeckle and others, Meta, April 2024 | A model trained to predict several words at once answers better, and it can guess ahead without a second model. | The root of the guesser that most new open models bring along. | hard | [2.18.5](../part-2-techniques/breakthroughs/05-speculative-decoding.md) |
+| 38 | [Better & Faster Large Language Models via Multi-token Prediction](https://arxiv.org/abs/2404.19737)<br>Fabian Gloeckle and others, Meta, April 2024 | A model trained to predict several words at once writes better code, and it can guess ahead without a second model. | The root of the guesser that many new open models bring along. | hard | [2.18.5](../part-2-techniques/breakthroughs/05-speculative-decoding.md) |
 
 ## Splitting reading from writing
 

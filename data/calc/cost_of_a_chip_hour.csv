@@ -21,4 +21,4 @@ GB300 rack,2.99,"owner, large GPU cloud, 5 years",chrislabs.ai,"$69,000 a chip, 
 B300,2.8,"owner, 5 years, run by DeepInfra","DeepInfra, price list","256 chips, hardware, space, power, fee",https://deepinfra.com/blog/own-vs-rent-b300-gpu-cluster-cost,company_post,2026-12-28,D,$4.14 over three years. In b300_own_or_rent.csv
 B300,4.71,"owner, 3 years, after resale",Enzu in the DeepInfra post,64 chips in rented space; $3.53 over five years,https://deepinfra.com/blog/own-vs-rent-b300-gpu-cluster-cost,company_post,2026-12-28,E,Enzu's own page not opened
 B300,4.3,"owner, 5 years, one server",Lenovo,"$785,606.50, service 12% a year, 12 cents, rack $1,500 a month, no interest, no people",https://lenovopress.lenovo.com/lp2368.pdf,official_docs,2026-07-15,C,Lenovo sells the server
-B200,3.55,"owner, 5 years, with five people for 576 chips",our example,See example_inputs.csv,,estimate,2026-12-31,E,tools/cost_model.py
+B200,3.55,"owner, 5 years, with five people for 576 chips",our example,See cost_inputs.csv,https://github.com/FrankHuang94/AI-Inference-Optimization/blob/HEAD/scripts/calc/token_cost.py,estimate,2026-12-31,E,scripts/calc/token_cost.py

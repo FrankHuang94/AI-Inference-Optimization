@@ -39,7 +39,7 @@ reasoning-effort,Reasoning effort,The basics,A setting for how long a model may 
 fine-tuning,Fine-tuning,The basics,Training a finished model a little further with one's own examples.,4.5.1
 lora,LoRA,The basics,A small add-on that changes a model's behavior without changing its weights. Many can share one model.,4.1
 embedding,Embedding,The basics,"Text turned into a list of numbers, so that similar texts lie close together.",4.1
-reranker,Reranker,The basics,A small model that sorts search results by how well they fit.,4.1
+reranker,Reranker,The basics,A small model that sorts search results by how well they fit.,
 retrieval,Retrieval,The basics,Fetching fitting documents and putting them into the prompt. Often called RAG.,2.3
 batch-job,Batch job,The basics,"Work that may wait for hours, such as sorting a million documents overnight. Sold at about half the price.",1.5
 workload,Workload,The basics,"The kind of traffic: how long the prompts and answers are, how many come at once, and how much repeats.",1.5
@@ -250,7 +250,7 @@ agent-loop,Agent loop,Agents,"The cycle of an agent's work: think, use a tool, r
 coding-agent,Coding agent,Agents,"An agent that reads and changes program code. Claude Code, Codex and Cursor are examples.",2.19.6
 turn,Turn,Agents,"One request of a person to an agent, with all the calls that follow. Some papers call each single call a turn.",2.19.6
 tool,Tool,Agents,"A program that an agent may call: search, a calculator, a terminal.",2.15
-mcp,MCP,Agents,"An open standard for offering tools to models, begun by Anthropic.",3.12
+mcp,MCP,Agents,"An open standard for offering tools to models, begun by Anthropic.",2.15
 sandbox,Sandbox,Agents,A closed computer in which an agent may run code without doing harm outside. Also called a room.,3.12
 micro-virtual-machine,Micro virtual machine,Agents,A very small computer inside a computer with an operating system of its own. A strong wall.,3.12
 firecracker,Firecracker,Agents,Amazon's open program for very small virtual machines.,3.12
@@ -278,7 +278,7 @@ trace,Trace,Measuring,A record of real requests that can be played back in a tes
 inferencex,InferenceX,Measuring,A public site that tests chips and engines all the time. Once called InferenceMAX.,0.3
 agentx,AgentX,Measuring,The test of InferenceX with recorded coding sessions.,0.3
 mlperf,MLPerf,Measuring,The audited contest of the industry.,0.3
-evidence-grade,Evidence grade,Measuring,"This repo's mark for proof, from A (independent test or public record) to E (press report or estimate).",
+evidence-grade,Evidence grade,Measuring,"This repo's mark for proof, from A (independent test or public record) to E (press report or estimate). [The rules](evidence-rules.md).",
 company-claim,Company claim,Measuring,A number that only the seller has measured.,0.3
 reproducible,Reproducible,Measuring,Others can run the same test and get the same result.,0.3
 token-price,Token price,Business and money,"What a seller asks for a million tokens, apart for new, cached and written ones.",5.2
@@ -383,7 +383,7 @@ guessing-ahead,Guessing ahead,Engine and scheduling,Our word for speculative dec
 smaller-numbers,Smaller numbers,Numbers and formats,Our word for quantization.,2.6
 reading-writing-apart,Reading and writing apart,Work between chips and software,"Our word for disaggregation, also ""a split"": two groups of machines, one for prefill and one for decode.",2.8
 spread-experts,"Spread experts, wide layout",Work between chips and software,Our words for wide expert parallelism: the parts of one expert model lie on many chips.,2.9
-conductor,Conductor,Engine and scheduling,"Our word for the software above many engines, such as Dynamo or llm-d. Trade word: orchestrator.",3.4
+conductor,Conductor,Engine and scheduling,"Our word for the software above many engines, such as Dynamo or llm-d. Trade word: orchestrator.",3.15
 training-by-trial,Training by trial,The basics,"Our word for reinforcement learning: the model answers, a score comes back, the model is adjusted.",3.15
 semianalysis,SemiAnalysis,Programs and services by name,A research firm on chips and AI. It runs the public benchmark InferenceX.,3.16
 epoch-ai,Epoch AI,Programs and services by name,A research group that measures models and the price of their answers.,5.2

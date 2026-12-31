@@ -24,7 +24,7 @@
 | October 1987 | [A machine searches for the shortest program that does a job](https://bibtex.github.io/ASPLOS-1987-Massalin.html) | Technique | The idea behind today's AI-written kernels is almost forty years old | [2.16](../part-2-techniques/cards/2.16-ai-written-inference.md) |
 | December 1997 | [ATLAS tunes matrix code by timing it on the machine](https://www.netlib.org/lapack/lawnspdf/lawn131.pdf) | Technique | Tuning by trial instead of by hand | [2.16](../part-2-techniques/cards/2.16-ai-written-inference.md) |
 | 9 March 2015 | [Distillation gets its name](https://arxiv.org/abs/1503.02531) | Technique | A small model learns from a large one | [2.13](../part-2-techniques/cards/2.13-pruning-sparsity-distillation.md) |
-| 9 April 2015 | [Amazon sells predictions at $0.10 per 1,000](https://aws.amazon.com/blogs/aws/amazon-machine-learning-make-data-driven-decisions-at-scale/) | Price | The first simple price for inference that we found | [4.0](../part-4-companies/4.00-history.md) |
+| 9 April 2015 | [Amazon sells predictions at $0.10 per 1,000](https://aws.amazon.com/blogs/aws/amazon-machine-learning-make-data-driven-decisions-at-scale/) | Price | The first simple price for inference that we found | [4.1](../part-4-companies/4.01-market-map.md) |
 
 ## 2016
 
@@ -72,7 +72,7 @@
 
 | Date | What happened | Kind | Why it counts | Here |
 |---|---|---|---|---|
-| 22 March | [NVIDIA announces the H100](https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing) | Chip | The first NVIDIA chip with 8-bit floating point | [3.18](../part-3-frameworks/3.18-hardware.md) |
+| 22 March | [NVIDIA announces the H100](https://nvidianews.nvidia.com/news/nvidia-announces-hopper-architecture-the-next-generation-of-accelerated-computing) | Chip | The first NVIDIA chip with 8-bit floating point | [2.18.6](../part-2-techniques/breakthroughs/06-low-precision.md) |
 | 27 May | ★ [FlashAttention avoids trips to slow memory](https://arxiv.org/abs/2205.14135) | Technique | Showed that moving data is the limit | [2.18.3](../part-2-techniques/breakthroughs/03-flashattention.md) |
 | 11 July | ★ [Orca plans one word at a time](https://www.usenix.org/conference/osdi22/presentation/yu) | Technique | Continuous batching for Transformers | [2.18.2](../part-2-techniques/breakthroughs/02-continuous-batching.md) |
 | 15 August | [Large models in 8 bits](https://arxiv.org/abs/2208.07339) | Technique | Half the memory, not yet faster | [2.18.6](../part-2-techniques/breakthroughs/06-low-precision.md) |
@@ -86,7 +86,7 @@
 | Date | What happened | Kind | Why it counts | Here |
 |---|---|---|---|---|
 | 3 February | [Hugging Face tags its engine, Text Generation Inference](https://github.com/huggingface/text-generation-inference/tree/v0.2.0) | Engine | The first popular open engine | [3.19.3](../part-3-frameworks/case-studies/03-tgi-maintenance.md) |
-| 1 March | [GPT-3.5 Turbo costs a tenth of the model before](https://openai.com/index/introducing-chatgpt-and-whisper-apis/) | Price | The first large price cut of the new age | [2.0](../part-2-techniques/2.00-history.md) |
+| 1 March | [GPT-3.5 Turbo costs a tenth of the model before](https://openai.com/index/introducing-chatgpt-and-whisper-apis/) | Price | Three months after ChatGPT | [2.0](../part-2-techniques/2.00-history.md) |
 | 10 March | [llama.cpp runs Llama on a laptop](https://github.com/ggml-org/llama.cpp) | Engine | Starts local use as a mass hobby | [3.7](../part-3-frameworks/deep-dives/3.07-llama-cpp-local.md) |
 | 14 March | [OpenAI releases GPT-4](https://openai.com/index/gpt-4-research/) | Model | The yardstick for later and cheaper models | [5.2](../part-5-economics/5.2-prices.md) |
 | 22 May | [Groups of readers share notes](https://arxiv.org/abs/2305.13245) | Technique | The usual form in open models of 2023 and 2024 | [2.2](../part-2-techniques/cards/2.02-efficient-attention.md) |
@@ -107,18 +107,18 @@
 |---|---|---|---|---|
 | 16 January | [SGLang can be installed](https://pypi.org/project/sglang/0.1.3/) | Engine | vLLM gets its closest rival | [3.2](../part-3-frameworks/deep-dives/3.02-sglang.md) |
 | 18 March | [NVIDIA announces GB200 NVL72](https://developer.nvidia.com/blog/nvidia-gb200-nvl72-delivers-trillion-parameter-llm-training-and-real-time-inference/) | Chip | 72 chips that act as one | [2.10](../part-2-techniques/cards/2.10-parallelism-rack-scale.md) |
-| 6 May | ★ [DeepSeek-V2 for 1 yuan in and 2 yuan out, a million tokens](https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray) | Price | Sets off China's price war | [5.2](../part-5-economics/5.2-prices.md) |
+| 6 May | ★ [DeepSeek-V2 for 1 yuan in and 2 yuan out, a million tokens](https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray) | Price | Sets off China's price war | [4.6.5](../part-4-companies/case-studies/05-price-war.md) |
 | 7 May | ★ [DeepSeek-V2 stores its notes compressed](https://arxiv.org/abs/2405.04434) | Technique | The model itself does the work of cache software | [2.18.1](../part-2-techniques/breakthroughs/01-attention-memory.md) |
 | 14 May | [Google prices stored text](https://simonwillison.net/2024/May/14/context-caching-for-google-gemini/) | Price | The first price for cached tokens | [2.19.5](../part-2-techniques/case-studies/05-prompt-caching-pricing.md) |
-| June | [Anyscale stops selling tokens](https://www.anyscale.com/press/anyscale-launches-new-service-anyscale-endpoints-10x-more-cost-effective-for-most-popular-open-source-llms) | Company | The first host that we found to give up the token business. It came back in December 2026 | [4.3.12](../part-4-companies/deep-dives/anyscale.md) |
 | 20 June | [Character.AI tells how it serves 20,000 questions a second](https://blog.character.ai/optimizing-ai-inference-at-character-ai/) | Model | Model, engine and product designed together | [2.19.1](../part-2-techniques/case-studies/01-character-ai.md) |
 | 24 June | ★ [Kimi's service around one shared store of notes](https://arxiv.org/abs/2407.00079) | Technique | The split proves itself in live use | [2.18.9](../part-2-techniques/breakthroughs/09-mooncake.md) |
+| August | [Anyscale stops selling tokens](https://www.anyscale.com/press/anyscale-launches-new-service-anyscale-endpoints-10x-more-cost-effective-for-most-popular-open-source-llms) | Company | The first host that we found to give up the token business. It came back in December 2026 | [4.3.12](../part-4-companies/deep-dives/anyscale.md) |
 | 2 August | [DeepSeek stores prompts on disk, 90% off](https://api-docs.deepseek.com/news/news0802/) | Price | Caching becomes automatic | [2.19.5](../part-2-techniques/case-studies/05-prompt-caching-pricing.md) |
 | 14 August | [Anthropic sells cached text at a tenth of the price](https://platform.claude.com/docs/en/release-notes/overview) | Price | The discount that agents live on | [2.19.5](../part-2-techniques/case-studies/05-prompt-caching-pricing.md) |
 | 12 September | ★ [OpenAI releases o1-preview, a model that thinks first](https://openai.com/index/learning-to-reason-with-llms/) | Model | Writing becomes the main cost | [2.18.11](../part-2-techniques/breakthroughs/11-reasoning-agents.md) |
 | 25 September | [NVIDIA buys OctoAI](https://www.geekwire.com/2024/chip-giant-nvidia-acquires-octoai-a-seattle-startup-that-helps-companies-run-ai-models/) | Company | The second optimization firm that NVIDIA buys within five months, after Deci | [4.6.3](../part-4-companies/case-studies/03-compiler-startups.md) |
 | 12 November | [Red Hat agrees to buy Neural Magic](https://www.redhat.com/en/about/press-releases/red-hat-acquire-neural-magic) | Company | Red Hat gets a team that writes vLLM | [4.3.13](../part-4-companies/deep-dives/red-hat.md) |
-| 27 December | [DeepSeek-V3 brings its own guesser](https://arxiv.org/abs/2412.19437) | Model | Design across model, engine and chip | [2.19.2](../part-2-techniques/case-studies/02-deepseek-inference-system.md) |
+| 26 December | [DeepSeek-V3 brings its own guesser](https://api-docs.deepseek.com/news/news1226/) | Model | Design across model, engine and chip | [2.19.2](../part-2-techniques/case-studies/02-deepseek-inference-system.md) |
 
 ## 2025
 
@@ -137,7 +137,7 @@
 | 16 June | [SGLang's team shows DeepSeek on a rack of 72 chips](https://www.lmsys.org/blog/2025-06-16-gb200-part-1/) | Engine | 2.7 times the output of an H100 for each chip, by its makers | [2.19.7](../part-2-techniques/case-studies/07-rack-scale-vllm-sglang.md) |
 | 24 June | [NVIDIA describes its 4-bit format NVFP4](https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/) | Chip | Half the bits again, with scales in the chip | [2.6](../part-2-techniques/cards/2.06-quantization.md) |
 | 5 August | [OpenAI releases gpt-oss in 4 bits](https://openai.com/index/introducing-gpt-oss/) | Model | An American open model from a large lab | [2.0](../part-2-techniques/2.00-history.md) |
-| 29 September | [DeepSeek adds sparse attention and halves its prices the same day](https://api-docs.deepseek.com/news/news250929/) | Price | A new model design is passed on as a price | [5.2](../part-5-economics/5.2-prices.md) |
+| 29 September | [DeepSeek adds sparse attention and halves its prices the same day](https://api-docs.deepseek.com/news/news250929/) | Price | A new model design is passed on as a price | [2.2](../part-2-techniques/cards/2.02-efficient-attention.md) |
 | 9 October | [InferenceMAX, later InferenceX, goes online](https://newsletter.semianalysis.com/p/inferencemax-open-source-inference) | Technique | Public tests that never stop | [3.16](../part-3-frameworks/3.16-measuring-performance.md) |
 | 11 December | [Hugging Face stops developing its engine](https://raw.githubusercontent.com/huggingface/text-generation-inference/main/README.md) | Engine | It sends its users to vLLM and SGLang | [3.19.3](../part-3-frameworks/case-studies/03-tgi-maintenance.md) |
 | 24 December | ★ [NVIDIA licenses Groq's technology and hires its founder](https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale) | Company | Not a purchase: a license with people | [4.8](../part-4-companies/4.08-deals.md) |
@@ -146,7 +146,7 @@
 
 | Date | What happened | Kind | Why it counts | Here |
 |---|---|---|---|---|
-| 8 January | [Zhipu lists in Hong Kong](https://www.caixinglobal.com/2026-01-08/chinas-zhipu-ai-jumps-in-hong-kong-debut-102401610.html) | Company | The first maker of language models with public accounts that we found | [5.3](../part-5-economics/5.3-margins.md) |
+| 8 January | [Zhipu lists in Hong Kong](https://www.caixinglobal.com/2026-01-08/chinas-zhipu-ai-jumps-in-hong-kong-debut-102401610.html) | Company | The first firm that lives mainly from language models to open its books, that we found | [4.6.5](../part-4-companies/case-studies/05-price-war.md) |
 | 21 January | [AMD chips become a standard target of vLLM](https://rocm.blogs.amd.com/software-tools-optimization/vllm-omni/README.html) | Chip | 93% of the test groups pass | [3.19.6](../part-3-frameworks/case-studies/06-rocm-amd.md) |
 | 22 January | [Inferact starts with $150 million](https://inferact.ai/news/introducing-inferact-building-the-future-of-ai-inference) | Company | The makers of vLLM found a firm | [4.3.7](../part-4-companies/deep-dives/inferact.md) |
 | 6 February | ★ [Agents send more tokens than people on OpenRouter](https://openrouter.ai/state-of-ai/2026) | Model | On this marketplace the main customer is a program | [1.5](../part-1-foundations/1.5-workloads.md) |
@@ -157,10 +157,10 @@
 | 27 July | [Kimi K3 with 2.8 trillion weights](https://arxiv.org/abs/2607.24653) | Model | Most layers without growing notes | [2.2](../part-2-techniques/cards/2.02-efficient-attention.md) |
 | 28 July | [Qualcomm completes the purchase of Modular](https://www.sec.gov/Archives/edgar/data/0000804328/000080432826000086/qcom-20260628.htm) | Company | $3.1 billion in shares for a compiler and engine | [4.3.10](../part-4-companies/deep-dives/modular.md) |
 | 14 August | [SpaceX completes the purchase of Cursor's maker](https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm) | Company | A large customer of hosts joins a lab | [2.19.4](../part-2-techniques/case-studies/04-cursor-fireworks-speculative-edits.md) |
-| 1 September | [GPU-hours get 11% to 30% dearer at Fireworks](https://www.usagepricing.com/blueprint/activity/fireworks-ai-2026-08-12-gpu-price-increase) | Price | Chips are scarce again | [5.2](../part-5-economics/5.2-prices.md) |
+| 1 September | [GPU-hours get 11% to 30% dearer at Fireworks](https://www.usagepricing.com/blueprint/activity/fireworks-ai-2026-08-12-gpu-price-increase) | Price | Chips are scarce again | [4.3.2](../part-4-companies/deep-dives/fireworks-ai.md) |
 | 1 September | [Anthropic prices cached text at 2.5% of input on Claude Fable 5.1](https://platform.claude.com/docs/en/release-notes/overview) | Price | Reading the same text again is almost free | [2.3](../part-2-techniques/cards/2.03-prefix-caching.md) |
 | 2 September | ★ [NVIDIA agrees to buy Hugging Face](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm) | Company | $11.9 billion by the filing, $12.9 billion by its own post; not closed at the end of the year | [4.8](../part-4-companies/4.08-deals.md) |
-| 10 September | [DeepSeek V4.1 Flash needs a quarter of the notes in fast memory](https://api-docs.deepseek.com/news/news260910/) | Model | Small notes, low price | [2.2](../part-2-techniques/cards/2.02-efficient-attention.md) |
+| 10 September | [DeepSeek V4.1 Flash needs a quarter of the fast memory for notes that its forerunner needed](https://api-docs.deepseek.com/news/news260910/) | Model | Small notes, low price | [2.2](../part-2-techniques/cards/2.02-efficient-attention.md) |
 | 20 October | [DeepSeek opens the core of its engine](https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md) | Engine | And names vLLM as its origin | [4.7](../part-4-companies/4.07-in-house-teams.md) |
 | 10 November | [Stripe completes the purchase of OpenRouter](https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026) | Company | The cash desk of the token trade changes hands | [4.3.16](../part-4-companies/deep-dives/openrouter.md) |
 | 19 November | [Anthropic lists on Nasdaq](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) | Company | A lab shows its costs by the quarter | [5.3](../part-5-economics/5.3-margins.md) |
