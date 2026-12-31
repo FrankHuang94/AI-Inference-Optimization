@@ -37,9 +37,9 @@ Lin Qiao 曾在 Meta 领导[超过 300 名工程师](https://twimlai.com/network
 
 ## 客户买的是什么
 
-![图 3. 店铺从引擎扩展到路由器。](../../../docs/assets/svg/fireworks-doors.svg)
+![图 3. 店铺从引擎扩展到路由软件。](../../../docs/assets/svg/fireworks-doors.svg)
 
-**图 3. 店铺从引擎扩展到路由器。** 来源：Fireworks 价格页和文档，2026 年 12 月。
+**图 3. 店铺从引擎扩展到路由软件。** 来源：Fireworks 价格页和文档，2026 年 12 月。
 
 Fireworks 像航空公司那样，按耐心给客户分类：
 
@@ -75,13 +75,13 @@ Fireworks 像航空公司那样，按耐心给客户分类：
 
 ## 对开源的贡献
 
-引擎是闭源的。2026 年，它的地址对 vLLM、SGLang、TensorRT-LLM 和 Dynamo 合计提交了五次（`data/calc/company_commits.csv`）。它的公开成果是一本示例集、一个测试库，以及自 2026 年 7 月起针对一个模型的[一个内核](https://github.com/fw-ai/minimax-kernels)。博文感谢 Claude Code 和 Cursor 的帮助。
+引擎是闭源的。2026 年，出自它邮箱地址的提交，在 vLLM、SGLang、TensorRT-LLM 和 Dynamo 中合计五次（`data/calc/company_commits.csv`）。它的公开成果是一本示例集、一个测试库，以及自 2026 年 7 月起针对一个模型的[一个内核](https://github.com/fw-ai/minimax-kernels)。博文感谢 Claude Code 和 Cursor 的帮助。
 
 ## 独立的性能证据
 
-![图 6. 快速等级的速度排第二或第三。三个中有两个是所有报价里最贵的。](../../../docs/assets/charts/fireworks-ranks.svg)
+![图 6. 快速档的速度排第二或第三。三个中有两个是所有报价里最贵的。](../../../docs/assets/charts/fireworks-ranks.svg)
 
-**图 6. 快速等级的速度排第二或第三。三个中有两个是所有报价里最贵的。** 来源：[Artificial Analysis](https://artificialanalysis.ai/providers/fireworks)，2026 年 12 月 30 日；名次由我们统计，等级 B。
+**图 6. 快速档的速度排第二或第三。三个中有两个是所有报价里最贵的。** 来源：[Artificial Analysis](https://artificialanalysis.ai/providers/fireworks)，2026 年 12 月 30 日；名次由我们统计，等级 B。
 
 另外四项外部测试，在全部五家托管商的页面上以同样方式列出（`data/calc/outside_tests.csv`）：
 
@@ -115,7 +115,7 @@ Fireworks 像航空公司那样，按耐心给客户分类：
 | 证据水平 | 谁 |
 |---|---|
 | 客户自述 | [GitHub](https://docs.github.com/en/copilot/reference/ai-models/model-hosting)、[GitLab](https://runbooks.gitlab.com/ai-gateway/code-suggestions/)、[Harvey](https://www.harvey.ai/blog/post-training-update-harvey-tenet)、[Vercel](https://vercel.com/blog/v0-composite-model-family) |
-| 列在客户的法定供应商名单中 | 在[一份索引](https://thirdpartyindex.com/vendors/fireworks)中有 85 家公司，2026 年 12 月 30 日，其中有 GitHub、GitLab、Harvey 和 Shopify |
+| 列在客户法律文件所附的供应商名单中 | 在[一份索引](https://thirdpartyindex.com/vendors/fireworks)中有 85 家公司，2026 年 12 月 30 日，其中有 GitHub、GitLab、Harvey 和 Shopify |
 | 自己的说法，已离开或存疑 | [Cursor](https://cursor.com/blog/security-incident-update)、[Notion](https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor)；[Ramp](https://trust.ramp.com) 暂停了一部分。Uber [切断了 Fireworks 对其数据的访问](https://www.theregister.com/security/2026/11/17/hackers-smash-n-grab-ai-vendor-take-off-with-license-data-of-uber-drivers/5310464)；是否仍是客户不清楚 |
 | 有数字的联合案例 | [Juicebox、Genspark、Heidi](https://fireworks.ai/customers) 等 |
 | 仅其网站上的标志 | [三星、DoorDash](https://fireworks.ai/) |
@@ -128,7 +128,7 @@ Fireworks 像航空公司那样，按耐心给客户分类：
 
 据它自己的[公告](https://fireworks.ai/security/bulletins)，在第二次入侵中，所有客户的账户和账单数据被取走，少数客户的数据集、模型或密钥也被取走。客户 Uber 报告说，149,346 人的数据被取走，其中有驾照图像。Fireworks 称两起事件都已得到控制。它在 11 月 9 日写道，到目前为止没有发现对推理本身的影响。它的第一份公告说没有看到模型或数据集被访问的迹象，后两份不得不更正这一点。
 
-Notion 一夜之间切断了连接。Cursor 到 11 月 13 日已全部搬走，没有说明是哪一天。它称搬走是预防措施。入侵可能不是唯一的原因（我们的解读）：自 8 月起，Cursor 属于 SpaceX，它[写道](https://thenextweb.com/news/spacex-cursor-acquisition-completed-gpu-fleet)可以使用“世界上最大的 GPU 机队”。CNBC 在 7 月写道，截至 2025 年，Fireworks [约一半](https://www.cnbc.com/2026/07/16/fireworks-nvidia-cloud-ai-startup-value.html)的收入来自 Cursor（等级 E）。Qiao 在那里说，公司到那时已经多元化得多。12 月被问到失去的客户时，Qiao [没有给出数字](https://fortune.com/2026/12/09/fireworks-ai-lin-qiao-scale-into-bankruptcy-hacked-twice-notion-cursor/)，并说有些客户此后与它一起增长。
+Notion 一夜之间切断了连接。Cursor 到 11 月 13 日已全部搬走，没有说明是哪一天。它称搬走是预防措施。入侵可能不是唯一的原因（我们的解读）：自 8 月起，Cursor 属于 SpaceX，它[写道](https://thenextweb.com/news/spacex-cursor-acquisition-completed-gpu-fleet)可以使用“世界上最大的 GPU 机群”。CNBC 在 7 月写道，截至 2025 年，Fireworks [约一半](https://www.cnbc.com/2026/07/16/fireworks-nvidia-cloud-ai-startup-value.html)的收入来自 Cursor（等级 E）。Qiao 在那里说，公司到那时已经多元化得多。12 月被问到失去的客户时，Qiao [没有给出数字](https://fortune.com/2026/12/09/fireworks-ai-lin-qiao-scale-into-bankruptcy-hacked-twice-notion-cursor/)，并说有些客户此后与它一起增长。
 
 ## 定价
 
@@ -171,8 +171,8 @@ Fireworks 从[超过 20 家供应商](https://www.cnbc.com/2026/07/16/fireworks-
 | 对手 | 客户为何可能选它 | 客户为什么可能选择 Fireworks |
 |---|---|---|
 | [Baseten](baseten.md) | GLM 模型的缓存文字更便宜；H100 和 B200 更便宜；亲自动手的工程师 | 自己的引擎；训练和路由在一处 |
-| [Together AI](together-ai.md) | 芯片更便宜；自己的研究 | 在几个模型上有更快的等级 |
-| [DeepInfra](deepinfra.md) | 输出词元最多便宜 75%，视模型而定 | 多种速度等级；协助训练 |
+| [Together AI](together-ai.md) | 芯片更便宜；自己的研究 | 在几个模型上有更快的档位 |
+| [DeepInfra](deepinfra.md) | 输出词元最多便宜 75%，视模型而定 | 多种速度档位；协助训练 |
 | 大型云 | 已有的合同和数据 | 开放模型更多。它也[在 Microsoft Foundry 中](https://fireworks.ai/blog/fireworks-microsoft-foundry)出售 |
 
 **离开很容易。** Fireworks 宣传说，加入只需一个新地址和一把新密钥。离开也是如此。GitLab 已经把代码补全按 75 比 25 分给 Fireworks 和 Google。
@@ -185,14 +185,14 @@ Fireworks 从[超过 20 家供应商](https://www.cnbc.com/2026/07/16/fireworks-
 
 | 因素 | 评分 | 评分依据 |
 |---|---|---|
-| 速度或成本领先 | 2 | 快速等级靠近前列，标准等级落后 |
+| 速度或成本领先 | 2 | 快速档靠近前列，标准档落后 |
 | 流程锁定 | 2 | 主要产品使用标准接口。Notion 一夜之间离开，Cursor 在几周内离开 |
 | 对开源的影响力 | 2 | 有自己的小工具；没有主要引擎 |
 | 获取芯片的能力 | 3 | 供应商多、合同长，全部是租的 |
 | 客户关系 | 3 | Harvey 和 Vercel 描述了共同的工作，GitHub 和 GitLab 称它为托管商。因 Cursor 和 Notion 在入侵后离开，少一分 |
 | 独有的负载数据 | 2 | 从客户的文字中学习，默认不存储 |
 | 人才 | 4 | 三位 PyTorch 维护者，其中一位是 torch.fx 的第一作者；没有创始人离开 |
-| 中立性 | 4 | 自 2024 年起在生产中使用 AMD |
+| 中立性 | 4 | 自 2024 年起正式使用 AMD 的芯片 |
 | 融资能力 | 3 | 15 亿美元已到位；对手的融资同样多 |
 
 **资金充足的对手能在 12 个月内照搬吗？** 引擎大体上可以。开源引擎已很接近，AI 系统也在编写内核，Fireworks 也不例外。团队和 20 份供应合同则需要更久。

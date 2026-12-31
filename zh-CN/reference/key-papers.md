@@ -11,7 +11,7 @@
 - **十一组，六十篇论文。** 每一篇都写明：它说明了什么，为什么读它，有多难，以及本库中使用它的页面。
 - **时间不多？** 从标为“容易”的 15 篇开始。它们不需要编程背景。
 - **由我们挑选：** 同类中的第一篇，或今天仍在使用，或必要的质疑。这不是排名。标题、第一作者和日期取自出版方自己的记录。
-- 论文标题上的数字只适用于它自己的测试。本库的页面会给出条件。
+- 论文最醒目的数字只适用于它自己的测试。本库的页面会给出条件。
 
 （利益冲突说明：Anthropic 是本页作者的开发者。它的工具 Claude Code 出现在第 56 和第 60 篇论文中，第 27 和第 31 篇论文的一位作者目前[从原单位休假、在那里工作](https://daslab.ista.ac.at/)。）
 
@@ -73,8 +73,8 @@
 | 26 | [LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale](https://arxiv.org/abs/2208.07339)<br>Tim Dettmers 等，华盛顿大学；Meta，2022 年 8 月 | 大模型用 8 位而不损失准确度，前提是把少数极端值分开保存。它节省了内存，没有节省时间。 | 它使 8 位对最大的模型也变得安全。ZeroQuant 早十周尝试过。 | 中 | [2.18.6 低精度推理：从 8 位到 4 位](../part-2-techniques/breakthroughs/06-low-precision.md) |
 | 27 | [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](https://arxiv.org/abs/2210.17323)<br>Elias Frantar 等，奥地利科学技术研究所；苏黎世联邦理工学院，2022 年 10 月 | 一次处理得到 4 位的权重，只需几小时计算。 | 它把大模型放到了私人机器上。 | 难 | [2.18.6 低精度推理：从 8 位到 4 位](../part-2-techniques/breakthroughs/06-low-precision.md) |
 | 28 | [SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models](https://arxiv.org/abs/2211.10438)<br>Guangxuan Xiao 等，麻省理工学院；NVIDIA，2022 年 11 月 | 把极端值从激活值转移到权重中。这样 8 位既小又快。 | 从更小走向更快的一步。 | 中 | [2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md) |
-| 29 | [AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration](https://arxiv.org/abs/2306.00978)<br>Ji Lin 等，麻省理工学院，2023 年 6 月 | 保护最重要的 1% 权重，把其余的取整为 4 位。 | 简单，大多数引擎中都有。 | 中 | [2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md) |
-| 30 | [With Shared Microexponents, A Little Shifting Goes a Long Way](https://arxiv.org/abs/2302.08007)<br>Bita Rouhani 等，Microsoft；Meta，2023 年 2 月 | 每一小块数字共用一个比例尺，直接做进芯片里。 | 今天芯片 4 位格式背后的想法。 | 难 | [2.18.6 低精度推理：从 8 位到 4 位](../part-2-techniques/breakthroughs/06-low-precision.md) |
+| 29 | [AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration](https://arxiv.org/abs/2306.00978)<br>Ji Lin 等，麻省理工学院，2023 年 6 月 | 保护最重要的 1% 权重，把其余的舍入为 4 位。 | 简单，大多数引擎中都有。 | 中 | [2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md) |
+| 30 | [With Shared Microexponents, A Little Shifting Goes a Long Way](https://arxiv.org/abs/2302.08007)<br>Bita Rouhani 等，Microsoft；Meta，2023 年 2 月 | 每一小块数字共用一个缩放系数，直接做进芯片里。 | 今天芯片 4 位格式背后的想法。 | 难 | [2.18.6 低精度推理：从 8 位到 4 位](../part-2-techniques/breakthroughs/06-low-precision.md) |
 | 31 | [Disaggregated Quantization: Specializing LLM Prefill and Decode](https://arxiv.org/abs/2609.26333)<br>Andrei Panferov 等，NVIDIA；奥地利科学技术研究所，2026 年 9 月 | 读取用一种数值格式，写出用另一种。在写出较多的任务上，对 Qwen 3 找回 1.9 分准确度，对 Gemma 3 找回 3.1 分。 | 两项工作的分离为什么会延伸到格式。 | 中 | [2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md) |
 | 32 | [Model Equality Testing: Which Model Is This API Serving?](https://arxiv.org/abs/2410.20247)<br>Irena Gao 等，斯坦福大学，2024 年 10 月 | 一项花费不到一美元的测试，能显示卖家提供的是不是它所说的模型。31 个中有 11 个不同。 | 供买家使用的工具。 | 中 | [2.19.10 同一个模型，不同的答案](../part-2-techniques/case-studies/10-same-model-different-answers.md) |
 
@@ -126,7 +126,7 @@
 | 54 | [XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models](https://arxiv.org/abs/2411.15100)<br>Yixin Dong 等，MLC 社区；卡内基梅隆等，2024 年 11 月 | 预先准备好“允许哪些词？”的答案。检查的成本几乎消失。 | 大型引擎里面的那个库。 | 难 | [3.12 结构化输出与智能体运行时](../part-3-frameworks/layers/3.12-structured-output-runtimes.md) |
 | 55 | [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903)<br>Jason Wei 等，Google Research, Brain Team，2022 年 1 月 | 给模型看几个解好的例子，它就会先写出步骤。答案变长，也变好。 | 使写出成为主要成本的那次变化。 | 易 | [2.18.11 推理型模型与智能体](../part-2-techniques/breakthroughs/11-reasoning-agents.md) |
 | 56 | [TraceLab: Characterizing Coding Agent Workloads for LLM Serving](https://arxiv.org/abs/2606.30560)<br>Kan Zhu 等，华盛顿大学，2026 年 6 月 | 使用 Claude Code 和 Codex 进行日常工作的公开记录。它们发送的文字几乎都已发送过。 | 关于智能体、任何人都能重新计数的最好数据。 | 易 | [2.19.6 编程智能体的流量：52 个人的智能体到底发送了什么](../part-2-techniques/case-studies/06-coding-agent-traffic.md) |
-| 57 | [State of AI: An Empirical 100 Trillion Token Study with OpenRouter](https://arxiv.org/abs/2601.10088)<br>Malika Aubakirova 等，a16z；OpenRouter，2025 年 12 月 | 一个市场平台上的 100 万亿词元用在了什么地方。并不中立：该平台的一位投资者是合著者。 | 真实的需求，透过一扇门看到。 | 易 | [1.5 负载](../part-1-foundations/1.5-workloads.md) |
+| 57 | [State of AI: An Empirical 100 Trillion Token Study with OpenRouter](https://arxiv.org/abs/2601.10088)<br>Malika Aubakirova 等，a16z；OpenRouter，2025 年 12 月 | 一个市场平台上的 100 万亿词元用在了什么地方。并不中立：该平台的一位投资者是合著者。 | 真实的需求，透过一扇门看到。 | 易 | [1.5 工作负载](../part-1-foundations/1.5-workloads.md) |
 | 58 | [Measuring the environmental impact of delivering AI at Google Scale](https://arxiv.org/abs/2508.15734)<br>Cooper Elsworth 等，Google，2025 年 8 月 | 向 Gemini 提一个问题要多少电，以及背后的各种窍门。按 Google 的计算，一年里减少到三十三分之一。 | 难得窥见一项闭源服务的内部。 | 易 | [4.7 大公司的自有团队](../part-4-companies/4.07-in-house-teams.md) |
 
 ## 由机器编写的代码

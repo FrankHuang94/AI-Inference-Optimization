@@ -8,7 +8,7 @@
 
 ## 如何阅读这些简介
 
-本页涵盖 Runware、WaveSpeedAI、Decart、Deepgram 和 ElevenLabs。前两家出售其他公司的模型，后两家出售自己的，Decart 两者都做一些。每篇简介次序相同：公司、供应与价格、软件、外部证据、麻烦、我们的判断。
+本页涵盖 Runware、WaveSpeedAI、Decart、Deepgram 和 ElevenLabs。前两家出售其他公司的模型，后两家出售自己的，Decart 两者都做一些。每篇简介次序相同：公司、产品与价格、软件、外部证据、麻烦、我们的判断。
 
 - **名次**（如“65 个中第 28”）由我们于 2026 年 12 月 31 日在 Artificial Analysis 的榜单中统计（等级 B）。该网站一次只发一个请求，所以它的时间说明不了重负载下的情形。
 - *内核*是在一种芯片上完成一项计算的小程序。
@@ -24,9 +24,9 @@
 
 **公司。** 2023 年成立，独立。融资 6,600 万美元。收入没有公开。
 
-**供应与价格。** 通往许多厂商 532 个模型的一个接口，按图片或视频付费，价格等于或接近厂商价格。经申请后，可按秒租用芯片运行客户自己的代码。自 2026 年秋天起，还有装在集装箱里的整座计算中心。
+**产品与价格。** 通往许多厂商 532 个模型的一个接口，按图片或视频付费，价格等于或接近厂商价格。经申请后，可按秒租用芯片运行客户自己的代码。自 2026 年秋天起，还有装在集装箱里的整座计算中心。
 
-**软件。** 一个闭源引擎，以及共用一个模型仓库的路由器。对客户自己的语言模型，它使用开源的 vLLM。它的特别想法在芯片周围。同一型号的租用 GPU 结果差别很大，公司[查出原因](https://runware.ai/about)在旁边处理器的主频。于是它自己建造服务器（自述，等级 D）。开发者需要一把密钥，改一个名字就能更换模型。
+**软件。** 一个闭源引擎，以及共用一个模型仓库的路由软件。对客户自己的语言模型，它使用开源的 vLLM。它的特别想法在芯片周围。同一型号的租用 GPU 结果差别很大，公司[查出原因](https://runware.ai/about)在旁边处理器的主频。于是它自己建造服务器（自述，等级 D）。开发者需要一把密钥，改一个名字就能更换模型。
 
 ![图 1. 2027 年的目标，是 Runware 原打算在 2026 年底建成的 24 倍。](../../../docs/assets/charts/voice-runware.svg)
 
@@ -44,7 +44,7 @@
 
 **公司。** 2025 年成立，位于新加坡，独立，2025 年 11 月约十几人。创始人当时说[每年 1,000 万美元](https://uniqueresearch.substack.com/p/unique-research-2025-11-08-03)，为年化收入（新闻报道，等级 E）。
 
-**供应与价格。** 通过一个接口提供一千多个图片、视频、声音和文字模型，使用预付额度。它的芯片全部是租的。创始人说，对年轻公司来说购买芯片“极其危险”。
+**产品与价格。** 通过一个接口提供一千多个图片、视频、声音和文字模型，使用预付额度。它的芯片全部是租的。创始人说，对年轻公司来说购买芯片“极其危险”。
 
 **软件。** 引擎是闭源的。它最有名的想法则是免费的。*First Block Cache* 会问：自上一步以来，模型的第一部分是否几乎没有变化？如果是，就跳过其余部分。创始人在 2025 年 1 月、公司成立之前[发表了它](https://raw.githubusercontent.com/chengzeyi/ParaAttention/ab771b46e6fa25cbdb7654437533650608b093c4/README.md)。自 2025 年 8 月起，它是使用最多的图片模型开源库 Diffusers 的一部分。在一块小芯片上制作一张图片，不用它时 26.4 秒，用最大胆的设置时 13.8 秒（自己的测试，等级 C）。
 
@@ -64,7 +64,7 @@
 
 **公司。** 2023 年成立，位于特拉维夫和美国，据其页面一百多人。**它将被拆分。** 2026 年 11 月，Amazon 同意收购让芯片更快的软件及其团队。该出售[需要批准](https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization)，到 12 月底尚未完成。实时视频模型不在其中。
 
-**供应与价格。** 名为 DOS 的软件通过合同提供给云和实验室。视频模型实时改变正在播放的画面，[每秒 2 美分](https://docs.platform.decart.ai/getting-started/pricing)。
+**产品与价格。** 名为 DOS 的软件通过合同提供给云和实验室。视频模型实时改变正在播放的画面，[每秒 2 美分](https://docs.platform.decart.ai/getting-started/pricing)。
 
 **软件。** DOS 同时改动内核、编译器及其周围的程序，适用于 NVIDIA、Google 和 Amazon 的芯片。它是闭源的。没有合同谁也无法试用。
 
@@ -84,7 +84,7 @@
 
 **公司。** 2015 年由物理学家创立，位于旧金山，独立，280 人。最近一轮在 2026 年 1 月，以 13 亿美元的估值融资 1.3 亿美元。10 月，它同意收购开源语音框架 Pipecat 的制作者 Daily。
 
-**供应与价格。** 首先是语音转文字；也有语音和完整的电话智能体。实时转写[每分钟 0.0077 美元](https://aws.amazon.com/marketplace/pp/prodview-3ol7xj7qom2nu)。它可以作为服务运行，在 Amazon 的云上运行，或作为容器在客户自己的芯片上运行。
+**产品与价格。** 主要是语音转文字；也有语音和完整的电话智能体。实时转写[每分钟 0.0077 美元](https://aws.amazon.com/marketplace/pp/prodview-3ol7xj7qom2nu)。它可以作为服务运行，在 Amazon 的云上运行，或作为容器在客户自己的芯片上运行。
 
 **软件。** 自己的引擎和模型，都是闭源的。提供容器在这类公司中并不常见。它在[小而便宜的 NVIDIA 卡](https://developers.deepgram.com/docs/self-hosted-deployment-environments)上运行，但必须始终能连到 Deepgram 的许可服务器。
 
@@ -92,7 +92,7 @@
 
 **图 4. 在会说话的机器的账单里，“听”占 1.5%。** 来源：客户 [Meduzzen](https://meduzzen.com/blog/build-ai-voice-agent-backend/)，2026 年 4 月，等级 C。合计约每分钟 62 美分。
 
-**外部证据。** 它的模型 Nova-3 在 65 个报价中最快，错误率第 28，价格第 41。它自己的语音在听众投票中 121 个中第 88。
+**外部证据。** 它的模型 Nova-3 在 65 个在售版本中最快，错误率第 28，价格第 41。它自己的语音在听众投票中 121 个中第 88。
 
 **麻烦。** 九十天里[二十起事件](https://thirdpartyindex.com/vendors/deepgram)，其中四起按它自己的标记为重大（由 Third Party Index 统计）。有两起击中了弱点：2026 年 11 月 29 日，客户自己的机器有两小时连接许可服务器不正常；12 月 7 日有 14 分钟完全连不上。Amazon 曾写道，搬到它的芯片上，每一美元多得“11% 至 70%”的工作。11 月，该[博文](https://aws.amazon.com/blogs/machine-learning/how-deepgram-optimized-voice-ai-at-scale-with-aws-trainium/)“为求准确”作了修改，这个数字不见了。
 
@@ -104,7 +104,7 @@
 
 **公司。** 2022 年成立，位于伦敦、纽约和华沙，独立。2026 年 9 月，员工股份以 220 亿美元的估值转手。首席执行官给出的年化收入是 [6 亿美元](https://techcrunch.com/2026/09/24/twenty-minutes-with-the-ceo-of-elevenlabs-now-reportedly-valued-at-22-billion/)，4 月时为 5 亿美元。
 
-**供应与价格。** 文字转语音、语音转文字、音乐和电话智能体。一千个字符约合一分钟语音，收费 [4 至 8 美分](https://elevenlabs.io/pricing/api)。2026 年 5 月，它降价最多 55%。
+**产品与价格。** 文字转语音、语音转文字、音乐和电话智能体。一千个字符约合一分钟语音，收费 [4 至 8 美分](https://elevenlabs.io/pricing/api)。2026 年 5 月，它降价最多 55%。
 
 **软件。** 全部自有并且闭源。就我们所知，它没有公布过关于其引擎的任何内容。它在 Google 租用机器，并在增建自己的，计划再加 [15 兆瓦](https://elevenlabs.io/blog/nvidia)。
 
@@ -112,7 +112,7 @@
 
 **图 5. 宣传的延迟与实测的延迟。** 来源：ElevenLabs 的价格页和文档；Artificial Analysis，2026 年 12 月，等级 B。公司自己的数字没有计入网络。
 
-**外部证据。** 听众投票把它的两个语音排在 121 个中第 5 和第 6。它便宜而快速的 Flash v2.5 排第 71，第 3 版 Conversational 排第 22。没有别的报价能像它的 v4 Turbo 那样又好又快。它的转写错误在 65 个中第二少。
+**外部证据。** 听众投票把它的两个语音排在 121 个中第 5 和第 6。它便宜而快速的 Flash v2.5 排第 71，第 3 版 Conversational 排第 22。没有别的在售版本能像它的 v4 Turbo 那样又好又快。它的转写错误在 65 个中第二少。
 
 **麻烦。** 九十天里四十八起[事件](https://thirdpartyindex.com/vendors/elevenlabs)，其中十七起按它自己的标记为重大（由 Third Party Index 统计）。2026 年 5 月，记者、旁白员和配音演员在伊利诺伊州提起[拟议的集体诉讼](https://www.loevy.com/wp-content/uploads/2026/05/Eleven-Labs-BIPA-Complaint.pdf)，称 ElevenLabs 未经同意用他们的声音进行训练。类似的诉讼点名了 Amazon、Google 和 Microsoft（[新闻报道](https://capitolnewsillinois.com/news/tech-giants-sued-over-stealing-voices-of-well-known-journalists-voice-actors-to-train-ai/)，等级 E）。尚无任何裁定。
 

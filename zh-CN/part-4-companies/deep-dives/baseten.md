@@ -23,7 +23,7 @@ Baseten 从许多云租用 GPU，调优开源引擎，并把成果连同提供�
 
 ## 创立故事
 
-Tuhin Srivastava、Philip Howes 和 Amir Haghighat 于 2012 年[在网上商店 Gumroad 相识](https://greylock.com/portfolio-news/baseten-self-serve-apps-for-ml/)。他们制作了识别欺诈的模型，却难以让它们在生产中运行。Srivastava 和 Howes 创办了 Shape，2018 年[被 Reflektive 收购](https://www.prnewswire.com/news-releases/reflektive-acquires-shape-leveraging-people-analytics-innovation-for-real-time-performance-management-and-growth-300669954.html)。前 Uber 工程师 Pankaj Gupta 是第四位创始人。
+Tuhin Srivastava、Philip Howes 和 Amir Haghighat 于 2012 年[在网上商店 Gumroad 相识](https://greylock.com/portfolio-news/baseten-self-serve-apps-for-ml/)。他们制作了识别欺诈的模型，却难以让它们在生产环境中运行。Srivastava 和 Howes 创办了 Shape，2018 年[被 Reflektive 收购](https://www.prnewswire.com/news-releases/reflektive-acquires-shape-leveraging-people-analytics-innovation-for-real-time-performance-management-and-growth-300669954.html)。前 Uber 工程师 Pankaj Gupta 是第四位创始人。
 
 2021 年的第一个产品，是用拖放编辑器搭建机器学习应用的工具。Haghighat 说过，有三年时间[“公司没有走上正轨”](https://www.baseten.co/blog/building-the-future-of-ai-infrastructure-amir-haghighat/)。变化出现在 2022 年前后。客户开始把 AI 模型放到用户面前，在那里，答案慢就会丢掉销售。Baseten 放弃了应用搭建工具，保留了运行模型的那部分。
 
@@ -33,9 +33,9 @@ Tuhin Srivastava、Philip Howes 和 Amir Haghighat 于 2012 年[在网上商店 
 
 **图 1. 五年沉寂，随后不到两年融资五轮。** 来源：公司博文和新闻稿，2019 年至 2026 年 12 月，见 `data/milestones.csv`。
 
-![图 2. 标题上的估值在十五个月里涨到约 14 倍。](../../../docs/assets/charts/baseten-valuation.svg)
+![图 2. 对外宣布的估值在十五个月里涨到约 14 倍。](../../../docs/assets/charts/baseten-valuation.svg)
 
-**图 2. 标题上的估值在十五个月里涨到约 14 倍。** 来源：`data/funding.csv`；早期估值来自新闻报道，2024 至 2026 年。
+**图 2. 对外宣布的估值在十五个月里涨到约 14 倍。** 来源：`data/funding.csv`；早期估值来自新闻报道，2024 至 2026 年。
 
 **最近两轮要仔细看。** 每一轮都同时以两个价格出售。对 G 轮，Baseten 自己的博客只给出较高的那个数字。金额如何分配，估值是否包含新资金，都没有披露。而且宣布不等于到账。一份[申报文件](https://www.sec.gov/Archives/edgar/data/1865393/000186539326000004/primary_doc.xml)显示，到 2026 年 6 月 29 日，15 亿美元的 F 轮已售出 10.96 亿美元。我们没有找到更晚的信息。
 
@@ -45,7 +45,7 @@ Tuhin Srivastava、Philip Howes 和 Amir Haghighat 于 2012 年[在网上商店 
 
 **图 3. 三种用法，控制权从小到大。** 来源：Baseten 价格页和文档，2026 年 12 月 29 日。
 
-围绕这个核心，Baseten 增加了模型训练（Loops）、供 AI 智能体运行代码的封闭房间（Sandboxes）和一个路由器。[Grid](https://www.baseten.co/products/grid/) 是管理企业编程智能体的控制层，目前仍需排队等候。它收购了 Parsed 和 Blaxel，并雇用了 Inferless 背后的团队。
+围绕这个核心，Baseten 增加了模型训练（Loops）、供 AI 智能体运行代码的封闭房间（Sandboxes）和一款路由软件。[Grid](https://www.baseten.co/products/grid/) 是管理企业编程智能体的控制层，目前仍需排队等候。它收购了 Parsed 和 Blaxel，并雇用了 Inferless 背后的团队。
 
 ## 软件栈
 
@@ -63,9 +63,9 @@ Baseten 说它使用[“TensorRT-LLM、SGLang 和 vLLM 等开源框架”](https
 | [2.11 调度与缓存感知路由](../../part-2-techniques/cards/2.11-scheduling-routing.md) | 把请求送到已存有其开头的机器 | 在一个编程模型上，第一个词早到 50%（[2025 年 10 月](https://www.baseten.co/blog/how-baseten-achieved-2x-faster-inference-with-nvidia-dynamo/)） | D |
 | [2.8 预填充与解码分离](../../part-2-techniques/cards/2.08-prefill-decode-split.md) | 读取和写出使用不同的机器 | GLM-5.2 上每秒词元数翻倍（[2026 年 6 月](https://www.baseten.co/blog/how-we-built-the-worlds-fastest-api-for-glm-52/)） | D |
 | [2.6 量化与数值格式](../../part-2-techniques/cards/2.06-quantization.md) | 自制的 4 位格式 | 在同一篇 GLM-5.2 博文中，列为几项改动之一 | D |
-| [2.16 由 AI 编写的推理软件](../../part-2-techniques/cards/2.16-ai-written-inference.md) | 由智能体编写用于生产的 GPU 代码 | 图片每一步的时间，在 Qwen-Image 上减少 42.3%，在 FLUX.2 上减少 15.2%；在 MiniMax M3 上每秒词元数提高 5.5%（[2026 年 8 月](https://www.baseten.co/blog/agentic-kernels-in-production/)） | D |
+| [2.16 由 AI 编写的推理软件](../../part-2-techniques/cards/2.16-ai-written-inference.md) | 由智能体编写用于生产环境的 GPU 代码 | 图片每一步的时间，在 Qwen-Image 上减少 42.3%，在 FLUX.2 上减少 15.2%；在 MiniMax M3 上每秒词元数提高 5.5%（[2026 年 8 月](https://www.baseten.co/blog/agentic-kernels-in-production/)） | D |
 
-其中大多数缺少测试条件。Baseten 也公布局限：它的[技术栈指南](https://www.baseten.co/resources/guide/the-baseten-inference-stack/)说，服务器繁忙时会关闭推测。另一篇博文说，[EAGLE 猜测器](https://www.baseten.co/blog/how-to-train-custom-eagle-3-heads-for-speculative-decoding)在生产中通常使延迟降到 1.5 至 2.5 分之一，而论文报告的是 4 至 6 分之一。
+其中大多数缺少测试条件。Baseten 也公布局限：它的[技术栈指南](https://www.baseten.co/resources/guide/the-baseten-inference-stack/)说，服务器繁忙时会关闭推测。另一篇博文说，[EAGLE 猜测器](https://www.baseten.co/blog/how-to-train-custom-eagle-3-heads-for-speculative-decoding)在生产环境中通常使延迟降到 1.5 至 2.5 分之一，而论文报告的是 4 至 6 分之一。
 
 ## 公司背后的洞见
 
@@ -78,10 +78,10 @@ Baseten 说它使用[“TensorRT-LLM、SGLang 和 vLLM 等开源框架”](https
 | 项目 | 记录显示了什么，2026 年 12 月 |
 |---|---|
 | Truss | Baseten 自己的打包工具，MIT 许可证，2022 年 7 月首次发布 |
-| NVIDIA Dynamo | 自 2025 年 8 月以来约 50 次提交：44 次出自它的一位工程师使用的私人地址，8 次出自 Baseten 的地址 |
-| SGLang | 2026 年有五次提交出自 Baseten 的地址，大多是针对新模型的修复 |
-| TensorRT-LLM | 没有出自 Baseten 地址的提交。2026 年 3 月，NVIDIA 采用了[它的代码](https://github.com/basetenlabs/sa_spec)用于一种猜测方法，并注明了来源 |
-| vLLM | 2026 年没有出自 Baseten 地址的提交 |
+| NVIDIA Dynamo | 自 2025 年 8 月以来约 50 次提交：44 次出自它的一位工程师使用的私人邮箱地址，8 次出自 Baseten 的邮箱地址 |
+| SGLang | 2026 年有五次提交出自 Baseten 的邮箱地址，大多是针对新模型的修复 |
+| TensorRT-LLM | 没有出自 Baseten 邮箱地址的提交。2026 年 3 月，NVIDIA 采用了[它的代码](https://github.com/basetenlabs/sa_spec)用于一种猜测方法，并注明了来源 |
+| vLLM | 2026 年没有出自 Baseten 邮箱地址的提交 |
 
 两个主要开源引擎，Baseten 一个也不领导。领导它们的是 Inferact 和 RadixArk。
 
@@ -89,11 +89,11 @@ Baseten 说它使用[“TensorRT-LLM、SGLang 和 vLLM 等开源框架”](https
 
 ## 独立的性能证据
 
-![图 5. 快速等级靠近前列，大多数标准等级居中或落后。](../../../docs/assets/charts/baseten-ranks.svg)
+![图 5. 快速档靠近前列，大多数标准档居中或落后。](../../../docs/assets/charts/baseten-ranks.svg)
 
-**图 5. 快速等级靠近前列，大多数标准等级居中或落后。** 来源：[Artificial Analysis](https://artificialanalysis.ai/providers/baseten)，2026 年 12 月 30 日；名次由我们统计，等级 B。
+**图 5. 快速档靠近前列，大多数标准档居中或落后。** 来源：[Artificial Analysis](https://artificialanalysis.ai/providers/baseten)，2026 年 12 月 30 日；名次由我们统计，等级 B。
 
-该网站测量一项报价完成一组任务需要多久。图中列出至少有八个被测报价的每个开放模型，与对手各页相同。在 GLM-5.4 上，Baseten 的速度在 21 个中排第 16，但按每项任务计第四便宜。这些是公共接口。Baseten 的大部分业务是私有部署，外部没有人能测量。
+该网站测量每项在售服务完成一组任务需要多久。图中列出至少有八项在售服务被测过的每个开放模型，与对手各页相同。在 GLM-5.4 上，Baseten 的速度在 21 个中排第 16，但按每项任务计第四便宜。这些是公共接口。Baseten 有很大一部分业务是私有部署，外部没有人能测量。
 
 另外四项外部测试，对全部五家托管商以同样方式列出：
 
@@ -104,7 +104,7 @@ Baseten 说它使用[“TensorRT-LLM、SGLang 和 vLLM 等开源框架”](https
 | [月之暗面](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/0bc5061be1a7b5667c2ec71a546a6b1c9ff5af9a/README.md)，2025 年 11 月：以正确格式向工具发出指令，两个 Kimi 模型（C；原样下载的免费引擎 SGLang 和 vLLM：在较旧的模型上 73% 和 76%，在较新的上 96% 和 87%） | 在较旧的模型上 **72%**；不在较新模型的表中 | 72% 至 100%；没有 Modal |
 | [月之暗面](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/28399351e21dfb5ed94d509c7fb1874b1fea7d20/README.md)，2026 年底，Kimi K3.1 Pro：工具，以及 113 项编程任务（C；厂商自己：97.2% 和 75.5%） | 98.0%，以及 74.6% | 98.6% 至 100%，以及 73.5% 至 76.4%；没有 DeepInfra |
 
-**供智能体使用的房间。** 同时打开 100 个房间时，Baseten 的 Blaxel 用了 0.32 秒，55 家中第 9（[ComputeSDK](https://www.computesdk.com/benchmarks/sandboxes/burst-tti)，2026 年 12 月 25 日；C，因为测试者出售路由器）。
+**供智能体使用的房间。** 同时打开 100 个房间时，Baseten 的 Blaxel 用了 0.32 秒，55 家中第 9（[ComputeSDK](https://www.computesdk.com/benchmarks/sandboxes/burst-tti)，2026 年 12 月 25 日；C，因为测试者自己出售把请求分派给各家的路由软件）。
 
 月之暗面是 Kimi 模型的厂商。它提前把 Kimi K3 的权重交给 [Baseten](https://www.baseten.co/blog/how-to-build-a-day-zero-api-for-kimi-k3/)，[Fireworks](https://fireworks.ai/models/kimi.md)、[Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) 和 [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal) 自称是它的伙伴。
 
@@ -127,7 +127,7 @@ Zed 随后选择了 Baseten。[列出的改动](https://www.baseten.co/resources
 | 客户自述 | [Zed](https://zed.dev/blog/edit-prediction)、[Harvey](https://www.harvey.ai/blog/post-training-open-legal-agents-with-baseten-research) |
 | 在 Baseten 或新闻材料中具名引用 | [Abridge](https://markets.financialcontent.com/stocks/article/bizwire-2026-1-23-baseten-raises-300m-at-a-5b-valuation-to-power-a-multi-model-future)、[Canva](https://www.unite.ai/?p=547727) |
 | 带数字的联合案例研究 | [Notion](https://www.baseten.co/resources/customers/how-notion-acheived-2-3x-lower-latency-with-ai-meeting-notes/)、[OpenEvidence](https://www.baseten.co/resources/customers/openevidence-delivers-instant-medical-information-with-baseten/)、[Speechify](https://www.baseten.co/resources/customers/speechify-real-time-text-to-speech/)、[Writer](https://www.baseten.co/resources/customers/writer/)、[Superhuman](https://www.baseten.co/resources/customers/superhuman/) 等 |
-| 列在客户的法定供应商名单中 | 在[一份索引](https://thirdpartyindex.com/vendors/baseten)中有 94 家公司，多于这里的其他托管商，其中有 HubSpot、Datadog、Zendesk、Vercel 和 Cursor |
+| 列在客户法律文件所附的供应商名单中 | 在[一份索引](https://thirdpartyindex.com/vendors/baseten)中有 94 家公司，多于这里的其他托管商，其中有 HubSpot、Datadog、Zendesk、Vercel 和 Cursor |
 | 仅由 Baseten 提及 | [Cognition 和 Coinbase](https://www.baseten.co/blog/announcing-our-series-g/)、[Clay](https://www.baseten.co/blog/announcing-baseten-s-300m-series-e/) |
 
 Harvey [也与 Fireworks 合作](https://harvey.ai/blog/post-training-update-harvey-tenet)。许多客户使用两家托管商，这限制了任何一家的要价。
@@ -150,7 +150,7 @@ Baseten 和 Fireworks 都出售的十一个模型中，十个价格相同，一�
 | DeepSeek V4.1 Flash 1214 | $0.25 / $1.00 | $0.15 / $0.60 |
 | GLM-5.3 | $1.40 / $4.40 | $1.40 / $4.40 |
 
-对以前见过的文字，取决于模型：GLM-5.3 在 Baseten 是 0.14 美元，在 Fireworks 是 0.26 美元；DeepSeek V4.1 Flash 1214 是 0.005 和 0.003 美元。Baseten 快速等级的价格是标准价的 1.5 至 2 倍。
+对以前见过的文字，取决于模型：GLM-5.3 在 Baseten 是 0.14 美元，在 Fireworks 是 0.26 美元；DeepSeek V4.1 Flash 1214 是 0.005 和 0.003 美元。Baseten 快速档的价格是标准价的 1.5 至 2 倍。
 
 <a id="revenue"></a>
 
@@ -200,7 +200,7 @@ Baseten 是租用的。它自己的指南说，GPU 必须向云成批、长期�
 
 | 因素 | 评分 | 评分依据 |
 |---|---|---|
-| 速度或成本领先 | 2 | 快速等级靠近前列，在一项测试中十家排第一；标准等级常常落后 |
+| 速度或成本领先 | 2 | 快速档靠近前列，在一项测试中十家排第一；标准档常常落后 |
 | 流程锁定 | 2 | 产品面广，但接口标准、打包开放 |
 | 对开源的影响力 | 2 | 有贡献；不领导任何主要引擎 |
 | 获取芯片的能力 | 3 | 供应商多、订单长，全部是租的 |

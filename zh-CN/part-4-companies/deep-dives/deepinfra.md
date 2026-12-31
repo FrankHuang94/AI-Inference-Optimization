@@ -33,9 +33,9 @@ Nikola Borisov、Georgios Papoutsis 和 Yessenzhar Kanapin 曾为[即时通讯�
 
 ## 客户买的是什么
 
-![图 2. 它也为别人建造归其所有的机器。](../../../docs/assets/svg/deepinfra-doors.svg)
+![图 2. 它也为客户建造机器，机器归客户所有。](../../../docs/assets/svg/deepinfra-doors.svg)
 
-**图 2. 它也为别人建造归其所有的机器。** 来源：DeepInfra 价格页，2026 年 12 月。
+**图 2. 它也为客户建造机器，机器归客户所有。** 来源：DeepInfra 价格页，2026 年 12 月。
 
 它不提供模型调优。在它的 94 个文字模型中，21 个是转售的，其中有 Claude 和 Gemini。
 
@@ -69,7 +69,7 @@ Nikola Borisov、Georgios Papoutsis 和 Yessenzhar Kanapin 曾为[即时通讯�
 
 ## 对开源的贡献
 
-DeepInfra 对开源引擎改动很多，却几乎什么也不送回去。它公开的 TensorRT-LLM、Dynamo 和 vLLM 副本含有约 900 处自己的不同改动，如果每个版本分支都重复计算则为 1,800 处。2026 年，出自它地址的改动有三处被 TensorRT-LLM 和 LMCache 接受（`data/calc/company_commits.csv`），加上其员工的私人地址至少五处。它对 Dynamo 的改动中，有四分之三把 Claude 列为共同作者。
+DeepInfra 对开源引擎改动很多，却几乎什么也不送回去。它公开的 TensorRT-LLM、Dynamo 和 vLLM 副本含有约 900 处自己的不同改动，如果每个版本分支都重复计算则为 1,800 处。2026 年，出自它邮箱地址的改动有三处被 TensorRT-LLM 和 LMCache 接受（`data/calc/company_commits.csv`），加上其员工的私人邮箱地址至少五处。它对 Dynamo 的改动中，有四分之三把 Claude 列为共同作者。
 
 ## 独立的性能证据
 
@@ -102,7 +102,7 @@ DeepInfra 对开源引擎改动很多，却几乎什么也不送回去。它公�
 
 **图 6. “最高 20 倍”混合了新模型、新芯片和新数值格式。** 来源：DeepInfra和NVIDIA，2026 年 2 月，等级 D。
 
-**核对算术。** 对 Latitude，20 ÷ 5 是 4，一半来自芯片，一半来自格式。这算得通。DeepInfra 还宣传[“最高 20x”](https://deepinfra.com/blog/deepinfra-series-b)，并归功于新芯片和软件。它自己 2 月的表显示，其中 5 倍的一步来自更换模型：从每个词都用上全部权重的模型，换成只用一小部分的[专家混合模型](../../part-2-techniques/cards/2.09-moe-serving.md)。缺少负载、文字长度、速度，以及“成本”包含什么。也缺少 Latitude 付多少钱。
+**核对算术。** 对 Latitude，20 ÷ 5 是 4，一半来自芯片，一半来自格式。这算得通。DeepInfra 还宣传[“最高 20x”](https://deepinfra.com/blog/deepinfra-series-b)，并归功于新芯片和软件。它自己 2 月的表显示，其中 5 倍的一步来自更换模型：从每个词都用上全部权重的模型，换成只用一小部分的[专家模型（混合专家）](../../part-2-techniques/cards/2.09-moe-serving.md)。缺少负载、文字长度、速度，以及“成本”包含什么。也缺少 Latitude 付多少钱。
 
 **更好的一笔账来自对手。** 卖家 Keln [回放了](https://keln.ai/blog/ai-inference-provider-benchmark-2026)编程智能体的 1,440 轮会话，录制自 Anthropic 的工具 Claude Code。DeepInfra 全部作了回答，在五家中价格最低，写出速度最慢。
 
@@ -117,7 +117,7 @@ Keln 没有印出总数。5,900 万是 1,440 轮乘以中间长度 40,665 词元
 | 证据水平 | 谁 |
 |---|---|
 | 客户自述 | [LiveKit](https://livekit.com/legal/sub-processors) 把它列为供应商，与 Baseten、Groq、Modal 等并列 |
-| 列在客户的法定供应商名单中 | 在[一份索引](https://thirdpartyindex.com/vendors/deepinfra)中有 10 家公司，其中有 LiveKit、Telnyx 和 Requesty |
+| 列在客户法律文件所附的供应商名单中 | 在[一份索引](https://thirdpartyindex.com/vendors/deepinfra)中有 10 家公司，其中有 LiveKit、Telnyx 和 Requesty |
 | 联合案例，数字由卖家给出 | Latitude |
 | 由 DeepInfra 引用或提及 | Venice AI、OpenCode。LiveKit 说[“每天几十亿词元”](https://www.financialcontent.com/article/gnwcq-2026-9-29-deepinfra-surpasses-100m-arr-triples-token-volume)。humans& [订购了](https://finance.yahoo.com/technology/ai/articles/deepinfra-humans-partner-power-next-130000366.html)一个超过 1,000 块 B300 的集群；其联合创始人 Georges Harik 是 DeepInfra 最近一轮的领投人之一，也是 imo 的联合创始人 |
 | 通过市场平台 | 如果它 12 月所说的每周 40 万亿成立，约 39% 的词元来自 OpenRouter（由我们相除） |
@@ -153,7 +153,7 @@ Keln 没有印出总数。5,900 万是 1,440 轮乘以中间长度 40,665 词元
 
 DeepInfra 在美国八处机房拥有服务器。建筑归运营商所有。2026 年 7 月宣布了第九处，在多伦多，用于推理。12 月，Borisov 说所有推理都在美国运行。所以我们不知道多伦多在做什么。
 
-它用股份和贷款付款。Borisov 称[债务](https://palebluenexus.com/transcripts/nikola-borisov.txt)是“一种重要的工具”。没有公开贷款方、金额或利率。
+买机器的钱来自出售股份和贷款。Borisov 称[债务](https://palebluenexus.com/transcripts/nikola-borisov.txt)是“一种重要的工具”。没有公开贷款方、金额或利率。
 
 ## 竞争对手
 

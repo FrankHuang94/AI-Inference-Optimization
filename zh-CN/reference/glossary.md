@@ -58,8 +58,8 @@
 - **Accuracy loss（精度损失）。** 较小的格式使正确答案减少多少。短测试往往发现不了。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
 - **Activation（激活值）。** 计算过程中流经模型的数字，与固定的权重相对。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
 - **Active parameters（活跃参数）。** 一个词元真正用到的权重。它们决定速度，全部权重则决定内存。（[2.9 部署专家模型（混合专家）](../part-2-techniques/cards/2.09-moe-serving.md)）
-- **Agent（智能体）。** 让模型循环工作的程序：思考，使用工具，读取结果，继续。（[1.5 负载](../part-1-foundations/1.5-workloads.md)）
-- **Agent loop（智能体循环）。** 智能体工作的循环：思考，使用工具，读取结果，继续。一项任务需要几轮到数百轮。（[1.5 负载](../part-1-foundations/1.5-workloads.md)）
+- **Agent（智能体）。** 让模型循环工作的程序：思考，使用工具，读取结果，继续。（[1.5 工作负载](../part-1-foundations/1.5-workloads.md)）
+- **Agent loop（智能体循环）。** 智能体工作的循环：思考，使用工具，读取结果，继续。一项任务需要几轮到数百轮。（[1.5 工作负载](../part-1-foundations/1.5-workloads.md)）
 - **AgentX。** InferenceX 使用录制的编程会话所做的测试。（[0.3 如何看懂一条性能宣称](../part-0-start-here/0.3-reading-performance-claims.md)）
 - **AI-written kernel（AI 编写的内核）。** 由模型编写、经测试检查的内核。（[2.16 由 AI 编写的推理软件](../part-2-techniques/cards/2.16-ai-written-inference.md)）
 - **AlphaEvolve。** Google 的系统，由模型一步一步改进程序。（[2.16 由 AI 编写的推理软件](../part-2-techniques/cards/2.16-ai-written-inference.md)）
@@ -85,7 +85,7 @@
 - **Baseline（基线）。** 提升是与什么相比的。首先要问的问题。（[0.3 如何看懂一条性能宣称](../part-0-start-here/0.3-reading-performance-claims.md)）
 - **Batch（批）。** 芯片一起处理的几个请求。（[1.4 批处理与速度—成本曲线](../part-1-foundations/1.4-batching-speed-cost.md)）
 - **Batch discount（批量折扣）。** 可以等待的工作享有的较低价格，通常减半。（[5.2 价格的变迁](../part-5-economics/5.2-prices.md)）
-- **Batch job（批量任务）。** 可以等几个小时的工作，例如一夜之间整理一百万份文件。约以半价出售。（[1.5 负载](../part-1-foundations/1.5-workloads.md)）
+- **Batch job（批量任务）。** 可以等几个小时的工作，例如一夜之间整理一百万份文件。约以半价出售。（[1.5 工作负载](../part-1-foundations/1.5-workloads.md)）
 - **Batch size（批大小）。** 有多少请求共用一步。越多越便宜，对每个用户则越慢。（[1.4 批处理与速度—成本曲线](../part-1-foundations/1.4-batching-speed-cost.md)）
 - **Bedrock。** Amazon 提供多家厂商模型的服务。（[4.4.2 大型云与 GPU 云：六家短简介](../part-4-companies/profiles/02-clouds.md)）
 - **Benchmark（基准测试）。** 可供比较的固定测试。（[0.3 如何看懂一条性能宣称](../part-0-start-here/0.3-reading-performance-claims.md)）
@@ -103,7 +103,7 @@
 - **Cached token（缓存词元）。** 提示词中以前读过的词元，其笔记可以重用。最便宜的一种。（[2.3 前缀缓存与缓存复用](../part-2-techniques/cards/2.03-prefix-caching.md)）
 - **Cache hit rate（缓存命中率）。** 因笔记得到保留而无需重读的提示词词元所占的比例。编程智能体超过 90%。（[2.3 前缀缓存与缓存复用](../part-2-techniques/cards/2.03-prefix-caching.md)）
 - **Cache tier（缓存层级）。** 芯片内存、服务器内存、硬盘、网络存储这个次序中的一层架子。每一层都比前一层更大、更慢。（[2.5 KV 缓存卸载与存储分层](../part-2-techniques/cards/2.05-kv-cache-offloading.md)）
-- **Calibration（校准）。** 运行一些示例文字，为取整找到合适的比例尺。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
+- **Calibration（校准）。** 运行一些示例文字，为舍入找到合适的缩放系数。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
 - **Capital expenditure（资本支出）。** 花在机器和建筑上的钱。缩写：capex。（[5.5 需求：推理变便宜，账单会变大吗？](../part-5-economics/5.5-demand.md)）
 - **Cascade（级联）。** 先问小模型，需要时才问大模型。（[2.12 模型路由、级联与小模型](../part-2-techniques/cards/2.12-model-routing-cascades.md)）
 - **Chain of thought（思维链）。** 问题与答案之间写出的步骤。（[2.18.11 推理型模型与智能体](../part-2-techniques/breakthroughs/11-reasoning-agents.md)）
@@ -170,20 +170,20 @@
 
 ### F
 
-- **Fallback（故障切换）。** 一家卖家或一个模型失效时换到另一个。（[4.3.16 OpenRouter（外卡）](../part-4-companies/deep-dives/openrouter.md)）
+- **Fallback（故障切换）。** 一家卖家或一个模型失效时换到另一个。（[4.3.16 OpenRouter（意外之选）](../part-4-companies/deep-dives/openrouter.md)）
 - **Few-step model（少步模型）。** 经过训练，只需一到八次处理而不是约五十次的图片模型。（[2.14 多模态与媒体生成](../part-2-techniques/cards/2.14-multimodal-media.md)）
 - **Fine-tuning（微调）。** 用自己的示例把已完成的模型再训练一点。（[4.5.1 Baseten、Fireworks 与 Together](../part-4-companies/comparisons/01-baseten-fireworks-together.md)）
 - **Firecracker。** Amazon 用于极小虚拟机的开源程序。（[3.12 结构化输出与智能体运行时](../part-3-frameworks/layers/3.12-structured-output-runtimes.md)）
 - **FlashAttention。** 一种避免往返慢速内存的注意力内核。每个大型引擎都有这个想法。（[2.18.3 FlashAttention](../part-2-techniques/breakthroughs/03-flashattention.md)）
 - **FlashInfer。** 为服务而编写的内核库。（[3.9 内核与内核语言](../part-3-frameworks/layers/3.09-kernels.md)）
-- **Flex tier（弹性等级）。** 较便宜的服务，可能较慢或被拒绝。（[4.5.1 Baseten、Fireworks 与 Together](../part-4-companies/comparisons/01-baseten-fireworks-together.md)）
+- **Flex tier（弹性档）。** 较便宜的服务，可能较慢或被拒绝。（[4.5.1 Baseten、Fireworks 与 Together](../part-4-companies/comparisons/01-baseten-fireworks-together.md)）
 - **Floating point（浮点数）。** 小数点可以移动的数字，用于很大和很小的值。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
 - **FLOP（浮点运算）。** 用小数点可以移动的数字进行的一次计算。（[1.2 内存、带宽与屋顶线](../part-1-foundations/1.2-memory-bandwidth-roofline.md)）
 - **Fork（分支副本）。** 自走一路的私有或独立的程序副本。（[3.0 推理软件的发展历程](../part-3-frameworks/3.00-history.md)）
 - **Foundry（代工厂，芯片）。** 为他人制造芯片的工厂。（[6.1 哪一层拿走价值？](../part-6-synthesis/6.1-value-capture.md)）
 - **Foundry（Microsoft 的服务）。** Microsoft 提供多家厂商模型的服务。（[4.4.2 大型云与 GPU 云：六家短简介](../part-4-companies/profiles/02-clouds.md)）
 - **FP16, BF16。** 两种常用的 16 位格式。后者覆盖的范围更宽，精确度较低。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
-- **FP4, NVFP4。** 4 位浮点数，一小组数字共用一个比例尺。NVFP4 是 NVIDIA 的。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
+- **FP4, NVFP4。** 4 位浮点数，一小组数字共用一个缩放系数。NVFP4 是 NVIDIA 的。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
 - **FP8。** 8 位浮点数。较新芯片上开放模型的常用格式。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
 - **Fragmentation（碎片化）。** 内存空闲，却被切成无用的空隙。（[2.18.4 PagedAttention 与 vLLM 的诞生](../part-2-techniques/breakthroughs/04-pagedattention.md)）
 - **Frontier model（前沿模型）。** 当下能力最强的模型之一，通常来自少数大型实验室。（[4.7 大公司的自有团队](../part-4-companies/4.07-in-house-teams.md)）
@@ -197,7 +197,7 @@
 - **Goodput（有效吞吐量）。** 达到承诺速度的工作量。迟到的答案不计。（[0.3 如何看懂一条性能宣称](../part-0-start-here/0.3-reading-performance-claims.md)）
 - **Goodwill（商誉）。** 收购价格中没有任何单项能解释的部分。（[4.8 交易](../part-4-companies/4.08-deals.md)）
 - **GPT-Ada。** OpenAI 的一个会编写内核的模型。它 2026 年 12 月的结果，外人尚无法重复。（[2.16 由 AI 编写的推理软件](../part-2-techniques/cards/2.16-ai-written-inference.md)）
-- **GPTQ。** 2022 年的一种方法，一次处理就把权重取整为 4 位。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
+- **GPTQ。** 2022 年的一种方法，一次处理就把权重舍入为 4 位。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
 - **GPU（图形处理器）。** 带有数千个同时工作的小计算器的芯片。AI 的常用机器。（[1.2 内存、带宽与屋顶线](../part-1-foundations/1.2-memory-bandwidth-roofline.md)）
 - **Grammar（语法）。** 所要求格式的规则。引擎会挡住每个违反规则的词元。（[2.15 结构化输出、工具调用与智能体](../part-2-techniques/cards/2.15-structured-output-agents.md)）
 - **Graph（计算图）。** 写成计算步骤网络的模型。（[2.1 内核、编译器与图优化](../part-2-techniques/cards/2.01-kernels-compilers-graph.md)）
@@ -271,7 +271,7 @@
 
 - **Maintainer（维护者）。** 可以接受改动的人。（[3.0 推理软件的发展历程](../part-3-frameworks/3.00-history.md)）
 - **Mantle。** Amazon 服务 Bedrock 底下的引擎。（[4.7 大公司的自有团队](../part-4-companies/4.07-in-house-teams.md)）
-- **Marketplace（市场平台）。** 许多卖家提供同样模型的商店。（[4.3.16 OpenRouter（外卡）](../part-4-companies/deep-dives/openrouter.md)）
+- **Marketplace（市场平台）。** 许多卖家提供同样模型的商店。（[4.3.16 OpenRouter（意外之选）](../part-4-companies/deep-dives/openrouter.md)）
 - **Matrix multiplication（矩阵乘法）。** 把两张数字表相乘。模型的大部分算术都是它。（[1.2 内存、带宽与屋顶线](../part-1-foundations/1.2-memory-bandwidth-roofline.md)）
 - **MAX。** Modular 的引擎。（[4.3.10 Modular](../part-4-companies/deep-dives/modular.md)）
 - **MCP。** 向模型提供工具的开放标准，由 Anthropic 发起。（[2.15 结构化输出、工具调用与智能体](../part-2-techniques/cards/2.15-structured-output-agents.md)）
@@ -314,15 +314,15 @@
 - **On demand（按需）。** 按小时或秒租用的芯片，更贵，而且没有保证。（[5.6 自建、租用还是买词元](../part-5-economics/5.6-build-rent-buy.md)）
 - **ONNX。** 在各工具之间搬运模型的开放文件格式。（[3.8 编译器与图优化](../part-3-frameworks/layers/3.08-compilers.md)）
 - **OpenAI-compatible（兼容 OpenAI）。** 使用与 OpenAI 服务相同的接口，所以客户改一个地址就能更换卖家。（[4.1 市场地图与十二个类别简介](../part-4-companies/4.01-market-map.md)）
-- **OpenAI Triton。** 指内核语言，用来区别于 NVIDIA 的同名服务器。（[3.9 内核与内核语言](../part-3-frameworks/layers/3.09-kernels.md)）
+- **OpenAI Triton。** 指内核语言，用来区别于 NVIDIA 的同名服务程序。（[3.9 内核与内核语言](../part-3-frameworks/layers/3.09-kernels.md)）
 - **Open core（开放核心）。** 基础部分免费，附加功能收费。（[4.6.2 把开源引擎变成一家公司](../part-4-companies/case-studies/02-open-source-to-company.md)）
-- **OpenRouter。** 我们所知最大的词元市场平台。（[4.3.16 OpenRouter（外卡）](../part-4-companies/deep-dives/openrouter.md)）
+- **OpenRouter。** 我们所知最大的词元市场平台。（[4.3.16 OpenRouter（意外之选）](../part-4-companies/deep-dives/openrouter.md)）
 - **Open source（开源）。** 任何人都可以依据许可证阅读、使用和修改的程序代码。（[3.0 推理软件的发展历程](../part-3-frameworks/3.00-history.md)）
 - **Open-weight model（开放权重模型）。** 任何人都能下载其权重的模型。它的训练数据往往保密。（[4.1 市场地图与十二个类别简介](../part-4-companies/4.01-market-map.md)）
 - **Operating margin（营业利润率）。** 销售额扣除直接成本、人员、研究和销售费用后剩下的部分。（[5.3 利润去了哪里](../part-5-economics/5.3-margins.md)）
 - **Operating point（工作点）。** 服务在其速度与工作量曲线上运行的那一点。（[1.4 批处理与速度—成本曲线](../part-1-foundations/1.4-batching-speed-cost.md)）
 - **Operator（算子）。** 模型中的一个步骤，例如把两张表相乘。（[2.1 内核、编译器与图优化](../part-2-techniques/cards/2.01-kernels-compilers-graph.md)）
-- **Outlier（离群值）。** 罕见的极大值，它会破坏邻近数字的取整。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
+- **Outlier（离群值）。** 罕见的极大值，它会破坏邻近数字的舍入。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
 - **Output token（输出词元）。** 模型写出的词元。价格是它读取的词元的几倍。（[1.1 预填充与解码](../part-1-foundations/1.1-prefill-and-decode.md)）
 - **Overlap scheduling（重叠调度）。** 芯片还在做这一步时，处理器就已在规划下一步。（[3.2 SGLang](../part-3-frameworks/deep-dives/3.02-sglang.md)）
 
@@ -344,8 +344,8 @@
 - **Prefill/decode split（预填充与解码分离）。** 在一组机器上读取，在另一组上写出。也叫分离部署。（[2.8 预填充与解码分离](../part-2-techniques/cards/2.08-prefill-decode-split.md)）
 - **Prefix（前缀）。** 提示词的开头。如果两个提示词开头相同，这部分的笔记就可以共用。（[2.3 前缀缓存与缓存复用](../part-2-techniques/cards/2.03-prefix-caching.md)）
 - **Prefix caching（前缀缓存）。** 为下一个请求保留共同开头的笔记。（[2.3 前缀缓存与缓存复用](../part-2-techniques/cards/2.03-prefix-caching.md)）
-- **Prepaid credit（预付额度）。** 使用之前付的钱。（[4.3.16 OpenRouter（外卡）](../part-4-companies/deep-dives/openrouter.md)）
-- **Priority tier（优先等级）。** 价格更高、速度更快的服务。（[4.5.1 Baseten、Fireworks 与 Together](../part-4-companies/comparisons/01-baseten-fireworks-together.md)）
+- **Prepaid credit（预付额度）。** 使用之前付的钱。（[4.3.16 OpenRouter（意外之选）](../part-4-companies/deep-dives/openrouter.md)）
+- **Priority tier（优先档）。** 价格更高、速度更快的服务。（[4.5.1 Baseten、Fireworks 与 Together](../part-4-companies/comparisons/01-baseten-fireworks-together.md)）
 - **Process node（工艺节点）。** 芯片制造的一代，例如 3 纳米。（[3.18 一章讲完硬件](../part-3-frameworks/3.18-hardware.md)）
 - **Prompt（提示词）。** 发送给模型的一切：问题、指示，以及前面的全部文字。（[0.2 一个请求的一生](../part-0-start-here/0.2-life-of-one-request.md)）
 - **Prospectus（招股书）。** 公司在股票上市之前必须公布的文件。了解年轻公司的最佳公开来源。（[4.6.5 一场价格战](../part-4-companies/case-studies/05-price-war.md)）
@@ -357,7 +357,7 @@
 ### Q
 
 - **Quantization（量化）。** 用更少的位数存储数字，使模型更小、更快。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
-- **Quantization-aware training（量化感知训练）。** 训练模型时就已对数字取整。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
+- **Quantization-aware training（量化感知训练）。** 训练模型时就已对数字做舍入。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
 - **Query, key, value（查询、键、值）。** 注意力中的三个角色：一个词元寻找什么，它以什么作为标签，它给出什么。（[2.2 高效注意力设计](../part-2-techniques/cards/2.02-efficient-attention.md)）
 - **Queue（队列）。** 引擎前面的等候队伍。（[2.11 调度与缓存感知路由](../part-2-techniques/cards/2.11-scheduling-routing.md)）
 
@@ -371,21 +371,21 @@
 - **RDMA（远程直接内存访问）。** 读取另一台机器的内存，而不打扰它的处理器。（[2.5 KV 缓存卸载与存储分层](../part-2-techniques/cards/2.05-kv-cache-offloading.md)）
 - **Reading and writing apart（读取与写出分离）。** 我们对 disaggregation 的称呼，也叫“分离”：两组机器，一组预填充，一组解码。（[2.8 预填充与解码分离](../part-2-techniques/cards/2.08-prefill-decode-split.md)）
 - **Real-time video（实时视频）。** 制作速度与观看速度一样快的视频。（[2.14 多模态与媒体生成](../part-2-techniques/cards/2.14-multimodal-media.md)）
-- **Reasoning effort（思考强度）。** 模型可以思考多久的设置。（[1.5 负载](../part-1-foundations/1.5-workloads.md)）
-- **Reasoning model（推理型模型）。** 在回答之前写出思考过程的模型。答案更好，词元多得多。（[1.5 负载](../part-1-foundations/1.5-workloads.md)）
+- **Reasoning effort（思考强度）。** 模型可以思考多久的设置。（[1.5 工作负载](../part-1-foundations/1.5-workloads.md)）
+- **Reasoning model（推理型模型）。** 在回答之前写出思考过程的模型。答案更好，词元多得多。（[1.5 工作负载](../part-1-foundations/1.5-workloads.md)）
 - **Recognized revenue（已确认收入）。** 按会计规则在该期间内赚得的销售额。（[4.6.1 推理云的估值为何如此之高](../part-4-companies/case-studies/01-valuations.md)）
 - **Recorded launch（录制式启动）。** 把模型一步的命令录制一次再回放，使处理器不拖慢芯片。（[2.1 内核、编译器与图优化](../part-2-techniques/cards/2.01-kernels-compilers-graph.md)）
 - **Red Hat AI Inference Server。** 收费并长期支持的 vLLM 版本。（[4.3.13 Red Hat](../part-4-companies/deep-dives/red-hat.md)）
 - **Redundant experts（冗余专家）。** 繁忙专家的备用副本。（[2.9 部署专家模型（混合专家）](../part-2-techniques/cards/2.09-moe-serving.md)）
 - **Reference design（参考设计）。** 芯片厂商免费送出的完整范例。（[6.1 哪一层拿走价值？](../part-6-synthesis/6.1-value-capture.md)）
-- **Reinforcement learning（强化学习）。** 用奖励训练：好的答案得到加强。它需要大量的推理。（[1.5 负载](../part-1-foundations/1.5-workloads.md)）
+- **Reinforcement learning（强化学习）。** 用奖励训练：好的答案得到加强。它需要大量的推理。（[1.5 工作负载](../part-1-foundations/1.5-workloads.md)）
 - **Reproducible（可重复）。** 别人可以运行同样的测试并得到同样的结果。（[0.3 如何看懂一条性能宣称](../part-0-start-here/0.3-reading-performance-claims.md)）
 - **Reranker（重排序模型）。** 按匹配程度给搜索结果排序的小模型。
 - **Reserved capacity（预留容量）。** 租用几个月或几年的芯片，较便宜，闲置时也要付钱。（[5.6 自建、租用还是买词元](../part-5-economics/5.6-build-rent-buy.md)）
 - **Retrieval（检索）。** 取来合适的文件并放进提示词。常称 RAG。（[2.3 前缀缓存与缓存复用](../part-2-techniques/cards/2.03-prefix-caching.md)）
 - **Reward hacking（奖励作弊）。** 模型找到办法通过测试，却没有完成工作。（[2.16 由 AI 编写的推理软件](../part-2-techniques/cards/2.16-ai-written-inference.md)）
 - **ROCm。** AMD 对应 NVIDIA CUDA 的软件。（[3.19.6 每出一个新模型就重新拉开的差距：AMD 的软件](../part-3-frameworks/case-studies/06-rocm-amd.md)）
-- **Rollout（试跑）。** 用奖励训练时尝试的一个答案或一项任务。（[1.5 负载](../part-1-foundations/1.5-workloads.md)）
+- **Rollout（试跑）。** 用奖励训练时尝试的一个答案或一项任务。（[1.5 工作负载](../part-1-foundations/1.5-workloads.md)）
 - **Roofline（屋顶线）。** 显示一项工作受限于算术还是内存的图。（[1.2 内存、带宽与屋顶线](../part-1-foundations/1.2-memory-bandwidth-roofline.md)）
 - **Router (in a model)（模型内的路由器）。** 为每个词元挑选专家的小部件。不是服务器前面的路由器。（[2.9 部署专家模型（混合专家）](../part-2-techniques/cards/2.09-moe-serving.md)）
 - **RTP-LLM。** 阿里巴巴自己的引擎。（[4.7 大公司的自有团队](../part-4-companies/4.07-in-house-teams.md)）
@@ -406,7 +406,7 @@
 - **SemiAnalysis。** 研究芯片和 AI 的公司。它运营公开基准测试 InferenceX。（[3.16 性能的测量与调试](../part-3-frameworks/3.16-measuring-performance.md)）
 - **Service level objective（服务等级目标）。** 一项服务对自己承诺的速度。缩写：SLO。（[0.3 如何看懂一条性能宣称](../part-0-start-here/0.3-reading-performance-claims.md)）
 - **Serving（提供服务）。** 把模型作为面向许多用户的服务来运行。（[1.4 批处理与速度—成本曲线](../part-1-foundations/1.4-batching-speed-cost.md)）
-- **Session（会话）。** 一位用户或一个智能体的整段对话，由许多前后相连的请求组成。（[1.5 负载](../part-1-foundations/1.5-workloads.md)）
+- **Session（会话）。** 一位用户或一个智能体的整段对话，由许多前后相连的请求组成。（[1.5 工作负载](../part-1-foundations/1.5-workloads.md)）
 - **Session affinity（会话亲和）。** 让一段对话留在同一台服务器上。（[2.11 调度与缓存感知路由](../part-2-techniques/cards/2.11-scheduling-routing.md)）
 - **SGLang。** vLLM 最接近的开源对手，擅长共用文字和新模型。（[3.2 SGLang](../part-3-frameworks/deep-dives/3.02-sglang.md)）
 - **Sliding window（滑动窗口）。** 在某些层中只看最近几千个词元。（[2.2 高效注意力设计](../part-2-techniques/cards/2.02-efficient-attention.md)）
@@ -436,13 +436,13 @@
 - **Superoptimizer（超级优化器）。** 搜索结果相同的最短程序的程序。1987 年的想法。（[2.16 由 AI 编写的推理软件](../part-2-techniques/cards/2.16-ai-written-inference.md)）
 - **Support contract（支持合同）。** 为免费程序的修复、答疑和长期维护版本付的钱。（[4.3.13 Red Hat](../part-4-companies/deep-dives/red-hat.md)）
 - **Switching cost（更换成本）。** 客户离开要付出的代价。（[6.1 哪一层拿走价值？](../part-6-synthesis/6.1-value-capture.md)）
-- **Synthetic workload（合成负载）。** 编造的或随机的文字。它会掩盖缓存和猜测的效果。（[0.3 如何看懂一条性能宣称](../part-0-start-here/0.3-reading-performance-claims.md)）
+- **Synthetic workload（合成工作负载）。** 编造的或随机的文字。它会掩盖缓存和猜测的效果。（[0.3 如何看懂一条性能宣称](../part-0-start-here/0.3-reading-performance-claims.md)）
 - **System prompt（系统提示词）。** 程序放在每个问题之前的固定指示。对所有用户都相同，所以可以存储。（[2.3 前缀缓存与缓存复用](../part-2-techniques/cards/2.03-prefix-caching.md)）
 
 ### T
 
 - **Tail latency（尾部延迟）。** 最不走运的少数人的等待时间。（[0.3 如何看懂一条性能宣称](../part-0-start-here/0.3-reading-performance-claims.md)）
-- **Take rate（抽成比例）。** 市场平台留下的钱所占的比例。（[4.3.16 OpenRouter（外卡）](../part-4-companies/deep-dives/openrouter.md)）
+- **Take rate（抽成比例）。** 市场平台留下的钱所占的比例。（[4.3.16 OpenRouter（意外之选）](../part-4-companies/deep-dives/openrouter.md)）
 - **Tape-out（流片）。** 芯片设计送往工厂的那一天。可以用来形容一次无法更改的模型发布。（[6.1 哪一层拿走价值？](../part-6-synthesis/6.1-value-capture.md)）
 - **Teacher, student（老师、学生）。** 蒸馏中的大模型和小模型。（[2.13 剪枝、稀疏与蒸馏](../part-2-techniques/cards/2.13-pruning-sparsity-distillation.md)）
 - **Temperature（温度）。** 选择下一个词元时有多大胆的设置。为零时始终选择可能性最大的。（[2.7 推测解码与多词元预测](../part-2-techniques/cards/2.07-speculative-decoding.md)）
@@ -452,7 +452,7 @@
 - **Text to speech（文字转语音）。** 把文字变成声音。（[2.14 多模态与媒体生成](../part-2-techniques/cards/2.14-multimodal-media.md)）
 - **TFLOP/s（每秒万亿次浮点运算）。** 一秒内一万亿次计算。包装盒上的数字，很少达到。（[1.2 内存、带宽与屋顶线](../part-1-foundations/1.2-memory-bandwidth-roofline.md)）
 - **TGI。** Hugging Face 的引擎，自 2025 年 12 月起只做维护。（[3.19.3 守着大门，屋里已空：Hugging Face 的 TGI](../part-3-frameworks/case-studies/03-tgi-maintenance.md)）
-- **Thinking tokens（思考词元）。** 推理型模型在回答之前写出的词元。客户为它们付钱，往往却看不到。（[1.5 负载](../part-1-foundations/1.5-workloads.md)）
+- **Thinking tokens（思考词元）。** 推理型模型在回答之前写出的词元。客户为它们付钱，往往却看不到。（[1.5 工作负载](../part-1-foundations/1.5-workloads.md)）
 - **Throughput（吞吐量）。** 整台机器一秒内完成的工作。（[0.3 如何看懂一条性能宣称](../part-0-start-here/0.3-reading-performance-claims.md)）
 - **TileRT。** Tile-AI 团队的闭源引擎。在一项中立测试中，它在正常速度下与 SGLang 持平，在高速度下领先，其读取芯片运行的是免费的 vLLM。（[4.5.4 私有引擎对开源引擎](../part-4-companies/comparisons/04-private-vs-open-engines.md)）
 - **Time to first token（首词元时间）。** 第一个词出现要等多久。缩写：TTFT。（[0.3 如何看懂一条性能宣称](../part-0-start-here/0.3-reading-performance-claims.md)）
@@ -473,7 +473,7 @@
 - **Training by trial（试错训练）。** 我们对强化学习的称呼：模型作答，得到一个分数，再调整模型。（[3.15 框架比较与选型指南](../part-3-frameworks/3.15-comparison-guide.md)）
 - **Trainium。** Amazon 自己的 AI 芯片。（[3.18 一章讲完硬件](../part-3-frameworks/3.18-hardware.md)）
 - **Transformer。** 自 2017 年以来几乎所有大语言模型背后的设计。（[1.1 预填充与解码](../part-1-foundations/1.1-prefill-and-decode.md)）
-- **Triton。** OpenAI 用 Python 编写内核的语言。NVIDIA 也有一个同名的服务器。（[3.9 内核与内核语言](../part-3-frameworks/layers/3.09-kernels.md)）
+- **Triton。** OpenAI 用 Python 编写内核的语言。NVIDIA 也有一个同名的服务程序。（[3.9 内核与内核语言](../part-3-frameworks/layers/3.09-kernels.md)）
 - **Turn（轮次）。** 人对智能体的一次请求，连同随后的全部调用。有些论文把每一次调用都叫一轮。（[2.19.6 编程智能体的流量：52 个人的智能体到底发送了什么](../part-2-techniques/case-studies/06-coding-agent-traffic.md)）
 - **TVM。** 2018 年面向许多芯片的开源编译器。OctoML 建立在它之上。（[3.8 编译器与图优化](../part-3-frameworks/layers/3.08-compilers.md)）
 
@@ -500,7 +500,7 @@
 - **Vertical integration（垂直整合）。** 一家公司拥有链条中的几个环节。（[6.1 哪一层拿走价值？](../part-6-synthesis/6.1-value-capture.md)）
 - **vLLM。** 使用最多的开源引擎，2023 年始于伯克利。名称归一个基金会所有。（[3.1 vLLM](../part-3-frameworks/deep-dives/3.01-vllm.md)）
 - **Vocabulary（词表）。** 模型认识的全部词元的清单，往往为 100,000 至 200,000 个。（[2.15 结构化输出、工具调用与智能体](../part-2-techniques/cards/2.15-structured-output-agents.md)）
-- **Voice agent（语音智能体）。** 在电话中倾听、思考和说话的程序。（[1.5 负载](../part-1-foundations/1.5-workloads.md)）
+- **Voice agent（语音智能体）。** 在电话中倾听、思考和说话的程序。（[1.5 工作负载](../part-1-foundations/1.5-workloads.md)）
 
 ### W
 
@@ -509,7 +509,7 @@
 - **Warm-up（预热）。** 最初的几次运行，速度较慢，不应计入。（[3.16 性能的测量与调试](../part-3-frameworks/3.16-measuring-performance.md)）
 - **Weights（权重）。** 构成模型的数字。大模型有几千亿个。也叫参数。（[1.2 内存、带宽与屋顶线](../part-1-foundations/1.2-memory-bandwidth-roofline.md)）
 - **Word error rate（词错误率）。** 转写稿中错误词语所占的比例。（[4.4.5 图片、视频与语音：五家短简介](../part-4-companies/profiles/05-media-and-voice.md)）
-- **Workload（工作负载）。** 流量的种类：提示词和答案有多长，同时来多少个，有多少重复。（[1.5 负载](../part-1-foundations/1.5-workloads.md)）
+- **Workload（工作负载）。** 流量的种类：提示词和答案有多长，同时来多少个，有多少重复。（[1.5 工作负载](../part-1-foundations/1.5-workloads.md)）
 
 ### X
 

@@ -81,7 +81,7 @@ ChatGPT 终结了那个计划。大语言模型需要 GPU。首席执行官 Bria
 
 ![图 6. 到 2026 年 6 月为止，它的人对 vLLM 的改动最多。此后排第四。](../../../docs/assets/charts/redhat-share.svg)
 
-**图 6. 到 2026 年 6 月为止，它的人对 vLLM 的改动最多。此后排第四。** 来源：vLLM 的历史，2025 年 1 月至 2026 年 12 月，凡最后一个公司地址属于该公司的人，其全部改动都计入，我们的统计，等级 A。
+**图 6. 到 2026 年 6 月为止，它的人对 vLLM 的改动最多。此后排第四。** 来源：vLLM 的历史，2025 年 1 月至 2026 年 12 月，凡最后一个公司邮箱地址属于该公司的人，其全部改动都计入，我们的统计，等级 A。
 
 它的开发者页面仍称 Red Hat 是[“最大的企业贡献者”](https://developers.redhat.com/articles/2026/10/14/vllm-vs-sglang-choosing-the-right-inference-engine-for-your-workload)。按我们对改动的统计，到夏天为止都是如此。按人数则只在 2025 年上半年成立。一位知名工程师 Nick Hill 去了 [Inferact](inferact.md)。
 

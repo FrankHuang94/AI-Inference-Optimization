@@ -10,7 +10,7 @@
 
 - **私有的一方几乎赢得每一次公布的测试，而测试几乎总是由它自己进行。** 自 2023 年以来的 42 项比较中，33 项由卖家或制作者单独进行。另有五项把这样的运行与公开的运行并列。
 - **胜多少：** 在同样的芯片上，最高宣称的中间值在 2023 和 2024 年为 4 倍，此后为 2 倍。（去掉双方都使用 vLLM 的两次运行：2.2。）
-- **只有两个闭源产品由中立方运行过。** TileRT 的读取芯片使用免费的 vLLM，在每用户每秒 300 词元以内与 SGLang 持平，在 350 至 442 时完成 1.2 至 2.4 倍的工作。OpenAI 的内核在 NVIDIA 的 GB300 上为最好公开运行的 2 至 6.2 倍，在 AMD 的 MI355X 上为 1.4 至 2 倍，但没有代码，也没有运行记录。
+- **只有两个闭源产品由中立方运行过。** TileRT 的读取芯片使用免费的 vLLM，在每用户每秒 300 词元以内与 SGLang 持平，在 350 至 442 时完成 1.2 至 2.4 倍的工作。在 NVIDIA 的 GB300 上，OpenAI 的内核完成的工作是最好的公开测试结果的 2 至 6.2 倍，在 AMD 的 MI355X 上为 1.4 至 2 倍，但没有代码，也没有运行记录。
 - **经过审计的竞赛帮不上忙。** 其中唯一的付费产品，自己运行的就是 vLLM。
 - **维持多久：** 有三次领先在 18 至 73 天后被追平。对另外四次，我们只能确定开源引擎何时有了同样的功能，在 107 至 347 天后。
 - **大多数比较无法核对。** 42 项中只有 12 项写明了开源引擎的版本。
@@ -51,11 +51,11 @@
 | MLPerf [5.1](https://raw.githubusercontent.com/mlcommons/inference_results_v5.1/main/summary_results.json) 和 [6.1](https://raw.githubusercontent.com/mlcommons/inference_results_v6.1/6623c6c8bac460c46a8768ac261bc0889c9c7f13/summary.csv)，MangoBoost 内含 vLLM 的付费产品对 vLLM，八块 AMD 芯片 | 0.97 至 1.05。它说明不了闭源引擎的任何情况 | 双方各自运行，由对手核查 | A |
 | MLPerf 6.1，AMD 自己的提交对同样芯片上最好的 vLLM 提交。不属于那 42 项：不知道其引擎是否闭源 | 1.03 | 相同 | A |
 | 写出芯片用 TileRT、读取芯片用 vLLM，对一个机柜上的 SGLang | 0.97 至 2.40 | 中立网站 | B |
-| OpenAI 的内核与最好的公开运行，GB300 / MI355X | 1.98 至 6.18 / 1.39 至 1.99 | 中立网站，但没有代码，也没有运行记录 | B |
-| µSmith，由 Claude 编写的引擎 | 1.09 至 16；双方布局相同时为 1.09 至 5.2 | [作者自己](https://arxiv.org/abs/2612.02898)，NVIDIA 和多伦多 | C |
+| OpenAI 的内核与最好的公开测试结果，GB300 / MI355X | 1.98 至 6.18 / 1.39 至 1.99 | 中立网站，但没有代码，也没有运行记录 | B |
+| µSmith，由 Claude 编写的引擎 | 1.09 至 16；双方布局相同时为 1.09 至 5.2 | [作者自己](https://arxiv.org/abs/2612.02898)，NVIDIA 和多伦多大学 | C |
 | Friendli 对 vLLM，2026 年 10 月 | 2.1 至 3.1 | 卖家 | D |
 
-**对服务的测试不是对引擎的测试。** Fireworks 只有一个引擎。它最快的等级在 Artificial Analysis 上速度第 2 或第 3，标准等级第 9 至第 19。有多少用户共用一台机器，对名次的影响大于引擎（我们的解读）。
+**对服务的测试不是对引擎的测试。** Fireworks 只有一个引擎。它最快的一档在 Artificial Analysis 上速度第 2 或第 3，标准档第 9 至第 19。有多少用户共用一台机器，对名次的影响大于引擎（我们的解读）。
 
 ![图 3. 有一次领先，在论文发表前四周就消失了。](../../../docs/assets/charts/eng-leads.svg)
 
@@ -63,7 +63,7 @@
 
 单是开源引擎自己，在同样的芯片和模型上，7 至 14 个月后就能完成 1.46 倍的工作。这是 InferenceX 上 [18 对](../../part-3-frameworks/3.15-comparison-guide.md)的中间值，全部使用两个较旧的模型。范围从 0.35 到 2.06，其中三对更少。所以 1.5 倍的领先，约值开源一方一年的正常进步（我们的解读）。
 
-**速度不是一切。** 2026 年 10 月的一项[中立测试](../../part-2-techniques/case-studies/10-same-model-different-answers.md)中，LithosAI 最快的等级在 GLM-5.3 上得到参照值的 73.3%，它公开说明以 4 位出售。其普通等级为 98.1%。在[月之暗面 2025 年 11 月的测试](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/0bc5061be1a7b5667c2ec71a546a6b1c9ff5af9a/README.md)中，vLLM 和 SGLang 对 Kimi K2 0905 的工具调用格式正确率为 76% 和 73%，对较新的 Kimi K2 Thinking 为 87% 和 96%。
+**速度不是一切。** 2026 年 10 月的一项[中立测试](../../part-2-techniques/case-studies/10-same-model-different-answers.md)中，LithosAI 最快的一档在 GLM-5.3 上得到参照值的 73.3%，它公开说明以 4 位出售。其普通档为 98.1%。在[月之暗面 2025 年 11 月的测试](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/0bc5061be1a7b5667c2ec71a546a6b1c9ff5af9a/README.md)中，vLLM 和 SGLang 对 Kimi K2 0905 的工具调用格式正确率为 76% 和 73%，对较新的 Kimi K2 Thinking 为 87% 和 96%。
 
 ## 什么任务选哪一个
 
@@ -74,7 +74,7 @@
 | 单个用户，最高速度 | 要测试。在中立的那一对中为 1.1 至 1.3 倍，使用的芯片更多 |
 | 很短的请求，例如搜索 | 要测试。[Perplexity](https://www.perplexity.ai/hub/blog/fast-embeddings-on-gpus) 自己的引擎在那里领先，在长负载或满载时则不然 |
 | 刚出一周的模型 | 开源 |
-| 购买词元 | 引擎不重要。比较等级、价格和质量 |
+| 购买词元 | 引擎不重要。比较服务档位、价格和质量 |
 
 **2026 年一个私有引擎要花多少钱。** µSmith 的作者让智能体为一款芯片上的一个模型建造一个引擎。
 

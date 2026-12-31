@@ -57,7 +57,7 @@
 |---|---|---|---|
 | Runpod 的快速启动 | 对 [8 个请求中的 3 个](https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu)有效 | 自己的测试，小模型，距上一个请求七分钟 | C |
 | Modal，从内存副本唤醒模型 | 13.8 秒，而不是 95.7 秒 | 自己的测试，超过 10,000 次启动，缺少芯片 | D |
-| 供智能体使用的房间，[同时 100 个](https://www.computesdk.com/benchmarks/sandboxes/burst-tti) | Modal 0.65 秒，55 家中第 15；Beam 0.69 秒，第 17；Google 2.51 秒 | ComputeSDK 的测试，2026 年 12 月 25 日，不带芯片。它出售通往这些卖家的路由器，Google 的服务赞助其网站 | C |
+| 供智能体使用的房间，[同时 100 个](https://www.computesdk.com/benchmarks/sandboxes/burst-tti) | Modal 0.65 秒，55 家中第 15；Beam 0.69 秒，第 17；Google 2.51 秒 | ComputeSDK 的测试，2026 年 12 月 25 日，不带芯片。它出售把请求分派给这些卖家的路由软件，Google 的服务赞助其网站 | C |
 | 供智能体使用的房间，[一次一个](https://aimultiple.com/ai-agent-sandbox) | Modal 0.67 秒，11 家中第 8；Northflank 6.61 秒，最后。随后同样的任务在 Modal 用了 132 秒，是所有卖家中最长的，在 Northflank 用了 73 秒 | 外部测试，2026 年 12 月 28 日 | B |
 
 有一个流行的测试页面给出 1.8、4.2 和 6.5 秒，没有提供记录。它从 Runpod 赚取佣金。我们不使用它。

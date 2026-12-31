@@ -43,18 +43,18 @@ Confluent 的 Jay Kreps [写道](https://www.confluent.io/blog/license-changes-c
 | 公司 | 首个已知收入 | 最近的已知收入 | 后来如何 |
 |---|---|---|---|
 | Elastic | 8,820 万美元，截至 2017 年 4 月的一年 | [17.39 亿美元](https://s206.q4cdn.com/471820867/files/doc_events/2026/Oct/15/Elastic-N-V-Annual-Report-2026.pdf)，截至 2026 年 4 月的一年 | 上市，独立 |
-| Confluent | $65.2M, 2018 | [$1,167M](https://www.sec.gov/Archives/edgar/data/1699838/000169983826000006/cflt-20251231.htm), 2025 | IBM，2026 年 3 月，110 亿美元 |
+| Confluent | 6,520 万美元，2018 年 | [11.67 亿美元](https://www.sec.gov/Archives/edgar/data/1699838/000169983826000006/cflt-20251231.htm)，2025 年 | IBM，2026 年 3 月，110 亿美元 |
 | HashiCorp | 5,390 万美元，截至 2019 年 1 月的一年 | 5.83 亿美元，截至 2024 年 1 月的一年 | IBM，2025 年 2 月，64 亿美元 |
 | Databricks | 2 亿美元，年化收入，2019 年 10 月 | 超过 80 亿美元，年化收入，2026 年 12 月（公司自称，等级 D） | 未上市 |
-| Red Hat | [520 万美元](https://www.linuxtoday.com/infrastructure/cnet-news-com-red-hat-files-to-go-public/)，截至 1998 年 2 月的一年，次年 1,080 万美元；2012 年超过 10 亿美元 | $7,327M, 2025 | IBM，2019 年 7 月，340 亿美元 |
+| Red Hat | [520 万美元](https://www.linuxtoday.com/infrastructure/cnet-news-com-red-hat-files-to-go-public/)，截至 1998 年 2 月的一年，次年 1,080 万美元；2012 年超过 10 亿美元 | 73.27 亿美元，2025 年 | IBM，2019 年 7 月，340 亿美元 |
 
 **免费程序由谁编写？** 这决定了谁能掌舵。
 
 ![图 4. 年轻公司编写自家引擎的比例，低于较老的公司。](../../../docs/assets/charts/oss-share.svg)
 
-**图 4. 年轻公司编写自家引擎的比例，低于较老的公司。** 来源：2026 年的代码历史，计入最近一个公司地址属于该公司者的全部改动，我们的统计，等级 A。从未使用公司地址的人没有计入，所以所有比例至少有这么大。
+**图 4. 年轻公司编写自家引擎的比例，低于较老的公司。** 来源：2026 年的代码历史，计入最近一个公司邮箱地址属于该公司者的全部改动，我们的统计，等级 A。从未使用公司邮箱地址的人没有计入，所以所有比例至少有这么大。
 
-在第一个完整年度，HashiCorp 为 16%，因为有人使用私人地址，可能偏低；Confluent 为 33%，Elastic 为 35%，Databricks 为 42%。不属于这五家的 Anyscale 为 16%。三家新公司在 14% 至 23% 之间。这低于 Confluent、Elastic 和 Databricks，与 HashiCorp 和 Anyscale 大致持平或更高。2026 年下半年，按人统计，单是 AMD 就编写了 vLLM 的 15%。
+在第一个完整年度，HashiCorp 为 16%，因为有人使用私人邮箱地址，可能偏低；Confluent 为 33%，Elastic 为 35%，Databricks 为 42%。不属于这五家的 Anyscale 为 16%。三家新公司在 14% 至 23% 之间。这低于 Confluent、Elastic 和 Databricks，与 HashiCorp 和 Anyscale 大致持平或更高。2026 年下半年，按人统计，单是 AMD 就编写了 vLLM 的 15%。
 
 ## 复算
 

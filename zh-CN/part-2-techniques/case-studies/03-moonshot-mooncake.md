@@ -4,7 +4,7 @@
 
 <!-- source: docs/part-2-techniques/case-studies/03-moonshot-mooncake.md sha256:63b7d376e46d085a -->
 
-**类型：** 案例研究 2.19.3 · **核对日期：** 2026-12-30 · **主要来源：** 主要来源：该公司 2024 和 2025 年的论文，等级 B 至 D；以及它公布的流量记录，由我们重新统计 · **阅读时间：** 11 分钟
+**类型：** 案例研究 2.19.3 · **核对日期：** 2026-12-30 · **主要来源：** 该公司 2024 和 2025 年的论文，等级 B 至 D；以及它公布的流量记录，由我们重新统计 · **阅读时间：** 11 分钟
 
 ## 要点
 
@@ -18,7 +18,7 @@ Mooncake 背后的想法，以及还有谁想到过，见[故事 2.18.9](../brea
 
 ## 机构与负载
 
-Kimi 以能读长文档出名。2025 年 2 月，该公司写到[“数千个节点”](https://www.usenix.org/system/files/fast25-qin.pdf)和每天超过 1,000 亿词元（没有条件，等级 D）。
+Kimi 以能读长文档出名。2025 年 2 月，该公司写到[“数千个节点”](https://www.usenix.org/system/files/fast25-qin.pdf)和每天超过 1,000 亿词元（未说明条件，等级 D）。
 
 它还做了一件少见的事。它[公布了一小时的流量](https://github.com/kvcache-ai/Mooncake/tree/e1ea5d31bb5e46ff2df9f90e7c2fbaf52fcdee8c/FAST25-release)，不含文字，但有长度、时间和重复的部分。我们重新统计了一遍。
 

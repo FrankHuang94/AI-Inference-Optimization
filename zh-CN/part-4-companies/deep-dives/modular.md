@@ -113,7 +113,7 @@ Mojo 及其内核放在一个[大型公开代码库](https://github.com/modular/
 | 证据水平 | 谁 |
 |---|---|
 | 客户自述 | Inworld，用过去时 |
-| 附有赞扬的引用 | MiniMax。其总裁[说](https://www.modular.com/case-studies/minimax)，Modular “在大规模生产中”服务其模型 M3。Modular 说是[每分钟几十亿词元](https://www.modular.com/blog/modcon-announcements)（公司自称，等级 D） |
+| 附有赞扬的引用 | MiniMax。其总裁[说](https://www.modular.com/case-studies/minimax)，Modular “在大规模的生产环境中”运行其模型 M3。Modular 说是[每分钟几十亿词元](https://www.modular.com/blog/modcon-announcements)（公司自称，等级 D） |
 | 带有 Modular 数字的联合案例 | [Hippocratic AI](https://www.modular.com/case-studies/hippocratic)：最慢的 1% 答案约快 30%。它与 Modular 有共同的投资者 |
 | 匿名 | OpenRouter 上的买家：2026 年 12 月 19.0 万亿词元，11 月 1.8 万亿 |
 

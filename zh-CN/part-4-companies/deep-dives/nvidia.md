@@ -58,7 +58,7 @@ NVIDIA 不出售词元。它在 [OpenRouter](https://openrouter.ai/providers) �
 | [2.1 内核、编译器与图优化](../../part-2-techniques/cards/2.01-kernels-compilers-graph.md) | TensorRT-LLM 内有 9,330 个编译好的程序 | 在相同的用户速度下，为最好对手的 0.25 至 1.76 倍，16 对公开结果（[第 3.3 页](../../part-3-frameworks/deep-dives/3.03-tensorrt-llm.md)） | A |
 | [2.8 预填充与解码分离](../../part-2-techniques/cards/2.08-prefill-decode-split.md) | Dynamo 把读取和写出交给不同的服务器 | 与普通引擎相比，八对公开结果：在最低的每用户速度下八对全部领先，工作量为 1.2 至 2.6 倍。在中间速度下，七对为 0.99 至 1.4，使用编程会话的一对为 2.5。在最高速度下，八对中有七对落后，为 0.16 至 0.68。模型、芯片和日期见 [`dynamo_vs_plain.csv`](../../../data/calc/dynamo_vs_plain.csv)（[第 3.4 页](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md)） | A |
 | [2.6 量化与数值格式](../../part-2-techniques/cards/2.06-quantization.md) | NVFP4，内建于其较新芯片的 4 位格式 | 见该卡片，附质量测试 |  |
-| [2.13 剪枝、稀疏与蒸馏](../../part-2-techniques/cards/2.13-pruning-sparsity-distillation.md) | Puzzle，由随 Deci 收购的团队制作：从 700 亿个数字的模型得到一个 510 亿的模型 | 在一块 H100 上[工作量 2.17 倍，测试得分为 98.4%](https://arxiv.org/abs/2411.19146)，自己的测试 | C |
+| [2.13 剪枝、稀疏与蒸馏](../../part-2-techniques/cards/2.13-pruning-sparsity-distillation.md) | Puzzle，由随 Deci 收购的团队制作：从 700 亿个数字的模型得到一个 510 亿的模型 | 在一块 H100 上[工作量 2.17 倍，测试得分保持原模型的 98.4%](https://arxiv.org/abs/2411.19146)，自己的测试 | C |
 
 ## 公司背后的洞见
 
@@ -74,7 +74,7 @@ NVIDIA 不出售词元。它在 [OpenRouter](https://openrouter.ai/providers) �
 
 ![图 5. 在别人的引擎里，NVIDIA 很卖力，AMD 更卖力。](../../../docs/assets/charts/nvidia-people.svg)
 
-**图 5. 在别人的引擎里，NVIDIA 很卖力，AMD 更卖力。** 来源：代码历史，2026 年 7 月至 12 月，按公司地址统计，`data/calc/chipmakers_in_projects.csv` 和 `pytorch_people.csv`，等级 A。
+**图 5. 在别人的引擎里，NVIDIA 很卖力，AMD 更卖力。** 来源：代码历史，2026 年 7 月至 12 月，按公司邮箱地址统计，`data/calc/chipmakers_in_projects.csv` 和 `pytorch_people.csv`，等级 A。
 
 2024 年全年，NVIDIA 的人对 vLLM 和 SGLang 做了七次改动。2026 年的半年里是 760 次。NVIDIA 还拥有一些有用的部件：在芯片之间搬运数据的 NIXL，缩小模型的 Model Optimizer，以及自 2025 年 12 月起的 Slurm，即许多超级计算机的任务规划程序。一些用户[担心](https://www.thestar.com.my/tech/tech-news/2026/04/07/nvidia-acquisition-of-schedmd-sparks-worry-among-ai-specialists-about-software-access) Slurm 如今会偏向 NVIDIA 芯片（新闻报道，等级 E）。一年后，针对 AMD、Intel 和 Amazon 的插件仍在，而且 2026 年 10 月 NVIDIA 自己的人为 AMD 写了一个新的（我们对其代码的解读，等级 A）。
 
@@ -139,7 +139,7 @@ NVIDIA 不出售答案，所以其他公司页面上的外部测试不适用。�
 
 **收购方面的麻烦。** 美国司法部正在审查 Groq 交易的结构是否[为了避开审查](https://thenextweb.com/news/doj-nvidia-groq-licensing-antitrust-review)（《纽约时报》，2026 年 9 月，经转述，等级 E）。它还[关注了](https://www.tomshardware.com/tech-industry/artificial-intelligence/dept-of-justice-reportedly-probes-nvidia-over-usd13-billion-hugging-face-ai-platform-acquisition-concerns-raised-over-competition-in-ai-and-pressure-on-customers) Hugging Face 和 Slurm 的制作者（Reuters，经转述，等级 E）。NVIDIA 称 Groq 的故事是“美国制度按设计运转的绝佳例子”。两家美国机构在 12 月 17 日写道，这类大型交易[必须事先申报](https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf)。对 Hugging Face，NVIDIA 自己[请求](https://ieu-monitoring.com/editorial/eu-commission-to-review-nvidias-proposed-acquisition-of-hugging-face/1257079)欧盟委员会审查，在审查结束之前不得完成交易。
 
-**软件方面的麻烦。** 2026 年 5 月，NVIDIA 关闭了其[服务器 Triton 的一个漏洞](https://www.tenable.com/cve/CVE-2026-24207)，评分为 10 分中的 9.8 分，陌生人不必登录就能进入。2025 年 8 月，安全公司 Wiz 展示过如何[完全接管](https://www.infosecurity-magazine.com/news/vulnerabilities-nvidias-triton/)一台 Triton 服务器。在一次检索中，我们没有找到以这种方式真正入侵的报告。十二个 NIM 模型（包括 Kimi K3 的容器）将在 [2027 年 1 月 17 日](https://docs.nvidia.com/nim/large-language-models/2.1.8/resources/eol-notices)失去支持。NVIDIA 承诺至少提前 30 天通知。页面没有写明它在哪一天告知客户。2026 年 5 月，一些配音者起诉 NVIDIA 和另外八家公司，称其未经同意用他们的声音进行训练（[新闻报道](https://capitolnewsillinois.com/news/tech-giants-sued-over-stealing-voices-of-well-known-journalists-voice-actors-to-train-ai/)，等级 E）。
+**软件方面的麻烦。** 2026 年 5 月，NVIDIA 关闭了其[服务器 Triton 的一个漏洞](https://www.tenable.com/cve/CVE-2026-24207)，评分为 10 分中的 9.8 分，陌生人不必登录就能进入。2025 年 8 月，安全公司 Wiz 展示过如何[完全接管](https://www.infosecurity-magazine.com/news/vulnerabilities-nvidias-triton/)一台 Triton 服务器。在一次检索中，我们没有找到以这种方式真正入侵的报告。十二个 NIM 模型（包括 Kimi K3 的容器）将在 [2027 年 1 月 17 日](https://docs.nvidia.com/nim/large-language-models/2.1.8/resources/eol-notices)失去支持。NVIDIA 承诺至少提前 30 天通知。页面没有写明它在哪一天告知客户。2026 年 5 月，一些以声音为业的人起诉 NVIDIA 和另外八家公司，称其未经同意用他们的声音进行训练（[新闻报道](https://capitolnewsillinois.com/news/tech-giants-sued-over-stealing-voices-of-well-known-journalists-voice-actors-to-train-ai/)，等级 E）。
 
 **它收购的公司后来怎样，** 见关于[交易](../4.08-deals.md)和[编译器创业公司](../case-studies/03-compiler-startups.md)的页面。
 

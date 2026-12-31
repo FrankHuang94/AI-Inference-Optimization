@@ -132,13 +132,13 @@ Llama 3.1 70B（2024 年）为 33 GB，DeepSeek V4.1 Flash（2026 年）为 89 M
 
 <details><summary><b>19.</b> 是什么使编程智能体成为特殊的客户？</summary>
 
-它每一步发送 70,000 至 140,000 个词元，写出几百个，并把以前发送过的内容重复十分之九。（[1.5 负载](../part-1-foundations/1.5-workloads.md)）
+它每一步发送 70,000 至 140,000 个词元，写出几百个，并把以前发送过的内容重复十分之九。（[1.5 工作负载](../part-1-foundations/1.5-workloads.md)）
 
 </details>
 
 <details><summary><b>20.</b> 哪四个问题可以描述任何工作负载？</summary>
 
-读多少，写多少，重复多少，以及多快才够快。（[1.5 负载](../part-1-foundations/1.5-workloads.md)）
+读多少，写多少，重复多少，以及多快才够快。（[1.5 工作负载](../part-1-foundations/1.5-workloads.md)）
 
 </details>
 
@@ -230,7 +230,7 @@ Llama 3.1 70B（2024 年）为 33 GB，DeepSeek V4.1 Flash（2026 年）为 89 M
 
 <details><summary><b>35.</b> 4 位在哪里有害？</summary>
 
-在小模型中，在长推理中，以及在智能体的长时间工作中，如果模型没有为 4 位训练过。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
+在小模型中，在长时间的思考中，以及在智能体的长时间工作中，如果模型没有为 4 位训练过。（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）
 
 </details>
 
@@ -260,7 +260,7 @@ Llama 3.1 70B（2024 年）为 33 GB，DeepSeek V4.1 Flash（2026 年）为 89 M
 
 <details><summary><b>40.</b> 这种分离什么时候会失败？</summary>
 
-提示词短、机队小，或读写比例发生变化的时候。（[2.8 预填充与解码分离](../part-2-techniques/cards/2.08-prefill-decode-split.md)）
+提示词短、机群小，或读写比例发生变化的时候。（[2.8 预填充与解码分离](../part-2-techniques/cards/2.08-prefill-decode-split.md)）
 
 </details>
 
@@ -424,7 +424,7 @@ Llama 3.1 70B（2024 年）为 33 GB，DeepSeek V4.1 Flash（2026 年）为 89 M
 
 <details><summary><b>67.</b> 2022 年，普通的 8 位为什么在巨型模型上失败？</summary>
 
-少数极端值毁掉了所有其他数字的取整。（[2.18.6 低精度推理：从 8 位到 4 位](../part-2-techniques/breakthroughs/06-low-precision.md)）
+少数极端值毁掉了所有其他数字的舍入。（[2.18.6 低精度推理：从 8 位到 4 位](../part-2-techniques/breakthroughs/06-low-precision.md)）
 
 </details>
 
@@ -454,7 +454,7 @@ Kimi 的服务，围绕一个共享的笔记存储建立。它的传输软件自
 
 <details><summary><b>72.</b> 模型开始在作答之前思考，带来了什么变化？</summary>
 
-答案变长：中间的答案在聊天中有 129 个词元，推理时有 1,666 个。写出成为主要成本。（[2.18.11 推理型模型与智能体](../part-2-techniques/breakthroughs/11-reasoning-agents.md)）
+答案变长：中间的答案在聊天中有 129 个词元，推理型模型的答案有 1,666 个。写出成为主要成本。（[2.18.11 推理型模型与智能体](../part-2-techniques/breakthroughs/11-reasoning-agents.md)）
 
 </details>
 
@@ -610,7 +610,7 @@ SGLang 举出启动慢、每个新内核都要额外工作、代码更多，以�
 
 </details>
 
-<details><summary><b>98.</b> 对一个 350 亿权重的模型，重新训练与取整相比要多少代价？</summary>
+<details><summary><b>98.</b> 对一个 350 亿权重的模型，重新训练与直接舍入相比要多少代价？</summary>
 
 735 芯片小时对 1.7 芯片小时。（[3.10 优化工具包](../part-3-frameworks/layers/3.10-toolkits.md)）
 
@@ -728,7 +728,7 @@ SGLang 举出启动慢、每个新内核都要额外工作、代码更多，以�
 
 <details><summary><b>117.</b> Baseten、Fireworks 和 Together 的区别是什么？</summary>
 
-随叫随到的工程师，速度等级，以及研究加裸集群。标准价格往往相同。（[4.5.1 Baseten、Fireworks 与 Together](../part-4-companies/comparisons/01-baseten-fireworks-together.md)）
+随叫随到的工程师，速度档位，以及研究加裸集群。标准价格往往相同。（[4.5.1 Baseten、Fireworks 与 Together](../part-4-companies/comparisons/01-baseten-fireworks-together.md)）
 
 </details>
 
@@ -752,7 +752,7 @@ SGLang 举出启动慢、每个新内核都要额外工作、代码更多，以�
 
 <details><summary><b>121.</b> 除 OpenAI 的内核之外，中立方测试过哪个闭源引擎，结果如何？</summary>
 
-TileRT，其读取芯片使用免费的 vLLM：在每用户每秒 300 词元以内与 SGLang 持平，超过之后最多领先 2.4 倍。（[4.5.4 私有引擎对开源引擎](../part-4-companies/comparisons/04-private-vs-open-engines.md)）
+TileRT，其读取芯片使用免费的 vLLM：在每用户每秒 300 词元以内与 SGLang 持平，超过之后最高达到其 2.4 倍。（[4.5.4 私有引擎对开源引擎](../part-4-companies/comparisons/04-private-vs-open-engines.md)）
 
 </details>
 
@@ -800,7 +800,7 @@ OctoAI、Deci 和 CentML 归了 NVIDIA，Modular 归了 Qualcomm。Neural Magic 
 
 <details><summary><b>129.</b> 哪些大型实验室有自己的引擎？</summary>
 
-OpenAI、Anthropic、Google、Amazon 等。Meta、DeepSeek、Mistral 和 Z.ai 以开源引擎为基础。（[4.7 大公司的自有团队](../part-4-companies/4.07-in-house-teams.md)）
+OpenAI、Anthropic、Google、Amazon 等。Meta、DeepSeek、Mistral 和智谱（Z.ai）以开源引擎为基础。（[4.7 大公司的自有团队](../part-4-companies/4.07-in-house-teams.md)）
 
 </details>
 
@@ -842,7 +842,7 @@ NVIDIA 收购 Hugging Face，Amazon 收购 Decart 的软件，Palo Alto Networks
 
 <details><summary><b>136.</b> 什么是 OpenRouter？</summary>
 
-市场平台：许多卖家前面的一个地址，收取 5.5% 的费用。自 2026 年 11 月起归 Stripe 所有。（[4.3.16 OpenRouter（外卡）](../part-4-companies/deep-dives/openrouter.md)）
+市场平台：许多卖家前面的一个地址，收取 5.5% 的费用。自 2026 年 11 月起归 Stripe 所有。（[4.3.16 OpenRouter（意外之选）](../part-4-companies/deep-dives/openrouter.md)）
 
 </details>
 
@@ -902,7 +902,7 @@ NVIDIA 收购 Hugging Face，Amazon 收购 Decart 的软件，Palo Alto Networks
 
 </details>
 
-<details><summary><b>146.</b> 使用一半时间时，制作一百万词元要多少成本？</summary>
+<details><summary><b>146.</b> 利用率为 50% 时，制作一百万词元要多少成本？</summary>
 
 按我们的示例，写出的约 34 美分，新读的 7 美分，从存储中重读的 0.025 至 0.083 美分。（[5.1 从第一性原理看每个词元的成本](../part-5-economics/5.1-cost-per-token.md)）
 
@@ -1176,7 +1176,7 @@ NVIDIA 收购 Hugging Face，Amazon 收购 Decart 的软件，Palo Alto Networks
 
 <details><summary><b>191.</b> 哪个数字能表明免费引擎已经获胜？</summary>
 
-到 2027 年底，在每用户每秒 300 至 450 词元时，最好的私有引擎连续两个季度最多领先 1.2 倍。（[6.3 通往 2030 年的几种情景](../part-6-synthesis/6.3-scenarios.md)）
+到 2027 年底，在每用户每秒 300 至 450 词元时，最好的私有引擎连续两个季度最多为免费引擎的 1.2 倍。（[6.3 通往 2030 年的几种情景](../part-6-synthesis/6.3-scenarios.md)）
 
 </details>
 

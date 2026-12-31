@@ -8,7 +8,7 @@
 
 ## 如何阅读这些简介
 
-本页涵盖 Amazon、Google、Microsoft、Nebius、CoreWeave 和 DigitalOcean。每篇简介次序相同：公司、供应与价格、软件、外部证据、麻烦、我们的判断。主题是服务底下的软件，而不是数据中心。
+本页涵盖 Amazon、Google、Microsoft、Nebius、CoreWeave 和 DigitalOcean。每篇简介次序相同：公司、产品与价格、软件、外部证据、麻烦、我们的判断。主题是服务底下的软件，而不是数据中心。
 
 - **“按时间 21 个中第 17”** 是 2026 年 12 月 30 日 Artificial Analysis 上某个模型卖家榜单中的名次。它依据卖家完成测试者任务集中一项任务所需的分钟数。名次由我们统计（`data/calc/seller_ranks.csv`，等级 B）。Google 和 Microsoft 没有名次，因为该网站的条款禁止自动读取。更多测试对所有卖家以同样方式列在[一张表](README.md#the-same-tests-for-all-who-sell-tokens)里。
 - 价格中的 **“读取”和“写出”**，指问题和答案的每百万词元。
@@ -27,7 +27,7 @@
 
 **公司。** Amazon 的一部分。整个 AWS 在 2026 年第三季度收入 [460 亿美元](https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000038/amzn-20260930xex991.htm)。其模型服务 Bedrock 没有给出金额。
 
-**供应与价格。** 按词元出售答案（Bedrock），或按小时出租服务器（SageMaker）。优先处理贵 75%，慢速工作半价。Amazon 自己的开放模型 Ergo 1.0，每百万词元读取 1.00 美元，写出 3.00 美元。
+**产品与价格。** 按词元出售答案（Bedrock），或按小时出租服务器（SageMaker）。优先处理贵 75%，慢速工作半价。Amazon 自己的开放模型 Ergo 1.0，每百万词元读取 1.00 美元，写出 3.00 美元。
 
 **软件。** Bedrock 底下运行的是 [Mantle](https://docs.aws.amazon.com/bedrock/latest/userguide/endpoints.html)，一个自有的闭源引擎。其[年度信](https://www.aboutamazon.com/news/innovation-at-amazon/andy-jassy-amazon-reinvention)说，六名工程师用 Amazon 的编程智能体 Kiro 在 76 天内建成了它（等级 D）。另一种说法是九人、四到五个月（[第 4.7 页](../4.07-in-house-teams.md)）。Kiro 提供 Claude 等模型，没有说明用的是哪一个。Bedrock 大部分在 Amazon 自己的芯片 Trainium 上运行。想在 Trainium 上运行模型的人，使用一个[开源的 vLLM 插件](https://raw.githubusercontent.com/vllm-project/vllm-neuron/1c45123d3f14f50adbf80457eb80fd7726af8d05/README.md)，自 2026 年 11 月起正式可用。它的已测试模型清单里没有 DeepSeek、Kimi 或 GLM。开发者需要一把密钥，以及 OpenAI 或 Anthropic 风格的地址。
 
@@ -47,13 +47,13 @@
 
 **公司。** Alphabet 的一部分。Google Cloud 在 2026 年第三季度收入 [307 亿美元](https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf)。Vertex AI 这个名字已不再使用。自 2026 年 4 月起，该服务是[“Gemini 平台”](https://docs.cloud.google.com/gemini/platform/release-notes)的一部分。
 
-**供应与价格。** 按词元出售 Google 自己的 Gemini 和七八个开放模型；按小时出租机器；或带智能网关的集群。gpt-oss-120b 读取 0.09 美元，写出 0.36 美元。一块 H200 每小时 12.00 美元，八家卖家中最贵。
+**产品与价格。** 按词元出售 Google 自己的 Gemini 和七八个开放模型；按小时出租机器；或带智能网关的集群。gpt-oss-120b 读取 0.09 美元，写出 0.36 美元。一块 H200 每小时 12.00 美元，八家卖家中最贵。
 
-**软件。** Gemini 底下的引擎没有公开的名字。在开源项目方面，Google 参与 [llm-d](../../part-3-frameworks/deep-dives/3.05-llm-d.md)，即把请求送到仍存有其文字的服务器的路由器。Google 编写其中十分之一的改动，并把它作为托管网关出售。三个插件把 vLLM 和 SGLang 带到它的 TPU 芯片上。开发者挑选一个开放模型，按一个按钮就启动 vLLM 服务器。
+**软件。** Gemini 底下的引擎没有公开的名字。在开源项目方面，Google 参与 [llm-d](../../part-3-frameworks/deep-dives/3.05-llm-d.md)，即把请求送到仍存有其文字的服务器的路由软件。Google 编写其中十分之一的改动，并把它作为托管网关出售。三个插件把 vLLM 和 SGLang 带到它的 TPU 芯片上。开发者挑选一个开放模型，按一个按钮就启动 vLLM 服务器。
 
-![图 3. Google 把自己的流量移到它所出售的开源路由器后面。](../../../docs/assets/charts/clouds-google.svg)
+![图 3. Google 把自己的流量移到它所出售的开源路由软件后面。](../../../docs/assets/charts/clouds-google.svg)
 
-**图 3. Google 把自己的流量移到它所出售的开源路由器后面。** 来源：[Google](https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference)，2026 年 10 月，等级 D。没有说明模型、芯片和期间。
+**图 3. Google 把自己的流量移到它所出售的开源路由软件后面。** 来源：[Google](https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference)，2026 年 10 月，等级 D。没有说明模型、芯片和期间。
 
 **外部证据。** 在一个模型上较弱。[2026 年 10 月](https://artificialanalysis.ai/models/gpt-oss-120b/providers)，这项服务上的 gpt-oss-120b 达到参照服务器得分的 78.2%（等级 B）。在 Epoch AI 的测试中，Google 落后最好的卖家 1.1 至 4.1 分。在[四所大学的研究](https://arxiv.org/html/2609.37902v1)中，它在一个模型上最后，差距很小。
 
@@ -67,7 +67,7 @@
 
 **公司。** 上市公司。据 2026 年 10 月的[财报电话会](https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-q1-2027-earnings-052921146.html)，其服务 Foundry 有超过 120,000 名客户，那里的开放模型销售额一年增长到十倍（等级 C）。没有金额。
 
-**供应与价格。** 词元；预留吞吐量；自 2026 年 11 月起还有[按小时出租的芯片](https://devblogs.microsoft.com/foundry/managed-compute-ga/)，由 Microsoft 在上面运行开放模型。H100 为 7.91 美元，H200 为 9.10 美元。
+**产品与价格。** 词元；预留吞吐量；自 2026 年 11 月起还有[按小时出租的芯片](https://devblogs.microsoft.com/foundry/managed-compute-ga/)，由 Microsoft 在上面运行开放模型。H100 为 7.91 美元，H200 为 9.10 美元。
 
 **软件。** 对这些芯片，Microsoft 说明了引擎：[默认 vLLM](https://learn.microsoft.com/en-us/azure/foundry/concepts/managed-compute-overview)，也可用 SGLang、TensorRT-LLM 和 llama.cpp。对词元服务则没有说明。超过 150 个开放模型能在 10 至 15 分钟内启动。Foundry 还出售 Fireworks 和 Baseten 的服务。它自己的芯片 Maia 只在 Microsoft 的产品内部工作。
 
@@ -87,7 +87,7 @@
 
 **公司。** 上市公司，总部在荷兰，脱胎于俄罗斯集团 Yandex。集团 2026 年第三季度销售额为 [9.808 亿美元](https://assets.nebius.com/assets/721c566e-9ba5-4935-ad24-b1209116a4cc/Nebius-SHL-2026-Q3.pdf)，其中三分之一是一次性的。其模型服务 Token Factory 的年化收入接近“数亿”美元。
 
-**供应与价格。** 两种速度的词元，或按小时出租的专用服务器。带软件的 H200 为 5.60 美元（新闻报道，等级 E），裸机为 [5.40 美元](https://nebius.com/prices)。所以软件每小时 20 美分。
+**产品与价格。** 两种速度的词元，或按小时出租的专用服务器。带软件的 H200 为 5.60 美元（新闻报道，等级 E），裸机为 [5.40 美元](https://nebius.com/prices)。所以软件每小时 20 美分。
 
 **软件。** [“我们的内部运行环境”](https://nebius.com/blog/posts/mone-expert-pruning-vllm)，由它在 vLLM 上的工作发展而来，是闭源的。它接受 vLLM 的设置。其中用于减少专家数量的模型的一部分，已回馈给 vLLM。
 
@@ -107,7 +107,7 @@
 
 **公司。** 上市公司，位于新泽西，出租芯片。2026 年第三季度销售额为 36.61 亿美元。到 2026 年 11 月，它在运行模型方面每年有[超过 2.5 亿美元](https://s205.q4cdn.com/133937190/files/content_files/CoreWeave-3Q26-Transcript-_1_.pdf)的已签订单（其首席财务官，等级 C）。订单不是销售额。
 
-**供应与价格。** 按词元出售 25 个开放模型，按小时出租专用服务器，或裸集群。GLM-5.3 读取 0.75 美元，写出 3.00 美元，比厂商价格低 46% 和 32%。一块 H200 无论带不带服务软件都是 8.14 美元。
+**产品与价格。** 按词元出售 25 个开放模型，按小时出租专用服务器，或裸集群。GLM-5.3 读取 0.75 美元，写出 3.00 美元，比厂商价格低 46% 和 32%。一块 H200 无论带不带服务软件都是 8.14 美元。
 
 **软件。** 推荐使用[配 vLLM 的 NVIDIA Dynamo](https://docs.coreweave.com/products/inference/models.md)，普通 vLLM 即将停止。所以引擎是开源的。CoreWeave 加上了快速权重加载工具，以及开发者用来观察和调优模型的工作台 Weights & Biases。
 
@@ -127,9 +127,9 @@
 
 **公司。** 上市公司，位于纽约，自 2011 年起为小公司提供云服务。2026 年第三季度销售额为 3.212 亿美元。毛利率一年里从 59.6% 降到 50.1%。
 
-**供应与价格。** 词元、按小时出租的芯片、批量工作，以及挑选模型的路由器。一块 H200 [4.47 美元](https://docs.digitalocean.com/products/inference/details/pricing/)，八家卖家中最便宜；一块 AMD MI325X 为 2.98 美元。
+**产品与价格。** 词元、按小时出租的芯片、批量工作，以及挑选模型的路由软件。一块 H200 [4.47 美元](https://docs.digitalocean.com/products/inference/details/pricing/)，八家卖家中最便宜；一块 AMD MI325X 为 2.98 美元。
 
-**软件。** [配 vLLM 的 Ray](https://www.digitalocean.com/blog/serverless-inference-deep-dive)，与 Inferact 一起调优。路由器来自 2026 年 4 月收购的 Katanemo，是开源的。外人可以把它全部重建出来。
+**软件。** [配 vLLM 的 Ray](https://www.digitalocean.com/blog/serverless-inference-deep-dive)，与 Inferact 一起调优。路由软件来自 2026 年 4 月收购的 Katanemo，是开源的。外人可以把它全部重建出来。
 
 ![图 7. 把市场平台当作阀门。](../../../docs/assets/charts/clouds-digitalocean.svg)
 

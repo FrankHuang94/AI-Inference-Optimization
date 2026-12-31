@@ -9,7 +9,7 @@
 ## 要点
 
 - AMD 的芯片多年来都有足够的内存和运算能力。缺的是软件：*ROCm*，即它对 NVIDIA CUDA 的回应，以及上面的内核。
-- **2026 年 12 月，在十二对结果的中间，一台 MI355X 服务器完成一台 B200 服务器 0.96 的工作。** 范围从 0.25 到 2.10。
+- **2026 年 12 月，取十二对结果的中间值，一台 MI355X 服务器完成一台 B200 服务器 0.96 的工作。** 范围从 0.25 到 2.10。
 - **答案取决于 NVIDIA 芯片的年份。** 与 2025 年的 B300 相比是 0.70，与 2025 年的机柜相比，按每块芯片计是 0.46。与 2026 年的机柜相比是 0.07。测试者把后者称为预览结果，而且九个模型中只有两个，别人能拿到 NVIDIA 的软件。
 - **每来一个新模型，差距就重新拉开。在我们跟踪的十四种情形中，有七种又合上了。** 第一次是 2026 年 4 月，用了 52 天；最快的是 10 月和 12 月，用了 15 天。另外七种在测试期间始终没有达到。
 - **用于测试的机器太少。** 最有名的 AMD 批评者称这是其软件的主要风险之一，并不怪罪工程师。
@@ -130,7 +130,7 @@ AMD 出售与 NVIDIA 竞争的加速器。它的大客户有能力自己编写�
 - AMD 在这套软件上花多少钱，有多少人在做。
 - 它最大的客户运行什么。他们没有公布自己的内核。
 - 新的 MI455X 的任何公开推理结果；AMD 说它已批量出货。
-- 谁在生产中使用 ATOM。2026 年 2 月，SemiAnalysis 写的是[“零客户”](https://newsletter.semianalysis.com/p/inferencex-v2-nvidia-blackwell-vs)。8 月，它点名了阿里巴巴的[一个小部门](https://inferencex.semianalysis.com/blog/agentx-inferencexv3-does-cuda-moat)。
+- 谁在正式业务中使用 ATOM。2026 年 2 月，SemiAnalysis 写的是[“零客户”](https://newsletter.semianalysis.com/p/inferencex-v2-nvidia-blackwell-vs)。8 月，它点名了阿里巴巴的[一个小部门](https://inferencex.semianalysis.com/blog/agentx-inferencexv3-does-cuda-moat)。
 
 ## 别人能学什么，学不来什么
 

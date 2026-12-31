@@ -17,13 +17,13 @@
 | 芯片 | 租用 |
 | 结论 | **未经证实。** 领导两个主要引擎之一。没有公开价格，也没有客户说自己在付费 |
 
-（利益冲突说明：Anthropic 是本页作者的开发者。Spark Capital 领投过 Anthropic 的一轮融资，[一位合伙人加入了其董事会](https://www.anthropic.com/news/anthropic-series-c)。Spark、[Accel 和 NVIDIA](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation) 以及 [AMD](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) 持有两家公司的一部分。自 2026 年 7 月以来，出自 RadixArk 地址的 SGLang 改动中，49% 把 Claude 列为共同作者，最常见的是 Claude Opus 5.5 或 5。）
+（利益冲突说明：Anthropic 是本页作者的开发者。Spark Capital 领投过 Anthropic 的一轮融资，[一位合伙人加入了其董事会](https://www.anthropic.com/news/anthropic-series-c)。Spark、[Accel 和 NVIDIA](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation) 以及 [AMD](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) 持有两家公司的一部分。自 2026 年 7 月以来，出自 RadixArk 邮箱地址的 SGLang 改动中，49% 把 Claude 列为共同作者，最常见的是 Claude Opus 5.5 或 5。）
 
 本页讲的是公司。引擎有[自己的一页](../../part-3-frameworks/deep-dives/3.02-sglang.md)和[自己的历史](../../part-3-frameworks/case-studies/02-sglang-history.md)。
 
 ## 创立故事
 
-2023 年 10 月，Ying Sheng 与其他学生和研究者一起写下 SGLang 的第一行。他们利用夜晚和周末维持它。到 2025 年，它已在非常庞大的机队上运行，业余时间不再够用。Sheng 在一次[长篇访谈](https://eu.36kr.com/zh/p/3926152549029761)中讲述了这个故事：只有成为某些人的全职工作，这个项目才能长大。自 2024 年 10 月起，Sheng 与一位同事一起在 xAI 领导推理，十个月后离开，创办了公司。
+2023 年 10 月，Ying Sheng 与其他学生和研究者一起写下 SGLang 的第一行。他们利用夜晚和周末维持它。到 2025 年，它已在非常庞大的机群上运行，业余时间不再够用。Sheng 在一次[长篇访谈](https://eu.36kr.com/zh/p/3926152549029761)中讲述了这个故事：只有成为某些人的全职工作，这个项目才能长大。自 2024 年 10 月起，Sheng 与一位同事一起在 xAI 领导推理，十个月后离开，创办了公司。
 
 联合创始人 Banghua Zhu 曾创办 Nexusflow，NVIDIA 在 2025 年收购了它。这里同样少了一个名字：[SGLang 论文](../../part-2-techniques/breakthroughs/07-radixattention.md)的第一作者、至今仍是项目领导者的 Lianmin Zheng [在 Meta 工作](https://lmzheng.net/)。
 
@@ -82,7 +82,7 @@
 
 **这样的事以前发生过。** LMSYS 在 2023 年由几所大学的人组成。它的另一个著名项目 Chatbot Arena 离开后成了一家公司。2026 年 1 月，该公司[价值 17 亿美元](https://siliconangle.com/2026/01/06/ai-evaluation-startup-lmarena-raises-150m-1-7b-valuation/)（等级 E）。LMSYS 把这样的项目称为“毕业”。SGLang 留在慈善机构，公司则在它旁边成长。
 
-**它写了多少代码？** 答案取决于规则。2026 年 7 月至 12 月，SGLang 的改动有 2% 以 RadixArk 的地址为作者，即 11,923 次中的 275 次，包含机器人的改动。如果把曾经用过这类地址的人的每次改动都算上，是 24%。再加上只从博文得知其工作单位的人，是 34%。单是其中四人就写了 22%。
+**它写了多少代码？** 答案取决于规则。2026 年 7 月至 12 月，SGLang 的改动有 2% 以 RadixArk 的邮箱地址为作者，即 11,923 次中的 275 次，包含机器人的改动。如果把曾经用过这类邮箱地址的人的每次改动都算上，是 24%。再加上只从博文得知其工作单位的人，是 34%。单是其中四人就写了 22%。
 
 vLLM 的规则说，席位属于个人，而不是公司。SGLang 没有这样的文字。自 2026 年 11 月起，由包括 RadixArk 在内的九家公司组成的联盟提供建议，每年就计划开两次会。用它自己的话说，维护者对技术决定[“保留责任”](https://www.lmsys.org/blog/2026-11-12-sglang-consortium)。
 
@@ -135,7 +135,7 @@ RadixArk 是租用的。DigitalOcean [称它为](https://www.digitalocean.com/cu
 
 **自己的股东帮助建造的对手。** RadixArk 亮相后一天，一个对手引擎出现了，即 [TokenSpeed](https://lightseek.org/blog/lightseek-tokenspeed)。它自称中立，因为归一家慈善机构所有。它具名的十二位创作者中，六位在 RadixArk 的两家股东 NVIDIA 和 AMD 工作。十二人之一、现在 Together AI 的 Yineng Zhang，到 2025 年 8 月为止写的 SGLang 代码多于除 Zheng 之外的任何人。说 TokenSpeed 是对 RadixArk 的回应，是我们的解读。
 
-**安全来得很晚。** 直到 2026 年 12 月 15 日，SGLang [没有](../../part-3-frameworks/deep-dives/3.02-sglang.md)报告漏洞的政策。两周后，RadixArk 仍在寻找第一位安全工程师。
+**安全来得很晚。** 直到 2026 年 12 月 15 日，SGLang [没有](../../part-3-frameworks/deep-dives/3.02-sglang.md)报告漏洞的规范。两周后，RadixArk 仍在寻找第一位安全工程师。
 
 ## 优势检验
 
@@ -147,7 +147,7 @@ RadixArk 是租用的。DigitalOcean [称它为](https://www.digitalocean.com/cu
 |---|---|---|
 | 速度或成本领先 | 1 | 没有外人可以测试的服务。免费引擎的好成绩对每个对手都开放 |
 | 流程锁定 | 1 | 免费工具；付费平台增加了什么，没有公开描述 |
-| 对开源的影响力 | 4 | 推动 SGLang 合并的人中的一半 |
+| 对开源的影响力 | 4 | 负责把改动并入 SGLang 主线的人中的一半 |
 | 获取芯片的能力 | 2 | 从两家云租用，对方都这样说 |
 | 客户关系 | 2 | 有具名的赞扬，没有付费者；唯一的案例只有它自己的数字 |
 | 独有的负载数据 | 1 | 自己的流量很少 |

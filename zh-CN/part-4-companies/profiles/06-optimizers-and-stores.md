@@ -8,7 +8,7 @@
 
 ## 如何阅读这些简介
 
-本页涵盖 Unsloth、Multiverse Computing、Wafer、WEKA 和 VAST Data。前两家缩小模型，第三家为芯片调优软件，后两家出售存储。每篇简介次序相同：公司、供应与价格、软件、外部证据、麻烦、我们的判断。
+本页涵盖 Unsloth、Multiverse Computing、Wafer、WEKA 和 VAST Data。前两家缩小模型，第三家为芯片调优软件，后两家出售存储。每篇简介次序相同：公司、产品与价格、软件、外部证据、麻烦、我们的判断。
 
 - **“位”** 指模型中每个数字的大小。位数越少，文件越小，模型也越不精确（[卡片 2.6](../../part-2-techniques/cards/2.06-quantization.md)）。
 - 价格中的 **“读取”和“写出”**，指问题和答案的每百万词元。*内核*是在一种芯片上完成一项计算的小程序。
@@ -23,7 +23,7 @@
 
 **公司。** 2023 年由 Daniel Han 和 Michael Han 在旧金山创立。十二人，独立。融资金额和收入都没有公开。
 
-**供应与价格。** 在一台机器上训练、缩小和运行模型的免费程序，以及新开放模型的现成小文件。面向企业的付费版本需要询价。
+**产品与价格。** 在一台机器上训练、缩小和运行模型的免费程序，以及新开放模型的现成小文件。面向企业的付费版本需要询价。
 
 **软件。** 全部开源。属于它自己的部分，是让模型每一层有各自位数的方法。运行模型则依靠 [llama.cpp](../../part-3-frameworks/deep-dives/3.07-llama-cpp-local.md)。用户挑一个内存装得下的文件，按下启动即可。
 
@@ -43,7 +43,7 @@
 
 **公司。** 2019 年在圣塞巴斯蒂安成立，起初制作量子软件。西班牙国家持有股份。据[新闻报道](https://www.democrata.es/economia/multiverse-dispara-sus-perdidas-hasta-rozar-los-24-millones-en-2025-en-plena-expansion/)引其账目，2025 年销售额 1,110 万欧元，亏损约 2,400 万欧元（等级 E）。[2026 年 7 月宣布](https://thequantuminsider.com/2026/07/27/multiverse-computing-announces-series-c-fundraising-targeting-up-to-570-million/)的一轮最多 5.7 亿美元的融资，有些报纸称已完成。我们没有找到公司这样说的通知。
 
-**供应与价格。** 开放模型的缩小版，按词元或以文件形式出售。由 GLM-5.3 制成的 Quasar 1.2，每百万写出词元 [0.33 美元](https://docs.compactif.ai/pricing/)。原版在同一家店里是 0.64 美元。
+**产品与价格。** 开放模型的缩小版，按词元或以文件形式出售。由 GLM-5.3 制成的 Quasar 1.2，每百万写出词元 [0.33 美元](https://docs.compactif.ai/pricing/)。原版在同一家店里是 0.64 美元。
 
 **软件。** 方法不公开，被称为“受量子启发”。公开的文件显示的东西更为人熟悉。HyperNova 60B 的部件与 OpenAI 的 gpt-oss-120b 相同，只是更少：36 层中的 32 层，128 个专家中的 80 个（我们对文件的解读）。这就是[剪枝并重新训练](../../part-2-techniques/cards/2.13-pruning-sparsity-distillation.md)。
 
@@ -63,7 +63,7 @@
 
 **公司。** 2025 年成立，位于旧金山，21 人。它起初做的是为芯片改写慢速代码的智能体。它的一位投资者写道，那个产品[“没有打开局面”](https://www.wing.vc/content/investing-in-wafer)。于是工具的制作者变成了词元的卖家。2026 年 9 月，它以 2.2 亿美元的估值融资 4,000 万美元。同一位投资者说每年约 800 万美元（等级 D）。
 
-**供应与价格。** 按词元出售十六个开放模型，属于最便宜之列。GLM-5.3 [读取 0.179 美元，写出 1.40 美元](https://www.wafer.ai/pricing.md)。对 GLM-5.3 和另外两个模型，已存储的文字几乎与新文字一样贵。对主要发送已存储文字的智能体，价格优势在那里缩小。对它的大多数模型，已存储的文字只要五分之一或更少。
+**产品与价格。** 按词元出售十六个开放模型，属于最便宜之列。GLM-5.3 [读取 0.179 美元，写出 1.40 美元](https://www.wafer.ai/pricing.md)。对 GLM-5.3 和另外两个模型，已存储的文字几乎与新文字一样贵。对主要发送已存储文字的智能体，价格优势在那里缩小。对它的大多数模型，已存储的文字只要五分之一或更少。
 
 **软件。** 在租来的芯片上使用 SGLang 和 AMD 自己的引擎。不公开的是搜索最佳设置并编写内核的智能体。
 
@@ -85,7 +85,7 @@
 
 **公司。** 2013 年成立，位于加利福尼亚和特拉维夫，独立，超过 500 人。融资 3.75 亿美元，最近一次估值为 2024 年的 16 亿美元。2024 年收入超过[每年 1 亿美元](https://www.weka.io/article/a-strategic-step-forward-for-weka-an-open-letter-from-our-ceo)，为全部存储业务（公司自称，等级 D）。
 
-**供应与价格。** 把许多机器的闪存盘合成一个存储的软件。模型的笔记可以放在那里，并回到任何芯片。AWS 上的标价是[每 TB 闪存每年 1,000 美元](https://aws.amazon.com/marketplace/pp/prodview-2mfqnh6p4yurs)。
+**产品与价格。** 把许多机器的闪存盘合成一个存储的软件。模型的笔记可以放在那里，并回到任何芯片。AWS 上的标价是[每 TB 闪存每年 1,000 美元](https://aws.amazon.com/marketplace/pp/prodview-2mfqnh6p4yurs)。
 
 **软件。** 闭源。用于免费缓存程序 LMCache 的插件如今已算过时。WEKA 免费提供[一个回放工具](https://www.weka.io/article/meet-weka-kvlab)用于测试，附有录制的智能体会话。
 
@@ -105,7 +105,7 @@
 
 **公司。** 2016 年成立，位于纽约和以色列，约 1,200 人。2026 年 4 月估值 [300 亿美元](https://www.cnbc.com/2026/04/22/nvidia-backs-ai-company-vast-data.html)。它报告每年超过 5 亿美元的合同，同样是全部存储业务（公司自称，等级 D）。
 
-**供应与价格。** 用于一家 AI 云全部数据的一套系统。模型的笔记是同一许可的一种用途。价格没有公开。新的 AI 云可以[在一段时间内免费](https://www.vastdata.com/press-releases/vast-data-launches-vast-takeoff-global-ai-cloud-provider-initiative)使用该软件。
+**产品与价格。** 用于一家 AI 云全部数据的一套系统。模型的笔记是同一许可的一种用途。价格没有公开。新的 AI 云可以[在一段时间内免费](https://www.vastdata.com/press-releases/vast-data-launches-vast-takeoff-global-ai-cloud-provider-initiative)使用该软件。
 
 **软件。** 闭源。对笔记来说，VAST 是最底层的架子，由上面的免费程序决定什么放到那里。它的[指南](https://docs.vastdata.com/develop/docs/inference)涵盖 vLLM、LMCache、Mooncake、SGLang 和 NVIDIA 的 Dynamo。
 

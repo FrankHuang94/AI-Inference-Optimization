@@ -17,7 +17,7 @@
 | 芯片 | 租用；未公布供应商 |
 | 结论 | **未经证实。** 它的一位创始人写了引擎第一个版本的大部分。我们没有找到任何公开说自己付费的人 |
 
-（利益冲突说明：Anthropic 是本页作者的开发者。Lightspeed 领投过 Anthropic 的一轮融资，并共同领投了另一轮。Sequoia 和 Altimeter 是其 [H 轮](https://www.anthropic.com/news/series-h)的领投方之一。三家都持有 Inferact 的一部分。Inferact [内部使用](https://inferact.ai/news/agent-v-connecting-people-and-agents-for-autonomous-inference)的一个智能体，约 31% 的词元由 Claude 处理。自 2026 年 7 月以来，出自 Inferact 地址的 vLLM 改动中，60% 把 Claude 列为共同作者，大多是 Claude Opus 5.5。）
+（利益冲突说明：Anthropic 是本页作者的开发者。Lightspeed 领投过 Anthropic 的一轮融资，并共同领投了另一轮。Sequoia 和 Altimeter 是其 [H 轮](https://www.anthropic.com/news/series-h)的领投方之一。三家都持有 Inferact 的一部分。Inferact [内部使用](https://inferact.ai/news/agent-v-connecting-people-and-agents-for-autonomous-inference)的一个智能体，约 31% 的词元由 Claude 处理。自 2026 年 7 月以来，出自 Inferact 邮箱地址的 vLLM 改动中，60% 把 Claude 列为共同作者，大多是 Claude Opus 5.5。）
 
 本页讲的是公司。引擎有[自己的一页](../../part-3-frameworks/deep-dives/3.01-vllm.md)和[自己的历史](../../part-3-frameworks/case-studies/01-vllm-history.md)。
 
@@ -45,7 +45,7 @@ vLLM 出自伯克利的一个实验室。公司由它的四位制作者经营：
 
 **图 3. 核心是免费的引擎，外面是需要许可的平台。** 来源：Inferact 的合同和博文，2026 年 11 月和 12 月。
 
-2026 年 11 月 3 日的[合同](https://inferact.ai/msa)把“推理引擎组件”列入安装在客户处的软件。它禁止客户反编译，也禁止公布性能结果。它没有说明引擎以什么形式提供，也没有说明与免费版有何不同。开源部分保留各自的许可证。首席执行官[写道](https://inferact.ai/news/building-autonomous-inference-system)，在一次部署中，开源和生产在“同一个分支上”运行。
+2026 年 11 月 3 日的[合同](https://inferact.ai/msa)把“推理引擎组件”列入安装在客户处的软件。它禁止客户反编译，也禁止公布性能结果。它没有说明引擎以什么形式提供，也没有说明与免费版有何不同。开源部分保留各自的许可证。首席执行官[写道](https://inferact.ai/news/building-autonomous-inference-system)，在一次部署中，开源版本和生产环境在“同一个分支上”运行。
 
 ## 技术路线
 
@@ -78,7 +78,7 @@ Inferact 公布的细节比大多数公司多。它[关于按层拆分的博文]
 
 vLLM 这个名字是一个基金会的[注册商标](https://lfprojects.org/policies/trademark-policy/)，不属于 Inferact。项目规则说，席位属于个人，而不是公司。Red Hat 及其所有者 IBM 合计有 15 个席位，Inferact 有 16 个。
 
-**它写了多少代码？** 2026 年 7 月至 12 月，vLLM 的改动有 5% 出自它的地址，即 10,563 次中的 525 次。加上其员工的私人地址，是 15% 至 20%。一个使用 Inferact 地址的机器人让它看起来多得多：
+**它写了多少代码？** 2026 年 7 月至 12 月，vLLM 的改动有 5% 出自它的邮箱地址，即 10,563 次中的 525 次。加上其员工的私人邮箱地址，是 15% 至 20%。一个使用 Inferact 邮箱地址的机器人让它看起来多得多：
 
 ![图 6. 这个机器人把别人提出的改动更新到最新状态，自己几乎不写。](../../../docs/assets/charts/inferact-agent.svg)
 
@@ -88,7 +88,7 @@ vLLM 这个名字是一个基金会的[注册商标](https://lfprojects.org/poli
 
 - **答案。** 月之暗面测试谁能正确地提供它的 Kimi 模型。在 Kimi K3.1 Pro 上，Inferact 在全部五项测试中[与厂商相差两分以内，或高于厂商](https://github.com/MoonshotAI/Kimi-Vendor-Verifier)，十一家外部卖家几乎都是如此（等级 C）。两家是[伙伴](https://inferact.ai/news/moonshot-partnership)：Inferact 在发布前帮助准备了该模型。所以这是厂商的核查，不是外部测试。
 - **工具调用。** [.txt](https://providers.dottxt.ai/providers/inferact-vllm.json) 在 2026 年 12 月 23 日至 29 日统计了一个市场平台上损坏的工具调用。在八个模型上，Inferact 的名次从第一到 56 个中第 55（等级 B；.txt 出售治疗损坏调用的办法）。
-- **速度。** 只有一次读数。2026 年 12 月 31 日，它的 DeepSeek V4.1 Flash 快速版是 [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) 上 71 个报价中最快的，每秒 791 词元，也是最贵的（等级 B，价格为 A）。免费引擎在 [InferenceX](../../part-3-frameworks/layers/3.14-one-framework-many-chips.md) 上的结果是公开的，由它自己提交。
+- **速度。** 只有一次读数。2026 年 12 月 31 日，它的 DeepSeek V4.1 Flash 快速版是 [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) 上 71 个在售版本中最快的，每秒 791 词元，也是最贵的（等级 B，价格为 A）。免费引擎在 [InferenceX](../../part-3-frameworks/layers/3.14-one-framework-many-chips.md) 上的结果是公开的，由它自己提交。
 
 ## 客户案例
 
@@ -104,7 +104,7 @@ vLLM 这个名字是一个基金会的[注册商标](https://lfprojects.org/poli
 |---|---|
 | 客户自述 | [Prime Intellect](https://www.primeintellect.ai/blog/prime-inference)：与 Inferact 和 NVIDIA “密切合作开发”。它没有说自己付费 |
 | 带数字的案例，只由 Inferact 讲述 | MiniMax |
-| 联合新闻稿 | [腾讯](https://inferact.ai/news/tencent-partnership)：Inferact 在生产中运行其模型 Hy4 |
+| 联合新闻稿 | [腾讯](https://inferact.ai/news/tencent-partnership)：Inferact 为它在线上运行模型 Hy4 |
 | 在其网站上具名引用 | MiniMax、Prime Intellect、月之暗面、阿里巴巴的 Qwen 团队、Applied Compute、AMD |
 
 我们没有找到任何公开说自己付费给 Inferact 的人。免费引擎的用户不是客户。

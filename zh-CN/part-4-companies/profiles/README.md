@@ -28,7 +28,7 @@
 | [d-Matrix](01-chip-makers.md#d-matrix) | 由 GPU 读问题、由它写答案的卡 | 自有，闭源 | 未发现 | 为一个快速答案用两块 GPU 和 24 张卡 |
 | [Huawei](01-chip-makers.md#huawei) | 中国的芯片、机柜和词元 | 开源，他人开发或合作开发 | 只由对手或二手来源给出 | 开源引擎最大的插件，一年 863 人 |
 | [AWS](02-clouds.md#aws) | 一份合同下的模型，机器 | 自有，闭源 | 是 | 新的开放模型来得晚，有些四个月后就离开 |
-| [Google Cloud](02-clouds.md#google-cloud) | Gemini，少数开放模型，TPU | Gemini 用自己的，开放模型用 vLLM | 是 | 送出路由器，留下芯片 |
+| [Google Cloud](02-clouds.md#google-cloud) | Gemini，少数开放模型，TPU | Gemini 用自己的，开放模型用 vLLM | 是 | 送出路由软件，留下芯片 |
 | [Microsoft](02-clouds.md#microsoft) | 宽阔的模型货架，包括对手的 | 词元未说明；出租芯片用 vLLM 等 | 是 | 也出售 Fireworks 和 Baseten 的服务 |
 | [Nebius](02-clouds.md#nebius) | 词元和专用服务器 | 自有，闭源 | 是 | 收购专业公司，以便从每块芯片多赚 |
 | [CoreWeave](02-clouds.md#coreweave) | 芯片、词元、面向开发者的工作台 | 开源，他人开发或合作开发 | 是 | 每年超过 2.5 亿美元的模型运行订单 |
@@ -36,11 +36,11 @@
 | [FriendliAI](03-platforms.md#friendliai) | 答案，或在你的芯片上运行它的引擎 | 自有，闭源 | 是 | 连续批处理的发明者，与自己的想法竞争 |
 | [Novita AI](03-platforms.md#novita-ai) | 便宜的词元，供智能体使用的房间 | 未说明 | 是 | 一个错误设置使部分文字在半年里被送往另一家公司 |
 | [Cloudflare](03-platforms.md#cloudflare) | AI 只是其网络中又一个开关 | 开源，他人开发或合作开发 | 是 | 十六个月后把自己的引擎送了出去 |
-| [Hugging Face](03-platforms.md#hugging-face) | 开放模型的图书馆，按小时出租芯片 | 开源，他人开发或合作开发 | 未发现 | 停止开发自家引擎，交出路由器，同意出售自己 |
+| [Hugging Face](03-platforms.md#hugging-face) | 开放模型的图书馆，按小时出租芯片 | 开源，他人开发或合作开发 | 未发现 | 停止开发自家引擎，交出路由软件，同意出售自己 |
 | [Runpod](03-platforms.md#runpod) | 按秒出租芯片 | 开源，他人开发或合作开发 | 未发现 | 会公布自己不好的数字 |
 | [Vercel](03-platforms.md#vercel) | AI 程序的工具包和网关 | 无，这不是它的业务 | 是 | 工具包带来流量 |
 | [E2B](04-agents-gateways-local.md#e2b) | 供智能体使用的封闭房间 | 无，这不是它的业务 | 是 | 对所有人免费的墙 |
-| [Daytona](04-agents-gateways-local.md#daytona) | 封闭房间，首先用于训练 | 无，这不是它的业务 | 是 | 2026 年 6 月关闭了源代码 |
+| [Daytona](04-agents-gateways-local.md#daytona) | 封闭房间，主要用于训练 | 无，这不是它的业务 | 是 | 2026 年 6 月关闭了源代码 |
 | [LiteLLM](04-agents-gateways-local.md#litellm) | 面向企业的免费网关 | 无，这不是它的业务 | 未发现 | 握有通往每个模型的钥匙，两次被投毒 |
 | [Ollama](04-agents-gateways-local.md#ollama) | 一条命令运行本地模型 | 开源，他人开发或合作开发 | 只由对手或二手来源给出 | 门是自己的，引擎是 llama.cpp |
 | [LM Studio](04-agents-gateways-local.md#lm-studio) | 运行本地模型的桌面程序 | 开源，他人开发或合作开发 | 是 | 同类中最完善的，使用借来的引擎 |
@@ -50,7 +50,7 @@
 | [Deepgram](05-media-and-voice.md#deepgram) | 语音转文字 | 自有，闭源 | 是 | 65 个中速度第一，错误率第 28 |
 | [ElevenLabs](05-media-and-voice.md#elevenlabs) | 语音，电话智能体 | 自有，闭源 | 是 | 最受喜爱的声音，价格在下降 |
 | [Unsloth](06-optimizers-and-stores.md#unsloth) | 新模型的免费小文件 | 开源，他人开发或合作开发 | 只由对手或二手来源给出 | 缩到五分之一损失很小，缩到九分之一则损失大半 |
-| [Multiverse Computing](06-optimizers-and-stores.md#multiverse-computing) | 按词元出售减半的模型 | 未说明 | 是 | 在十一项外部测试的中间，保住原版的 73% |
+| [Multiverse Computing](06-optimizers-and-stores.md#multiverse-computing) | 按词元出售减半的模型 | 未说明 | 是 | 取十一项外部测试的中间值，保住原版的 73% |
 | [Wafer](06-optimizers-and-stores.md#wafer) | AMD 芯片上的便宜词元 | 开源，他人开发或合作开发 | 是 | 靠更好的设置，同样的芯片多做百分之八十的工作 |
 | [WEKA](06-optimizers-and-stores.md#weka) | 供许多机器使用的一个存储 | 无，这不是它的业务 | 是 | 提升为 1.5 倍或 76 倍，取决于与什么相比 |
 | [VAST Data](06-optimizers-and-stores.md#vast-data) | 供 AI 云使用的一个存储 | 无，这不是它的业务 | 未发现 | 十四位客户在三个季度里承诺了超过 100 亿美元 |
@@ -88,7 +88,7 @@
 | Groq | 30 个中的 26 个 | 2.6 至 3.2（3 个结果） | 2025 年 100%，时机只有 70 分 | 其他模型，见其页面 |
 | Cerebras | 30 个中的 28 个 | 1.8 至 26.4（2 个结果） | 未列入 | 其他模型，见其页面 |
 | SambaNova | 未列入 | 0 至 22.2（3 个结果） | 未列入 | 其他模型，见其页面 |
-| AWS | 30 个中的 25 个 | 0 至 9.8（3 个结果） | 2026 年 97.3% | G 21 个中第 17；K 22 个中第 5（快速等级） |
+| AWS | 30 个中的 25 个 | 0 至 9.8（3 个结果） | 2026 年 97.3% | G 21 个中第 17；K 22 个中第 5（快速档） |
 | Google Cloud | 30 个中的 25 个 | 1.1 至 4.1（5 个结果） | 2025 年 85.76%，时机 73 分或更高 | 未计入 |
 | Microsoft | 30 个中的 24 个 | 未列入 | 2026 年 100% | 未计入 |
 | Nebius | 30 个中的 28 个 | 0 至 3.6（5 个结果） | 2025 年 84.47%，时机只有 51 分；2026 年 97.3% | D 29 个中第 16；F 22 个中第 13；G 21 个中第 4；K 22 个中第 4；N 9 个中第 5 |

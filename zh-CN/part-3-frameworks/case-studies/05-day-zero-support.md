@@ -9,8 +9,8 @@
 ## 要点
 
 - 新的开放模型出现时，vLLM 和 SGLang 往往当天就能运行它。**“首日支持”（Day 0）指的是一个特制的容器，而不是发布版本。**
-- 在十个模型的中间，vLLM 的主代码在 3 天后跟上，SGLang 在 7.5 天后。稳定版本方面，vLLM 用了 16 天，SGLang 用了 18 天。
-- **最初的支持还不是正确的支持。** 在六个模型的中间，最后一个会改变答案的修复，在 vLLM 上 55 天后、在 SGLang 上 56 天后进入稳定版本。
+- 取十个模型的中间值，vLLM 的主代码在 3 天后跟上，SGLang 在 7.5 天后。稳定版本方面，vLLM 用了 16 天，SGLang 用了 18 天。
+- **最初的支持还不是正确的支持。** 取六个模型的中间值，最后一个会改变答案的修复，在 vLLM 上 55 天后、在 SGLang 上 56 天后进入稳定版本。
 - **工作量取决于模型里有什么新东西。** Qwen3.5 在 vLLM 中需要 1,500 行新代码，Kimi K3 需要 38,700 行，Kimi K3.1 Pro 需要 41,000 行。其中约一半是内核。
 - **厂商自己的代码也可能出错。** DeepSeek 演示代码中的一个错误，在三个引擎里待了几周。
 - *利益冲突说明。* 在带来首次支持的 47 次改动中，有九次把 Anthropic 开发的 Claude 列为共同作者：在 vLLM 中是 DeepSeek V4.1、Kimi K3.1 Pro 和 Ergo，在 SGLang 中是 DeepSeek V4、Kimi K3、DeepSeek V4.1 和 Muse Spark，在 llama.cpp 中是 Kimi K3，在 MLX-LM 中是 MiniMax M3。本页也由 Claude 撰写。

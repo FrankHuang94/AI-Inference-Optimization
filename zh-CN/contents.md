@@ -6,7 +6,7 @@
 
 每一页都列出它回答的问题和阅读时间（按英文原文计算）。第一次来？[快速通道](reference/fast-path.md)有三条路线，[术语表](reference/glossary.md)解释各个词。
 
-**可以动手操作的页面**（英文，下载后用浏览器打开）：[批处理模拟器](../docs/interactive/batching-simulator.html) · [突破时间线](../docs/interactive/breakthrough-timeline.html) · [自建还是购买计算器](../docs/interactive/build-against-buy-calculator.html) · [公司市场地图](../docs/interactive/company-market-map.html) · [每词元成本模型](../docs/interactive/cost-per-token-model.html) · [框架比较浏览器](../docs/interactive/framework-comparison-explorer.html) · [KV 缓存计算器](../docs/interactive/kv-cache-calculator.html) · [预填充与解码分离模拟器](../docs/interactive/prefill-decode-split-simulator.html) · [前缀缓存模拟器](../docs/interactive/prefix-cache-simulator.html) · [价格历史浏览器](../docs/interactive/price-history-explorer.html) · [请求生命周期浏览器](../docs/interactive/request-lifecycle-explorer.html) · [屋顶线浏览器](../docs/interactive/roofline-explorer.html) · [推测解码模拟器](../docs/interactive/speculative-decoding-simulator.html) · [技术叠加计算器](../docs/interactive/technique-stacking-calculator.html) · [公司数据库](../docs/database.html)
+**可以动手操作的页面**（英文，下载后用浏览器打开）：[批处理模拟器](../docs/interactive/batching-simulator.html) · [突破时间线](../docs/interactive/breakthrough-timeline.html) · [自建还是购买计算器](../docs/interactive/build-against-buy-calculator.html) · [公司市场地图](../docs/interactive/company-market-map.html) · [每词元成本模型](../docs/interactive/cost-per-token-model.html) · [框架比较探索器](../docs/interactive/framework-comparison-explorer.html) · [KV 缓存计算器](../docs/interactive/kv-cache-calculator.html) · [预填充与解码分离模拟器](../docs/interactive/prefill-decode-split-simulator.html) · [前缀缓存模拟器](../docs/interactive/prefix-cache-simulator.html) · [价格历史探索器](../docs/interactive/price-history-explorer.html) · [请求生命周期探索器](../docs/interactive/request-lifecycle-explorer.html) · [屋顶线探索器](../docs/interactive/roofline-explorer.html) · [推测解码模拟器](../docs/interactive/speculative-decoding-simulator.html) · [技术叠加计算器](../docs/interactive/technique-stacking-calculator.html) · [公司数据库](../docs/database.html)
 
 **本库如何运作：** [证据规则](reference/evidence-rules.md) · 以下为英文：[图表规范](../docs/reference/visual-style.md) · [数据指南](../docs/reference/data-schema.md) · [核实日志](../docs/reference/verify-log.md) · [对早期各库的审查](../docs/reference/audit-of-earlier-repos.md) · [进度](../PROGRESS.md)
 
@@ -26,7 +26,7 @@
 | 1.2 | [内存、带宽与屋顶线](part-1-foundations/1.2-memory-bandwidth-roofline.md) | 为什么运算能力更强的芯片可能一点也不更快？ | 10 |
 | 1.3 | [KV 缓存](part-1-foundations/1.3-kv-cache.md) | 缓存是什么，它会变得多大，为什么它塑造了整个行业？ | 11 |
 | 1.4 | [批处理与速度—成本曲线](part-1-foundations/1.4-batching-speed-cost.md) | 为什么同一台机器的每词元成本可以相差二十倍？ | 10 |
-| 1.5 | [负载](part-1-foundations/1.5-workloads.md) | 流量的类型如何改变该优化什么？ | 10 |
+| 1.5 | [工作负载](part-1-foundations/1.5-workloads.md) | 流量的类型如何改变该优化什么？ | 10 |
 
 ## 第二部分：优化技术
 
@@ -69,7 +69,7 @@
 | 2.19.5 | [API 供应商的提示词缓存：一个系统技巧如何变成一种价格](part-2-techniques/case-studies/05-prompt-caching-pricing.md) | 为什么标价更低的卖家可能更贵？ | 9 |
 | 2.19.6 | [编程智能体的流量：52 个人的智能体到底发送了什么](part-2-techniques/case-studies/06-coding-agent-traffic.md) | 52 个人的智能体到底发送了什么？ | 10 |
 | 2.19.7 | [机柜上的 vLLM 与 SGLang：每一步贡献了多少](part-2-techniques/case-studies/07-rack-scale-vllm-sglang.md) | 25 倍的提升里，哪一步是机柜的功劳？ | 11 |
-| 2.19.8 | [一个生产团队更换引擎：Superhuman](part-2-techniques/case-studies/08-engine-migration.md) | 如何在一项繁忙的服务底下更换引擎？ | 10 |
+| 2.19.8 | [一个线上业务团队更换引擎：Superhuman](part-2-techniques/case-studies/08-engine-migration.md) | 如何在一项繁忙的服务底下更换引擎？ | 10 |
 | 2.19.9 | [当优化出错：三个基础设施故障](part-2-techniques/case-studies/09-when-optimization-goes-wrong.md) | 三个故障如何隐藏了几个星期？ | 11 |
 | 2.19.10 | [同一个模型，不同的答案](part-2-techniques/case-studies/10-same-model-different-answers.md) | 两个卖家出售同一个模型，卖的是同一样东西吗？ | 10 |
 
@@ -125,7 +125,7 @@
 | 4.3.13 | [Red Hat](part-4-companies/deep-dives/red-hat.md) | 谁会为一个静止不动的免费引擎付钱？ | 13 |
 | 4.3.14 | [NVIDIA 的推理软件](part-4-companies/deep-dives/nvidia.md) | 芯片公司为什么把推理软件送出去？ | 15 |
 | 4.3.15 | [硅基流动（SiliconFlow）](part-4-companies/deep-dives/siliconflow.md) | 一家词元卖家的账本显示了什么？ | 16 |
-| 4.3.16 | [OpenRouter（外卡）](part-4-companies/deep-dives/openrouter.md) | 一家抽成 5.5% 的店，如何从下跌的价格中赚钱？ | 16 |
+| 4.3.16 | [OpenRouter（意外之选）](part-4-companies/deep-dives/openrouter.md) | 一家抽成 5.5% 的店，如何从下跌的价格中赚钱？ | 16 |
 | 4.4 | [三十五家公司短简介](part-4-companies/profiles/README.md) | 还有谁，从 Groq 到 VAST Data？ | 10 |
 | 4.4.1 | [以软件论芯片公司：八家短简介](part-4-companies/profiles/01-chip-makers.md) | 今天的模型有多少真能在每种芯片上运行，又由谁来干活？ | 15 |
 | 4.4.2 | [大型云与 GPU 云：六家短简介](part-4-companies/profiles/02-clouds.md) | 各家云用什么软件运行模型，开发者得到什么？ | 15 |

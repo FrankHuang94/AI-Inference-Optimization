@@ -58,7 +58,7 @@
 | [2.16 由 AI 编写的推理软件](../../part-2-techniques/cards/2.16-ai-written-inference.md) | 由智能体（这里是 Claude Opus 5.5）重写线上模型的*内核*，即在芯片上完成运算的小程序 | 在一个用户的[六对比较](https://arxiv.org/abs/2611.14681)中，为最好公开结果的 1.04 至 1.76 倍，中间值 1.24。最高的那一对，Together 用八块芯片，对方用四块；据其论文，对手的软件在八块上并不更快 | D |
 | [2.7 推测解码与多词元预测](../../part-2-techniques/cards/2.07-speculative-decoding.md) | ATLAS，一个为后续词语写草稿、从线上流量中学习的小模型 | 一个用户时为不用猜测器的 [2.65 至 3.18 倍](https://www.together.ai/blog/adaptive-learning-speculator-system-atlas)，八个用户时为 1.41 至 1.96 倍。与它自己的固定猜测器相比为 1.39 至 1.75 倍。以上都是在它完全适应了一组范围很窄的问题之后 | D |
 | [2.11 调度与缓存感知路由](../../part-2-techniques/cards/2.11-scheduling-routing.md) | 把还没有人读过的提示词送到单独的池 | 请求数[最多增加 35% 至 40%](https://www.together.ai/blog/cache-aware-disaggregated-inference) | D |
-| [2.6 量化与数值格式](../../part-2-techniques/cards/2.06-quantization.md) | 在每个价格旁标明数值格式 | [23 个报价中有 14 个](https://docs.together.ai/docs/serverless-models)以 4 位运行；三个没有说明格式 | B |
+| [2.6 量化与数值格式](../../part-2-techniques/cards/2.06-quantization.md) | 在每个价格旁标明数值格式 | [23 个在售版本中有 14 个](https://docs.together.ai/docs/serverless-models)以 4 位运行；三个没有说明格式 | B |
 
 ## 公司背后的洞见
 
@@ -76,7 +76,7 @@ Together 也报告自己的失败。2026 年，它删除了自己手写的巨型
 
 ## 对开源的贡献
 
-FlashAttention 和 Mamba 出自它的科学家，但代码属于大学实验室。它的开放训练文本 RedPajama 自 2024 年以来没有动静。有作者因其据称包含盗版书籍而起诉；案件[仍未了结](https://lawsuits.fru.dev/cases/james-v-together)（等级 E）。2026 年，它的地址对 vLLM 提交了两次，对 SGLang 提交了一次（`data/calc/company_commits.csv`）。
+FlashAttention 和 Mamba 出自它的科学家，但代码属于大学实验室。它的开放训练文本 RedPajama 自 2024 年以来没有动静。有作者因其据称包含盗版书籍而起诉；案件[仍未了结](https://lawsuits.fru.dev/cases/james-v-together)（等级 E）。2026 年，出自它邮箱地址的提交，vLLM 有两次，SGLang 有一次（`data/calc/company_commits.csv`）。
 
 ## 独立的性能证据
 
@@ -93,7 +93,7 @@ FlashAttention 和 Mamba 出自它的科学家，但代码属于大学实验室�
 | [月之暗面](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/0bc5061be1a7b5667c2ec71a546a6b1c9ff5af9a/README.md)，2025 年 11 月：以正确格式向工具发出指令，两个 Kimi 模型（C；原样下载的免费引擎 SGLang 和 vLLM：在较旧的模型上 73% 和 76%，在较新的上 96% 和 87%） | 72% 和 85%，通过市场平台 | 72% 至 100%；没有 Modal |
 | [月之暗面](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/28399351e21dfb5ed94d509c7fb1874b1fea7d20/README.md)，2026 年底，Kimi K3.1 Pro：工具，以及 113 项编程任务（C；厂商自己：97.2% 和 75.5%） | 99.8%，以及 73.5% | 98.0% 至 100%，以及 74.6% 至 76.4%；没有 DeepInfra |
 
-**供智能体使用的房间。** 同时打开 100 个房间时，Together 旗下的 CodeSandbox 用了 10.3 秒，55 家中第 51（[ComputeSDK](https://www.computesdk.com/benchmarks/sandboxes/burst-tti)，2026 年 12 月 25 日；C，因为测试者出售路由器）。Together 的文档称这是它较旧的一套。对新的那套，我们没有找到测试。
+**供智能体使用的房间。** 同时打开 100 个房间时，Together 旗下的 CodeSandbox 用了 10.3 秒，55 家中第 51（[ComputeSDK](https://www.computesdk.com/benchmarks/sandboxes/burst-tti)，2026 年 12 月 25 日；C，因为测试者自己出售把请求分派给各家的路由软件）。Together 的文档称这是它较旧的一套。对新的那套，我们没有找到测试。
 
 月之暗面是 Kimi 模型的厂商。它提前把 Kimi K3 的权重交给 [Baseten](https://www.baseten.co/blog/how-to-build-a-day-zero-api-for-kimi-k3/)，[Fireworks](https://fireworks.ai/models/kimi.md)、[Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) 和 [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal) 自称是它的伙伴。在它的编程测试中，全部十一个结果相差约在三项任务以内，所以次序说明不了什么。它的两次测试并不相同，所以不能证明 Together 修好了什么。
 
@@ -120,7 +120,7 @@ FlashAttention 和 Mamba 出自它的科学家，但代码属于大学实验室�
 | 证据水平 | 谁 |
 |---|---|
 | 客户自述 | Decagon |
-| 列在客户的法定供应商名单中 | 在[一份索引](https://thirdpartyindex.com/vendors/together-ai)中有 28 家公司，2026 年 12 月 30 日。11 月离开 Fireworks 的 [Cursor](https://thirdpartyindex.com/vendors/cursor) 称 Together 是其自有模型的托管商。还有 [DuckDuckGo](https://duckduckgo.com/duckai/privacy-terms)、[Datadog](https://www.datadoghq.com/subprocessors/) 和 [Luma AI](https://lumalabs.ai/legal/subprocessors) |
+| 列在客户法律文件所附的供应商名单中 | 在[一份索引](https://thirdpartyindex.com/vendors/together-ai)中有 28 家公司，2026 年 12 月 30 日。11 月离开 Fireworks 的 [Cursor](https://thirdpartyindex.com/vendors/cursor) 称 Together 是其自有模型的托管商。还有 [DuckDuckGo](https://duckduckgo.com/duckai/privacy-terms)、[Datadog](https://www.datadoghq.com/subprocessors/) 和 [Luma AI](https://lumalabs.ai/legal/subprocessors) |
 | 自己的说法，已离开 | [Ramp](https://trust.ramp.com/) 在 12 周后停用，没有给出理由 |
 | 有数字的联合案例 | [《华盛顿邮报》、Dippy AI、Arcee、Wonderful](https://www.together.ai/customers) |
 | 仅由 Together 提及 | Cognition、ElevenLabs、Suno |
@@ -138,14 +138,14 @@ FlashAttention 和 Mamba 出自它的科学家，但代码属于大学实验室�
 | 数字 | 类型 | 时期 | 谁说的 | 等级 |
 |---|---|---|---|---|
 | 超过 11.5 亿美元 | **年度签约额** | 2026 年 7 月之前的季度 | 公司发布 | D |
-| $1.2B | 年化收入 | 同一季度 | 《纽约时报》，没有写明消息来源 | E |
+| 12 亿美元 | 年化收入 | 同一季度 | 《纽约时报》，没有写明消息来源 | E |
 | 每年超过 50 亿美元 | 预测，总额 | 沙特阿拉伯一家合资企业的第一年 | 联合新闻稿 | D |
 
 签约额是已签的订单，不是已赚的钱。其中多少来自词元、多少来自集群，没有披露。[Sacra](https://sacra.com/c/together-ai/) 认为较大的部分在集群，SemiAnalysis 则不这么认为（均为等级 E）。利润率和利润也没有披露。
 
 ## 算力
 
-至少七家供应商称 Together 为客户。2026 年最大的几笔交易是：与 [Rumble](https://www.sec.gov/Archives/edgar/data/0001830081/000121390026065051/ea0293603-8k_rumble.htm) 的 2.7 亿美元，与 [IBM](https://newsroom.ibm.com/2026-08-11-IBM-and-Together-AI-Sign-Multi-Year-Agreement-to-Scale-Open-Source-AI-Inference-with-NVIDIA-AI-Infrastructure-on-IBM-Cloud) 的 2.4 亿美元，[印度一份订单](https://www.larsentoubro.com/pressreleases/2026/2026-08-13-larsen-toubro-secures-mega-order-as-part-of-a-strategic-partnership-with-together-ai-to-build-india-s-largest-nvidia-b300-ai-factory)的大部分（总值超过 10 亿美元），以及与 [HUMAIN](https://finance.yahoo.com/technology/ai/articles/together-ai-humain-form-strategic-120000648.html) 在沙特阿拉伯的 250 兆瓦。沙特阿美持有 HUMAIN 49% 的股份，其风险投资部门领投了 Together 最近一轮。
+至少七家供应商称 Together 为客户。2026 年最大的几笔交易是：与 [Rumble](https://www.sec.gov/Archives/edgar/data/0001830081/000121390026065051/ea0293603-8k_rumble.htm) 的 2.7 亿美元，与 [IBM](https://newsroom.ibm.com/2026-08-11-IBM-and-Together-AI-Sign-Multi-Year-Agreement-to-Scale-Open-Source-AI-Inference-with-NVIDIA-AI-Infrastructure-on-IBM-Cloud) 的 2.4 亿美元，[印度一份订单](https://www.larsentoubro.com/pressreleases/2026/2026-08-13-larsen-toubro-secures-mega-order-as-part-of-a-strategic-partnership-with-together-ai-to-build-india-s-largest-nvidia-b300-ai-factory)的很大一部分（总值超过 10 亿美元），以及与 [HUMAIN](https://finance.yahoo.com/technology/ai/articles/together-ai-humain-form-strategic-120000648.html) 在沙特阿拉伯的 250 兆瓦。沙特阿美持有 HUMAIN 49% 的股份，其风险投资部门领投了 Together 最近一轮。
 
 **一份申报文件显示了旧芯片的价格。** 在截至 2026 年 5 月的一年里，ChronoScale 的 H100 芯片只有一位客户，即 Together，并[报告了](https://www.sec.gov/Archives/edgar/data/1549084/000162828026058018/chrn-20260531.htm)这笔收入。
 
@@ -160,7 +160,7 @@ FlashAttention 和 Mamba 出自它的科学家，但代码属于大学实验室�
 | 对手 | 客户为何可能选它 | 客户为什么可能选择 Together |
 |---|---|---|
 | [Baseten](baseten.md) | 与你一起调优模型的工程师 | 芯片更便宜，自己的研究 |
-| [Fireworks AI](fireworks-ai.md) | 更快的顶级等级，AMD 芯片 | 芯片更便宜，整个集群 |
+| [Fireworks AI](fireworks-ai.md) | 更快的顶级档位，AMD 芯片 | 芯片更便宜，整个集群 |
 | [DeepInfra](deepinfra.md) | 词元更便宜 | 训练、集群、研究上的帮助 |
 | CoreWeave、Nebius | 更可靠的集群 | 可直接使用的模型 |
 

@@ -81,7 +81,7 @@
 | 7 月 11 日 | ★ [Orca 一次规划一个词](https://www.usenix.org/conference/osdi22/presentation/yu) | 技术 | 用于 Transformer 的连续批处理 | [2.18.2 连续批处理](../part-2-techniques/breakthroughs/02-continuous-batching.md) |
 | 8 月 15 日 | [8 位的大模型](https://arxiv.org/abs/2208.07339) | 技术 | 内存减半，还没有更快 | [2.18.6 低精度推理：从 8 位到 4 位](../part-2-techniques/breakthroughs/06-low-precision.md) |
 | 8 月 22 日 | [Stable Diffusion 开放其权重](https://stability.ai/news-updates/stable-diffusion-public-release) | 模型 | 开启了提供图片服务的市场 | [4.0 这个行业如何形成](../part-4-companies/4.00-history.md) |
-| 10 月 31 日 | [GPTQ 一次处理就把权重取整为 4 位](https://arxiv.org/abs/2210.17323) | 技术 | 私人机器上的大模型 | [2.18.6 低精度推理：从 8 位到 4 位](../part-2-techniques/breakthroughs/06-low-precision.md) |
+| 10 月 31 日 | [GPTQ 一次处理就把权重舍入为 4 位](https://arxiv.org/abs/2210.17323) | 技术 | 私人机器上的大模型 | [2.18.6 低精度推理：从 8 位到 4 位](../part-2-techniques/breakthroughs/06-low-precision.md) |
 | 11 月 30 日 | ★ [Google 提出不改变答案的提前猜测规则](https://arxiv.org/abs/2211.17192) | 技术 | 引擎所使用的形式 | [2.18.5 推测解码：从最初的论文到多词元预测](../part-2-techniques/breakthroughs/05-speculative-decoding.md) |
 | 11 月 30 日 | ★ [OpenAI 开放 ChatGPT](https://openai.com/index/chatgpt/) | 模型 | 巨大的需求从这里开始 | [2.0 推理是如何变快的：一部历史](../part-2-techniques/2.00-history.md) |
 
@@ -139,7 +139,7 @@
 | 5 月 20 日 | [Red Hat、Google 等推出 llm-d](https://www.redhat.com/en/about/press-releases/red-hat-launches-llm-d-community-powering-distributed-gen-ai-inference-scale) | 引擎 | 用于 Kubernetes 的路由和分离 | [3.5 llm-d 与基于 Kubernetes 的服务](../part-3-frameworks/deep-dives/3.05-llm-d.md) |
 | 6 月 10 日 | [OpenAI 把 o3 的价格降低 80%](https://community.openai.com/t/o3-is-80-cheaper-and-introducing-o3-pro/1284925) | 价格 | 同一个模型，一夜之间只要五分之一的价格 | [5.2 价格的变迁](../part-5-economics/5.2-prices.md) |
 | 6 月 16 日 | [SGLang 团队展示 DeepSeek 在 72 块芯片的机柜上运行](https://www.lmsys.org/blog/2025-06-16-gb200-part-1/) | 引擎 | 按每块芯片计，产出是 H100 的 2.7 倍，据其制作者 | [2.19.7 机柜上的 vLLM 与 SGLang：每一步贡献了多少](../part-2-techniques/case-studies/07-rack-scale-vllm-sglang.md) |
-| 6 月 24 日 | [NVIDIA 介绍其 4 位格式 NVFP4](https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/) | 芯片 | 位数再减半，比例尺做进芯片 | [2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md) |
+| 6 月 24 日 | [NVIDIA 介绍其 4 位格式 NVFP4](https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/) | 芯片 | 位数再减半，缩放系数做进芯片 | [2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md) |
 | 8 月 5 日 | [OpenAI 以 4 位发布 gpt-oss](https://openai.com/index/introducing-gpt-oss/) | 模型 | 来自大型实验室的美国开放模型 | [2.0 推理是如何变快的：一部历史](../part-2-techniques/2.00-history.md) |
 | 9 月 29 日 | [DeepSeek 加入稀疏注意力，并在同一天把价格减半](https://api-docs.deepseek.com/news/news250929/) | 价格 | 新的模型设计以价格的形式传递出去 | [2.2 高效注意力设计](../part-2-techniques/cards/2.02-efficient-attention.md) |
 | 10 月 9 日 | [InferenceMAX 上线，后来改名 InferenceX](https://newsletter.semianalysis.com/p/inferencemax-open-source-inference) | 技术 | 永不停止的公开测试 | [3.16 性能的测量与调试](../part-3-frameworks/3.16-measuring-performance.md) |
@@ -153,7 +153,7 @@
 | 1 月 8 日 | [智谱在香港上市](https://www.caixinglobal.com/2026-01-08/chinas-zhipu-ai-jumps-in-hong-kong-debut-102401610.html) | 公司 | 就我们所知，第一家主要靠语言模型为生而公开账目的公司 | [4.6.5 一场价格战](../part-4-companies/case-studies/05-price-war.md) |
 | 1 月 21 日 | [AMD 芯片成为 vLLM 的标准目标](https://rocm.blogs.amd.com/software-tools-optimization/vllm-omni/README.html) | 芯片 | 93% 的测试组通过 | [3.19.6 每出一个新模型就重新拉开的差距：AMD 的软件](../part-3-frameworks/case-studies/06-rocm-amd.md) |
 | 1 月 22 日 | [Inferact 以 1.5 亿美元起步](https://inferact.ai/news/introducing-inferact-building-the-future-of-ai-inference) | 公司 | vLLM 的制作者创办公司 | [4.3.7 Inferact（vLLM）](../part-4-companies/deep-dives/inferact.md) |
-| 2 月 6 日 | ★ [在 OpenRouter 上，智能体发送的词元多于人](https://openrouter.ai/state-of-ai/2026) | 模型 | 在这个市场平台上，主要客户是程序 | [1.5 负载](../part-1-foundations/1.5-workloads.md) |
+| 2 月 6 日 | ★ [在 OpenRouter 上，智能体发送的词元多于人](https://openrouter.ai/state-of-ai/2026) | 模型 | 在这个市场平台上，主要客户是程序 | [1.5 工作负载](../part-1-foundations/1.5-workloads.md) |
 | 3 月 5 日 | [用于 Blackwell 芯片的 FlashAttention-4](https://arxiv.org/abs/2603.05451) | 技术 | 每一代芯片都要重新编写内核 | [3.9 内核与内核语言](../part-3-frameworks/layers/3.09-kernels.md) |
 | 3 月 16 日 | [NVIDIA 宣布装有 Groq 芯片的机柜](https://developer.nvidia.com/blog/inside-nvidia-groq-3-lpx-the-low-latency-inference-accelerator-for-the-nvidia-vera-rubin-platform/) | 芯片 | 两种芯片共同完成一个答案 | [3.18 一章讲完硬件](../part-3-frameworks/3.18-hardware.md) |
 | 5 月 5 日 | [RadixArk 以 1 亿美元起步](https://www.radixark.com/blog/radixark-launches-100m-seed) | 公司 | SGLang 的制作者创办公司 | [4.3.8 RadixArk（SGLang）](../part-4-companies/deep-dives/radixark.md) |
@@ -166,7 +166,7 @@
 | 9 月 2 日 | ★ [NVIDIA 同意收购 Hugging Face](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm) | 公司 | 按申报文件为 119 亿美元，按其自己的博文为 129 亿美元；到年底尚未完成 | [4.8 交易](../part-4-companies/4.08-deals.md) |
 | 9 月 10 日 | [DeepSeek V4.1 Flash 的笔记所需的快速内存，是前一代的四分之一](https://api-docs.deepseek.com/news/news260910/) | 模型 | 小笔记，低价格 | [2.2 高效注意力设计](../part-2-techniques/cards/2.02-efficient-attention.md) |
 | 10 月 20 日 | [DeepSeek 开放其引擎的核心](https://github.com/deepseek-ai/DeepInfer/blob/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md) | 引擎 | 并说明它源自 vLLM | [4.7 大公司的自有团队](../part-4-companies/4.07-in-house-teams.md) |
-| 11 月 10 日 | [Stripe 完成对 OpenRouter 的收购](https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026) | 公司 | 词元贸易的收银台换了主人 | [4.3.16 OpenRouter（外卡）](../part-4-companies/deep-dives/openrouter.md) |
+| 11 月 10 日 | [Stripe 完成对 OpenRouter 的收购](https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026) | 公司 | 词元贸易的收银台换了主人 | [4.3.16 OpenRouter（意外之选）](../part-4-companies/deep-dives/openrouter.md) |
 | 11 月 19 日 | [Anthropic 在纳斯达克上市](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) | 公司 | 一家实验室按季度公布成本 | [5.3 利润去了哪里](../part-5-economics/5.3-margins.md) |
 | 11 月 20 日 | [TensorRT-LLM 去掉 TensorRT 编译器](https://nvidia.github.io/TensorRT-LLM/release-notes.html) | 引擎 | NVIDIA 用于文字的引擎，失去了赋予它名称的编译器 | [3.3 NVIDIA TensorRT-LLM](../part-3-frameworks/deep-dives/3.03-tensorrt-llm.md) |
 | 11 月 25 日 | [Amazon 的 Trainium3 首次公开结果](https://inferencex.semianalysis.com/news#2026-11-25-trainium3-results) | 芯片 | 又有一款芯片可以比较 | [3.18 一章讲完硬件](../part-3-frameworks/3.18-hardware.md) |

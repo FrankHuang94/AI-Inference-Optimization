@@ -9,7 +9,7 @@
 ## 要点
 
 - **没有哪个引擎总体获胜，而选错的代价很大。** 在 31 对公开运行中，vLLM 领先 13 次，SGLang 领先 14 次，四对持平。但在一台服务器上，典型的一对中获胜者完成 1.5 倍的工作，最高 4.4 倍。
-- **两个项目的构造不同。** vLLM 属于一个基金会，席位分散在十多家雇主中。SGLang 属于一家小型慈善机构，推动其合并的人有一半在 RadixArk 工作。
+- **两个项目的构造不同。** vLLM 属于一个基金会，席位分散在十多家雇主中。SGLang 属于一家小型慈善机构，负责把改动并入主线的人有一半在 RadixArk 工作。
 - **两家公司押注不同的东西。** [Inferact](../deep-dives/inferact.md) 今天就在按价目表出售词元。[RadixArk](../deep-dives/radixark.md) 让引擎保持免费，希望靠训练赚钱。
 - **速度不由公司决定。** 没有公司，两个引擎照样运行，而且更大的公司为两者都出售支持。关于安全，值得一问的是由谁关闭漏洞，有多快。
 
@@ -28,18 +28,18 @@
 | 融资额 | 1.5 亿美元，估值 8 亿美元（未说明是投前还是投后） | 1 亿美元，投后估值 4 亿美元 |
 | 以公开价格出售的 | 词元 | 无 |
 | 不公开的 | 控制层，以及对更好设置的搜索。没有说明其本地部署的引擎与免费的有何不同 | 用于训练的软件 |
-| 安全，一个[公开数据库](https://osv.dev/list?ecosystem=PyPI&q=vllm)中的漏洞，2026 年 12 月 31 日 | 115 个，其中 83 个在 2026 年，九个为严重 | 十二个，其中十一个在 2026 年，六个为严重。自 2026 年 12 月 15 日起有报告漏洞的政策 |
+| 安全，一个[公开数据库](https://osv.dev/list?ecosystem=PyPI&q=vllm)中的漏洞，2026 年 12 月 31 日 | 115 个，其中 83 个在 2026 年，九个为严重 | 十二个，其中十一个在 2026 年，六个为严重。自 2026 年 12 月 15 日起有报告漏洞的规范 |
 | 说自己付费的客户 | 我们未发现 | 我们未发现 |
 
 ![图 1. vLLM 失去任何一个雇主都能继续。SGLang 却很难失去 RadixArk。](../../../docs/assets/charts/engines-seats.svg)
 
 **图 1. vLLM 失去任何一个雇主都能继续。SGLang 却很难失去 RadixArk。** 后半句是我们的解读。来源：两个项目的名单，2026 年 12 月 30 日，`data/calc/maintainers_by_employer.csv`。
 
-**代码由谁编写？** 没有哪家公司单独包办。按人统计，2026 年 vLLM 的改动中，Inferact 占 14.1%，AMD 占 13.5%，Red Hat 占 8.1%。SGLang 的改动中 RadixArk 占 23.1%。只按公司地址计，AMD 在两者中都遥遥领先，因为两家年轻公司的员工大多使用私人地址。
+**代码由谁编写？** 没有哪家公司单独包办。按人统计，2026 年 vLLM 的改动中，Inferact 占 14.1%，AMD 占 13.5%，Red Hat 占 8.1%。SGLang 的改动中 RadixArk 占 23.1%。只按公司邮箱地址计，AMD 在两者中都遥遥领先，因为两家年轻公司的员工大多使用私人邮箱地址。
 
-![图 2. 在带公司地址的改动中，芯片厂商领先。](../../../docs/assets/charts/engines-authors.svg)
+![图 2. 在带公司邮箱地址的改动中，芯片厂商领先。](../../../docs/assets/charts/engines-authors.svg)
 
-**图 2. 在带公司地址的改动中，芯片厂商领先。** 来源：git 历史，2026 年，`data/calc/company_commits.csv`。这类地址只覆盖 vLLM 改动的 28% 和 SGLang 改动的 15%。按人的统计见 `data/calc/vllm_by_company.csv` 和 `project_share_new.csv`。图中的注释给出 7 月至 12 月的范围。
+**图 2. 在带公司邮箱地址的改动中，芯片厂商领先。** 来源：git 历史，2026 年，`data/calc/company_commits.csv`。这类邮箱地址只覆盖 vLLM 改动的 28% 和 SGLang 改动的 15%。按人的统计见 `data/calc/vllm_by_company.csv` 和 `project_share_new.csv`。图中的注释给出 7 月至 12 月的范围。
 
 ## 测试怎么说
 
@@ -55,7 +55,7 @@
 
 **图 3. 每个引擎都有一种自己更常获胜的布局。** 来源：[InferenceX](https://inferencex.semianalysis.com)，2026 年 9 月 至 12 月，`data/calc/sglang_vllm_pairs.csv`。
 
-这些测试测量的是免费引擎。**关于公司自己的服务，证据很少。** 对 Inferact，我们有一次读数：2026 年 12 月 31 日，它的 DeepSeek V4.1 Flash 快速版是 [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) 上 71 个报价中最快的，也是最贵的（等级 B，价格为 A）。对 Inferact 还有损坏工具指令的统计：在八个模型上，名次从第一到 56 个中第 55（[.txt](https://providers.dottxt.ai/providers/inferact-vllm.json)，2026 年 12 月）。月之暗面[对 Kimi K3 的核查](https://github.com/MoonshotAI/Kimi-Vendor-Verifier)发现两家都接近厂商：解出编程任务的 69.5% 和 66.7%，厂商为 67.5%（等级 C；两家都是它的参考伙伴）。RadixArk 没有可供测试的公开服务。
+这些测试测量的是免费引擎。**关于公司自己的服务，证据很少。** 对 Inferact，我们有一次读数：2026 年 12 月 31 日，它的 DeepSeek V4.1 Flash 快速版是 [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) 上 71 个在售版本中最快的，也是最贵的（等级 B，价格为 A）。对 Inferact 还有损坏工具指令的统计：在八个模型上，名次从第一到 56 个中第 55（[.txt](https://providers.dottxt.ai/providers/inferact-vllm.json)，2026 年 12 月）。月之暗面[对 Kimi K3 的核查](https://github.com/MoonshotAI/Kimi-Vendor-Verifier)发现两家都接近厂商：解出编程任务的 69.5% 和 66.7%，厂商为 67.5%（等级 C；两家都是它的参考伙伴）。RadixArk 没有可供测试的公开服务。
 
 ![图 4. 在稳定版本上打成平手。在主代码中 vLLM 更快，十个模型中有六个领先，对方三个。](../../../docs/assets/charts/engines-days.svg)
 

@@ -1,4 +1,4 @@
-# 4.3.16 OpenRouter（外卡）
+# 4.3.16 OpenRouter（意外之选）
 
 > 仅供参考的中文译文，以[英文原文](../../../docs/part-4-companies/deep-dives/openrouter.md)为准。图中文字为英文。
 
@@ -82,7 +82,7 @@ Alex Atallah 曾参与创办数字藏品市场 OpenSea。2023 年 3 月 18 日�
 
 ## 对开源的贡献
 
-只有小工具包。它[用于 Vercel AI 工具包的插件](https://github.com/OpenRouterTeam/ai-sdk-provider)在 30 天里下载 2,070 万次，包含机器下载。路由器本身是闭源的。我们在 vLLM 或 SGLang 中没有找到出自其地址的改动。
+只有小工具包。它[用于 Vercel AI 工具包的插件](https://github.com/OpenRouterTeam/ai-sdk-provider)在 30 天里下载 2,070 万次，包含机器下载。路由器本身是闭源的。我们在 vLLM 或 SGLang 中没有找到出自其邮箱地址的改动。
 
 ## 独立的性能证据
 
@@ -146,13 +146,13 @@ Alex Atallah 曾参与创办数字藏品市场 OpenSea。2023 年 3 月 18 日�
 
 OpenRouter 公布了自己的盈亏平衡点。服务器每月 200 美元时，[每月支出约超过 3,600 美元](https://openrouter.ai/blog/insights/openrouter-vs-litellm/)，LiteLLM 就更便宜。这算得通：200 ÷ 0.055 是 3,636。
 
-**考验信任的秋天。** 2026 年 11 月，一家安全公司报告说，有[三家托管商](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens)的文字被盗，没有点名。三天后，OpenRouter [下架了三家卖家](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/)，没有公布名字，并从 125 个报价上去掉了“不存储”标签。八家卖家（其中有 Together AI、Novita 和 Prime Intellect）发布了自己的通知。它说自己的系统没有被入侵。自 12 月起，它在发给每家卖家的请求中藏入诱饵。
+**考验信任的秋天。** 2026 年 11 月，一家安全公司报告说，有[三家托管商](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens)的文字被盗，没有点名。三天后，OpenRouter [下架了三家卖家](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/)，没有公布名字，并从 125 个在售条目上去掉了“不存储”标签。八家卖家（其中有 Together AI、Novita 和 Prime Intellect）发布了自己的通知。它说自己的系统没有被入侵。自 12 月起，它在发给每家卖家的请求中藏入诱饵。
 
 ![图 7. 承诺很便宜。到目前为止只有一家卖家通过了审计。](../../../docs/assets/charts/openrouter-sellers.svg)
 
-**图 7. 承诺很便宜。到目前为止只有一家卖家通过了审计。** 来源：[卖家名单](https://openrouter.ai/providers)和[关于等级的博文](https://openrouter.ai/blog/announcements/securing-the-inference-supply-chain/)，2026 年 12 月。
+**图 7. 承诺很便宜。到目前为止只有一家卖家通过了审计。** 来源：[卖家名单](https://openrouter.ai/providers)和[关于档位的博文](https://openrouter.ai/blog/announcements/securing-the-inference-supply-chain/)，2026 年 12 月。
 
-卖家也可以通过 OpenRouter 所有者 Stripe 的核查达到最高等级。Google、Amazon 和 OpenAI 就是这样。用 OpenRouter 自己的话说，诱饵能抓住*使用*文字的卖家，却不能证明文字已被删除。
+卖家也可以通过 OpenRouter 所有者 Stripe 的核查达到最高一档。Google、Amazon 和 OpenAI 就是这样。用 OpenRouter 自己的话说，诱饵能抓住*使用*文字的卖家，却不能证明文字已被删除。
 
 ## 优势检验
 

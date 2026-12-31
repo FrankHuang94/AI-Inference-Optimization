@@ -70,13 +70,13 @@
 |---|---|---|
 | Kernel（内核） | 在芯片上完成一项计算的小程序 | 操作系统的核心 |
 | Router（路由器） | 把请求送到存有其笔记的服务器 | 选择由哪个模型回答。或者，在模型内部为一个词挑选专家 |
-| 吞吐量 | 整台服务器的工作量 | 单个用户的文字速度，这是误用 |
+| Throughput（吞吐量） | 整台服务器的工作量 | 单个用户的文字速度，这是误用 |
 | Latency（延迟） | 到第一个词的时间 | 两个词之间的时间，或整个答案的时间 |
 | Utilization（利用率） | 有任何东西在运行的时间所占的比例 | 真正用到的算术能力所占的比例 |
-| Triton | OpenAI 编写内核的语言 | NVIDIA 的模型服务器 |
+| Triton | OpenAI 编写内核的语言 | NVIDIA 的模型服务程序 |
 | Foundry | 芯片工厂 | Microsoft 的模型商店 |
-| 开源 | 你可以下载权重 | 你还可以阅读代码和训练数据 |
-| 收入 | 按会计规则在该期间内赚得 | 一个好月份乘以十二 |
+| Open（开放、开源） | 你可以下载权重 | 你还可以阅读代码和训练数据 |
+| Revenue（收入） | 按会计规则在该期间内赚得 | 一个好月份乘以十二 |
 
 ## 值得记住的十个数字
 
@@ -84,7 +84,7 @@
 
 1. **96%。** 在空闲的服务器上处理一个长问题，写出所占的时间比例（[0.2 一个请求的一生](../part-0-start-here/0.2-life-of-one-request.md)）。
 2. **21 和 12。** 在一台受测机器上，同时 256 个用户带来 21 倍的工作量，而每条文字流的速度降到 12 分之一（[1.4 批处理与速度—成本曲线](../part-1-foundations/1.4-batching-speed-cost.md)）。
-3. **291 比 1。** 编程智能体每写出一个词元所读取的词元，取自 2025 年 9 月至 2026 年 7 月 Claude Code 和 Codex 的一份公开记录（[2.19.6 编程智能体的流量：52 个人的智能体到底发送了什么](../part-2-techniques/case-studies/06-coding-agent-traffic.md)）。在市场平台 OpenRouter 上是 94 比 1（[1.5 负载](../part-1-foundations/1.5-workloads.md)）。
+3. **291 比 1。** 编程智能体每写出一个词元所读取的词元，取自 2025 年 9 月至 2026 年 7 月 Claude Code 和 Codex 的一份公开记录（[2.19.6 编程智能体的流量：52 个人的智能体到底发送了什么](../part-2-techniques/case-studies/06-coding-agent-traffic.md)）。在市场平台 OpenRouter 上是 94 比 1（[1.5 工作负载](../part-1-foundations/1.5-workloads.md)）。
 4. **2% 至 50%。** 在提供折扣的卖家那里，缓存词元的价格与新词元相比（[2.19.5 API 供应商的提示词缓存：一个系统技巧如何变成一种价格](../part-2-techniques/case-studies/05-prompt-caching-pricing.md)）。
 5. **1.2 至 2 倍。** 负载之下，提前猜测的通常提升。有名的数字更高（[2.7 推测解码与多词元预测](../part-2-techniques/cards/2.07-speculative-decoding.md)）。
 6. **1.6 至 2 倍。** 位数减半的通常提升，前提是芯片减半也够用（[2.6 量化与数值格式](../part-2-techniques/cards/2.06-quantization.md)）。

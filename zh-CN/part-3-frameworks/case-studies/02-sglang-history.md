@@ -98,9 +98,9 @@ def tip_suggestion(s):
 | [SGLang 2024 年 7 月的博文](https://www.lmsys.org/blog/2024-07-25-sglang-llama3/)，对比 vLLM 0.5.2 | 80 亿、700 亿和 4,050 亿权重的 Llama 3，A100 和 H100，vLLM 用默认设置 | 1.03 至 3.14 倍，**中间值 1.71** | D |
 | 同一博文，对比 TensorRT-LLM 0.10 | 18 对，A100 和 H100 | 0.76 至 1.47，**中间值 0.99**。提示词长时落后 | D |
 
-![图 5. 标题数字是最后一个点。](../../../docs/assets/charts/lang-dots.svg)
+![图 5. 醒目数字是最后一个点。](../../../docs/assets/charts/lang-dots.svg)
 
-**图 5. 标题数字是最后一个点。** 来源：SGLang 的博文，2024 年 7 月，柱长由我们量出。
+**图 5. 醒目数字是最后一个点。** 来源：SGLang 的博文，2024 年 7 月，柱长由我们量出。
 
 **那个有名的想法是关闭的。** 博文说，所有引擎都关闭了文字复用。它把自己的领先归因于[“出色的系统工程”](https://www.lmsys.org/blog/2024-07-25-sglang-llama3/)。所以 SGLang 作为服务器赢得名声时，并没有用上成就它的那棵树。
 

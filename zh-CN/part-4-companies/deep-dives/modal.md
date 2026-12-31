@@ -75,8 +75,8 @@ Modal 写道，预留芯片每小时的价格[只有二到五分之一](https://
 
 平台是闭源的。在它周围，Modal 的贡献比大多数公司多：
 
-- 它是承诺加入 [gVisor](https://modal.com/blog/modal-gvisor-maintainer) 维护者行列的三家公司之一；gVisor 是把各客户的代码彼此隔开的墙。Google 在 2026 年 11 月把该项目交给一个基金会。2026 年它的改动中有 155 次出自 Modal 的地址（我们的统计）。
-- 它的工程师编写了 SGLang 对 DFlash 猜测器的支持。按与这里其他公司相同的规则，2026 年 SGLang 有 21 次改动出自 Modal 的地址，占 0.1%。加上其员工的私人地址，约为 45 次。
+- 它是承诺加入 [gVisor](https://modal.com/blog/modal-gvisor-maintainer) 维护者行列的三家公司之一；gVisor 是把各客户的代码彼此隔开的墙。Google 在 2026 年 11 月把该项目交给一个基金会。2026 年它的改动中有 155 次出自 Modal 的邮箱地址（我们的统计）。
+- 它的工程师编写了 SGLang 对 DFlash 猜测器的支持。按与这里其他公司相同的规则，2026 年 SGLang 有 21 次改动出自 Modal 的邮箱地址，占 0.1%。加上其员工的私人邮箱地址，约为 45 次。
 - 它在长篇博文中解释自己的窍门。它写道，[“保密是糟糕的护城河”](https://modal.com/blog/truly-serverless-gpus)。
 
 ## 独立的性能证据
@@ -97,7 +97,7 @@ Modal 写道，预留芯片每小时的价格[只有二到五分之一](https://
 
 12 月 3 日至 30 日，在市场平台 OpenRouter 上，Modal 承载了 GLM-5.4 [40% 的词元](https://openrouter.ai/provider/modal)（我们的统计，`data/calc/glm54_openrouter_share.csv`），其中很多集中在三天。12 月 30 日和 31 日为 18% 至 22%。把所有模型合起来，它在那里规模很小，约为 DeepInfra 用量的七分之一。
 
-**供智能体使用的房间。** 在 2026 年 12 月的一项[外部测试](https://aimultiple.com/ai-agent-sandbox)中，Modal 用 0.67 秒打开一个房间，十一家卖家中第八。同样的构建任务在那里用了 132 秒，比任何一家都长（等级 B）。同时一百个房间时，它用了 0.65 秒，55 家中第 15（[ComputeSDK](https://www.computesdk.com/benchmarks/sandboxes/burst-tti)，2026 年 12 月 25 日；C，因为测试者出售路由器）。更多见[第 3.12 页](../../part-3-frameworks/layers/3.12-structured-output-runtimes.md)。
+**供智能体使用的房间。** 在 2026 年 12 月的一项[外部测试](https://aimultiple.com/ai-agent-sandbox)中，Modal 用 0.67 秒打开一个房间，十一家卖家中第八。同样的构建任务在那里用了 132 秒，比任何一家都长（等级 B）。同时一百个房间时，它用了 0.65 秒，55 家中第 15（[ComputeSDK](https://www.computesdk.com/benchmarks/sandboxes/burst-tti)，2026 年 12 月 25 日；C，因为测试者自己出售把请求分派给各家的路由软件）。更多见[第 3.12 页](../../part-3-frameworks/layers/3.12-structured-output-runtimes.md)。
 
 **对它的主要承诺，即 GPU 的快速启动，我们没有找到外部测试。**
 
@@ -124,7 +124,7 @@ Modal 写道，预留芯片每小时的价格[只有二到五分之一](https://
 | 证据水平 | 谁 |
 |---|---|
 | 客户自述 | Ramp、[Meta](https://arxiv.org/abs/2510.02387)（一篇研究论文）、Decagon |
-| 列在客户的法定供应商名单中 | 72 家公司，其中有 [Figma](https://www.figma.com/sub-processors/)、PostHog、LiveKit、Notion 和 Perplexity |
+| 列在客户法律文件所附的供应商名单中 | 72 家公司，其中有 [Figma](https://www.figma.com/sub-processors/)、PostHog、LiveKit、Notion 和 Perplexity |
 | 有数字的联合案例 | Sakana AI、Lovable、Reducto、Quora、Substack |
 | 由 Modal 引用 | Cognition、DoorDash、Physical Intelligence、Runway |
 

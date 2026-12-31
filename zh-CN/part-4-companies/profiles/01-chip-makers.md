@@ -8,7 +8,7 @@
 
 ## 如何阅读这些简介
 
-本页涵盖 Groq、Cerebras、SambaNova、Etched、AMD、Tenstorrent、d-Matrix 和华为。[NVIDIA](../deep-dives/nvidia.md) 有自己的一页。每篇简介次序相同：公司、供应与价格、软件、外部证据、麻烦、我们的判断。主题是软件。芯片见第 [3.18 一章讲完硬件](../../part-3-frameworks/3.18-hardware.md) 页。
+本页涵盖 Groq、Cerebras、SambaNova、Etched、AMD、Tenstorrent、d-Matrix 和华为。[NVIDIA](../deep-dives/nvidia.md) 有自己的一页。每篇简介次序相同：公司、产品与价格、软件、外部证据、麻烦、我们的判断。主题是软件。芯片见第 [3.18 一章讲完硬件](../../part-3-frameworks/3.18-hardware.md) 页。
 
 - **一个问题就能区分：** 今天出了一个新的开放模型，由谁把它带到这款芯片上？对 AMD 和华为，是开源引擎的制作者与公司一起。对 Tenstorrent，任何人都可以尝试。对其余五家，只有公司自己，d-Matrix 则与一个伙伴一起。
 - **速度名次**（如“13 个中第一”）由我们于 2026 年 12 月 31 日在 [Artificial Analysis](https://artificialanalysis.ai/leaderboards/providers) 的卖家榜单中按每秒词元数统计，等级 B。另外四项测试，对所有词元卖家以同样方式列在[一张表](README.md#the-same-tests-for-all-who-sell-tokens)里。
@@ -28,7 +28,7 @@
 
 **公司。** 2016 年成立。2025 年 12 月，NVIDIA 以 170 亿美元取得其技术许可，[其中 130 亿美元立即支付](https://s201.q4cdn.com/141608511/files/doc_financials/2026/q4/10K-NVDA.pdf)，并雇用了它的创始人和许多工程师。这不是收购该公司（[第 4.8 页](../4.08-deals.md)）。留下的是一家云，首席执行官是新的，十二个月里的第三位。它在 2026 年融资 [10 亿美元](https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud)，据其计划和新闻报道，NVIDIA 是投资者之一。
 
-**供应与价格。** 在自有芯片 LPU 上按词元出售开放模型。gpt-oss-120b [读取 0.33 美元，写出 0.71 美元](https://console.groq.com/docs/models)，为 12 月 1 日提价后的价格。此前是 0.15 和 0.60 美元。
+**产品与价格。** 在自有芯片 LPU 上按词元出售开放模型。gpt-oss-120b [读取 0.33 美元，写出 0.71 美元](https://console.groq.com/docs/models)，为 12 月 1 日提价后的价格。此前是 0.15 和 0.60 美元。
 
 **软件。** 编译器、运行环境和服务都是闭源的。外人无法运行。每个模型都由 Groq 自己适配到芯片。
 
@@ -48,7 +48,7 @@
 
 **公司。** 2015 年成立。它制造整片晶圆大小的芯片。2026 年 5 月上市。2026 年第三季度：销售额 [2.108 亿美元](https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073366/cbrsannouncesfinancialresu.htm)，其中 1.419 亿美元来自云和其他服务（等级 A）。单是 OpenAI 就带来 [7,240 万美元](https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073494/cbrs-20260930.htm)。OpenAI 还[借给 Cerebras](https://techcrunch.com/2026/05/04/openais-cozy-partner-cerebras-is-on-track-for-a-blockbuster-ipo/) 约 10 亿美元，并可购买其超过 3,300 万股股份。
 
-**供应与价格。** 按词元出售答案、预留容量，或机器。gpt-oss-120b 为 0.35 和 0.75 美元，2025 年底为 0.25 和 0.69 美元，重复的文字没有折扣。
+**产品与价格。** 按词元出售答案、预留容量，或机器。gpt-oss-120b 为 0.35 和 0.75 美元，2025 年底为 0.25 和 0.69 美元，重复的文字没有折扣。
 
 **软件。** 编译器和引擎是闭源的。在由 GPU 为晶圆读取的地方，读取由 vLLM 或 SGLang 完成。
 
@@ -68,7 +68,7 @@
 
 **公司。** 2017 年成立。2026 年 7 月[以 110 亿美元的估值融资 10 亿美元](https://sambanova.ai/press/sambanova-completes-first-close-of-1b-financing-at-11b-valuation)。没有公开的销售数字。
 
-**供应与价格。** 带有自家服务软件的风冷机柜，以及一个小型云。gpt-oss-120b 在那里为 0.22 和 0.59 美元。云上的四个模型全部是“预览”，[“不应在生产中使用”](https://docs.sambanova.ai/docs/en/models/sambacloud-models)。
+**产品与价格。** 带有自家服务软件的风冷机柜，以及一个小型云。gpt-oss-120b 在那里为 0.22 和 0.59 美元。云上的四个模型全部是“预览”，[“不应用于生产环境”](https://docs.sambanova.ai/docs/en/models/sambacloud-models)。
 
 **软件。** 编译器是闭源的。上面运行 vLLM，配一个私有插件 `vllm-rdu`，任何公开的软件包仓库里都没有它。
 
@@ -88,7 +88,7 @@
 
 **公司。** 2022 年成立。只适合一类模型即 Transformer 的芯片。2026 年 7 月融资 3 亿美元，8 月[以 210 亿美元的估值融资 7 亿美元](https://www.etched.com/progress/from-zero-to-one)。据其自述，“10 亿美元需求”指已签订单。
 
-**供应与价格。** 机柜，需要询价。没有价格，也没有模型清单。
+**产品与价格。** 机柜，需要询价。没有价格，也没有模型清单。
 
 **软件。** 全部自有并且闭源。我们找到的唯一公开部分，是一个带有早期编译器的 [2023 年软件包](https://pypi.org/project/etched/)。
 
@@ -108,7 +108,7 @@
 
 **公司。** 唯一向所有人出售的 NVIDIA 大对手。其数据中心业务在 2026 年第三季度收入 85.46 亿美元，包含处理器（等级 A）。其软件的历史见案例 [3.19.6 每出一个新模型就重新拉开的差距：AMD 的软件](../../part-3-frameworks/case-studies/06-rocm-amd.md)。
 
-**供应与价格。** 芯片和机柜。软件免费。MI355X 在 DigitalOcean 每小时 [4.50 美元](https://www.digitalocean.com/pricing/gpu-droplets)，是一项可以收回的报价。
+**产品与价格。** 芯片和机柜。软件免费。MI355X 在 DigitalOcean 每小时 [4.50 美元](https://www.digitalocean.com/pricing/gpu-droplets)，是一项可以收回的报价。
 
 **软件。** 全部开源。AMD 的代码位于 vLLM 和 SGLang 的主项目中。自 2026 年 7 月起，它名为 [Hyperloom](https://github.com/AMD-AGI/Hyperloom/blob/c98504e3485e4121b1856f91f6ba83fa6b4cdd68/docs/upstream-results.md) 的智能体寻找损失的速度并提交修复，由 Claude 和 Codex 驱动。
 
@@ -128,7 +128,7 @@
 
 **公司。** 2016 年成立，约 1,000 人。2026 年 10 月[以 62 亿美元的估值融资 15 亿美元](https://finance.yahoo.com/technology/ai/articles/tenstorrent-announces-1-5b-series-120000649.html)。
 
-**供应与价格。** 卡、[9,999 美元](https://www.storagereview.com/news/tenstorrent-quietbox-2-brings-risc-v-ai-inference-to-the-desktop)起的工作站、服务器、设计许可，如今还有词元。
+**产品与价格。** 卡、[9,999 美元](https://www.storagereview.com/news/tenstorrent-quietbox-2-brings-risc-v-ai-inference-to-the-desktop)起的工作站、服务器、设计许可，如今还有词元。
 
 **软件。** 一直到驱动程序都是开源的，并有用于 vLLM 的开源插件。任何人都可以带来模型。新类型的模型必须手工编写。
 
@@ -148,7 +148,7 @@
 
 **公司。** 2019 年成立，超过 250 人。融资 4.5 亿美元，最近一轮在 2025 年，估值 20 亿美元。
 
-**供应与价格。** 负责写出的卡，单独使用或放在 GPU 旁边。没有公开价格。演示云需要排队等候。
+**产品与价格。** 负责写出的卡，单独使用或放在 GPU 旁边。没有公开价格。演示云需要排队等候。
 
 **软件。** 除一个工具外都是闭源的。2026 年它收购了 [Wallaroo](https://www.unite.ai/d-matrix-buys-wallaroo-to-orchestrate-inference-across-chips/)，后者的程序在混合芯片上指挥模型。
 
@@ -168,7 +168,7 @@
 
 **公司。** 1987 年成立，未上市。[2025 年](https://www.huawei.com/en/news/2026/3/annual-report-2025)销售额 8,809 亿元。其 AI 芯片昇腾没有单列。
 
-**供应与价格。** 芯片、机柜，以及来自其云的词元，软件全部免费。
+**产品与价格。** 芯片、机柜，以及来自其云的词元，软件全部免费。
 
 **软件。** 三条路同时走：自己的引擎 MindIE、vLLM 的插件，以及 SGLang 内部的代码。基础层 CANN 是公开的，但其许可证只允许[“仅用于装有华为 AI 处理器的系统”](https://raw.gitcode.com/cann/ops-transformer/raw/master/LICENSE)。所以它不是通常意义上的开源。
 
@@ -180,7 +180,7 @@
 
 **麻烦。** 据[美国 2025 年 5 月的指引](https://www.bis.gov/media/1575)，使用昇腾 910B、910C 和 910D 可能违反出口规定（等级 A）。其清单是开放式的，针对这一级别的所有中国芯片。DeepSeek 使用的较新的 950 没有点名。vLLM 自己的[昇腾测试任务](https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/.buildkite/hardware_tests/ascend_npu.yaml)曾被关闭一段时间。12 月 31 日它又开始运行，失败也不会阻止发布。
 
-**判断。** 我们没有找到另一家既在两个开源引擎内部、又有顶级实验室在其芯片上投入生产的中国芯片厂商。代价是一支庞大的团队（我们的解读）：一年里有 863 人为插件编写代码，并非都是华为的人。**2027 年留意：** 插件能否在两个版本之内跟上 vLLM。12 月底，它的稳定版落后六个版本，测试版落后一个。
+**判断。** 我们没有找到另一家既在两个开源引擎内部、又有顶级实验室在其芯片上正式运行模型的中国芯片厂商。代价是一支庞大的团队（我们的解读）：一年里有 863 人为插件编写代码，并非都是华为的人。**2027 年留意：** 插件能否在两个版本之内跟上 vLLM。12 月底，它的稳定版落后六个版本，测试版落后一个。
 
 ## 相关页面
 

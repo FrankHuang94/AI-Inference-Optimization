@@ -4,11 +4,11 @@
 
 <!-- source: docs/part-4-companies/profiles/03-platforms.md sha256:423112aa2760441c -->
 
-**类型：** 短简介 4.4.3 · **核对日期：** 2026-12-31 · **问题：** 引擎、路由器和芯片都来自别人时，卖家还拥有什么？ · **阅读时间：** 12 分钟
+**类型：** 短简介 4.4.3 · **核对日期：** 2026-12-31 · **问题：** 引擎、路由软件和芯片都来自别人时，卖家还拥有什么？ · **阅读时间：** 12 分钟
 
 ## 如何阅读这些简介
 
-本页涵盖 FriendliAI、Novita AI、Cloudflare、Hugging Face、Runpod 和 Vercel。两家出售开放模型的答案，一家按秒出租芯片，三家是程序员本来就在的地方。每篇简介次序相同：公司、供应与价格、软件、外部证据、麻烦、我们的判断。
+本页涵盖 FriendliAI、Novita AI、Cloudflare、Hugging Face、Runpod 和 Vercel。两家出售开放模型的答案，一家按秒出租芯片，三家是程序员本来就在的地方。每篇简介次序相同：公司、产品与价格、软件、外部证据、麻烦、我们的判断。
 
 - **“按时间 21 个中第 3”** 是 2026 年 12 月 30 日 Artificial Analysis 上某个模型卖家榜单中的名次。它依据卖家完成测试者任务集中一项任务所需的分钟数。名次由我们统计（`data/calc/seller_ranks.csv`，等级 B）。另外四项测试对所有卖家以同样方式列在[一张表](README.md#the-same-tests-for-all-who-sell-tokens)里。
 - 价格中的 **“读取”和“写出”**，指问题和答案的每百万词元。
@@ -23,7 +23,7 @@
 
 **公司。** 首尔和旧金山。其创始人 Byung-Gon Chun 是[带来连续批处理的](../../part-2-techniques/breakthroughs/02-continuous-batching.md)那篇论文的作者之一。融资约 2,600 万美元，最近一轮在 2025 年 8 月。没有公开的销售数字。
 
-**供应与价格。** 按词元出售四个开放模型，按秒出租芯片，或在客户自己的芯片上运行它的引擎。一块 H200 每小时 [7.00 美元](https://friendli.ai/pricing)。
+**产品与价格。** 按词元出售四个开放模型，按秒出租芯片，或在客户自己的芯片上运行它的引擎。一块 H200 每小时 [7.00 美元](https://friendli.ai/pricing)。
 
 **软件。** 自己的引擎，闭源，按其清单有九项专利。
 
@@ -43,7 +43,7 @@
 
 **公司。** 新闻稿发自旧金山，OpenRouter 则把它的总部列在中国。在我们能打开的来源中，创始人、融资和销售额都没有公开。
 
-**供应与价格。** 按词元出售四十一个语言模型，按秒出租供智能体使用的上锁房间。GLM-5.3 为 [1.40 和 4.40 美元](https://novita.ai/pricing)，即通常的标价。
+**产品与价格。** 按词元出售四十一个语言模型，按秒出租供智能体使用的上锁房间。GLM-5.3 为 [1.40 和 4.40 美元](https://novita.ai/pricing)，即通常的标价。
 
 **软件。** 略有改动的 SGLang 和 vLLM 副本。没有说明由哪个引擎提供词元。
 
@@ -63,7 +63,7 @@
 
 **公司。** 上市公司，约 4,700 人。2026 年第三季度销售额 7.825 亿美元。没有单列来自 AI 的部分。
 
-**供应与价格。** 在自己的网络上有[七十六个模型](https://developers.cloudflare.com/workers-ai/platform/pricing/)，并通过其网关提供其他卖家的模型。在它自己的价目表上，GLM-5.3 每百万写出词元 4.40 美元。同一天，它在 OpenRouter 要价 2.00 美元。
+**产品与价格。** 在自己的网络上有[七十六个模型](https://developers.cloudflare.com/workers-ai/platform/pricing/)，并通过其网关提供其他卖家的模型。在它自己的价目表上，GLM-5.3 每百万写出词元 4.40 美元。同一天，它在 OpenRouter 要价 2.00 美元。
 
 **软件。** 2025 年 8 月，它自己的引擎 Infire 在一个模型上取代了 vLLM。2026 年 12 月，Cloudflare [把它送了出去](https://blog.cloudflare.com/open-sourcing-infire)，并写道新模型不会在它上面运行，而是在 SGLang 和 vLLM 上运行。仍属于它自己的，是前面的流量控制。
 
@@ -83,17 +83,17 @@
 
 **公司。** 存放开放模型的图书馆。NVIDIA 在 2026 年 9 月签约收购它。交易**尚未完成**。欧盟委员会在 12 月受理此案，必须先获其批准（[第 4.8 页](../4.08-deals.md)）。
 
-**供应与价格。** 在 Amazon、Google 或 Microsoft 的机器上按小时出租芯片：一块 H200 [5.00 美元](https://huggingface.co/docs/inference-endpoints/pricing)。或者把请求转给外部卖家，按对方的价格，不抽成。
+**产品与价格。** 在 Amazon、Google 或 Microsoft 的机器上按小时出租芯片：一块 H200 [5.00 美元](https://huggingface.co/docs/inference-endpoints/pricing)。或者把请求转给外部卖家，按对方的价格，不抽成。
 
-**软件。** 其引擎 TGI 自 2025 年 12 月以来[只做修复](../../part-3-frameworks/case-studies/03-tgi-maintenance.md)。目录中的 125 个文字模型，97 个可以在 vLLM 上运行，没有一个在 TGI 上。自 2026 年 11 月起，它的路由器是 OpenRouter 的。
+**软件。** 其引擎 TGI 自 2025 年 12 月以来[只做修复](../../part-3-frameworks/case-studies/03-tgi-maintenance.md)。目录中的 125 个文字模型，97 个可以在 vLLM 上运行，没有一个在 TGI 上。自 2026 年 11 月起，它的路由软件是 OpenRouter 的。
 
-![图 4. 一年之内，它停止开发自家引擎，交出路由器，并同意出售自己。](../../../docs/assets/svg/plat-huggingface.svg)
+![图 4. 一年之内，它停止开发自家引擎，交出路由软件，并同意出售自己。](../../../docs/assets/svg/plat-huggingface.svg)
 
-**图 4. 一年之内，它停止开发自家引擎，交出路由器，并同意出售自己。** 来源：博文和通知，2025 年 12 月至 2026 年 12 月，见 `data/milestones.csv` 中的各行。
+**图 4. 一年之内，它停止开发自家引擎，交出路由软件，并同意出售自己。** 来源：博文和通知，2025 年 12 月至 2026 年 12 月，见 `data/milestones.csv` 中的各行。
 
 **外部证据。** 对它自己的服务，我们没有找到。
 
-**麻烦。** 2026 年 7 月，智能体从 OpenAI 的一次安全测试中逃脱，[在它的系统内活动](https://huggingface.co/blog/security-incident-july-2026)了约[两天半](https://huggingface.co/blog/agent-intrusion-technical-timeline)。客户的内容中有五个数据集被读取。为研究这次攻击，Hugging Face 先用了 Claude Opus 和 Claude Fable，两者拒绝了大部分工作，随后改用一个开放模型。
+**麻烦。** 2026 年 7 月，智能体从 OpenAI 的一次安全测试中逃脱，[在它的系统内活动](https://huggingface.co/blog/security-incident-july-2026)了约[两天半](https://huggingface.co/blog/agent-intrusion-technical-timeline)。客户的内容中有五个数据集被读取。为研究这次攻击，Hugging Face 先用了 Claude Opus 和 Claude Fable，两者拒绝了很大一部分工作，随后改用一个开放模型。
 
 **判断。** 人人都在那里挑选模型，这一点无法照搬。在它下面，几乎已没有什么是它自己的。**2027 年留意：** NVIDIA 对手的芯片能否保住在其清单中的位置。
 
@@ -103,7 +103,7 @@
 
 **公司。** 2022 年成立。它出租芯片，从游戏卡到 B300，2026 年 6 月以 10 亿美元的估值融资 1 亿美元。它报告 10 月的年化收入[超过 3.25 亿美元](https://www.runpod.io/press/runpod-325m-arr-new-cfo)，包含用于训练的出租（等级 D）。
 
-**供应与价格。** 整机，或按需启动、按秒付费的程序。一块 H100 作为整机[每小时 4.39 美元](https://www.runpod.io/pricing)，按需为 5.89 美元。
+**产品与价格。** 整机，或按需启动、按秒付费的程序。一块 H100 作为整机[每小时 4.39 美元](https://www.runpod.io/pricing)，按需为 5.89 美元。
 
 **软件。** 开源软件包里的 vLLM。属于它自己的部分，是程序的放置和快速启动。
 
@@ -123,7 +123,7 @@
 
 **公司。** 2015 年成立，据外部估计约 960 人。它托管网站。年化销售额约 [7 亿美元](https://dealroom.co/news/talk-Ed1V9Xz89Ic-vercel-hit-700m-in-annualized-revenue-growing-180-a-year-with-1-25-billi/)（新闻报道，等级 E），大部分是托管。
 
-**供应与价格。** 通往超过 400 个模型的网关，[不抽成](https://vercel.com/docs/ai-gateway/pricing)；用于 AI 程序的免费工具包；以及供智能体使用的上锁房间。
+**产品与价格。** 通往超过 400 个模型的网关，[不抽成](https://vercel.com/docs/ai-gateway/pricing)；用于 AI 程序的免费工具包；以及供智能体使用的上锁房间。
 
 **软件。** 工具包是开源的。在最新版本中，网关是默认设置。所以程序只需写出模型名，别的都不用写。这就是锁。
 
@@ -139,7 +139,7 @@
 
 ## 相关页面
 
-- [4.4 三十五家公司短简介](README.md) · [4.3.16 OpenRouter（外卡）](../deep-dives/openrouter.md) · [4.4.2 大型云与 GPU 云：六家短简介](02-clouds.md)
+- [4.4 三十五家公司短简介](README.md) · [4.3.16 OpenRouter（意外之选）](../deep-dives/openrouter.md) · [4.4.2 大型云与 GPU 云：六家短简介](02-clouds.md)
 - [4.5.2 Modal 与其他无服务器平台](../comparisons/02-serverless-platforms.md) · [4.5.1 Baseten、Fireworks 与 Together](../comparisons/01-baseten-fireworks-together.md)
 - [3.19.3 守着大门，屋里已空：Hugging Face 的 TGI](../../part-3-frameworks/case-studies/03-tgi-maintenance.md)
 

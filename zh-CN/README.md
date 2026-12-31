@@ -81,12 +81,12 @@
 
 下载页面后用浏览器打开即可，全部可以离线使用（页面为英文）。
 
-| 想弄懂 | 开源 |
+| 想弄懂 | 打开 |
 |---|---|
-| 一个请求 | [请求生命周期浏览器](../docs/interactive/request-lifecycle-explorer.html) · [屋顶线浏览器](../docs/interactive/roofline-explorer.html) · [KV 缓存计算器](../docs/interactive/kv-cache-calculator.html) |
+| 一个请求 | [请求生命周期探索器](../docs/interactive/request-lifecycle-explorer.html) · [屋顶线探索器](../docs/interactive/roofline-explorer.html) · [KV 缓存计算器](../docs/interactive/kv-cache-calculator.html) |
 | 许多用户 | [批处理模拟器](../docs/interactive/batching-simulator.html) · [前缀缓存模拟器](../docs/interactive/prefix-cache-simulator.html) · [预填充与解码分离模拟器](../docs/interactive/prefill-decode-split-simulator.html) |
-| 各种技巧及其叠加 | [推测解码模拟器](../docs/interactive/speculative-decoding-simulator.html) · [技术叠加计算器](../docs/interactive/technique-stacking-calculator.html) · [框架比较浏览器](../docs/interactive/framework-comparison-explorer.html) |
-| 钱 | [每词元成本模型](../docs/interactive/cost-per-token-model.html) · [价格历史浏览器](../docs/interactive/price-history-explorer.html) · [自建还是购买计算器](../docs/interactive/build-against-buy-calculator.html) |
+| 各种技巧及其叠加 | [推测解码模拟器](../docs/interactive/speculative-decoding-simulator.html) · [技术叠加计算器](../docs/interactive/technique-stacking-calculator.html) · [框架比较探索器](../docs/interactive/framework-comparison-explorer.html) |
+| 钱 | [每词元成本模型](../docs/interactive/cost-per-token-model.html) · [价格历史探索器](../docs/interactive/price-history-explorer.html) · [自建还是购买计算器](../docs/interactive/build-against-buy-calculator.html) |
 | 谁，何时 | [公司数据库](../docs/database.html) · [公司市场地图](../docs/interactive/company-market-map.html) · [突破时间线](../docs/interactive/breakthrough-timeline.html) |
 
 十个 Python 小[实验](../labs)可以在笔记本电脑的处理器上运行。[微型引擎](../labs/tiny-engine/README.md)用大约 500 行代码运行一个真实的开放模型。

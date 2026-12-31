@@ -17,7 +17,7 @@
 | 芯片 | 租用。自 2026 年秋天起，fal 也购买一些 |
 | 结论 | **暂时的优势。** 每个新模型立即上架，都在一个接口后面。对闭源模型，它是一家按厂商价格或更高价格出售的商店 |
 
-（利益冲突说明：Anthropic 是本页作者的开发者。Bessemer、Sequoia 和 NVIDIA [对两家都有投资](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation)，[Salesforce Ventures、Sound Ventures](https://www.anthropic.com/news/anthropic-series-c)、[T. Rowe Price](https://www.anthropic.com/news/series-h) 以及 Google（通过一个[面向初创公司的基金](https://blog.fal.ai/series-c/)）也是如此。fal 还通过一个路由器转售 Claude。）
+（利益冲突说明：Anthropic 是本页作者的开发者。Bessemer、Sequoia 和 NVIDIA [对两家都有投资](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation)，[Salesforce Ventures、Sound Ventures](https://www.anthropic.com/news/anthropic-series-c)、[T. Rowe Price](https://www.anthropic.com/news/series-h) 以及 Google（通过一个[面向初创公司的基金](https://blog.fal.ai/series-c/)）也是如此。fal 还通过一款路由软件转售 Claude。）
 
 ## 创立故事
 
@@ -41,7 +41,7 @@ Burkay Gur 曾在 Coinbase 从事机器学习，Gorkem Yurtseven 曾是 Amazon �
 
 **图 2. 引擎慢，花的是 fal 的钱，不是客户的。** 来源：fal.ai，2026 年 12 月。
 
-有些模型根本不由 fal 运行。它的文档称之为“合作伙伴 API”，并说由合作伙伴托管。按我们对其[目录](https://fal.ai/api/models)的统计，313 个视频报价中有 249 个属于这一类，558 个图片报价中有 200 个（2026 年 12 月 31 日）。收入中有多少来自它们，是本页最大的缺口。
+有些模型根本不由 fal 运行。它的文档称之为“合作伙伴 API”，并说由合作伙伴托管。按我们对其[目录](https://fal.ai/api/models)的统计，313 个在售视频条目中有 249 个属于这一类，558 个图片条目中有 200 个（2026 年 12 月 31 日）。收入中有多少来自它们，是本页最大的缺口。
 
 ## 软件栈
 
@@ -69,7 +69,7 @@ Burkay Gur 曾在 Coinbase 从事机器学习，Gorkem Yurtseven 曾是 Amazon �
 
 公司知道局限所在。工程负责人说，其引擎的领先只能维持[“三个月，最多领先六个月”](https://sequoiacap.com/podcast/the-rise-of-generative-media-fals-bet-on-video-infrastructure-and-speed)。
 
-自 2026 年 8 月起，fal 更进一步。它训练其他厂商的模型，并出售自己的版本。2027 年 1 月，它将停用阿里巴巴 Wan 的 42 个报价，其中 31 个把客户引向 H3 Max。
+自 2026 年 8 月起，fal 更进一步。它训练其他厂商的模型，并出售自己的版本。2027 年 1 月，它将停用阿里巴巴 Wan 的 42 个在售条目，其中 31 个把客户引向 H3 Max。
 
 ## 对开源的贡献
 
@@ -91,13 +91,13 @@ fal 免费提供快速权重加载工具 [FlashPack](https://github.com/fal-ai/f
 
 **在由它自己运行的开放模型上，fal 七次中有一次第一，五次在后半段。** 测试一次只发一个请求，对许多用户同时使用的情形没有说明。fal 自己的 H3 版本，即 H3 Max，没有在那里测量过。
 
-![图 5. 在 fal 购买的 H3，是九个报价中最慢的。](../../../docs/assets/charts/fal-clip.svg)
+![图 5. 在 fal 购买的 H3，是九个在售版本中最慢的。](../../../docs/assets/charts/fal-clip.svg)
 
-**图 5. 在 fal 购买的 H3，是九个报价中最慢的。** 两家小得多的公司排在最前。来源：Artificial Analysis，2026 年 12 月 30 日，等级 B；Runware 的示例运行和 fal 自己的数字，等级 D。如果一项报价是更快的版本，或测试中某项设置缺失或不起作用，该网站会标注“modified”（经过修改）。
+**图 5. 在 fal 购买的 H3，是九个在售版本中最慢的。** 两家小得多的公司排在最前。来源：Artificial Analysis，2026 年 12 月 30 日，等级 B；Runware 的示例运行和 fal 自己的数字，等级 D。如果一项报价是更快的版本，或测试中某项设置缺失或不起作用，该网站会标注“modified”（经过修改）。
 
 **H3 Max 的质量。** fal 在 2026 年 8 月写道，它在两项外部投票中排第一。在该网站 12 月较新的榜单上，它排第 13，在误差之内与原版持平（等级 B）。
 
-把工作发给几家卖家的路由器 Lumenfall [刊出了](https://lumenfall.ai/models/black-forest-labs/flux.1-schnell/providers)其客户在 30 天里看到的情况。对一个简单的图片模型，fal 用 3.7 秒，Replicate 3.8 秒，Runware 4.5 秒。发给 fal 的 1,031 个请求全部成功（等级 C，不是受控测试）。
+把工作分派给几家卖家的路由软件 Lumenfall [刊出了](https://lumenfall.ai/models/black-forest-labs/flux.1-schnell/providers)其客户在 30 天里看到的情况。对一个简单的图片模型，fal 用 3.7 秒，Replicate 3.8 秒，Runware 4.5 秒。发给 fal 的 1,031 个请求全部成功（等级 C，不是受控测试）。
 
 **可靠性。** fal 在 2026 年发布了 18 条故障通知，9 月之后只有一条。最长的中断超过四小时，在 4 月 8 日。同一页面显示其主要服务在那个月为 100%（`data/calc/status_pages.csv`）。
 
@@ -118,7 +118,7 @@ fal 免费提供快速权重加载工具 [FlashPack](https://github.com/fal-ai/f
 | 证据水平 | 谁 |
 |---|---|
 | 客户自述 | [Prism](https://news.ycombinator.com/item?id=47338789)，一家小型视频公司。我们没有找到大公司 |
-| 列在客户的法定供应商名单中 | 在[一份索引](https://thirdpartyindex.com/vendors/fal)中有 22 家公司，2026 年 12 月 31 日，其中有 Adobe、Canva、ElevenLabs、Figma 和 Genspark |
+| 列在客户法律文件所附的供应商名单中 | 在[一份索引](https://thirdpartyindex.com/vendors/fal)中有 22 家公司，2026 年 12 月 31 日，其中有 Adobe、Canva、ElevenLabs、Figma 和 Genspark |
 | 有数字的联合案例 | Facetune、Dream Labs、Kotoba、Layer |
 | 由 fal 引用 | Quora、Perplexity（其首席执行官投资了 fal）等 |
 
@@ -138,7 +138,7 @@ fal 免费提供快速权重加载工具 [FlashPack](https://github.com/fal-ai/f
 |---|---|---|---|---|
 | 约 200 万美元 | 年化收入 | 2024 年 8 月 | Yurtseven，一年后 | D |
 | 超过 1 亿美元 | 年化收入 | 2025 年 10 月 | Yurtseven | D |
-| $200M | 年化收入 | 2025 年 10 月 | Bloomberg，经转述 | E |
+| 2 亿美元 | 年化收入 | 2025 年 10 月 | Bloomberg，经转述 | E |
 | 超过 8 亿美元 | 年化收入 | 2026 年早些时候；11 月 3 日报道 | 未具名人士告诉 Bloomberg，经转述 | E |
 
 对转售的模型，整个价格都可能计为收入，而其中大部分要转给厂商。没有人说明 fal 如何记账。利润率没有披露。
@@ -158,7 +158,7 @@ fal 是租用的。[通过一份索引读到的](https://thirdpartyindex.com/ven
 | Runware、Nunchux、MachGen | 在开放模型上更便宜或更快 | 多出几百个模型 |
 | Replicate，现属 Cloudflare | 周围有一整个云 | 内核工程师的帮助 |
 | 厂商自己 | 价格更低或相同 | 一份合同涵盖全部 |
-| Lumenfall 等路由器 | 自行切换卖家 | 链条中少一家卖家 |
+| Lumenfall 等路由软件 | 自行切换卖家 | 链条中少一家卖家 |
 
 **一个对手离开。** Together AI 已宣布将在 2027 年 1 月 4 日终止全部图片和视频模型。2026 年 12 月 31 日，它的店里已经一个也没有了。
 

@@ -8,7 +8,7 @@
 
 ## 如何阅读这些简介
 
-本页涵盖 E2B、Daytona、LiteLLM、Ollama 和 LM Studio。它们都不制作模型或芯片。每篇简介次序相同：公司、供应与价格、软件、外部证据、麻烦、我们的判断。
+本页涵盖 E2B、Daytona、LiteLLM、Ollama 和 LM Studio。它们都不制作模型或芯片。每篇简介次序相同：公司、产品与价格、软件、外部证据、麻烦、我们的判断。
 
 - *房间*（或沙箱）是一台封闭的电脑，智能体可以在里面运行代码而不伤及外部。
 - *网关*是一个地址，后面站着许多模型卖家，只有一张账单和一套规则。
@@ -25,7 +25,7 @@
 
 **公司。** 2023 年成立，位于旧金山和布拉格，独立。据其自述融资 3,800 万美元。2026 年 11 月，它的[新闻稿](https://www.financialcontent.com/article/bizwire-2026-11-5-e2b-which-gives-ai-agents-their-own-cloud-computers-passes-120-million-in-annual-recurring-revenue-with-100-inbound)标题说年化收入 1.2 亿美元，正文说 1 亿美元。据同一新闻稿，一年前是 800 万美元（等级 D）。
 
-**供应与价格。** 为智能体的每次会话提供一台小电脑，按秒计费。两个处理器加 4 GB 内存[每小时 0.166 美元](https://docs.e2b.dev/faq/calculate-sandbox-price.md)。睡眠中的房间免费。没有 GPU。开发者用一行命令安装后，写一个调用即可。
+**产品与价格。** 为智能体的每次会话提供一台小电脑，按秒计费。两个处理器加 4 GB 内存[每小时 0.166 美元](https://docs.e2b.dev/faq/calculate-sandbox-price.md)。睡眠中的房间免费。没有 GPU。开发者用一行命令安装后，写一个调用即可。
 
 **软件。** 每个房间都是一台有自己操作系统的虚拟机，用 Amazon 的开源程序 Firecracker 制作。代码是开源的。但自 2026 年 9 月起，现成的免费版[只能在一台机器上](https://raw.githubusercontent.com/e2b-dev/runtime/8ee0df39650f13925b7c083310c1f463324c3602/self-host.md)工作。要用更多机器，就得签合同，或由自己的团队搭建。
 
@@ -45,7 +45,7 @@
 
 **公司。** 2023 年成立，位于旧金山，独立，约 30 人。2026 年 10 月以 10 亿美元的估值融资 6,000 万美元。创始人报告年化收入 [1 亿美元](https://www.daytona.com/blog/1m-to-100m-run-rate-in-4-quarters)，由十天的数据推算（等级 D）。据创始人自己说，60% 至 70% 来自模型训练，而不是工作中的智能体。
 
-**供应与价格。** 使用 Linux、Windows 或 macOS 的房间，带或不带 GPU。同样的小房间，客户不指定地区时每小时 0.166 美元，[在美国 0.190 美元](https://www.daytona.com/docs/regions)，指定城市时 0.331 美元。
+**产品与价格。** 使用 Linux、Windows 或 macOS 的房间，带或不带 GPU。同样的小房间，客户不指定地区时每小时 0.166 美元，[在美国 0.190 美元](https://www.daytona.com/docs/regions)，指定城市时 0.331 美元。
 
 **软件。** 自 2026 年 11 月起，每个 Linux 房间都像 E2B 那样是一台 [Firecracker 机器](https://www.daytona.com/docs/en/sandboxes/)。在此之前，以及在较旧的平台上至今，房间是共用一个操作系统的容器。Daytona 在 2026 年 6 月[关闭了源代码](https://www.daytona.com/blog/updates/daytona-is-going-closed-source)，理由是 AI 能在公开代码中找到漏洞。它引用了 Anthropic 和 Google 的研究。
 
@@ -65,7 +65,7 @@
 
 **公司。** 2023 年成立，位于旧金山，约 20 人。2026 年 12 月融资 [2,470 万美元](https://runtimewire.com/article/litellm-raises-24-7m-led-by-kleiner-perkins-to-govern-enterprise-ai-spend)，报告年化收入超过 2,500 万美元（经转述，等级 E）。
 
-**供应与价格。** 企业在自己的服务器上运行的免费网关：一个地址，为 140 家模型卖家设置预算和规则。统一登录、记录和支持包含在年度合同中，[按请求数量](https://www.litellm.ai/pricing)定价，“从不按词元”。
+**产品与价格。** 企业在自己的服务器上运行的免费网关：一个地址，为 140 家模型卖家设置预算和规则。统一登录、记录和支持包含在年度合同中，[按请求数量](https://www.litellm.ai/pricing)定价，“从不按词元”。
 
 **软件。** 开源，用 Python 编写，更快的 Rust 版本正在测试。开发者改一行就能更换模型。软件包三十天下载 1.326 亿次，包含机器下载。
 
@@ -85,7 +85,7 @@
 
 **公司。** 出自创业孵化器 Y Combinator，2021 年，独立，约 16 人。[据其自己的博文](https://ollama.com/blog/all-aboard-open-models)融资 8,800 万美元。它宣称有超过 1,000 万名开发者，没有给出收入。
 
-**供应与价格。** 用一条命令加载并运行开放模型的免费程序。收费的是在租来的芯片上运行同样的模型，[自 2026 年 8 月起](https://ollama.com/blog/transparent-pricing)按词元计费。其中五个的价格与厂商自己的一分不差。
+**产品与价格。** 用一条命令加载并运行开放模型的免费程序。收费的是在租来的芯片上运行同样的模型，[自 2026 年 8 月起](https://ollama.com/blog/transparent-pricing)按词元计费。其中五个的价格与厂商自己的一分不差。
 
 **软件。** 免费且开源。Ollama 曾用一年编写自己的引擎。自 2026 年 5 月起，大多数模型又在 [llama.cpp](../../part-3-frameworks/deep-dives/3.07-llama-cpp-local.md) 上运行，即它最初使用的引擎。属于它自己的工作是模型仓库、那条命令，以及一个用于 Apple 电脑的引擎。使用 OpenAI 接口的程序只需换一个地址。
 
@@ -105,7 +105,7 @@
 
 **公司。** Element Labs，位于纽约，2022 年注册，独立。2025 年出售了 1,930 万美元的股份（申报文件，等级 A）。2025 年 7 月有九人，没有更新的数字。
 
-**供应与价格。** 运行本地模型的桌面程序，[工作中使用也免费](https://lmstudio.ai/blog/free-for-work)。自 2026 年 7 月起有名为 Bionic 的智能体，配托管的开放模型每月 20 美元，若还包含闭源模型（其中有 Claude Opus 5.5）则为 100 美元。
+**产品与价格。** 运行本地模型的桌面程序，[工作中使用也免费](https://lmstudio.ai/blog/free-for-work)。自 2026 年 7 月起有名为 Bionic 的智能体，配托管的开放模型每月 20 美元，若还包含闭源模型（其中有 Claude Opus 5.5）则为 100 美元。
 
 **软件。** 程序是闭源的。底下运行 llama.cpp、Apple 的 MLX，以及试验中的第三个引擎 Splash。它围绕 MLX 的那一层是开源的。用户从 Hugging Face 挑选模型并聊天，或打开本地服务器。
 
@@ -121,7 +121,7 @@
 
 ## 相关页面
 
-- [4.4 三十五家公司短简介](README.md) · [4.3.16 OpenRouter（外卡）](../deep-dives/openrouter.md) · [4.3.4 Modal](../deep-dives/modal.md)
+- [4.4 三十五家公司短简介](README.md) · [4.3.16 OpenRouter（意外之选）](../deep-dives/openrouter.md) · [4.3.4 Modal](../deep-dives/modal.md)
 - [3.12 结构化输出与智能体运行时](../../part-3-frameworks/layers/3.12-structured-output-runtimes.md)，附对十一家房间卖家的比较
 - [3.7 llama.cpp、ggml 与本地软件栈](../../part-3-frameworks/deep-dives/3.07-llama-cpp-local.md)
 
