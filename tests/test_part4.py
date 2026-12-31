@@ -60,5 +60,40 @@ class Cases(unittest.TestCase):
             self.assertAlmostEqual(float(r["value_times"]) / (float(r["sales_times"]) * float(r["multiple_times"])), 1, delta=.05)
 
 
+class Index(unittest.TestCase):
+    """The index of the 35 short profiles, and the table of all sixteen scores, against the tables behind them."""
+
+    def test_counts_of_the_35(self):
+        s = text("profiles/README.md"); q = rows("short_profiles.csv"); self.assertEqual(len(q), 35); word = {6: "Six", 3: "Three", 13: "Thirteen", 17: "seventeen"}
+        n = {k: sum(r["engine"] == k for r in q) for k in ("own_closed", "open", "none", "not_stated")}
+        self.assertIn(f"Of 35 firms {n['own_closed']} sell from a closed engine of their own. {word[n['open']]} build mainly", s); self.assertIn(f"{word[n['none']]} need none", s); self.assertIn(f"{word[n['not_stated']]} do not say", s)
+        self.assertIn(f"For {word[sum(r['security_case_2026'] == 'yes' for r in q)]} we found a hole", s)
+        for r in q:
+            line = next(x for x in s.split("\n") if x.startswith(f"| [{r['name']}]("))
+            self.assertIn(r["one_line"], line); self.assertIn(r["sells"], line)
+
+    def test_same_tests_for_all(self):
+        s = text("profiles/README.md")
+        for r in rows("short_tests.csv"):
+            line = next(x for x in s.split("\n") if x.startswith(f"| {r['name']} |"))
+            if r["math_aug_2025_pct"]: self.assertIn(f"| {r['math_aug_2025_pct']}% |", line)
+            if r["epoch_dec_2025_points_behind"]: self.assertIn(f"| {r['epoch_dec_2025_points_behind']} ({r['epoch_results']} results) |", line)
+            if r["places_by_time_dec_2026"]: self.assertIn(r["places_by_time_dec_2026"], line)
+
+    def test_verdicts_of_all_sixteen(self):
+        from ast import literal_eval
+        src = (ROOT / "scripts/viz/market.py").read_text(encoding="utf-8"); v = literal_eval(next(x for x in src.split("\n") if x.startswith("VERDICT = "))[10:]); path = {"fireworks_ai": "fireworks-ai", "together_ai": "together-ai", "gimlet_labs": "gimlet-labs", "red_hat": "red-hat"}
+        self.assertEqual((len(v["Temporary"].split()), len(v["Unproven"].split())), (11, 5))
+        for word, names in v.items():
+            for c in names.split():
+                s = text(f"deep-dives/{path.get(c, c)}.md"); self.assertRegex(s, rf"\*\*Verdict: {word.lower()}", c); self.assertRegex(s, rf"\| Verdict \| \*\*{word}", c)
+        self.assertIn("Eleven have a temporary advantage, five an unproven one, none a durable one", text("4.01-market-map.md"))
+
+    def test_labs_are_sorted_alike(self):
+        a, b = text("4.01-market-map.md"), text("4.07-in-house-teams.md")
+        for group in ("DeepSeek, Z.ai, Mistral, Meta", "Moonshot, MiniMax, Thinking Machines"):
+            self.assertIn(group, a); self.assertIn(group, b)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -138,4 +138,16 @@ This repo was written by Claude, made by Anthropic, a large inference user that 
 - **No case study without a customer.** A test with a partner is a test.
 - **Private people stay out of the data,** also when a public court paper names them.
 - **Counts of our own tables go stale.** Tie them to the files in a test (`tests/test_companies.py`).
+- **Read a data site's terms before the first scripted request.** The terms of Artificial Analysis forbid scripts and the republishing of its tables. Send it no request. Keep only places, counts and a few ratios, with its name.
+- **One table for the same tests.** In Session 9 each short profile had told the test that suited it. Now all sellers of tokens stand in one table (`profiles/README.md`), with "not in it" where a test is missing.
+- **Look inside the "private" engine.** In one comparison both sides ran vLLM.
+- **Read who wants what in a customer's quote.** One page had said the opposite of its customer. And do not cut the half of a quote that weakens the claim.
+- **Compare like prices:** by the hour with by the hour, by the year with by the year. The maker's list price is not the market price.
+- **Say "by address" or "by person"** beside every count of code changes. The order can turn round.
+- **A license with hiring is not a purchase.** Count the two apart, and check that every page sorts a deal the same way. Two pages that sort the same things must read one table.
+- **Search for every tie of Anthropic first:** its purchases, talks that ended, bans, reports of holes, authors on leave.
+- **"Durable" needs rivals who tried and failed.** A rival that grows has not failed.
+- **No bars on a scale that multiplies.** Use dots with an axis.
+- **Check that a drawing script ended without an error before you look at its picture.** Otherwise you look at the old one.
+- **When a security count is made, search every firm by name.** Four of 35 had been missed.
 - Add lasting feedback here after each review.
