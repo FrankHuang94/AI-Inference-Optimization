@@ -74,3 +74,20 @@ database:
   visuals: 4
   words: [400, 1100]
   headings: ["What it holds", "How to use it", "What the rows say", "What is missing", "Related pages", "Sources"]
+comparison:
+  visuals: 4
+  words: [700, 1300]
+  needs: [evidence_table]
+  headings: ["The short version", "Side by side", "What the tests say", "Which one for which job", "What would change this answer", "Related pages", "Sources"]
+business_case:
+  visuals: 5
+  words: [750, 1400]
+  headings: ["The short version", "What happened", "The numbers", "Checking the arithmetic", "What was not disclosed", "The lesson", "Related pages", "Sources"]
+profile_index:
+  visuals: 4
+  words: [400, 1100]
+  headings: ["The short version", "All thirty-five", "What they show together", "Related pages", "Sources"]
+profiles:                      # several short profiles on one page, one picture for each
+  visuals: 5
+  words: [1300, 3100]
+  headings: ["How to read these profiles", "Related pages", "Sources"]

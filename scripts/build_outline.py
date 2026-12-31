@@ -50,7 +50,7 @@ for pid, t, s in cards:
     n = int(pid.split(".")[1])
     ses = 1 if n == 7 else 3 if n <= 8 else 4
     add(pid, 2, "technique_card", t, f"{d}cards/2.{n:02d}-{s}.md", 2800, ses)
-add("2.17", 2, "page", "How techniques combine", d + "2.17-how-techniques-combine.md", 3000, 4)
+add("2.17", 2, "synthesis", "How techniques combine", d + "2.17-how-techniques-combine.md", 3000, 4)
 bt = ["Shrinking attention memory", "Continuous batching (Orca)", "FlashAttention",
       "PagedAttention and the birth of vLLM", "Speculative decoding, from first papers to multi-token prediction",
       "Low-precision inference, from 8-bit to 4-bit", "RadixAttention and the price of a cached token",
@@ -108,10 +108,14 @@ for i, (t, s) in enumerate([("Baseten", "baseten"), ("Fireworks AI", "fireworks-
                             ("Inferact (vLLM)", "inferact"), ("RadixArk (SGLang)", "radixark"),
                             ("Tensormesh (LMCache)", "tensormesh"), ("Modular", "modular"), ("Gimlet Labs", "gimlet-labs"),
                             ("Anyscale (Ray)", "anyscale"), ("Red Hat inference (Neural Magic, llm-d)", "red-hat"),
-                            ("NVIDIA's inference software business", "nvidia-inference-software"),
-                            ("A Chinese provider, chosen on evidence", "chinese-provider"), ("Wild card", "wild-card")], 1):
+                            ("NVIDIA's inference software business", "nvidia"),
+                            ("SiliconFlow", "siliconflow"), ("OpenRouter (the wild card)", "openrouter")], 1):
     add(f"4.3.{i}", 4, "company_deep_dive", t, f"{d}deep-dives/{s}.md", 1800, 1 if i == 1 else 8 if i <= 9 else 9)
-add("4.4", 4, "profiles", "Thirty-five short profiles", d + "profiles/README.md", 10500, 9)
+add("4.4", 4, "profile_index", "Thirty-five short profiles", d + "profiles/README.md", 600, 9)
+for i, (t, s, n) in enumerate([("Chip makers judged by their software", "chip-makers", 8), ("Large clouds and GPU clouds", "clouds", 6),
+                               ("Token sellers and platforms", "platforms", 6), ("Agents, gateways and local programs", "agents-gateways-local", 5),
+                               ("Pictures, video and voice", "media-and-voice", 5), ("Smaller models, faster kernels, shelves for notes", "optimizers-and-stores", 5)], 1):
+    add(f"4.4.{i}", 4, "profiles", t, f"{d}profiles/{i:02d}-{s}.md", 300 * n, 9)
 for i, (t, s) in enumerate([("Baseten, Fireworks and Together", "baseten-fireworks-together"),
                             ("Modal and other serverless platforms", "serverless-platforms"),
                             ("vLLM with Inferact, and SGLang with RadixArk", "inferact-radixark"),

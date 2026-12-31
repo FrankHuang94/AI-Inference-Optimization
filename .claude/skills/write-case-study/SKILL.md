@@ -5,7 +5,7 @@ description: Write an engineering or framework case study (docs/part-2-technique
 
 # Write a case study
 
-Target 1,500 words (1,200 to 1,900), at least 5 pictures. Business cases run about 900 words. Sample: `docs/part-2-techniques/case-studies/02-deepseek-inference-system.md`.
+Target 1,500 words (1,200 to 1,900), at least 5 pictures. Business cases in Part 4 run about 900 words (750 to 1,400), also with 5 pictures, and have their own headings in `data/templates.yml`: what happened, the numbers, checking the arithmetic, what was not disclosed, the lesson. Sample: `docs/part-2-techniques/case-studies/02-deepseek-inference-system.md`.
 
 ## Gate: is there a primary source?
 
@@ -20,6 +20,14 @@ A case needs the organization's own post, paper, filing or talk. If there is non
 5. Test the assumption that carries the result, such as GPU price or who pays. Draw that sensitivity.
 6. If something does not reconcile, or an input is missing, say so plainly.
 7. Add a test in `tests/` so the page and the calculation cannot drift apart.
+
+## Business cases
+
+- [ ] One question, one answer. The pages 4.0 and 4.1 tell the story of the whole field; a case takes one number apart.
+- [ ] Divide only what has the same date, scope and kind. A run rate is not revenue, bookings are not sales, a target is not a round.
+- [ ] Put the pairs you divided into `data/calc/` with the ids of the rows they come from.
+- [ ] A model with round numbers may show what a price assumes. Call it a model, print the inputs beside it.
+- [ ] Reasons: quote what the people said. Everything else is "our reading".
 
 ## Sections
 

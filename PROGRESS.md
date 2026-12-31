@@ -103,7 +103,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.0 How the industry formed | 4,208 | 4,000 | 10 | 8 |
 | 4.1 Market map and twelve briefs | 6,077 | 6,000 | 10 | 8 |
 | 4.2 The database | 589 | | 4 | 4 |
-| 4.3.1 Baseten | 2,298 | 1,800 | 8 | 5 |
+| 4.3.1 Baseten | 2,302 | 1,800 | 8 | 5 |
 | 4.3.2 Fireworks AI | 2,234 | 1,800 | 10 | 5 |
 | 4.3.3 Together AI | 2,063 | 1,800 | 9 | 5 |
 | 4.3.4 Modal | 1,963 | 1,800 | 10 | 5 |
@@ -236,7 +236,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 | revenue.csv | 161 | 40 | Target passed. 85 are run rates, 53 are recognized revenue |
 | deals.csv | 140 | 50 | Target passed |
 | benchmarks.csv | 1,774 | 200 | Target passed |
-| milestones.csv | 1,258 | 120 | Target passed. 1,090 of them stand on the timeline page |
+| milestones.csv | 1,259 | 120 | Target passed. 1,090 of them stand on the timeline page |
 | curves.csv | 1,008 | | Measured speed-against-throughput points, mostly InferenceX. Output is divided by all GPUs, also in split runs |
 | workloads.csv | 268 | | Traffic shapes with population and period |
 | models.csv | 11 | | Configurations and cache sizes of open models |

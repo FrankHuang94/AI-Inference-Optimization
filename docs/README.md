@@ -110,7 +110,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 4. Company landscape
 
-12 of 35 pages written.
+14 of 41 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
@@ -131,12 +131,18 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 4.3.12 | Anyscale (Ray) | planned | 9 |
 | 4.3.13 | Red Hat inference (Neural Magic, llm-d) | planned | 9 |
 | 4.3.14 | NVIDIA's inference software business | planned | 9 |
-| 4.3.15 | A Chinese provider, chosen on evidence | planned | 9 |
-| 4.3.16 | Wild card | planned | 9 |
+| 4.3.15 | SiliconFlow | planned | 9 |
+| 4.3.16 | OpenRouter (the wild card) | planned | 9 |
 | 4.4 | Thirty-five short profiles | planned | 9 |
-| 4.5.1 | Baseten, Fireworks and Together | planned | 9 |
+| 4.4.1 | Chip makers judged by their software | planned | 9 |
+| 4.4.2 | Large clouds and GPU clouds | planned | 9 |
+| 4.4.3 | Token sellers and platforms | planned | 9 |
+| 4.4.4 | Agents, gateways and local programs | planned | 9 |
+| 4.4.5 | Pictures, video and voice | planned | 9 |
+| 4.4.6 | Smaller models, faster kernels, shelves for notes | planned | 9 |
+| 4.5.1 | [Baseten, Fireworks and Together](../docs/part-4-companies/comparisons/01-baseten-fireworks-together.md) | draft | 9 |
 | 4.5.2 | Modal and other serverless platforms | planned | 9 |
-| 4.5.3 | vLLM with Inferact, and SGLang with RadixArk | planned | 9 |
+| 4.5.3 | [vLLM with Inferact, and SGLang with RadixArk](../docs/part-4-companies/comparisons/03-inferact-radixark.md) | draft | 9 |
 | 4.5.4 | Private engines against open-source engines | planned | 9 |
 | 4.5.5 | fal and other media-inference providers | planned | 9 |
 | 4.6.1 | How inference clouds reached very high valuations | planned | 9 |

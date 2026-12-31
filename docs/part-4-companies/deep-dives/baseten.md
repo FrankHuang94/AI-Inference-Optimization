@@ -15,7 +15,7 @@
 
 (Conflict note: Anthropic made the author of this page. Altimeter, which co-led Baseten's last two rounds, also co-led Anthropic's [Series H](https://www.anthropic.com/news/series-h). Sands Capital, D. E. Shaw Ventures and NVIDIA have [invested in both](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation), and so have [General Atlantic and WCM](https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation), [Sound Ventures, Google](https://www.anthropic.com/news/anthropic-series-c) (in Baseten through its sister CapitalG) and Spark Capital, whose partner joined Anthropic's board in 2023. Baseten's open models compete with Anthropic's Claude.)
 
-Baseten calls itself the "operating system for intelligence". It rents GPUs from many clouds, tunes open engines, and sells the result with engineers who help.
+Baseten rents GPUs from many clouds, tunes open engines, and sells the result with engineers who help.
 
 ## Founding story
 
@@ -33,7 +33,7 @@ The first product, in 2021, was a tool for building machine-learning apps, compl
 
 **Figure 2. The headline value rose about 14-fold in fifteen months.** Source: `data/funding.csv`; early values are press reports, 2024 to 2026.
 
-**Read the last two rounds carefully.** Each was sold at two prices at once. Baseten's own blog gives only the higher number for the Series G. How the dollars split between the two is not disclosed. Neither is whether the values include the new money. And announced is not received. A [filing](https://www.sec.gov/Archives/edgar/data/1865393/000186539326000004/primary_doc.xml) shows $1.096B of the $1.5B Series F sold by 29 June 2026. We found nothing later.
+**Read the last two rounds carefully.** Each was sold at two prices at once. Baseten's own blog gives only the higher number for the Series G. How the dollars split, and whether the values include the new money, is not disclosed. And announced is not received. A [filing](https://www.sec.gov/Archives/edgar/data/1865393/000186539326000004/primary_doc.xml) shows $1.096B of the $1.5B Series F sold by 29 June 2026. We found nothing later.
 
 ## What customers buy
 
@@ -41,7 +41,7 @@ The first product, in 2021, was a tool for building machine-learning apps, compl
 
 **Figure 3. Three ways in, from least to most control.** Source: Baseten pricing page and documentation, 29 December 2026.
 
-Around this core Baseten has added model training (Loops), a service that picks a model for each request (Router), and closed rooms in which AI agents run code (Sandboxes). It bought Parsed and Blaxel and hired the team behind Inferless.
+Around this core Baseten has added model training (Loops), closed rooms in which AI agents run code (Sandboxes) and a router. [Grid](https://www.baseten.co/products/grid/), a control layer for a company's coding agents, still has a waiting list. It bought Parsed and Blaxel and hired the team behind Inferless.
 
 ## Software stack
 
@@ -63,7 +63,7 @@ Only techniques Baseten has documented appear here.
 | [2.6 Quantization](../../part-2-techniques/cards/2.06-quantization.md) | 4-bit formats made in-house | Listed among several changes in the same GLM-5.2 post | D |
 | [2.16 AI-written kernels](../../part-2-techniques/cards/2.16-ai-written-inference.md) | Agents write GPU code used in production | Time for each step of a picture down 42.3% on Qwen-Image and 15.2% on FLUX.2; tokens a second up 5.5% on MiniMax M3 ([August 2026](https://www.baseten.co/blog/agentic-kernels-in-production/)) | D |
 
-Conditions are missing for most of these. Baseten also publishes limits. Its [stack guide](https://www.baseten.co/resources/guide/the-baseten-inference-stack/) says speculation is switched off when servers are busy. Another post says that [EAGLE guessers](https://www.baseten.co/blog/how-to-train-custom-eagle-3-heads-for-speculative-decoding) typically see 1.5 to 2.5 times lower latency in production, against the 4 to 6 times that papers report.
+Conditions are missing for most of these. Baseten also publishes limits: its [stack guide](https://www.baseten.co/resources/guide/the-baseten-inference-stack/) says speculation is switched off when servers are busy. Another post says that [EAGLE guessers](https://www.baseten.co/blog/how-to-train-custom-eagle-3-heads-for-speculative-decoding) typically see 1.5 to 2.5 times lower latency in production, against the 4 to 6 times that papers report.
 
 ## The insight behind the company
 
@@ -114,9 +114,7 @@ Zed then chose Baseten. The [listed changes](https://www.baseten.co/resources/cu
 
 **Figure 6. Zed confirms the targets were met; the multiples come from Baseten.** Source: Zed, 13 February 2025; Baseten, 25 July 2025, grade D.
 
-**Checking the arithmetic.** 3.6 times the throughput means the same traffic needs 1 ÷ 3.6 = 28% of the GPUs, if load is steady. Milliseconds, GPU type and price were not published.
-
-**The other lesson.** Baseten says the switch took less than a day with no code changes. That ease would also let the customer leave.
+**Checking the arithmetic.** 3.6 times the throughput means the same traffic needs 1 ÷ 3.6 = 28% of the GPUs, if load is steady. Milliseconds, GPU type and price were not published. The switch took less than a day, says Baseten. That ease would also let the customer leave.
 
 ## Customers
 
@@ -128,7 +126,7 @@ Zed then chose Baseten. The [listed changes](https://www.baseten.co/resources/cu
 | Named in the customer's legal list of suppliers | 94 companies in [one index](https://thirdpartyindex.com/vendors/baseten), more than at the other hosts here, among them HubSpot, Datadog, Zendesk, Vercel and Cursor |
 | Named by Baseten only | [Cognition and Coinbase](https://www.baseten.co/blog/announcing-our-series-g/), [Clay](https://www.baseten.co/blog/announcing-baseten-s-300m-series-e/) |
 
-Harvey [also works with Fireworks](https://harvey.ai/blog/post-training-update-harvey-tenet). Two providers at once are common, and that limits either one's pricing power.
+Harvey [also works with Fireworks](https://harvey.ai/blog/post-training-update-harvey-tenet). Many customers use two hosts, and that limits what either can charge.
 
 ## Pricing
 
@@ -136,7 +134,7 @@ Harvey [also works with Fireworks](https://harvey.ai/blog/post-training-update-h
 
 **Figure 7. Baseten lists a B300 at $15.00 an hour; one three-year order works out at about $4.52 if every hour is billed.** Source: provider price pages, 29 and 30 December 2026; WhiteFiber filing, August 2026; `data/gpu_prices.csv`.
 
-The two prices are for different things: a three-year order for 1,392 chips, or by the minute with software, support and idle time included. For comparison, a B300 without a contract costs $5.62 to $18.80 an hour at 28 sellers, $9.25 in the middle ([page 4.3.6](deepinfra.md)). None of these gaps is a margin. A margin must come from keeping rented chips busy.
+The two prices are for different things: a three-year order for 1,392 chips, or by the minute with software and support. Without a contract a B300 costs $5.62 to $18.80 an hour at 28 sellers, $9.25 in the middle ([page 4.3.6](deepinfra.md)). None of these gaps is a margin.
 
 Modal bills processor and memory on top. For the same whole machine with an H100 it asks $5.61 and Baseten $6.50, a gap of 14% and not of 34%.
 
@@ -161,7 +159,7 @@ We found **no revenue figure in dollars** published by Baseten.
 | Tripled since June | Run rate; no base given | June to December 2026 | Company release | D |
 | Customers' spending above 400% of a year earlier | Net dollar retention | Year to December 2026 | Company release | D |
 
-Some sites multiply these numbers into a December figure. We do not, because no June figure was disclosed. Neither were gross margin and profit.
+Some sites multiply these numbers into a December figure. We do not, because no June figure was disclosed. Margin and profit are not public either.
 
 ## Compute
 
@@ -170,7 +168,7 @@ Baseten rents. Its own guide says GPUs must be reserved from clouds in blocks, f
 - **WhiteFiber:** 1,392 NVIDIA B300 GPUs for 36 months, about $165.2M ([10-Q, August 2026](https://www.sec.gov/Archives/edgar/data/2042022/000121390026088026/ea0300877-10q_whitefiber.htm), grade A). That works out at $4.52 per GPU-hour.
 - **ChronoScale:** about 4 megawatts for three years, subject to financing ([10-Q, October 2026](https://www.sec.gov/Archives/edgar/data/1549084/000162828026065876/chrn-20260831.htm), grade A).
 
-Long orders secure supply while GPU rents rise, and become a burden if demand slows. Baseten is said to think about GPUs of its own ([a site relaying Bloomberg](https://finance.biggo.com/news/ae91b721-71e7-4269-93dd-43a9b0b59741), grade E).
+Long orders secure supply, and become a burden if demand slows. Baseten is said to think about GPUs of its own ([a site relaying Bloomberg](https://finance.biggo.com/news/ae91b721-71e7-4269-93dd-43a9b0b59741), grade E).
 
 ## Competitors
 
@@ -184,7 +182,9 @@ Long orders secure supply while GPU rents rise, and become a burden if demand sl
 
 **Why customers leave.** We found no named customer who has said it left. [Runpod](https://docs.runpod.io/migrate/baseten.md) and [fal](https://fal.ai/docs/documentation/development/migrate-from-baseten.md) print guides for moving off Baseten.
 
-**Reliability.** Baseten advertises [99.99% uptime](https://www.baseten.co/blog/how-we-built-multi-cloud-capacity-management/). Its [status page](https://status.baseten.co/history) lists 64 incidents from July to 21 December 2026: 1 critical, 14 major and 49 minor. The critical one took every shared model API down for 21 minutes on 11 November. Rivals' numbers do not help: from October to December one posted none and another 189, because each decides what to report (`data/calc/status_pages.csv`).
+**Reliability.** Baseten advertises [99.99% uptime](https://www.baseten.co/blog/how-we-built-multi-cloud-capacity-management/). Its [status page](https://status.baseten.co/history) lists 64 incidents from July to 21 December 2026, 15 of them major or critical. One took every shared model API down for 21 minutes on 11 November. Rivals count by other rules (`data/calc/status_pages.csv`).
+
+**Security.** In July 2026 the security firm Strix, a possible customer, [found a key](https://www.strix.ai/blog/baseten-harbor-github-pat-takeover) of 2023 in a public program file. It gave full rights to Baseten's main code. The hole was closed within a day. We found no public word on whether others had used the key (grade C).
 
 ## Advantage test
 
@@ -223,6 +223,7 @@ The nearest semiconductor comparison is an outsourced assembly and test company 
 - [Speculative decoding](../../part-2-techniques/cards/2.07-speculative-decoding.md)
 - [vLLM](../../part-3-frameworks/deep-dives/3.01-vllm.md) and [TensorRT-LLM](../../part-3-frameworks/deep-dives/3.03-tensorrt-llm.md), engines that it builds on
 - [Fireworks AI](fireworks-ai.md), [Together AI](together-ai.md), [Modal](modal.md), [DeepInfra](deepinfra.md)
+- [Baseten, Fireworks and Together compared](../comparisons/01-baseten-fireworks-together.md)
 - [DeepSeek's inference system](../../part-2-techniques/case-studies/02-deepseek-inference-system.md), for unit costs at full load
 
 ## Sources
