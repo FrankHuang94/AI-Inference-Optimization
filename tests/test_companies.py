@@ -5,7 +5,8 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGES = {"baseten": "baseten", "fireworks_ai": "fireworks-ai", "together_ai": "together-ai", "modal": "modal", "fal": "fal", "deepinfra": "deepinfra", "inferact": "inferact", "radixark": "radixark", "tensormesh": "tensormesh"}
+PAGES = {"baseten": "baseten", "fireworks_ai": "fireworks-ai", "together_ai": "together-ai", "modal": "modal", "fal": "fal", "deepinfra": "deepinfra", "inferact": "inferact", "radixark": "radixark", "tensormesh": "tensormesh",
+         "openrouter": "openrouter"}
 ROW = re.compile(r"^\| (Speed or cost lead|Workflow lock-in|Influence over open source|Access to chips|Customer relationships|Proprietary workload data|Talent|Neutrality|Access to capital) \| (\d) \|", re.M)
 
 
@@ -41,7 +42,7 @@ class Companies(unittest.TestCase):
     def test_every_table_behind_a_page_is_named_somewhere(self):
         text = "\n".join(p.read_text(encoding="utf-8") for d in ("docs", "scripts", "tests", "labs") for p in (ROOT / d).rglob("*") if p.suffix in (".md", ".py", ".html") and "interactive" not in p.parts[-2:])
         for p in sorted((ROOT / "data/calc").glob("*.csv")):
-            self.assertIn(p.name, text, f"{p.name} is named by no page and no script")
+            self.assertTrue(p.name in text, f"{p.name} is named by no page and no script")
 
     def test_counts_on_the_pages_are_those_of_the_tables(self):
         page = lambda n: (ROOT / f"docs/part-4-companies/{n}").read_text(encoding="utf-8")

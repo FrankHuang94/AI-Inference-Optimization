@@ -53,7 +53,7 @@ Even *training* follows one list. Baseten and Fireworks sell it for three models
 
 Baseten leads the first test, Together the last two, by little. On hard questions a gap below about four points [means nothing certain](../../part-2-techniques/case-studies/10-same-model-different-answers.md). With orders to tools all three are above the maker's own 97.2%. The one large gap is in the first test: Fireworks took about six times as long as Baseten for a typical short answer. That is one model in one test.
 
-**Trust.** A customer hands over prompts, data and sometimes a model.
+**Trust.** A customer hands over prompts, data and sometimes a model. (Rows: `data/calc/host_security.csv`.)
 
 | Host | What happened in 2026 | Was customer data taken? |
 |---|---|---|

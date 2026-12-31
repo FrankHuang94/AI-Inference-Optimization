@@ -69,7 +69,7 @@ Conditions are missing for most of these. Baseten also publishes limits: its [st
 
 **Treat every cloud as one pool.** GPUs were scarce in 2024, and no single supplier was enough. Baseten built software that spreads a customer's model across [more than 20 clouds](https://www.baseten.co/blog/how-we-secure-100-clusters-across-20-clouds/) and moves it when capacity runs short. That let Baseten grow without owning data centers.
 
-The second insight was commercial. Many customers want engineers, not only software, and Baseten sends its own.
+Many customers want engineers, not only software, and Baseten sends its own.
 
 ## Contributions to open source
 
@@ -178,7 +178,7 @@ Long orders secure supply, and become a burden if demand slows. Baseten is said 
 | [Together AI](together-ai.md) | Lower GPU list prices; publishes its own research | Hands-on engineers |
 | [Modal](modal.md) | Any code, not only models; no contract | One price for the whole machine; can run in the customer's own cloud |
 | Big clouds | Existing contracts and data | Speed, and freedom to use many clouds. Microsoft [sells models served by Baseten](https://www.baseten.co/blog/baseten-is-now-available-on-microsoft-foundry/) since November 2026 |
-| Do it yourself with vLLM | No markup | Skills and time |
+| Do it yourself with vLLM | No markup | Skills, time |
 
 **Why customers leave.** We found no named customer who has said it left. [Runpod](https://docs.runpod.io/migrate/baseten.md) and [fal](https://fal.ai/docs/documentation/development/migrate-from-baseten.md) print guides for moving off Baseten.
 

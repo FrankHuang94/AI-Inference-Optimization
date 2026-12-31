@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 448" width="960" height="448" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">A closed engine on many kinds of rented chips</title>
+<desc id="d">Private: SiliconLLM, planner, TokenPlus. Open source: OneDiff, BizyAir, Mooncake. Rented: NVIDIA, Huawei Ascend, Moore Threads, MetaX, Alibaba.</desc>
+<defs></defs>
+<rect width="960" height="448" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >A closed engine on many kinds of rented chips</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Only parts that the company or a partner has documented</text>
+<rect x="28.0" y="80.0" width="904.0" height="40.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="480.0" y="104.5" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Customers: phone companies, toy and car makers, 716,000 paying users of tokens in 2025</text>
+<rect x="28.0" y="132.0" width="904.0" height="88.1" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<text x="44.0" y="172.1" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Private</text>
+<text x="44.0" y="190.1" font-size="12" fill="#555555" text-anchor="start" >own code</text>
+<rect x="182.0" y="144.0" width="241.3" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="302.7" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >SiliconLLM</text>
+<text x="302.7" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >engine, with versions for Ascend chips</text>
+<text x="302.7" y="197.6" font-size="12" fill="#555555" text-anchor="middle" >and for split serving</text>
+<rect x="432.3" y="144.0" width="241.3" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="553.0" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Planner</text>
+<text x="553.0" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >spreads work over chips of many</text>
+<text x="553.0" y="197.6" font-size="12" fill="#555555" text-anchor="middle" >makers</text>
+<rect x="682.7" y="144.0" width="241.3" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="803.3" y="170.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >TokenPlus</text>
+<text x="803.3" y="189.7" font-size="12" fill="#555555" text-anchor="middle" >gateway to other sellers</text>
+<rect x="28.0" y="232.1" width="904.0" height="72.2" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.5" ></rect>
+<text x="44.0" y="264.2" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Open source</text>
+<text x="44.0" y="282.2" font-size="12" fill="#555555" text-anchor="start" >anyone can use it</text>
+<rect x="182.0" y="244.1" width="366.5" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="365.2" y="262.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >OneDiff, BizyAir</text>
+<text x="365.2" y="281.8" font-size="12" fill="#555555" text-anchor="middle" >picture models; no longer cared for</text>
+<rect x="557.5" y="244.1" width="366.5" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="740.8" y="262.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Mooncake</text>
+<text x="740.8" y="281.8" font-size="12" fill="#555555" text-anchor="middle" >store for notes, by Moonshot; used in a test</text>
+<rect x="28.0" y="316.3" width="904.0" height="72.2" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.5" ></rect>
+<text x="44.0" y="348.4" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Rented</text>
+<text x="44.0" y="366.4" font-size="12" fill="#555555" text-anchor="start" >paid to others</text>
+<rect x="182.0" y="328.3" width="178.8" height="48.2" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="271.4" y="346.7" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >NVIDIA</text>
+<text x="271.4" y="366.0" font-size="12" fill="#555555" text-anchor="middle" >H100, H200</text>
+<rect x="369.8" y="328.3" width="178.8" height="48.2" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="459.1" y="346.7" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Huawei Ascend</text>
+<text x="459.1" y="366.0" font-size="12" fill="#555555" text-anchor="middle" >supplier and shareholder</text>
+<rect x="557.5" y="328.3" width="178.8" height="48.2" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="646.9" y="346.7" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Moore Threads, MetaX</text>
+<text x="646.9" y="366.0" font-size="12" fill="#555555" text-anchor="middle" >Chinese chips</text>
+<rect x="745.2" y="328.3" width="178.8" height="48.2" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="834.6" y="346.7" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Alibaba</text>
+<text x="834.6" y="366.0" font-size="12" fill="#555555" text-anchor="middle" >supplier and shareholder</text>
+<text x="28.0" y="436.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: draft prospectus of 30 June 2026; company posts, 2024 to 2026.</text>
+</svg>

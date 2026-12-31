@@ -1,0 +1,40 @@
+company_id,key,label,value,unit,date,source_url,evidence,notes
+openrouter,rule,first word (typical),1007;837,milliseconds; old and new rule,2026-10-28,https://openrouter.ai/blog/announcements/how-we-rebuilt-provider-routing/,C,"One week, 24 million requests split between the old and the new rule, open models"
+openrouter,rule,first word (slowest 5%),4600;3700,milliseconds; old and new rule,2026-10-28,https://openrouter.ai/blog/announcements/how-we-rebuilt-provider-routing/,C,
+openrouter,rule,refused at least once,7.1;3.8,percent of requests; old and new rule,2026-10-28,https://openrouter.ai/blog/announcements/how-we-rebuilt-provider-routing/,C,
+openrouter,rule,cost of a request,100;106,index; old and new rule,2026-10-28,https://openrouter.ai/blog/announcements/how-we-rebuilt-provider-routing/,C,
+openrouter,growth,paid tokens,52,times; week of 5 January to week of 23 November 2026,2026-12,https://openrouter.ai/state-of-ai,C,
+openrouter,growth,paid spending,8.4,times; week of 5 January to week of 23 November 2026,2026-12,https://openrouter.ai/state-of-ai,C,
+openrouter,growth,price of a token,0.16,times; week of 5 January to week of 23 November 2026,2026-12,https://openrouter.ai/state-of-ai,C,Down by 84%
+openrouter,sellers,store no prompts,61,sellers by their own word,2026-12-31,https://openrouter.ai/providers,A,Our count of the public list
+openrouter,sellers,for a limited time,11,sellers by their own word,2026-12-31,https://openrouter.ai/providers,A,
+openrouter,sellers,keep prompts,28,sellers by their own word,2026-12-31,https://openrouter.ai/providers,A,
+openrouter,sellers,not known,9,sellers by their own word,2026-12-31,https://openrouter.ai/providers,A,
+siliconflow,revenue_2025,software at the customer's site,26.069,"million yuan, recognized, audited",2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,
+siliconflow,revenue_2025,reserved machines,15.0,"million yuan, recognized, audited",2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,
+siliconflow,revenue_2025,shared tokens,14.3,"million yuan, recognized, audited",2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,
+siliconflow,computing_2025,served paying customers,59.6,million yuan,2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,86.9% of the cost of revenue of 68.632 million yuan
+siliconflow,computing_2025,given away,54.213,million yuan,2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,"Free computing for new users, booked as marketing"
+siliconflow,computing_2025,research,45.241,million yuan,2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,
+siliconflow,margin,Installed software,92.4;82.5,percent of revenue in 2024; 2025,2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,
+siliconflow,margin,Tokens and reserved machines,-271.6;-119.0,percent of revenue in 2024; 2025,2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,
+siliconflow,margin,Whole company,39.4;-24.0,percent of revenue in 2024; 2025,2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,
+siliconflow,ascend,20.2,1943;1.27;1.47,"tokens a second for each chip; rent in yuan for a million written tokens, low and high; label: tokens a second for each user",2025-06-15,https://arxiv.org/abs/2506.12708,B,"DeepSeek R1, 8 bits, prompts of 4,096 tokens, answers of 256; 49.4, 24.6 and 14.9 ms for each token. Rent of late 2026: 8.9 to 10.3 yuan a chip-hour (SMM, grade E)"
+siliconflow,ascend,40.7,974;2.5;2.9,"tokens a second for each chip; rent in yuan for a million written tokens, low and high; label: tokens a second for each user",2025-06-15,https://arxiv.org/abs/2506.12708,B,"DeepSeek R1, 8 bits, prompts of 4,096 tokens, answers of 256; 49.4, 24.6 and 14.9 ms for each token. Rent of late 2026: 8.9 to 10.3 yuan a chip-hour (SMM, grade E)"
+siliconflow,ascend,67.1,538;4.6;5.3,"tokens a second for each chip; rent in yuan for a million written tokens, low and high; label: tokens a second for each user",2025-06-15,https://arxiv.org/abs/2506.12708,B,"DeepSeek R1, 8 bits, prompts of 4,096 tokens, answers of 256; 49.4, 24.6 and 14.9 ms for each token. Rent of late 2026: 8.9 to 10.3 yuan a chip-hour (SMM, grade E)"
+siliconflow,caict,DeepSeek V4 Pro,64.18;1 of 7;98.3;6 of 7,tokens a second; place; percent of calls that worked; place,2026-08,https://www.caict.ac.cn/kxyj/qwfb/ztbg/202610/P020261023366841562136.pdf,A,"August 2026, short questions, streaming, sellers of the same model"
+siliconflow,caict,Qwen3.5-397B,104.34;2 of 3;96.0;3 of 3,tokens a second; place; percent of calls that worked; place,2026-08,https://www.caict.ac.cn/kxyj/qwfb/ztbg/202610/P020261023366841562136.pdf,A,"August 2026, short questions, streaming, sellers of the same model"
+siliconflow,caict,GLM-5.1,62.54;2 of 4;99.9;shared 1 of 4,tokens a second; place; percent of calls that worked; place,2026-08,https://www.caict.ac.cn/kxyj/qwfb/ztbg/202610/P020261023366841562136.pdf,A,"August 2026, short questions, streaming, sellers of the same model"
+siliconflow,caict,Kimi K2.6,43.49;5 of 5;99.9;shared 2 of 5,tokens a second; place; percent of calls that worked; place,2026-08,https://www.caict.ac.cn/kxyj/qwfb/ztbg/202610/P020261023366841562136.pdf,A,"August 2026, short questions, streaming, sellers of the same model"
+litellm,october_attack,Administrator's key in a public file,2026-05-27 18:53,"time, UTC",2026-10-23,https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain,C,
+litellm,october_attack,Key used by the attacker,2026-10-10 21:13,"time, UTC",2026-10-23,https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain,C,136 days later
+litellm,october_attack,Poisoned package 1.107.0 on PyPI,2026-10-21 11:39,"time, UTC",2026-10-23,https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain,C,
+litellm,october_attack,An outsider reports it,2026-10-21 12:06,"time, UTC",2026-10-23,https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain,C,27 minutes
+litellm,october_attack,The company begins to act,2026-10-21 13:02,"time, UTC",2026-10-23,https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain,C,
+litellm,october_attack,Off PyPI,2026-10-21 13:23,"time, UTC",2026-10-23,https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain,C,103 minutes online
+litellm,october_attack,Container images off,2026-10-21 14:20,"time, UTC",2026-10-23,https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain,C,153 minutes online
+vercel,shares,"Open-weight models, share of tokens",7;62,percent; December 2025 and November 2026,2026-12-09,https://vercel.com/blog/the-state-of-production-ai-in-2026,C,peak above 75 in September
+vercel,shares,"Anthropic, share of spending",69;40,percent; December 2025 and November 2026,2026-12-09,https://vercel.com/blog/the-state-of-production-ai-in-2026,C,its spending grew 8 times
+vercel,shares,"OpenAI, share of spending",9;13,percent; December 2025 and November 2026,2026-12-09,https://vercel.com/blog/the-state-of-production-ai-in-2026,C,
+vercel,shares,"Google, share of spending",14;8,percent; December 2025 and November 2026,2026-12-09,https://vercel.com/blog/the-state-of-production-ai-in-2026,C,
+vercel,shares,"Z.ai and Moonshot, share of spending",2;25,percent; December 2025 and November 2026,2026-12-09,https://vercel.com/blog/the-state-of-production-ai-in-2026,C,"""under 2%"" at the start"

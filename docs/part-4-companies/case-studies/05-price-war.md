@@ -1,0 +1,105 @@
+# A price war
+
+**Type:** business case 4.6.5 · **Checked:** 2026-12-31 · **Question:** what happens to companies when dozens of them sell the same open model? · **Reading time:** 7 minutes
+
+## The short version
+
+- **Of fourteen sellers of 2023, three still do the same thing on their own:** Fireworks, Together and DeepInfra. Six were bought or emptied by a license, two left the trade.
+- **We found nobody who names the price as the reason.** The cheapest seller lives, and so does the dearest.
+- **One set of books shows the cost.** A Chinese maker kept 31% of its sales in 2023. After the price cuts of 2024 it lost 12%. It took a year to come back.
+- **The newest round is the largest:** 48 sellers of one model in December 2026, at prices that lie 44 times apart.
+- **The price list does not decide who earns. The chip does.** By our calculation one full hour of a newer chip brings $17 at the maker's price, and an older one $2, at the same speed for the user.
+
+(Conflict note: Anthropic made the author of this page. Its own models are closed and are not part of this price war. It shares investors with several of the sellers named here.)
+
+## What happened
+
+**Round one, December 2023.** On 11 December the French firm Mistral presented its open model Mixtral. A week later eight sellers offered it, from $1.96 for a million written tokens down to nothing ([page 4.0](../4.00-history.md) has the chart). We looked up what became of them, and of everybody else on three lists who sold the largest Llama 2 model to the public in those months.
+
+![Fourteen sellers by what became of them. Independent and still selling others' models: Fireworks, Together, DeepInfra. Maker that now also sells others' models: Mistral. Part of a cloud: Amazon Bedrock. Bought or emptied by a license: Groq, Lepton, OctoAI, Replicate, MosaicML, OpenRouter. Left: Perplexity, Anyscale. No sign of life: neets.ai.](../../assets/svg/pricewar-sellers.svg)
+
+**Figure 1. NVIDIA alone took three of the fourteen.** Source: `data/calc/price_war_sellers.csv`, from three lists of October 2023 to January 2024.
+
+The three that remain raised $3.1 billion after that week. Fireworks added training, Together clusters of chips, DeepInfra machines of its own. The goods of 2023 are gone. Nobody sells the two models on the marketplace OpenRouter any more.
+
+**Round two, China, May 2024.** On 6 May the maker DeepSeek asked 1 yuan for a million tokens read, about 14 cents. Within sixteen days Zhipu cut a price by 80%, Alibaba Cloud one by 97%, and Baidu, Tencent and iFlytek gave small models away ([press](https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray), grade E). One firm refused. 01.AI stayed at 20 yuan. By the next winter it had stopped training large models. So keeping the price was no shelter either.
+
+![Bar chart of the gross margin of Zhipu's interface business: 76.1% in 2022, 31.0% in 2023, 28.6% in the first half of 2024, minus 11.7% in the second half, minus 0.4% in the first half of 2025, 22.4% in the second half and 24.6% in the first half of 2026.](../../assets/charts/pricewar-margin.svg)
+
+**Figure 2. The best public record of what a price war costs.** Source: [prospectus](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000017.pdf) and [annual results](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033101549.pdf) of Zhipu, today Z.ai, 2025 and 2026, grade A.
+
+The company names the reason itself. It ["continued to lower service prices strategically"](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000017.pdf). For the way back it names better software for running the models, larger scale, and higher prices.
+
+**Round three, December 2026.** On 14 December DeepSeek published a new version of its small model, V4.1 Flash 1214. Seventeen days later 48 sellers offered it.
+
+![Dot chart of 71 offers of one model. Baidu is cheapest at 0.04 cents for an agent's call, Inferact's fast lane dearest at 1.85 cents and 791 tokens a second. The largest dots, Together's spare capacity and Morph, lie between 0.1 and 0.25 cents. The maker asks 0.43 cents in its dear hours.](../../assets/charts/pricewar-offers.svg)
+
+**Figure 3. Most of the crowd undercuts the maker.** Source: [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), 31 December 2026, `data/calc/price_round_offers.csv`.
+
+## The numbers
+
+| | December 2023, Mixtral | December 2026, V4.1 Flash 1214 |
+|---|---|---|
+| Sellers found | 8 after a week | 48 after 17 days |
+| Dearest divided by cheapest | 7.3, for written tokens, free offer left out | 44 for an agent's call; 22 without the fast lanes |
+| Who undercuts the maker | All seven others | 55 of 71 offers in its dear hours, 43 in its cheap ones |
+| Discounts | One seller gave it away | 13 offers, 20% to 80% off |
+
+Half of all requests go to offers at 0.14 cents a call or less. The dearest quarter gets 3.5%. For 30 of the 71 offers the seller does not say in which number format the model runs.
+
+![Line chart of the middle price of three open models from October to December 2026, first week 100. GLM-5.3-Flash falls to 86, V4.1 Flash to 73, V4.1 Flash 1017 to 51.](../../assets/charts/pricewar-weekly.svg)
+
+**Figure 4. A new model starts at the maker's price and slides.** Source: price histories on OpenRouter, October to December 2026, `data/calc/price_weekly.csv`.
+
+## Checking the arithmetic
+
+**Can anybody earn at these prices?** We put three public things together. The first is the list price of each of the 72 offers on the shelf that morning, with or without traffic. The second is the work of a chip in the benchmark [InferenceX](https://inferencex.semianalysis.com), with recorded coding sessions and the free engine vLLM. The third is the rent of the chip at one seller, [DeepInfra](../deep-dives/deepinfra.md).
+
+![Two bar charts of the income of one full chip-hour at 72 offers. On a B200, rented at $4.89, 70 offers bring more than the rent, and the maker's price brings $17.25. On an H200, rented at $3.49, only 15 do, and the maker's price brings $2.02.](../../assets/charts/pricewar-income.svg)
+
+**Figure 5. At the same price and the same speed for the user the newer chip earns eight times as much.** Source: our calculation, `scripts/calc/price_war.py`, December 2026.
+
+| One hour, about 190 tokens a second for each user | B200 | H200 |
+|---|---|---|
+| Tokens handled in a second, cached ones included | 374,000 | 57,000 |
+| Income at the maker's price in its cheap hours | $17.25 | $2.02 |
+| Rent | $4.89 | $3.49 |
+| Share of the hour in which the chip must be busy | 28% | More than 100% |
+
+The newer chip costs 1.4 times as much to rent and does 6.6 times the work. It can calculate with 4-bit numbers, and the older one cannot.
+
+**What the sum leaves out:** idle hours, staff, network, failed requests, discounts and the fee of the marketplace. The test keeps the chip full all the time and has more cached text than real traffic. And the older chip was probably tuned less. So $17 is no profit. But the order of size stands: a seller with full new chips can earn at prices that ruin a seller with old or idle ones.
+
+That also helps to explain the lowest prices. An offer that looks absurd may come from a chip that would otherwise stand idle. Together calls its largest offer "spot", which means spare capacity.
+
+## What was not disclosed
+
+- The cost of a token at any American seller. None has published one.
+- Why Anyscale and Perplexity stopped. Neither named the price.
+- How long the discounts run, and which offers lose money on purpose.
+- Who gave up selling the older models. The marketplace prints no list of leavers.
+
+## The lesson
+
+**Those who lasted had something beside the token.** That is our reading of Figure 1. Fireworks trains models, Together rents out clusters, DeepInfra owns its machines. It is no law. Groq had chips of its own and was emptied by a license all the same.
+
+The second lesson is about time. In 2023 a seller won with a better price list. In 2026 it wins with the newest chip, a good engine and a full house. All three must be won again with each new generation.
+
+The nearest semiconductor comparison is memory chips. Many factories make the same good, prices fall below cost in bad years, and the maker with the newest plant survives. The comparison breaks on the way in. A memory plant costs billions and takes years. A seller of tokens can rent the newest chip tomorrow, and leave it again next month.
+
+## Related pages
+
+- [How the industry formed](../4.00-history.md), with the price chart of 2023
+- [OpenRouter](../deep-dives/openrouter.md), the shop in which the third round takes place
+- [DeepInfra](../deep-dives/deepinfra.md) and [Baseten, Fireworks and Together compared](../comparisons/01-baseten-fireworks-together.md)
+- [SiliconFlow](../deep-dives/siliconflow.md), a token seller with public books
+
+## Sources
+
+- [A] Zhipu, prospectus (2025-12-30), pages 254 to 266. <https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000017.pdf>
+- [A] Zhipu, annual results (2026-03-31). <https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033101549.pdf>
+- [A] OpenRouter, page of the model (2026-12-31). <https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214>
+- [A] InferenceX, runs of 12 and 17 December 2026; rows in `data/curves.csv`. <https://inferencex.semianalysis.com>
+- [E] SemiAnalysis (2023-12-18). Prices of Mixtral. <https://newsletter.semianalysis.com/p/inference-race-to-the-bottom-make>
+- [E] KrASIA (2024-05). The price cuts in China. <https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray>
+- The fourteen sellers, with a link for each: `data/calc/price_war_sellers.csv`
