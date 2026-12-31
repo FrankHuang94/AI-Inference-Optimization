@@ -27,91 +27,91 @@ Words are visible prose and tables, without code, captions or the Sources list (
 
 | Page | Words | Target | Pictures | Minimum |
 |---|---|---|---|---|
-| 0.1 One-page map | 1,263 | 1,500 | 4 | 4 |
-| 0.2 Life of one request | 1,573 | 2,000 | 4 | 4 |
-| 0.3 Reading a performance claim | 1,734 | 2,000 | 5 | 4 |
-| 1.1 Prefill and decode | 1,572 | 1,900 | 5 | 4 |
-| 1.2 Roofline | 1,643 | 1,900 | 4 | 4 |
-| 1.3 KV cache | 1,519 | 1,900 | 6 | 4 |
-| 1.4 Batching | 1,431 | 1,900 | 5 | 4 |
-| 1.5 Workloads | 1,409 | 1,900 | 5 | 4 |
-| 2.0 History | 4,210 | 4,500 | 8 | 8 |
-| 2.1 Kernels and compilers | 2,523 | 2,800 | 11 | 8 |
-| 2.2 Efficient attention | 2,455 | 2,800 | 12 | 8 |
-| 2.3 Prefix caching | 2,597 | 2,800 | 10 | 8 |
-| 2.4 KV cache compression | 2,474 | 2,800 | 12 | 8 |
-| 2.5 KV cache offloading | 2,641 | 2,800 | 9 | 8 |
-| 2.6 Quantization | 2,480 | 2,800 | 12 | 8 |
-| 2.7 Speculative decoding | 2,636 | 2,800 | 13 | 8 |
-| 2.8 Splitting prefill from decode | 2,706 | 2,800 | 10 | 8 |
-| 2.9 Serving expert models | 2,596 | 2,800 | 12 | 8 |
-| 2.10 Parallelism and racks | 2,505 | 2,800 | 13 | 8 |
-| 2.11 Scheduling and cache-aware routing | 2,641 | 2,800 | 11 | 8 |
-| 2.12 Model routing and cascades | 2,525 | 2,800 | 12 | 8 |
-| 2.13 Pruning and distillation | 2,575 | 2,800 | 13 | 8 |
-| 2.14 Pictures, video and voice | 2,565 | 2,800 | 12 | 8 |
-| 2.15 Structured output and agents | 2,611 | 2,800 | 11 | 8 |
-| 2.16 AI-written inference code | 2,551 | 2,800 | 12 | 8 |
-| 2.17 How techniques combine | 2,762 | 3,000 | 6 | 6 |
-| 2.18.1 Shrinking attention memory | 1,112 | 1,200 | 5 | 5 |
-| 2.18.2 Continuous batching | 1,073 | 1,200 | 6 | 5 |
+| 0.1 One-page map | 1,315 | 1,500 | 4 | 4 |
+| 0.2 Life of one request | 1,579 | 2,000 | 4 | 4 |
+| 0.3 Reading a performance claim | 1,772 | 2,000 | 5 | 4 |
+| 1.1 Prefill and decode | 1,639 | 1,900 | 5 | 4 |
+| 1.2 Roofline | 1,646 | 1,900 | 4 | 4 |
+| 1.3 KV cache | 1,534 | 1,900 | 6 | 4 |
+| 1.4 Batching | 1,464 | 1,900 | 5 | 4 |
+| 1.5 Workloads | 1,472 | 1,900 | 5 | 4 |
+| 2.0 History | 4,365 | 4,500 | 8 | 8 |
+| 2.1 Kernels and compilers | 2,660 | 2,800 | 11 | 8 |
+| 2.2 Efficient attention | 2,489 | 2,800 | 12 | 8 |
+| 2.3 Prefix caching | 2,676 | 2,800 | 10 | 8 |
+| 2.4 KV cache compression | 2,508 | 2,800 | 12 | 8 |
+| 2.5 KV cache offloading | 2,737 | 2,800 | 9 | 8 |
+| 2.6 Quantization | 2,542 | 2,800 | 12 | 8 |
+| 2.7 Speculative decoding | 2,715 | 2,800 | 13 | 8 |
+| 2.8 Splitting prefill from decode | 2,873 | 2,800 | 10 | 8 |
+| 2.9 Serving expert models | 2,634 | 2,800 | 12 | 8 |
+| 2.10 Parallelism and racks | 2,645 | 2,800 | 13 | 8 |
+| 2.11 Scheduling and cache-aware routing | 2,703 | 2,800 | 11 | 8 |
+| 2.12 Model routing and cascades | 2,596 | 2,800 | 12 | 8 |
+| 2.13 Pruning and distillation | 2,604 | 2,800 | 13 | 8 |
+| 2.14 Pictures, video and voice | 2,714 | 2,800 | 12 | 8 |
+| 2.15 Structured output and agents | 2,714 | 2,800 | 11 | 8 |
+| 2.16 AI-written inference code | 2,724 | 2,800 | 12 | 8 |
+| 2.17 How techniques combine | 2,917 | 3,000 | 6 | 6 |
+| 2.18.1 Shrinking attention memory | 1,115 | 1,200 | 5 | 5 |
+| 2.18.2 Continuous batching | 1,085 | 1,200 | 6 | 5 |
 | 2.18.3 FlashAttention | 1,109 | 1,200 | 6 | 5 |
-| 2.18.4 PagedAttention and vLLM | 1,074 | 1,200 | 5 | 5 |
-| 2.18.5 Speculative decoding | 1,021 | 1,200 | 5 | 5 |
+| 2.18.4 PagedAttention and vLLM | 1,097 | 1,200 | 5 | 5 |
+| 2.18.5 Speculative decoding | 1,033 | 1,200 | 5 | 5 |
 | 2.18.6 Low-precision inference | 996 | 1,200 | 6 | 5 |
-| 2.18.7 RadixAttention and cached prices | 1,043 | 1,200 | 5 | 5 |
-| 2.18.8 Splitting prefill from decode | 1,035 | 1,200 | 5 | 5 |
-| 2.18.9 The cache as the center | 1,115 | 1,200 | 5 | 5 |
-| 2.18.10 Giant expert models on a rack | 1,094 | 1,200 | 6 | 5 |
+| 2.18.7 RadixAttention and cached prices | 1,048 | 1,200 | 5 | 5 |
+| 2.18.8 Splitting prefill from decode | 1,045 | 1,200 | 5 | 5 |
+| 2.18.9 The cache as the center | 1,124 | 1,200 | 5 | 5 |
+| 2.18.10 Giant expert models on a rack | 1,106 | 1,200 | 6 | 5 |
 | 2.18.11 Reasoning models and agents | 1,128 | 1,200 | 6 | 5 |
-| 2.18.12 AI-written inference code | 1,140 | 1,200 | 6 | 5 |
-| 2.19.1 Character.AI | 1,387 | 1,500 | 5 | 5 |
-| 2.19.2 DeepSeek case study | 1,431 | 1,500 | 8 | 5 |
-| 2.19.3 Moonshot and Mooncake | 1,570 | 1,500 | 6 | 5 |
-| 2.19.4 Cursor and Fireworks | 1,354 | 1,500 | 5 | 5 |
+| 2.18.12 AI-written inference code | 1,149 | 1,200 | 6 | 5 |
+| 2.19.1 Character.AI | 1,388 | 1,500 | 5 | 5 |
+| 2.19.2 DeepSeek case study | 1,501 | 1,500 | 8 | 5 |
+| 2.19.3 Moonshot and Mooncake | 1,578 | 1,500 | 6 | 5 |
+| 2.19.4 Cursor and Fireworks | 1,377 | 1,500 | 5 | 5 |
 | 2.19.5 Prompt caching prices | 1,392 | 1,500 | 5 | 5 |
-| 2.19.6 Coding-agent traffic | 1,434 | 1,500 | 6 | 5 |
+| 2.19.6 Coding-agent traffic | 1,437 | 1,500 | 6 | 5 |
 | 2.19.7 vLLM and SGLang on a rack | 1,534 | 1,500 | 6 | 5 |
 | 2.19.8 Moving to another engine | 1,465 | 1,500 | 5 | 5 |
 | 2.19.9 When optimization goes wrong | 1,579 | 1,500 | 6 | 5 |
-| 2.19.10 Same model, different answers | 1,439 | 1,500 | 6 | 5 |
-| 3.0 History of the engines | 3,773 | 4,000 | 10 | 8 |
-| 3.1 vLLM | 2,599 | 3,000 | 14 | 8 |
-| 3.2 SGLang | 2,747 | 3,000 | 11 | 8 |
-| 3.3 TensorRT-LLM | 2,726 | 3,000 | 10 | 8 |
-| 3.4 NVIDIA Dynamo | 2,874 | 3,000 | 10 | 8 |
-| 3.5 llm-d and Kubernetes | 2,674 | 3,000 | 10 | 8 |
-| 3.6 The cache layer | 2,674 | 3,000 | 9 | 8 |
-| 3.7 llama.cpp and the local stack | 2,634 | 3,000 | 11 | 8 |
+| 2.19.10 Same model, different answers | 1,445 | 1,500 | 6 | 5 |
+| 3.0 History of the engines | 3,866 | 4,000 | 10 | 8 |
+| 3.1 vLLM | 2,950 | 3,000 | 14 | 8 |
+| 3.2 SGLang | 2,855 | 3,000 | 11 | 8 |
+| 3.3 TensorRT-LLM | 2,900 | 3,000 | 10 | 8 |
+| 3.4 NVIDIA Dynamo | 3,041 | 3,000 | 10 | 8 |
+| 3.5 llm-d and Kubernetes | 2,724 | 3,000 | 10 | 8 |
+| 3.6 The cache layer | 2,818 | 3,000 | 9 | 8 |
+| 3.7 llama.cpp and the local stack | 2,643 | 3,000 | 11 | 8 |
 | 3.8 Compilers | 1,977 | 2,000 | 5 | 5 |
 | 3.9 Kernels and kernel languages | 1,965 | 2,000 | 5 | 5 |
 | 3.10 Optimization toolkits | 1,903 | 2,000 | 6 | 5 |
 | 3.11 Orchestration and routing | 1,904 | 2,000 | 5 | 5 |
-| 3.12 Structured output and agent runtimes | 1,850 | 2,000 | 6 | 5 |
+| 3.12 Structured output and agent runtimes | 1,862 | 2,000 | 6 | 5 |
 | 3.13 Media frameworks | 1,721 | 2,000 | 6 | 5 |
-| 3.14 One framework, many chips | 1,836 | 2,000 | 5 | 5 |
+| 3.14 One framework, many chips | 1,854 | 2,000 | 5 | 5 |
 | 3.15 Framework comparison | 2,000 | 2,000 | 5 | 4 |
 | 3.16 Measuring performance | 1,799 | 2,000 | 6 | 4 |
-| 3.17 The tiny engine | 2,292 | 3,000 | 6 | 4 |
-| 3.18 Hardware | 3,682 | 4,000 | 7 | 6 |
+| 3.17 The tiny engine | 2,359 | 3,000 | 6 | 4 |
+| 3.18 Hardware | 3,700 | 4,000 | 7 | 6 |
 | 3.19.1 vLLM's redesign | 1,450 | 1,500 | 5 | 5 |
 | 3.19.2 SGLang's language | 1,305 | 1,500 | 5 | 5 |
-| 3.19.3 The end of TGI | 1,338 | 1,500 | 5 | 5 |
-| 3.19.4 NVIDIA opens its software | 1,341 | 1,500 | 5 | 5 |
+| 3.19.3 The end of TGI | 1,345 | 1,500 | 5 | 5 |
+| 3.19.4 NVIDIA opens its software | 1,361 | 1,500 | 5 | 5 |
 | 3.19.5 A new model on release day | 1,294 | 1,500 | 6 | 5 |
-| 3.19.6 AMD's software gap | 1,696 | 1,500 | 6 | 5 |
-| 4.0 How the industry formed | 3,436 | 4,000 | 10 | 8 |
-| 4.1 Market map and twelve briefs | 4,839 | 6,000 | 10 | 8 |
-| 4.2 The database | 513 | | 4 | 4 |
-| 4.3.1 Baseten | 2,122 | 1,800 | 8 | 5 |
-| 4.3.2 Fireworks AI | 1,689 | 1,800 | 10 | 5 |
-| 4.3.3 Together AI | 1,616 | 1,800 | 9 | 5 |
-| 4.3.4 Modal | 1,536 | 1,800 | 10 | 5 |
-| 4.3.5 fal | 1,518 | 1,800 | 9 | 5 |
-| 4.3.6 DeepInfra | 1,516 | 1,800 | 10 | 5 |
-| 4.3.7 Inferact | 1,574 | 1,800 | 8 | 5 |
-| 4.3.8 RadixArk | 1,506 | 1,800 | 8 | 5 |
-| 4.3.9 Tensormesh | 1,500 | 1,800 | 8 | 5 |
+| 3.19.6 AMD's software gap | 1,715 | 1,500 | 6 | 5 |
+| 4.0 How the industry formed | 4,034 | 4,000 | 10 | 8 |
+| 4.1 Market map and twelve briefs | 5,916 | 6,000 | 10 | 8 |
+| 4.2 The database | 574 | | 4 | 4 |
+| 4.3.1 Baseten | 2,298 | 1,800 | 8 | 5 |
+| 4.3.2 Fireworks AI | 2,084 | 1,800 | 10 | 5 |
+| 4.3.3 Together AI | 1,933 | 1,800 | 9 | 5 |
+| 4.3.4 Modal | 1,832 | 1,800 | 10 | 5 |
+| 4.3.5 fal | 1,757 | 1,800 | 9 | 5 |
+| 4.3.6 DeepInfra | 1,950 | 1,800 | 10 | 5 |
+| 4.3.7 Inferact | 1,887 | 1,800 | 8 | 5 |
+| 4.3.8 RadixArk | 1,731 | 1,800 | 8 | 5 |
+| 4.3.9 Tensormesh | 1,724 | 1,800 | 8 | 5 |
 
 Most pages run a tenth to a fifth below their targets. The build spec calls the word count a ceiling, so they were not padded.
 
@@ -255,30 +255,22 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 
 ## Findings that affect later sessions
 
-- **NVIDIA signed to buy Hugging Face** (2 September 2026; not closed). Affects 3.0, 3.19.3 and 4.8.
+- **NVIDIA signed to buy Hugging Face** (2 September 2026; not closed on 30 December, the European Commission has the case). Affects 4.8.
 - **Groq:** a non-exclusive license plus hiring, $17B in NVIDIA's filing. Not an acquisition. Affects 4.4 and 4.8.
-- **Qualcomm closed its purchase of Modular** (July 2026; $3.9B announced, $3.1B at closing). Modular is no longer independent, so deep dive 4.3.10 needs a new angle.
+- **Modular belongs to Qualcomm** since July 2026 ($3.9B announced, $3.1B at closing). Deep dive 4.3.10 follows it there unless the owner prefers another firm.
 - **Nscale dropped its purchase of Anyscale** (December 2026). Many sites still call it done.
-- **AMD completed its purchase of Taalas** (November 2026, press).
 - **Character.AI filed for bankruptcy** (October 2026). Its 2024 engineering post has moved to a new address on the same site, which is being sold. Case 2.19.1 links it. The link may die.
-- **SGLang 1.0** came out on 30 November 2026. **Dynamo 1.8.0** is the newest and bundles SGLang 1.0.0, TensorRT-LLM 1.4.0rc5 and vLLM 0.35.0. **TGI** is archived.
-- **vLLM moves every two weeks.** Page 3.1 is pinned to v0.36.0; the next release may switch on a new Rust front end.
-- **InferenceX publishes pages that compare speculation on and off, and engine against engine.** Best independent source found so far for Parts 2 and 3.
-
-- **NVIDIA's people work inside the rival engines:** 760 changes to vLLM and SGLang in the second half of 2026, against 7 in all of 2024 (case 3.19.4). Affects 4.3.7, 4.3.8 and the page on NVIDIA's software.
-- **Rented rooms for agents are a market of their own.** E2B names more than $100 million of yearly recurring revenue, Daytona a value of $1 billion (chapter 3.12). A candidate for 4.1 or for the wild card.
-- **Two attacks on LiteLLM in 2026** (chapter 3.11). Affects the brief on routing.
-- **Four compiler companies were bought:** OctoAI, Deci and CentML by NVIDIA, Modular by Qualcomm (chapter 3.8). Affects 4.6.
-- **OpenAI's GPT-Ada kernels** lead the best public software by 2 to 6 times on one site, by speed for each user. Nobody outside can repeat it yet. Check again before Part 3.
-- **Makers of open models now shape how others serve them.** Moonshot tests the sellers of its Kimi models, and DeepSeek opened its serving software. Affects 3.0 and Part 4.
+- **The engines move on.** Page 3.1 is pinned to vLLM 0.36.0, page 3.2 to SGLang after 1.0.0 (on the package index since 1 December 2026), page 3.4 to Dynamo 1.8.0. Session 10 should say what changed since.
+- **NVIDIA's people work inside the rival engines:** 760 changes to vLLM and SGLang in the second half of 2026, against 7 in all of 2024 (case 3.19.4). Affects 4.7 and 4.9.
+- **Rented rooms for agents are a market of their own.** E2B names a run rate of more than $100 million, Daytona a value of $1 billion (chapter 3.12). A candidate for the wild card.
+- **Eight compiler companies of our list went to chip makers** (page 4.1). Affects 4.6 and 4.8.
+- **OpenAI's GPT-Ada kernels** lead the best public software by 2 to 6 times on one site, by speed for each user. Nobody outside can repeat it yet. Check again in Session 10.
+- **Makers of open models now shape how others serve them.** Moonshot tests the sellers of its Kimi models, and DeepSeek opened its serving software. Affects 4.7.
 - **Few sellers publish both halves of a stack.** Of 120 pairs of techniques, nine have complete public numbers. Company pages should not repeat stacked totals without this warning.
-- **Agents change what matters.** 79% of tokens on one marketplace, with nine tenths reused. Cards 2.3, 2.5 and 2.11 should lead with agents.
-- **The model's maker now sets the cache format** (DeepSeek, Moonshot, Mistral). Cards 2.2, 2.4 and 2.5 share this theme; 2.17 and Part 3 should too.
-- **Cloudflare opened its engine, Infire, and will not use it for new models** (December 2026). Useful for 3.0 and Part 4.
-- **DeepSeek opened its serving software, DeepInfer** (October 2026). Affects 3.0 and possibly 3.16.
+- **Agents change what matters.** 79% of tokens on one marketplace, with nine tenths reused. Part 5 should lead with agents.
+- **Cloudflare opened its engine, Infire, and will not use it for new models** (December 2026). Useful for 4.7.
 - **InferenceX has a public interface** that returns results with settings and dates. It is the best source for matched pairs; `lab.gain_at` in `labs/prefill-decode-split` reads two curves at equal speed.
-- **Cursor belongs to SpaceX** and **OpenRouter to Stripe** since the second half of 2026. Affects Part 4.
-- **vLLM reserves two to three times the published cache size** for DeepSeek V4.1 Flash. Worth explaining in 3.1 or 3.6.
+- **Cursor belongs to SpaceX** and **OpenRouter to Stripe** since the second half of 2026. Affects 4.6 and 4.8.
 
 ## Decisions made
 
@@ -291,7 +283,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 - The overlap and clipping checks measure the saved shapes, not screen text, because screen text is wider on some machines. `tests/test_chart_checks.py` proves that they catch both faults.
 - One script per page draws all its pictures. Pages and calculations are tied together by tests.
 - Grade rule made mechanical: one or more missing test conditions drops a performance claim one grade, once.
-- The Baseten rank chart uses one measure (minutes per task) and every endpoint that had it. Company pages should pick comparisons by a stated rule.
+- Company pages are compared by one rule: `data/calc/seller_ranks.csv` (every open model with at least eight measured offers), `outside_tests.csv`, `status_pages.csv`, `company_commits.csv` and `advantage_scores.csv`.
 
 ## Weak areas and open checks
 

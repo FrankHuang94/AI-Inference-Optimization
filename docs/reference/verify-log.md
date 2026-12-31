@@ -2,7 +2,7 @@
 
 What we could not confirm, what conflicts, and what could not be opened. Newest session first.
 
-## Session 8, 30 December 2026
+## Session 8, 30 and 31 December 2026
 
 Covers the history of the industry (4.0), the market map (4.1), the database (4.2) and eight company pages (4.3.2 to 4.3.9).
 
@@ -10,12 +10,12 @@ Covers the history of the industry (4.0), the market map (4.1), the database (4.
 
 | Page | Claim | Problem | How the page handles it |
 |---|---|---|---|
-| 4.0 | 71 of 170 firms have left | We searched for leavers. For 40 firms we found no year of founding; 24 more years rest on business directories | "No survival rate", in the short version, the text and the pictures |
-| 4.0 | Entry peaked in 2023 | Young firms are unknown until they raise money | The school Y Combinator is named as a check |
+| 4.0 | 70 of 172 firms have left | We searched for leavers. 79 of 170 founding years rest on directories or the press; for Tile-AI and Systalyze we found none that a source states, and for Chutes only the start of the service | "No survival rate", in the short version, the text and the pictures; the grade of each year stands in `data/calc/company_life.csv` |
+| 4.0 | 2023 is the largest class | Young firms are unknown until they raise money | "Whether 2023 was the peak we do not know"; the school Y Combinator is named as a check |
 | 4.0 | Sale price divided by money raised | Prices are of different kinds, sums of rounds are often incomplete, three deals are open | "Read this as an order" |
 | 4.0 | Which idea made or removed which business | Few firms said so themselves | The data file marks the company's word and our reading, row by row |
 | 4.0 | Money by year | Rounds with a published amount only; some are promises | "At least"; the rule stands in `scripts/calc/industry.py` |
-| 4.1 | Margins | Nine lines from filings and releases that are cut differently | "An order and not a ranking" |
+| 4.1 | Margins | 18 lines in five groups, from filings, releases and estimates that are cut differently | "Do not rank single bars"; estimates and leaks are pale |
 | 4.1 | A shelf for notes pays from 5 to 50 uses a month | Our model from one test and two list prices | Called an example of ours, with the inputs |
 | 4.1 | Risk of becoming a commodity | Judgment | Said beside the table |
 | 4.1 | Margins of Anthropic and OpenAI | One from a filing, one leaked, and not of one kind | "Must not be ranked" |
@@ -31,12 +31,15 @@ Covers the history of the industry (4.0), the market map (4.1), the database (4.
 | 4.3.6 | Place by price | One marketplace, one evening, one kind of turn | Rule in the picture |
 | 4.3.7 | A robot's name on half of all changes | Explained by us from one change of October 2026 | The change is linked |
 | 4.3.8 | Has begun to charge for hosting | One unnamed person, January 2026 | Grade E |
-| 4.3.8 | Share of SGLang's changes | 3%, 23% or 34%, by three rules | All three stand on the page |
-| 4.3.9 | A swarm of agents, 3.4 or 1.10 times | Two sellers' test; the chip's own cache was off | Counted again by us; both figures and three conditions stand on the page |
+| 4.3.8 | Share of SGLang's changes | 2%, 23% or 34%, by three rules | All three stand on the page |
+| 4.3.9 | A swarm of agents, 3.4 or 3.7 times, and at least 1.10 | Two sellers' test, replayed at ten times the real speed; the chip's own cache was off; the new method ran out of requests | Counted again by us; the figures and the conditions stand on the page |
+| 4.3.9 | How many sellers give no discount on cached text | 12 of 17 sellers of one model *list* none; some may give one without saying so | "List no discount" |
+| 4.3.1 | About 50 commits to Dynamo | 44 of them come from one engineer with a private address; that this person still works there we could not check | Said in the table |
 
 ### Conflicts between sources
 
-- **DeepInfra's Series B:** $107M by the company, $71.5M in shares by Forge. We print the company's figure.
+- **DeepInfra's Series B:** $107M by the company, $71.5M in shares by Forge. The page prints both.
+- **Founding years:** ten firms have two years in public sources (MiniMax, MatX, Enfabrica, Brium, Not Diamond, Prime Intellect, Novita AI, Mirai, Sail Research, Nunchux). We use one and name the other in `data/calc/company_life.csv`.
 - **DeepInfra's main engine:** vLLM in a post of 29 June 2026, TensorRT-LLM in a post of 30 June. Both stand on the page.
 - **DeepInfra in Toronto:** new inference capacity (July) against "all inference in the United States" (December).
 - **Modal in February 2026:** $50M by the press, $60M already in September 2025 by its chief executive.

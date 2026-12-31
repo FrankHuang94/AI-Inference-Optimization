@@ -1,10 +1,12 @@
-"""Rebuild the contents tables in README.md and docs/README.md from data/outline.yml. --check fails if they are stale."""
+"""Rebuild the contents tables in README.md and docs/README.md from data/outline.yml, and the counts of words and pictures in PROGRESS.md. --check fails if the contents tables are stale."""
 import re
 import sys
 from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts/checks"))
+from common import FENCE, words  # noqa: E402
 o = yaml.safe_load((ROOT / "data/outline.yml").read_text())
 MARK = re.compile(r"(<!-- nav:start -->\n).*?(<!-- nav:end -->)", re.S)
 BADGE = {"sample": "sample, ready for review", "draft": "draft", "final": "finished"}
@@ -32,6 +34,18 @@ def short():
     return "\n".join(out) + "\n"
 
 
+def progress():
+    """The table "Pages against target": words and pictures counted as the checks count them. Rows are matched by the page number at their start."""
+    f = ROOT / "PROGRESS.md"; s = f.read_text(); page = {str(p["id"]): p for p in o["pages"]}; known = set(re.findall(r"^\| (\d[\d.]*) [^|]*\| [\d,]+ \|", s, re.M))
+
+    def row(m):
+        t = (ROOT / page[m[2]]["path"]).read_text()
+        pics = len(re.findall(r"!\[[^\]]*\]\([^)]*\)", t)) + sum(b[0].startswith("```mermaid") for b in FENCE.finditer(t))
+        return f"{m[1]}| {words(t):,} |{m[4]}| {pics} |"
+    f.write_text(re.sub(r"^(\| (\d[\d.]*) [^|]*)\| ([\d,]+) \|([^|]*)\| (\d+) \|", lambda m: row(m) if m[2] in page else m[0], s, flags=re.M))
+    return [i for i, p in page.items() if p["status"] != "planned" and i not in known]
+
+
 stale = []
 for f, body in [(ROOT / "README.md", short()), (ROOT / "docs/README.md", full("../"))]:
     s = f.read_text()
@@ -40,5 +54,9 @@ for f, body in [(ROOT / "README.md", short()), (ROOT / "docs/README.md", full(".
         stale.append(f.name)
         if "--check" not in sys.argv:
             f.write_text(n)
+if "--check" not in sys.argv:
+    missing = progress()
+    if missing:
+        print("  not in the table of PROGRESS.md:", ", ".join(missing))
 print("[FAIL] nav is stale: run `make nav`" if stale and "--check" in sys.argv else "[ok] nav")
 sys.exit(bool(stale) and "--check" in sys.argv)
