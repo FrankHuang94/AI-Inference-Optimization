@@ -106,6 +106,7 @@ The four samples of Session 1 were approved as the pattern on 29 December 2026: 
 - "Most" means more than half. **"Nobody", "never", "no engine", "the first" need a search and a source, or "that we found".**
 - When a claim has no newer figure, print the date beside it. Look up a missing value before you draw a conclusion around it.
 - No bars on a scale that multiplies. Use dots with an axis.
+- **Name the margin at every number:** gross, operating, or after interest, and of which period. Pieces of one dollar must add up; let the script assert it.
 
 **Comparisons**
 
@@ -122,7 +123,8 @@ The four samples of Session 1 were approved as the pattern on 29 December 2026: 
 
 - **"Since version" means the tagged code, not the release title.** Check the default in the code at both tags. Read release dates from the package index.
 - Check every link into source code by script: the file must exist at the pinned commit, and the line must show what the page says. Only programs with a row in `frameworks.csv` are checked, so give each one a row.
-- Read the author list before calling a test independent.
+- Read the author list before calling a test independent. Say which model and set-up stand behind a best value.
+- When a source has been updated, read its newest chart as well as its old text.
 - Reread a quote in its paragraph, and who wants what in it. Do not cut the half that weakens the claim.
 - **A reason for what people did or missed is our reading unless they said it.**
 - A reviewer's wording needs the source, too. A corrected sentence is a new sentence.
@@ -133,7 +135,7 @@ The four samples of Session 1 were approved as the pattern on 29 December 2026: 
 
 - Strict grading stays, even when it leaves most company claims at D. Like evidence, like score: lay the facts for all side by side first.
 - **A license with hiring is not a purchase, and a hire without a license is neither.** Count the three apart, only what is closed, from one table.
-- "Durable" needs rivals who tried and failed. No case study without a customer. The margin of one line of business is not that of the firm.
+- A grid of marks needs its rule printed on the page, and every cell must follow it. "Durable" needs rivals who tried and failed. No case study without a customer. The margin of one line of business is not that of the firm.
 - Security: search every firm by name, also in the public databases, and keep a link for each case. Count a hole for all or for nobody. Name the scale of a score.
 - Private people stay out of the data, also when a court paper names them.
 - **When Anthropic or its models took part in something on the page, say so there and name the model.** Search for every tie first: purchases, ended talks, bans, reports of holes, authors on leave.
