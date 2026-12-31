@@ -697,7 +697,7 @@ pages:
   path: docs/part-4-companies/deep-dives/modular.md
   target_words: 1800
   session: 9
-  status: draft
+  status: final
 - id: 4.3.11
   part: 4
   type: company_deep_dive
@@ -705,7 +705,7 @@ pages:
   path: docs/part-4-companies/deep-dives/gimlet-labs.md
   target_words: 1800
   session: 9
-  status: draft
+  status: final
 - id: 4.3.12
   part: 4
   type: company_deep_dive
@@ -713,7 +713,7 @@ pages:
   path: docs/part-4-companies/deep-dives/anyscale.md
   target_words: 1800
   session: 9
-  status: draft
+  status: final
 - id: 4.3.13
   part: 4
   type: company_deep_dive
@@ -721,7 +721,7 @@ pages:
   path: docs/part-4-companies/deep-dives/red-hat.md
   target_words: 1800
   session: 9
-  status: draft
+  status: final
 - id: 4.3.14
   part: 4
   type: company_deep_dive
@@ -729,7 +729,7 @@ pages:
   path: docs/part-4-companies/deep-dives/nvidia.md
   target_words: 1800
   session: 9
-  status: draft
+  status: final
 - id: 4.3.15
   part: 4
   type: company_deep_dive
@@ -737,7 +737,7 @@ pages:
   path: docs/part-4-companies/deep-dives/siliconflow.md
   target_words: 1800
   session: 9
-  status: draft
+  status: final
 - id: 4.3.16
   part: 4
   type: company_deep_dive
@@ -745,7 +745,7 @@ pages:
   path: docs/part-4-companies/deep-dives/openrouter.md
   target_words: 1800
   session: 9
-  status: draft
+  status: final
 - id: '4.4'
   part: 4
   type: profile_index
@@ -753,7 +753,7 @@ pages:
   path: docs/part-4-companies/profiles/README.md
   target_words: 600
   session: 9
-  status: draft
+  status: final
 - id: 4.4.1
   part: 4
   type: profiles
@@ -761,7 +761,7 @@ pages:
   path: docs/part-4-companies/profiles/01-chip-makers.md
   target_words: 2400
   session: 9
-  status: draft
+  status: final
 - id: 4.4.2
   part: 4
   type: profiles
@@ -769,7 +769,7 @@ pages:
   path: docs/part-4-companies/profiles/02-clouds.md
   target_words: 1800
   session: 9
-  status: draft
+  status: final
 - id: 4.4.3
   part: 4
   type: profiles
@@ -777,7 +777,7 @@ pages:
   path: docs/part-4-companies/profiles/03-platforms.md
   target_words: 1800
   session: 9
-  status: draft
+  status: final
 - id: 4.4.4
   part: 4
   type: profiles
@@ -785,7 +785,7 @@ pages:
   path: docs/part-4-companies/profiles/04-agents-gateways-local.md
   target_words: 1500
   session: 9
-  status: draft
+  status: final
 - id: 4.4.5
   part: 4
   type: profiles
@@ -793,7 +793,7 @@ pages:
   path: docs/part-4-companies/profiles/05-media-and-voice.md
   target_words: 1500
   session: 9
-  status: draft
+  status: final
 - id: 4.4.6
   part: 4
   type: profiles
@@ -801,7 +801,7 @@ pages:
   path: docs/part-4-companies/profiles/06-optimizers-and-stores.md
   target_words: 1500
   session: 9
-  status: draft
+  status: final
 - id: 4.5.1
   part: 4
   type: comparison
@@ -809,7 +809,7 @@ pages:
   path: docs/part-4-companies/comparisons/01-baseten-fireworks-together.md
   target_words: 900
   session: 9
-  status: draft
+  status: final
 - id: 4.5.2
   part: 4
   type: comparison
@@ -817,7 +817,7 @@ pages:
   path: docs/part-4-companies/comparisons/02-serverless-platforms.md
   target_words: 900
   session: 9
-  status: draft
+  status: final
 - id: 4.5.3
   part: 4
   type: comparison
@@ -825,7 +825,7 @@ pages:
   path: docs/part-4-companies/comparisons/03-inferact-radixark.md
   target_words: 900
   session: 9
-  status: draft
+  status: final
 - id: 4.5.4
   part: 4
   type: comparison
@@ -833,7 +833,7 @@ pages:
   path: docs/part-4-companies/comparisons/04-private-vs-open-engines.md
   target_words: 900
   session: 9
-  status: draft
+  status: final
 - id: 4.5.5
   part: 4
   type: comparison
@@ -841,7 +841,7 @@ pages:
   path: docs/part-4-companies/comparisons/05-media-inference.md
   target_words: 900
   session: 9
-  status: draft
+  status: final
 - id: 4.6.1
   part: 4
   type: business_case
@@ -849,7 +849,7 @@ pages:
   path: docs/part-4-companies/case-studies/01-valuations.md
   target_words: 900
   session: 9
-  status: draft
+  status: final
 - id: 4.6.2
   part: 4
   type: business_case
@@ -857,7 +857,7 @@ pages:
   path: docs/part-4-companies/case-studies/02-open-source-to-company.md
   target_words: 900
   session: 9
-  status: draft
+  status: final
 - id: 4.6.3
   part: 4
   type: business_case
@@ -865,7 +865,7 @@ pages:
   path: docs/part-4-companies/case-studies/03-compiler-startups.md
   target_words: 900
   session: 9
-  status: draft
+  status: final
 - id: 4.6.4
   part: 4
   type: business_case
@@ -873,7 +873,7 @@ pages:
   path: docs/part-4-companies/case-studies/04-chip-makers-buy-software.md
   target_words: 900
   session: 9
-  status: draft
+  status: final
 - id: 4.6.5
   part: 4
   type: business_case
@@ -881,7 +881,7 @@ pages:
   path: docs/part-4-companies/case-studies/05-price-war.md
   target_words: 900
   session: 9
-  status: draft
+  status: final
 - id: 4.6.6
   part: 4
   type: business_case
@@ -889,7 +889,7 @@ pages:
   path: docs/part-4-companies/case-studies/06-in-house-and-out.md
   target_words: 900
   session: 9
-  status: draft
+  status: final
 - id: 4.6.7
   part: 4
   type: business_case
@@ -897,7 +897,7 @@ pages:
   path: docs/part-4-companies/case-studies/07-lost-lead.md
   target_words: 900
   session: 9
-  status: draft
+  status: final
 - id: '4.7'
   part: 4
   type: page
@@ -905,7 +905,7 @@ pages:
   path: docs/part-4-companies/4.07-in-house-teams.md
   target_words: 2000
   session: 9
-  status: draft
+  status: final
 - id: '4.8'
   part: 4
   type: page
@@ -913,7 +913,7 @@ pages:
   path: docs/part-4-companies/4.08-deals.md
   target_words: 2000
   session: 9
-  status: draft
+  status: final
 - id: '4.9'
   part: 4
   type: page
@@ -921,7 +921,7 @@ pages:
   path: docs/part-4-companies/4.09-people-origins.md
   target_words: 1500
   session: 9
-  status: draft
+  status: final
 - id: '5.1'
   part: 5
   type: page

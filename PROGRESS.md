@@ -100,7 +100,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 3.19.4 NVIDIA opens its software | 1,408 | 1,500 | 5 | 5 |
 | 3.19.5 A new model on release day | 1,294 | 1,500 | 6 | 5 |
 | 3.19.6 AMD's software gap | 1,715 | 1,500 | 6 | 5 |
-| 4.0 How the industry formed | 4,292 | 4,000 | 10 | 8 |
+| 4.0 How the industry formed | 4,308 | 4,000 | 10 | 8 |
 | 4.1 Market map and twelve briefs | 6,449 | 6,000 | 11 | 8 |
 | 4.2 The database | 589 |  | 4 | 4 |
 | 4.3.1 Baseten | 2,298 | 1,800 | 8 | 5 |
@@ -147,6 +147,21 @@ Most pages of Parts 0 to 3 run a tenth to a fifth below their targets. The compa
 Also done: 10 interactive pages of 14 and the offline company database, 24 animations of 24, and 10 labs, two more than planned.
 
 ## Independent reviews
+
+**Session 9, the new pages and Part 4 as a whole.** Six reviewers who had not seen the drafting notes worked on 31 December 2026: one on the seven deep dives, one on the short profiles, one on the comparisons, one on the business cases, one on in-house teams, deals and people, and one on Part 4 as one book. They reported 257 material and 206 minor points, some of them more than once. The largest changes:
+
+- **Verdicts:** OpenRouter was the only firm called durable. One rival gave up, but another keeps growing, so it is temporary now. No firm of the sixteen has a durable lead. All scores stand side by side in Figure 11 of page 4.1.
+- **Short profiles:** each had told the test that suited it. One table now shows the same tests for all thirteen sellers of tokens, also the half that Groq, Nebius and Novita missed.
+- **Security:** 20 of the 35 firms had a case in 2026, not 13. Each has a link in `data/calc/short_profiles.csv`.
+- **SiliconFlow:** a customer had been quoted the wrong way round.
+- **NVIDIA:** it is or was a shareholder of eight of the sixteen firms. The page says so now.
+- **4.8, deals:** purchases, licenses with hiring, and hires without a license are counted apart, only completed purchases count, and a dead site counts as an end. 32 of 73 products are still on offer. Where only people were hired, all six products ended.
+- **4.5.4, private engines:** in the neutral test the closed engine ran on the writing chips only, and part of the comparison had rested on a straight line between two runs. It now uses speeds at which both sides have runs.
+- **4.6.5, price war:** one hour of a newer chip earns twelve times as much as one of an older chip, not sixteen. The first sum had priced the two with different texts.
+
+**The corrections were checked again.** Four fresh checkers judged them 285 times (some points touch the pages of two checkers): 219 were right, 44 incomplete, 21 had brought a new error, and one had rightly been refused. They found 28 new material points. All were corrected, each at its source.
+
+A last check of only the lines changed after that is under way.
 
 **Session 8, the new pages and Part 4 as a whole.** Five reviewers who had not seen the drafting notes worked on 30 and 31 December 2026. They reported 209 material points, some of them more than once: 37 on 4.0 and 4.2, 55 on 4.1, 41 on Fireworks, Together, Modal and fal, 39 on DeepInfra, Inferact, RadixArk and Tensormesh, and 37 on Part 4 as one book, with Baseten. The largest changes:
 
