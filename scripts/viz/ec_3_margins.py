@@ -15,7 +15,7 @@ def op(company, start=""):
 # 1 the chain today
 L = [("Micron, memory", op("Micron", "whole"), C.MEMORY), ("SK hynix, memory", op("SK hynix"), C.MEMORY), ("Samsung, chip division", op("Samsung"), C.MEMORY), ("NVIDIA, AI chips", op("NVIDIA", "whole"), C.COMPUTE), ("TSMC, chip factory", op("TSMC"), C.INK2), ("ASML, machines for factories", op("ASML"), C.INK2),
      ("AWS, large cloud", op("Amazon AWS"), C.NETWORK), ("Google Cloud", op("Google Cloud"), C.NETWORK), ("AMD, whole company", op("AMD", "whole"), C.COMPUTE), ("Supermicro, servers", op("Supermicro"), C.INK2), ("CoreWeave, rents out AI chips", op("CoreWeave"), C.MONEY), ("Nebius, rents out AI chips *", op("Nebius"), C.MONEY), ("Anthropic, model maker", op("Anthropic", "revenue less \"cost"), C.BAD)]
-L = L[::-1]; TITLE = "Memory and the leading AI chip keep the most, landlords the least"; n = len(L); fig, ax = K.figure(TITLE, "Sorted by size. Operating profit left of 100 dollars of sales, autumn 2026", h=6.6, left=.33, bottom=.09, top=.87)
+L = L[::-1]; TITLE = "Memory and the leading AI chip keep the most, a model maker the least"; n = len(L); fig, ax = K.figure(TITLE, "Sorted by size. Operating profit left of 100 dollars of sales, autumn 2026", h=6.6, left=.33, bottom=.09, top=.87)
 for i, (lab, v, c) in enumerate(reversed(L)):
     ax.barh(i, v, height=.62, color=c); ax.text(max(v, 0) + 1.2, i, f"{v:.0f}" if abs(v) >= 10 else f"{v:.1f}", va="center", fontweight="bold", fontsize=10.8)
 ax.axvline(0, color=C.INK2, lw=1); ax.set_yticks(range(n), [q[0] for q in reversed(L)]); ax.set_xticks([]); ax.grid(False); ax.set_xlim(-6, 96); [ax.spines[k].set_visible(False) for k in ("bottom", "left")]

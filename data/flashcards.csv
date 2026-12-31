@@ -119,7 +119,7 @@ Part 4. Companies,"What separates Baseten, Fireworks and Together?","Engineers o
 Part 4. Companies,What moves a serverless bill most?,"The rule for waiting time, not the price of the chip. The same job costs $12 to $770 a month.",4.5.2
 Part 4. Companies,Who runs most published tests of private engines against free ones?,The private side: 33 of 42.,4.5.4
 Part 4. Companies,How long did three leads of private engines last?,18 to 73 days until the open side matched them.,4.5.4
-Part 4. Companies,"Which closed engine of a whole server was tested by a neutral party, and how did it do?","TileRT, with the free vLLM on its reading chips: level with SGLang up to 300 tokens a second for each user, and up to 2.4 times ahead above that.",4.5.4
+Part 4. Companies,"Which closed engine, apart from OpenAI's kernels, did a neutral party test, and how did it do?","TileRT, with the free vLLM on its reading chips: level with SGLang up to 300 tokens a second for each user, and up to 2.4 times ahead above that.",4.5.4
 Part 4. Companies,By what multiple of their run rate are the young hosts valued?,"About 15 dollars for one. Listed firms that rent out chips get 5 to 8, with their debt counted in.",4.6.1
 Part 4. Companies,What did open-source firms live from?,"Extra functions, a hosted service, or years of repairs. Rarely from the free program itself.",4.6.2
 Part 4. Companies,Where did the compiler start-ups end?,"OctoAI, Deci and CentML at NVIDIA, Modular at Qualcomm. Neural Magic went to Red Hat.",4.6.3
@@ -152,11 +152,11 @@ Part 5. Economics,What did three months of work on the free engine do for a new 
 Part 5. Economics,Which three prices move in three different ways?,A fixed ability falls fast. A fixed model hardly moves. A token of the best model of the day is no cheaper than three years ago.,5.2
 Part 5. Economics,"How fast does a fixed ability get cheaper, in the best study?",About 13 times a year. For real software bugs only 3.6 times.,5.2
 Part 5. Economics,"What stands behind ""900 times cheaper a year""?","Four points. Its range goes from 6 to 117,290.",5.2
-Part 5. Economics,How often does the list price of one and the same model change?,Seldom. Of 242 models at 13 sellers we found no second price for 175.,5.2
+Part 5. Economics,How often does the list price of one and the same model change?,Seldom. Of 244 models at 13 sellers we found no second price for 177.,5.2
 Part 5. Economics,"OpenAI's price for one test score fell 363 times. How far did the market's price for that score fall, and why?","15 or 108 times, by two counts of tokens, because Google sold the same score for less on the first day. Two cuts on OpenAI's list made 25 times of the 363, shorter answers most of the rest.",5.2
 Part 5. Economics,How much cheaper did a model of the same size get at one seller in three years?,"4.9 times at DeepInfra, and hardly at all at the three others that we follow. The rent of the chip fell 2.3 times by a broad index.",5.2
 Part 5. Economics,Why did the best answer not get cheaper with its tokens?,"It got 15 times longer, while the written token got 5 times cheaper.",5.2
-Part 5. Economics,Were there more price rises or price cuts in 2026?,"For one and the same model we count 37 cuts and 22 rises, but 23 of the cuts come from one host. Of the labs' new models 25 opened dearer than the one before and 20 cheaper, 11 of these since September.",5.2
+Part 5. Economics,Were there more price rises or price cuts in 2026?,"For one and the same model we count 37 cuts and 22 rises, but 23 of the cuts come from one host. Of the labs' new models 28 opened dearer than the one before and 20 cheaper, 11 of these since September.",5.2
 Part 5. Economics,Who keeps the most of 100 dollars of its own sales in autumn 2026?,"The makers of memory, 72 to 83 as operating profit. NVIDIA keeps 67, TSMC 59.",5.3
 Part 5. Economics,What does CoreWeave keep of 100 dollars?,"About 6 before interest, and minus 17.5 after it.",5.3
 Part 5. Economics,What is the difference between a gross and an operating margin?,"The gross margin takes off direct costs. The operating margin also takes off research, sales and offices.",5.3

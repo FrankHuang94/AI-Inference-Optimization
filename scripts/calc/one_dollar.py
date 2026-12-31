@@ -26,8 +26,9 @@ def dollar(rent, nv):
 
 
 def newest_rack(rent=RENT[1]):
-    """The same dollar with the parts of a Vera Rubin rack: memory 26% of its price, NVIDIA's chips about half (Morgan Stanley, relayed, grade E). Returns NVIDIA's and the memory makers' operating income."""
-    return rent * WEAR * .50 * .669, rent * WEAR * .26 * .797
+    """The same dollar with the parts of a Vera Rubin rack: memory 26% of its price, NVIDIA's chips about half (Morgan Stanley, relayed, grade E). Returns the operating income of NVIDIA from its chips alone,
+    of NVIDIA with the same 12 points for network chips and processors that the middle case adds in the older rack, and of the makers of memory."""
+    return rent * WEAR * .50 * .669, rent * WEAR * (.50 + NV[1] - NV[0]) * .669, rent * WEAR * .26 * .797
 
 
 def owed(rent):
@@ -41,4 +42,4 @@ if __name__ == "__main__":
     out.append(dict(who=OWED, cents_middle=round(100 * owed(RENT[1]), 1), cents_low=round(100 * owed(RENT[0]), 1), cents_high=round(100 * owed(RENT[2]), 1)))
     with (ROOT / "one_dollar_model.csv").open("w", newline="") as f:
         w = csv.DictWriter(f, out[0], lineterminator="\n"); w.writeheader(); w.writerows(out)
-    [print(r) for r in out]; print("newest rack: NVIDIA %.1f, memory %.1f cents" % tuple(100 * x for x in newest_rack()))
+    [print(r) for r in out]; print("newest rack: NVIDIA %.1f from its chips, %.1f with the rest, memory %.1f cents" % tuple(100 * x for x in newest_rack()))

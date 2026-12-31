@@ -51,7 +51,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.13 Pruning and distillation | 2,604 | 2,800 | 13 | 8 |
 | 2.14 Pictures, video and voice | 2,767 | 2,800 | 12 | 8 |
 | 2.15 Structured output and agents | 2,718 | 2,800 | 11 | 8 |
-| 2.16 AI-written inference code | 3,061 | 2,800 | 12 | 8 |
+| 2.16 AI-written inference code | 3,079 | 2,800 | 12 | 8 |
 | 2.17 How techniques combine | 2,934 | 3,000 | 6 | 6 |
 | 2.18.1 Shrinking attention memory | 1,136 | 1,200 | 5 | 5 |
 | 2.18.2 Continuous batching | 1,086 | 1,200 | 6 | 5 |
@@ -101,7 +101,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 3.19.5 A new model on release day | 1,295 | 1,500 | 6 | 5 |
 | 3.19.6 AMD's software gap | 1,716 | 1,500 | 6 | 5 |
 | 4.0 How the industry formed | 4,313 | 4,000 | 10 | 8 |
-| 4.1 Market map and twelve briefs | 7,135 | 6,000 | 11 | 8 |
+| 4.1 Market map and twelve briefs | 7,140 | 6,000 | 11 | 8 |
 | 4.2 The database | 589 |  | 4 | 4 |
 | 4.3.1 Baseten | 2,299 | 1,800 | 8 | 5 |
 | 4.3.2 Fireworks AI | 2,271 | 1,800 | 10 | 5 |
@@ -129,7 +129,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.5.1 Baseten, Fireworks and Together | 1,259 | 900 | 4 | 4 |
 | 4.5.2 Modal and other serverless platforms | 1,101 | 900 | 4 | 4 |
 | 4.5.3 vLLM with Inferact, and SGLang with RadixArk | 1,027 | 900 | 4 | 4 |
-| 4.5.4 Private engines against open-source engines | 1,298 | 900 | 4 | 4 |
+| 4.5.4 Private engines against open-source engines | 1,301 | 900 | 4 | 4 |
 | 4.5.5 fal and other media-inference providers | 1,140 | 900 | 4 | 4 |
 | 4.6.1 How inference clouds reached very high valuations | 1,295 | 900 | 6 | 5 |
 | 4.6.2 Turning an open-source engine into a company | 1,042 | 900 | 5 | 5 |
@@ -138,26 +138,26 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.6.5 A price war | 1,399 | 900 | 5 | 5 |
 | 4.6.6 One customer moved in-house, one moved out | 1,143 | 900 | 5 | 5 |
 | 4.6.7 A lost lead | 958 | 900 | 5 | 5 |
-| 4.7 In-house teams | 1,627 | 2,000 | 4 | 4 |
+| 4.7 In-house teams | 1,628 | 2,000 | 4 | 4 |
 | 4.8 Deals | 1,838 | 2,000 | 6 | 4 |
 | 4.9 People and origins | 1,433 | 1,500 | 7 | 4 |
-| 5.1 Cost per token from first principles | 1,727 | 1,300 | 5 | 4 |
-| 5.2 Prices over time | 2,260 | 1,300 | 7 | 4 |
-| 5.3 Where the margin goes | 1,837 | 1,300 | 5 | 4 |
-| 5.4 Business models | 1,486 | 1,300 | 4 | 4 |
-| 5.5 Demand | 1,887 | 1,300 | 5 | 4 |
-| 5.6 Build, rent or buy an API | 2,108 | 1,300 | 4 | 4 |
-| 6.1 Which layer captures value? | 2,267 | 1,400 | 5 | 4 |
-| 6.2 What AI-written optimization changes | 2,438 | 1,400 | 5 | 4 |
-| 6.3 Scenarios to 2030 | 2,470 | 1,400 | 5 | 4 |
-| 6.4 One hundred diligence questions | 2,516 | 1,400 | 4 | 4 |
-| 6.5 The nine answers on one page | 2,109 | 1,400 | 4 | 4 |
+| 5.1 Cost per token from first principles | 1,765 | 1,300 | 5 | 4 |
+| 5.2 Prices over time | 2,271 | 1,300 | 7 | 4 |
+| 5.3 Where the margin goes | 1,880 | 1,300 | 5 | 4 |
+| 5.4 Business models | 1,510 | 1,300 | 4 | 4 |
+| 5.5 Demand | 1,900 | 1,300 | 5 | 4 |
+| 5.6 Build, rent or buy an API | 2,182 | 1,300 | 4 | 4 |
+| 6.1 Which layer captures value? | 2,313 | 1,400 | 5 | 4 |
+| 6.2 What AI-written optimization changes | 2,554 | 1,400 | 5 | 4 |
+| 6.3 Scenarios to 2030 | 2,487 | 1,400 | 5 | 4 |
+| 6.4 One hundred diligence questions | 2,532 | 1,400 | 4 | 4 |
+| 6.5 The nine answers on one page | 2,128 | 1,400 | 4 | 4 |
 | R.1 Glossary | 6,199 |  | 1 | 1 |
 | R.2 Sixty key papers | 3,137 |  | 1 | 1 |
-| R.3 Master timeline | 1,965 |  | 1 | 1 |
+| R.3 Master timeline | 2,001 |  | 1 | 1 |
 | R.4 Conversation guide | 1,456 |  | 2 | 1 |
 | R.5 Fast path | 784 |  | 1 | 1 |
-| R.6 Flashcards | 5,603 |  | 1 | 1 |
+| R.6 Flashcards | 5,602 |  | 1 | 1 |
 
 Most pages of Parts 0 to 3 run a tenth to a fifth below their targets. The company pages of Sessions 8 and 9 run up to a quarter above them, because the reviews added tests and conditions. 4.7 to 4.9 stay below the target. The pages of Part 5 are about as long as planned, those of Part 6 a little longer.
 
@@ -176,11 +176,18 @@ Also done: 14 offline pages of 14 and the offline company database, 24 animation
 **The corrections were checked again.** Six fresh checkers judged them 277 times: 186 were right, 54 incomplete, and 37 had brought in a new error. They found 38 further material points. All were corrected, each at its source. The largest:
 
 - **5.6, buy or run:** people who look after machines are needed with a contract as well, so own chips look better than before, from about 340 million calls of an agent a month. The daily peak decides that result, and the page had not said so.
-- **5.2, prices:** a name error had hidden two rises, and the list of dearer models followed no rule. There is now a rule and a table of 110 pairs. It shows a turn: until August 2026 most new models with a new price opened dearer, since September cheaper.
+- **5.2, prices:** a name error had hidden two rises, and the list of dearer models followed no rule. There is now a rule and a table of 117 pairs. It shows a turn: until August 2026 most new models with a new price opened dearer, since September cheaper.
 - **5.5, demand:** two sentences had given Ramp words that it did not say.
 - **6.1:** the grid of three tests now follows its own rule.
 
-@@LAST@@
+**A last check.** Three fresh readers read only the 519 lines changed after that. They found 18 material and 60 minor points, all corrected. The largest:
+
+- **5.2:** seven new models were missing from the table, among them Google's Gemini Hydrogen and two of Alibaba's. The count is now 28 dearer and 20 cheaper in 2026. The turn in September holds.
+- **5.3:** a title had said that landlords keep the least, while the bars showed Anthropic below them. And the cents of NVIDIA in the old and in the newest rack had followed two rules.
+- **5.4:** the row on flat monthly prices had left out that Anthropic took other firms' agent tools out of its subscriptions in April 2026.
+- **6.2:** agents fall short on one set of new instructions of Arm's chips and lead on another. The page had told only the first.
+
+Nobody has checked these last corrections.
 
 **Session 9, the new pages and Part 4 as a whole.** Six reviewers who had not seen the drafting notes worked on 31 December 2026: one on the seven deep dives, one on the short profiles, one on the comparisons, one on the business cases, one on in-house teams, deals and people, and one on Part 4 as one book. They reported 257 material and 206 minor points, some of them more than once. The largest changes:
 
@@ -426,7 +433,7 @@ See the [verification log](docs/reference/verify-log.md) for every caution, conf
 25. **Small numbers.** What becomes of a product after a sale (75 purchases, 6 licenses with hiring, 6 hires), how long an engine's lead lasts (7) and what an origin in a laboratory is worth (41 firms) are patterns, not proofs.
 26. **Case 4.6.6 has no bill after the move.** The saving is our arithmetic from the customer's own study.
 27. **The cost of a token on 5.1 and 5.6 is a model.** The price of the machine, the loan and the space come from one adviser that earns when firms buy servers. The hours in use, the daily peak, the staff and the five years are assumptions, and the peak decides whether own chips ever pay. Both offline calculators let a reader change them.
-28. **Prices over time rest partly on volunteers.** 150 of the 357 rows behind page 5.2 come from two public price files kept by volunteers. The choice of "the best model of the day" and of the model that a new one follows is ours.
+28. **Prices over time rest partly on volunteers.** 150 of the 359 rows behind page 5.2 come from two public price files kept by volunteers. The choice of "the best model of the day" and of the model that a new one follows is ours.
 29. **Margins follow different rules.** The 62 rows behind page 5.3 mix audited books, leaks and estimates. The dollar that is followed from customer to factory is a sketch.
 30. **Demand is seen through two windows,** one marketplace and one payment firm. The large labs count tokens by rules that do not match, or do not count in public.
 31. **Part 6 is judgment.** The verdict on who keeps the profit, the four scenarios, the thresholds of the signposts and the confidence in the nine answers are this repo's own reading. No probabilities are given, because we have none to give.

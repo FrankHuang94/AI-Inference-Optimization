@@ -746,7 +746,7 @@ The private side: 33 of 42. ([4.5.4](../part-4-companies/comparisons/04-private-
 
 </details>
 
-<details><summary><b>121.</b> Which closed engine of a whole server was tested by a neutral party, and how did it do?</summary>
+<details><summary><b>121.</b> Which closed engine, apart from OpenAI's kernels, did a neutral party test, and how did it do?</summary>
 
 TileRT, with the free vLLM on its reading chips: level with SGLang up to 300 tokens a second for each user, and up to 2.4 times ahead above that. ([4.5.4](../part-4-companies/comparisons/04-private-vs-open-engines.md))
 
@@ -948,7 +948,7 @@ Four points. Its range goes from 6 to 117,290. ([5.2](../part-5-economics/5.2-pr
 
 <details><summary><b>154.</b> How often does the list price of one and the same model change?</summary>
 
-Seldom. Of 242 models at 13 sellers we found no second price for 175. ([5.2](../part-5-economics/5.2-prices.md))
+Seldom. Of 244 models at 13 sellers we found no second price for 177. ([5.2](../part-5-economics/5.2-prices.md))
 
 </details>
 
@@ -972,7 +972,7 @@ It got 15 times longer, while the written token got 5 times cheaper. ([5.2](../p
 
 <details><summary><b>158.</b> Were there more price rises or price cuts in 2026?</summary>
 
-For one and the same model we count 37 cuts and 22 rises, but 23 of the cuts come from one host. Of the labs' new models 25 opened dearer than the one before and 20 cheaper, 11 of these since September. ([5.2](../part-5-economics/5.2-prices.md))
+For one and the same model we count 37 cuts and 22 rises, but 23 of the cuts come from one host. Of the labs' new models 28 opened dearer than the one before and 20 cheaper, 11 of these since September. ([5.2](../part-5-economics/5.2-prices.md))
 
 </details>
 

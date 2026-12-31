@@ -14,7 +14,7 @@ fig, ax = K.figure("A chip of your own pays once it does a quarter of its full w
 for n, usd, c in WAY:
     ax.plot([100 * x for x in xs], [usd / x * per for x in xs], color=c, label=n)
 ax.axhline(I["hourly"] * per, color=C.NETWORK, lw=1.8, ls=(0, (1.5, 2.5)), label="By the hour, given back unless full"); ax.text(9.5, I["hourly"] * per + .05, f"${I['hourly'] * per:.2f} if every rented hour is full", fontsize=9.8, color=C.INK)
-for n, v, dy, x in ((f"middle of {mid['sellers']} sellers", mid["middle"] * per, 5, 99), ("DeepSeek, cheap hours", T.by_price(1, p)["bill"] * per, 5, 99), ("cheapest without a discount", mid["steady_lowest"] * per, -13, 9.5)):
+for n, v, dy, x in ((f"middle of {mid['sellers']} sellers", mid["middle"] * per, 5, 99), ("DeepSeek, cheap hours", T.by_price(1, p)["bill"] * per, 5, 99), ("cheapest firm price", mid["steady_lowest"] * per, -13, 9.5)):
     ax.axhline(v, color=C.INK2, lw=1.3, ls=(0, (5, 4))); ax.annotate(f"{n}: ${v:.2f}", (x, v), xytext=(0, dy), textcoords="offset points", ha="right" if x > 50 else "left", fontsize=9.8, color=C.INK)
 for i, (n, usd, c) in enumerate(WAY):
     x = 100 * usd / mid["middle"]; ax.scatter([x], [mid["middle"] * per], s=66, color=c, edgecolors="white", zorder=5); ax.annotate(f"{x:.0f}%", (x, mid["middle"] * per), xytext=((-18, -14), (0, 10), (20, 8), (18, 8))[i], textcoords="offset points", ha="center", fontweight="bold", fontsize=10.5, bbox=dict(fc=C.SURFACE, ec="none", pad=.8))
@@ -30,7 +30,7 @@ for x in xs:
         W[k].append(r[k])
 m = lambda v: f"{v / 1e9:g} bn" if v >= 1e9 else f"{v / 1e6:g} m" if v >= 1e6 else f"{v / 1e3:g} k"; at = {k: (lambda v: round(v, -8 if v >= 1e9 else -7))(float(V[n]["calls_a_month"])) for k, n in (("hourly", "by the hour"), ("own", "own chips"), ("contract", "on contract"))}
 fig, ax = K.figure(f"With engineers, chips pay from about {at['hourly'] / 1e6:.0f} million calls a month", "Dollars a month. Busiest hour 2.5 times the average, a quarter kept free, at least eight chips", h=5.2, left=.09, right=.95, bottom=.145, top=.83)
-for k, n, c in (("api", "by the token", C.COMPUTE), ("hourly", "by the hour, given back when empty", C.NETWORK), ("contract", "on contract for three years", C.MONEY), ("own", "own chips", C.MEMORY)):
+for k, n, c in (("api", "by the token", C.COMPUTE), ("hourly", "by the hour, following the load", C.NETWORK), ("contract", "on contract for three years", C.MONEY), ("own", "own chips", C.MEMORY)):
     ax.plot(xs, W[k], color=c, label=n)
     if k != "api":
         ax.scatter([at[k]], [at[k] * one], s=66, color=c, edgecolors="white", zorder=5); ax.annotate(m(at[k]), (at[k], at[k] * one), xytext=(-9, 7), textcoords="offset points", ha="right", fontweight="bold", fontsize=10.5)

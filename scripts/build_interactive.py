@@ -156,8 +156,8 @@ def offers():
         best.setdefault(r["seller"], r)
     best = list(best.values()); mid = best[len(best) // 2]; low = order[0]; steady = next(r for r in order if not cut(r) and not re.search("spot|flex|batch", r["offer"])); fast = next(r for r in order if speed(r) >= 390 and not cut(r)); top = order[-1]
     one = lambda n, r: dict(n=n, p=tag(r), s=round(speed(r)))
-    return [one(f"Cheapest offer: {low['seller']}, {100 * cut(low):.0f}% off for now", low), one(f"Cheapest without a discount: {steady['seller']}", steady), one(f"In the middle of {len(best)} sellers: {mid['seller']}", mid), dict(n="The maker, cheap hours", p=OFFPEAK, s=round(speed(q["deepseek"]))), dict(n="The maker, dear hours", p=[2 * x for x in OFFPEAK], s=round(speed(q["deepseek"]))),
-            one(f"Cheapest steady offer above 390 tokens a second: {fast['seller']}", fast), one(f"Dearest offer: {top['seller']}", top)]
+    return [one(f"Cheapest offer: {low['seller']}, {100 * cut(low):.0f}% off for now", low), one(f"Cheapest firm price: {steady['seller']}", steady), one(f"In the middle of {len(best)} sellers: {mid['seller']}", mid), dict(n="The maker, cheap hours", p=OFFPEAK, s=round(speed(q["deepseek"]))), dict(n="The maker, dear hours", p=[2 * x for x in OFFPEAK], s=round(speed(q["deepseek"]))),
+            one(f"Cheapest firm price above 390 tokens a second: {fast['seller']}", fast), one(f"Dearest offer: {top['seller']}", top)]
 
 
 def price_history():

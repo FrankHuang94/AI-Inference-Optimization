@@ -133,7 +133,7 @@ Every page with the question that it answers and its reading time. New here? The
 | 4.5.1 | [Baseten, Fireworks and Together](../docs/part-4-companies/comparisons/01-baseten-fireworks-together.md) | Three hosts, one market: where do they differ? | 8 |
 | 4.5.2 | [Modal and other serverless platforms](../docs/part-4-companies/comparisons/02-serverless-platforms.md) | Why does the same small job cost $12 or $770 a month? | 8 |
 | 4.5.3 | [vLLM with Inferact, and SGLang with RadixArk](../docs/part-4-companies/comparisons/03-inferact-radixark.md) | Is it vLLM or SGLang, and does the company behind it matter? | 7 |
-| 4.5.4 | [Private engines against open-source engines](../docs/part-4-companies/comparisons/04-private-vs-open-engines.md) | Who is faster, and who measured it? | 8 |
+| 4.5.4 | [Private engines against open-source engines](../docs/part-4-companies/comparisons/04-private-vs-open-engines.md) | Who is faster, and who measured it? | 9 |
 | 4.5.5 | [fal and other media-inference providers](../docs/part-4-companies/comparisons/05-media-inference.md) | Six shops sell the same models. What is the difference? | 8 |
 | 4.6.1 | [How inference clouds reached very high valuations](../docs/part-4-companies/case-studies/01-valuations.md) | What must come true for a host to be worth $30 billion? | 9 |
 | 4.6.2 | [Turning an open-source engine into a company](../docs/part-4-companies/case-studies/02-open-source-to-company.md) | How did older firms earn money with a free program? | 8 |
@@ -153,7 +153,7 @@ Every page with the question that it answers and its reading time. New here? The
 | 5.1 | [Cost per token from first principles](../docs/part-5-economics/5.1-cost-per-token.md) | What does it cost to make a token, and which of the many inputs matters? | 11 |
 | 5.2 | [Prices over time](../docs/part-5-economics/5.2-prices.md) | How fast do tokens get cheaper, and how much of that is cheaper computing? | 15 |
 | 5.3 | [Where the margin goes](../docs/part-5-economics/5.3-margins.md) | Of a dollar that a customer pays for AI answers, who keeps how much? | 12 |
-| 5.4 | [Business models](../docs/part-5-economics/5.4-business-models.md) | How do firms charge for inference, what does each way earn, and how does it fail? | 9 |
+| 5.4 | [Business models](../docs/part-5-economics/5.4-business-models.md) | How do firms charge for inference, what does each way earn, and how does it fail? | 10 |
 | 5.5 | [Demand](../docs/part-5-economics/5.5-demand.md) | Agents, long thinking and falling prices: do buyers spend more in the end, or less? | 12 |
 | 5.6 | [Build, rent or buy the tokens](../docs/part-5-economics/5.6-build-rent-buy.md) | When does it pay to run a model yourself instead of buying its tokens? | 13 |
 
@@ -165,7 +165,7 @@ Every page with the question that it answers and its reading time. New here? The
 | 6.2 | [What AI-written optimization changes](../docs/part-6-synthesis/6.2-ai-written-optimization.md) | If AI can write fast inference code itself, what happens to the firms whose product is optimization? | 15 |
 | 6.3 | [Scenarios to 2030](../docs/part-6-synthesis/6.3-scenarios.md) | How could the business of inference look in 2030, and what would show it early? | 15 |
 | 6.4 | [One hundred diligence questions](../docs/part-6-synthesis/6.4-diligence-questions.md) | What should anybody ask who wants to understand a company in this field? | 15 |
-| 6.5 | [The nine answers on one page](../docs/part-6-synthesis/6.5-nine-answers.md) | What does this whole repo say, in ten minutes, and how sure is it? | 13 |
+| 6.5 | [The nine answers on one page](../docs/part-6-synthesis/6.5-nine-answers.md) | What does this whole repo say, in a quarter of an hour, and how sure is it? | 13 |
 
 ### Reference
 
@@ -173,7 +173,7 @@ Every page with the question that it answers and its reading time. New here? The
 |---|---|---|---|
 | R.1 | [Glossary](../docs/reference/glossary.md) | What does this word mean, in one plain sentence? |  |
 | R.2 | [Sixty key papers](../docs/reference/key-papers.md) | Which papers made the field, what did each show, and which are worth your evening? | 16 |
-| R.3 | [Master timeline](../docs/reference/master-timeline.md) | What happened when, across techniques, engines, models, prices, companies and chips? | 10 |
+| R.3 | [Master timeline](../docs/reference/master-timeline.md) | What happened when, across techniques, engines, models, prices, companies and chips? | 11 |
 | R.4 | [Conversation guide](../docs/reference/conversation-guide.md) | How do I follow, and steer, a talk about AI inference with an engineer, a founder, a cloud seller, a buyer or an investor? | 8 |
 | R.5 | [Fast path](../docs/reference/fast-path.md) | What should I read first if I do not have time for everything? | 4 |
 | R.6 | [Flashcards](../docs/reference/flashcards.md) | Can you explain it without looking? | 90 |

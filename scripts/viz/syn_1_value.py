@@ -22,7 +22,7 @@ Z.grid("svg/value-tests.svg", "Three things have kept a margin in chips. Who has
        ["Is it scarce today?", "Can a buyer not go round it?", "Is there no rival?"], [
            ("Memory", "keeps 72 to 83 of 100", [cell(Y, "short; prices still rise"), cell(N, "three make the same part"), cell(H, "three large makers")]),
            ("The leading AI chip", "67", [cell(Y, "more orders than chips"), cell(H, "its closed kernels"), cell(H, "large ones: AMD, Google, Amazon")]),
-           ("The newest factory", "59", [cell(Y, "demand far above supply"), cell(H, "for the fastest chips"), cell(H, "Samsung, Intel")]),
+           ("The newest factory", "59", [cell(Y, "demand far above supply"), cell(H, "for the fastest chips"), cell(H, "Samsung, Intel, soon Rapidus")]),
            ("Design software", "13 to 26", [cell(N, "a copy costs nothing"), cell(Y, "factories accept few tools"), cell(H, "three hold 85%")]),
            ("Chip cloud", "5 to 6 *", [cell(H, "passes on a shortage"), cell(N, "any of them will do"), cell(N, "80 rent out the H100")]),
            ("Host of open models", "not published", [cell(N, "prices fall"), cell(N, "standard interface"), cell(N, "48 sell one model")]),

@@ -13,8 +13,8 @@ Covers Part 5 (5.1 to 5.6), Part 6 (6.1 to 6.5), the reference pages, four offli
 | 5.1 | $3.55 for an hour of an owned B200 | A model. The price of the machine, the loan and the space come from one adviser that earns when firms buy servers; 50% use, five years to nothing and the staff are our assumptions | Each input with source and grade; three checks against signed contracts; the offline page lets anybody change them |
 | 5.1 | Cost of new, stored and written text | One bill shared by machine time. The ratio of reading to writing was read from fleets of another chip | The rule is explained; stored text is given as a range |
 | 5.1 | "The same chip did 7.5 times the work" | The two ends rest on the runs of one day each, and part of it is a wider layout | Said beside the number |
-| 5.2 | List prices since 2021 | 150 of 357 rows come from two public files kept by volunteers | Grade D; such rows end where the end is not known |
-| 5.2 | How many new models opened dearer or cheaper | Which model follows which is our reading, by a written rule; opening prices count | 110 pairs in `data/calc/model_successors.csv`; the rule stands in `scripts/calc/price_moves.py` |
+| 5.2 | List prices since 2021 | 150 of 359 rows come from two public files kept by volunteers | Grade D; such rows end where the end is not known |
+| 5.2 | How many new models opened dearer or cheaper | Which model follows which is our reading, by a written rule; opening prices count | 117 pairs in `data/calc/model_successors.csv`; the rule stands in `scripts/calc/price_moves.py` |
 | 5.2 | The market price of o3's score in April 2025 | Epoch AI counts 1,234 tokens for Google's version of that spring and 8,895 for that of June. We think that the hidden thinking is missing in the first | Both counts are printed: 15 or 108 times |
 | 5.2 | The best model of the day | The choice of the top model is ours | Said in the caption |
 | 5.2 | Rent of an H100 | An index of one research firm; three indexes differ by up to a quarter on one day | Grade E |
@@ -32,10 +32,10 @@ Covers Part 5 (5.1 to 5.6), Part 6 (6.1 to 6.5), the reference pages, four offli
 | 6.2 | Anthropic's three days for kernels on AMD's chip | Its own claim through the press, no speed given | Grade E |
 | 6.1 | Marks in the grid of the three tests | Our judgment by a rule that stands on the page | Said there |
 | 6.2 | 0.70 of the speed of Arm's library | The best of 14 set-ups on six kernels; two authors work at Arm, which paid part of the study | Range and tie beside the number |
-| 6.2 | KDA's 4.42 times | Rerun by the organizers of a contest, against SGLang as it comes; an engine was changed, not written | The three limits stand beside it |
-| 6.2 | Counts of AMD's project MOAT | Read by a reviewer on 31 December; the page later refused a second reading | Grade C; note in the data row |
+| 6.2 | KDA's 4.42 times | Rerun by the organizers of a contest, against SGLang as it comes; an engine was changed, not written; it ran out of memory in their second test | The limits stand beside it |
+| 6.2 | Counts of AMD's project MOAT | Read by a reviewer on 31 December and again by a checker | Grade C |
 | 6.2 | Kernels of Claude Opus 5.6 are slower under some prompts | Anthropic's own report | Printed as a point against it |
-| 6.5 | The usual gain of a technique | From the conditions of `data/techniques.csv`; six techniques have none | Marked in the picture, blank where missing |
+| 6.5 | The usual gain of a technique | From the conditions of `data/techniques.csv`; eleven techniques have none | Marked in the picture, blank where missing |
 | 6.3 | The numbers to watch | The thresholds are ours | Said below the tables |
 
 ### Conflicts between sources

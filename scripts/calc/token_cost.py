@@ -99,7 +99,7 @@ def machine(chip):
 
 def middle_seller():
     """What a full B200 hour of these tokens brings, by the cheapest offer of each seller at OpenRouter on 31 December 2026.
-    lowest and middle count discounts and spare capacity that can be taken away; steady_* leave out all offers with either; list_middle is the middle if every discount ended."""
+    lowest and middle count discounts and spare capacity that can be taken away; steady_* (on the pages: firm prices) leave out all offers with either; list_middle is the middle if every discount ended."""
     off = {r["offer"]: float(r["discount"] or 0) for r in rows("calc/price_round_offers.csv")}; cut = {o for o, d in off.items() if d > 0}; best, firm, full = {}, {}, {}
     for r in rows("calc/price_war_offers.csv"):
         v = float(r["b200_income_usd_per_hour"])
@@ -135,7 +135,7 @@ def breakeven():
     v = inputs(); h = example(); m = middle_seller(); own = sum(h.values()) - h["people"]; bill = by_price(1, point())["bill"]; out = []
     for way, k in TERMS:
         usd = v[k] if k else own
-        out.append(dict(way=way, usd_chip_hour=round(usd, 2), **{f"against_{n}_pct": round(100 * usd / x) for n, x in (("the_middle_seller", m["middle"]), ("the_cheapest_without_discount", m["steady_lowest"]), ("the_largest_discount", m["lowest"]), ("deepseek_cheap_hours", bill), ("deepseek_dear_hours", 2 * bill))}))
+        out.append(dict(way=way, usd_chip_hour=round(usd, 2), **{f"against_{n}_pct": round(100 * usd / x) for n, x in (("the_middle_seller", m["middle"]), ("the_cheapest_firm_price", m["steady_lowest"]), ("the_largest_discount", m["lowest"]), ("deepseek_cheap_hours", bill), ("deepseek_dear_hours", 2 * bill))}))
     return out
 
 
@@ -154,7 +154,7 @@ def crossings(engineers=3, peak=2.5, spare=.25, least=8):
     """Smallest number of calls a month at which each way with chips costs less than tokens of the middle seller, and stays below up to three billion."""
     v = inputs(); p = point(); h = example(); own = sum(h.values()) - h["people"]; one = middle_seller()["middle"] / calls_per_hour(p); month = v["person_usd_year"] / 12
     cost = lambda x: ways(x, p, (0, 0, 0), peak, spare, least, v["hourly"], v["contract"], own, engineers * month, v["people_machines"] * v["machine_person_usd_year"] / 12 if engineers else 0); xs = [10 ** (5 + i / 1000) for i in range(4478)]; out = []
-    for k, name in (("hourly", "by the hour, given back in every empty hour"), ("contract", "on contract for three years"), ("own", "own chips")):
+    for k, name in (("hourly", "by the hour, following the load"), ("contract", "on contract for three years"), ("own", "own chips")):
         last = max((i for i, x in enumerate(xs) if cost(x)[k] >= x * one), default=-1); x = xs[last + 1] if last + 1 < len(xs) else None; r = cost(x or xs[-1])
         out.append(dict(way=name, calls_a_month=round(x, -6) if x else "never below three billion", chips=r["chips"], use_pct=round(100 * r["use"]), token_bill_usd_year=round(12 * x * one, -5) if x else ""))
     return out
@@ -162,7 +162,7 @@ def crossings(engineers=3, peak=2.5, spare=.25, least=8):
 
 def peaks():
     """The same crossings if the busiest hour is another multiple of the average, with three engineers; and chips by the hour without any people."""
-    out = [dict(peak=x, engineers=3, **{r["way"].split(",")[0].replace("on contract for three years", "contract").replace("by the hour", "hourly").replace("own chips", "own"): r["calls_a_month"] for r in crossings(peak=x)}) for x in (1.5, 2, 2.5, 3, 3.5, 4)]
+    out = [dict(peak=x, engineers=3, **{r["way"].split(",")[0].replace("on contract for three years", "contract").replace("by the hour", "hourly").replace("own chips", "own"): r["calls_a_month"] for r in crossings(peak=x)}) for x in (1.5, 2, 2.5, 3, 3.2, 3.3, 4)]
     return out + [dict(peak=2.5, engineers=0, **{r["way"].split(",")[0].replace("on contract for three years", "contract").replace("by the hour", "hourly").replace("own chips", "own"): r["calls_a_month"] for r in crossings(engineers=0)})]
 
 

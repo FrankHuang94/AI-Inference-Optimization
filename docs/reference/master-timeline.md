@@ -1,13 +1,13 @@
 # Master timeline
 
-**Type:** reference · **Checked:** 2026-12-31 · **Question:** what happened when, across techniques, engines, models, prices, companies and chips? · **Reading time:** 10 minutes
+**Type:** reference · **Checked:** 2026-12-31 · **Question:** what happened when, across techniques, engines, models, prices, companies and chips? · **Reading time:** 11 minutes
 
 ## The short version
 
 - **94 events** from 1987 to December 2026, chosen from the 1,478 in `data/milestones.csv`.
 - **★ marks 18 turning points.** The choice is ours.
 - Each date is that of the first public source that we found, and each row links to it. A date with only a year or month means that the source gives no day.
-- To search and filter all events, open the offline [breakthrough timeline](../interactive/breakthrough-timeline.html).
+- To search and filter 1,310 of them, open the offline [breakthrough timeline](../interactive/breakthrough-timeline.html). Events of one company without a technique are on the company pages.
 
 (Conflict note: Anthropic made the author of this page. It or its tool Claude Code is in five rows: cached text of August 2024, Claude Code of February 2025, the prices of Claude Fable 5.1, its listing in November 2026, and µSmith.)
 
@@ -112,7 +112,7 @@
 | 14 May | [Google prices stored text](https://simonwillison.net/2024/May/14/context-caching-for-google-gemini/) | Price | The first price for cached tokens | [2.19.5](../part-2-techniques/case-studies/05-prompt-caching-pricing.md) |
 | 20 June | [Character.AI tells how it serves 20,000 questions a second](https://blog.character.ai/optimizing-ai-inference-at-character-ai/) | Model | Model, engine and product designed together | [2.19.1](../part-2-techniques/case-studies/01-character-ai.md) |
 | 24 June | ★ [Kimi's service around one shared store of notes](https://arxiv.org/abs/2407.00079) | Technique | The split proves itself in live use | [2.18.9](../part-2-techniques/breakthroughs/09-mooncake.md) |
-| August | [Anyscale stops selling tokens](https://www.anyscale.com/press/anyscale-launches-new-service-anyscale-endpoints-10x-more-cost-effective-for-most-popular-open-source-llms) | Company | The first host that we found to give up the token business. It came back in December 2026 | [4.3.12](../part-4-companies/deep-dives/anyscale.md) |
+| August `[VERIFY]` | [Anyscale stops selling tokens](https://www.anyscale.com/press/anyscale-launches-new-service-anyscale-endpoints-10x-more-cost-effective-for-most-popular-open-source-llms) | Company | The first host that we found to give up the token business. The linked note of June 2024 only folds it into the platform; the day, 1 August, we saw in search results only. It came back in December 2026 | [4.3.12](../part-4-companies/deep-dives/anyscale.md) |
 | 2 August | [DeepSeek stores prompts on disk, 90% off](https://api-docs.deepseek.com/news/news0802/) | Price | Caching becomes automatic | [2.19.5](../part-2-techniques/case-studies/05-prompt-caching-pricing.md) |
 | 14 August | [Anthropic sells cached text at a tenth of the price](https://platform.claude.com/docs/en/release-notes/overview) | Price | The discount that agents live on | [2.19.5](../part-2-techniques/case-studies/05-prompt-caching-pricing.md) |
 | 12 September | ★ [OpenAI releases o1-preview, a model that thinks first](https://openai.com/index/learning-to-reason-with-llms/) | Model | Writing becomes the main cost | [2.18.11](../part-2-techniques/breakthroughs/11-reasoning-agents.md) |

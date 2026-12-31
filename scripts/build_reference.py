@@ -110,12 +110,12 @@ def timeline():
     m = {x["milestone_id"]: x for x in rows("milestones.csv")}; t = rows("master_timeline.csv")
     t = sorted(t, key=lambda x: m[x["milestone_id"]]["date"])
     name = {"technique": "Technique", "engine": "Engine", "model": "Model", "price": "Price", "company": "Company", "chip": "Chip"}
-    star = sum(x["turning_point"] == "yes" for x in t)
+    star = sum(x["turning_point"] == "yes" for x in t); n = (ROOT / "docs/interactive/breakthrough-timeline.html").read_text(encoding="utf-8").count('{"id":"')
     out = head("Master timeline", "reference", "what happened when, across techniques, engines, models, prices, companies and chips?", "15 minutes",
                [f"**{len(t)} events** from {m[t[0]['milestone_id']]['date'][:4]} to December 2026, chosen from the {len(m):,} in `data/milestones.csv`.",
                 f"**★ marks {star} turning points.** The choice is ours.",
                 "Each date is that of the first public source that we found, and each row links to it. A date with only a year or month means that the source gives no day.",
-                f"To search and filter all events, open the offline [breakthrough timeline]({to('docs/interactive/breakthrough-timeline.html')})."])
+                f"To search and filter {n:,} of them, open the offline [breakthrough timeline]({to('docs/interactive/breakthrough-timeline.html')}). Events of one company without a technique are on the company pages."])
     out += ["(Conflict note: Anthropic made the author of this page. It or its tool Claude Code is in five rows: cached text of August 2024, Claude Code of February 2025, the prices of Claude Fable 5.1, its listing in November 2026, and µSmith.)", "", "## The shape of it", "", f"![Timeline of six lanes, techniques, engines, models, prices, companies and chips, from 2015 to 2026. The turning points are named. Before 2022 the lanes are thin; from 2023 on most are crowded.]({to('docs/assets/charts/master-timeline.svg')})", "",
             "**Figure 1. Ideas first, engines next, then prices and purchases.** Source: `data/master_timeline.csv`, December 2026.", ""]
     year = ""
@@ -123,7 +123,7 @@ def timeline():
         e = m[x["milestone_id"]]; y = e["date"][:4]; y = "Before 2016" if int(y) < 2016 else y
         if y != year:
             year = y; out += ([""] if out[-1] else []) + [f"## {y}", "", "| Date | What happened | Kind | Why it counts | Here |", "|---|---|---|---|---|"]
-        d = day(e["date"]); d = d.rsplit(" ", 1)[0] if y != "Before 2016" and " " in d else d
+        d = day(e["date"]); d = (d.rsplit(" ", 1)[0] if y != "Before 2016" and " " in d else d) + (" `[VERIFY]`" if "[VERIFY]" in e["notes"] else "")
         out.append(f"| {d} | {'★ ' if x['turning_point'] == 'yes' else ''}[{x['event']}]({e['source_url']}) | {name[x['lane']]} | {x['why']} | {see(x['page'])} |")
     return out + [""] + related("2.0", "3.0", "4.0", "4.8", "R.2")
 
@@ -154,7 +154,7 @@ def diligence():
            "- **Much of the work can be done before the talk,** from price lists, code, status pages and lists of suppliers.",
            "- The list is for anybody who wants to understand a firm: a customer, a job seeker, a partner, a journalist. It is no advice to buy or to invest, and it is written for no particular reader.",
            "- Behind nearly every question stands a page with the facts that led to it.", "",
-           f"(Conflict note: Anthropic made the author of this page. It is a model maker and would have to answer the questions to model makers. The case behind question 6 is its own.)", "",
+           f"(Conflict note: Anthropic made the author of this page. It is a model maker and would have to answer the questions to model makers. The cases behind questions 6 and 96 are its own. Behind 96 it is Claude Opus 4.7, which cuts a text into more tokens.)", "",
            "## If there is time for only five", "", f"![Five boxes in a row: what a free engine cannot do, which paid hours earn, which costs are in the margin, how bad answers are noticed, and what customers would use instead.]({rel('docs/assets/svg/dd-five.svg')})", "",
            "**Figure 1. Five questions that cannot be answered with a slogan.** Source: this repo, our choice, December 2026.", "",
            "The first tests the advantage, the second and third the business, the fourth the craft, and the last one the need.", "",

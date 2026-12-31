@@ -50,7 +50,7 @@
 | 7 | [2.18.2 Continuous batching (Orca)](../part-2-techniques/breakthroughs/02-continuous-batching.md) | 8 | The story of the batch that nobody has to wait for |
 | 8 | [3.1 vLLM](../part-3-frameworks/deep-dives/3.01-vllm.md) | 22 | The most used engine from the inside |
 | 9 | [4.0 How the industry formed](../part-4-companies/4.00-history.md) | 27 | How the companies came and went |
-| 10 | [4.5.4 Private engines against open-source engines](../part-4-companies/comparisons/04-private-vs-open-engines.md) | 8 | Private engines against free ones |
+| 10 | [4.5.4 Private engines against open-source engines](../part-4-companies/comparisons/04-private-vs-open-engines.md) | 9 | Private engines against free ones |
 | 11 | [4.6.5 A price war](../part-4-companies/case-studies/05-price-war.md) | 9 | A price war with the books open |
 | 12 | [5.1 Cost per token from first principles](../part-5-economics/5.1-cost-per-token.md) | 11 | The cost of a token from the chip upward |
 | 13 | [5.2 Prices over time](../part-5-economics/5.2-prices.md) | 15 | Prices over time |

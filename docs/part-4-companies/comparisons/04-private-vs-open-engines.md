@@ -1,12 +1,12 @@
 # 4.5.4 Private engines against open-source engines
 
-**Type:** comparison 4.5.4 · **Checked:** 2026-12-31 · **Question:** sellers say that their own engine beats the free ones. By how much, for how long, and who measured it? · **Reading time:** 8 minutes
+**Type:** comparison 4.5.4 · **Checked:** 2026-12-31 · **Question:** sellers say that their own engine beats the free ones. By how much, for how long, and who measured it? · **Reading time:** 9 minutes
 
 ## The short version
 
 - **The private side wins nearly every published test, and it nearly always runs the test itself.** Of 42 comparisons since 2023 the seller or maker ran 33 alone. Five more set such a run beside public ones.
 - **By how much:** on the same chips the middle of the highest claims was 4 times in 2023 and 2024, and 2 times since. (Without two runs that had vLLM on both sides: 2.2.)
-- **Only two closed products were run by a neutral party.** TileRT, with the free vLLM on its reading chips, was level with SGLang at up to 300 tokens a second for each user. At 350 to 442 it did 1.2 to 2.4 times the work. OpenAI's kernels, inside a copy of vLLM, did 1.4 to 6.2 times the best public run, but without code or a record of the run.
+- **Only two closed products were run by a neutral party.** TileRT, with the free vLLM on its reading chips, was level with SGLang at up to 300 tokens a second for each user. At 350 to 442 it did 1.2 to 2.4 times the work. OpenAI's kernels did 2 to 6.2 times the best public run on NVIDIA's GB300 and 1.4 to 2 times on AMD's MI355X, but without code or a record of the run.
 - **The audited contest does not help.** The one paid product in it ran vLLM itself.
 - **For how long:** three leads were matched after 18 to 73 days. For four others we can only date when the open engine got the same feature, after 107 to 347 days.
 - **Most comparisons cannot be checked.** Only 12 of 42 name the version of the open engine.
@@ -30,7 +30,7 @@
 
 **Figure 1. Only four of 42 comparisons had a judge.** In the two audited ones the paid product had vLLM inside. Source: 42 published comparisons, October 2023 to December 2026, collected by one rule, `data/calc/engine_comparisons.csv` with a link for each, grades A to D. Two pages that are gone are left out.
 
-**How we chose them.** One side is an engine that a firm keeps closed, the other an open one. There is a number, and we could open the page. The gains are of different kinds: speed for one user, work of a machine, or time to an answer. Modular's engine counts as private, because its core was closed until October 2026. So does MangoBoost's paid product, although its core is vLLM.
+**How we chose them.** One side is an engine that a firm keeps closed, the other an open one. There is a number, and we could open the page. The gains differ in kind: speed for one user, work of a machine, or time to an answer. Modular's engine counts as private, because its core was closed until October 2026. So does MangoBoost's paid product, although its core is vLLM.
 
 ## What the tests say
 
@@ -40,14 +40,14 @@
 
 **Figure 2. At normal speeds level, at high ones up to 2.4 times the work.** Source: InferenceX, 22 and 23 December 2026, DeepSeek V4.1 Flash, 4 bits, recorded coding sessions, both sides at equal speed by the calculator of InferenceX, `data/calc/tilert_vs_open.csv`, grade B. At none of the six speeds did both sides have a run of their own, so the values lie on curves between runs. Both sides had 32 writing chips; the number of reading chips differs, and on TileRT's side they ran vLLM.
 
-**What the picture does not show.** Between 442 and 654 tokens a second for each user SGLang's build of December was not tested. Two runs of its older build of November, on four chips without the split, did far less work there. Against vLLM's runs there, of November and December and also without the split, TileRT did 5 to 8 times the work. Slower than 229 tokens a second TileRT was not tested. There SGLang has four runs of December, each with more work for each chip than any run of TileRT. With a single user TileRT wrote 1,724 tokens a second on 28 chips and SGLang 1,370 on 8, so 1.26 times. On 12 chips it was 1.11.
+**What the picture does not show.** Between 442 and 654 tokens a second SGLang's December build was not tested. Two runs of its older build of November, on four chips without the split, did far less work there. Against vLLM's runs there, of November and December and also without the split, TileRT did 5 to 8 times the work. Below 229 tokens a second TileRT was not tested. There SGLang has four runs of December, each with more work for each chip than any of TileRT. With a single user TileRT wrote 1,724 tokens a second on 28 chips and SGLang 1,370 on 8, so 1.26 times. On 12 chips it was 1.11.
 
 | Test | Private against open | Who ran it | Grade |
 |---|---|---|---|
 | MLPerf [5.1](https://raw.githubusercontent.com/mlcommons/inference_results_v5.1/main/summary_results.json) and [6.1](https://raw.githubusercontent.com/mlcommons/inference_results_v6.1/6623c6c8bac460c46a8768ac261bc0889c9c7f13/summary.csv), MangoBoost's paid product with vLLM inside, against vLLM, on eight AMD chips | 0.97 to 1.05. It says nothing about closed engines | Each side its own, rivals check | A |
 | MLPerf 6.1, AMD's own entry, against the best vLLM entry on the same chips. Not one of the 42: whether its engine is closed is not known | 1.03 | The same | A |
 | TileRT on the writing chips and vLLM on the reading ones, against SGLang on one rack | 0.97 to 2.40 | Neutral site | B |
-| OpenAI's machine-written kernels and the best public run | 1.39 to 6.18 | Neutral site, but no code and no record of the run | B |
+| OpenAI's kernels and the best public run, GB300 / MI355X | 1.98 to 6.18 / 1.39 to 1.99 | Neutral site, but no code and no record of the run | B |
 | µSmith, engines written by Claude | 1.09 to 16; with the same layout on both sides 1.09 to 5.2 | [The authors](https://arxiv.org/abs/2612.02898), NVIDIA and Toronto | C |
 | Friendli against vLLM, October 2026 | 2.1 to 3.1 | The seller | D |
 

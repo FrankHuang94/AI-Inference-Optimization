@@ -16,7 +16,7 @@
 
 | You have | Read |
 |---|---|
-| Ten minutes | [The nine answers on one page](docs/part-6-synthesis/6.5-nine-answers.md) |
+| A quarter of an hour | [The nine answers on one page](docs/part-6-synthesis/6.5-nine-answers.md) |
 | Half an hour, an evening or a weekend | [The fast path](docs/reference/fast-path.md): three routes that build on each other |
 | One question | [All pages by question](docs/README.md), with reading times |
 | A meeting tomorrow | [The conversation guide](docs/reference/conversation-guide.md) and [one hundred questions](docs/part-6-synthesis/6.4-diligence-questions.md) to ask a company |
@@ -57,7 +57,7 @@ The full rules are [here](docs/reference/evidence-rules.md).
 | 2 | Optimization techniques ★ | 40 | 78,000 |
 | 3 | Frameworks and software systems ★ | 25 | 56,000 |
 | 4 | Company landscape ★ | 41 | 76,000 |
-| 5 | Economics | 6 | 11,000 |
+| 5 | Economics | 6 | 12,000 |
 | 6 | Synthesis | 5 | 12,000 |
 | Reference | Glossary, papers, timeline, conversation guide, flashcards | 6 | 19,000 |
 <!-- nav:end -->
