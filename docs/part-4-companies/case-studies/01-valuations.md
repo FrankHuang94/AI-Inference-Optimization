@@ -10,7 +10,7 @@
 - **The price needs a lot of growth.** At the rounds for which we know the sales, $71 billion together, the price takes twelve times those sales within five years, by our simple model. At $88 billion it takes $67 billion a year.
 - **None of the five publishes a margin.** Outside estimates give 45% for Together and 50% for Fireworks (grade E). Snowflake and Datadog keep 66% and 80%.
 
-(Conflict note: Anthropic made the author of this page. Several investors in these hosts have also invested in Anthropic: among others Altimeter, Accel, Lightspeed, Sequoia, General Catalyst and NVIDIA. Anthropic's own agents run in the rooms of Modal, so a part of the sales named below may come from Anthropic. The [company pages](../deep-dives/baseten.md) name them one by one.)
+(Conflict note: Anthropic made the author of this page. Several investors in these hosts have also invested in Anthropic: among others Altimeter, Accel, Lightspeed, Sequoia, General Catalyst and NVIDIA. Users of two Anthropic products can run their work in the rooms of Modal, and pay Modal for it. The [company pages](../deep-dives/baseten.md) name them one by one.)
 
 ## What happened
 
@@ -59,7 +59,7 @@ Four cautions. Baseten's sales are from March and its value from June, so its tr
 
 **Figure 4. The same price as Snowflake and Datadog, twice to three times that of chip rental.** Source: company reports and share prices of 30 December 2026, `data/calc/valuation_listed.csv`. The two sides are not measured alike. For the listed firms debt is added, cash taken off, and the last quarter counted four times. For the hosts it is the plain value and one month times twelve.
 
-**The stock market has turned from chips to software.** From 1 July to 30 December 2026 the shares of the four firms with chips and clouds fell: CoreWeave 37%, DigitalOcean 45%, Cerebras 48%, Nebius 62%. Two of them had more than doubled their sales. Of the three software firms Cloudflare rose 69% and Snowflake 17%, Datadog fell 23%. In the same half-year the values of Baseten, fal and Modal at least doubled in private rounds.
+**In our table of seven the prices turned from chips to software.** From 1 July to 30 December 2026 the shares of the four firms with chips and clouds fell: CoreWeave 37%, DigitalOcean 45%, Cerebras 48%, Nebius 62%. Two of them had more than doubled their sales. Of the three software firms Cloudflare rose 69% and Snowflake 17%, Datadog fell 23%. In the same half-year the values of Baseten, fal and Modal at least doubled in private rounds.
 
 **Third sum: why does it matter which of the two they are?** A cloud shows what chips do to a dollar of sales.
 
@@ -86,7 +86,7 @@ At the values of the table all five together need $54 billion a year by about 20
 
 ## The lesson
 
-The hosts did not become valuable because running a model stopped being a commodity. The [price war](05-price-war.md) goes on. They became valuable because demand grew faster than prices fell, and because they sold more than tokens.
+The hosts did not become valuable because running a model stopped being a commodity. The [price war](05-price-war.md) goes on. By our reading they became valuable because demand grew faster than prices fell, and because most of them sold more than tokens.
 
 The price assumes that two things last: growth, and a margin like that of software. The first has been shown for one or two years. The second has been shown by nobody. Fireworks is said to [aim at 60%](https://sacra.com/c/fireworks-ai/), which would still be below Snowflake (grade E). People who know the books call the margins of the whole field [thin](https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/) (press, grade E). The audited books of [SiliconFlow](../deep-dives/siliconflow.md), a Chinese seller of tokens, show the opposite for 2025.
 

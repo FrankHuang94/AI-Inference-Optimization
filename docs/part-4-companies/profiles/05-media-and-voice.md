@@ -7,6 +7,7 @@
 This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The first two sell other firms' models, the last two their own. Decart does something of both. Each profile has the same order: the firm, the offer and its price, the software, outside evidence, trouble, our judgment.
 
 - **Places** such as "28th of 65" are our count in the lists of Artificial Analysis on 31 December 2026 (grade B). The site sends one request at a time, so its times say nothing about heavy load.
+- A *kernel* is a small program for one calculation on one chip.
 - **All five keep their engines closed.** Only pieces around them are open.
 - **Four of the five move toward the machine.** Runware builds containers full of chips, Decart writes kernels for three makers, Deepgram and ElevenLabs run machines of their own. Only WaveSpeedAI wants to own nothing. That is our reading.
 - The largest seller of this trade, [fal](../deep-dives/fal.md), has its own page. Six shops for pictures are [compared here](../comparisons/05-media-inference.md).
@@ -27,7 +28,7 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 
 **Outside evidence.** Slow. Twelve of its models are measured. It is last with three, and first with two that partners run for it. With the nine that it runs itself four fifths of the rivals are faster. We found no test of the containers.
 
-**Trouble.** Nineteen incidents in ninety days, eight of them large. Its own pages disagree on how many requests it has served: 10 billion or 20.
+**Trouble.** Nineteen [incidents](https://thirdpartyindex.com/vendors/runware) in ninety days, eight of them large (our count). Its own pages disagree on how many requests it has served: 10 billion or 20.
 
 **Judgment.** A shop that wants to become a builder. **To watch in 2027:** how many containers stand and work.
 
@@ -45,7 +46,7 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 
 **Outside evidence.** Last with five of eight measured models. Its own version of MiniMax H3 is not in the test.
 
-**Trouble.** Two large incidents in ninety days. It does not mark who runs a model.
+**Trouble.** Two large [incidents](https://thirdpartyindex.com/vendors/wavespeedai) in ninety days (our count). It does not mark who runs a model.
 
 **Judgment.** A good idea, given away early, brought the first customers. Any rival can use it, too. **To watch in 2027:** a neutral test of its own version of H3.
 
@@ -99,7 +100,7 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 
 **Outside evidence.** Listeners voted two of its voices 5th and 6th of 121. Its cheap fast one, Flash v2.5, came 71st, and version 3 Conversational 22nd. No other offer was both as good and as fast as its v4 Turbo. Its transcription has the second-fewest errors of 65.
 
-**Trouble.** Forty-eight incidents in ninety days, seventeen of them large. In May 2026 journalists, narrators and voice actors filed a [proposed class action](https://www.loevy.com/wp-content/uploads/2026/05/Eleven-Labs-BIPA-Complaint.pdf) in Illinois. They say that ElevenLabs used their voices for training without consent. By the press similar suits went to large clouds. Nothing is decided.
+**Trouble.** Forty-eight [incidents](https://thirdpartyindex.com/vendors/elevenlabs) in ninety days, seventeen of them large (our count). In May 2026 journalists, narrators and voice actors filed a [proposed class action](https://www.loevy.com/wp-content/uploads/2026/05/Eleven-Labs-BIPA-Complaint.pdf) in Illinois. They say that ElevenLabs used their voices for training without consent. Similar suits name Amazon, Google and Microsoft ([press](https://capitolnewsillinois.com/news/tech-giants-sued-over-stealing-voices-of-well-known-journalists-voice-actors-to-train-ai/), grade E). Nothing is decided.
 
 **Judgment.** The best-loved voices, at falling prices, with rivals close behind at half the price. **To watch in 2027:** whether the outside delay comes down to the advertised one.
 

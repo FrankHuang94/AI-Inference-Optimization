@@ -1,6 +1,6 @@
 # RadixArk (SGLang)
 
-**Type:** company deep dive 4.3.8 · **Checked:** 2026-12-30 · **Group:** engine company · **Sources:** company posts and terms, a long interview with the chief executive, SGLang's list of maintainers and git history, tax data of a charity · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.8 · **Checked:** 2026-12-31 · **Group:** engine company · **Sources:** company posts and terms, a long interview with the chief executive, SGLang's list of maintainers and git history, tax data of a charity · **Reading time:** 9 minutes
 
 ## Snapshot
 
@@ -78,7 +78,7 @@ The new work is about training, not serving. When a model learns from trial and 
 
 **It has happened before.** LMSYS began in 2023 as a group from several universities. Its other famous project, Chatbot Arena, left to become a company. In January 2026 that company was [worth $1.7 billion](https://siliconangle.com/2026/01/06/ai-evaluation-startup-lmarena-raises-150m-1-7b-valuation/) (grade E). LMSYS calls such a project "graduated". SGLang has stayed with the charity, and the company grew beside it.
 
-**How much of the code does it write?** The answer depends on the rule. From July to December 2026, 2% of SGLang's changes had an address of RadixArk as author, 275 of 11,923. Count every change by a person who has ever used such an address, and it is 24%. Add people whose job is known only from posts, and it is 34%. Four of these people alone wrote 22%.
+**How much of the code does it write?** The answer depends on the rule. From July to December 2026, 2% of SGLang's changes had an address of RadixArk as author, 275 of 11,923, those of robots included. Count every change by a person who has ever used such an address, and it is 24%. Add people whose job is known only from posts, and it is 34%. Four of these people alone wrote 22%.
 
 vLLM's rules say that seats belong to people and not to companies. SGLang has no such text. Since November 2026 a consortium of nine companies, RadixArk among them, gives advice, with two meetings a year on the plan. By its own words the maintainers ["keep responsibility"](https://www.lmsys.org/blog/2026-11-12-sglang-consortium) for technical decisions.
 

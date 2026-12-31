@@ -27,7 +27,7 @@ def multiverse():
             j = seen.get(round(x), 0); seen[round(x)] = j + 1; ax.scatter([x], [i + .16 * j], s=90, color=c, edgecolors="white", linewidths=1.2, zorder=3)
         m = sorted(v)[len(v) // 2] if len(v) % 2 else (sorted(v)[len(v) // 2 - 1] + sorted(v)[len(v) // 2]) / 2; ax.plot([m, m], [i - .28, i + .28], color=C.INK, lw=2, zorder=2); ax.text(m, i - .42, f"middle {m:.0f}%", ha="center", fontsize=9.6)
     ax.set_yticks([0, 1], ["eight more\noutside tests", "six tests on its page,\nthree run by an outsider"]); ax.set_ylim(-.6, 1.5); ax.set_xlim(45, 106); ax.set_xticks([50, 60, 70, 80, 90, 100], [f"{x}%" for x in (50, 60, 70, 80, 90, 100)]); ax.grid(axis="y", visible=False)
-    K.save(fig, "charts/small-multiverse.svg", "Source: Multiverse Computing, model page (grade C); Artificial Analysis (grade B); both read on 31 December 2026. Our division.", "Share of the original's score that a halved model keeps", f"Company tests: {', '.join(f'{x:.0f}' for x in a)} percent. Outside tests: {', '.join(f'{x:.0f}' for x in b)} percent")
+    K.save(fig, "charts/small-multiverse.svg", "Source: Multiverse Computing, model page (grade C); Artificial Analysis (grade B); both read on 31 December 2026. Our division.", "Share of the original's score that a halved model keeps", f"Shown by the company, three of the six run by an outsider: {', '.join(f'{x:.0f}' for x in a)} percent. Other outside tests: {', '.join(f'{x:.0f}' for x in b)} percent")
 
 
 def wafer():

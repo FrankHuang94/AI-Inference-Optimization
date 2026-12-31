@@ -14,7 +14,7 @@ N, M, X, B, G = C.COMPUTE, C.MONEY, C.NETWORK, C.BAD, C.GOOD
 
 
 def doors():
-    Q.doors("svg/nvidia-doors.svg", "The programs are free. Support costs money", "List prices of 31 December 2026", [
+    Q.doors("svg/nvidia-doors.svg", "The newest programs are free. Support and a steady edition cost money", "List prices of 31 December 2026", [
         ("Free programs", "TensorRT-LLM, Dynamo, Run:ai, and models in a container (NIM)", "No charge", "Help from a forum"),
         ("NVIDIA AI Enterprise", "Support, a steady edition of NIM, tested versions", "By the chip and year", "$4,500 for one year, $18,000 for five"),
         ("The same in a cloud", "On top of the price of the machine", "By the chip and hour", "$1, with three calls to support"),

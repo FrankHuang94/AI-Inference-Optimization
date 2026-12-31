@@ -17,7 +17,7 @@ usd = lambda m: f"${m / 1000:.1f}B" if m >= 1000 else f"${m:.0f}M"
 def prices():
     books = {r["deal_id"]: float(r["price_usd_m"]) for r in D.read("deal_accounts.csv") if r["price_usd_m"]}; items = []; small = []
     for r in D.priced():                                                     # the price in the buyer's books where a filing gives one
-        v = books.get(r["deal_id"], float(r["price"])); name = SHORT.get(r["target"], r["target"].split(" (")[0]); (items if v >= 100 else small).append((f"{r['buyer'].split(' (')[0]}: {name}, {r['day'][:4]}", v, M if r["deal_id"] in books else C.WAIT, ("up to " if name == "OctoAI" else "") + usd(v)))
+        v = books.get(r["deal_id"], float(r["price"])); name = SHORT.get(r["target"], r["target"].split(" (")[0]); (items if v >= 100 else small).append((f"{r['buyer'].split(' (')[0]}: {name}, {r['day'][:4]}", v, M if r["deal_id"] in books else C.WAIT, ("up to " if name in ("OctoAI", "Taalas") else "") + usd(v)))
     items.sort(key=lambda t: -t[1]); small.sort(key=lambda t: -t[1]); low = min(v for _, v, *_ in small)
     Z.dots("charts/deals-prices.svg", f"{len(items)} purchases above $100 million, one of them far above all others", "Price in dollars. Each line to the right is ten times as much", [(a, [(v, c, "o", t)]) for a, v, c, t in items], f"Source: data/deals.csv and data/calc/deal_accounts.csv, completed purchases of 2023 to 2026. Orange: in the buyer's books or its filing. Gray: from the press or the firm. Not drawn: {len(small)} smaller ones, down to ${low:g} million.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.33, log=True, ticks=[100, 1000, 10000], fmt=lambda v: f"${v / 1000:g}B" if v >= 1000 else f"${v:g}M", h=1.6 + .37 * len(items))
 
@@ -35,8 +35,8 @@ def open_():
 
 
 def fates():
-    k = D.known(); l = D.known("license"); groups = ["chip makers", "clouds and hosts", "other buyers", "AI labs"]; col = {"kept": G, "folded_in": N, "closed": B, "opened": X}; lab = {"kept": "still sold", "folded_in": "folded into the buyer's own", "closed": "closed", "opened": "given away"}; H = 3.7
-    fig, ax = K.figure("A third of the products are still sold with a chip maker, nearly half with a cloud", "Products after a purchase, by kind of buyer, number of purchases", h=H, left=.24, right=.96, top=.7, bottom=.13); desc = []
+    k = D.known(); l = D.known("license"); h = D.known("hire"); groups = ["chip makers", "clouds and hosts", "other buyers", "AI labs"]; col = {"kept": G, "folded_in": N, "closed": B, "opened": X}; lab = {"kept": "still on offer", "folded_in": "folded into the buyer's own", "closed": "ended", "opened": "given away"}; H = 3.7
+    fig, ax = K.figure("Still on offer: a third at chip makers, nearly half at clouds", "Products after a purchase, by kind of buyer, number of purchases", h=H, left=.24, right=.96, top=.7, bottom=.13); desc = []
     for i, g in enumerate(reversed(groups)):
         c = Counter(r["result_kind"] for r in k if r["group"] == g); x = 0
         for kind in ("kept", "folded_in", "closed", "opened"):
@@ -46,12 +46,12 @@ def fates():
         ax.text(x + .4, i, f"{sum(c.values())} purchases", va="center", fontsize=10, color=C.INK2); desc.append(f"{g}: " + ", ".join(f"{lab[a]} {b}" for a, b in c.items()))
     ax.set_yticks(range(4), list(reversed(groups))); ax.set_xlim(0, 30); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
     fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=col[a], label=lab[a]) for a in lab], loc="upper left", bbox_to_anchor=(.02, .815), ncols=4, fontsize=10)
-    K.save(fig, "charts/deals-fates.svg", f"Source: our look at {len(k)} products on 31 December 2026, purchases of 2023 to 2026, data/calc/deal_results.csv, grades A to E. Licenses with hiring are counted apart: {len(l)}, of which {sum(r['result_kind'] == 'closed' for r in l)} products ended.", "What became of products after a sale", "; ".join(desc))
+    K.save(fig, "charts/deals-fates.svg", f"Source: our look at {len(k)} products on 31 December 2026, completed purchases of 2023 to 2026, data/calc/deal_results.csv, grades A to E. Counted apart: {len(l)} licenses with hiring, of which {sum(r['result_kind'] == 'closed' for r in l)} products ended, and {len(h)} hires without a known license, of which {sum(r['result_kind'] == 'closed' for r in h)} ended.", "What became of products after a sale", "; ".join(desc))
 
 
 def notice():
     short = {"Untether AI (engineering team)": "Untether AI", "Ona (formerly Gitpod)": "Ona", "Humanloop (team)": "Humanloop", "Portkey": "Portkey's free plans", "Deno": "Deno's hosting"}; n = D.notice(); m = median(a for a, _ in n); items = [(short.get(t, t), a, B if a < m else N, f"{a} days") for a, t in n]
-    Z.bars("charts/deals-notice.svg", f"About six weeks of notice in the middle of {len(n)} cases", "Days from the notice to the end of the service", items, f"Source: notices of the firms, 2024 to 2026, cases with a known date, data/calc/deal_results.csv, grades B to E. Red: less than the middle ({m:.0f} days). For Clarifai counted from the news of the sale.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.22)
+    Z.bars("charts/deals-notice.svg", f"About six weeks of notice in the middle of {len(n)} cases", "Days from the notice to the end of the service", items, f"Source: notices of the firms, 2024 to 2026, cases with a known date, data/calc/deal_results.csv, grades C to E. Red: less than the middle ({m:.0f} days). For Clarifai counted from the news of the sale.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.22)
 
 
 def books():

@@ -2,7 +2,7 @@
 
 **Type:** company deep dive 4.3.15 · **Checked:** 2026-12-31 · **Group:** inference cloud, China · **Sources:** its draft prospectus with audited accounts, price pages and release notes, a paper with Huawei, a state institute's test, interviews · **Reading time:** 10 minutes
 
-**Why this company?** We wanted one Chinese provider among the sixteen firms, chosen on evidence. SiliconFlow is the only one of the five that we compared whose audited accounts can be opened today. The other four are PPIO, Infinigence AI, Novita AI and Approaching.AI. PPIO filed twice for the stock exchange, and both filings have lapsed. For no American company that lives mainly from selling the tokens of open models did we find such a document. Anthropic and Cerebras publish accounts, but one sells its own models and the other runs its own chips.
+**Why this company?** We wanted one Chinese provider among the sixteen firms, chosen on evidence. SiliconFlow is the only one of the five that we compared whose audited accounts can be opened today. The other four are PPIO, Infinigence AI, Novita AI and Approaching.AI. PPIO filed twice for the stock exchange, and both filings have lapsed. For no American seller that lives mainly from the tokens of open models did we find such a document.
 
 ## Snapshot
 
@@ -22,7 +22,7 @@ Yuan figures are converted at the rate of the day or the average of the year, by
 
 ## Founding story
 
-Yuan Jinhui left Microsoft's research lab in Beijing and started OneFlow in 2017, an open program for *training* large models. For four years it had no revenue, as Yuan [tells it](https://www.163.com/dy/article/IPT9ADAN0531M1CO.html). Then the team of 40 lived through four employers in one year. In spring 2023 a co-founder of the delivery firm Meituan took it into a new AI lab. The founder fell ill, and in June Meituan bought the lab. In August 35 of the 40 left with Yuan and began again. The prospectus adds a detail: the old company was in Yuan's hands again by then or soon after. In June 2026 SiliconFlow agreed to buy its inventions for 44.5 million yuan.
+Yuan Jinhui left Microsoft's research lab in Beijing and started OneFlow in 2017, an open program for *training* large models. For four years it had no revenue, as Yuan [tells it](https://www.163.com/dy/article/IPT9ADAN0531M1CO.html). Then the team of 40 lived through four employers in one year. In spring 2023 a co-founder of the delivery firm Meituan took it into a new AI lab. In June Meituan bought the lab. In August 35 of the 40 left with Yuan and began again. In June 2026 SiliconFlow agreed to buy its inventions for 44.5 million yuan.
 
 The bet had turned round. Few would train models, and everybody would run them. The first product was software to run models faster. It sold badly, says Yuan, because Chinese customers hardly pay for software alone. So from May 2024 the company sold the computing as well.
 
@@ -63,13 +63,13 @@ Yuan calls the engine SiliconLLM written from the ground up. The filing names no
 
 **Figure 5. A faster answer for the user costs more than three times as much.** Source: [Huawei and ten people of SiliconFlow](https://arxiv.org/abs/2506.12708), June 2025, grade B; rent of late 2026 by [Shanghai Metals Market](https://news.metal.com/newscontent/SRH4GVAADPBL4SYGLU57LR5DIVPPKXBLTLSUOEA-smm-computing-power-news-910c-16-units-quoted-at-52000-per-unit-per-month), grade E; our division.
 
-The paper is a maker's own test. Its headline of 6,688 tokens a second for reading is a projection with a perfect spread of the work. Measured were 5,655. For writing its table has four results for each chip: the Ascend 1,943 tokens a second, NVIDIA's H800 at DeepSeek 1,850 on an average day and 2,325 in DeepSeek's published profile, an H100 with SGLang 2,172. The Ascend wins only when the result is divided by its smaller computing power. And its figure assumes that 70% of the guessed tokens are right.
+The paper is a maker's own test. Its headline of 6,688 tokens a second for reading is a projection with a perfect spread of the work. Measured were 5,655. For writing its table has four results for each chip: the Ascend 1,943 tokens a second, NVIDIA's H800 at DeepSeek 1,850 on an average day and 2,325 in DeepSeek's published profile, an H100 with SGLang 2,172. The Ascend wins only when the result is divided by its smaller computing power. Its figure and that of SGLang assume that 70% of the guessed tokens are right.
 
 ## The insight behind the company
 
-**"Healthy cost cutting rests on yield, not on subsidy"** ([Yuan](https://www.siliconflow.cn/news/91919bed-fa3d-41d5-b473-1c4ef6afa03e), December 2026, our translation). Yuan compares with oil. Since 1913 refineries have got much more gasoline out of the same barrel. Whoever gets more tokens out of the same hour can ask less and still earn.
+**"Healthy cost cutting rests on yield, not on subsidy"** ([Yuan](https://www.siliconflow.cn/news/91919bed-fa3d-41d5-b473-1c4ef6afa03e), December 2026, our translation). Yuan compares with refineries, which learned to get more gasoline out of a barrel. Whoever gets more tokens out of the same hour can ask less and still earn.
 
-The books of 2025 show the other half. SiliconFlow gave new users free tokens that cost it 54.2 million yuan of computing. How many of them paid later is not stated. That is almost as much as its whole revenue, and it stands under marketing.
+The books of 2025 show the other half. SiliconFlow gave new users free tokens that cost it 54.2 million yuan of computing. That is almost as much as its whole revenue, and it stands under marketing.
 
 ![Stacked bar. Of 159 million yuan of computing bought in 2025, 60 served paying customers, 54 was given away and 45 went into research. Revenue was 55 million.](../../assets/charts/siliconflow-computing.svg)
 
@@ -92,15 +92,15 @@ In its worst month only 85% of the calls to one Qwen model worked. The filing pr
 | [Artificial Analysis](https://artificialanalysis.ai/leaderboards/providers), 30 December 2026, four models; ranks are our count | Speed: 24th of 29, 21st of 22, 21st of 21, 21st of 22. Cost: **1st of 29**, 18th, 17th, 20th | B |
 | [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, four models, through a marketplace | 6.8 to 20.1 points behind the best seller. Some answers stopped at a length limit | B |
 | [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form | 99.8% and 99.0%, near the maker | C |
-| Broken orders to tools, [.txt](https://providers.dottxt.ai/providers/siliconflow.json), 24 to 31 December 2026 | Thirteen models: from 1st of 4 and 3rd of 6 to 32nd of 36, 50th of 56 and 39th of 40. With one small model 69% of the orders were broken | B |
-| [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), half an hour on 31 December 2026, DeepSeek V4.1 Flash | 10th of 71 by price, 70th by speed | A |
+| Broken orders to tools, [.txt](https://providers.dottxt.ai/providers/siliconflow.json), 24 to 31 December 2026 | Thirteen models: from 1st of 4 and 3rd of 9 to 50th of 56, 39th of 40, last of 8 and last of 6. In the last case, a small model, 69% of the orders were broken | B |
+| [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), half an hour on 31 December 2026, DeepSeek V4.1 Flash | 10th of 71 by price, 70th by speed | B, the price A |
 | [Openbenchmarks](https://openbenchmarks.com/inference), September 2026 | Not in it | |
 
 **Reliability.** Its [status page](https://siliconflow.statuspage.io) shows one incident ever, from 2024. Nothing there mentions the attack of December 2026.
 
 ## Customer case study
 
-**Haivivi, a maker of talking toys, October 2026.** Its technical head [speaks](https://www.siliconflow.cn/customers/e6bfcef0-0bd5-476d-8619-6aa5a2e20b4f) on SiliconFlow's site (grade C, in Chinese). More than 300,000 toys have been switched on so far, more than 50,000 are used on a normal day. A child cried because the toy answered too slowly. The firm gave SiliconFlow one small job, to sort what a child wants. In its own test the host was faster than the model's maker.
+**Haivivi, a maker of talking toys, October 2026.** Its technical head [speaks](https://www.siliconflow.cn/customers/e6bfcef0-0bd5-476d-8619-6aa5a2e20b4f) on SiliconFlow's site (grade C, in Chinese). More than 300,000 toys have been switched on so far, more than 50,000 are used on a normal day. The firm gave SiliconFlow one small job, to sort what a child wants. In its own test the host was faster than the model's maker.
 
 **Checking the arithmetic.** Toys that have been on sale for a year still have about 200 turns of talk a day. 50,000 times 200 are about 10 million turns a day, if the newer toys are used as much. More cannot be checked. The model, the price and the seconds are missing.
 
@@ -119,7 +119,7 @@ So two makers of chips stood for a quarter of the revenue. Huawei is customer, s
 
 ## Pricing
 
-The same version of DeepSeek V4.1 Flash costs four times as much on the Chinese site as on the international one: 8 yuan for a million written tokens by day, or $1.20, against $0.30. At home it asks the [maker's own peak price](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/) from 8:00 to 2:00. DeepSeek itself asks 8 yuan only in office hours and 4 otherwise. On SiliconFlow's gateway [TokenPlus](https://www.tokenplus.cn/model/01a27481-d958-7425-8a5a-9a59b47c94dd/deepseek-deepseek-v4-1-flash-1214) four sellers asked 1.4 to 1.5 yuan at noon on 31 December, Alibaba 8. For the low price abroad we found no explanation.
+The same version of DeepSeek V4.1 Flash costs four times as much on the Chinese site as on the international one: 8 yuan for a million written tokens by day, or $1.20, against $0.30. At home it asks the [maker's own peak price](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/) from 8:00 to 2:00. DeepSeek itself asks 8 yuan only in office hours and 4 otherwise. On SiliconFlow's gateway [TokenPlus](https://www.tokenplus.cn/model/01a27481-d958-7425-8a5a-9a59b47c94dd/deepseek-deepseek-v4-1-flash-1214) four sellers asked 1.4 to 1.5 yuan at noon on 31 December and twice that two hours later. Alibaba asked 8 both times. For the low price abroad we found no explanation.
 
 A reserved group of machines pays only when it is busy. By the company's [own table](https://www.siliconflow.cn/reserved) it is cheaper than the shared service above a load of about 67% to 79% (our calculation for two models).
 
@@ -140,7 +140,7 @@ All figures are grade A. Of the loss of 2025, 158 million yuan are shares for st
 
 **For 2026 the filing gives hints that nobody has audited.** Tokens grew from 163 billion a day in December 2025 to 579 billion in April. In May sales abroad passed $1 million in one month, more than three times those of all 2025. And it expects to reach the exchange's revenue mark for a "commercial company" by the end of the year.
 
-**Its own statements have been too high before.** In June it spoke of a funding round of more than 2 billion yuan. The filing shows [1.26 billion](https://finance.sina.com.cn/stock/observe/2026-07-06/doc-inifwmvt8614910.shtml) for that round and the next together.
+**Its own statements have been higher than its filing.** On 16 June 2026 it [announced](https://finance.eastmoney.com/a/202606163772976661.html) a round of more than 2 billion yuan, and several million dollars a month from abroad (press, grade E). The filing two weeks later shows [1.26 billion](https://finance.sina.com.cn/stock/observe/2026-07-06/doc-inifwmvt8614910.shtml) for that round and the next together, and more than one million dollars. Whether later money was counted in, it has not said.
 
 ## Compute
 
@@ -159,17 +159,17 @@ It owns no chips. Five suppliers took 71% of its purchases in 2025, among them A
 
 By a study that SiliconFlow paid for, three clouds served 87% of China's token market in 2025. It was fourth with 1.5%.
 
-**The attack.** On 10 December 2026 SiliconFlow [told of an attack](https://api-docs.siliconflow.cn/docs/release-notes/overview) on its Chinese site. The day of the attack is not given. The hole was closed on 9 December. It refunds accounts on which strange use is proven, and all older keys stop working on 1 January 2027. The international site was not touched, it says.
+**The attack.** On 10 December 2026 SiliconFlow [told of an attack](https://api-docs.siliconflow.cn/docs/release-notes/overview) on its Chinese site. The day of the attack is not given. Keys of some customers may have been stolen. The hole was closed on 9 December. It refunds accounts on which strange use is proven, and all older keys stop working on 1 January 2027. The international site was not touched, it says.
 
 ## Advantage test
 
-![Bar chart of nine scores from 0 to 5. Neutrality scores 4. Talent, customer relationships and access to chips score 3. Capital, lock-in and cost score 2. Open source and data score 1.](../../assets/charts/siliconflow-advantage.svg)
+![Bar chart of nine scores from 0 to 5. Neutrality scores 4. Talent, customer relationships and access to chips score 3. Capital and lock-in score 2. Speed or cost, open source and data score 1.](../../assets/charts/siliconflow-advantage.svg)
 
 **Figure 9. Its best mark is for the chips of others.** Source: this repo's judgment, December 2026, by [one written rule](../../reference/evidence-rules.md#the-advantage-test-on-company-pages); evidence in `data/calc/advantage_scores.csv`.
 
 | Factor | Score | What set the score |
 |---|---|---|
-| Speed or cost lead | 2 | Cheapest of 29 with one model; near the end for speed |
+| Speed or cost lead | 1 | Cheapest of 29 with one model, in the back half with three others; near the end for speed |
 | Workflow lock-in | 2 | Installed software at 20 customers; the token service has a standard interface |
 | Influence over open source | 1 | Two small tools that nobody has cared for since 2025; nothing for the engines |
 | Access to chips | 3 | One contract over five years, all rented |

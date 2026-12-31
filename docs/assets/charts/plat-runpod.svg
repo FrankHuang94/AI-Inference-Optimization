@@ -787,7 +787,7 @@ L 638.103273 249.09283
 " clip-path="url(#pacc77a9420)" style="fill: none; stroke: #e4e6ea; stroke-width: 5; stroke-linecap: round"/>
    </g>
    <g id="line2d_13">
-    <path d="M 584.719037 210.647547
+    <path d="M 560.101846 210.647547
 L 584.719037 210.647547
 " clip-path="url(#pacc77a9420)" style="fill: none; stroke: #e4e6ea; stroke-width: 5; stroke-linecap: round"/>
    </g>
@@ -914,6 +914,11 @@ z
     </g>
    </g>
    <g id="PathCollection_2">
+    <g clip-path="url(#pacc77a9420)">
+     <use xlink:href="#mddbe53bae7" x="560.101846" y="210.647547" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
     <g clip-path="url(#pacc77a9420)">
      <use xlink:href="#mddbe53bae7" x="584.719037" y="210.647547" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.2"/>
     </g>
@@ -1048,7 +1053,7 @@ z
      <use xlink:href="#DejaVuSans-Bold-1a" transform="translate(534.015625 0)"/>
     </g>
    </g>
-   <g id="PathCollection_3">
+   <g id="PathCollection_4">
     <g clip-path="url(#pacc77a9420)">
      <use xlink:href="#mddbe53bae7" x="554.74291" y="172.202264" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.2"/>
     </g>
@@ -1060,7 +1065,7 @@ z
      <use xlink:href="#DejaVuSans-Bold-1b" transform="translate(69.578125 0)"/>
     </g>
    </g>
-   <g id="PathCollection_4">
+   <g id="PathCollection_5">
     <g clip-path="url(#pacc77a9420)">
      <use xlink:href="#mddbe53bae7" x="537.788304" y="133.756981" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.2"/>
     </g>
@@ -1104,7 +1109,7 @@ z
      <use xlink:href="#DejaVuSans-Bold-1b" transform="translate(69.578125 0)"/>
     </g>
    </g>
-   <g id="PathCollection_5">
+   <g id="PathCollection_6">
     <defs>
      <path id="m7181cf6c98" d="M 0 4.873397
 C 1.29244 4.873397 2.532119 4.359905 3.446012 3.446012

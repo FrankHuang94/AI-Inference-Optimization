@@ -76,7 +76,7 @@ def advantage():
 
 
 TIMELINE = [("rh9-ms-nm-found18", "Neural Magic starts at MIT", N), ("rh9-ms-deepsparse21", "Closed engine for processors", N), ("rh9-ms-nmvllm24", "Closed version of vLLM", N), ("vllm-m15", "Red Hat buys Neural Magic", X), ("vllm-m20", "Inference server on sale; llm-d starts", N), ("c213-ms-deepsparse-eol25", "Old engine ends", B),
-            ("rt9-ms-rhgitlab25", "Consulting data copied by strangers", B), ("rh9-ms-factory26", "One package with NVIDIA", X), ("f35-ms-cncf26", "llm-d goes to a foundation", X), ("rh9-ms-ibmcloud26", "By the token on IBM Cloud", M), ("rt9-ms-rhnpm26", "Malicious code in its public packages", B), ("rh9-ms-eus26", "First version with 18 months of care", N), ("c211-ms-llmd1", "llm-d 1.0", N), ("rh9-ms-rhai36", "Red Hat AI 3.6", N)]
+            ("rt9-ms-rhgitlab25", "Tells of a break-in at its consulting arm", B), ("rh9-ms-factory26", "One package with NVIDIA", X), ("f35-ms-cncf26", "llm-d goes to a foundation", X), ("rh9-ms-ibmcloud26", "By the token on IBM Cloud", M), ("rt9-ms-rhnpm26", "Malicious code in its public packages", B), ("rh9-ms-eus26", "First version with 18 months of care", N), ("c211-ms-llmd1", "llm-d 1.0", N), ("rh9-ms-rhai36", "Red Hat AI 3.6", N)]
 
 
 def timeline():

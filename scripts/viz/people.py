@@ -16,7 +16,7 @@ nick = lambda n: n.split(" (")[0].replace("Approaching.AI", "Approaching.AI")
 def network():
     q = O.read("origin_edges.csv"); firms = {}
     for r in q: firms.setdefault(r["parent"], {})[r["company"]] = r["in_count_of_41"] == "yes"
-    col = {"UC Berkeley": N, "MIT": X, "Stanford": C.INK2, "Tsinghua": C.INK2, "Technion": C.INK2, "Carnegie Mellon": C.INK2, "Google": C.WAIT, "Meta": C.WAIT, "Intel": C.WAIT, "Uber": C.WAIT}; use = {p for p, f in firms.items() if len(f) > 1}
+    col = {"UC Berkeley": N, "MIT": X, "Stanford": C.INK2, "Tsinghua": C.INK2, "Technion": C.INK2, "Carnegie Mellon": C.INK2, "University of Chicago": C.INK2, "Google": C.WAIT, "Meta": C.WAIT, "Intel": C.WAIT, "Uber": C.WAIT}; use = {p for p, f in firms.items() if len(f) > 1}
     if use != set(col): raise SystemExit(f"origin_edges.csv: origins with two or more firms have changed: {use ^ set(col)}")
     left = []
     for p in col:

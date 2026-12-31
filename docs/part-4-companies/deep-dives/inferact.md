@@ -1,6 +1,6 @@
 # Inferact (vLLM)
 
-**Type:** company deep dive 4.3.7 · **Checked:** 2026-12-30 · **Group:** engine company · **Sources:** company posts, its contract and documentation, vLLM's governance files and git history, a marketplace's public counts · **Reading time:** 10 minutes
+**Type:** company deep dive 4.3.7 · **Checked:** 2026-12-31 · **Group:** engine company · **Sources:** company posts, its contract and documentation, vLLM's governance files and git history, a marketplace's public counts · **Reading time:** 10 minutes
 
 ## Snapshot
 
@@ -84,7 +84,7 @@ The name vLLM is a [registered trademark](https://lfprojects.org/policies/tradem
 
 - **Answers.** Moonshot tests who serves its Kimi models correctly. On Kimi K3.1 Pro, Inferact is [within two points of the maker, or above it](https://github.com/MoonshotAI/Kimi-Vendor-Verifier), on all five tests, like nearly all of the eleven outside sellers (grade C). The two are [partners](https://inferact.ai/news/moonshot-partnership): Inferact helped to prepare the model before its release. So this is a check by the maker and no outside test.
 - **Tool calls.** [.txt](https://providers.dottxt.ai/providers/inferact-vllm.json) counted broken tool calls on a marketplace from 23 to 29 December 2026. With eight models Inferact ranged from first place to 55th of 56 (grade B; .txt sells a cure for broken calls).
-- **Speed.** One reading only. On 31 December 2026 its fast version of DeepSeek V4.1 Flash was the fastest of 71 offers on [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), 791 tokens a second, and the dearest (grade A). The free engine's results on [InferenceX](../../part-3-frameworks/layers/3.14-one-framework-many-chips.md) are public, and it submitted them itself.
+- **Speed.** One reading only. On 31 December 2026 its fast version of DeepSeek V4.1 Flash was the fastest of 71 offers on [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), 791 tokens a second, and the dearest (grade B, the price A). The free engine's results on [InferenceX](../../part-3-frameworks/layers/3.14-one-framework-many-chips.md) are public, and it submitted them itself.
 
 ## Customer case study
 

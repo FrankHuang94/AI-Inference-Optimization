@@ -54,7 +54,7 @@ def columns(rel, title, sub, items, source, desc, fmt="{:g}", h=3.6, ylabel="", 
 
 
 def dots(rel, title, sub, lines, source, desc, left=.27, h=None, log=False, ticks=None, fmt="{:g}", legend=None, xlabel=""):
-    """One line for each item with several marked values. lines: (label, [(value, color, marker, text)])."""
+    """One line for each item with several marked values. lines: (label, [(value, color, marker, text)]). A text that begins with "_" stands below its mark."""
     n = len(lines); H = h or 1.9 + .5 * n; fig, ax = K.figure(esc(title), esc(sub), h=H, left=left, bottom=.62 / H, right=.95, top=1 - (1.22 if legend else .95) / H)
     for i, (lab, pts) in enumerate(reversed(lines)):
         v = [p[0] for p in pts]; ax.plot([min(v), max(v)], [i, i], color=C.GRID, lw=5, zorder=1, solid_capstyle="round")
@@ -63,7 +63,7 @@ def dots(rel, title, sub, lines, source, desc, left=.27, h=None, log=False, tick
             k = same.get(x, 0); same[x] = k + 1                                  # equal values stand side by side, not on top of each other
             ax.scatter([x], [i - .24 * k], color=c, marker=m, s=95, zorder=3, edgecolors="white", linewidths=1.2)
             if t:
-                ax.annotate(esc(t), (x, i), xytext=(0, 9), textcoords="offset points", ha="center", fontsize=9.8, fontweight="bold")
+                low = t.startswith("_"); ax.annotate(esc(t.lstrip("_")), (x, i), xytext=(0, -17 if low else 9), textcoords="offset points", ha="center", fontsize=9.8, fontweight="bold")
     ax.set_yticks(range(n), [esc(q[0]) for q in reversed(lines)]); ax.set_ylim(-.6, n - .3); ax.grid(axis="y", visible=False)
     if log:
         ax.set_xscale("log"); ax.xaxis.set_minor_locator(K.matplotlib.ticker.NullLocator())
@@ -108,14 +108,14 @@ def flow(rel, title, sub, desc, items, source, note="", gap=26, size=13.5, body=
     s.source(source); s.save(rel)
 
 
-def layers(rel, title, sub, desc, rows, source, first=170):
-    """Rows from top to bottom, each with a name and one to five boxes. rows: (name, [(head, body, color)])."""
-    hs = []
+def layers(rel, title, sub, desc, rows, source, first=170, cols=0):
+    """Rows from top to bottom, each with a name and one to five boxes. rows: (name, [(head, body, color)]). cols: all boxes as wide as in a row of that many."""
+    hs = []; width = lambda parts: (904 - first - 9 * (max(len(parts), cols) - 1)) / max(len(parts), cols)
     for _, parts in rows:
-        w = (904 - first - 9 * (len(parts) - 1)) / len(parts); hs.append(max(len(wrap(a, 13, w - 20, True)) * 16.3 + (4 + len(wrap(b, 12, w - 20)) * 15.9 if b else 0) for a, b, _ in parts) + 18)
+        w = width(parts); hs.append(max(len(wrap(a, 13, w - 20, True)) * 16.3 + (4 + len(wrap(b, 12, w - 20)) * 15.9 if b else 0) for a, b, _ in parts) + 18)
     s = SVG(960, int(80 + sum(hs) + 8 * len(rows) + 30), title, desc); s.heading(title, sub); y = 80
     for (name, parts), h in zip(rows, hs):
-        k = wrap(name, 13, first - 14, True); s.text(28, y + h / 2 + 5 - (len(k) - 1) * 8.5, name, 13, bold=True, maxw=first - 14); w = (904 - first - 9 * (len(parts) - 1)) / len(parts)
+        k = wrap(name, 13, first - 14, True); s.text(28, y + h / 2 + 5 - (len(k) - 1) * 8.5, name, 13, bold=True, maxw=first - 14); w = width(parts)
         for i, (a, b, c) in enumerate(parts):
             s.box(28 + first + i * (w + 9), y, w, h, a, b, c, size=13, body_size=12)
         y += h + 8

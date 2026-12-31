@@ -1,6 +1,6 @@
 # Together AI
 
-**Type:** company deep dive 4.3.3 · **Checked:** 2026-12-30 · **Group:** inference cloud · **Sources:** company posts and documentation, filings of suppliers, six outside tests, two customers' own accounts · **Reading time:** 10 minutes
+**Type:** company deep dive 4.3.3 · **Checked:** 2026-12-31 · **Group:** inference cloud · **Sources:** company posts and documentation, filings of suppliers, six outside tests, two customers' own accounts · **Reading time:** 10 minutes
 
 ## Snapshot
 

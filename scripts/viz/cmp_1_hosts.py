@@ -44,7 +44,7 @@ def ranks():
 
 def chips():
     p = K.rows("gpu_prices.csv"); ids = {"H100": ("bt-gpu-04", "fireworks-01", "together-01"), "B200": ("bt-gpu-06", "fireworks-02", "together-02"), "B300": ("bt-gpu-07", "fireworks-03", "together-03"), "GB300": ("bt-gpu-08", "fireworks-04", "together-04")}
-    val = {r["gpu_price_id"]: float(r["usd_per_gpu_hour"]) for r in p}; lines = [(g, [(val[a], c, m, f"${val[a]:.2f}" if k in (1, 2) else "") for k, (a, c, m) in list(enumerate(zip(i, (C.INK2, M, N), ("s", "o", "D"))))[::-1]]) for g, i in ids.items()]
+    val = {r["gpu_price_id"]: float(r["usd_per_gpu_hour"]) for r in p}; lines = [(g, [(val[a], c, m, f"${val[a]:.2f}" if k in (1, 2) else "" if val[a] == val[i[1]] else f"_${val[a]:.2f}") for k, (a, c, m) in list(enumerate(zip(i, (C.INK2, M, N), ("s", "o", "D"))))[::-1]]) for g, i in ids.items()]
     Z.dots("charts/hosts-chips.svg", "Rented by the hour, the same chip costs least at Together", "Dollars for one chip for one hour behind a customer's own model, no contract", lines,
            "Source: price pages of 29 December 2026, data/gpu_prices.csv. Each price includes the software of the host. What else is included differs.", "; ".join(f"{g}: Baseten {val[i[0]]}, Fireworks {val[i[1]]}, Together {val[i[2]]} dollars" for g, i in ids.items()),
            left=.1, legend=[(C.INK2, "s", "Baseten"), (M, "o", "Fireworks"), (N, "D", "Together")], ticks=[5, 10, 15, 20], fmt="${:g}")

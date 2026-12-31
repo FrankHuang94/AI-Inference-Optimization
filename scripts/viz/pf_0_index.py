@@ -14,14 +14,14 @@ Q = calc("short_profiles.csv"); GROUPS = list(dict.fromkeys(r["group"] for r in 
 
 def engines():
     f = lambda k: [r["name"] for r in Q if r["engine"] == k]; cut = lambda v, n: [v[i:i + n] for i in range(0, len(v), n)]; rows = []
-    for name, key, col, n in (("Its own, closed", "own_closed", N, 6), ("Open, by others or with others", "open", G, 5), ("No engine needed", "none", C.WAIT, 6), ("Not stated", "not_stated", C.INK2, 6)):
+    for name, key, col, n in (("Its own, closed", "own_closed", N, 6), ("Open, by others or with others", "open", G, 6), ("No engine needed", "none", C.WAIT, 6), ("Not stated", "not_stated", C.INK2, 6)):
         for i, part in enumerate(cut(f(key), n)):
             rows.append((f"{name}: {len(f(key))}" if i == 0 else "", [(p, "", col) for p in part]))
-    Z.layers("svg/short-engines.svg", f"{len(f('open'))} of {len(Q)} run on open engines, {len(f('own_closed'))} on their own", "The engine behind what customers buy, 31 December 2026", "; ".join(f"{k}: {', '.join(f(k))}" for k in ("own_closed", "open", "none", "not_stated")), rows, "Source: the six profile pages, data/calc/short_profiles.csv, December 2026, our sorting.", first=150)
+    Z.layers("svg/short-engines.svg", f"{len(f('open'))} of {len(Q)} run on open engines, {len(f('own_closed'))} on their own", "The engine behind what customers buy, 31 December 2026", "; ".join(f"{k}: {', '.join(f(k))}" for k in ("own_closed", "open", "none", "not_stated")), rows, "Source: the six profile pages, data/calc/short_profiles.csv, December 2026, our sorting.", first=150, cols=6)
 
 
 def tests():
-    c = Counter(r["outside_test"] for r in Q); items = [("a neutral test", c["yes"], G, str(c["yes"])), ("only by an interested party or second hand", c["interested"], M, str(c["interested"])), ("none found", c["none"], B, str(c["none"]))]
+    c = Counter(r["outside_test"] for r in Q); items = [("a neutral test", c["yes"], G, str(c["yes"])), ("only by an interested party or second hand", c["interested"], C.WAIT, str(c["interested"])), ("none found", c["none"], B, str(c["none"]))]
     Z.bars("charts/short-tests.svg", f"{c['none']} of {len(Q)} firms stand on their own word alone", "Firms by the best outside test of speed, right answers or walls", items, "Source: the six profile pages, data/calc/short_profiles.csv, December 2026, our count.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.37)
 
 

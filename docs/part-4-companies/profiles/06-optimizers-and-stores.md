@@ -7,6 +7,7 @@
 This page covers Unsloth, Multiverse Computing, Wafer, WEKA and VAST Data. The first two shrink models, the third tunes software for chips, the last two sell storage. Each profile has the same order: the firm, the offer and its price, the software, outside evidence, trouble, our judgment.
 
 - **"Bits"** means the size of each number in a model. Fewer bits make a smaller file and a less exact model ([card 2.6](../../part-2-techniques/cards/2.06-quantization.md)).
+- **"Read" and "written"** in a price mean a million tokens of the question and of the answer. A *kernel* is a small program for one calculation on one chip.
 - **"Notes"** are what a model keeps about a text it has read, its KV cache. A larger shelf for them saves reading the same text again ([card 2.5](../../part-2-techniques/cards/2.05-kv-cache-offloading.md)).
 - **One rule for all five:** ask what a gain is compared with. On this page the same product is 1.5 or 76 times better, depending on what it was compared with. None of the six comparisons is with a competing product.
 
@@ -62,9 +63,9 @@ This page covers Unsloth, Multiverse Computing, Wafer, WEKA and VAST Data. The f
 
 Of its four records on AMD chips three needed no new kernel. Wafer says so itself. The gain came from the search for settings.
 
-**Outside evidence.** Cheap and mostly slow: 27th of 29, 16th of 22, 15th of 22 and 6th of 21 by time at Artificial Analysis, 3rd to 9th by cost (30 December 2026, our count, grade B). It has no result in InferenceX. A customer, the learning app [Brilliant](https://www.wafer.ai/cases/brilliant), tells of half the bill and three times the speed of its former seller, because it could stop writing answers in advance (grade C). An outside firm [tested its promise](https://www.wafer.ai/security) to keep no customer data in December: five of six points tested, all met (told by Wafer, grade C).
+**Outside evidence.** Cheap and mostly slow: 27th of 29, 16th of 22, 15th of 22 and 6th of 21 by time at Artificial Analysis, 3rd to 9th by cost (30 December 2026, our count, grade B). It has no result in InferenceX. A customer, the learning app [Brilliant](https://www.wafer.ai/cases/brilliant), tells of half the bill and three times the speed of its former seller, because it could stop writing answers in advance (grade C). An outside firm [tested its promise](https://www.wafer.ai/security) to keep no customer data in December, for requests that come through Vercel's gateway: five of six points tested, all met (told by Wafer, grade C).
 
-**Trouble.** In its last forty days of 2026 the service was reachable 99.56% of the time.
+**Trouble.** In the last forty days of 2026 the service was [reachable](https://status.wafer.ai/) 99.56% of the time.
 
 **Judgment.** It gets much out of cheap machines. AMD's own progress is the nearest copy. **To watch in 2027:** an outside test in which it is fast as well.
 
@@ -80,9 +81,9 @@ Of its four records on AMD chips three needed no new kernel. Wafer says so itsel
 
 **Figure 4. The same shelf, 1.5 or 76 times better, by what it was compared with.** Some gains are waiting time, others amounts of work. Source: WEKA and partners, 2025 and 2026, own tests, grades C and D.
 
-**Outside evidence.** Since September 2026 there is an official test, [MLPerf Storage 3.0](https://github.com/mlcommons/storage_results_v3.0). It measures how fast a store hands out notes, not what a user gains. A cloud entered a system with WEKA. Among the shared stores of eight sellers it was third, fourth and last in the three settings, and it used more space than most (our count, `data/calc/mlperf_storage_kv.csv`, grade A).
+**Outside evidence.** Since September 2026 there is an official test, [MLPerf Storage 3.0](https://github.com/mlcommons/storage_results_v3.0). It measures how fast a store hands out notes, not what a user gains. A cloud entered a system with WEKA. By the data read a second it was third, fourth and last among the shared stores of eight sellers in the three settings, and it used more space than most (our count, `data/calc/mlperf_storage_kv.csv`, grade A).
 
-**Trouble.** The server maker HPE stopped selling the software of WEKA and of two others in 2026, to push its own (press, grade E).
+**Trouble.** The server maker HPE stopped selling the software of WEKA and of two others in 2026, to push its own ([press](https://www.blocksandfiles.com/file/2025/11/07/hpe-stops-selling-qumulo-scality-and-weka-software/1721655), grade E).
 
 **Judgment.** Useful when the notes do not fit into the server's memory. WEKA says that itself. **To watch in 2027:** the comparison with server memory that it has promised.
 

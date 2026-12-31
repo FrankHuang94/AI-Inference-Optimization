@@ -39,7 +39,7 @@ def stack():
 
 def limits():
     q = {r["limit_s"]: r for r in Q.calc("tensormesh_swarm_limits.csv")}; k = ["0.5", "2", "5", "10", "all"]; lab = ["half a second", "2 seconds", "5 seconds", "10 seconds", "whenever"]
-    fig, ax = K.figure("4.5 times for the impatient. For the patient the test hits its ceiling", "Answers that start in time, new method against plain prefix caching. Below: how long a user is willing to wait.", h=4.7, bottom=.2)
+    fig, ax = K.figure("4.5 times for the impatient. For the patient the test hits its ceiling", "Answers that start in time over a fast network, new method against plain prefix caching, by the wait that users accept", h=4.7, bottom=.2)
     full = float(q["all"]["D-rdma"])
     for i, (a, t) in enumerate(zip(k, lab)):
         v = float(q[a]["D_over_C_fast_network"]); cap = float(q[a]["D-rdma"]) > .98 * full; ax.bar(i, v, width=.52, color=C.TINT[N] if cap else N, edgecolor=N, lw=1.3); ax.text(i, v + .1, ("at least " if cap else "") + (f"{v:.1f} times" if a != "all" else f"{v:.2f} times"), ha="center", fontweight="bold", fontsize=11.5)

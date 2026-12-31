@@ -4,10 +4,10 @@
 
 ## The short version
 
-- **In:** Intercom's service agent Fin moved one step from GPT-4.1 to a small model on its own rented machines. The bill of that step was perhaps $250,000 a month. By its own study the new cost should be about a twentieth.
+- **In:** Intercom's service agent Fin moved one step from GPT-4.1 to a small model on its own rented machines. The bill of that step was perhaps $250,000 a month. "Almost all" of it was saved, says the manager. By the firm's own study the new cost should be about a twentieth.
 - **Out:** Salesforce moved some small, tuned models to Amazon Bedrock. It reports up to 40% lower cost.
 - **Both are one company now.** Salesforce [bought Fin](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/), as Intercom is called today, on 10 September 2026. The moves were made before that.
-- **One rule explains both (our reading).** A machine of your own is paid for the peak. A bought one is paid for the use. Busy work comes in, idle work goes out. A third firm, Speechify, does not fit it.
+- **One rule explains both (our reading).** A machine of your own is paid for the peak. A bought one is paid for the use. Busy work comes in, idle work goes out. A third firm, Speechify, went out with very heavy traffic, and the rule explains that only in part.
 - **The size of the model decides, too.** In Fin's study own serving of large models would have cost 1.7 to 2.2 times as much as GPT-4.1.
 - **Neither published a full bill.** The dollar figures after the move are our arithmetic.
 
@@ -39,7 +39,7 @@
 | Slowest 5%, 32 at a time | Not given | 10.4 seconds |
 | Cost | 1 | "Up to 40%" lower |
 
-These numbers are for one model, a tuned Qwen 2.5 13B that reads program code. Except for the first line they come from a joint post with the seller (grade C). The own machine had one L40S chip. The chip behind Bedrock is not stated. Nobody explains why 75% less time became 30% in three months.
+The two rows on waiting are for one model, a tuned Qwen 2.5 13B that reads program code. Its own machine had one L40S chip. The other rows are for all models that moved, with much or little traffic, test machines among them. Except for the first line everything comes from a joint post with the seller (grade C). The chip behind Bedrock is not stated. Nobody explains why 75% less time became 30% in three months.
 
 ## Checking the arithmetic
 
@@ -57,14 +57,14 @@ $12,500 pays for nine A100 chips all month. At full load they could do 1.65 tril
 
 ![Lines of the cost by the share of busy hours. The own machine costs the same always, as much as 1 when rented by the hour and a third to a half of that when reserved for years. The bought one rises with use. It crosses the first line at 76% busy hours and the band at 25% to 38%.](../../assets/charts/inout-break-even.svg)
 
-**Figure 4. Buying pays below 76% of busy hours, or below 25% to 38% against a machine reserved for years.** Source: AWS price page and price list, December 2026, grade A and B; "2–3× cheaper" when reserved, from Fin's study; our arithmetic. Which kind Salesforce had is not said.
+**Figure 4. Buying pays below 76% of busy hours, or below 25% to 38% against a machine reserved for years.** Source: AWS price page and price list, December 2026, grade A and B; "2–3× cheaper" when reserved, from Fin's study; our arithmetic. The joint post speaks of "round-the-clock reserved capacity", which points to the band. What it cost is not said.
 
-A saving of 40% fits a model that works 46% of the time, or 15% to 23% against a reserved machine. The prices are of December 2026, a year after the claim. **The catch:** a model that sleeps needs up to minutes to wake. Salesforce recommends a call every 14 minutes to keep it awake. That costs at least 47% of the machine rented by the hour, perhaps more than the whole of it. The rules do not say how the time between two calls is billed.
+The 40% are for the whole group. If they held for a single model, it would work 46% of the time, or 15% to 23% against a reserved machine. The prices are of December 2026, a year after the claim. **The catch:** a model that sleeps needs up to minutes to wake. Salesforce recommends a call every 14 minutes to keep it awake. That costs at least 47% of the machine rented by the hour, perhaps more than the whole of it. The rules do not say how the time between two calls is billed.
 
 ## What was not disclosed
 
 - Fin: the bill after the move in dollars, the number of chips, the cost of training, and how good the small model is.
-- Intercom's AI group grew from 10 to [60 people](https://www.intercom.com/blog/announcing-fin-apex-the-age-of-vertical-models-is-here/) by March 2026. How many run models is not said. Their pay may well exceed the saving of this one step (our reading).
+- Intercom's AI group grew from 10 to [60 people](https://www.intercom.com/blog/announcing-fin-apex-the-age-of-vertical-models-is-here/) by March 2026 and to [80](https://fin.ai/blog/apex-3) by December. How many run models is not said. Their pay may well exceed the saving of this one step (our reading).
 - Salesforce: any amount in dollars, and how many of its 19 models moved.
 
 ## The lesson
@@ -73,9 +73,9 @@ A saving of 40% fits a model that works 46% of the time, or 15% to 23% against a
 
 **Figure 5. Both firms escaped a wrong unit of payment.** Source: our reading of both cases, December 2026.
 
-**Two cases mark the limits of the rule.** Speechify ran up to 1,500 chips in 18 zones. It [moved out](https://www.baseten.co/resources/customers/speechify-real-time-text-to-speech/) to Baseten and gave up about 940 of its own. A million characters now cost 44% less, while its traffic grew by 7% (seller's page, grade D). That speaks against the rule. Perhaps its own machines were badly filled (our reading). Thinking Machines Lab is full of engine experts and pays Crusoe [$65 million a year](https://www.crusoe.ai/resources/newsroom/crusoe-thinking-machines-lab-inference-partnership). It bought relief from work, and chips.
+**Two cases mark the limits of the rule.** Speechify ran up to 1,500 chips in 18 zones. It [moved out](https://www.baseten.co/resources/customers/speechify-real-time-text-to-speech/) to Baseten and gave up about 940 of its own. A million characters now cost 44% less, while its traffic grew by 7% (seller's page, grade D). The seller names three reasons: machines that follow the traffic, a faster model, and better software around it. The first fits the rule, the others do not. Thinking Machines Lab is full of engine experts and pays Crusoe [$65 million a year](https://www.crusoe.ai/resources/newsroom/crusoe-thinking-machines-lab-inference-partnership). It bought relief from work, and chips.
 
-**And nothing is final.** By a [report on a talk](https://www.zenml.io/llmops-database/productionizing-fine-tuned-open-weight-models-for-crm-agents) without a date (grade E) Salesforce runs newer tuned models on machines that it rents at Amazon, with vLLM. They replace calls to models of the large labs, at 23% lower cost. How busy they are is not said.
+**And nothing is final.** By a [report on a talk](https://www.zenml.io/llmops-database/productionizing-fine-tuned-open-weight-models-for-crm-agents) without a date (grade E) Salesforce runs newer tuned models on machines that it rents at Amazon, with vLLM. They replace calls to models of the large labs, at 23% lower cost. The report speaks of billions of calls a month, so busy work came in again. How full the chips are it does not say.
 
 ## Related pages
 

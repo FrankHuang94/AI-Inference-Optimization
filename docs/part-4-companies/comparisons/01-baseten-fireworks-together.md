@@ -24,7 +24,7 @@
 | Last value | $26B and $30B, December 2026 | $17.5B, July 2026 | $8.3B, July 2026 |
 | Its own word on revenue | No dollar figure | Above $1B, run rate, July 2026 | Above $1.15B, *bookings*, July 2026 |
 
-A *run rate* is one month times twelve. *Bookings* are orders signed. The two cannot be compared, and Baseten names neither. So nobody outside can say which of the three is the largest. Fireworks' two figures are also older than its break-ins. One customer that left since, Cursor, had brought [about half](https://www.cnbc.com/2026/07/16/fireworks-nvidia-cloud-ai-startup-value.html) of its revenue as of 2025 (CNBC, grade E).
+A *run rate* is one month times twelve. *Bookings* are orders signed. The two cannot be compared, and Baseten names neither. So nobody outside can say which of the three is the largest. Fireworks' two figures are also older than its break-ins. One customer that left since, Cursor, had brought [about half](https://www.cnbc.com/2026/07/16/fireworks-nvidia-cloud-ai-startup-value.html) of its revenue as of 2025 (CNBC, grade E). Its chief executive said in the same report that it was much more diversified by then.
 
 ![Table of eight models at three hosts. Four cost the same everywhere. Two DeepSeek versions differ by 2%. For one call of an agent GLM-5.3 is cheapest at Baseten, and DeepSeek V4.1 Flash 1214 at Fireworks. The dearest of the three asks 36% and 67% more.](../../assets/svg/hosts-bill.svg)
 
@@ -51,8 +51,9 @@ Even *training* follows one list. Baseten and Fireworks sell it for three models
 | The same test, answers right | 95.8% | **99.5%** | 98.5% | B |
 | [Hard questions](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), one model that all three sold, points behind the best seller, December 2025 | 4.7, through a marketplace | 1.1, own service | **0.1**, own service | B |
 | [Orders to tools](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md) in the right form, Kimi K3.1 Pro, late 2026, test by the model's maker | 98.0% | 98.6% | **99.8%** | C |
+| [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), half an hour on 31 December 2026, one model, 71 offers | Best tier 12th by speed, cheapest 58th by price | **3rd** by speed, **3rd** by price, with two different tiers | 13th by speed, 11th by price | B, the price A |
 
-In the first test Baseten was quickest and had the fewest right answers of the three. Together leads the last two, by little. On hard questions a gap below about four points [means nothing certain](../../part-2-techniques/case-studies/10-same-model-different-answers.md). With orders to tools all three are above the maker's own 97.2%. The one large gap is in the first test: Fireworks took about six times as long as Baseten for a typical short answer. That is one model in one test.
+In the first test Baseten was quickest and had the fewest right answers of the three. Together leads with hard questions and orders to tools, by little. On hard questions a gap below about four points [means nothing certain](../../part-2-techniques/case-studies/10-same-model-different-answers.md). With orders to tools all three are above the maker's own 97.2%. The one large gap is in the first test: Fireworks took about six times as long as Baseten for a typical short answer. That is one model in one test.
 
 **Trust.** A customer hands over prompts, data and sometimes a model. (Rows: `data/calc/hosts_trust.csv`.)
 
@@ -99,7 +100,7 @@ The nearest semiconductor comparison is three assembly houses that package the s
 
 - [B] Price pages of the three hosts, 29 to 31 December 2026: [Baseten](https://www.baseten.co/pricing/), [Fireworks](https://fireworks.ai/pricing), [Together](https://www.together.ai/pricing). Rows in `data/prices.csv` and `data/gpu_prices.csv`.
 - [C] Strix (2026-09-01). The key at Baseten. <https://www.strix.ai/blog/baseten-harbor-github-pat-takeover>
-- [B] Fireworks, security bulletins, October and November 2026. <https://fireworks.ai/security/bulletins>
-- [B] Together AI (2026-11-21). Stolen prompts. <https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026>
+- [C] Fireworks, security bulletins, October and November 2026. <https://fireworks.ai/security/bulletins>
+- [C] Together AI (2026-11-21). Stolen prompts. <https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026>
 - [B] Third Party Index, suppliers named by companies, 31 December 2026. <https://thirdpartyindex.com/vendors/baseten>
 - Scores and evidence for each host: `data/calc/advantage_scores.csv`; the outside tests: `data/calc/outside_tests.csv`.

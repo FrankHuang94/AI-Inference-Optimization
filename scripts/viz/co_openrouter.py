@@ -14,7 +14,7 @@ N, M, X, B, G = C.COMPUTE, C.MONEY, C.NETWORK, C.BAD, C.GOOD
 
 
 def doors():
-    Q.doors("svg/openrouter-doors.svg", "The tokens cost the same everywhere. The fee makes the difference", "Prices of 31 December 2026", [
+    Q.doors("svg/openrouter-doors.svg", "The tokens cost what the seller asks. OpenRouter lives on the fee", "Prices of 31 December 2026", [
         ("Standard", "Every model, with credits bought in advance", "5.5% on top of each purchase", "At least $0.80 by card"),
         ("Business", "Work kept in the EU or the US, rules for the whole company", "8% on top of each purchase", "Token prices as above"),
         ("Own keys", "The seller bills the customer; OpenRouter only passes requests on", "Free up to $25,000 of use a month", "5% of the list price above that"),
@@ -23,9 +23,9 @@ def doors():
 
 
 def money():
-    s = SVG(960, 318, "Where the money goes", "A customer buys credits for 100 dollars and pays 105.50. OpenRouter keeps 5.50. The seller receives its list price for each token used, up to 100 dollars. With own keys the customer pays the seller directly, and OpenRouter takes nothing up to 25,000 dollars a month.")
+    s = SVG(960, 318, "Where the money goes", "A customer buys credits for 100 dollars and pays 105.50. OpenRouter keeps 5.50. The seller receives the price that it has set at OpenRouter for each token used, up to 100 dollars. With own keys the customer pays the seller directly, and OpenRouter takes nothing up to 25,000 dollars a month.")
     s.heading("Of $105.50 the shop keeps $5.50", "A customer who buys credits for $100 by card")
-    s.box(28, 96, 210, 76, "Customer", "pays $105.50 in advance", C.INK2, size=15); s.box(375, 96, 210, 76, "OpenRouter", "keeps $5.50", M, size=15); s.box(722, 96, 210, 76, "Seller of the tokens", "gets its list price, up to $100", N, size=15)
+    s.box(28, 96, 210, 76, "Customer", "pays $105.50 in advance", C.INK2, size=15); s.box(375, 96, 210, 76, "OpenRouter", "keeps $5.50", M, size=15); s.box(722, 96, 210, 76, "Seller of the tokens", "gets its price, up to $100", N, size=15)
     s.line(242, 134, 371, 134, C.INK2, 2.4, arrow=True); s.text(306, 124, "$105.50", 13, C.INK, True, "middle"); s.line(589, 134, 718, 134, C.INK2, 2.4, arrow=True); s.text(653, 124, "up to $100", 13, C.INK, True, "middle")
     s.path("M133,176 C133,262 827,262 827,176", C.WAIT, 2, dash="6 5", arrow=True); s.text(480, 262, "with own keys: the customer pays the seller directly, no fee up to $25,000 a month, then 5%", 12.5, C.INK2, anchor="middle")
     s.source("Source: OpenRouter price page, FAQ and rules for sellers, 31 December 2026. A discount that users see comes out of the seller's part."); s.save("svg/openrouter-money.svg")

@@ -38,7 +38,7 @@ def huggingface():
 def runpod():
     q = {r["label"]: r["value"] for r in Z.facts("runpod", "starts")}; lo, hi = two(q["First start of a new endpoint, small chip"]); got, of = two(q["Requests that got such a start"])
     items = [("advertised: a paused program wakes up", float(q["Advertised: a paused program wakes up"]), G, "0.2"), ("full start, model on a network disk", float(q["Full start, weights on a network disk"]), N, "68"), ("full start, model downloaded", float(q["Full start, weights downloaded"]), N, "98"), ("new address, small chip", hi, N, f"{lo:.0f} to {hi:.0f}"), ("new address, H100", float(q["First start of a new endpoint, H100"]), N, "591")]
-    Z.dots("charts/plat-runpod.svg", f"Five ways to start, one advertised. {got:.0f} of {of:.0f} requests got it", "Seconds until a program answers. Each line to the right is ten times as long", [(a, [(v, c, "o", t)]) for a, v, c, t in items], "Source: Runpod, price page of 31 December 2026 and own tests of 24 November 2026 (Qwen2.5-7B, vLLM 0.33.0, RTX 4090 unless noted), grade C.", "; ".join(f"{x}: {t}" for x, _, _, t in items), left=.36, log=True, ticks=[1, 10, 100], fmt="{:g} s")
+    Z.dots("charts/plat-runpod.svg", f"Five ways to start, one advertised. {got:.0f} of {of:.0f} requests got it", "Seconds until a program answers. Each line to the right is ten times as long", [(a, ([(lo, c, "o", "")] if v == hi else []) + [(v, c, "o", t)]) for a, v, c, t in items], "Source: Runpod, price page of 31 December 2026 and own tests of 24 November 2026 (Qwen2.5-7B, vLLM 0.33.0, RTX 4090 unless noted), grade C.", "; ".join(f"{x}: {t}" for x, _, _, t in items), left=.36, log=True, ticks=[1, 10, 100], fmt="{:g} s")
 
 
 def vercel():

@@ -1,8 +1,10 @@
 """Page 4.8 (deals): what became of the products after a sale, days of notice, and how listed buyers book the price.
 Data: data/calc/deal_results.csv, deal_accounts.csv; buyer, date and form from data/deals.csv.
 
-Rule for a result. kept: outsiders can still buy or use it, also under a new name. folded_in: no longer sold on its own. closed: the service for outsiders ended, or its end is announced. opened: given away as a whole.
-Purchases and licenses with hiring are counted apart, because in a license the buyer never owned the product. Rows marked unknown or too_early and deals that are only reported have no result.
+Rule for a result. kept: outsiders can still buy or use it, also under a new name. folded_in: no longer offered on its own; the address leads to the buyer, or the buyer says into what it went.
+closed: the service for outsiders ended, its end is announced, or its site is dead or empty and nothing shows where the product went. opened: given away as a whole.
+too_early: the sale is open or less than about three months old, and nobody says what becomes of the product. unknown: we could not tell.
+Three forms are counted apart. purchase: the whole firm or its product, and the sale is completed. license: license and hire, the buyer never owned the product. hire: only people moved, no license is known.
 """
 import csv
 import datetime as dt
@@ -11,7 +13,7 @@ from pathlib import Path
 from statistics import median
 
 ROOT = Path(__file__).resolve().parents[2]
-CHIPS = ("NVIDIA", "AMD", "Qualcomm", "STMicro", "Rebellions", "d-Matrix", "Groq", "Astera", "Intel", "Micron")
+CHIPS = ("NVIDIA", "AMD", "Qualcomm", "STMicro", "Rebellions", "d-Matrix", "Groq", "Astera", "Intel", "Micron", "Infineon", "Microchip", "Nordic")
 CLOUDS = ("CoreWeave", "Nebius", "DigitalOcean", "Cloudflare", "Akamai", "OVH", "Together", "Baseten", "Fireworks", "Modal", "fal", "Crusoe", "Voltage", "IREN", "Nscale", "Amazon", "Microsoft", "Google", "Prime", "DeepInfra")
 LABS = ("Anthropic", "OpenAI", "Meta", "Mistral", "SpaceX", "Light Years", "Hugging")
 KINDS = ("kept", "folded_in", "closed", "opened")
@@ -41,9 +43,12 @@ def rows():
     return out
 
 
+FORM = {"license_and_hire": "license", "hire": "hire"}
+
+
 def known(form="purchase"):
-    """Deals with a known result: form "purchase" (whole firms, mergers, parts of a firm) or "license" (license and hire)."""
-    return [r for r in rows() if (r["structure"] == "license_and_hire") == (form == "license") and r["status"] in ("completed", "announced") and r["result_kind"] in KINDS]
+    """Completed deals with a known result. Forms: "purchase" (whole firms, mergers, parts of a firm), "license" (license and hire), "hire" (only people)."""
+    return [r for r in rows() if FORM.get(r["structure"], "purchase") == form and r["status"] == "completed" and r["result_kind"] in KINDS]
 
 
 def notice():
@@ -53,7 +58,7 @@ def notice():
 
 def priced():
     """Completed purchases with a known price in $ million, largest first. World Labs is no firm of this list: it makes models."""
-    return sorted((r for r in rows() if r["structure"] != "license_and_hire" and r["status"] == "completed" and r["price"]), key=lambda r: -float(r["price"]))
+    return sorted((r for r in rows() if r["structure"] not in FORM and r["status"] == "completed" and r["price"]), key=lambda r: -float(r["price"]))
 
 
 def books():
@@ -63,7 +68,10 @@ def books():
 
 
 if __name__ == "__main__":
-    q = rows(); k = known(); l = known("license"); print(len(q), "deals;", len(k), "purchases with a known result:", dict(Counter(r["result_kind"] for r in k)), ";", len(l), "licenses with hiring:", dict(Counter(r["result_kind"] for r in l)))
+    q = rows(); k = known(); l = known("license"); h = known("hire"); print(len(q), "deals;", len(k), "completed purchases with a known result:", dict(Counter(r["result_kind"] for r in k)))
+    for name, z in (("licenses with hiring", l), ("hires without a known license", h)):
+        print("  ", name, len(z), dict(Counter(r["result_kind"] for r in z)), [(r["target"][:18], r["result_kind"]) for r in z])
+    print("   not counted:", dict(Counter(("purchase " + r["status"] if FORM.get(r["structure"]) is None and r["status"] != "completed" else r["result_kind"]) for r in q if r["deal_id"] not in {x["deal_id"] for x in k + l + h})))
     p = priced(); print(len(p), "completed purchases with a price, from", p[-1]["price"], "to", p[0]["price"], "; prices missing for", sum(not r["price"] for r in q), "of", len(q))
     for g in ("chip makers", "clouds and hosts", "other buyers", "AI labs"):
         print("  ", g, dict(Counter(r["result_kind"] for r in k if r["group"] == g)))

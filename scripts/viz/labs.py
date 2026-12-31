@@ -20,7 +20,7 @@ def engines():
 
 
 def direction():
-    rows = [("Toward an own engine", [("2023 to 2025", "Perplexity: ROSE", N), ("by 2025", "ByteDance: xLLM; Alibaba: RTP-LLM", N), ("December 2025", "Amazon Bedrock: Mantle, 76 days", N), ("November 2026", "xAI leaves SGLang (press)", N)]), ("Toward open engines", [("2023, 2024", "LinkedIn, Roblox: vLLM", G), ("2025", "Amazon's Rufus: vLLM; Meta: vLLM", G), ("November 2026", "Meta: SGLang for its products", G), ("December 2026", "Cloudflare gives its engine away", G)])]
+    rows = [("Toward an engine of their own", [("2023 to 2025", "Perplexity: ROSE", N), ("by 2025", "ByteDance: xLLM; Alibaba: RTP-LLM", N), ("December 2025", "Amazon Bedrock: Mantle, 76 days", N), ("November 2026", "xAI leaves SGLang (press)", N)]), ("Toward open engines", [("2023, 2024", "LinkedIn, Roblox: vLLM", G), ("2025", "Amazon's Rufus: vLLM; Meta: vLLM", G), ("November 2026", "Meta: SGLang for its products", G), ("December 2026", "Cloudflare gives its engine away", G)])]
     Z.layers("svg/labs-direction.svg", "Traffic goes both ways", "Changes of the engine at firms with large traffic of their own", "; ".join(f"{n}: " + ", ".join(f"{a} {b}" for a, b, _ in p) for n, p in rows), rows, "Source: posts, talks and press, 2023 to 2026, rows in data/milestones.csv.", first=150)
 
 

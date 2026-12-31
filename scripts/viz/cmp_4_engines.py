@@ -26,12 +26,13 @@ def forty():
 
 
 def tilert():
-    q = E.rows("tilert_vs_open.csv"); n = sum(r["like_runs"] == "yes" for r in q); x = [float(r["tokens_s_user_p90"]) for r in q]; y = [float(r["tilert_to_sglang"]) for r in q]; fig, ax = K.figure("At normal speeds nearly level, at high ones two to three times the work", "Work of each chip with TileRT, SGLang = 1, read at the same speed for each user", h=3.9, left=.07, right=.96, top=.8, bottom=.21); ax.plot(x[:n], y[:n], color=N, lw=2.6, marker="o", ms=8, mec="white"); ax.plot(x[n - 1:], y[n - 1:], color=C.WAIT, lw=2, ls=(0, (4, 3)), zorder=1); ax.plot(x[n:], y[n:], color=C.WAIT, lw=0, marker="o", ms=8, mec="white"); ax.axhline(1, color=C.INK2, lw=1.4, ls=(0, (6, 4)))
-    ax.text(238, 1.55, "both sides split reading\nand writing", fontsize=10, color=C.INK2); ax.text(505, 2.28, "SGLang without the split", fontsize=10, color=C.INK2)
+    q = [r for r in E.rows("tilert_vs_open.csv") if r["like_runs"] == "yes"]; x = [float(r["tokens_s_user_p90"]) for r in q]; y = [float(r["tilert_to_sglang"]) for r in q]
+    fig, ax = K.figure("At normal speeds nearly level, at high ones about twice the work", "Work of each chip with TileRT, SGLang = 1, read at the same speed for each user", h=3.7, left=.07, right=.96, top=.79, bottom=.21)
+    ax.plot(x, y, color=N, lw=2.6, marker="o", ms=8, mec="white"); ax.axhline(1, color=C.INK2, lw=1.4, ls=(0, (6, 4)))
     for a, b in zip(x, y):
-        ax.annotate(f"{b:.2f}", (a, b), xytext=(-9 if a == 442 else 9 if a == 450 else 0, -13 if a == 450 else 9), textcoords="offset points", ha="right" if a == 442 else "left" if a == 450 else "center", fontsize=10.5, fontweight="bold")
-    ax.set_ylim(.8, 3.4); ax.set_yticks([1, 1.5, 2, 2.5, 3], ["equal", "1.5x", "2x", "2.5x", "3x"]); ax.set_xticks([250, 300, 350, 400, 450, 500, 550, 600]); ax.set_xlabel("tokens a second for each user (nine of ten users get at least this)", fontsize=10)
-    K.save(fig, "charts/eng-tilert.svg", "Source: InferenceX, 22 and 23 December 2026, DeepSeek V4.1 Flash on NVIDIA GB300 racks, 4 bits, coding sessions, our reading at equal speed, grade B.", "TileRT against SGLang by speed", "; ".join(f"{a:.0f} tokens a second: {b:.2f}" for a, b in zip(x, y)))
+        ax.annotate(f"{b:.2f}", (a, b), xytext=(0, 9), textcoords="offset points", ha="center", fontsize=10.5, fontweight="bold")
+    ax.set_ylim(.8, 2.75); ax.set_yticks([1, 1.5, 2, 2.5], ["equal", "1.5x", "2x", "2.5x"]); ax.set_xticks([250, 300, 350, 400, 450]); ax.set_xlim(215, 460); ax.set_xlabel("tokens a second for each user (nine of ten users get at least this)", fontsize=10)
+    K.save(fig, "charts/eng-tilert.svg", "Source: InferenceX, 22 and 23 December 2026, DeepSeek V4.1 Flash on NVIDIA GB300 racks, 4 bits, coding sessions, our reading at equal speed, grade B. TileRT ran on the writing chips only; its reading chips ran vLLM.", "TileRT against SGLang by speed", "; ".join(f"{a:.0f} tokens a second: {b:.2f}" for a, b in zip(x, y)))
 
 
 def leads():

@@ -60,7 +60,7 @@ files:
       buyer: {req: true}
       target: {req: true}
       date: {req: true, type: date}
-      structure: {req: true, enum: [acquisition, asset_purchase, license_and_hire, license, merger, partnership]}
+      structure: {req: true, enum: [acquisition, asset_purchase, license_and_hire, hire, license, merger, partnership]}   # hire: only the team moved, no license is known
       price_usd_m: {type: num}
       price_basis: {}
       status: {req: true, enum: [completed, announced, reported, terminated]}

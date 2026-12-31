@@ -4,10 +4,10 @@
 
 ## The short version
 
-- **Own engines and open ones are level.** Of 35 firms 13 sell from a closed engine of their own. Thirteen build mainly on vLLM, SGLang, llama.cpp or another open engine, and five of these have or had one of their own beside it. Six need none, because they sell rooms, gateways or storage. Three do not say.
+- **Own engines and open ones are level.** Of 35 firms 13 sell from a closed engine of their own. Thirteen build mainly on vLLM, SGLang, llama.cpp or another open engine, and five of these have or had their own beside it. Six need none, because they sell rooms, gateways or storage. Three do not say.
 - **A third has not been measured by a neutral outsider.** For 24 we found a neutral test, for 4 only one by an interested party or second hand, for 7 none.
-- **Nearly half had a security case in 2026.** For seventeen we found a hole, a leak or a break-in, told by the firm or by the finder. That we found none for the others proves little.
-- **One prints sales for this business alone in its filings:** Cerebras (the quarters are not audited). Large firms hide it in a bigger number, young ones give a rate or nothing.
+- **More than half had a security case in 2026.** For twenty we found a hole, a leak or a break-in in the software or service of these pages, told by the firm or by the finder. None found for the others proves little.
+- **One prints sales for this business alone in its filings:** Cerebras. Large firms hide them in a bigger number, young ones give a rate or nothing.
 
 (Conflict note: Anthropic made the author of these pages. Many of the 35 share investors or business with Anthropic. Each page names them at the top.)
 
@@ -51,51 +51,53 @@
 | [WEKA](06-optimizers-and-stores.md#weka) | One store for many machines | None. It is not its trade | Yes | 1.5 or 76 times better, by what it was compared with |
 | [VAST Data](06-optimizers-and-stores.md#vast-data) | One store for AI clouds | None. It is not its trade | None found | Fourteen customers promised over $10 billion in three quarters |
 
-*Engine* means the program that computes the answers which customers buy. *Outside test* counts tests of speed, of right answers, or of how well a room for agents is closed off, by somebody without a share in the sale. To *read* is to take in the question, to *write* is to produce the answer. 31 December 2026, our sorting.
+*Engine* means the program that computes the answers which customers buy. *Outside test* counts tests of speed, of right answers, or of the walls of a room for agents, by somebody without a share in the sale. 31 December 2026, our sorting.
 
 ![Four groups of the 35 firms by engine. Own and closed: Groq, Cerebras, Etched, d-Matrix, AWS, Google Cloud, Nebius, FriendliAI, Runware, WaveSpeedAI, Decart, Deepgram, ElevenLabs. On open engines: SambaNova, AMD, Tenstorrent, Huawei, CoreWeave, DigitalOcean, Cloudflare, Hugging Face, Runpod, Ollama, LM Studio, Unsloth, Wafer. None: Vercel, E2B, Daytona, LiteLLM, WEKA, VAST Data. Not stated: Microsoft, Novita AI, Multiverse Computing.](../../assets/svg/short-engines.svg)
 
-**Figure 1. Own engines are at home where there is an own chip, or no good free engine.** Google stands here for Gemini. Five in the second row have or had an engine of their own as well: AMD, Huawei, Cloudflare, Hugging Face and Ollama. Source: the six profile pages, `data/calc/short_profiles.csv`, December 2026.
+**Figure 1. Own engines are at home where there is an own chip, or no good free engine.** Google stands here for Gemini. AMD, Huawei, Cloudflare, Hugging Face and Ollama have or had an engine of their own as well. Source: `data/calc/short_profiles.csv`, December 2026.
 
 ## What they show together
 
-**Own engines sit mostly in three places:** at makers of special chips, in speech and pictures, and at clouds with much traffic. FriendliAI is the exception. Cloudflare gave its own up in December 2026.
+**Own engines sit mostly in three places:** at makers of special chips, in speech and pictures, and at clouds with much traffic. FriendliAI is the exception.
 
 ![Bars of 35 firms by outside test: 24 with a neutral test, 4 with a test by an interested party or second hand, 7 without any.](../../assets/charts/short-tests.svg)
 
-**Figure 2. Seven firms stand on their own word alone.** Source: `data/calc/short_profiles.csv`, December 2026, our count. Etched, d-Matrix, Hugging Face, Runpod, LiteLLM, Decart, and VAST Data for the notes that models keep.
+**Figure 2. Seven firms stand on their own word alone.** Source: `data/calc/short_profiles.csv`, December 2026, our count. Etched, d-Matrix, Hugging Face, Runpod, LiteLLM, Decart and VAST Data.
 
-![Bars of firms with a security case in 2026 by group: chip makers 1 of 8, clouds 5 of 6, token sellers and platforms 5 of 6, agents, gateways and local programs 5 of 5, media and voice 0 of 5, optimizers and stores 1 of 5.](../../assets/charts/short-security.svg)
+![Bars of firms with a security case in 2026 by group: chip makers 3 of 8, clouds 6 of 6, token sellers and platforms 5 of 6, agents, gateways and local programs 5 of 5, media and voice 0 of 5, optimizers and stores 1 of 5.](../../assets/charts/short-security.svg)
 
-**Figure 3. The cases pile up at clouds, platforms and tools for agents.** Source: notices of the firms, reports of finders and public lists of holes, 2026, `data/calc/short_profiles.csv`, our count. A claim against VAST Data is not confirmed and not counted. None means none found.
+**Figure 3. The cases pile up at clouds, platforms and tools for agents.** Source: notices of the firms, reports of finders and public lists of holes, 2026, `data/calc/short_profiles.csv` with case and link, our count. A claim against VAST Data is not confirmed and not counted.
 
 ![Dots of the founding years of the 35 firms by group, from 1969 to 2025. Sixteen were founded since 2021.](../../assets/charts/short-age.svg)
 
-**Figure 4. Nearly half are younger than six years.** Source: company pages, filings and directories, `data/calc/company_life.csv`, read in December 2026, grades A to E.
+**Figure 4. Nearly half are younger than six years.** Source: company pages, filings and directories, `data/calc/company_life.csv`, December 2026, grades A to E.
 
 ### The same tests for all who sell tokens
 
-Thirteen of the 35 sell answers of open models and stand in at least one of these tests. The first three ask whether the answers are right, the last one how fast the work is done.
+Thirteen of the 35 sell answers of open models and stand in at least one of these tests. (Cloudflare and Tenstorrent sell tokens, too, and stand in none.) The first three are about right answers, the last about speed.
 
 | Seller | [Math test](https://simonwillison.net/2025/Aug/15/inconsistent-performance/), August 2025: right answers with gpt-oss-120b | [Hard questions](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: points behind the best seller | Orders to tools in the right form, [2025](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md) and [late 2026](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md) | Places by time, December 2026 |
 |---|---|---|---|---|
-| Groq | 86.7% | 2.6 to 3.2 (3 results) | 100% in 2025 | other models, see its page |
-| Cerebras | 93.3% | 1.8 to 26.4 (2 results) | not in it | other models, see its page |
+| Groq | 26 of 30 | 2.6 to 3.2 (3 results) | 100% in 2025, at the right moment only 70% | other models, see its page |
+| Cerebras | 28 of 30 | 1.8 to 26.4 (2 results) | not in it | other models, see its page |
 | SambaNova | not in it | 0 to 22.2 (3 results) | not in it | other models, see its page |
-| AWS | 83.3% | 0 to 9.8 (3 results) | 97.3% in 2026 | 17 of 21; 5 of 22 |
-| Google Cloud | 83.3% | 1.1 to 4.1 (5 results) | 85.76% in 2025 | not counted |
-| Microsoft | 80.0% | not in it | 100% in 2026 | not counted |
-| Nebius | 93.3% | 0 to 3.6 (5 results) | 84.47% in 2025; 97.3% in 2026 | 16 of 29; 13 of 22; 4 of 21; 4 of 22; 5 of 9 |
-| CoreWeave | not in it | 0 to 4.2 (4 results) | not in it | 17 of 29; 5 of 22; 1 of 9 |
-| DigitalOcean | not in it | not in it | 98% in 2026 | 15 of 29; 11 of 22; 6 of 22; 9 of 9 |
-| FriendliAI | not in it | 7.2 to 28 (2 results) | not in it | 10 of 29; 8 of 22; 3 of 21 |
-| Novita AI | 93.3% | 0 to 27.1 (7 results) | 100% and 96.46% in 2025 | 25 of 29; 18 of 22; 19 of 21 |
-| Multiverse | 36.7% | not in it | not in it | 7 of 21 |
-| Wafer | not in it | not in it | not in it | 27 of 29; 16 of 22; 6 of 21; 15 of 22 |
+| AWS | 25 of 30 | 0 to 9.8 (3 results) | 97.3% in 2026 | G 17 of 21; K 5 of 22 |
+| Google Cloud | 25 of 30 | 1.1 to 4.1 (5 results) | 85.76% in 2025, right moment 73% or more | not counted |
+| Microsoft | 24 of 30 | not in it | 100% in 2026 | not counted |
+| Nebius | 28 of 30 | 0 to 3.6 (5 results) | 84.47% in 2025, at the right moment only 51%; 97.3% in 2026 | D 16 of 29; F 13 of 22; G 4 of 21; K 4 of 22; N 5 of 9 |
+| CoreWeave | not in it | 0 to 4.2 (4 results) | not in it | D 17 of 29; F 5 of 22; N 1 of 9 |
+| DigitalOcean | not in it | not in it | 98% in 2026 | D 15 of 29; F 11 of 22; K 6 of 22; N 9 of 9 |
+| FriendliAI | not in it | 7.2 to 28 (2 results) | not in it | D 10 of 29; F 8 of 22; G 3 of 21 |
+| Novita AI | 28 of 30 | 0 to 27.1 (7 results) | 100% and 96.46% in 2025, right moment 80% or more, and 72% | D 25 of 29; F 18 of 22; G 19 of 21 |
+| Multiverse | 11 of 30, its own shortened version | not in it | not in it | G 7 of 21 |
+| Wafer | not in it | not in it | not in it | D 27 of 29; F 16 of 22; G 6 of 21; K 15 of 22 |
 
-The numbers come from `data/calc/short_tests.csv` (grades B and C). The places are our count of 30 December 2026 in the list of [Artificial Analysis](https://artificialanalysis.ai/leaderboards/providers). "Not counted" means that we read its terms before we came to this seller: they forbid automated reading. Groq and Microsoft had reached 93.3% five days after the first test, and Google came to the list only then. The tests are up to sixteen months apart, and each uses other models.
+Source: `data/calc/short_tests.csv`, grades B and C. Places are our count of 30 December 2026 in the list of [Artificial Analysis](https://artificialanalysis.ai/leaderboards/providers). D is DeepSeek V4.1 Flash, F GLM-5.3-Flash, G GLM-5.4, K Kimi K3.1 Pro, N Nemotron 3.5 Super VL. "Not counted": the terms of the site forbid automated reading, and we stopped when we read them.
 
-**Two patterns (our reading).** The free engine is the floor. Whoever sells speed must beat it every month. Whoever sells something else must only keep up. And a demo is not a service. Many first places come from one request at a time, or from the firm itself.
+**How to read them.** They lie up to sixteen months apart. In the math test Groq and Microsoft reached 28 of 30 five days later. The check of 2025 has two halves, the form of an order and the right moment for it. For the moment the tester's bar was 80%, and 73% for Kimi K2 Thinking. Groq, Nebius and, with one model, Novita missed it. The check of late 2026 is another test, made from cases that had gone wrong before, and the maker of the model reached 97.2% itself. So a better number in 2026 proves no repair.
+
+**Two patterns (our reading).** The free engine is the floor. Whoever sells speed must beat it every month. And a demo is not a service. Many first places come from one request at a time.
 
 ## Related pages
 
@@ -105,4 +107,4 @@ The numbers come from `data/calc/short_tests.csv` (grades B and C). The places a
 
 ## Sources
 
-- The profile pages name the sources with links and grades. The facts are in `data/calc/short_profiles.csv` and `profile_facts.csv`, December 2026.
+- The profile pages link most sources. Facts: `data/calc/short_profiles.csv`, `profile_facts.csv`.

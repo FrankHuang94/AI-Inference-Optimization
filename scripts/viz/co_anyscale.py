@@ -26,10 +26,10 @@ def doors():
 def stack():
     Q.stack("svg/anyscale-stack.svg", "A closed version of its own free program, on engines of others", "Only parts that Anyscale has documented", "The customer's programs in Python",
             [("Own, closed", "sold", N, [("Anyscale Runtime", "faster version of Ray"), ("Control", "machines, users, bills"), ("Workspaces, jobs", "tools for teams")]),
-             ("Own, open", "led by Anyscale", G, [("Ray", "spreads work over machines"), ("Ray Serve", "copies, places, routes engines"), ("SkyRL", "with Berkeley's laboratory")]),
+             ("Own, open", "led by Anyscale", G, [("Ray", "spreads work over machines"), ("Ray Serve", "copies, places, routes engines")]),
              ("Open, by others", "used inside", C.INK2, [("vLLM, SGLang", "compute the answers"), ("HAProxy", "front door"), ("Dynamo's index", "who knows which text")]),
              ("Suppliers", "machines", M, [("The customer's cloud", "or its own hall"), ("AWS, Google, Microsoft", "for the hosted version"), ("First own rentals", "December 2026")])],
-            "Source: Anyscale documentation; Ray at commit de9edcc, 30 December 2026.", "Own and closed: Anyscale Runtime. Own and open: Ray, Ray Serve, and SkyRL with Berkeley. Open by others: vLLM, SGLang, HAProxy, Dynamo's index. Suppliers: clouds.")
+            "Source: Anyscale documentation; Ray at commit de9edcc, 30 December 2026.", "Own and closed: Anyscale Runtime. Own and open: Ray, Ray Serve. Open by others: vLLM, SGLang, HAProxy, Dynamo's index, SkyRL of a Berkeley laboratory. Suppliers: clouds.")
 
 
 def control():
@@ -48,7 +48,7 @@ def case():
     b = [A.blend(*v) for v in A.PRICES.values()]; own = [A.own(v) for v in A.CHIP.values()]; p = list(A.CHIP.values())
     lab = [("Bought: Claude Opus 5.5", C.WAIT), ("Bought: GLM-5.3 at its maker's list price", N), ("Bought: GLM-5.3 at DeepInfra", N), ("Bought: GLM-5.3 at Modular on OpenRouter", N), (f"Own chips, reserved for a year, ${p[0]:.2f} an hour", G), (f"The same with Anyscale's listed fee, ${p[1]:.2f}", G), (f"Anyscale's list price by the hour, ${p[2]:.2f}", M)]
     items = [(n, v, c, f"${v:.2f}") for (n, c), v in zip(lab, b + own)]
-    Z.bars("charts/anyscale-case.svg", "The saving hangs on two prices: that of the chip and that of the seller", "Dollars for a million tokens, read and written together, own chips always busy", items, "Source: Anyscale, 10 December 2026: 142 tokens read for each one written, 95% from the cache, 64.3 tokens a second for each B200. Prices of DeepInfra, OpenRouter and Anyscale, December 2026, our arithmetic.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.43)
+    Z.bars("charts/anyscale-case.svg", "The saving hangs on two prices: that of the chip and that of the seller", "Dollars for a million tokens, read and written together, own chips always busy", items, "Source: Anyscale, 10 December 2026, which assumes 142 tokens read for each one written, 95% from the cache, and 64.3 tokens a second for each B200. Prices of DeepInfra, OpenRouter and Anyscale, December 2026, our arithmetic.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.43)
 
 
 def advantage():

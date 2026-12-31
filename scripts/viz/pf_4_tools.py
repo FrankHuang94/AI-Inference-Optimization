@@ -18,7 +18,7 @@ def e2b():
 def daytona():
     lab = {"flaw in Linux (Copy Fail) reachable from a room; machines patched in 12 hours": ("Linux flaw reachable from a room; repaired in 12 hours", B), "source closed": ("Source code closed", C.INK2), "virtual machines on request": ("Virtual machines on request", N), "outside testers get full rights on eight machines": ("Testers get full rights on eight machines", B),
            "version 2: a kernel for each Linux room": ("An operating system of its own for each Linux room", G), "break-in: data of about 600 organizations read": ("Break-in: data of about 600 customers read", B)}
-    q = Z.facts("daytona", "wall"); Z.strip("svg/tools-daytona.svg", "Seven months in which the wall had to change", "Daytona in 2026. Red: trouble. Green: the new wall.", "; ".join(f"{r['value']}: {r['label']}" for r in q), [(when(r["value"]).replace(" 2026", ""), *lab[r["label"]]) for r in q],
+    q = Z.facts("daytona", "wall"); Z.strip("svg/tools-daytona.svg", "Seven months in which the wall had to change", "Daytona in 2026. Red: trouble. Blue and green: steps to the new wall. Dark: the source code.", "; ".join(f"{r['value']}: {r['label']}" for r in q), [(when(r["value"]).replace(" 2026", ""), *lab[r["label"]]) for r in q],
                 "Source: Daytona's posts and notices of trouble; CodeAnt AI, December 2026.", note="No source connects the test of September with the break-in of November.")
 
 

@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| What it does | Sells a managed version of Ray, the free program that spreads AI work over many machines. Since December 2026 it sells tokens again, on machines of Nscale. It has announced that it will rent out chips |
+| What it does | Sells a managed version of Ray, the free program that spreads AI work over many machines. Since December 2026 it sells tokens again, on machines of Nscale by that firm's word. It has announced that it will rent out chips |
 | Founded | 2019, San Francisco, by the makers of Ray at Berkeley |
 | Latest round | 2022, at $1.38 billion (press, grade E). A [sale to Nscale](https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement) failed in December 2026 |
 | Revenue | Never given as an amount. 70% more in one quarter of 2026 than in the quarter before, as [TechCrunch](https://techcrunch.com/2026/07/30/nscale-buys-anyscale-as-it-seeks-to-own-more-of-the-ai-compute-stack/) reports the firm's words (grade E) |
@@ -23,7 +23,7 @@ The [paper](https://arxiv.org/abs/1712.05889) came in 2017, the company in 2019.
 
 ## Timeline
 
-![Timeline from February 2016 to December 2026: first commit, paper, company, 1 billion dollar value, a token service opened and closed, a new chief executive, Ray given to a foundation, the sale to Nscale signed and ended, tokens again, a seat for Google.](../../assets/svg/anyscale-timeline.svg)
+![Timeline from February 2016 to December 2026: first commit, paper, company, 1 billion dollar value, a token service opened and closed, a new chief executive, Ray given to a foundation, a hole in Ray on the American list, the sale to Nscale signed and ended, tokens again, a seat for Google.](../../assets/svg/anyscale-timeline.svg)
 
 **Figure 1. Twice a seller of tokens, once nearly sold.** Source: `data/milestones.csv`, `data/funding.csv` and `data/deals.csv`, 2016 to 2026.
 
@@ -39,7 +39,7 @@ A customer with 40% off at AWS pays the fee on the full price. So 25% becomes 42
 
 ## Software stack
 
-![Three layers. Own and closed: Anyscale Runtime, control, scheduling. Open: Ray and Ray Serve, vLLM and SGLang, HAProxy, the index of NVIDIA's Dynamo. Suppliers: the customer's cloud, AWS, Google and Microsoft.](../../assets/svg/anyscale-stack.svg)
+![Four layers. Own and closed: Anyscale Runtime, control, tools for teams. Own and open: Ray and Ray Serve. Open, by others: vLLM and SGLang, HAProxy, the index of NVIDIA's Dynamo, and SkyRL of a Berkeley laboratory. Suppliers: the customer's cloud, AWS, Google and Microsoft.](../../assets/svg/anyscale-stack.svg)
 
 **Figure 3. A closed version of its own free program, on engines of others.** Source: Anyscale [documentation](https://docs.anyscale.com/runtime) and Ray at commit de9edcc, December 2026.
 
@@ -49,7 +49,7 @@ A customer with 40% off at AWS pays the fee on the full price. So 25% becomes 42
 
 | Technique | What it does | Its number and what is missing | Grade |
 |---|---|---|---|
-| [2.11 Scheduling](../../part-2-techniques/cards/2.11-scheduling-routing.md) | Passes requests on to the copies | With random texts and a tiny model [4.4 and 24.8 times](https://www.anyscale.com/blog/high-performance-distributed-inference-ray-serve-llm-vllm-google-kubernetes-gke) the work of its own older version, in which a remedy was switched off on purpose. Level with vLLM's free router: 355 against 389 thousandths of a second to the first word. Number format missing | D |
+| [2.11 Scheduling](../../part-2-techniques/cards/2.11-scheduling-routing.md) | Passes requests on to the copies | With random texts and a tiny model [4.4 and 24.8 times](https://www.anyscale.com/blog/high-performance-distributed-inference-ray-serve-llm-vllm-google-kubernetes-gke) the work of its own older version. A remedy that the older one had was switched off on both sides. Level with vLLM's free router: 355 against 389 thousandths of a second to the first word. Number format missing | D |
 | [2.8 Prefill and decode split](../../part-2-techniques/cards/2.08-prefill-decode-split.md) | Separate chips for reading and writing | [1.3 to 2.3 times](https://www.anyscale.com/blog/ray-vllm-prefill-decode-disaggregation-amd-mi325x-67-percent-savings) more requests on equal chips, AMD MI325X. If only the first word counts, it loses. Number format missing | D |
 | [2.5 Moving the cache](../../part-2-techniques/cards/2.05-kv-cache-offloading.md) | Stores what was read in the server's memory | [3.8 times](https://www.anyscale.com/blog/run-coding-agents-on-your-own-gpus) more requests with 58 real prompts from Claude sessions, one machine, one copy of the model. Engine version missing | D |
 
@@ -79,7 +79,7 @@ In the second half of 2026 45% of the changes to Ray name an AI tool, nearly alw
 
 | Test, the same as for its rivals | DeepSeek V4.1 Flash at Anyscale | Grade |
 |---|---|---|
-| [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), half an hour on 31 December 2026, our count | 31st of 71 by price after a discount of 50%, 28th by speed, 30th by the wait for the first word | A |
+| [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), half an hour on 31 December 2026, our count | 31st of 71 by price after a discount of 50%, 28th by speed, 30th by the wait for the first word | B, the price A |
 | Broken orders to tools, [.txt](https://providers.dottxt.ai/providers/anyscale.json), 24 to 31 December 2026 | 23rd of 56 and 18th of 41, two versions of the model | B |
 | Artificial Analysis, Openbenchmarks, Epoch AI, InferenceX, MLPerf | We found no result | |
 
@@ -97,7 +97,7 @@ With answers sent in one piece 256 machines answered 27,100 requests a second. T
 
 - The sum assumes that agents read 142 tokens for each one they write, and that 95% comes from the cache. Public traces show 117 to 269.
 - Claude Opus 5.5 then costs $0.58 for a million tokens, GLM-5.3 at its maker's list price $0.35.
-- One B200 chip writes 64.3 tokens a second. At $5.50 an hour and always busy, that is **$0.17**, or 3.5 times less than Opus.
+- One B200 chip writes 64.3 tokens a second. At $5.50 an hour and always busy, that is **$0.17**, or 3.5 times less than Opus (the post says 3.4).
 
 All three sums are right (`scripts/calc/anyscale_case.py`). The post names one catch: people keep such machines busy for perhaps 15% to 30% of the week, and below 29% Opus is cheaper.
 
@@ -130,7 +130,7 @@ No amount, ever. A sober mark comes from a fund. Fundrise bought shares at $4.88
 
 ## Compute
 
-The customer's cloud, or machines in Anyscale's own accounts at the large clouds. In December 2026 it signed its ["first GPU deals"](https://www.anyscale.com/blog/building-a-multi-cloud-full-stack-ai-platform) and promised chips and software from one hand. That offer is not open yet. The token service runs on machines of [Nscale](https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement), the buyer that had stepped back. Other sellers and sizes are not named.
+The customer's cloud, or machines in Anyscale's own accounts at the large clouds. In December 2026 it signed its ["first GPU deals"](https://www.anyscale.com/blog/building-a-multi-cloud-full-stack-ai-platform) and promised chips and software from one hand. That offer is not open yet. By [Nscale's announcement](https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement) of 9 December the token service runs on machines of that firm, which had wanted to buy it. Other sellers and sizes are not named.
 
 ## Competitors
 
@@ -144,16 +144,16 @@ The customer's cloud, or machines in Anyscale's own accounts at the large clouds
 
 ## Advantage test
 
-![Bar chart of nine scores from 0 to 5. Neutrality scores 4. Influence over open source, customers and talent score 3. Lock-in and capital score 2. Speed, chips and data score 1.](../../assets/charts/anyscale-advantage.svg)
+![Bar chart of nine scores from 0 to 5. Neutrality scores 4. Influence over open source, customers and talent score 3. Lock-in, capital and chips score 2. Speed and data score 1.](../../assets/charts/anyscale-advantage.svg)
 
 **Figure 7. It steers a widely used program and has little else that others lack.** Source: this repo's judgment, December 2026, by [one written rule](../../reference/evidence-rules.md#the-advantage-test-on-company-pages); evidence in `data/calc/advantage_scores.csv`.
 
 | Factor | Score | What set the score |
 |---|---|---|
-| Speed or cost lead | 1 | Level with a free rival in its own test |
+| Speed or cost lead | 1 | Its tokens stand in the middle, 31st by price and 28th by speed of 71. The platform has no outside test |
 | Workflow lock-in | 2 | Programs written with Ray run on the free Ray, too |
 | Influence over open source | 3 | It steers Ray, a widely used program, but no engine |
-| Access to chips | 1 | First rentals, size unknown |
+| Access to chips | 2 | Rents from the large clouds and Nscale, size unknown |
 | Customer relationships | 3 | Notion speaks for itself and gives a forecast; six joint cases |
 | Proprietary workload data | 1 | None shown |
 | Talent | 3 | The makers of Ray lead it |

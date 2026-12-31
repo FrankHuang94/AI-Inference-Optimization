@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 525" width="960" height="525" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
 <title id="t">Four of ten had a security case in half a year</title>
-<desc id="d">Northflank October 2026: Break-in, customers&#x27; stored keys taken; Runpod September 2026: Hole at one site, other customers&#x27; storage could be reached; Beam November 2026: Three critical holes, in its open engine beta9; Modal July 2026: A customer&#x27;s program misused, by a test agent of OpenAI; Modal itself not entered; Replicate, Google, Azure 2024 and 2025: Older holes, found and closed by researchers or the seller; Cloudflare, Google parents, September and December: Cases at the parent, not at Replicate or Cloud Run, by the notices; Koyeb, Cerebrium, AWS Lambda : None found, one search by name</desc>
+<desc id="d">Northflank October 2026: Break-in, customers&#x27; stored keys taken; Runpod September 2026: Hole at one site, other customers&#x27; storage could be reached; Beam November 2026: Three critical holes, in its open engine beta9; Modal July 2026: A customer&#x27;s program misused, by a test agent of OpenAI; Modal itself not entered; Replicate, Google, Azure 2024 and 2025: Older holes, found and closed by researchers or the seller; Cloudflare, Google parents, September and December: Cases at the parent, the notices do not name Replicate or Cloud Run; Koyeb, Cerebrium, AWS Lambda : None found, one search by name</desc>
 <defs></defs>
 <rect width="960" height="525" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Four of ten had a security case in half a year</text>
@@ -39,7 +39,7 @@
 <text x="28.0" y="419.0" font-size="11.5" fill="#555555" text-anchor="start" >parents, September and December</text>
 <rect x="286.0" y="383.0" width="646.0" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
 <text x="609.0" y="402.0" font-size="13" fill="#191919" text-anchor="middle" >Cases at the parent</text>
-<text x="609.0" y="417.2" font-size="11.5" fill="#555555" text-anchor="middle" >not at Replicate or Cloud Run, by the notices</text>
+<text x="609.0" y="417.2" font-size="11.5" fill="#555555" text-anchor="middle" >the notices do not name Replicate or Cloud Run</text>
 <text x="28.0" y="461.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Koyeb, Cerebrium, AWS Lambda</text>
 <rect x="286.0" y="434.0" width="646.0" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
 <text x="609.0" y="453.0" font-size="13" fill="#191919" text-anchor="middle" >None found</text>

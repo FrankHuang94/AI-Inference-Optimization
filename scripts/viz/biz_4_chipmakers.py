@@ -35,7 +35,7 @@ def fate():
     q = [r for r in calc("chipmaker_buys.csv") if r["scope"] == "core"]; n = lambda k, v: sum(r[k] == v for r in q); H = 3.9
     a = [("lives on", n("product_state", "lives_on"), G), ("ended or folded in", n("product_state", "ended_or_folded"), B), ("open", n("product_state", "pending"), N), ("not checked", n("product_state", "not_checked"), C.WAIT)]
     b = [("kept", n("other_chips_state", "kept"), G), ("ended", n("other_chips_state", "ended"), B), ("restricted", n("other_chips_state", "restricted"), M), ("never there", n("other_chips_state", "never"), C.DRAFT)]
-    fig, axs = K.plt.subplots(2, 1, figsize=(9.6, H)); fig.subplots_adjust(top=.7, bottom=.12, left=.04, right=.97, hspace=1.1); fig.text(.03, 1 - .32 / H, "The product often ends, and the open door more often still", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / H, f"{len(q)} purchases of firms whose main work was to run, shrink or compile models", fontsize=10.5, color=C.INK2, va="center")
+    fig, axs = K.plt.subplots(2, 1, figsize=(9.6, H)); fig.subplots_adjust(top=.7, bottom=.12, left=.04, right=.97, hspace=1.1); fig.text(.03, 1 - .32 / H, "Most products end, and half of the open doors close", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / H, f"{len(q)} purchases of firms whose main work was to run, shrink or compile models", fontsize=10.5, color=C.INK2, va="center")
     for ax, parts, t in ((axs[0], a, "The product for users"), (axs[1], b, "Support for the chips of others, where a document exists")):
         tot = sum(v for _, v, _ in parts); x = 0; ax.set_title(f"{t} ({tot})", loc="left", fontsize=11, fontweight="bold")
         for name, v, c in parts:

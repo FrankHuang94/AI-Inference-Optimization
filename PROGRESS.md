@@ -357,5 +357,5 @@ See the [verification log](docs/reference/verify-log.md) for every caution, conf
 22. **The advantage scores are judgments by one rule.** Firms with a public price list are measured more often than others, and a private deployment is measured by nobody. The scores should not be added up.
 23. **Nearly half of the founding years** on page 4.0 come from directories or the press and may be off by one.
 24. **The short profiles are short.** For most of the 35 firms two or three outside facts carry the judgment. The index sorts them by our reading.
-25. **Small numbers.** What becomes of a product after a sale (71 purchases and 11 licenses), how long an engine's lead lasts (7) and what an origin in a laboratory is worth (41 firms) are patterns, not proofs.
+25. **Small numbers.** What becomes of a product after a sale (72 purchases, 6 licenses with hiring, 6 hires), how long an engine's lead lasts (7) and what an origin in a laboratory is worth (41 firms) are patterns, not proofs.
 26. **Case 4.6.6 has no bill after the move.** The saving is our arithmetic from the customer's own study.

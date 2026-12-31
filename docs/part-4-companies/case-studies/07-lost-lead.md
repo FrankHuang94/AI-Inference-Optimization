@@ -14,7 +14,7 @@
 
 ## What happened
 
-![Timeline of Replicate from November 2020 to April 2026: first product for experiments, the packing program Cog, private test, breakout with Stable Diffusion, last round, prices cut in half, two million sign-ups, a security hole, always-on official models, sale to Cloudflare, last entry in the change log.](../../assets/svg/lost-timeline.svg)
+![Timeline of Replicate from November 2020 to April 2026: first tool for experiments, private test, breakout with Stable Diffusion, two rounds of money, prices cut in half, two million sign-ups, always-on official models, H100 chips for everybody, sale to Cloudflare, fal loaded more often, last entry in the change log.](../../assets/svg/lost-timeline.svg)
 
 **Figure 1. Three good years, then two quiet ones.** Source: filings, posts and change logs, 2020 to 2026, rows in `data/milestones.csv`, grades A to E.
 
@@ -22,7 +22,7 @@
 
 **The break.** In August 2022 the picture model Stable Diffusion came out. Suddenly thousands of programmers wanted to run an open model. In December 2023 Replicate counted [2 million sign-ups and 30,000 paying customers](https://replicate.com/blog/series-b) (its own figures, grade D). It had sold [$32.4 million of shares](https://www.sec.gov/Archives/edgar/data/1984806/000198480623000001/xslFormDX01/primary_doc.xml) by 12 July (filing, grade A) and announced $40 million in December.
 
-**The cracks.** A packed model of a stranger sleeps until somebody calls it. "Yeah, our cold boots suck", Firshman [wrote](https://news.ycombinator.com/item?id=39414222) in February 2024. [A user](https://news.ycombinator.com/item?id=39413466) told of 2 to 3 minutes for a start, at worst 30, and thought that all of it was billed. Firshman answered that only a part is, the setup. Many models on the shelf had ["not been optimized very well"](https://latent.space/p/replicate), Firshman said the same month. Tuning of language models ended in December 2024. In January 2025 came ["official models"](https://replicate.com/changelog/2025-01-29-official-models), always on and paid by the picture. That was a year after the admission.
+**The cracks.** A packed model of a stranger sleeps until somebody calls it. "Yeah, our cold boots suck", Firshman [wrote](https://news.ycombinator.com/item?id=39414222) in February 2024. [A user](https://news.ycombinator.com/item?id=39413466) told of 2 to 3 minutes for a start, at worst 30, and said, from Replicate's own documents, that all of it was billed. Firshman [answered](https://news.ycombinator.com/item?id=39414420) that only a part is, the setup, and had the documents corrected. Many models on the shelf had ["not been optimized very well"](https://latent.space/p/replicate), Firshman said the same month. Tuning of language models ended in December 2024. In January 2025 came ["official models"](https://replicate.com/changelog/2025-01-29-official-models), always on and paid by the picture. That was a year after the admission.
 
 **The end.** On 1 December 2025 Cloudflare bought the firm. The founders gave this reason: ["AI apps are no longer just about running models."](https://blog.cloudflare.com/why-replicate-joining-cloudflare/)
 
@@ -67,7 +67,7 @@ Finished models are another matter. They cost about the same at both. Of 29 mode
 
 **Figure 5. Breadth against depth.** Source: our reading of both firms' posts and talks, 2023 to 2026.
 
-**Ease of use is a door, not a wall.** One line of code brought two million sign-ups. It did not keep the customers with heavy traffic. They need a model that is awake, quick and cared for.
+**Ease of use is a door, not a wall.** One line of code brought two million sign-ups. By our reading it did not keep the customers with heavy traffic, who need a model that is awake, quick and cared for. No firm has said by name that it left for this reason.
 
 **Focus paid.** The founders of fal [refused](https://latent.space/p/fal) to host language models: "not a good business". Replicate saw its strongest week with Llama 2 in 2023, sold language models by the token months after its rivals, and gave up tuning them a year later.
 

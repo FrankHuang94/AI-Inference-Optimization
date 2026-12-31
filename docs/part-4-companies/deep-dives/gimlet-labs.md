@@ -11,7 +11,7 @@
 | Latest round | Series B, [$300M](https://gimletlabs.ai/blog/announcing-series-b), September 2026, at $3 billion (value by the press, grade E) |
 | Revenue | "Eight-figure" at its launch in October 2025, period not stated. Since March 2026 "billions in contracted revenue", which means orders (both its own words, grade D) |
 | Chips | Rents halls. Whether it owns the machines is not public |
-| Verdict | **Unproven.** The idea is plausible. But in two public tests a mixed pair of other firms did less than a good NVIDIA rack. Nobody outside has measured Gimlet, and no customer speaks for itself |
+| Verdict | **Unproven.** The idea is plausible. But in the public tests a mixed pair of other firms did less than a good NVIDIA rack. Nobody outside has measured Gimlet, and no customer speaks for itself |
 
 (Conflict note: Anthropic made the author of this page. Menlo Ventures, which led Gimlet's Series A, has invested in [Anthropic](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation), and so have Microsoft and [Samsung](https://www.anthropic.com/news/series-h), whose funds hold shares of Gimlet. NVIDIA, supplier and first rival on this page, has invested in Anthropic, too. Claude Opus 4.6 wrote the kernels of Gimlet's paper of June 2026; its post of November 2026 names no model. OpenAI, reported as its customer, is a rival of Anthropic.)
 
@@ -37,7 +37,7 @@ There is no sign-up, and the documentation needs a password. The newest service,
 
 ## Software stack
 
-![Three layers. Own and closed: the splitter and conductor, the kernel writer kforge, the store for text already read. Open code of others: NVIDIA's TensorRT-LLM kernels, MLIR and LLVM. Suppliers: NVIDIA GB300 racks, Cerebras CS-3, rented halls.](../../assets/svg/gimlet-stack.svg)
+![Three layers. Own and closed: the splitter and conductor, the kernel writer kforge. Open code of others: NVIDIA's TensorRT-LLM kernels, FlashInfer, MLIR and LLVM. Suppliers: NVIDIA GB300 racks, Cerebras CS-3, rented halls.](../../assets/svg/gimlet-stack.svg)
 
 **Figure 3. On NVIDIA chips it runs NVIDIA's own open kernels.** Source: its [public copy](https://github.com/gimletlabs/TensorRT-LLM) of TensorRT-LLM, job ads and posts, October to December 2026.
 
@@ -75,7 +75,7 @@ Hardly any. Its public pages hold copies of others' projects. Since July 2025 on
 
 **The bars are not alike.** By the words of Cerebras the 1,600 come from ["a joint lab environment"](https://www.cerebras.ai/blog/gimlet-labs-deploys-ultrafast-inference-cluster-powered-by-nvidia-and-cerebras-into-production). The number of chips, the lengths of the texts and the number of users are not public.
 
-What outsiders did measure is the idea, with other firms. A pair of NVIDIA and SambaNova chips did [1.8 to 3.2 times](../../part-3-frameworks/3.18-hardware.md) the work of its own reading chips. For each chip that was a quarter to a half of the work of a good NVIDIA rack.
+What is public is a test of the idea with other firms. SambaNova, the maker of one half of the pair, handed the results in, without a recipe. Older NVIDIA B200 chips with those of SambaNova did [1.8 to 3.2 times](../../part-3-frameworks/3.18-hardware.md) the work of the B200 alone. Against a rack of the newer GB300 they did a quarter to a half for each chip. A second tester has them at 0.2 to 0.8 of such a rack for each watt.
 
 ## Customer case study
 
@@ -124,14 +124,14 @@ It rents halls and runs machines in them. Jobs are open in Santa Clara, Phoenix,
 
 ## Advantage test
 
-![Bar chart of nine scores from 0 to 5. Neutrality and talent score 3. Capital, chips and lock-in score 2. Data, customers, open source and speed score 1.](../../assets/charts/gimlet-labs-advantage.svg)
+![Bar chart of nine scores from 0 to 5. Neutrality and talent score 3. Capital and chips score 2. Lock-in, data, customers, open source and speed score 1.](../../assets/charts/gimlet-labs-advantage.svg)
 
 **Figure 7. A good idea, a good team, and little that outsiders can check.** Source: this repo's judgment, December 2026, by [one written rule](../../reference/evidence-rules.md#the-advantage-test-on-company-pages); evidence in `data/calc/advantage_scores.csv`.
 
 | Factor | Score | What set the score |
 |---|---|---|
 | Speed or cost lead | 1 | No outside test, and a claim without conditions |
-| Workflow lock-in | 2 | A hall fitted to one customer; a standard interface |
+| Workflow lock-in | 1 | One service behind a standard interface, in private preview |
 | Influence over open source | 1 | Papers, but closed programs |
 | Access to chips | 2 | Two suppliers, rented halls, a large plan |
 | Customer relationships | 1 | One name, from the press |

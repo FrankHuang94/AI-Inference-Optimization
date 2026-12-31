@@ -25,7 +25,7 @@ ChatGPT ended that plan. Large language models needed GPUs. "It was tough", chie
 
 ## Timeline
 
-![Timeline from 2018 to December 2026: Neural Magic starts, a free engine for processors, a closed vLLM, sale to Red Hat, the inference server and llm-d, a package with NVIDIA, llm-d to a foundation, tokens on IBM Cloud, 18 months of support, version 3.6.](../../assets/svg/redhat-timeline.svg)
+![Timeline from 2018 to December 2026: Neural Magic starts, a closed engine for processors that could be loaded free, a closed vLLM, sale to Red Hat, the inference server and llm-d, a break-in at the consulting arm, a package with NVIDIA, llm-d to a foundation, tokens on IBM Cloud, malicious code in public packages, 18 months of support, version 3.6.](../../assets/svg/redhat-timeline.svg)
 
 **Figure 1. From a closed engine for processors to care for an open one.** Source: `data/milestones.csv` and `data/deals.csv`, 2018 to 2026.
 
@@ -83,7 +83,7 @@ Its developer page still calls Red Hat the ["largest corporate contributor"](htt
 
 ## Independent performance evidence
 
-**Of the product as sold we found none.** Red Hat enters vLLM in the public contest MLPerf, where rivals check the results. In the first of the two rounds it was a version that we did not find in any product.
+**Of the product as sold we found none.** Red Hat enters vLLM in the public contest MLPerf, where rivals check the results. In the first of the two rounds it was a version that we did not find in any product. In the second it was vLLM 0.24.0, as in product 3.5.
 
 ![Dots for four comparisons with NVIDIA's engine on the same card in MLPerf: 1.08 and 0.82 on the B200, 1.20 and 1.01 on the GB200.](../../assets/charts/redhat-duels.svg)
 
@@ -141,7 +141,7 @@ Customers bring the chips. The promise is "any model on any accelerator". The [c
 | [NVIDIA](nvidia.md) | The same vLLM 0.31.0, frozen for nine months | Other makers' chips, a lower price |
 | [Inferact](inferact.md) | The people who lead the engine | Linux, platform and contract from one hand |
 
-**Trouble.** The trusted name has had two break-ins. In October 2025 strangers [copied data](https://www.redhat.com/en/blog/security-update-incident-related-red-hat-consulting-gitlab-instance) from a server of its consulting arm that held papers of customers' projects. In May 2026 attackers used a developer's account to put [malicious code](https://access.redhat.com/security/vulnerabilities/RHSB-2026-006) into public packages for its web console. None was part of a product, says Red Hat.
+**Trouble.** The trusted name has had two break-ins. In September 2025 strangers [copied data](https://www.redhat.com/en/blog/security-update-incident-related-red-hat-consulting-gitlab-instance) from a server of its consulting arm that held papers of customers' projects. Red Hat told the public on 2 October. Nissan later said that data of [about 21,000 of its customers](https://www.theregister.com/2025/12/23/21k_nissan_customers_data_stolen/) were among it (press, grade E). In May 2026 attackers used a developer's account to put [malicious code](https://access.redhat.com/security/vulnerabilities/RHSB-2026-006) into public packages for its web console. None was part of a product, says Red Hat.
 
 Its platform OpenShift AI had holes of 9.9 out of 10 as well: [one in September 2025](https://access.redhat.com/security/cve/CVE-2025-10725) and [two in December 2026](https://access.redhat.com/security/cve/CVE-2026-134857). With them any user with a login could have become master of the machines.
 
@@ -188,7 +188,7 @@ The nearest semiconductor comparison is a chip for cars: frozen, tested and prom
 - [A] IBM, annual report for 2025. <https://www.ibm.com/downloads/documents/us-en/15db52348fc203a4>
 - [A] Red Hat, security data for vLLM, 31 December 2026. <https://access.redhat.com/hydra/rest/securitydata/cve.json?package=vllm&per_page=1000>
 - [A] MLCommons, MLPerf Inference 6.0 and 6.1. <https://github.com/mlcommons/inference_results_v6.1>
-- [A] Red Hat, bulletins on the break-ins (2025-10-02 and 2026-06-01). <https://www.redhat.com/en/blog/security-update-incident-related-red-hat-consulting-gitlab-instance>, <https://access.redhat.com/security/vulnerabilities/RHSB-2026-006>
+- [C] Red Hat, bulletins on the break-ins (2025-10-02 and 2026-06-01). <https://www.redhat.com/en/blog/security-update-incident-related-red-hat-consulting-gitlab-instance>, <https://access.redhat.com/security/vulnerabilities/RHSB-2026-006>
 - [B] Red Hat, life cycle of its inference product. <https://access.redhat.com/support/policy/updates/rhaii>
 - [C] MIT Technology Review (2020-06-18). Neural Magic. <https://www.technologyreview.com/2020/06/18/1003989/ai-deep-learning-startup-neural-magic-uses-cpu-not-gpu/>
 - [D] Red Hat (2026-12-22). Its own service. <https://www.redhat.com/en/blog/serving-trillions-tokens-week-red-hat-ai>

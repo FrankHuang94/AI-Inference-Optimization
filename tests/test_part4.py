@@ -64,19 +64,20 @@ class Index(unittest.TestCase):
     """The index of the 35 short profiles, and the table of all sixteen scores, against the tables behind them."""
 
     def test_counts_of_the_35(self):
-        s = text("profiles/README.md"); q = rows("short_profiles.csv"); self.assertEqual(len(q), 35); word = {6: "Six", 3: "Three", 13: "Thirteen", 17: "seventeen"}
+        s = text("profiles/README.md"); q = rows("short_profiles.csv"); self.assertEqual(len(q), 35); word = {6: "Six", 3: "Three", 13: "Thirteen", 20: "twenty"}
         n = {k: sum(r["engine"] == k for r in q) for k in ("own_closed", "open", "none", "not_stated")}
         self.assertIn(f"Of 35 firms {n['own_closed']} sell from a closed engine of their own. {word[n['open']]} build mainly", s); self.assertIn(f"{word[n['none']]} need none", s); self.assertIn(f"{word[n['not_stated']]} do not say", s)
         self.assertIn(f"For {word[sum(r['security_case_2026'] == 'yes' for r in q)]} we found a hole", s)
         for r in q:
             line = next(x for x in s.split("\n") if x.startswith(f"| [{r['name']}]("))
             self.assertIn(r["one_line"], line); self.assertIn(r["sells"], line)
+            if r["security_case_2026"] != "no": self.assertTrue(r["security_case"] and r["security_source"].startswith("https://"), r["name"])
 
     def test_same_tests_for_all(self):
         s = text("profiles/README.md")
         for r in rows("short_tests.csv"):
             line = next(x for x in s.split("\n") if x.startswith(f"| {r['name']} |"))
-            if r["math_aug_2025_pct"]: self.assertIn(f"| {r['math_aug_2025_pct']}% |", line)
+            if r["math_right_of_30"]: self.assertIn(f"| {r['math_right_of_30']} of 30", line)
             if r["epoch_dec_2025_points_behind"]: self.assertIn(f"| {r['epoch_dec_2025_points_behind']} ({r['epoch_results']} results) |", line)
             if r["places_by_time_dec_2026"]: self.assertIn(r["places_by_time_dec_2026"], line)
 

@@ -15,7 +15,7 @@
 | Chips | Makes them |
 | Verdict | **Temporary advantage.** Its own container now runs on open engines that others lead, and more of its software is free each year. What lasts lies below: CUDA and the chips |
 
-(Conflict note: Anthropic made the author of this page. NVIDIA committed to [invest up to $10 billion](https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships) in Anthropic and [bought shares](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) at its listing, for [about $10 billion](https://futurumgroup.com/insights/anthropic-ipo-makes-its-biggest-suppliers-shareholders/) by an analyst. AMD, the rival on this page, bought shares, too, and is to supply Anthropic from 2027. Anthropic runs models on NVIDIA chips. Claude Code helped to write parts of Dynamo and TensorRT-LLM.)
+(Conflict note: Anthropic made the author of this page. NVIDIA committed to [invest up to $10 billion](https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships) in Anthropic and [bought shares](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) at its listing, for about $10 billion by press reports that an [analyst](https://futurumgroup.com/insights/anthropic-ipo-makes-its-biggest-suppliers-shareholders/) cites (grade E). AMD, the rival on this page, bought shares, too, and is to supply Anthropic from 2027. Anthropic runs models on NVIDIA chips. Claude Code helped to write parts of Dynamo and TensorRT-LLM.)
 
 ## Founding story
 
@@ -52,7 +52,7 @@ The terms for the closed base are plain. CUDA's tools, TensorRT and the drivers 
 | Technique | What it does | Its number and what is missing | Grade |
 |---|---|---|---|
 | [2.1 Kernels](../../part-2-techniques/cards/2.01-kernels-compilers-graph.md) | 9,330 compiled programs inside TensorRT-LLM | At equal speed for the user between 0.25 and 1.76 times the best rival, in 16 public pairs ([page 3.3](../../part-3-frameworks/deep-dives/3.03-tensorrt-llm.md)) | A |
-| [2.8 Prefill and decode split](../../part-2-techniques/cards/2.08-prefill-decode-split.md) | Dynamo gives reading and writing to different servers | Against the plain engine, in eight public pairs: 0.99 to 2.48 times the work at a middle speed for each user. At the highest speed it loses in seven of eight, 0.16 to 0.68. Models, chips and dates in [`dynamo_vs_plain.csv`](../../../data/calc/dynamo_vs_plain.csv) ([page 3.4](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md)) | A |
+| [2.8 Prefill and decode split](../../part-2-techniques/cards/2.08-prefill-decode-split.md) | Dynamo gives reading and writing to different servers | Against the plain engine, in eight public pairs: at the lowest speed for each user ahead in all eight, 1.2 to 2.6 times the work. At a middle speed 0.99 to 1.4 in seven pairs and 2.5 in the one with coding sessions. At the highest speed behind in seven of eight, 0.16 to 0.68. Models, chips and dates in [`dynamo_vs_plain.csv`](../../../data/calc/dynamo_vs_plain.csv) ([page 3.4](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md)) | A |
 | [2.6 Quantization](../../part-2-techniques/cards/2.06-quantization.md) | NVFP4, a format of 4 bits built into its newer chips | On the card, with the quality tests | |
 | [2.13 Smaller models](../../part-2-techniques/cards/2.13-pruning-sparsity-distillation.md) | Puzzle, by the team bought with Deci: a model of 51 billion numbers made from one of 70 billion | [2.17 times the work, 98.4% of the test scores](https://arxiv.org/abs/2411.19146) on one H100, its own test | C |
 
@@ -97,7 +97,7 @@ The next version came without the own engine. In InferenceX, the public benchmar
 | Evidence level | Who |
 |---|---|
 | Own words, about free software | Bing; Baseten, DeepInfra, Prime Intellect and Together AI use [Dynamo](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md) |
-| Quoted by NVIDIA, in its own material | Pinterest, Amgen, ServiceNow |
+| Quoted by NVIDIA, in its own material | [Pinterest](https://nvidianews.nvidia.com/news/dynamo-1-0) on Dynamo; [Amgen and ServiceNow](https://www.nvidia.com/en-us/data-center/products/ai-enterprise/) on the paid package |
 | Resells or manages it | AWS, Microsoft, Google and Oracle in their shops; AWS also manages Dynamo |
 | Lost their service after a purchase | Customers of OctoAI, Lepton and CentML. Inception ended its service on 28 December 2026; that NVIDIA buys the firm is only reported (grade E) |
 

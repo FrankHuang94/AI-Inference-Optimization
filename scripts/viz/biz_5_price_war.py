@@ -24,7 +24,7 @@ def income():
 
 
 def sellers():
-    q = calc("price_war_sellers.csv"); rows = []; order = (("independent", "Still independent, still sell the models of others", G), ("maker", "Maker that now also sells the models of others", N), ("cloud", "Part of a large cloud, goes on", N), ("bought", "Bought, or emptied by a license", X), ("left", "Left this trade in 2024, came back in 2026", C.WAIT), ("silent", "No sign of life", C.WAIT))
+    q = calc("price_war_sellers.csv"); rows = []; order = (("independent", "Still independent, still sell the models of others", G), ("maker", "Maker that now also sells the models of others", N), ("cloud", "Part of a large cloud, goes on", N), ("bought", "Bought, or emptied by a license", X), ("left", "Left this trade from 2024 on, came back in 2026", C.WAIT), ("silent", "No sign of life", C.WAIT))
     for k, name, c in order:
         z = [r for r in q if r["fate_kind"] == k]
         for i in range(0, len(z), 3):

@@ -5,27 +5,27 @@
 ## The short version
 
 - **The waiting rule moves the bill more than the price of the chip.** The same small job costs from $12 to $770 a month.
-- **Most quick figures are not the start of a model.** Six sellers time an empty container. Runpod wakes a program that never left the chip. A real start takes one to ten minutes in the tests that we found.
+- **Most quick figures are not the start of a model.** Six sellers time an empty container. Runpod wakes a program that never left the chip. In outside tests and in Runpod's own a real start took one to ten minutes. Google names 19 seconds for a small model.
 - **The three large clouds have it, too, since November 2026.** But none of them offers an H100, H200 or B200 this way.
 - **The group of start-ups is dissolving.** Of seven two were bought, and the sale of a third is agreed.
 - **Four of the ten had a security case in the second half of 2026,** and so did the parents of two more.
 
-*Serverless* means: the customer brings a program, the seller finds a machine, starts it at the first request and stops it later. Nobody rents a server by the month. Nine of the ten below work like this. At Northflank we found no start on request. It is in the table for comparison.
+*Serverless* means: the customer brings a program, the seller finds a machine, starts it at the first request and stops it later. Nobody rents a server by the month. Eight of the ten below work like this by default, AWS only after a change of settings. At Northflank we found no start on request. It is in the table for comparison.
 
-(Conflict note: Anthropic made the author of this page. Google, Amazon and Microsoft own parts of Anthropic and rent it computing power. Modal, first in the title, runs rooms for Anthropic's own agents, and [three investors](../deep-dives/modal.md) hold shares of both. Akamai, owner of Cerebrium, has a contract with Anthropic by press reports. A thief at Northflank looked for customers' Anthropic keys, among others.)
+(Conflict note: Anthropic made the author of this page. Google, Amazon and Microsoft own parts of Anthropic and rent it computing power. Users of Anthropic's Managed Agents and of Claude Science can run their work in rooms of [Modal](https://claude.com/docs/claude-science/compute-providers.md) and pay Modal for it. [Three investors](../deep-dives/modal.md) hold shares of both. Akamai, owner of Cerebrium, has a contract with Anthropic by press reports. A thief at Northflank looked for customers' Anthropic keys, among others.)
 
 ## Side by side
 
 | Seller | Independent? | Waiting that is billed, by default | One chip for an hour, small and large | Longest job |
 |---|---|---|---|---|
-| [Modal](../deep-dives/modal.md) | Yes | 60 seconds | L4 $0.96, H100 $5.61 | 24 hours |
+| [Modal](../deep-dives/modal.md) | Yes | 60 seconds | L4 $0.96, H100 $5.61 | 5 minutes by default, up to 24 hours |
 | [Runpod](../profiles/03-platforms.md) | Yes | 5 seconds | 24 GB class $0.75, H100 $5.89 | 10 minutes by default, up to 7 days |
 | Beam | Yes | 180 seconds | RTX 4090 $1.77, H100 $8.87 | None (10 minutes for a web request) |
 | Northflank | Yes | Runs until stopped | L4 $1.00, H100 $3.99 | None |
 | Koyeb | Sale to Mistral agreed | 300 seconds | L4 $0.70, H100 $2.50 | None |
 | Cerebrium | Bought by Akamai; the service is ending | 10 seconds | L4 $1.02, H100 $4.72 | 12 hours |
 | Replicate | Cloudflare | Not stated | T4 $0.81, H100 $5.49 | 30 minutes |
-| Google Cloud Run | Google | Up to 600 seconds | L4 $1.42 ($1.05 without a reserve in a second zone), no H100 | 12 hours (60 minutes for a web request) |
+| Google Cloud Run | Google | Up to 600 seconds | L4 $1.42 ($1.05 without a reserve in a second zone), no H100 | 10 minutes by default, up to 12 hours with a chip in a test version (60 minutes for a web request) |
 | AWS Lambda | Amazon | One machine stays on | L4 $1.07, no H100 | 90 minutes (15 for a web request) |
 | Azure Container Apps | Microsoft | 300 seconds | T4 $1.56, no H100 | Set by the customer |
 
@@ -45,7 +45,7 @@ Prices include processor and memory of a machine of similar size, 31 December 20
 
 **No outside test covers all ten, or even Modal's start with a chip, that we found.**
 
-![Dots for the seconds to a start with a model, on a scale where each line is ten times the one before. Advertised: Runpod 0.2, Beam 2 to 3. Measured by the seller itself: Runpod 68 to 98, and 110 to 591 for the first start of a new endpoint. Measured by others: Google 191 to 452, AWS 484.](../../assets/charts/sls-starts.svg)
+![Dots for the seconds to a start with a model, on a scale where each line is ten times the one before. Advertised: Runpod 0.2, Beam 2 to 3. Measured by the seller itself: Modal 13.8 from a copy of memory, Google 19 for a small model, Runpod 68 to 98, and 110 to 591 for the first start of a new endpoint. Measured by others: Google 191 to 452, AWS 484.](../../assets/charts/sls-starts.svg)
 
 **Figure 3. The advertised start and the real one are minutes apart.** Source: company pages and own tests (grades C and D), two outsiders with single runs (grades C and E), 2026, `data/calc/serverless_starts.csv`. Models and chips differ.
 
@@ -54,7 +54,7 @@ Prices include processor and memory of a machine of similar size, 31 December 20
 | Runpod's quick start | Worked for [3 of 8 requests](https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu) | Its own test, small model, seven minutes after the last request | C |
 | Modal, model woken from a copy of memory | 13.8 instead of 95.7 seconds | Its own test, more than 10,000 starts, chip missing | D |
 | Rooms for agents, [100 at once](https://www.computesdk.com/benchmarks/sandboxes/burst-tti) | Modal 0.65 seconds, 15th of 55 sellers; Beam 0.69, 17th; Google 2.51 | Test of ComputeSDK, 25 December 2026, no chip. It sells a router to these sellers, and Google's service sponsors its site | C |
-| Rooms for agents, [one at a time](https://aimultiple.com/ai-agent-sandbox) | Modal 0.67, Northflank 6.61 seconds | Outside test, 28 December 2026 | B |
+| Rooms for agents, [one at a time](https://aimultiple.com/ai-agent-sandbox) | Modal 0.67 seconds, 8th of 11; Northflank 6.61, last. The same job then took 132 seconds at Modal, the longest of all, and 73 at Northflank | Outside test, 28 December 2026 | B |
 
 One popular test page with the numbers 1.8, 4.2 and 6.5 seconds gives no records. It earns a commission from Runpod. We do not use it.
 
@@ -62,7 +62,7 @@ One popular test page with the numbers 1.8, 4.2 and 6.5 seconds gives no records
 
 **Figure 4. Who runs strangers' programs needs strong walls.** Source: notices of the sellers and the public list of holes, July to December 2026, `data/calc/host_security.csv`.
 
-**Two parents had cases of their own.** Cloudflare, owner of Replicate, had one in September. At Google somebody copied code of two Gemini models from a test environment on [24 and 25 December](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm). Neither notice speaks of Replicate or Cloud Run.
+**Two parents had cases of their own.** Cloudflare, owner of Replicate, had one in September. At Google somebody copied code of two Gemini models from a test environment on [24 and 25 December](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm). Neither notice names Replicate or Cloud Run.
 
 ## Which one for which job
 
@@ -71,7 +71,7 @@ One popular test page with the numbers 1.8, 4.2 and 6.5 seconds gives no records
 | Rare calls, small model | Runpod, Modal | Short waiting, small bill |
 | Calls all day | Koyeb, or a rented machine | Lowest price for each hour. The start does not matter |
 | Newest chips by the second | Modal, Runpod, Beam | B300 without a contract |
-| Agents that need rooms and chips | Modal, Beam | Both in one product. Their rooms start in the front third of 55 sellers |
+| Agents that need rooms and chips | Modal, Beam | Their rooms started in the front third of 55 sellers. But in another test work inside Modal's rooms was the slowest of eleven |
 | Must stay in an existing cloud account | Cloud Run, Lambda, Container Apps | Rights, network and bill are already there |
 | Demo of a known public model | Replicate | Nothing to build, and waiting is not billed for public models |
 

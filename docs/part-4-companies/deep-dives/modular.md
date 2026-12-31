@@ -8,7 +8,7 @@
 |---|---|
 | What it does | Writes a language (Mojo) and an engine (MAX) that run the same model on chips of several makers. Sells tokens and reserved machines |
 | Founded | January 2022, San Francisco Bay Area |
-| Owner | Qualcomm, since [28 July 2026](https://www.qualcomm.com/news/releases/2026/07/qualcomm-completes-acquisition-of-modular) |
+| Owner | Qualcomm, since 28 July 2026 ([release](https://www.qualcomm.com/news/releases/2026/07/qualcomm-completes-acquisition-of-modular); the day stands in its annual report) |
 | Price of the sale | About $3.1B in shares on the day of closing; [$2,615M](https://s204.q4cdn.com/645488518/files/content_files/QCOM-09-27-26-10-K_Final-v2-IR.pdf) in the buyer's books (filings, grade A) |
 | Money raised before | $380M; last value $1.6B, September 2025 |
 | Revenue | Not published, neither by Modular nor by its owner |
@@ -62,7 +62,7 @@ One detail is telling. Mach, the new core of the engine, is written in Rust and 
 | [2.8 Split](../../part-2-techniques/cards/2.08-prefill-decode-split.md), [2.11 Routing](../../part-2-techniques/cards/2.11-scheduling-routing.md) | Router that knows stored text | "Over 2x" in chats, everything else missing | D |
 | [2.14 Pictures](../../part-2-techniques/cards/2.14-multimodal-media.md) | FLUX.2 on its compiler | 3.4 to 4.1 times the free Diffusers, by picture size | D |
 
-**Its claims against vLLM have grown while the details have shrunk.** The first test, of December 2024, gives nearly all conditions. MAX was ["within 2%"](https://www.modular.com/blog/max-gpu-state-of-the-art-throughput-on-a-new-genai-platform) of vLLM (grade C). Eight later claims speak of 15% to 2.2 times the work, one of them of 5.5 times for the first word. Each of them leaves out the load, the model or the version of the rival (grade D).
+**Its claims against vLLM have grown while the details have shrunk.** The first test, of December 2024, gives nearly all conditions. MAX was ["within 2%"](https://www.modular.com/blog/max-gpu-state-of-the-art-throughput-on-a-new-genai-platform) of vLLM (grade C). Eight later claims speak of "parity or better" up to 2.2 times the work, one of them of 5.5 times for the first word. Each of them leaves out the load, the model or the version of the rival (grade D).
 
 ## The insight behind the company
 
@@ -80,7 +80,7 @@ Mojo and its kernels stand in one [large public repository](https://github.com/m
 
 ![Dot chart of ModelRun's places by price and by speed for seven models. DeepSeek V4.1 Flash 1214: 2nd of 71 by price and 65th by speed. DeepSeek 1017: 3rd and 40th of 52. MiniMax M3.1 Flash: 1st and 4th of 11. Gemma 4 31B: 5th and 4th of 21. GLM-5.3: 13th and 19th of 47. Qwen3.8 27B: 14th and 9th of 25. GLM-5.3-Flash: 31st and 13th of 49.](../../assets/charts/modular-places.svg)
 
-**Figure 4. Cheap with five of seven models, fast with small ones, slow with the two that carry most of its traffic there.** Source: [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), half an hour on 31 December 2026, our count, grade A.
+**Figure 4. Cheap with five of seven models, fast with small ones, slow with the two that carry most of its traffic there.** Source: [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), half an hour on 31 December 2026, our count, grade A for the prices and B for the speeds.
 
 In August the firm [wrote](https://www.modular.com/blog/modcon-announcements) that its endpoints ranked "at or near the top" for the first word and for speed. In late December this holds for Gemma 4 31B. It does not hold for the two DeepSeek models, which carry 94% of its tokens on OpenRouter. Whether it held in August we cannot check.
 
@@ -90,11 +90,11 @@ In August the firm [wrote](https://www.modular.com/blog/modcon-announcements) th
 | Broken orders to tools, [.txt](https://providers.dottxt.ai/providers/modelrun.json), 24 to 31 December 2026 | Seven models: from 2nd of 18 to 43rd of 56 | B |
 | Openbenchmarks, Epoch AI, Moonshot's check | Not in them | |
 | InferenceX and MLPerf, the public tests of engines | No result with MAX | |
-| Tests by two sellers of rented chips, one chip, Llama 3.1 8B | [Spheron](https://www.spheron.network/blog/modular-max-mojo-gpu-cloud-llm-inference/), May 2026: 7% to 16% more work than vLLM, level with NVIDIA's engine. [Vast.ai](https://vast.ai/article/modular-max-vs-vllm-performance-comparison-on-vast-ai), July 2025: 18% more, with five questions one after the other | D |
+| Tests by two sellers of rented chips, one chip, Llama 3.1 8B | [Spheron](https://www.spheron.network/blog/modular-max-mojo-gpu-cloud-llm-inference/), May 2026: 7% to 16% more work than vLLM, level with NVIDIA's engine. [Vast.ai](https://vast.ai/article/modular-max-vs-vllm-performance-comparison-on-vast-ai), July 2025: 18% more, with five questions one after the other | C for Spheron, which gives most conditions; D for Vast.ai |
 
 **The language has been tested by outsiders.** Scientists of [Oak Ridge National Laboratory](https://arxiv.org/abs/2509.21039) wrote four science programs in Mojo (September 2025, grade A). Where memory sets the limit, Mojo was level with AMD's language and reached 78% to 102% of NVIDIA's. In heavy arithmetic it reached 59% and 82% on the NVIDIA chip and 38% on the AMD chip. The fourth program ran more than twice as fast as NVIDIA's version at three sizes and over 50 times slower at the largest. On the AMD chip it was over 100 times slower at every size that finished. None of the four was a language model.
 
-**Reliability.** ModelRun served nothing at all from 11 to 15 November and from 5 to 7 December 2026. In December it was the only one of 85 active sellers with such a gap. We found no explanation.
+**Reliability.** ModelRun served nothing at all from 11 to 15 November and from 5 to 7 December 2026. In December it was the only one with such a gap among the 85 sellers that had traffic around these days (our count). We found no explanation.
 
 ## Customer case study
 
@@ -110,10 +110,10 @@ In August the firm [wrote](https://www.modular.com/blog/modcon-announcements) th
 |---|---|
 | Customer's own words | Inworld, in the past tense |
 | Quoted with praise | MiniMax. Its president [says](https://www.modular.com/case-studies/minimax) that Modular serves its model M3 "in production on large scale". Modular speaks of [billions of tokens a minute](https://www.modular.com/blog/modcon-announcements) (company claim, grade D) |
-| Joint case with numbers from Modular | Hippocratic AI: slowest 1% of answers about 30% faster. It shares investors with Modular |
+| Joint case with numbers from Modular | [Hippocratic AI](https://www.modular.com/case-studies/hippocratic): slowest 1% of answers about 30% faster. It shares investors with Modular |
 | Anonymous | Buyers on OpenRouter: 19.0 trillion tokens in December 2026, 1.8 in November |
 
-![Line chart of ModelRun's tokens a day on OpenRouter from October to December 2026: under 0.15 trillion until early December, with two gaps at zero, then up to 1.56 trillion.](../../assets/charts/modular-volume.svg)
+![Bar chart of ModelRun's tokens a day on OpenRouter from October to December 2026: under 0.15 trillion until early December, with two gaps at zero, then up to 1.56 trillion.](../../assets/charts/modular-volume.svg)
 
 **Figure 5. Most of its volume on OpenRouter is three weeks old.** Source: OpenRouter, October to December 2026, grade A. Two thirds of December is one model at the second-lowest price of 71 offers.
 
@@ -150,17 +150,17 @@ It rents. Its [trust page](https://trust.modular.com/) names Cirrascale, HydraHo
 
 ## Advantage test
 
-![Bar chart of nine scores from 0 to 5. Capital, neutrality and talent score 4. Customers, chips, open source, lock-in and speed score 2. Data scores 1.](../../assets/charts/modular-advantage.svg)
+![Bar chart of nine scores from 0 to 5. Capital, neutrality and talent score 4. Customers score 3. Chips, open source, lock-in and speed score 2. Data scores 1.](../../assets/charts/modular-advantage.svg)
 
 **Figure 7. The people are the asset.** Source: this repo's judgment, December 2026, by [one written rule](../../reference/evidence-rules.md#the-advantage-test-on-company-pages); evidence in `data/calc/advantage_scores.csv`.
 
 | Factor | Score | What set the score |
 |---|---|---|
-| Speed or cost lead | 2 | Low prices at the marketplace, slow where the volume is, no neutral test of the engine |
+| Speed or cost lead | 2 | Low prices in one half-hour at the marketplace, slow where the volume is, no neutral test of the engine |
 | Workflow lock-in | 2 | Mojo binds, but most buyers use a standard interface and write none of it |
 | Influence over open source | 2 | One open language and its kernels; the engine is not open |
 | Access to chips | 2 | Three hosts and Google, all rented |
-| Customer relationships | 2 | MiniMax with praise, one customer with numbers in the past tense; BentoCloud ends |
+| Customer relationships | 3 | MiniMax with praise, one customer with numbers of its own, told in the past tense; BentoCloud ends |
 | Proprietary workload data | 1 | Three weeks of anonymous traffic and one large lab; no gain shown |
 | Talent | 4 | The founder of LLVM and MLIR, the kits under most new compilers |
 | Neutrality | 4 | NVIDIA and AMD in use; the owner makes chips |

@@ -89,7 +89,7 @@ def companies():
         if line.get(i):
             r["ls"] = line[i]                                                     # a large firm: since when it runs this business
         r["y0"] = int((line.get(i) or c["founded"])[:4]) if c["founded"] else min(trace + [2026])      # first year on the map; without a year of founding the first trace in our files, and the page marks it
-        sale = [d for d in sorted(mine, key=lambda x: x["date"]) if any(d["target"].startswith(w) for w in words) and d["structure"] in ("acquisition", "asset_purchase", "license_and_hire", "merger") and d["status"] in ("completed", "announced")]
+        sale = [d for d in sorted(mine, key=lambda x: x["date"]) if any(d["target"].startswith(w) for w in words) and d["structure"] in ("acquisition", "asset_purchase", "license_and_hire", "hire", "merger") and d["status"] in ("completed", "announced")]
         if sale and c["status"] in ("acquired", "license_and_hire", "acquisition_pending"):
             r["sb"] = dict(b=sale[-1]["buyer"], d=sale[-1]["date"], k=sale[-1]["structure"])
         r["x"] = " ".join([r["n"], r["p"], r["c"], r["b"], r["cu"], r["q"], c["group"].replace("_", " ")]).lower()

@@ -63,6 +63,6 @@ def huawei():
 
 if __name__ == "__main__":
     table()
-    shelf("groq", "charts/chips-groq.svg", "Groq's shelf: ten models for all, and four of them write text", ["for everybody, with a price", "by contract only", "shut since the license of December 2025"], "Source: Groq, lists of models and deprecations, 31 December 2026, our count, grade B. Four of the ten write text; the others do speech or safety checks.", (G, M, C.WAIT))
-    shelf("cerebras", "charts/chips-cerebras.svg", "Cerebras: three models for everybody, 55 by contract", ["for everybody, with a price", "by contract (sets of weights)", "withdrawn from the shelf in 2026"], "Source: Cerebras, lists of public and dedicated models, 31 December 2026, our count, grade B.", (G, M, C.WAIT))
+    shelf("groq", "charts/chips-groq.svg", "Groq's shelf: ten models for all, and four of them write text", ["for everybody, with a price", "by contract only", "shut since the license of December 2025"], "Source: Groq, lists of models and deprecations, 31 December 2026, our count, grade B. Four of the ten write text; the others do speech or safety checks.", (G, N, C.WAIT))
+    shelf("cerebras", "charts/chips-cerebras.svg", "Cerebras: three models for everybody, 55 by contract", ["for everybody, with a price", "by contract (sets of weights)", "withdrawn from the shelf in 2026"], "Source: Cerebras, lists of public and dedicated models, 31 December 2026, our count, grade B.", (G, N, C.WAIT))
     sambanova(); etched(); amd(); tenstorrent(); dmatrix(); huawei()

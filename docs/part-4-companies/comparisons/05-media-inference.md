@@ -6,7 +6,7 @@
 
 - **For closed models the shops are middlemen.** We compared the eleven that most of the six shops sell. Runware sells nine of them at the maker's price. fal sells seven dearer than the maker, 25% in the middle of the seven and up to twice as much.
 - **For open models the price list is wild.** The same small picture costs 0.1 cent at one shop and 1.4 cents at another.
-- **The widest shops are the slowest.** In the neutral test two small shops with 60 to 70 entries come first, Nunchux with its own faster versions of the models.
+- **The widest shops are the slowest.** In the neutral test two small shops come first: Nunchux, with about 110 entries and its own faster versions of the models, and Prodia, with 72.
 - **Most video models in these shops run somewhere else.** At fal it is 80% of the entries, at Runware 97%.
 - **So the choice depends on the kind of model,** not on the best shop.
 
@@ -25,7 +25,7 @@
 
 Each shop counts its shelf in another way, and each decides itself what to report as trouble. Together AI is missing here. Since the end of December 2026 it sells [no picture or video model](https://docs.together.ai/docs/serverless-models) any more.
 
-![Dot chart of eleven closed models at six shops. At the maker's price: Runware 9, Replicate 7 of 10, WaveSpeedAI 6, DeepInfra 4 of 7, Prodia 3 of 7, fal 4. fal is dearer for seven, 1.25 times in the middle of the seven and 2.05 at most.](../../assets/charts/media-ratio.svg)
+![Dot chart of eleven closed models at six shops. At the maker's price: Runware 9, Replicate 7 of 10, WaveSpeedAI 6, DeepInfra 4 of 7, Prodia 3 of 7, fal 4. fal is dearer for seven, 1.25 times in the middle of the seven and 2.05 at most; 1.18 in the middle of all eleven.](../../assets/charts/media-ratio.svg)
 
 **Figure 1. Whoever passes a model on can add a surcharge, or not.** Source: price pages, 31 December 2026, `data/calc/media_seller_ratio.csv`. On a longer list of twenty closed models fal is dearer for eleven, up to 2.4 times ([its page](../deep-dives/fal.md)).
 

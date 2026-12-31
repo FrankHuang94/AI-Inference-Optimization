@@ -13,19 +13,19 @@
 | State | Belongs to the payment firm Stripe [since November 2026](https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026). The price is not published. The New York Times wrote $7.5 billion, other papers more than $7 and more than $8 billion (grade E) |
 | Revenue | Never published. An outside estimate of $140 million a year (July 2026, grade E) does not fit OpenRouter's own figures |
 | Chips | None, owned or rented |
-| Verdict | **Temporary advantage, with the clearest lead of our sixteen.** Rivals without a fee stand far behind, but one of them is growing fast. How much the lead earns is another question |
+| Verdict | **Temporary advantage, with the clearest lead of our sixteen.** Rivals without a fee stand far behind, but one of them has not given up. How much the lead earns is another question |
 
 (Conflict note: Anthropic made the author of this page. Menlo Ventures, Sequoia, AMP and NVIDIA have invested [in both](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation), and so has [Google](https://www.anthropic.com/news/anthropic-series-c), here through its fund CapitalG. Anthropic sells its models at OpenRouter, and Claude took 42% to 54% of the money that customers spent there on the four large closed labs in each week since October.)
 
 ## Founding story
 
-Alex Atallah had co-founded OpenSea, a market for digital collectibles. On 18 March 2023, at 43 minutes past midnight in California, the first code of [Window AI](https://github.com/alexanderatallah/window.ai) was saved. It was a small add-on for the browser: the user picks a model once, and every website may ask it. The fourth change, 52 minutes later, reads "add button for stripe". Louis Vichy, who had written the kit for such add-ons, sent in changes, and so the two met.
+Alex Atallah had co-founded OpenSea, a market for digital collectibles. On 18 March 2023 the first code of [Window AI](https://github.com/alexanderatallah/window.ai) was saved. It was a small add-on for the browser: the user picks a model once, and every website may ask it. The fourth change of that night reads "add button for stripe". Louis Vichy, who had written the kit for such add-ons, sent in changes, and so the two met.
 
 The add-on had no room to show which model is good at what. It was ["not the right form factor for LLMs"](https://latent.space/p/openrouter), Atallah said later (the transcript mixes up the two speakers). In May 2023 the shop behind it became the product.
 
-For some months OpenRouter was also a seller. It ran rare models itself, with vLLM on machines rented from [Modal](modal.md), because nobody else did. That ended in 2024.
+Until 2024 OpenRouter was also a seller. It ran rare models itself, with vLLM on machines rented from [Modal](modal.md).
 
-What proved the idea was a price war. In December 2023 [eight sellers](../case-studies/05-price-war.md) undercut each other with one new model within a week. Suddenly somebody was needed who compares.
+What proved the idea was a price war. In December 2023 [eight sellers](../case-studies/05-price-war.md) undercut each other with one new model within a week. Somebody was needed who compares.
 
 ## Timeline
 
@@ -39,7 +39,7 @@ What proved the idea was a price war. In December 2023 [eight sellers](../case-s
 
 **Figure 2. The tokens cost what the seller asks there. OpenRouter lives on the fee.** A seller may ask another price on its own site: for one model Perplexity and Cloudflare asked less than half as much at OpenRouter ([case 4.6.5](../case-studies/05-price-war.md)). Source: [price page](https://openrouter.ai/pricing), 31 December 2026.
 
-![Flow of money. A customer pays $105.50. OpenRouter keeps $5.50. The seller receives its list price for each token, up to $100.](../../assets/svg/openrouter-money.svg)
+![Flow of money. A customer pays $105.50. OpenRouter keeps $5.50. The seller receives the price that it has set at OpenRouter, up to $100.](../../assets/svg/openrouter-money.svg)
 
 **Figure 3. The fee is taken when credits are bought, not when they are used.** Source: price page and [rules for sellers](https://openrouter.ai/docs/guides/community/for-providers), December 2026.
 
@@ -82,7 +82,7 @@ Small kits only. Its [plug-in for Vercel's AI kit](https://github.com/OpenRouter
 
 ## Independent performance evidence
 
-**We found no neutral test of the service as it is today.** A [test by AIMultiple](https://aimultiple.com/ai-gateways) with an old model gives 0.40 to 0.45 seconds for the first word, level with buying from Together directly. A long answer took 25 seconds, against 11 from Together directly (grade C). In a [rival's test](https://dev.to/smakosh/openrouter-vs-vercel-vs-llmgateway-performance-1f6a) the first word took 1.39 seconds against 0.91 (grade C). The two did not use the same seller behind them.
+**We found no neutral test of the service as it is today.** A [test by AIMultiple](https://aimultiple.com/ai-gateways) with an old model gives 0.40 to 0.45 seconds for the first word, level with buying from Together directly. A long answer took 25 seconds, against 11 from Together directly (grade C). In a [rival's test](https://dev.to/smakosh/openrouter-vs-vercel-vs-llmgateway-performance-1f6a) with Anthropic's Claude Haiku 4.5 the first word took 1.39 seconds against 0.91 (grade C). The rival went to Anthropic directly, OpenRouter at least once through Amazon.
 
 Others trust its numbers. An institute of the US government cites its counts as a measure of which models are used, [says OpenRouter](https://openrouter.ai/data).
 
@@ -116,13 +116,13 @@ We found no customer who names it with a number on a page of their own. Mercor's
 | Vercel, Hugging Face | None |
 | LiteLLM | None. The customer runs it |
 
-Before June 2025 the fee was 5% plus 35 cents, by its [own table](https://openrouter.ai/blog/announcements/simplifying-our-platform-fee/). The change made most purchases a little cheaper and large ones a little dearer. So the fee has hardly moved in years in which token prices fell by most of their value.
+Before June 2025 the fee was 5% plus 35 cents, by its [own table](https://openrouter.ai/blog/announcements/simplifying-our-platform-fee/). The change made purchases of $10 to $100 a little cheaper, those of $5 and $1,000 dearer. So the fee has hardly moved in years in which token prices fell by most of their value.
 
 ## Revenue
 
 We found no figure from the company. Estimates by the research firm Sacra run from $50 million at the end of 2025 to [$140 million in July 2026](https://sacra.com/research/openrouter-growing-29-mom-at-140m-year/) (grade E), and Sacra's pages contradict each other.
 
-**The higher estimate is too high by OpenRouter's own numbers.** Its [report](https://openrouter.ai/state-of-ai) names the last full week of November as the one with the highest spending of the year. 250 trillion tokens went through, and a million paid tokens cost $0.14 on average. That is at most $35 million. A fee of 5.5% on such a week, all year long, is about $100 million (our calculation; contracts and customers' own keys are not counted).
+**The higher estimate is too high by OpenRouter's own numbers.** Its [report](https://openrouter.ai/state-of-ai) names the last full week of November as the one with the highest spending of the year. 250 trillion tokens went through, and a million paid tokens cost $0.14 on average. That is at most $35 million. A fee of 5.5% on such a week, all year long, is about $100 million (our calculation; contracts and customers' own keys are not counted). The dearer plan at 8% [began in September](https://www.usagepricing.com/blueprint/activity/openrouter-2026-09-07-business-tier-launch), after the month of the estimate. If everybody had it, the sum would be $146 million.
 
 What the company publishes is *spending of customers*: a yearly rate above $100 million in May 2025. Spending is not revenue. Of $100 spent, OpenRouter keeps about $5.50, and less when large customers bring their own keys.
 
@@ -170,7 +170,7 @@ A seller can also reach the top tier through a check by Stripe, OpenRouter's own
 
 **Could a well-funded rival copy this in 12 months?** The software, yes. Vercel and Cloudflare have it. The crowd on both sides of the counter, less quickly. Sellers go where the buyers are, and buyers look where most sellers are.
 
-**Verdict: temporary, with the clearest lead of our sixteen.** Our rule keeps the word "durable" for a firm whose rivals have tried for a year and failed. Here one failed and one did not. Hugging Face opened a counter without a fee in January 2025. After 22 months it [handed the routing to OpenRouter](https://openrouter.ai/blog/announcements/hugging-face-inference-providers/). Vercel has offered the [same service without a cut](https://vercel.com/blog/ai-gateway-is-now-generally-available) since August 2025, and it grows. In the summer of 2026 it spoke of ["tens of trillions"](https://vercel.com/blog/ai-gateway-production-index-july-2026) of tokens a month, in November of [more than 100 trillion](https://vercel.com/i/what-is-an-ai-gateway). OpenRouter carried 182 to 250 trillion a *week* that month (all by their own count).
+**Verdict: temporary, with the clearest lead of our sixteen.** Our rule keeps the word "durable" for a firm whose rivals have tried for a year and failed. Here one gave up, which we read as a failure, and one did not. Hugging Face opened a counter without a fee in January 2025. After 22 months it [handed the routing to OpenRouter](https://openrouter.ai/blog/announcements/hugging-face-inference-providers/). Vercel has offered the [same service without a cut](https://vercel.com/blog/ai-gateway-is-now-generally-available) since August 2025. In the summer of 2026 it spoke of ["tens of trillions"](https://vercel.com/blog/ai-gateway-production-index-july-2026) of tokens a month, in November of [more than 100 trillion](https://vercel.com/i/what-is-an-ai-gateway). OpenRouter carried 182 to 250 trillion a *week* that month, and nearly half of its tokens of the year came in the last eight weeks (all by their own count). So nothing shows that the gap is closing. The word "temporary" comes from the rule, not from lost ground.
 
 What speaks for a lasting lead is the fee. OpenRouter still takes 5.5% where others take nothing, and the traffic stays. For customers with keys of their own it gave way: since October 2025 the first part of each month is free.
 

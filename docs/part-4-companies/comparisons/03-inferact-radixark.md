@@ -24,7 +24,7 @@
 | Money raised | $150M at $800M (before or after the money is not stated) | $100M at $400M after the money |
 | Sold with a public price | Tokens | Nothing |
 | Kept private | Control layer, and search for better settings. How its installed engine differs from the free one is not said | Software for training |
-| Security | 115 advisories in public databases, 83 of them of 2026 | Ten weaknesses, five of them critical. A policy for reporting them since 15 December 2026 |
+| Security, holes in one [public database](https://osv.dev/list?ecosystem=PyPI&q=vllm), 31 December 2026 | 115, 83 of them of 2026, nine critical | Twelve, eleven of them of 2026, six critical. A policy for reporting them since 15 December 2026 |
 | A customer who says that it pays | None that we found | None that we found |
 
 ![Stacked bars. vLLM, 62 people: Inferact 16, Red Hat and IBM 15, chip makers 16, Meta 4, others 11. SGLang, 18 people: RadixArk 9, chip makers 2, Meta 4, others 3.](../../assets/charts/engines-seats.svg)
@@ -35,15 +35,15 @@
 
 ![Bar charts of the share of changes in 2026 by company address. vLLM: AMD 11.3%, Intel 4.6%, Red Hat 3.8%, Inferact 3.5%, NVIDIA 2.9%, Meta 0.9%. SGLang: AMD 6.1%, NVIDIA 3.0%, Intel 2.5%, RadixArk 2.0%, Meta 0.5%.](../../assets/charts/engines-authors.svg)
 
-**Figure 2. By address the chip makers do the largest part of the work on both.** Source: git histories, 2026, `data/calc/company_commits.csv`. More than half of the changes carry a private address. The counts by person stand in `data/calc/vllm_by_company.csv` and `project_share_new.csv`. The note in the picture gives ranges for July to December.
+**Figure 2. Among the changes with a company address the chip makers lead.** Source: git histories, 2026, `data/calc/company_commits.csv`. Such addresses cover only 28% of vLLM's changes and 15% of SGLang's. The counts by person stand in `data/calc/vllm_by_company.csv` and `project_share_new.csv`. The note in the picture gives ranges for July to December.
 
 ## What the tests say
 
 | Question | vLLM | SGLang | Grade |
 |---|---|---|---|
-| More work for each chip on one server, 20 pairs | Ahead in 11 | Ahead in 7 | B |
-| The same with reading split from writing, 11 pairs | Ahead in 2 | Ahead in 7 | B |
-| Typical gap, whoever wins | 1.5 times on one server, 1.15 with the split | the same | B |
+| More work for each chip on one server, 20 pairs of runs with different dates | Ahead in 11 | Ahead in 7 | A |
+| The same with reading split from writing, 11 pairs | Ahead in 2 | Ahead in 7 | A |
+| Typical gap, whoever wins | 1.5 times on one server, 1.15 with the split | the same | A |
 | Days until the main code runs a new model, middle of ten | 3 | 7.5 | A |
 | Days until a stable version contains it | 16 | 18 | A |
 
@@ -51,7 +51,7 @@
 
 **Figure 3. Each engine has a layout in which it wins more often.** Source: [InferenceX](https://inferencex.semianalysis.com), September to December 2026, `data/calc/sglang_vllm_pairs.csv`.
 
-These tests measure the free engines. **On the companies' own services there is little.** For Inferact we have one reading: its fast version of DeepSeek V4.1 Flash was the fastest of 71 offers on [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) on 31 December 2026, and the dearest (grade A). For Inferact there is also a count of broken orders to tools: with eight models it stood anywhere from first to 55th of 56 ([.txt](https://providers.dottxt.ai/providers/inferact-vllm.json), December 2026). Moonshot's [check of Kimi K3](https://github.com/MoonshotAI/Kimi-Vendor-Verifier) finds both near the maker: 69.5% and 66.7% of the coding tasks solved, against 67.5% (grade C; both are its reference partners). RadixArk has no public service to test.
+These tests measure the free engines. **On the companies' own services there is little.** For Inferact we have one reading: its fast version of DeepSeek V4.1 Flash was the fastest of 71 offers on [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) on 31 December 2026, and the dearest (grade B, the price A). For Inferact there is also a count of broken orders to tools: with eight models it stood anywhere from first to 55th of 56 ([.txt](https://providers.dottxt.ai/providers/inferact-vllm.json), December 2026). Moonshot's [check of Kimi K3](https://github.com/MoonshotAI/Kimi-Vendor-Verifier) finds both near the maker: 69.5% and 66.7% of the coding tasks solved, against 67.5% (grade C; both are its reference partners). RadixArk has no public service to test.
 
 ![Dot chart of ten models with the days until a stable version of each engine. vLLM was first with gpt-oss, V3.2, V4, MiniMax M3 and V4.1 Flash; SGLang with Qwen3.5, Kimi K3, Muse Spark, Kimi K3.1 Pro and Ergo.](../../assets/charts/engines-days.svg)
 
@@ -88,7 +88,7 @@ The nearest semiconductor comparison is an open chip design such as RISC-V with 
 ## Sources
 
 - [A] Git histories of vLLM and SGLang, counted on 30 December 2026: `data/calc/company_commits.csv`, `maintainers_by_employer.csv`, `zero_days.csv`
-- [B] InferenceX, runs of September to December 2026: `data/calc/sglang_vllm_pairs.csv`. <https://inferencex.semianalysis.com>
+- [A] InferenceX, runs of September to December 2026: `data/calc/sglang_vllm_pairs.csv`. <https://inferencex.semianalysis.com>
 - [B] vLLM, rules of the project. <https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/docs/governance/process.md>
 - [A] SGLang, list of maintainers. <https://github.com/sgl-project/sglang/blob/48602b700b00aab999a28a1925c8012bec4c604a/.github/MAINTAINER.md>
 - [B] .txt (2026-12-30). Broken tool calls by seller. <https://providers.dottxt.ai/providers/inferact-vllm.json>

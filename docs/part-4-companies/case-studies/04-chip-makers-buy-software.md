@@ -6,7 +6,7 @@
 
 - **We count 40 purchases, licenses and hires since 2018,** 31 of them of firms whose main work was to run, shrink or compile models. NVIDIA made eleven, AMD six.
 - **Some buyers say it plainly:** the software shall make their own chips easier to use. "I want to sell CPUs, and this will help us do it", said one. Of 20 statements that we found, 6 name the buyer's own chips, 4 promise openness, and 10 say neither.
-- **Most products end.** Of the 26 whose fate we could see, 7 live on and 19 have ended or been folded in. What became of the teams we could follow only in part.
+- **Most products end.** Of the 26 whose fate we could see, 6 live on and 20 have ended or been folded into the buyer's own. What became of the teams we could follow only in part.
 - **Support for rivals' chips rarely survives.** In eight cases there is a document. It ended in four, was restricted in one, was kept in two, and one product never had it.
 - **Buying is only one way.** AMD sends more people into the open engines than any rival. Nobody can buy these engines.
 
@@ -44,9 +44,9 @@ For a small maker the sum looks different. Ampere, Nordic or d-Matrix sell far l
 
 ## What happens to the product
 
-![Two stacked bars. Products: 7 live on, 19 ended or folded in, 2 sales not closed, 3 not checked. Support for other makers' chips in the eight documented cases: ended 4, restricted 1, kept 2, never there 1.](../../assets/charts/buys-fate.svg)
+![Two stacked bars. Products: 6 live on, 20 ended or folded in, 2 sales not closed, 3 not checked. Support for other makers' chips in the eight documented cases: ended 4, restricted 1, kept 2, never there 1.](../../assets/charts/buys-fate.svg)
 
-**Figure 3. Two of eight kept the door open.** Source: `data/calc/chipmaker_buys.csv`, state of December 2026, 31 core cases. The end of the old service counts as the end, also where the buyer uses its name again (Lepton) or gives its program away (CentML). The labels are those of [page 4.8](../4.08-deals.md).
+**Figure 3. Two of eight kept the door open.** Source: `data/calc/chipmaker_buys.csv`, state of December 2026, 31 core cases. The end of the old service counts as the end, also where the buyer uses its name again (Lepton) or gives its program away (CentML). An address that leads to the buyer counts as folded in. Where [page 4.8](../4.08-deals.md) has the same deal, the label is the same.
 
 ![Table of before and after. OctoAI: NVIDIA, AMD and Amazon chips before, closed after. Deci: models for Qualcomm and Intel before, gone after. Codeplay: plug-ins for NVIDIA and AMD before, no longer supported after. Nexa AI: any hardware before, only Snapdragon after. Cartesiam: many small chips before, others only with a special license after. Edge Impulse: many makers before and after. Modular: NVIDIA and AMD before and after.](../../assets/svg/buys-neutral.svg)
 
@@ -61,7 +61,7 @@ For a small maker the sum looks different. Ampere, Nordic or d-Matrix sell far l
 
 **Figure 5. The cheapest way may be to send engineers.** Source: `data/calc/chipmakers_in_projects.csv`, deals and rounds, 2025 and 2026.
 
-In the second half of 2026 AMD's people made 1,343 changes to vLLM and 791 to SGLang, more than any other chip maker. The result is a free engine that runs on its chips, and every user of it is a possible customer.
+In the second half of 2026 AMD's people made 1,343 changes to vLLM and 791 to SGLang, more than any other chip maker (counted by the address of the author). The result is a free engine that runs on its chips, and every user of it is a possible customer.
 
 **"Open" can also mean closed to others.** Huawei has published much of its software since 2025. Its [license](https://raw.gitcode.com/cann/ops-nn/raw/master/LICENSE) forbids using the code for processors of anybody else.
 
@@ -73,7 +73,7 @@ In the second half of 2026 AMD's people made 1,343 changes to vLLM and 791 to SG
 
 ## The lesson
 
-A chip maker does not buy a software business. It buys a team that knows how to get the last tenth out of a chip. For the team this is often the best offer, as [the compiler startups](03-compiler-startups.md) show. For a customer it is a risk. Whoever builds on a neutral tool should ask two questions. Who would buy this firm? And is there a free version that goes on without it?
+By our reading a chip maker rarely buys a software business. It buys a team that knows how to get the last tenth out of a chip. For the team this is often the best offer, as [the compiler startups](03-compiler-startups.md) show. For a customer it is a risk. Whoever builds on a neutral tool should ask two questions. Who would buy this firm? And is there a free version that goes on without it?
 
 The nearest semiconductor comparison is a chip factory that buys a design-software house. The tools would get better for that factory's process and slowly worse for all others. That is why the industry kept its toolmakers independent. The comparison breaks on the open engines. They are the toolmaker that nobody can buy, though their firms can be.
 

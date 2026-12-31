@@ -4,7 +4,7 @@
 
 ## The short version
 
-- **Four firms, one ending, and one exception.** OctoAI, Deci and CentML went to NVIDIA, Modular to Qualcomm. Neural Magic went to a seller of software, [Red Hat](../deep-dives/red-hat.md), and its tools still serve several makers of chips. We found none that grew large on its own.
+- **Four firms, one ending, and one exception.** OctoAI, Deci and CentML went to NVIDIA, Modular to Qualcomm. The exception is the buyer: Neural Magic went to a seller of software, [Red Hat](../deep-dives/red-hat.md). Its own engine ended there too, in June 2025. Its tool for shrinking models goes on, for the chips of several makers. We found no firm of this kind that grew large on its own.
 - **All four changed what they sold,** from a tool that makes models faster to the running of models.
 - **Speed was hard to sell.** Remarks of the founders point to reasons: customers feel the cost late, and each one needs work by hand. The largest build the software themselves.
 - **NVIDIA's own accounts put a limit on the famous prices.** For OctoAI the press gives up to $250 million. In that quarter NVIDIA paid $147 million in cash for all its purchases together.
@@ -14,7 +14,7 @@
 
 A *compiler* turns a finished model into fast instructions for one chip. [Page 3.8](../../part-3-frameworks/layers/3.08-compilers.md) explains how.
 
-**How the four were chosen.** They sold faster models as their main product, had raised at least $30 million, and were bought by a maker of chips. So the question of this page starts from the ending. Neural Magic had raised $50 million with a fast engine for ordinary processors.
+**How the four were chosen.** They sold faster models as their main product, had raised at least $30 million, were bought by a maker of chips, and a price is known from filings or the press. So the question of this page starts from the ending. A fifth had the same ending, but we found no price: *Nod.ai*, which had raised about [$36.5 million](https://cyprus-mail.com/2023/10/15/amd-to-acquire-ai-software-startup-in-effort-to-catch-nvidia) and went to AMD in October 2023. Neural Magic had raised $50 million with a fast engine for ordinary processors.
 
 ## What happened
 
@@ -42,7 +42,7 @@ A *compiler* turns a finished model into fast instructions for one chip. [Page 3
 | Grade of the price | E | E | E | A |
 | Service after the first news | Closed after 36 days | Gone | Closed after 20 days | Goes on |
 
-![Bar chart of money raised and price for four firms in millions of dollars. OctoAI 132 and 165 to 250, Deci 55 and 300, CentML 30.5 and 300 to 400, Modular 380 and 2,615 to 3,100.](../../assets/charts/speed-prices.svg)
+![Dots for the money raised and the price of four firms, in millions of dollars. OctoAI 132 and 165 to 250, Deci 55 and 300, CentML 30.5 and 300 to 400, Modular 380 and 2,615 to 3,100.](../../assets/charts/speed-prices.svg)
 
 **Figure 2. The firm that raised little earned the most for each dollar, and the one that peaked in 2021 the least.** Source: `data/calc/raised_vs_sold.csv`, 2024 to 2026.
 
@@ -112,7 +112,7 @@ The nearest semiconductor comparison is a design-software house, whose tools mak
 - [A] Qualcomm, annual report for the year to September 2026. <https://s204.q4cdn.com/645488518/files/content_files/QCOM-09-27-26-10-K_Final-v2-IR.pdf>
 - [C] Yonatan Geifman (2021-09-07). <https://practicalai.show/148>
 - [C] Chris Lattner (2025-06). <https://www.latent.space/p/modular-2025>
-- [C] Gennady Pekhimenko (2024-11-13). <https://podcasts.apple.com/us/podcast/why-your-gpus-are-underutilised-for-ai-centml-ceo-explains/id1510472996?i=1000676823065>
+- [C] Gennady Pekhimenko (2024-11-13), between 1:17:37 and 1:22:32, by the machine-made transcript of the show. <https://podcasts.apple.com/us/podcast/why-your-gpus-are-underutilised-for-ai-centml-ceo-explains/id1510472996?i=1000676823065>
 - [E] Luis Ceze (June 2022). <https://www.yahoo.com/news/octoml-makes-easier-put-ai-203004191.html>
 - [E] Activant Capital (2026-11-10). <https://activantcapital.com/research/pytorch-runs-everywhere-who-gets-paid>
 - [E] BetaKit (2025-06-30). CentML. <https://betakit.com/nvidia-acquires-canadian-ai-efficiency-startup-centml/>

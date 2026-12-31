@@ -3,7 +3,7 @@
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="547.2pt" viewBox="0 0 691.2 547.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
 <title>Nine scores for sixteen companies</title>
-<desc>Order of the factors: Speed or cost lead, Workflow lock-in, Influence over open source, Access to chips, Customer relationships, Proprietary workload data, Talent, Neutrality across chips and models, Access to capital. Anyscale, temporary: 1, 2, 3, 1, 3, 1, 3, 4, 2; Baseten, temporary: 2, 2, 2, 3, 4, 2, 3, 3, 3; DeepInfra, temporary: 2, 2, 1, 3, 3, 1, 2, 3, 2; fal (Features &amp; Labels), temporary: 1, 2, 2, 3, 3, 1, 3, 3, 3; Fireworks AI, temporary: 2, 2, 2, 3, 3, 2, 4, 4, 3; Modal, temporary: 2, 3, 2, 3, 4, 2, 3, 3, 3; NVIDIA (inference software), temporary: 1, 2, 3, 5, 2, 1, 4, 3, 5; OpenRouter, temporary: 1, 2, 2, 1, 3, 2, 2, 4, 4; Red Hat, temporary: 1, 2, 3, 1, 3, 1, 3, 4, 4; SiliconFlow, temporary: 2, 2, 1, 3, 3, 1, 3, 4, 2; Together AI, temporary: 2, 2, 3, 3, 3, 2, 4, 3, 3; Gimlet Labs, unproven: 1, 2, 1, 2, 1, 1, 3, 3, 2; Inferact, unproven: 2, 2, 4, 2, 2, 2, 4, 4, 2; Modular, unproven: 2, 2, 2, 2, 2, 1, 4, 4, 4; RadixArk, unproven: 1, 1, 4, 2, 2, 1, 4, 3, 2; Tensormesh, unproven: 1, 2, 3, 1, 2, 1, 3, 3, 1</desc>
+<desc>Order of the factors: Speed or cost lead, Workflow lock-in, Influence over open source, Access to chips, Customer relationships, Proprietary workload data, Talent, Neutrality across chips and models, Access to capital. Anyscale, temporary: 1, 2, 3, 2, 3, 1, 3, 4, 2; Baseten, temporary: 2, 2, 2, 3, 4, 2, 3, 3, 3; DeepInfra, temporary: 2, 2, 1, 3, 3, 1, 2, 3, 2; fal (Features &amp; Labels), temporary: 1, 2, 2, 3, 3, 1, 3, 3, 3; Fireworks AI, temporary: 2, 2, 2, 3, 3, 2, 4, 4, 3; Modal, temporary: 2, 3, 2, 3, 4, 2, 3, 3, 3; NVIDIA (inference software), temporary: 1, 2, 3, 5, 2, 1, 4, 3, 5; OpenRouter, temporary: 1, 2, 2, 1, 3, 2, 2, 4, 4; Red Hat, temporary: 1, 2, 3, 1, 3, 1, 3, 4, 4; SiliconFlow, temporary: 1, 2, 1, 3, 3, 1, 3, 4, 2; Together AI, temporary: 2, 2, 3, 3, 3, 2, 4, 3, 3; Gimlet Labs, unproven: 1, 1, 1, 2, 1, 1, 3, 3, 2; Inferact, unproven: 2, 2, 4, 2, 2, 2, 4, 4, 2; Modular, unproven: 2, 2, 2, 2, 3, 1, 4, 4, 4; RadixArk, unproven: 1, 1, 4, 2, 2, 1, 4, 3, 2; Tensormesh, unproven: 1, 2, 3, 1, 2, 1, 3, 3, 1</desc>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -55,7 +55,7 @@ L 414.214718 100.6164
 L 414.214718 120.726
 L 364.586947 120.726
 z
-" clip-path="url(#pd13e320adc)" style="fill: #d0d1d2"/>
+" clip-path="url(#pd13e320adc)" style="fill: #acacad"/>
    </g>
    <g id="patch_6">
     <path d="M 417.382448 100.6164
@@ -679,7 +679,7 @@ L 255.828214 316.0764
 L 255.828214 336.186
 L 206.200442 336.186
 z
-" clip-path="url(#pd13e320adc)" style="fill: #acacad"/>
+" clip-path="url(#pd13e320adc)" style="fill: #d0d1d2"/>
    </g>
    <g id="patch_84">
     <path d="M 258.995944 316.0764
@@ -831,7 +831,7 @@ L 308.623715 383.1084
 L 308.623715 403.218
 L 258.995944 403.218
 z
-" clip-path="url(#pd13e320adc)" style="fill: #acacad"/>
+" clip-path="url(#pd13e320adc)" style="fill: #d0d1d2"/>
    </g>
    <g id="patch_103">
     <path d="M 311.791445 383.1084
@@ -999,7 +999,7 @@ L 467.010219 430.9884
 L 467.010219 451.098
 L 417.382448 451.098
 z
-" clip-path="url(#pd13e320adc)" style="fill: #acacad"/>
+" clip-path="url(#pd13e320adc)" style="fill: #878889"/>
    </g>
    <g id="patch_124">
     <path d="M 470.177949 430.9884
@@ -1468,9 +1468,9 @@ z
     </g>
    </g>
    <g id="text_5">
-    <!-- 1 -->
+    <!-- 2 -->
     <g style="fill: #191919" transform="translate(385.747981 113.398739) scale(0.105 -0.105)">
-     <use xlink:href="#DejaVuSans-Bold-14"/>
+     <use xlink:href="#DejaVuSans-Bold-15"/>
     </g>
    </g>
    <g id="text_6">
@@ -2797,9 +2797,9 @@ z
     </g>
    </g>
    <g id="text_92">
-    <!-- 2 -->
+    <!-- 1 -->
     <g style="fill: #191919" transform="translate(227.361476 328.858739) scale(0.105 -0.105)">
-     <use xlink:href="#DejaVuSans-Bold-15"/>
+     <use xlink:href="#DejaVuSans-Bold-14"/>
     </g>
    </g>
    <g id="text_93">
@@ -3106,9 +3106,9 @@ z
     </g>
    </g>
    <g id="text_114">
-    <!-- 2 -->
+    <!-- 1 -->
     <g style="fill: #191919" transform="translate(280.156978 395.890739) scale(0.105 -0.105)">
-     <use xlink:href="#DejaVuSans-Bold-15"/>
+     <use xlink:href="#DejaVuSans-Bold-14"/>
     </g>
    </g>
    <g id="text_115">
@@ -3318,9 +3318,9 @@ z
     </g>
    </g>
    <g id="text_137">
-    <!-- 2 -->
-    <g style="fill: #191919" transform="translate(438.543482 443.770739) scale(0.105 -0.105)">
-     <use xlink:href="#DejaVuSans-Bold-15"/>
+    <!-- 3 -->
+    <g style="fill: #ffffff" transform="translate(438.543482 443.770739) scale(0.105 -0.105)">
+     <use xlink:href="#DejaVuSans-Bold-16"/>
     </g>
    </g>
    <g id="text_138">

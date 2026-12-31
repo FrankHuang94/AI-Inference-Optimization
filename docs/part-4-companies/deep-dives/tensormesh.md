@@ -1,6 +1,6 @@
 # Tensormesh (LMCache)
 
-**Type:** company deep dive 4.3.9 · **Checked:** 2026-12-30 · **Group:** cache and memory software · **Sources:** company posts, manual and price list, a podcast with the chief executive, raw records of one test that we counted again, three university tests · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.9 · **Checked:** 2026-12-31 · **Group:** cache and memory software · **Sources:** company posts, manual and price list, a podcast with the chief executive, raw records of one test that we counted again, three university tests · **Reading time:** 9 minutes
 
 ## Snapshot
 
@@ -89,7 +89,7 @@ We found no outside test of the paid software.
 
 **We found no customer case.** The nearest thing is a test of November 2026 by Tensormesh and Momento, which sells the fast store under it. They replayed 900 recorded requests of 300 coding agents on one shared code base, at ten times the real speed, so that four chips were overloaded. They published the [raw records](https://github.com/Tensormesh-Collaboration/momento-cacheblend), and we could count again.
 
-![Bar chart of the gain by allowed waiting time: 4.5 times for half a second, 3.7 for 2 seconds, at least 2.2 for 5, at least 1.4 for 10, and at least 1.10 if waiting does not matter.](../../assets/charts/tensormesh-limits.svg)
+![Bar chart of the gain over a fast network by allowed waiting time: 4.5 times for half a second, 3.7 for 2 seconds, at least 2.2 for 5, at least 1.4 for 10, and at least 1.10 if waiting does not matter.](../../assets/charts/tensormesh-limits.svg)
 
 **Figure 6. The gain depends on how long a user may wait, and it holds only over a fast network.** Source: records of Momento and Tensormesh, November 2026, our count, grade C.
 
@@ -103,7 +103,9 @@ We found no outside test of the paid software.
 
 The post speaks of "roughly 70% less spend" for each request that is served within two seconds, and that is right.
 
-**Four conditions stand in the records but not in the post.** The first is the network. Over an ordinary one the same store made the first word *later*: after 61 seconds, and 48 with CacheBlend, against 33 without any store. The chip's own cache was switched off in all runs. The comparison ran with settings that CacheBlend needs. Nobody checked whether the answers were as good.
+**The post names one condition itself: the store pays off only over a fast network.** Over an ordinary one the first word came *later* than without any store: after 61 seconds, and 48 with CacheBlend, against 33. There the store also ran out of memory and dropped texts.
+
+**Three more stand in the [records](https://raw.githubusercontent.com/Tensormesh-Collaboration/momento-cacheblend/8005d2c0d52b9d8af4703379c49f9577cc5bcb8c/results/60dev-x10/README.md) but not in the post.** The chip's own cache was switched off in all runs. The comparison ran with settings that CacheBlend needs. Nobody checked whether the answers were as good.
 
 ## Customers
 

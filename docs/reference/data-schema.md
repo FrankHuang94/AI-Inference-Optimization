@@ -47,7 +47,9 @@ Dates are ISO: `2026-12-29`, or `2026-12` or `2026` when the source gives no mor
 | `calc/advantage_scores.csv` | one factor for one company | nine rows for each company deep dive; the score printed on the page is this one; the rule is in [evidence rules](evidence-rules.md#the-advantage-test-on-company-pages) |
 | `calc/outside_tests.csv`, `calc/seller_ranks.csv`, `calc/status_pages.csv`, `calc/company_commits.csv` | one seller in one outside test; one offer of a model; one status page; one company in one project | counted by one rule for all companies, so that the company pages can be compared |
 | `calc/profile_facts.csv` | one fact of one company behind a small picture | `key` groups the rows of one picture; every row has its own link, date and grade |
-| `calc/short_profiles.csv` | one of the 35 firms with a short profile | how the index sorts them: engine, outside test, security case in 2026 |
+| `calc/short_profiles.csv` | one of the 35 firms with a short profile | how the index sorts them: engine, outside test, security case in 2026 with a link |
+| `calc/short_tests.csv` | one of the 13 of them that sell tokens | the same outside tests for all, made by `scripts/calc/short_tests.py` |
+| `calc/hosts_trust.csv` | one of three hosts | what happened to keys and customers' data in 2026, page 4.5.1 |
 | `calc/deal_results.csv`, `calc/deal_accounts.csv` | what became of one product after a sale; how a listed buyer booked one price | the rule for "kept", "folded in" and "closed" stands in `scripts/calc/deal_results.py` |
 | `calc/people_origins.csv`, `calc/company_origins.csv`, `calc/origin_edges.csv`, `calc/breakthrough_people.csv`, `calc/steering_seats.csv` | one public role of one person; one firm with its origin; one line of the network; one inventor then and now; one seat in a project | names and public roles only; the rules stand in `scripts/calc/origins.py` |
 | `calc/engine_comparisons.csv`, `calc/engine_leads.csv` | one published comparison of a private with an open engine; one lead with two dates | `tester` says who ran it |
