@@ -77,7 +77,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.19.10 Same model, different answers | 1,445 | 1,500 | 6 | 5 |
 | 3.0 History of the engines | 3,865 | 4,000 | 10 | 8 |
 | 3.1 vLLM | 2,991 | 3,000 | 14 | 8 |
-| 3.2 SGLang | 2,860 | 3,000 | 11 | 8 |
+| 3.2 SGLang | 2,864 | 3,000 | 11 | 8 |
 | 3.3 TensorRT-LLM | 2,985 | 3,000 | 10 | 8 |
 | 3.4 NVIDIA Dynamo | 3,041 | 3,000 | 10 | 8 |
 | 3.5 llm-d and Kubernetes | 2,744 | 3,000 | 10 | 8 |
@@ -89,7 +89,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 3.11 Orchestration and routing | 1,914 | 2,000 | 5 | 5 |
 | 3.12 Structured output and agent runtimes | 1,895 | 2,000 | 6 | 5 |
 | 3.13 Media frameworks | 1,721 | 2,000 | 6 | 5 |
-| 3.14 One framework, many chips | 1,854 | 2,000 | 5 | 5 |
+| 3.14 One framework, many chips | 1,873 | 2,000 | 5 | 5 |
 | 3.15 Framework comparison | 2,000 | 2,000 | 5 | 4 |
 | 3.16 Measuring performance | 1,799 | 2,000 | 6 | 4 |
 | 3.17 The tiny engine | 2,359 | 3,000 | 6 | 4 |
@@ -100,47 +100,47 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 3.19.4 NVIDIA opens its software | 1,408 | 1,500 | 5 | 5 |
 | 3.19.5 A new model on release day | 1,294 | 1,500 | 6 | 5 |
 | 3.19.6 AMD's software gap | 1,715 | 1,500 | 6 | 5 |
-| 4.0 How the industry formed | 4,248 | 4,000 | 10 | 8 |
-| 4.1 Market map and twelve briefs | 6,419 | 6,000 | 11 | 8 |
+| 4.0 How the industry formed | 4,292 | 4,000 | 10 | 8 |
+| 4.1 Market map and twelve briefs | 6,449 | 6,000 | 11 | 8 |
 | 4.2 The database | 589 |  | 4 | 4 |
 | 4.3.1 Baseten | 2,298 | 1,800 | 8 | 5 |
 | 4.3.2 Fireworks AI | 2,262 | 1,800 | 10 | 5 |
 | 4.3.3 Together AI | 2,121 | 1,800 | 9 | 5 |
-| 4.3.4 Modal | 2,024 | 1,800 | 10 | 5 |
+| 4.3.4 Modal | 2,028 | 1,800 | 10 | 5 |
 | 4.3.5 fal | 2,007 | 1,800 | 9 | 5 |
 | 4.3.6 DeepInfra | 2,122 | 1,800 | 10 | 5 |
-| 4.3.7 Inferact | 1,960 | 1,800 | 8 | 5 |
-| 4.3.8 RadixArk | 1,782 | 1,800 | 8 | 5 |
-| 4.3.9 Tensormesh | 1,838 | 1,800 | 8 | 5 |
-| 4.3.10 Modular | 2,174 | 1,800 | 7 | 5 |
-| 4.3.11 Gimlet Labs | 1,650 | 1,800 | 7 | 5 |
-| 4.3.12 Anyscale (Ray) | 2,073 | 1,800 | 7 | 5 |
-| 4.3.13 Red Hat inference (Neural Magic, llm-d) | 1,761 | 1,800 | 9 | 5 |
-| 4.3.14 NVIDIA's inference software business | 2,193 | 1,800 | 7 | 5 |
-| 4.3.15 SiliconFlow | 2,296 | 1,800 | 9 | 5 |
-| 4.3.16 OpenRouter (the wild card) | 2,242 | 1,800 | 8 | 5 |
-| 4.4 Thirty-five short profiles | 1,568 | 600 | 4 | 4 |
-| 4.4.1 Chip makers judged by their software | 1,964 | 2,400 | 9 | 5 |
-| 4.4.2 Large clouds and GPU clouds | 1,913 | 1,800 | 7 | 5 |
-| 4.4.3 Token sellers and platforms | 1,475 | 1,800 | 6 | 5 |
-| 4.4.4 Agents, gateways and local programs | 1,532 | 1,500 | 5 | 5 |
-| 4.4.5 Pictures, video and voice | 1,408 | 1,500 | 5 | 5 |
-| 4.4.6 Smaller models, faster kernels, shelves for notes | 1,514 | 1,500 | 5 | 5 |
-| 4.5.1 Baseten, Fireworks and Together | 1,180 | 900 | 4 | 4 |
-| 4.5.2 Modal and other serverless platforms | 1,021 | 900 | 4 | 4 |
-| 4.5.3 vLLM with Inferact, and SGLang with RadixArk | 1,007 | 900 | 4 | 4 |
-| 4.5.4 Private engines against open-source engines | 1,150 | 900 | 4 | 4 |
-| 4.5.5 fal and other media-inference providers | 1,136 | 900 | 4 | 4 |
-| 4.6.1 How inference clouds reached very high valuations | 1,283 | 900 | 6 | 5 |
-| 4.6.2 Turning an open-source engine into a company | 1,009 | 900 | 5 | 5 |
-| 4.6.3 The compiler startups | 1,205 | 900 | 5 | 5 |
-| 4.6.4 Why chip makers buy inference software companies | 905 | 900 | 5 | 5 |
-| 4.6.5 A price war | 1,356 | 900 | 5 | 5 |
-| 4.6.6 One customer moved in-house, one moved out | 1,045 | 900 | 5 | 5 |
-| 4.6.7 A lost lead | 933 | 900 | 5 | 5 |
-| 4.7 In-house teams | 1,548 | 2,000 | 4 | 4 |
-| 4.8 Deals | 1,547 | 2,000 | 6 | 4 |
-| 4.9 People and origins | 1,395 | 1,500 | 7 | 4 |
+| 4.3.7 Inferact | 1,963 | 1,800 | 8 | 5 |
+| 4.3.8 RadixArk | 1,786 | 1,800 | 8 | 5 |
+| 4.3.9 Tensormesh | 1,857 | 1,800 | 8 | 5 |
+| 4.3.10 Modular | 2,209 | 1,800 | 7 | 5 |
+| 4.3.11 Gimlet Labs | 1,683 | 1,800 | 7 | 5 |
+| 4.3.12 Anyscale (Ray) | 2,112 | 1,800 | 7 | 5 |
+| 4.3.13 Red Hat inference (Neural Magic, llm-d) | 1,797 | 1,800 | 9 | 5 |
+| 4.3.14 NVIDIA's inference software business | 2,227 | 1,800 | 7 | 5 |
+| 4.3.15 SiliconFlow | 2,300 | 1,800 | 9 | 5 |
+| 4.3.16 OpenRouter (the wild card) | 2,298 | 1,800 | 8 | 5 |
+| 4.4 Thirty-five short profiles | 1,700 | 600 | 4 | 4 |
+| 4.4.1 Chip makers judged by their software | 2,099 | 2,400 | 9 | 5 |
+| 4.4.2 Large clouds and GPU clouds | 2,123 | 1,800 | 7 | 5 |
+| 4.4.3 Token sellers and platforms | 1,647 | 1,800 | 6 | 5 |
+| 4.4.4 Agents, gateways and local programs | 1,617 | 1,500 | 5 | 5 |
+| 4.4.5 Pictures, video and voice | 1,427 | 1,500 | 5 | 5 |
+| 4.4.6 Smaller models, faster kernels, shelves for notes | 1,556 | 1,500 | 5 | 5 |
+| 4.5.1 Baseten, Fireworks and Together | 1,241 | 900 | 4 | 4 |
+| 4.5.2 Modal and other serverless platforms | 1,097 | 900 | 4 | 4 |
+| 4.5.3 vLLM with Inferact, and SGLang with RadixArk | 1,023 | 900 | 4 | 4 |
+| 4.5.4 Private engines against open-source engines | 1,271 | 900 | 4 | 4 |
+| 4.5.5 fal and other media-inference providers | 1,139 | 900 | 4 | 4 |
+| 4.6.1 How inference clouds reached very high valuations | 1,289 | 900 | 6 | 5 |
+| 4.6.2 Turning an open-source engine into a company | 1,041 | 900 | 5 | 5 |
+| 4.6.3 The compiler startups | 1,261 | 900 | 5 | 5 |
+| 4.6.4 Why chip makers buy inference software companies | 917 | 900 | 5 | 5 |
+| 4.6.5 A price war | 1,398 | 900 | 5 | 5 |
+| 4.6.6 One customer moved in-house, one moved out | 1,129 | 900 | 5 | 5 |
+| 4.6.7 A lost lead | 957 | 900 | 5 | 5 |
+| 4.7 In-house teams | 1,582 | 2,000 | 4 | 4 |
+| 4.8 Deals | 1,697 | 2,000 | 6 | 4 |
+| 4.9 People and origins | 1,432 | 1,500 | 7 | 4 |
 
 Most pages of Parts 0 to 3 run a tenth to a fifth below their targets. The company pages of Sessions 8 and 9 run up to a quarter above them, because the reviews added tests and conditions. 4.7 to 4.9 stay below the target.
 
@@ -277,7 +277,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 | hardware_generations.csv | 27 | 20 | One chip for each row, dense figures |
 | frameworks.csv | 109 | 40 | One pinned commit for each |
 | framework_features.csv | 490 | 250 | Target passed. All sixteen techniques for the four main engines, and others where relevant |
-| prices.csv, gpu_prices.csv | 450, 208 | 200 | Target passed |
+| prices.csv, gpu_prices.csv | 452, 208 | 200 | Target passed |
 | techniques.csv, case_studies.csv | 16, 40 | 16, 38 | Target passed |
 | seller_quality.csv | 111 | | New. Epoch AI's test of one model at many sellers, counted again from the raw logs |
 | native_formats.csv | 20 | | New. Number format in which the most used open models are published |
@@ -288,7 +288,7 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 
 - **Scope:** Part 5 (six pages on economics), Part 6 (five pages of synthesis), the reference pages, the fast path, a fresh-reader test, a refresh of facts older than 30 days, final checks and the final report.
 - **5.1 and 5.3, cost and margin:** `data/calc/market_margins.csv` (18 public margins), `scripts/calc/price_war.py` (what a million tokens costs a seller), `scripts/calc/valuations.py`, `data/calc/valuation_listed.csv` (listed clouds and software firms), the accounts of SiliconFlow (page 4.3.15).
-- **5.2, prices over time:** `data/prices.csv` (450 rows), `data/calc/price_weekly.csv`, `price_70b.csv`, `mixtral_prices.csv`.
+- **5.2, prices over time:** `data/prices.csv` (452 rows), `data/calc/price_weekly.csv`, `price_70b.csv`, `mixtral_prices.csv`.
 - **5.4, business models:** the comparisons 4.5.1 and 4.5.2, support prices in `data/calc/support_prices.csv`, `data/calc/serverless_bill.csv`.
 - **5.5, demand:** Vercel's and OpenRouter's shares by month (pages 4.4.3 and 4.3.16).
 - **5.6, build, rent or buy:** case 4.6.6 gives two break-even sums (`scripts/calc/inhouse_cases.py`), page 4.3.12 a third (`scripts/calc/anyscale_case.py`).
