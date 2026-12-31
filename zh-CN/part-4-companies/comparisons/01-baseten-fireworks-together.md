@@ -52,7 +52,7 @@
 |---|---|---|---|---|
 | [600 个简单问题](https://openbenchmarks.com/inference)，典型等待，2026 年 9 月 | **0.33 秒**，10 家中第 1 | 1.95 秒，第 10 | 0.61 秒，第 3 | B |
 | 同一测试，最慢的 1% | **3.2 s** | 10.5 s | 12.4 s | B |
-| 同一测试，正确的答案 | 95.8% | **99.5%** | 98.5% | B |
+| 同一测试，答案正确的比例 | 95.8% | **99.5%** | 98.5% | B |
 | [难题](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep)，三家都出售的一个模型，落后最好卖家的分数，2025 年 12 月 | 4.7，通过市场平台 | 1.1，自家服务 | **0.1**，自家服务 | B |
 | 格式正确的[工具指令](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/28399351e21dfb5ed94d509c7fb1874b1fea7d20/README.md)，Kimi K3.1 Pro，2026 年底，由模型厂商测试 | 98.0% | 98.6% | **99.8%** | C |
 | [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214)，2026 年 12 月 31 日的半小时，一个模型，71 个在售版本 | 最好的一档速度第 12，最便宜的价格第 58 | 速度**第 3**，价格**第 3**，为两个不同的档位 | 速度第 13，价格第 10（与另外三家持平），为两个不同的档位 | B，价格为 A |
