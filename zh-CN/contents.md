@@ -33,45 +33,45 @@
 | 页 | 标题 | 回答什么 | 分钟 |
 |---|---|---|---|
 | 2.0 | [推理是如何变快的：一部历史](part-2-techniques/2.00-history.md) | 哪些突破改变了这个领域，谁赚到了钱？ | 26 |
-| 2.1 | [内核、编译器与图优化](../docs/part-2-techniques/cards/2.01-kernels-compilers-graph.md)（英文） | 为什么同一块芯片换个软件，运行同一个模型能快好几倍？ | 19 |
-| 2.2 | [高效注意力设计](../docs/part-2-techniques/cards/2.02-efficient-attention.md)（英文） | 模型保留的笔记如何在两年里缩小到百分之一？ | 18 |
-| 2.3 | [前缀缓存与缓存复用](../docs/part-2-techniques/cards/2.03-prefix-caching.md)（英文） | 为什么同一个智能体任务，读取费用可以是 27 美分，也可以是 2.76 美元？ | 18 |
-| 2.4 | [KV 缓存压缩](../docs/part-2-techniques/cards/2.04-kv-cache-compression.md)（英文） | 服务器真正使用的是哪种缩小笔记的方法？ | 19 |
-| 2.5 | [KV 缓存卸载与存储分层](../docs/part-2-techniques/cards/2.05-kv-cache-offloading.md)（英文） | 什么时候取回旧笔记比重读文字更快？ | 18 |
-| 2.6 | [量化与数值格式](../docs/part-2-techniques/cards/2.06-quantization.md)（英文） | 更少的位数省下什么，短测试又掩盖了什么？ | 19 |
-| 2.7 | [推测解码与多词元预测](../docs/part-2-techniques/cards/2.07-speculative-decoding.md)（英文） | 模型如何在写一个词的时间里写出好几个，什么时候会适得其反？ | 20 |
-| 2.8 | [预填充与解码分离](../docs/part-2-techniques/cards/2.08-prefill-decode-split.md)（英文） | 读取和写出该不该放在不同的机器上？ | 20 |
-| 2.9 | [部署专家模型（混合专家）](../docs/part-2-techniques/cards/2.09-moe-serving.md)（英文） | 为什么按每块芯片算，32 块有时比四块产出更多？ | 19 |
-| 2.10 | [并行与机柜级服务](../docs/part-2-techniques/cards/2.10-parallelism-rack-scale.md)（英文） | 72 芯片的机柜买到了什么，什么时候是浪费？ | 20 |
-| 2.11 | [调度与缓存感知路由](../docs/part-2-techniques/cards/2.11-scheduling-routing.md)（英文） | 同样的服务器，换一扇更聪明的门，怎么就能做两倍的工作？ | 19 |
-| 2.12 | [模型路由、级联与小模型](../docs/part-2-techniques/cards/2.12-model-routing-cascades.md)（英文） | 小模型在前、大模型在后，真的省钱吗？ | 19 |
-| 2.13 | [剪枝、稀疏与蒸馏](../docs/part-2-techniques/cards/2.13-pruning-sparsity-distillation.md)（英文） | 模型的哪些部分可以切掉，由谁来修补？ | 20 |
-| 2.14 | [多模态与媒体生成](../docs/part-2-techniques/cards/2.14-multimodal-media.md)（英文） | 为什么同一个开放模型，在一家要 4 秒，在另一家要 3 分钟？ | 20 |
-| 2.15 | [结构化输出、工具调用与智能体](../docs/part-2-techniques/cards/2.15-structured-output-agents.md)（英文） | 为什么同样的权重，在某些卖家那里每四次工具调用就坏一次？ | 19 |
-| 2.16 | [由 AI 编写的推理软件](../docs/part-2-techniques/cards/2.16-ai-written-inference.md)（英文） | 模型能写出让模型变快的代码吗？ | 21 |
-| 2.17 | [各种技术如何组合](../docs/part-2-techniques/2.17-how-techniques-combine.md)（英文） | 一个技巧带来 2 倍，另一个带来 3 倍，合起来是 6 倍吗？ | 18 |
-| 2.18.1 | [缩小注意力的内存占用](../docs/part-2-techniques/breakthroughs/01-attention-memory.md)（英文） | 共享笔记，压缩笔记，再只存在少数几层里 | 8 |
-| 2.18.2 | [连续批处理](../docs/part-2-techniques/breakthroughs/02-continuous-batching.md)（英文） | 每个词之后都可以加入和离开 | 8 |
-| 2.18.3 | [FlashAttention](../docs/part-2-techniques/breakthroughs/03-flashattention.md)（英文） | 慢的是搬运数字，而不是相乘 | 9 |
-| 2.18.4 | [PagedAttention 与 vLLM 的诞生](../docs/part-2-techniques/breakthroughs/04-pagedattention.md)（英文） | 一个来自 1960 年代操作系统的想法 | 8 |
-| 2.18.5 | [推测解码：从最初的论文到多词元预测](../docs/part-2-techniques/breakthroughs/05-speculative-decoding.md)（英文） | 2018 年连同开源代码一起发表，却有四年几乎无人使用 | 8 |
-| 2.18.6 | [低精度推理：从 8 位到 4 位](../docs/part-2-techniques/breakthroughs/06-low-precision.md)（英文） | 从 16 位到 4 位，三群人出于三种动机 | 8 |
-| 2.18.7 | [RadixAttention 与缓存词元的价格](../docs/part-2-techniques/breakthroughs/07-radixattention.md)（英文） | 引擎不再丢掉笔记，旧文字有了自己的价格 | 8 |
-| 2.18.8 | [预填充与解码分离](../docs/part-2-techniques/breakthroughs/08-prefill-decode-split.md)（英文） | 两件互相干扰的事 | 8 |
-| 2.18.9 | [以缓存为系统的中心](../docs/part-2-techniques/breakthroughs/09-mooncake.md)（英文） | 一项聊天服务从宕机中学到了什么 | 8 |
-| 2.18.10 | [跨多台机器部署巨型专家模型](../docs/part-2-techniques/breakthroughs/10-giant-moe.md)（英文） | 为什么巨型模型的运行变便宜了 | 9 |
-| 2.18.11 | [推理型模型与智能体](../docs/part-2-techniques/breakthroughs/11-reasoning-agents.md)（英文） | 瓶颈在两年里移动了两次 | 9 |
-| 2.18.12 | [会写推理代码的 AI 系统](../docs/part-2-techniques/breakthroughs/12-ai-written-code.md)（英文） | 难的是诚实的测试 | 9 |
-| 2.19.1 | [Character.AI：重新设计模型及其缓存](../docs/part-2-techniques/case-studies/01-character-ai.md)（英文） | 聊一小时只花一美分，还会太贵吗？ | 9 |
-| 2.19.2 | [DeepSeek：V3/R1 推理系统及其账目复算](../docs/part-2-techniques/case-studies/02-deepseek-inference-system.md)（英文） | 著名的 545% 利润率，重算一遍还站得住吗？ | 12 |
-| 2.19.3 | [月之暗面：围绕内存构建的聊天服务](../docs/part-2-techniques/case-studies/03-moonshot-mooncake.md)（英文） | 525% 的提升从哪里来，真实流量里还剩多少？ | 11 |
-| 2.19.4 | [Cursor 与 Fireworks：旧文件就是猜测](../docs/part-2-techniques/case-studies/04-cursor-fireworks-speculative-edits.md)（英文） | 模型怎么能每秒写 1,000 个词元？ | 9 |
-| 2.19.5 | [API 供应商的提示词缓存：一个系统技巧如何变成一种价格](../docs/part-2-techniques/case-studies/05-prompt-caching-pricing.md)（英文） | 为什么标价更低的卖家可能更贵？ | 9 |
-| 2.19.6 | [编程智能体的流量：52 个人的智能体到底发送了什么](../docs/part-2-techniques/case-studies/06-coding-agent-traffic.md)（英文） | 52 个人的智能体到底发送了什么？ | 10 |
-| 2.19.7 | [机柜上的 vLLM 与 SGLang：每一步贡献了多少](../docs/part-2-techniques/case-studies/07-rack-scale-vllm-sglang.md)（英文） | 25 倍的提升里，哪一步是机柜的功劳？ | 11 |
-| 2.19.8 | [一个生产团队更换引擎：Superhuman](../docs/part-2-techniques/case-studies/08-engine-migration.md)（英文） | 如何在一项繁忙的服务底下更换引擎？ | 10 |
-| 2.19.9 | [当优化出错：三个基础设施故障](../docs/part-2-techniques/case-studies/09-when-optimization-goes-wrong.md)（英文） | 三个故障如何隐藏了几个星期？ | 11 |
-| 2.19.10 | [同一个模型，不同的答案](../docs/part-2-techniques/case-studies/10-same-model-different-answers.md)（英文） | 两个卖家出售同一个模型，卖的是同一样东西吗？ | 10 |
+| 2.1 | [内核、编译器与图优化](part-2-techniques/cards/2.01-kernels-compilers-graph.md) | 为什么同一块芯片换个软件，运行同一个模型能快好几倍？ | 19 |
+| 2.2 | [高效注意力设计](part-2-techniques/cards/2.02-efficient-attention.md) | 模型保留的笔记如何在两年里缩小到百分之一？ | 18 |
+| 2.3 | [前缀缓存与缓存复用](part-2-techniques/cards/2.03-prefix-caching.md) | 为什么同一个智能体任务，读取费用可以是 27 美分，也可以是 2.76 美元？ | 18 |
+| 2.4 | [KV 缓存压缩](part-2-techniques/cards/2.04-kv-cache-compression.md) | 服务器真正使用的是哪种缩小笔记的方法？ | 19 |
+| 2.5 | [KV 缓存卸载与存储分层](part-2-techniques/cards/2.05-kv-cache-offloading.md) | 什么时候取回旧笔记比重读文字更快？ | 18 |
+| 2.6 | [量化与数值格式](part-2-techniques/cards/2.06-quantization.md) | 更少的位数省下什么，短测试又掩盖了什么？ | 19 |
+| 2.7 | [推测解码与多词元预测](part-2-techniques/cards/2.07-speculative-decoding.md) | 模型如何在写一个词的时间里写出好几个，什么时候会适得其反？ | 20 |
+| 2.8 | [预填充与解码分离](part-2-techniques/cards/2.08-prefill-decode-split.md) | 读取和写出该不该放在不同的机器上？ | 20 |
+| 2.9 | [部署专家模型（混合专家）](part-2-techniques/cards/2.09-moe-serving.md) | 为什么按每块芯片算，32 块有时比四块产出更多？ | 19 |
+| 2.10 | [并行与机柜级服务](part-2-techniques/cards/2.10-parallelism-rack-scale.md) | 72 芯片的机柜买到了什么，什么时候是浪费？ | 20 |
+| 2.11 | [调度与缓存感知路由](part-2-techniques/cards/2.11-scheduling-routing.md) | 同样的服务器，换一扇更聪明的门，怎么就能做两倍的工作？ | 19 |
+| 2.12 | [模型路由、级联与小模型](part-2-techniques/cards/2.12-model-routing-cascades.md) | 小模型在前、大模型在后，真的省钱吗？ | 19 |
+| 2.13 | [剪枝、稀疏与蒸馏](part-2-techniques/cards/2.13-pruning-sparsity-distillation.md) | 模型的哪些部分可以切掉，由谁来修补？ | 20 |
+| 2.14 | [多模态与媒体生成](part-2-techniques/cards/2.14-multimodal-media.md) | 为什么同一个开放模型，在一家要 4 秒，在另一家要 3 分钟？ | 20 |
+| 2.15 | [结构化输出、工具调用与智能体](part-2-techniques/cards/2.15-structured-output-agents.md) | 为什么同样的权重，在某些卖家那里每四次工具调用就坏一次？ | 19 |
+| 2.16 | [由 AI 编写的推理软件](part-2-techniques/cards/2.16-ai-written-inference.md) | 模型能写出让模型变快的代码吗？ | 21 |
+| 2.17 | [各种技术如何组合](part-2-techniques/2.17-how-techniques-combine.md) | 一个技巧带来 2 倍，另一个带来 3 倍，合起来是 6 倍吗？ | 18 |
+| 2.18.1 | [缩小注意力的内存占用](part-2-techniques/breakthroughs/01-attention-memory.md) | 共享笔记，压缩笔记，再只存在少数几层里 | 8 |
+| 2.18.2 | [连续批处理](part-2-techniques/breakthroughs/02-continuous-batching.md) | 每个词之后都可以加入和离开 | 8 |
+| 2.18.3 | [FlashAttention](part-2-techniques/breakthroughs/03-flashattention.md) | 慢的是搬运数字，而不是相乘 | 9 |
+| 2.18.4 | [PagedAttention 与 vLLM 的诞生](part-2-techniques/breakthroughs/04-pagedattention.md) | 一个来自 1960 年代操作系统的想法 | 8 |
+| 2.18.5 | [推测解码：从最初的论文到多词元预测](part-2-techniques/breakthroughs/05-speculative-decoding.md) | 2018 年连同开源代码一起发表，却有四年几乎无人使用 | 8 |
+| 2.18.6 | [低精度推理：从 8 位到 4 位](part-2-techniques/breakthroughs/06-low-precision.md) | 从 16 位到 4 位，三群人出于三种动机 | 8 |
+| 2.18.7 | [RadixAttention 与缓存词元的价格](part-2-techniques/breakthroughs/07-radixattention.md) | 引擎不再丢掉笔记，旧文字有了自己的价格 | 8 |
+| 2.18.8 | [预填充与解码分离](part-2-techniques/breakthroughs/08-prefill-decode-split.md) | 两件互相干扰的事 | 8 |
+| 2.18.9 | [以缓存为系统的中心](part-2-techniques/breakthroughs/09-mooncake.md) | 一项聊天服务从宕机中学到了什么 | 8 |
+| 2.18.10 | [跨多台机器部署巨型专家模型](part-2-techniques/breakthroughs/10-giant-moe.md) | 为什么巨型模型的运行变便宜了 | 9 |
+| 2.18.11 | [推理型模型与智能体](part-2-techniques/breakthroughs/11-reasoning-agents.md) | 瓶颈在两年里移动了两次 | 9 |
+| 2.18.12 | [会写推理代码的 AI 系统](part-2-techniques/breakthroughs/12-ai-written-code.md) | 难的是诚实的测试 | 9 |
+| 2.19.1 | [Character.AI：重新设计模型及其缓存](part-2-techniques/case-studies/01-character-ai.md) | 聊一小时只花一美分，还会太贵吗？ | 9 |
+| 2.19.2 | [DeepSeek：V3/R1 推理系统及其账目复算](part-2-techniques/case-studies/02-deepseek-inference-system.md) | 著名的 545% 利润率，重算一遍还站得住吗？ | 12 |
+| 2.19.3 | [月之暗面：围绕内存构建的聊天服务](part-2-techniques/case-studies/03-moonshot-mooncake.md) | 525% 的提升从哪里来，真实流量里还剩多少？ | 11 |
+| 2.19.4 | [Cursor 与 Fireworks：旧文件就是猜测](part-2-techniques/case-studies/04-cursor-fireworks-speculative-edits.md) | 模型怎么能每秒写 1,000 个词元？ | 9 |
+| 2.19.5 | [API 供应商的提示词缓存：一个系统技巧如何变成一种价格](part-2-techniques/case-studies/05-prompt-caching-pricing.md) | 为什么标价更低的卖家可能更贵？ | 9 |
+| 2.19.6 | [编程智能体的流量：52 个人的智能体到底发送了什么](part-2-techniques/case-studies/06-coding-agent-traffic.md) | 52 个人的智能体到底发送了什么？ | 10 |
+| 2.19.7 | [机柜上的 vLLM 与 SGLang：每一步贡献了多少](part-2-techniques/case-studies/07-rack-scale-vllm-sglang.md) | 25 倍的提升里，哪一步是机柜的功劳？ | 11 |
+| 2.19.8 | [一个生产团队更换引擎：Superhuman](part-2-techniques/case-studies/08-engine-migration.md) | 如何在一项繁忙的服务底下更换引擎？ | 10 |
+| 2.19.9 | [当优化出错：三个基础设施故障](part-2-techniques/case-studies/09-when-optimization-goes-wrong.md) | 三个故障如何隐藏了几个星期？ | 11 |
+| 2.19.10 | [同一个模型，不同的答案](part-2-techniques/case-studies/10-same-model-different-answers.md) | 两个卖家出售同一个模型，卖的是同一样东西吗？ | 10 |
 
 ## 第三部分：框架与软件系统
 
