@@ -1,0 +1,36 @@
+company_id,name,page,group,engine,outside_test,security_case_2026,sells,one_line,as_of
+groq,Groq,01-chip-makers,chip makers,own_closed,yes,no,Answers on its own chip,Licensed its recipe to NVIDIA and lost its cooks,2026-12-31
+cerebras,Cerebras,01-chip-makers,chip makers,own_closed,yes,no,"Answers on a chip as large as a wafer, or the machines","Top speed at the top price, two customers for 72% of sales",2026-12-31
+sambanova,SambaNova,01-chip-makers,chip makers,open,yes,no,"Air-cooled racks with its own chip, a small cloud","Thirty-four models on the old chip, one on the new",2026-12-31
+etched,Etched,01-chip-makers,chip makers,own_closed,none,no,Racks for one kind of model,"No outside test, one named customer, who is also an investor",2026-12-31
+amd,AMD,01-chip-makers,chip makers,open,yes,yes,"Chips and racks, software free","Runs nearly every new open model, and new models still break there first",2026-12-31
+tenstorrent,Tenstorrent,01-chip-makers,chip makers,open,interested,no,"Cards, servers, designs, tokens","The most open, and by its own marks half way",2026-12-31
+d_matrix,d-Matrix,01-chip-makers,chip makers,own_closed,none,no,Cards that write beside GPUs that read,Twenty-six chips for one fast answer,2026-12-31
+huawei,Huawei,01-chip-makers,chip makers,open,interested,no,"Chips, racks and tokens in China",Hundreds of engineers in both open engines,2026-12-31
+aws,AWS,02-clouds,clouds,own_closed,yes,no,"Models under one contract, machines","New open models come late, and some leave after four months",2026-12-31
+google_cloud,Google Cloud,02-clouds,clouds,open,yes,yes,"Gemini, few open models, TPU",Gives away the router and keeps the chip,2026-12-31
+microsoft,Microsoft,02-clouds,clouds,open,yes,yes,"The widest shelf, rivals included","Sells the services of Fireworks and Baseten, too",2026-12-31
+nebius,Nebius,02-clouds,clouds,own_closed,yes,no,Tokens and private servers,Buys specialists to earn more from each chip,2026-12-31
+coreweave,CoreWeave,02-clouds,clouds,open,yes,no,"Chips, tokens, a workbench for developers",More than $250 million of orders a year for running models,2026-12-31
+digitalocean,DigitalOcean,02-clouds,clouds,open,yes,no,Cheap and open kit for small firms,An outsider could rebuild all of it,2026-12-31
+friendliai,FriendliAI,03-platforms,token sellers and platforms,own_closed,yes,no,"Answers, or its engine on your chips","The inventor of continuous batching, against its own idea",2026-12-31
+novita_ai,Novita AI,03-platforms,token sellers and platforms,not_stated,yes,yes,"Cheap tokens, rooms for agents",Sent requests to another firm without telling,2026-12-31
+cloudflare,Cloudflare,03-platforms,token sellers and platforms,open,yes,yes,AI as one more switch in its network,Gave its own engine away after sixteen months,2026-12-31
+hugging_face,Hugging Face,03-platforms,token sellers and platforms,open,none,yes,"The library of open models, chips by the hour","Engine, router and the firm itself go to others",2026-12-31
+runpod,Runpod,03-platforms,token sellers and platforms,open,none,yes,Chips by the second,"Prints its bad numbers, too",2026-12-31
+vercel,Vercel,03-platforms,token sellers and platforms,none,yes,yes,A kit and a gateway for AI programs,The kit brings the traffic,2026-12-31
+e2b,E2B,04-agents-gateways-local,"agents, gateways, local programs",none,yes,no,Closed rooms for agents,A wall that is free for everybody,2026-12-31
+daytona,Daytona,04-agents-gateways-local,"agents, gateways, local programs",none,yes,yes,"Closed rooms, above all for training",Closed its source code in June 2026,2026-12-31
+litellm,LiteLLM,04-agents-gateways-local,"agents, gateways, local programs",none,none,yes,A free gateway for companies,"Holds the keys to every model, and was poisoned twice",2026-12-31
+ollama,Ollama,04-agents-gateways-local,"agents, gateways, local programs",open,interested,yes,One command for local models,"The door is its own, the engine is llama.cpp",2026-12-31
+lm_studio,LM Studio,04-agents-gateways-local,"agents, gateways, local programs",open,yes,yes,A desktop program for local models,"The most finished of its kind, on borrowed engines",2026-12-31
+runware,Runware,05-media-and-voice,media and voice,own_closed,yes,no,532 models for pictures and clips,A shop that wants to become a builder,2026-12-31
+wavespeedai,WaveSpeedAI,05-media-and-voice,media and voice,own_closed,yes,no,"More than a thousand models, prepaid",Its best idea is free for all rivals,2026-12-31
+decart,Decart,05-media-and-voice,media and voice,own_closed,none,no,Software that speeds up chips; live video,Amazon agreed to buy the software and the team,2026-12-31
+deepgram,Deepgram,05-media-and-voice,media and voice,own_closed,yes,no,Text from speech,"First by speed of 65, 28th by errors",2026-12-31
+elevenlabs,ElevenLabs,05-media-and-voice,media and voice,own_closed,yes,no,"Voices, phone agents",The best-loved voices at falling prices,2026-12-31
+unsloth,Unsloth,06-optimizers-and-stores,optimizers and stores,open,interested,yes,Free small files of new models,"A fifth of the size costs little, a ninth costs most",2026-12-31
+multiverse_computing,Multiverse Computing,06-optimizers-and-stores,optimizers and stores,not_stated,yes,no,Halved models by the token,Keeps 69% of the original in the middle of eight tests,2026-12-31
+wafer,Wafer,06-optimizers-and-stores,optimizers and stores,open,yes,no,Cheap tokens on AMD chips,Eighty percent more without a new kernel,2026-12-31
+weka,WEKA,06-optimizers-and-stores,optimizers and stores,none,yes,no,One store for many machines,"1.5 or 76 times better, by the rival chosen",2026-12-31
+vast_data,VAST Data,06-optimizers-and-stores,optimizers and stores,none,none,claimed,One store for AI clouds,Fourteen customers carry the firm,2026-12-31

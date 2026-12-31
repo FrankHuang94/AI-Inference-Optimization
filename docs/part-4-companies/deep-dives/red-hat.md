@@ -118,7 +118,7 @@ Red Hat prints no price. Resellers and clouds do.
 
 **Figure 8. Cheaper than NVIDIA, by a factor of 1.4 to 20.** Source: AWS Marketplace, [CDW](https://www.cdw.com/product/red-hat-ai-inference-server-premium-subscription-1-year-1-physical-vi/8441002) and [NVIDIA's list](https://docs.nvidia.com/ai-enterprise/planning-resource/licensing-guide/pricing/), December 2026, our division, `data/calc/support_prices.csv`.
 
-Beside a rented chip at $2.90 an hour this care costs 2% to 26% on top. On IBM Cloud the same software sells tokens: gpt-oss-120b for $0.10 read and $0.45 written.
+Beside a rented chip at $2.90 an hour this care costs 2% to 26% on top. The list also steers the buyer. By the prices of a [Japanese reseller](https://redhat.sios.jp/price_list) care for eight chips costs 3.2 million yen a year on Red Hat's Linux, 8.9 million on its Kubernetes, and 6.0 million as the full package with everything inside (December 2026, grade A, our sums). So whoever wants Kubernetes ends up with the full package. On IBM Cloud the same software sells tokens: gpt-oss-120b for $0.10 read and $0.45 written.
 
 ## Revenue
 

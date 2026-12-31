@@ -40,7 +40,7 @@ This page covers Amazon, Google, Microsoft, Nebius, CoreWeave and DigitalOcean. 
 
 **Offer and price.** Google's own Gemini and seven or eight open models by the token; a machine by the hour; or a cluster with a smart gateway. gpt-oss-120b costs $0.09 read and $0.36 written. An H200 costs $12.00 an hour, the most of eight sellers.
 
-**Software.** The engine under Gemini has no public name. In open projects Google works on [llm-d](../../part-3-frameworks/deep-dives/3.05-llm-d.md), the router that sends a request to the server that still holds its text. Google writes a tenth of its changes and sells it as a managed gateway. Three plug-ins bring vLLM and SGLang to its TPU chips. A developer picks an open model, and a button starts a vLLM server.
+**Software.** The engine under Gemini has no public name. In open projects Google works on [llm-d](../../part-3-frameworks/deep-dives/3.05-llm-d-kserve.md), the router that sends a request to the server that still holds its text. Google writes a tenth of its changes and sells it as a managed gateway. Three plug-ins bring vLLM and SGLang to its TPU chips. A developer picks an open model, and a button starts a vLLM server.
 
 ![Before and after on Google's own platform: the part of a prompt found in the cache rose from 35% to 70%.](../../assets/charts/clouds-google.svg)
 

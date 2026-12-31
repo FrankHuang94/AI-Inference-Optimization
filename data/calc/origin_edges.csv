@@ -1,0 +1,97 @@
+origin,origin_kind,parent,company_id,company,in_count_of_41,people,names,founders
+Gumroad,startup,Gumroad,baseten,Baseten,yes,2,Tuhin Srivastava; Philip Howes,2
+Clover Health machine learning team,company_team,Clover Health machine learning team,baseten,Baseten,yes,1,Amir Haghighat,1
+Uber (team not stated),company_team,Uber (team not stated),baseten,Baseten,yes,1,Pankaj Gupta,1
+Meta PyTorch and AI infrastructure teams,company_team,Meta,fireworks_ai,Fireworks AI,yes,4,Lin Qiao; Dmytro Dzhulgakov; Dmytro Ivchenko; James Reed,4
+Topsy (sold to Apple),startup,Topsy (sold to Apple),together_ai,Together AI,yes,1,Vipul Ved Prakash,1
+ETH Zurich,university_lab,ETH Zurich,together_ai,Together AI,yes,1,Ce Zhang,1
+Stanford Hazy Research,university_lab,Stanford,together_ai,Together AI,yes,3,Christopher Ré; Tri Dao; Dan Fu,2
+Stanford (other groups),university_lab,Stanford,together_ai,Together AI,yes,1,Percy Liang,1
+Spotify music recommendation team,company_team,Spotify music recommendation team,modal,Modal,yes,1,Erik Bernhardsson,1
+Scale AI,startup,Scale AI,modal,Modal,yes,1,Akshat Bubna,1
+Coinbase machine learning team,company_team,Coinbase machine learning team,fal,fal (Features & Labels),yes,1,Burkay Gur,1
+"Amazon (SageMaker, by one source)",company_team,"Amazon (SageMaker, by one source)",fal,fal (Features & Labels),yes,1,Gorkem Yurtseven,1
+imo messenger infrastructure team,company_team,imo messenger infrastructure team,deepinfra,DeepInfra,yes,3,Nikola Borisov; Georgios Papoutsis; Yessenzhar Kanapin,3
+UC Berkeley Sky Computing Lab,university_lab,UC Berkeley,inferact,Inferact,yes,4,Woosuk Kwon; Simon Mo; Ion Stoica; Joseph Gonzalez,4
+"Tsinghua University, School of Software",university_lab,Tsinghua,inferact,Inferact,yes,1,Kaichao You,1
+Roblox machine learning platform,company_team,Roblox machine learning platform,inferact,Inferact,yes,1,Roger Wang,1
+UC Berkeley Sky Computing Lab,university_lab,UC Berkeley,radixark,RadixArk,yes,1,Ying Sheng,1
+Nexusflow,startup,Nexusflow,radixark,RadixArk,yes,1,Banghua Zhu,1
+Shanghai Jiao Tong University,university_lab,Shanghai Jiao Tong University,radixark,RadixArk,yes,1,Liangsheng Yin,0
+University of Chicago LMCache Lab,university_lab,University of Chicago LMCache Lab,tensormesh,Tensormesh,yes,3,Junchen Jiang; Yihua Cheng; Kuntai Du,3
+Google TensorFlow and compiler teams,company_team,Google,modular,Modular,yes,2,Chris Lattner; Tim Davis,2
+Pixie Labs (sold to New Relic),startup,Pixie Labs (sold to New Relic),gimlet_labs,Gimlet Labs,yes,5,Zain Asgar; Michelle Nguyen; Omid Azizi; Natalie Serrino; James Bartlett,5
+Stanford (other groups),university_lab,Stanford,gimlet_labs,Gimlet Labs,yes,1,Fredrik Kjolstad,0
+UC Berkeley RISELab,university_lab,UC Berkeley,anyscale,Anyscale,yes,4,Robert Nishihara; Philipp Moritz; Ion Stoica; Michael I. Jordan,4
+MIT CSAIL (other groups),university_lab,MIT,neural_magic,Neural Magic,yes,2,Nir Shavit; Alexander Matveev,2
+Institute of Science and Technology Austria (DAS Lab),university_lab,Institute of Science and Technology Austria (DAS Lab),neural_magic,Neural Magic,yes,1,Dan Alistarh,0
+OneFlow,startup,OneFlow,siliconflow,SiliconFlow,yes,2,Yuan Jinhui; Liu Juncheng,1
+OpenSea,startup,OpenSea,openrouter,OpenRouter,yes,1,Alex Atallah,1
+Plasmo,startup,Plasmo,openrouter,OpenRouter,yes,1,Louis Vichy,1
+Seoul National University Software Platform Lab,university_lab,Seoul National University Software Platform Lab,friendliai,FriendliAI,yes,2,Byung-Gon Chun; Gyeong-In Yu,1
+University of Washington SAMPL,university_lab,University of Washington,octoai,OctoAI (formerly OctoML),yes,4,Luis Ceze; Tianqi Chen; Jared Roesch; Thierry Moreau,4
+Intel (Nervana team),company_team,Intel (Nervana team),octoai,OctoAI (formerly OctoML),yes,1,Jason Knight,1
+University of Toronto EcoSystem group,university_lab,University of Toronto EcoSystem group,centml,CentML,yes,3,Gennady Pekhimenko; Shang Wang; Anand Jayarajan,3
+Technion,university_lab,Technion,deci,Deci,yes,2,Yonatan Geifman; Ran El-Yaniv,2
+Tel Aviv University,university_lab,Tel Aviv University,run_ai,Run:ai,yes,3,Omri Geller; Ronen Dar; Meir Feder,3
+Meta PyTorch and AI infrastructure teams,company_team,Meta,lepton_ai,Lepton AI,yes,2,Yangqing Jia; Junjie Bai,2
+Meta PyTorch and AI infrastructure teams,company_team,Meta,omniml,OmniML,yes,1,Di Wu,1
+Google Research mobile vision team,company_team,Google,omniml,OmniML,yes,1,Huizi Mao,1
+MIT HAN Lab,university_lab,MIT,omniml,OmniML,yes,1,Song Han,1
+UC Berkeley (other groups),university_lab,UC Berkeley,nexusflow,Nexusflow,yes,3,Jiantao Jiao; Kurt Keutzer; Banghua Zhu,3
+SambaNova machine learning team,company_team,SambaNova machine learning team,nexusflow,Nexusflow,yes,1,Jian Zhang,1
+MIT HAN Lab,university_lab,MIT,eigen_ai,Eigen AI,yes,2,Ryan Hanrui Wang; Wei-Chen Wang,2
+Meta Llama post-training team,company_team,Meta,eigen_ai,Eigen AI,yes,1,Di Jin,1
+Uber AI and machine learning platform,company_team,Uber AI and machine learning platform,predibase,Predibase,yes,2,Piero Molino; Travis Addair,2
+Google (Kaggle),company_team,Google,predibase,Predibase,yes,1,Devvret Rishi,1
+Stanford Hazy Research,university_lab,Stanford,predibase,Predibase,yes,1,Christopher Ré,1
+Databricks,company_team,Databricks,bentoml,BentoML,yes,1,Chaoyu Yang,1
+UC Berkeley AMPLab,university_lab,UC Berkeley,databricks,Databricks (model serving),yes,4,Ion Stoica; Ali Ghodsi; Matei Zaharia; Andy Konwinski,4
+Intel AI products group,company_team,Intel AI products group,mosaicml,MosaicML,yes,2,Naveen Rao; Hanlin Tang,2
+MIT CSAIL (other groups),university_lab,MIT,mosaicml,MosaicML,yes,2,Michael Carbin; Jonathan Frankle,2
+Moodstocks and other young firms,startup,Moodstocks and other young firms,hugging_face,Hugging Face,yes,1,Clément Delangue,1
+France's Ministry of Economy,company_team,France's Ministry of Economy,hugging_face,Hugging Face,yes,1,Julien Chaumond,1
+patent law (firm not stated),company_team,patent law (firm not stated),hugging_face,Hugging Face,yes,1,Thomas Wolf,1
+ggml and llama.cpp,open_source_project,ggml and llama.cpp,ggml_ai,ggml.ai (llama.cpp),yes,1,Georgi Gerganov,1
+NVIDIA (team and dates not stated),company_team,NVIDIA (team and dates not stated),unsloth,Unsloth,yes,1,Daniel Han,1
+MIT HAN Lab,university_lab,MIT,nunchux_ai,Nunchux AI,yes,3,Muyang Li; Yujun Lin; Zhekai Zhang,0
+Carnegie Mellon (Catalyst and other groups),university_lab,Carnegie Mellon,nunchux_ai,Nunchux AI,yes,1,Jun-Yan Zhu,0
+Unnim Bank,company_team,Unnim Bank,multiverse_computing,Multiverse Computing,yes,1,Enrique Lizaso,1
+Groundstate Consulting and The Quantum Revolution Fund,startup,Groundstate Consulting and The Quantum Revolution Fund,multiverse_computing,Multiverse Computing,yes,1,Samuel Mugel,1
+Donostia International Physics Center,university_lab,Donostia International Physics Center,multiverse_computing,Multiverse Computing,yes,1,Román Orús,1
+University of Chicago (students),university_lab,University of Chicago (students),wafer,Wafer (formerly Herdora),yes,1,Emilio Andere,1
+"Two Sigma, Google and Sei Labs",company_team,"Two Sigma, Google and Sei Labs",wafer,Wafer (formerly Herdora),yes,1,Steven Arellano,1
+venture investor,company_team,venture investor,approaching_ai,Approaching.AI,yes,1,Ren Xuyang,1
+"Tsinghua University, computer science (MADSys and KVCache.AI)",university_lab,Tsinghua,approaching_ai,Approaching.AI,yes,4,Yongwei Wu; Mingxing Zhang; Ai Zhiyuan; Chen Xianglin,2
+"Tsinghua University, electronic engineering (NICS-EFC)",university_lab,Tsinghua,infinigence_ai,Infinigence AI (Wuwen Xinqiong),yes,3,Yu Wang; Xia Lixue; Dai Guohao,3
+SenseTime (data and computing platform),company_team,SenseTime (data and computing platform),infinigence_ai,Infinigence AI (Wuwen Xinqiong),yes,1,Yan Shengen,0
+Technion,university_lab,Technion,decart,Decart,yes,1,Dean Leitersdorf,1
+Unit 8200 of the Israeli army,company_team,Unit 8200 of the Israeli army,decart,Decart,yes,1,Moshe Shalev,1
+PicFinder and data-center firms,startup,PicFinder and data-center firms,runware,Runware,yes,1,Flaviu Rădulescu,1
+games industry,company_team,games industry,runware,Runware,yes,1,Ioana Hreninciuc,1
+SeaMicro (sold to AMD in 2012),startup,SeaMicro (sold to AMD in 2012),cerebras,Cerebras,yes,2,Andrew Feldman; Sean Lie,2
+Google TPU team,company_team,Google,groq,Groq,yes,1,Jonathan Ross,1
+Workday (cloud infrastructure),company_team,Workday (cloud infrastructure),brev_dev,Brev.dev,yes,1,Nader Khalil,1
+UC Berkeley Sky Computing Lab,university_lab,UC Berkeley,skypilot,SkyPilot,no,2,Zongheng Yang; Ion Stoica,2
+UC Berkeley AMPLab,university_lab,UC Berkeley,alluxio,Alluxio,no,1,Haoyuan Li,1
+UC Berkeley RISELab,university_lab,UC Berkeley,opaque_systems,Opaque Systems,no,1,Raluca Ada Popa,1
+Stanford Hazy Research,university_lab,Stanford,cartesia,Cartesia,no,2,Karan Goel; Albert Gu,2
+Stanford (other groups),university_lab,Stanford,sambanova,SambaNova,no,1,Kunle Olukotun,1
+Stanford Hazy Research,university_lab,Stanford,sambanova,SambaNova,no,1,Christopher Ré,1
+Stanford (other groups),university_lab,Stanford,standard_kernel,Standard Kernel,no,1,Anne Ouyang,1
+MIT HAN Lab,university_lab,MIT,inco_ai,Inco AI,no,1,Zhijian Liu,1
+OmniML,startup,OmniML,inco_ai,Inco AI,no,1,Lucas Liebenwein,1
+Carnegie Mellon (Catalyst and other groups),university_lab,Carnegie Mellon,lithosai,LithosAI,no,2,Zhihao Jia; Dimitrios Skarlatos,2
+MIT CSAIL (other groups),university_lab,MIT,systalyze,Systalyze,no,1,Manya Ghobadi,1
+MIT CSAIL (other groups),university_lab,MIT,liquid_ai,Liquid AI,no,1,Ramin Hasani,1
+California Institute of Technology,university_lab,California Institute of Technology,prismml,PrismML,no,1,Babak Hassibi,1
+Stanford (other groups),university_lab,Stanford,inception,Inception,no,1,Stefano Ermon,1
+Normal Computing,startup,Normal Computing,dottxt,.txt (dottxt),no,1,Rémi Louf,1
+Google TPU team,company_team,Google,matx,MatX,no,1,Reiner Pope,1
+Google Brain,company_team,Google,character_ai,Character.AI,no,1,Noam Shazeer,1
+Georgia Tech Systems for AI Lab,university_lab,Georgia Tech Systems for AI Lab,avartha,Avartha,no,1,Amey Agrawal,1
+Vector Institute (AI engineering team),university_lab,Vector Institute (AI engineering team),autoinference,AutoInference,no,1,Deval Pandya,1
+"Tsinghua University, electronic engineering (NICS-EFC)",university_lab,Tsinghua,deephi,DeePhi Tech,no,1,Yu Wang,1
+Stanford (other groups),university_lab,Stanford,deephi,DeePhi Tech,no,1,Song Han,1
+Allen Institute for AI,university_lab,Allen Institute for AI,xnor_ai,Xnor.ai,no,1,Ali Farhadi,1
+Cornell Tech,university_lab,Cornell Tech,makora,Makora (formerly Mako),no,1,Mohamed Abdelfattah,1

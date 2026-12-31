@@ -112,7 +112,7 @@ It rents halls and runs machines in them. Jobs are open in Santa Clara, Phoenix,
 
 **Figure 6. Published work with six makers of chips, one pair in service.** Source: posts of Gimlet and its partners, 2025 and 2026.
 
-**Its suppliers sell the same thing.** On 1 December 2026 NVIDIA and Cerebras offered this very pair, with NVIDIA's free conductor [Dynamo](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md). ["Deployments in customers' data centers have also begun"](https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference), they wrote. That was fifteen days before Gimlet announced "the industry's first". Cerebras also runs AMD chips with its wafers in its own cloud.
+**Its suppliers sell the same thing.** On 1 December 2026 NVIDIA and Cerebras offered this very pair, with NVIDIA's free conductor [Dynamo](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md). ["Deployments in customers' data centers have also begun"](https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference), they wrote. That was fifteen days before Gimlet announced "the industry's first". Cerebras also runs AMD chips with its wafers in its own cloud. And d-Matrix, the partner of the test in March, [bought a conductor of its own](https://www.unite.ai/d-matrix-buys-wallaroo-to-orchestrate-inference-across-chips/) in August.
 
 | Rival | Why a customer might choose it | Why a customer might choose Gimlet |
 |---|---|---|

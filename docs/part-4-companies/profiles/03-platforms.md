@@ -28,7 +28,7 @@ This page covers FriendliAI, Novita AI, Cloudflare, Hugging Face, Runpod and Ver
 
 **Trouble.** Small volume. It sold about a twelfth of CoreWeave's tokens at OpenRouter in December.
 
-**Judgment.** The inventor of the idea still sells a closed engine against the free ones that took it over. The lead has to be won again with every model. **To watch in 2027:** a test against vLLM that names version and settings.
+**Judgment.** Almost every engine batches its way today. The inventor of the idea still sells a closed engine against the free ones that took it over. The lead has to be won again with every model. **To watch in 2027:** a test against vLLM that names version and settings.
 
 ## Novita AI
 

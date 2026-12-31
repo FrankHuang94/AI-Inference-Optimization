@@ -53,7 +53,7 @@ Finished models are another matter. They cost about the same at both. Of 29 mode
 
 ![Bars in millions of dollars: last value 350 in 2023, money put in 57.8, price of the sale 57.4.](../../assets/charts/lost-sale.svg)
 
-**Figure 4. Sold for what had been put in.** Source: Cloudflare's [annual report](https://d18rn0p25nwr6d.cloudfront.net/CIK-0001477333/21022618-435a-4199-bb2f-ae4ff7bd8f78.html), grade A; rounds, grades A and E; value by press, grade E.
+**Figure 4. Sold for what had been put in.** Source: Cloudflare's [annual report](https://d18rn0p25nwr6d.cloudfront.net/CIK-0001477333/21022618-435a-4199-bb2f-ae4ff7bd8f78.html) for the year to December 2025, grade A; rounds of 2021 to 2023, grades A and E; value by press, grade E.
 
 ## What was not disclosed
 
