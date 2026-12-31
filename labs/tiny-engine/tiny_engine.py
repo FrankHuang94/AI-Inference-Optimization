@@ -491,7 +491,8 @@ class Words:
 
     def __init__(self, size="135M"):
         from tokenizers import Tokenizer
-        self.t = Tokenizer.from_file(str(CACHE / size / "tokenizer.json"))
+        t = Tokenizer.from_file(str(CACHE / size / "tokenizer.json"))
+        self.t = t.compile() if hasattr(t, "compile") else t   # since version 1.0 of the library it must be built first
 
     def chat(self, question, system="You are a helpful AI assistant named SmolLM, trained by Hugging Face"):
         return self.t.encode(f"<|im_start|>system\n{system}<|im_end|>\n<|im_start|>user\n{question}<|im_end|>\n<|im_start|>assistant\n", add_special_tokens=False).ids
