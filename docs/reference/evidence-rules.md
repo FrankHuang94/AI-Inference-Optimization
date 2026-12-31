@@ -53,9 +53,9 @@ Every company deep dive scores nine factors from 0 to 5 by the same rule. The sc
 
 Some additions. For the speed or cost lead we count the ranks for speed and the ranks for cost apart, and the better of the two decides. A fast tier counts as a product of its own. If only a side business has been measured, that counts, and the page says so. Good results of a free engine are no lead for the company behind it, because every rival can use the engine. The same holds for the choice of chips. Customer relationships lose one point if well-known customers left after trouble in the last year, or if a neutral source reports a group of unhappy ones. A factor for which we found no evidence gets the lower of two possible scores.
 
-The verdict follows from the evidence and not from the sum. Paying customers prove that a product works, not that it leads. A service with a large public run rate counts as proven to work even without an outside test.
+The verdict follows from the evidence and not from the sum. Paying customers prove that a product works, not that it leads. A service with a large public run rate counts as proven to work even without an outside test. **Durable:** rivals have tried for a year or more and failed. **Temporary:** the strengths are real and can be copied. **Unproven:** the company is too young, or its main claim has no outside evidence.
 
-**Do not add the scores up.** The factors favor different kinds of firms. Engine companies do well on open source by their nature and badly on chips. Hosts with a public price list are measured more often than others. Two companies with the same sum can be very different. **Durable:** rivals have tried for a year or more and failed. **Temporary:** the strengths are real and can be copied. **Unproven:** the company is too young, or its main claim has no outside evidence.
+**Do not add the scores up.** The factors favor different kinds of firms. Engine companies do well on open source by their nature and badly on chips. Hosts with a public price list are measured more often than others. Two companies with the same sum can be very different.
 
 ## Sources to avoid
 
