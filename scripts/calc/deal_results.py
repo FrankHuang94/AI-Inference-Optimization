@@ -1,8 +1,8 @@
-"""Page 4.8 (deals): what became of 93 products after a sale, days of notice, and how listed buyers book the price.
+"""Page 4.8 (deals): what became of the products after a sale, days of notice, and how listed buyers book the price.
 Data: data/calc/deal_results.csv, deal_accounts.csv; buyer, date and form from data/deals.csv.
 
 Rule for a result. kept: outsiders can still buy or use it, also under a new name. folded_in: no longer sold on its own. closed: the service for outsiders ended, or its end is announced. opened: given away as a whole.
-Deals after 30 September 2026 and rows marked too_early are left out of the shares, because nothing can have happened yet.
+Purchases and licenses with hiring are counted apart, because in a license the buyer never owned the product. Rows marked unknown or too_early and deals that are only reported have no result.
 """
 import csv
 import datetime as dt
@@ -25,7 +25,7 @@ def group(buyer):
     for name, who in (("chip makers", CHIPS), ("clouds and hosts", CLOUDS), ("AI labs", LABS)):
         if buyer.startswith(who):
             return name
-    return "other software firms"
+    return "other buyers"
 
 
 def day(d):
@@ -41,12 +41,19 @@ def rows():
     return out
 
 
-def known():
-    return [r for r in rows() if r["day"] <= "2026-09-30" and r["status"] in ("completed", "announced") and r["result_kind"] in KINDS]
+def known(form="purchase"):
+    """Deals with a known result: form "purchase" (whole firms, mergers, parts of a firm) or "license" (license and hire)."""
+    return [r for r in rows() if (r["structure"] == "license_and_hire") == (form == "license") and r["status"] in ("completed", "announced") and r["result_kind"] in KINDS]
 
 
 def notice():
-    return sorted((int(r["notice_days"]), r["target"]) for r in rows() if r["notice_days"])
+    """Days from the notice to the end of the service. Deals that are only reported are left out."""
+    return sorted((int(r["notice_days"]), r["target"]) for r in rows() if r["notice_days"] and r["status"] != "reported")
+
+
+def priced():
+    """Completed purchases with a known price in $ million, largest first. World Labs is no firm of this list: it makes models."""
+    return sorted((r for r in rows() if r["structure"] != "license_and_hire" and r["status"] == "completed" and r["price"]), key=lambda r: -float(r["price"]))
 
 
 def books():
@@ -56,8 +63,9 @@ def books():
 
 
 if __name__ == "__main__":
-    q = rows(); k = known(); print(len(q), "deals;", len(k), "with a known result:", dict(Counter(r["result_kind"] for r in k)))
-    for g in ("chip makers", "clouds and hosts", "other software firms", "AI labs"):
+    q = rows(); k = known(); l = known("license"); print(len(q), "deals;", len(k), "purchases with a known result:", dict(Counter(r["result_kind"] for r in k)), ";", len(l), "licenses with hiring:", dict(Counter(r["result_kind"] for r in l)))
+    p = priced(); print(len(p), "completed purchases with a price, from", p[-1]["price"], "to", p[0]["price"], "; prices missing for", sum(not r["price"] for r in q), "of", len(q))
+    for g in ("chip makers", "clouds and hosts", "other buyers", "AI labs"):
         print("  ", g, dict(Counter(r["result_kind"] for r in k if r["group"] == g)))
     n = notice(); print("notice:", n, "middle", median(a for a, _ in n))
     x = sorted((dt.date.fromisoformat(r["result_date"]) - dt.date.fromisoformat(r["day"])).days for r in q if r["result_kind"] == "closed" and len(r["result_date"]) == 10 and r["result_date"] != "2026-12-31" and r["status"] != "reported"); print("days from the deal to the end:", len(x), x, "middle", median(x))

@@ -37,12 +37,12 @@ def gaps():
 
 
 def values():
-    """Last public value of each covered firm: the latest round with a value (closed or announced) or the price of a sale. Talks are left out."""
+    """Last public value of each covered firm: the latest round with a value (closed or announced) or the price of a sale. Talks are left out, and so is the agreed sale of a part of a firm (Decart's software)."""
     fund, deals, names = read("funding.csv", "data"), read("deals.csv", "data"), {r["company_id"]: r["name"] for r in read("companies.csv", "data")}; out = {}
     for o in firms():
         i = o["company_id"]; who = ALIAS.get(i) or (names[i].split(" (")[0],)
         c = [(r["date"], float(r["valuation_usd_m"])) for r in fund if r["company_id"] == i and r["valuation_usd_m"] and r["status"] in ("closed", "announced")]
-        c += [(r["date"], float(r["price_usd_m"])) for r in deals if r["price_usd_m"] and any(n.lower() in r["target"].lower() for n in who) and r["structure"] in ("acquisition", "asset_purchase", "license_and_hire") and r["status"] in ("completed", "announced")]
+        c += [(r["date"], float(r["price_usd_m"])) for r in deals if r["price_usd_m"] and any(n.lower() in r["target"].lower() for n in who) and r["structure"] in ("acquisition", "asset_purchase", "license_and_hire") and r["status"] in ("completed", "announced") and not (r["structure"] == "asset_purchase" and r["status"] == "announced")]
         if c:
             out[i] = (max(c)[1], o)
     return out
@@ -54,6 +54,7 @@ if __name__ == "__main__":
     for name, g in (("tools", TOOLS), ("services", SERVICES)):
         z = [r for r in q if r["group"] in g]; print(name, len(z), "with a laboratory founder", sum(map(lab, z)), "clear", sum(lab(r, False) for r in z))
     print("born in the laboratory", sum(r["product_began_in_laboratory"] == "yes" for r in q), "partly", sum(r["product_began_in_laboratory"].startswith("part") for r in q), "; professor among the founders", sum(r["professor_among_founders"] == "yes" for r in q))
+    c = [(a, int(y)) for a, _, inside, y in gaps() if inside]; print("covered firms, middle by year of founding:", {n: (len(z), median(z)) for n, z in (("until 2020", [a for a, y in c if y <= 2020]), ("2021 to 2023", [a for a, y in c if 2021 <= y <= 2023]), ("2025 and later", [a for a, y in c if y >= 2025]))})
     g = gaps(); print("years from work to firm:", len(g), "middle", median(a for a, *_ in g), "range", g[0][:2], g[-1][:2], "; covered and born in a laboratory:", median(a for a, n, c, _ in g if c and next(r for r in q if r["name"] == n)["product_began_in_laboratory"] == "yes"))
     v = values()
     for name, f in (("laboratory", lab), ("no laboratory", lambda r: not lab(r))):

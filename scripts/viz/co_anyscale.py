@@ -26,10 +26,10 @@ def doors():
 def stack():
     Q.stack("svg/anyscale-stack.svg", "A closed version of its own free program, on engines of others", "Only parts that Anyscale has documented", "The customer's programs in Python",
             [("Own, closed", "sold", N, [("Anyscale Runtime", "faster version of Ray"), ("Control", "machines, users, bills"), ("Workspaces, jobs", "tools for teams")]),
-             ("Own, open", "led by Anyscale", G, [("Ray", "spreads work over machines"), ("Ray Serve", "copies, places, routes engines"), ("SkyRL", "training by reward")]),
+             ("Own, open", "led by Anyscale", G, [("Ray", "spreads work over machines"), ("Ray Serve", "copies, places, routes engines"), ("SkyRL", "with Berkeley's laboratory")]),
              ("Open, by others", "used inside", C.INK2, [("vLLM, SGLang", "compute the answers"), ("HAProxy", "front door"), ("Dynamo's index", "who knows which text")]),
              ("Suppliers", "machines", M, [("The customer's cloud", "or its own hall"), ("AWS, Google, Microsoft", "for the hosted version"), ("First own rentals", "December 2026")])],
-            "Source: Anyscale documentation; Ray at commit de9edcc, 30 December 2026.", "Own and closed: Anyscale Runtime. Own and open: Ray, Ray Serve, SkyRL. Open by others: vLLM, SGLang, HAProxy, Dynamo's index. Suppliers: clouds.")
+            "Source: Anyscale documentation; Ray at commit de9edcc, 30 December 2026.", "Own and closed: Anyscale Runtime. Own and open: Ray, Ray Serve, and SkyRL with Berkeley. Open by others: vLLM, SGLang, HAProxy, Dynamo's index. Suppliers: clouds.")
 
 
 def control():
@@ -45,21 +45,22 @@ def scale():
 
 
 def case():
-    b = {k: A.blend(*v) for k, v in A.PRICES.items()}; own = {k: A.own(v) for k, v in A.CHIP.items()}; (_, lo), (_, hi) = own.items(); p = list(A.CHIP.values())
-    items = [("Claude Opus 5.5", b["Claude Opus 5.5"], C.WAIT, f"${b['Claude Opus 5.5']:.2f}"), ("GLM-5.3 from a seller", b["GLM-5.3 from a seller"], N, f"${b['GLM-5.3 from a seller']:.2f}"), (f"GLM-5.3 on own chips at ${p[0]:.2f} an hour", lo, G, f"${lo:.2f}"), (f"the same at ${p[1]:.2f}, Anyscale's list price", hi, M, f"${hi:.2f}")]
-    Z.bars("charts/anyscale-case.svg", "The saving hangs on the price of the chip", "Dollars for a million tokens, read and written together, own chips always busy", items, "Source: Anyscale, 10 December 2026, 142 tokens read for each one written, 95% from the cache, 64.3 tokens a second for each B200; last bar: our arithmetic with its price list.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.42)
+    b = [A.blend(*v) for v in A.PRICES.values()]; own = [A.own(v) for v in A.CHIP.values()]; p = list(A.CHIP.values())
+    lab = [("Bought: Claude Opus 5.5", C.WAIT), ("Bought: GLM-5.3 at its maker's list price", N), ("Bought: GLM-5.3 at DeepInfra", N), ("Bought: GLM-5.3 at Modular on OpenRouter", N), (f"Own chips, reserved for a year, ${p[0]:.2f} an hour", G), (f"The same with Anyscale's listed fee, ${p[1]:.2f}", G), (f"Anyscale's list price by the hour, ${p[2]:.2f}", M)]
+    items = [(n, v, c, f"${v:.2f}") for (n, c), v in zip(lab, b + own)]
+    Z.bars("charts/anyscale-case.svg", "The saving hangs on two prices: that of the chip and that of the seller", "Dollars for a million tokens, read and written together, own chips always busy", items, "Source: Anyscale, 10 December 2026: 142 tokens read for each one written, 95% from the cache, 64.3 tokens a second for each B200. Prices of DeepInfra, OpenRouter and Anyscale, December 2026, our arithmetic.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.43)
 
 
 def advantage():
     Q.advantage("charts/anyscale-advantage.svg", ME, "Anyscale", "It steers a widely used program, and little else is hard to copy")
 
 
-TIMELINE = [("an9-ms-rayfirst16", "First code of Ray, at Berkeley", N), ("an9-ms-raypaper17", "Paper", N), ("rt8-fund-anyscale-a", "Company, $20.7M", M), ("fund_anyscale_2021-12-08_69", "Series C, $1 billion value", M), ("h8-ms-anyscaleep23", "Sells tokens", X), ("an9-ms-keerti24", "Chief executive from outside", C.INK2), ("h8-ms-anyscaleend24", "Closes the token service", B), ("an9-ms-raypytorch25", "Ray goes to a foundation", X),
-            ("deal_nscale_anyscale", "Sale to Nscale signed", M), ("an9-ms-kev26", "Hole in Ray on the US list", B), ("rt8-ms-anyscale26", "Sale ended; will rent chips", B), ("or9-ms-anyscaleback26", "Sells tokens again", X), ("an9-ms-raytsc26", "A seat for Google", X)]
+TIMELINE = [("an9-ms-rayfirst16", "First code of Ray, at Berkeley", N), ("an9-ms-raypaper17", "Paper", N), ("rt8-fund-anyscale-a", "Company, $20.7M", M), ("fund_anyscale_2021-12-08_69", "Series C, $1 billion value", M), ("h8-ms-anyscaleep23", "Sells tokens", N), ("an9-ms-keerti24", "Chief executive from outside", C.INK2), ("h8-ms-anyscaleend24", "Closes the token service", B), ("an9-ms-raypytorch25", "Ray goes to a foundation", X),
+            ("deal_nscale_anyscale", "Sale to Nscale signed", X), ("an9-ms-kev26", "Hole in Ray on the US list", B), ("rt8-ms-anyscale26", "Sale ended; will rent chips", B), ("or9-ms-anyscaleback26", "Sells tokens again", N), ("an9-ms-raytsc26", "A seat for Google", X)]
 
 
 def timeline():
-    column_timeline("svg/anyscale-timeline.svg", "Twice a seller of tokens, once nearly sold", "Blue: technology. Orange: money. Violet: business and foundation. Red: setbacks.", "Timeline of Ray and Anyscale from February 2016 to December 2026.", TIMELINE, "Source: data/milestones.csv, data/funding.csv and data/deals.csv; code history, prospectus, company posts, 2016 to 2026.")
+    column_timeline("svg/anyscale-timeline.svg", "Twice a seller of tokens, once nearly sold", "Blue: product. Orange: money. Violet: another company or a foundation. Red: trouble or an end.", "Timeline of Ray and Anyscale from February 2016 to December 2026.", TIMELINE, "Source: data/milestones.csv, data/funding.csv and data/deals.csv; code history, prospectus, company posts, 2016 to 2026.")
 
 
 if __name__ == "__main__":

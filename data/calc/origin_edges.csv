@@ -1,7 +1,7 @@
 origin,origin_kind,parent,company_id,company,in_count_of_41,people,names,founders
 Gumroad,startup,Gumroad,baseten,Baseten,yes,2,Tuhin Srivastava; Philip Howes,2
 Clover Health machine learning team,company_team,Clover Health machine learning team,baseten,Baseten,yes,1,Amir Haghighat,1
-Uber (team not stated),company_team,Uber (team not stated),baseten,Baseten,yes,1,Pankaj Gupta,1
+Uber (team not stated),company_team,Uber,baseten,Baseten,yes,1,Pankaj Gupta,1
 Meta PyTorch and AI infrastructure teams,company_team,Meta,fireworks_ai,Fireworks AI,yes,4,Lin Qiao; Dmytro Dzhulgakov; Dmytro Ivchenko; James Reed,4
 Topsy (sold to Apple),startup,Topsy (sold to Apple),together_ai,Together AI,yes,1,Vipul Ved Prakash,1
 ETH Zurich,university_lab,ETH Zurich,together_ai,Together AI,yes,1,Ce Zhang,1
@@ -21,7 +21,6 @@ Shanghai Jiao Tong University,university_lab,Shanghai Jiao Tong University,radix
 University of Chicago LMCache Lab,university_lab,University of Chicago LMCache Lab,tensormesh,Tensormesh,yes,3,Junchen Jiang; Yihua Cheng; Kuntai Du,3
 Google TensorFlow and compiler teams,company_team,Google,modular,Modular,yes,2,Chris Lattner; Tim Davis,2
 Pixie Labs (sold to New Relic),startup,Pixie Labs (sold to New Relic),gimlet_labs,Gimlet Labs,yes,5,Zain Asgar; Michelle Nguyen; Omid Azizi; Natalie Serrino; James Bartlett,5
-Stanford (other groups),university_lab,Stanford,gimlet_labs,Gimlet Labs,yes,1,Fredrik Kjolstad,0
 UC Berkeley RISELab,university_lab,UC Berkeley,anyscale,Anyscale,yes,4,Robert Nishihara; Philipp Moritz; Ion Stoica; Michael I. Jordan,4
 MIT CSAIL (other groups),university_lab,MIT,neural_magic,Neural Magic,yes,2,Nir Shavit; Alexander Matveev,2
 Institute of Science and Technology Austria (DAS Lab),university_lab,Institute of Science and Technology Austria (DAS Lab),neural_magic,Neural Magic,yes,1,Dan Alistarh,0
@@ -30,7 +29,7 @@ OpenSea,startup,OpenSea,openrouter,OpenRouter,yes,1,Alex Atallah,1
 Plasmo,startup,Plasmo,openrouter,OpenRouter,yes,1,Louis Vichy,1
 Seoul National University Software Platform Lab,university_lab,Seoul National University Software Platform Lab,friendliai,FriendliAI,yes,2,Byung-Gon Chun; Gyeong-In Yu,1
 University of Washington SAMPL,university_lab,University of Washington,octoai,OctoAI (formerly OctoML),yes,4,Luis Ceze; Tianqi Chen; Jared Roesch; Thierry Moreau,4
-Intel (Nervana team),company_team,Intel (Nervana team),octoai,OctoAI (formerly OctoML),yes,1,Jason Knight,1
+Intel (Nervana team),company_team,Intel,octoai,OctoAI (formerly OctoML),yes,1,Jason Knight,1
 University of Toronto EcoSystem group,university_lab,University of Toronto EcoSystem group,centml,CentML,yes,3,Gennady Pekhimenko; Shang Wang; Anand Jayarajan,3
 Technion,university_lab,Technion,deci,Deci,yes,2,Yonatan Geifman; Ran El-Yaniv,2
 Tel Aviv University,university_lab,Tel Aviv University,run_ai,Run:ai,yes,3,Omri Geller; Ronen Dar; Meir Feder,3
@@ -42,12 +41,12 @@ UC Berkeley (other groups),university_lab,UC Berkeley,nexusflow,Nexusflow,yes,3,
 SambaNova machine learning team,company_team,SambaNova machine learning team,nexusflow,Nexusflow,yes,1,Jian Zhang,1
 MIT HAN Lab,university_lab,MIT,eigen_ai,Eigen AI,yes,2,Ryan Hanrui Wang; Wei-Chen Wang,2
 Meta Llama post-training team,company_team,Meta,eigen_ai,Eigen AI,yes,1,Di Jin,1
-Uber AI and machine learning platform,company_team,Uber AI and machine learning platform,predibase,Predibase,yes,2,Piero Molino; Travis Addair,2
+Uber AI and machine learning platform,company_team,Uber,predibase,Predibase,yes,2,Piero Molino; Travis Addair,2
 Google (Kaggle),company_team,Google,predibase,Predibase,yes,1,Devvret Rishi,1
 Stanford Hazy Research,university_lab,Stanford,predibase,Predibase,yes,1,Christopher Ré,1
 Databricks,company_team,Databricks,bentoml,BentoML,yes,1,Chaoyu Yang,1
 UC Berkeley AMPLab,university_lab,UC Berkeley,databricks,Databricks (model serving),yes,4,Ion Stoica; Ali Ghodsi; Matei Zaharia; Andy Konwinski,4
-Intel AI products group,company_team,Intel AI products group,mosaicml,MosaicML,yes,2,Naveen Rao; Hanlin Tang,2
+Intel AI products group,company_team,Intel,mosaicml,MosaicML,yes,2,Naveen Rao; Hanlin Tang,2
 MIT CSAIL (other groups),university_lab,MIT,mosaicml,MosaicML,yes,2,Michael Carbin; Jonathan Frankle,2
 Moodstocks and other young firms,startup,Moodstocks and other young firms,hugging_face,Hugging Face,yes,1,Clément Delangue,1
 France's Ministry of Economy,company_team,France's Ministry of Economy,hugging_face,Hugging Face,yes,1,Julien Chaumond,1

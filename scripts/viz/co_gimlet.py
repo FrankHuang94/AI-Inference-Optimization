@@ -29,8 +29,8 @@ def stack():
 
 
 def kernels():
-    q = Z.facts(ME, "kernels"); col = [C.WAIT, N, N, G]; items = [(r["label"], float(r["value"]), c, f"{float(r['value']):g} times") for r, c in zip(q, col)]
-    Z.bars("charts/gimlet-kernels.svg", "The nearer to a real server, the smaller the gain", "Speed of kernels written by AI, by what they are compared with", items, "Source: Gimlet, 19 November 2026 (first two, grade C); KForge paper, 1 June 2026 (last two, grade B, one NVIDIA B200, gpt-oss-20b). Different kernels and chips.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.4)
+    q = Z.facts(ME, "kernels"); col = [C.WAIT, N, N, N, G]; items = [(r["label"], float(r["value"]), c, f"{float(r['value']):g} times") for r, c in zip(q, col)]
+    Z.bars("charts/gimlet-kernels.svg", "The fairer the comparison, the smaller the gain", "Speed of kernels written by AI, by what they are compared with", items, "Source: Gimlet, 19 November 2026 (first two); KForge paper, 1 June 2026 (last three, one NVIDIA B200, gpt-oss-20b), all grade C. Different kernels and chips above and below.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.45)
 
 
 def scale():
@@ -50,11 +50,11 @@ def advantage():
 
 
 TIMELINE = [("gi9-deal-newrelic-pixie20", "The founders sell Pixie to New Relic", X), ("gi9-ms-pixie21", "Pixie goes to a foundation", C.INK2), ("gi9-ms-gimlet-edge24", "First product: AI on small devices", N), ("gi9-ms-gimlet-paper25", "Paper on mixing chips", N), ("gi9-ms-gimlet-launch25", "Launch, $12M", M), ("gi9-ms-gimlet-dmatrix26", "Test with d-Matrix", N),
-            ("fund_gimlet_labs_2026-03-23_29", "Series A, $80M", M), ("gi9-ms-gimlet-openai26", "Reported work for OpenAI", X), ("gi9-ms-kforge26", "Paper: machine-written kernels add 2%", N), ("fund_gimlet_labs_2026-09-04_30", "Series B, $300M at $3B", M), ("gi9-ms-gimlet-cerebras26", "Plan: 100 megawatts of Cerebras", N), ("gi9-ms-gimlet-kjolstad26", "Stanford's Kjolstad becomes chief scientist", X), ("c28-ms-gimlet26", "NVIDIA racks and wafers in one service", N)]
+            ("fund_gimlet_labs_2026-03-23_29", "Series A, $80M", M), ("gi9-ms-gimlet-openai26", "Reported work for OpenAI", X), ("gi9-ms-kforge26", "Paper: machine-written kernels add 2%", N), ("fund_gimlet_labs_2026-09-04_30", "Series B, $300M at $3B", M), ("gi9-ms-gimlet-cerebras26", "Plan: 100 megawatts of Cerebras", N), ("gi9-ms-gimlet-kjolstad26", "Stanford's Kjolstad becomes chief scientist", C.INK2), ("c28-ms-gimlet26", "NVIDIA racks and wafers in one service", N)]
 
 
 def timeline():
-    column_timeline("svg/gimlet-timeline.svg", "One team, two companies, three products", "Blue: product and research. Orange: money. Violet: people and customers.", "Timeline of Gimlet Labs and its predecessor from December 2020 to December 2026.", TIMELINE,
+    column_timeline("svg/gimlet-timeline.svg", "One team, two companies, three products", "Blue: product and research. Orange: money. Violet: another company. Gray: other.", "Timeline of Gimlet Labs and its predecessor from December 2020 to December 2026.", TIMELINE,
                     "Source: data/milestones.csv, data/funding.csv and data/deals.csv; annual report, company posts and press, 2020 to 2026.")
 
 

@@ -31,12 +31,12 @@ def stack():
 
 def places():
     q = Q.calc("modelrun_places_openrouter.csv"); q = sorted(q, key=lambda r: int(r["price_place"]) / int(r["offers_in_use"])); H = 4.6; n = len(q); alt = []
-    fig, ax = K.figure("Low prices nearly everywhere, and slow where the volume is", "Place of ModelRun among all offers of the same model. Left: first. Right: last", h=H, left=.25, right=.96, top=.77, bottom=.12)
+    fig, ax = K.figure("Cheap with five of seven models, and slow where the volume is", "Place of ModelRun among all offers of the same model. Left: first. Right: last", h=H, left=.25, right=.96, top=.77, bottom=.12)
     for i, r in enumerate(reversed(q)):
         a, b = (int(r["price_place"]), int(r["offers_in_use"])), (int(r["speed_place"]), int(r["offers_with_speed"])); pos = lambda p: (p[0] - 1) / (p[1] - 1); ax.plot([0, 1], [i, i], color=C.GRID, lw=5, zorder=1, solid_capstyle="round")
         near = abs(pos(a) - pos(b)) < .1
-        for p, c, m, dy in ((a, M, "o", 10), (b, N, "D", -17 if near else 10)):
-            ax.scatter([pos(p)], [i], color=c, marker=m, s=95, zorder=3, edgecolors="white", linewidths=1.2); ax.annotate(f"{p[0]} of {p[1]}", (pos(p), i), xytext=(0, dy), textcoords="offset points", ha="center", fontsize=9.6, fontweight="bold")
+        for p, o, c, m in ((a, b, M, "o"), (b, a, N, "D")):
+            ax.scatter([pos(p)], [i], color=c, marker=m, s=95, zorder=3, edgecolors="white", linewidths=1.2); ax.annotate(f"{p[0]} of {p[1]}", (pos(p), i), xytext=(0 if not near else 7 if pos(p) < pos(o) else -7, 10), textcoords="offset points", ha="center" if not near else "right" if pos(p) < pos(o) else "left", fontsize=9.6, fontweight="bold")
         alt.append(f"{r['model']}: price {a[0]} of {a[1]}, speed {b[0]} of {b[1]}")
     ax.set_yticks(range(n), [r["model"] for r in reversed(q)]); ax.set_xlim(-.06, 1.06); ax.set_ylim(-.6, n - .4); ax.set_xticks([0, 1], ["first", "last"]); ax.grid(False)
     fig.legend(handles=[K.plt.Line2D([], [], marker="o", color=M, ls="", ms=9, label="by price of an agent's call"), K.plt.Line2D([], [], marker="D", color=N, ls="", ms=8, label="by speed of writing")], loc="upper left", bbox_to_anchor=(.02, .865), ncols=2, fontsize=10)
@@ -68,7 +68,7 @@ TIMELINE = [("mo9-ms-firstcode22", "First line of code", N), ("mo9-ms-launch23",
 
 
 def timeline():
-    column_timeline("svg/modular-timeline.svg", "From one line of code to a part of a chip maker", "Blue: product. Orange: money. Green: opened. Violet: purchase. Red: trouble or an end.", "Timeline of Modular from January 2022 to December 2026.", TIMELINE,
+    column_timeline("svg/modular-timeline.svg", "From one line of code to a part of a chip maker", "Blue: product. Orange: money. Green: opened to everybody. Violet: purchase. Red: trouble or an end.", "Timeline of Modular from January 2022 to December 2026.", TIMELINE,
                     "Source: data/milestones.csv, data/funding.csv and data/deals.csv; code history, company posts and filings, 2022 to 2026.")
 
 

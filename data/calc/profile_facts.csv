@@ -192,8 +192,9 @@ multiverse_computing,uptime,GLM 5.3,99.36,"% of the time, own probes",2026-12-31
 multiverse_computing,uptime,Quasar 1.2 358B,98.73,"% of the time, own probes",2026-12-31,https://status.compactif.ai/,C,72.8 days
 gimlet_labs,kernels,Six kernels against the original code,10.3,times as fast,2026-11-19,https://gimletlabs.ai/blog/beyond-speedups-agentic-kernel-generation,C,Geometric mean
 gimlet_labs,kernels,The same six against a fair baseline,2.24,times as fast,2026-11-19,https://gimletlabs.ai/blog/beyond-speedups-agentic-kernel-generation,C,"Same number format, checked outputs"
-gimlet_labs,kernels,Best single kernel on a tuned engine,1.43,times as fast,2026-06-01,https://arxiv.org/abs/2606.02963,B,"Range 0.99 to 1.43, TensorRT-LLM on one B200"
-gimlet_labs,kernels,The whole model on that engine,1.02,times as fast,2026-06-01,https://arxiv.org/abs/2606.02963,B,"+2.12%, seven runs, gpt-oss-20b"
+gimlet_labs,kernels,"Best kernel on a tuned engine, 128 answers at once",1.43,times as fast,2026-06-01,https://arxiv.org/abs/2606.02963,C,"KForge paper, table I, TensorRT-LLM on one B200; the three kernels: 1.10, 1.43, 1.05 at a batch of 128"
+gimlet_labs,kernels,Best kernel on it with 8 answers at once,1.13,times as fast,2026-06-01,https://arxiv.org/abs/2606.02963,C,"Table I at a batch of 8: 1.13, 1.08 and 0.99"
+gimlet_labs,kernels,"The whole model on it, 8 answers at once",1.02,times as fast,2026-06-01,https://arxiv.org/abs/2606.02963,C,"+2.12%, seven runs, gpt-oss-20b"
 gimlet_labs,claim,"Gimlet with Cerebras, its claim",1600,"tokens a second for each user, up to",2026-12-16,https://www.cerebras.ai/blog/gimlet-labs-deploys-ultrafast-inference-cluster-powered-by-nvidia-and-cerebras-into-production,D,Conditions not published
 gimlet_labs,claim,plan of September 2026,3000,"tokens a second for each user, up to",2026-09-28,https://gimletlabs.ai/blog/cerebras-announcement,D,
 groq,circle,NVIDIA pays Groq for the license,17.0,billion USD; December 2025,2025-12-24,https://s201.q4cdn.com/141608511/files/doc_financials/2026/q4/10K-NVDA.pdf,A,Not exclusive: Groq keeps its rights

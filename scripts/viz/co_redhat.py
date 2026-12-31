@@ -24,11 +24,11 @@ def doors():
 
 
 def stack():
-    Q.stack("svg/redhat-stack.svg", "Everything in the box is open", "Parts of Red Hat AI 3.6, December 2026", "The customer's own data center, or a cloud",
+    Q.stack("svg/redhat-stack.svg", "Nothing closed was found in Red Hat's own layers", "Parts of Red Hat AI 3.6, December 2026", "The customer's own data center, or a cloud",
             [("Platform", "around the engine", X, [("OpenShift AI", "models, users, quotas"), ("Gateway", "one door for all models"), ("OpenShell", "cage for agents, preview")]),
              ("Fleet", "many servers", N, [("llm-d", "with Google, IBM, NVIDIA"), ("KServe", "starts and changes models")]),
              ("Engine", "computes", G, [("vLLM", "tested, repaired, frozen"), ("LLM Compressor", "fewer bits"), ("Speculators", "guessers")]),
-             ("Base", "sold by subscription", M, [("Red Hat Linux", "or another Linux"), ("OpenShift", "Red Hat's Kubernetes"), ("NVIDIA, AMD programs", "from the chip makers")])],
+             ("Base", "sold by subscription", M, [("Red Hat Linux", "or another Linux"), ("OpenShift", "Red Hat's Kubernetes"), ("NVIDIA, AMD programs", "partly closed")])],
             "Source: Red Hat documentation, slides of the third quarter of 2026 and package index, December 2026.", "Platform: OpenShift AI, gateway, OpenShell. Fleet: llm-d, KServe. Engine: vLLM, LLM Compressor, Speculators. Base: Red Hat Linux, OpenShift, programs of the chip makers.")
 
 
@@ -46,7 +46,7 @@ def repairs():
 
 
 def share():
-    q = [r for r in Q.calc("vllm_by_company.csv") if r["half"] in ("2025 H1", "2025 H2", "2026 H1", "2026 H2")]; halves = ["2025 H1", "2025 H2", "2026 H1", "2026 H2"]; fig, ax = K.figure("From the largest employer in vLLM to the fourth", "Share of all changes, by person, in percent", h=3.9, left=.06, right=.82, top=.8, bottom=.17); desc = []
+    q = [r for r in Q.calc("vllm_by_company.csv") if r["half"] in ("2025 H1", "2025 H2", "2026 H1", "2026 H2")]; halves = ["2025 H1", "2025 H2", "2026 H1", "2026 H2"]; fig, ax = K.figure("From the most changes in vLLM to the fourth place", "Share of all changes, by person, in percent", h=3.9, left=.06, right=.82, top=.8, bottom=.17); desc = []
     for co, col in (("Red Hat", B), ("Inferact", X), ("AMD", M), ("NVIDIA", G)):
         v = [float(next(r["by_person_pct"] for r in q if r["half"] == h and r["company"] == co)) for h in halves]; ax.plot(range(4), v, color=col, lw=2.6, marker="o", ms=7, mec="white"); ax.text(3.08, v[-1], f"{co} {v[-1]:.1f}%", va="center", fontsize=10.5, fontweight="bold"); desc.append(f"{co}: " + ", ".join(f"{x:.1f}" for x in v))
         if co == "Red Hat": ax.text(0, v[0] + .9, f"{v[0]:.1f}%", ha="center", fontsize=10.5, fontweight="bold")
@@ -75,12 +75,12 @@ def advantage():
     Q.advantage("charts/red-hat-advantage.svg", ME, "Red Hat", "Trust, money and a voice in open source, but no lead in speed")
 
 
-TIMELINE = [("rh9-ms-nm-found18", "Neural Magic starts at MIT", N), ("rh9-ms-deepsparse21", "Closed engine for processors", N), ("rh9-ms-nmvllm24", "Closed version of vLLM", N), ("vllm-m15", "Red Hat buys Neural Magic", M), ("vllm-m20", "Inference server on sale; llm-d starts", X), ("c213-ms-deepsparse-eol25", "Old engine ends", B),
-            ("rh9-ms-factory26", "One package with NVIDIA", M), ("f35-ms-cncf26", "llm-d goes to a foundation", X), ("rh9-ms-ibmcloud26", "By the token on IBM Cloud", M), ("rh9-ms-eus26", "First version with 18 months of care", G), ("c211-ms-llmd1", "llm-d 1.0", N), ("rh9-ms-rhai36", "Red Hat AI 3.6", N)]
+TIMELINE = [("rh9-ms-nm-found18", "Neural Magic starts at MIT", N), ("rh9-ms-deepsparse21", "Closed engine for processors", N), ("rh9-ms-nmvllm24", "Closed version of vLLM", N), ("vllm-m15", "Red Hat buys Neural Magic", X), ("vllm-m20", "Inference server on sale; llm-d starts", N), ("c213-ms-deepsparse-eol25", "Old engine ends", B),
+            ("rt9-ms-rhgitlab25", "Consulting data copied by strangers", B), ("rh9-ms-factory26", "One package with NVIDIA", X), ("f35-ms-cncf26", "llm-d goes to a foundation", X), ("rh9-ms-ibmcloud26", "By the token on IBM Cloud", M), ("rt9-ms-rhnpm26", "Malicious code in its public packages", B), ("rh9-ms-eus26", "First version with 18 months of care", N), ("c211-ms-llmd1", "llm-d 1.0", N), ("rh9-ms-rhai36", "Red Hat AI 3.6", N)]
 
 
 def timeline():
-    column_timeline("svg/redhat-timeline.svg", "From a closed engine for processors to care for an open one", "Blue: technology. Orange: business. Violet: open projects. Green: the promise of care.", "Timeline of Neural Magic and Red Hat's inference business from 2018 to December 2026.", TIMELINE, "Source: data/milestones.csv, with a link for each date, 2018 to 2026.")
+    column_timeline("svg/redhat-timeline.svg", "From a closed engine for processors to care for an open one", "Blue: product. Orange: money or a sale. Violet: another company or a foundation. Red: trouble or an end.", "Timeline of Neural Magic and Red Hat's inference business from 2018 to December 2026.", TIMELINE, "Source: data/milestones.csv, with a link for each date, 2018 to 2026.")
 
 
 if __name__ == "__main__":

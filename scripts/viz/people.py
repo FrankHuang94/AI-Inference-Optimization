@@ -16,7 +16,7 @@ nick = lambda n: n.split(" (")[0].replace("Approaching.AI", "Approaching.AI")
 def network():
     q = O.read("origin_edges.csv"); firms = {}
     for r in q: firms.setdefault(r["parent"], {})[r["company"]] = r["in_count_of_41"] == "yes"
-    col = {"UC Berkeley": N, "MIT": B, "Stanford": M, "Tsinghua": X, "Technion": C.INK2, "Carnegie Mellon": C.INK2, "Google": G, "Meta": C.WAIT}; use = {p for p, f in firms.items() if len(f) > 1}
+    col = {"UC Berkeley": N, "MIT": X, "Stanford": C.INK2, "Tsinghua": C.INK2, "Technion": C.INK2, "Carnegie Mellon": C.INK2, "Google": C.WAIT, "Meta": C.WAIT, "Intel": C.WAIT, "Uber": C.WAIT}; use = {p for p, f in firms.items() if len(f) > 1}
     if use != set(col): raise SystemExit(f"origin_edges.csv: origins with two or more firms have changed: {use ^ set(col)}")
     left = []
     for p in col:
@@ -28,12 +28,12 @@ def network():
                 edges.append((p, f, col[p]))
                 if f not in [i for i, *_ in right]: right.append((f, nick(f), C.INK2))
     c = Z.network("svg/people-network.svg", "A few laboratories and teams stand behind many firms", f"Schools and companies with two or more firms, and {len(right)} of the 41 firms on our pages", "; ".join(f"{p}: {', '.join(nick(f) for f, i in firms[p].items() if i)}" for p in col), [left, right], edges,
-                  "Source: university pages, company posts, papers and press, 2013 to 2026, data/calc/origin_edges.csv. Several lines to one firm: founders from several places. Weak cases included.", heads=("Where founders came from", "Their firm"), colw=[330, 250], boxh=28, gap=5)
+                  "Source: university pages, company posts, papers and press, 2013 to 2026, data/calc/origin_edges.csv. Several lines to one firm: people from several places. Weak cases included. Blue and violet: the two schools with five firms each. Dark gray: other schools. Pale: companies.", heads=("Where founders and leaders came from", "Their firm"), colw=[330, 250], boxh=28, gap=5)
     print("crossings", c)
 
 
 def boxes():
-    a, b = O.boxes(False), O.boxes(True); names = ["laboratory only", "both", "big company only", "neither"]; col = [N, X, G, C.WAIT]; H = 3.3; fig, ax = K.figure("Twenty of 41 have a founder from a laboratory", "Number of firms by origin of their founders", h=H, left=.2, right=.96, top=.68, bottom=.12)
+    a, b = O.boxes(False), O.boxes(True); names = ["laboratory only", "both", "big company only", "neither"]; col = [N, X, C.INK2, C.WAIT]; H = 3.3; fig, ax = K.figure(f"{a['laboratory only'] + a['both']} of 41 have a founder from a laboratory, {b['laboratory only'] + b['both']} with weak cases", "Number of firms by origin of their founders", h=H, left=.2, right=.96, top=.68, bottom=.12)
     for y, c, lab in ((1, a, "clear cases only"), (0, b, "with weak cases")):
         x = 0
         for n, k in zip(names, col):
@@ -44,7 +44,7 @@ def boxes():
 
 
 def berkeley():
-    items = [("2013", "AMPLab gives Databricks", N), ("2019", "RISELab gives Anyscale", N), ("2022, 2023", "Sky opens. First code of vLLM", N), ("Jun 2025", "A founder of Databricks gives $100M to an institute", M), ("Oct 2025, Jan 2026", "Lightspeed gives Sky $500,000, then leads Inferact's round", M), ("Sep 2026", "Berkeley owns shares of Databricks", G)]
+    items = [("2013", "AMPLab gives Databricks", N), ("2019", "RISELab gives Anyscale", N), ("2022, 2023", "Sky opens. First code of vLLM", N), ("Jun 2025", "A founder of Databricks gives $100M to an institute", M), ("Oct 2025, Jan 2026", "Lightspeed gives Sky $500,000, then leads Inferact's round with a16z", M), ("Sep 2026", "Berkeley owns shares of Databricks", G)]
     Z.strip("svg/people-berkeley.svg", "The money comes back", "Berkeley's laboratories and their firms", "; ".join(f"{a}: {b}" for a, b, _ in items), items, "Source: pages of the laboratories, Laude Institute, Databricks, Lightspeed and Inferact, 2013 to 2026, grades B to E.")
 
 
@@ -57,30 +57,30 @@ def gap():
 
 
 def values():
-    v = O.values(); lab = lambda o: o["founder_from_laboratory"] in ("yes", "weak"); rows = [("services, no laboratory", O.SERVICES, False, M), ("services, laboratory", O.SERVICES, True, N), ("tools, no laboratory", O.TOOLS, False, M), ("tools, laboratory", O.TOOLS, True, N)]; H = 4.6; fig, ax = K.figure("The laboratories lead among tools, and tools are worth less", "Last public value of a firm or price of its sale. Each step to the right multiplies", h=H, left=.23, right=.96, top=.83, bottom=.14); desc = []; count = 0
+    v = O.values(); lab = lambda o: o["founder_from_laboratory"] in ("yes", "weak"); rows = [("services, no laboratory", O.SERVICES, False, M), ("services, laboratory", O.SERVICES, True, N), ("tools, no laboratory", O.TOOLS, False, M), ("tools, laboratory", O.TOOLS, True, N)]; sold = next(float(r["price_usd_m"]) for r in K.rows("deals.csv") if r["deal_id"] == "h8-deal-amazon-decart26"); H = 4.6; fig, ax = K.figure("Services reach higher values than tools, with a laboratory or without", "Last public value of a firm or price of its sale. Each step to the right multiplies", h=H, left=.23, right=.96, top=.83, bottom=.14); desc = []; count = 0
     for i, (name, kinds, is_lab, c) in enumerate(reversed(rows)):
-        z = sorted((a, nick(o["name"])) for a, o in v.values() if o["group"] in kinds and lab(o) == is_lab); count += len(z); last = {}
+        z = sorted([(a, nick(o["name"])) for a, o in v.values() if o["group"] in kinds and lab(o) == is_lab] + ([(sold, "Decart's software (agreed)")] if name == "tools, laboratory" else [])); count += len(z); last = {}
         for a, n in z:
-            ax.scatter([a], [i], s=95, color=c, zorder=3, edgecolors="white")
+            weak = "Decart's" in n or n in ("Gimlet Labs", "Predibase", "Nunchux AI"); ax.scatter([a], [i], s=95, color="white" if weak else c, zorder=3, edgecolors=c if weak else "white", linewidths=2 if weak else 1)
         up = [-9] * 5
         for a, n in z:
             x = math.log10(a); w = .0265 * len(n) + .05; lane = next(k for k in range(5) if x - w > up[k])
             up[lane] = x + w; ax.annotate(n, (a, i), xytext=(0, [9, -19, 21, -31, 33][lane]), textcoords="offset points", ha="center", fontsize=8.8)
         desc.append(f"{name}: " + ", ".join(f"{n} {a / 1000:.2g} billion" for a, n in reversed(z)))
     ax.set_xscale("log"); ax.xaxis.set_minor_locator(K.matplotlib.ticker.NullLocator()); ax.set_xticks([100, 1000, 10000, 100000], [r"\$100 million", r"\$1 billion", r"\$10 billion", r"\$100 billion"]); ax.set_xlim(70, 500000); ax.set_yticks(range(4), [r[0] for r in reversed(rows)]); ax.set_ylim(-.75, 3.6); ax.grid(axis="y", visible=False)
-    K.save(fig, "charts/people-values.svg", f"Source: data/funding.csv and data/deals.csv, {count} firms with a public value, 2023 to 2026, grades A to E. Talks are left out. Databricks earns mostly with data, not with inference.", "Last public value by kind of product and origin", "; ".join(desc))
+    K.save(fig, "charts/people-values.svg", f"Source: data/funding.csv and data/deals.csv, {count} values, 2023 to 2026, grades A to E. Empty circle: a weak case, or a sale that is agreed and not closed (Decart's software, press). Talks are left out. Databricks earns mostly with data.", "Last public value by kind of product and origin", "; ".join(desc))
 
 
 def fates():
-    c = Counter(r["fate"] for r in O.read("breakthrough_people.csv")); names = [("A", "founded or helped to lead an inference firm", N), ("B", "works for a maker of models", X), ("C", "works for a very large company", G), ("D", "other firm or non-profit", C.WAIT), ("E", "university or institute only", M), ("F", "not found", C.GRID)]; items = [(n, c[k], col, str(c[k])) for k, n, col in names]
-    Z.bars("charts/people-fates.svg", f"A quarter of the {sum(c.values())} inventors went into firms that sell inference", "People named as solvers in the twelve breakthrough stories, 31 December 2026", items, "Source: public pages of December 2026, data/calc/breakthrough_people.csv, one place for each person, first match from top to bottom, our sorting.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.4)
+    c = Counter(r["fate"] for r in O.read("breakthrough_people.csv")); names = [("A", "founded or helped to lead an inference firm", N), ("B", "works for a maker of models", X), ("C", "works for a very large company", C.INK2), ("D", "other firm or non-profit", C.WAIT), ("E", "university or institute only", C.WAIT), ("F", "not found", C.GRID)]; items = [(n, c[k], col, str(c[k])) for k, n, col in names]
+    Z.bars("charts/people-fates.svg", f"A quarter of the {sum(c.values())} inventors went into firms that sell inference", "People named as solvers in the twelve breakthrough stories, 31 December 2026", items, "Source: public pages of December 2026, data/calc/breakthrough_people.csv, one place for each person, first match from top to bottom, our sorting. The first bar also counts firms that a person has left or sold.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.4)
 
 
 def seats():
     q = O.read("steering_seats.csv"); c = {}
     for r in q: c.setdefault(r["project"], Counter())[r["works_at"]] += 1
     print({k: dict(v) for k, v in c.items()})
-    rows = [("vLLM", "11 leads", [("Inferact 5", "", X), ("Red Hat 4", "", None), ("NVIDIA 1, Meta 1", "", None)]), ("SGLang", "18 who accept changes", [("RadixArk 8 or 9", "", X), ("Meta 4", "", None), ("NVIDIA, AMD and others", "", None)]), ("LMCache", "18 committers", [("Tensormesh 7", "", X), ("university 2, Intel 2", "", None), ("IBM, AMD, NVIDIA, RadixArk and others", "", None)]), ("Mooncake", "4 owners of the code", [("Approaching.AI 1", "", X), ("Alibaba Cloud 2", "", None), ("9#AISoft 1", "", None)])]
+    rows = [("vLLM", "11 leads", [("Inferact 5", "", X), ("Red Hat 4", "", None), ("NVIDIA 1, Meta 1", "", None)]), ("SGLang", "18 who drive merges", [("RadixArk 9", "", X), ("Meta 4", "", None), ("NVIDIA, AMD and others", "", None)]), ("LMCache", "18 committers", [("Tensormesh 7", "", X), ("university 2, Intel 2", "", None), ("IBM, AMD, NVIDIA, RadixArk and others", "", None)]), ("Mooncake", "4 owners of the code", [("Approaching.AI 1", "", X), ("Alibaba Cloud 2", "", None), ("9#AISoft 1", "", None)])]
     Z.grid("svg/people-seats.svg", "Rivals sit at the same table", "Who steers four open projects, and who pays them", "; ".join(f"{a}, {b}: " + ", ".join(p[0] for p in z) for a, b, z in rows), ("The firm built on it", "Second", "Others"), rows, "Source: member lists of the projects, 31 December 2026, data/calc/steering_seats.csv and maintainers_by_employer.csv. Employers by address, own pages or posts.", first=190)
 
 
