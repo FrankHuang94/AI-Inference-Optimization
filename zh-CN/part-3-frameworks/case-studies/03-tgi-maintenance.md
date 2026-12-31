@@ -65,7 +65,7 @@ Hugging Face 运营着大多数开放模型发布的地方。它靠企业为私�
 
 **图 3. 对新模型，自家引擎已不再提供。** 来源：Inference Endpoints 的目录，2026 年 12 月 30 日，我们的统计。
 
-这一年余下的时间延续了这一走向。路由器在 2026 年 11 月交给 OpenRouter，NVIDIA 已同意收购 Hugging Face（[Hugging Face 简介](../../../docs/part-4-companies/profiles/03-platforms.md)）。
+这一年余下的时间延续了这一走向。路由器在 2026 年 11 月交给 OpenRouter，NVIDIA 已同意收购 Hugging Face（[Hugging Face 简介](../../part-4-companies/profiles/03-platforms.md)）。
 
 | 测试 | 条件 | TGI 的结果 | 等级 |
 |---|---|---|---|

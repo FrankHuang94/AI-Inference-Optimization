@@ -107,47 +107,47 @@
 
 | 页 | 标题 | 回答什么 | 分钟 |
 |---|---|---|---|
-| 4.0 | [这个行业如何形成](../docs/part-4-companies/4.00-history.md)（英文） | 谁试过靠运行模型谋生，后来怎样了？ | 27 |
-| 4.1 | [市场地图与十二个类别简介](../docs/part-4-companies/4.01-market-map.md)（英文） | 从用户到芯片之间，谁卖什么，赚多少？ | 41 |
-| 4.2 | [公司数据库](../docs/part-4-companies/4.02-database.md)（英文） | 我们知道哪 278 家公司，了解多少？ | 5 |
-| 4.3.1 | [Baseten](../docs/part-4-companies/deep-dives/baseten.md)（英文） | 一家估值 260 亿至 300 亿美元的推理公司，拥有什么对手无法复制的东西？ | 15 |
-| 4.3.2 | [Fireworks AI](../docs/part-4-companies/deep-dives/fireworks-ai.md)（英文） | 两位知名客户在两周内离开，一家有自研引擎的公司会怎样？ | 16 |
-| 4.3.3 | [Together AI](../docs/part-4-companies/deep-dives/together-ai.md)（英文） | 在出租芯片的生意里，响亮的研究名声值多少？ | 15 |
-| 4.3.4 | [Modal](../docs/part-4-companies/deep-dives/modal.md)（英文） | 芯片按年卖，怎么按秒卖？ | 15 |
-| 4.3.5 | [fal](../docs/part-4-companies/deep-dives/fal.md)（英文） | 一家卖别人模型的店，自己拥有什么？ | 15 |
-| 4.3.6 | [DeepInfra](../docs/part-4-companies/deep-dives/deepinfra.md)（英文） | 三十个人能用自己的机器打赢价格战吗？ | 16 |
-| 4.3.7 | [Inferact（vLLM）](../docs/part-4-companies/deep-dives/inferact.md)（英文） | vLLM 背后的团队如何用免费的东西赚钱？ | 14 |
-| 4.3.8 | [RadixArk（SGLang）](../docs/part-4-companies/deep-dives/radixark.md)（英文） | SGLang 背后的团队为什么说引擎不是它的生意？ | 13 |
-| 4.3.9 | [Tensormesh（LMCache）](../docs/part-4-companies/deep-dives/tensormesh.md)（英文） | 会有人为存放模型笔记的货架付钱吗？ | 13 |
-| 4.3.10 | [Modular](../docs/part-4-companies/deep-dives/modular.md)（英文） | Qualcomm 花三十亿美元买到了什么？ | 15 |
-| 4.3.11 | [Gimlet Labs](../docs/part-4-companies/deep-dives/gimlet-labs.md)（英文） | 一个模型能同时在两家厂商的芯片上运行吗，划算吗？ | 12 |
-| 4.3.12 | [Anyscale](../docs/part-4-companies/deep-dives/anyscale.md)（英文） | 一家主导着广泛使用的免费程序的公司值多少？ | 14 |
-| 4.3.13 | [Red Hat](../docs/part-4-companies/deep-dives/red-hat.md)（英文） | 谁会为一个静止不动的免费引擎付钱？ | 13 |
-| 4.3.14 | [NVIDIA 的推理软件](../docs/part-4-companies/deep-dives/nvidia.md)（英文） | 芯片公司为什么把推理软件送出去？ | 15 |
-| 4.3.15 | [硅基流动（SiliconFlow）](../docs/part-4-companies/deep-dives/siliconflow.md)（英文） | 一家词元卖家的账本显示了什么？ | 16 |
-| 4.3.16 | [OpenRouter（外卡）](../docs/part-4-companies/deep-dives/openrouter.md)（英文） | 一家抽成 5.5% 的店，如何从下跌的价格中赚钱？ | 16 |
-| 4.4 | [三十五家公司短简介](../docs/part-4-companies/profiles/README.md)（英文） | 还有谁，从 Groq 到 VAST Data？ | 10 |
-| 4.4.1 | [以软件论芯片公司：八家短简介](../docs/part-4-companies/profiles/01-chip-makers.md)（英文） | 今天的模型有多少真能在每种芯片上运行，又由谁来干活？ | 15 |
-| 4.4.2 | [大型云与 GPU 云：六家短简介](../docs/part-4-companies/profiles/02-clouds.md)（英文） | 各家云用什么软件运行模型，开发者得到什么？ | 15 |
-| 4.4.3 | [平台与词元卖家：六家短简介](../docs/part-4-companies/profiles/03-platforms.md)（英文） | 当引擎、路由器和芯片都来自别人，卖家还拥有什么？ | 12 |
-| 4.4.4 | [智能体、网关与本地程序：五家短简介](../docs/part-4-companies/profiles/04-agents-gateways-local.md)（英文） | 谁在卖模型周围的部件：智能体工作的房间、通往许多模型的门、你自己电脑上的程序？ | 11 |
-| 4.4.5 | [图片、视频与语音：五家短简介](../docs/part-4-companies/profiles/05-media-and-voice.md)（英文） | 谁在卖模型做的图片、动态画面和声音，用什么软件？ | 10 |
-| 4.4.6 | [更小的模型、更快的内核、存放笔记的货架：五家短简介](../docs/part-4-companies/profiles/06-optimizers-and-stores.md)（英文） | 谁靠把模型变小、把芯片变快或把内存变大谋生？ | 10 |
-| 4.5.1 | [Baseten、Fireworks 与 Together](../docs/part-4-companies/comparisons/01-baseten-fireworks-together.md)（英文） | 三家托管商，一个市场：差别在哪里？ | 8 |
-| 4.5.2 | [Modal 与其他无服务器平台](../docs/part-4-companies/comparisons/02-serverless-platforms.md)（英文） | 为什么同样的小任务每月花 12 美元，或者 770 美元？ | 8 |
-| 4.5.3 | [vLLM 与 Inferact，SGLang 与 RadixArk](../docs/part-4-companies/comparisons/03-inferact-radixark.md)（英文） | 选 vLLM 还是 SGLang，背后的公司重要吗？ | 7 |
-| 4.5.4 | [私有引擎对开源引擎](../docs/part-4-companies/comparisons/04-private-vs-open-engines.md)（英文） | 谁更快，又是谁测的？ | 8 |
-| 4.5.5 | [fal 与其他图片和视频卖家](../docs/part-4-companies/comparisons/05-media-inference.md)（英文） | 六家店卖同样的模型。差别是什么？ | 8 |
-| 4.6.1 | [推理云的估值为何如此之高](../docs/part-4-companies/case-studies/01-valuations.md)（英文） | 要什么成真，一家托管商才值 300 亿美元？ | 9 |
-| 4.6.2 | [把开源引擎变成一家公司](../docs/part-4-companies/case-studies/02-open-source-to-company.md)（英文） | 更早的公司如何靠免费程序赚钱？ | 8 |
-| 4.6.3 | [编译器创业公司](../docs/part-4-companies/case-studies/03-compiler-startups.md)（英文） | 四家出售速度的公司，为什么最后都归了芯片公司？ | 9 |
-| 4.6.4 | [芯片公司为何收购推理软件公司](../docs/part-4-companies/case-studies/04-chip-makers-buy-software.md)（英文） | 买家自己给出了哪些理由？ | 7 |
-| 4.6.5 | [一场价格战](../docs/part-4-companies/case-studies/05-price-war.md)（英文） | 48 家卖家同时提供一个模型，会发生什么？ | 9 |
-| 4.6.6 | [一个客户搬进来，一个客户搬出去](../docs/part-4-companies/case-studies/06-in-house-and-out.md)（英文） | 什么时候自己运行模型才划算？ | 8 |
-| 4.6.7 | [丢掉的领先](../docs/part-4-companies/case-studies/07-lost-lead.md)（英文） | fal 为什么超过了 Replicate？ | 7 |
-| 4.7 | [大公司的自有团队](../docs/part-4-companies/4.07-in-house-teams.md)（英文） | 大型实验室自己运行什么，还买什么？ | 10 |
-| 4.8 | [交易](../docs/part-4-companies/4.08-deals.md)（英文） | 厂商被卖掉之后，产品会怎样？ | 12 |
-| 4.9 | [人物与渊源](../docs/part-4-companies/4.09-people-origins.md)（英文） | 这些公司背后站着哪些实验室？ | 11 |
+| 4.0 | [这个行业如何形成](part-4-companies/4.00-history.md) | 谁试过靠运行模型谋生，后来怎样了？ | 27 |
+| 4.1 | [市场地图与十二个类别简介](part-4-companies/4.01-market-map.md) | 从用户到芯片之间，谁卖什么，赚多少？ | 41 |
+| 4.2 | [公司数据库](part-4-companies/4.02-database.md) | 我们知道哪 278 家公司，了解多少？ | 5 |
+| 4.3.1 | [Baseten](part-4-companies/deep-dives/baseten.md) | 一家估值 260 亿至 300 亿美元的推理公司，拥有什么对手无法复制的东西？ | 15 |
+| 4.3.2 | [Fireworks AI](part-4-companies/deep-dives/fireworks-ai.md) | 两位知名客户在两周内离开，一家有自研引擎的公司会怎样？ | 16 |
+| 4.3.3 | [Together AI](part-4-companies/deep-dives/together-ai.md) | 在出租芯片的生意里，响亮的研究名声值多少？ | 15 |
+| 4.3.4 | [Modal](part-4-companies/deep-dives/modal.md) | 芯片按年卖，怎么按秒卖？ | 15 |
+| 4.3.5 | [fal](part-4-companies/deep-dives/fal.md) | 一家卖别人模型的店，自己拥有什么？ | 15 |
+| 4.3.6 | [DeepInfra](part-4-companies/deep-dives/deepinfra.md) | 三十个人能用自己的机器打赢价格战吗？ | 16 |
+| 4.3.7 | [Inferact（vLLM）](part-4-companies/deep-dives/inferact.md) | vLLM 背后的团队如何用免费的东西赚钱？ | 14 |
+| 4.3.8 | [RadixArk（SGLang）](part-4-companies/deep-dives/radixark.md) | SGLang 背后的团队为什么说引擎不是它的生意？ | 13 |
+| 4.3.9 | [Tensormesh（LMCache）](part-4-companies/deep-dives/tensormesh.md) | 会有人为存放模型笔记的货架付钱吗？ | 13 |
+| 4.3.10 | [Modular](part-4-companies/deep-dives/modular.md) | Qualcomm 花三十亿美元买到了什么？ | 15 |
+| 4.3.11 | [Gimlet Labs](part-4-companies/deep-dives/gimlet-labs.md) | 一个模型能同时在两家厂商的芯片上运行吗，划算吗？ | 12 |
+| 4.3.12 | [Anyscale](part-4-companies/deep-dives/anyscale.md) | 一家主导着广泛使用的免费程序的公司值多少？ | 14 |
+| 4.3.13 | [Red Hat](part-4-companies/deep-dives/red-hat.md) | 谁会为一个静止不动的免费引擎付钱？ | 13 |
+| 4.3.14 | [NVIDIA 的推理软件](part-4-companies/deep-dives/nvidia.md) | 芯片公司为什么把推理软件送出去？ | 15 |
+| 4.3.15 | [硅基流动（SiliconFlow）](part-4-companies/deep-dives/siliconflow.md) | 一家词元卖家的账本显示了什么？ | 16 |
+| 4.3.16 | [OpenRouter（外卡）](part-4-companies/deep-dives/openrouter.md) | 一家抽成 5.5% 的店，如何从下跌的价格中赚钱？ | 16 |
+| 4.4 | [三十五家公司短简介](part-4-companies/profiles/README.md) | 还有谁，从 Groq 到 VAST Data？ | 10 |
+| 4.4.1 | [以软件论芯片公司：八家短简介](part-4-companies/profiles/01-chip-makers.md) | 今天的模型有多少真能在每种芯片上运行，又由谁来干活？ | 15 |
+| 4.4.2 | [大型云与 GPU 云：六家短简介](part-4-companies/profiles/02-clouds.md) | 各家云用什么软件运行模型，开发者得到什么？ | 15 |
+| 4.4.3 | [平台与词元卖家：六家短简介](part-4-companies/profiles/03-platforms.md) | 当引擎、路由器和芯片都来自别人，卖家还拥有什么？ | 12 |
+| 4.4.4 | [智能体、网关与本地程序：五家短简介](part-4-companies/profiles/04-agents-gateways-local.md) | 谁在卖模型周围的部件：智能体工作的房间、通往许多模型的门、你自己电脑上的程序？ | 11 |
+| 4.4.5 | [图片、视频与语音：五家短简介](part-4-companies/profiles/05-media-and-voice.md) | 谁在卖模型做的图片、动态画面和声音，用什么软件？ | 10 |
+| 4.4.6 | [更小的模型、更快的内核、存放笔记的货架：五家短简介](part-4-companies/profiles/06-optimizers-and-stores.md) | 谁靠把模型变小、把芯片变快或把内存变大谋生？ | 10 |
+| 4.5.1 | [Baseten、Fireworks 与 Together](part-4-companies/comparisons/01-baseten-fireworks-together.md) | 三家托管商，一个市场：差别在哪里？ | 8 |
+| 4.5.2 | [Modal 与其他无服务器平台](part-4-companies/comparisons/02-serverless-platforms.md) | 为什么同样的小任务每月花 12 美元，或者 770 美元？ | 8 |
+| 4.5.3 | [vLLM 与 Inferact，SGLang 与 RadixArk](part-4-companies/comparisons/03-inferact-radixark.md) | 选 vLLM 还是 SGLang，背后的公司重要吗？ | 7 |
+| 4.5.4 | [私有引擎对开源引擎](part-4-companies/comparisons/04-private-vs-open-engines.md) | 谁更快，又是谁测的？ | 8 |
+| 4.5.5 | [fal 与其他图片和视频卖家](part-4-companies/comparisons/05-media-inference.md) | 六家店卖同样的模型。差别是什么？ | 8 |
+| 4.6.1 | [推理云的估值为何如此之高](part-4-companies/case-studies/01-valuations.md) | 要什么成真，一家托管商才值 300 亿美元？ | 9 |
+| 4.6.2 | [把开源引擎变成一家公司](part-4-companies/case-studies/02-open-source-to-company.md) | 更早的公司如何靠免费程序赚钱？ | 8 |
+| 4.6.3 | [编译器创业公司](part-4-companies/case-studies/03-compiler-startups.md) | 四家出售速度的公司，为什么最后都归了芯片公司？ | 9 |
+| 4.6.4 | [芯片公司为何收购推理软件公司](part-4-companies/case-studies/04-chip-makers-buy-software.md) | 买家自己给出了哪些理由？ | 7 |
+| 4.6.5 | [一场价格战](part-4-companies/case-studies/05-price-war.md) | 48 家卖家同时提供一个模型，会发生什么？ | 9 |
+| 4.6.6 | [一个客户搬进来，一个客户搬出去](part-4-companies/case-studies/06-in-house-and-out.md) | 什么时候自己运行模型才划算？ | 8 |
+| 4.6.7 | [丢掉的领先](part-4-companies/case-studies/07-lost-lead.md) | fal 为什么超过了 Replicate？ | 7 |
+| 4.7 | [大公司的自有团队](part-4-companies/4.07-in-house-teams.md) | 大型实验室自己运行什么，还买什么？ | 10 |
+| 4.8 | [交易](part-4-companies/4.08-deals.md) | 厂商被卖掉之后，产品会怎样？ | 12 |
+| 4.9 | [人物与渊源](part-4-companies/4.09-people-origins.md) | 这些公司背后站着哪些实验室？ | 11 |
 
 ## 第五部分：经济账
 
