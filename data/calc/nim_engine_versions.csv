@@ -1,0 +1,12 @@
+nim_version,engines,vllm_version,vllm_pypi_date,sglang_version,sglang_pypi_date,note
+2.0.1,vLLM,0.17.1,2026-03-11,,,archive notes 2.0.1 (Session 7)
+2.0.9,vLLM,0.25.1,2026-07-14,,,docs 2.0.9 release notes
+2.0.10,vLLM,0.26.0,2026-07-25,,,docs 2.0.10; first version whose offerings page says NIM and Feature Branch are at no charge
+2.0.11,vLLM,0.27.0,2026-08-10,,,docs 2.0.11
+2.0.12,vLLM,0.27.1,2026-08-11,,,docs 2.0.12
+2.0.13,vLLM,0.28.0,2026-08-26,,,docs 2.0.13
+2.1.4,vLLM; SGLang,0.30.0 and 0.31.0,2026-09-22,0.5.20,2026-09-18,docs 2.1.4; SGLang containers start here
+2.1.5,vLLM; SGLang,0.31.0,2026-10-05,0.5.21,2026-10-01,docs 2.1.5
+2.1.6,vLLM; SGLang,0.32.0,2026-10-18,0.5.22,2026-10-16,docs 2.1.6
+2.1.7,vLLM; SGLang,0.33.0,2026-11-02,0.5.23,2026-10-30,docs 2.1.7
+2.1.8,vLLM; SGLang,0.34.0,2026-11-16,0.5.23,2026-10-30,docs 2.1.8 (latest on 2026-12-31); upstream had vLLM 0.36.0 (2026-12-25) and SGLang 1.0.1 (2026-12-19)

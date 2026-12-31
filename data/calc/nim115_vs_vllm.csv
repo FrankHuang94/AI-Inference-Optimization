@@ -1,0 +1,43 @@
+nim_version,model,profile,engine,slower_pct_low,slower_pct_high,text
+1.15.2,Llama 3.1 8B Instruct,tensorrt_llm-b200-bf16-2-latency,tensorrt_llm,30,30,"~30% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 500/2K, 1K/1K"
+1.15.2,Llama 3.1 8B Instruct,tensorrt_llm-gh200_144gb-bf16-2-latency,tensorrt_llm,16,16,"~16% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 500/2K, 1K/1K"
+1.15.2,Llama 3.1 8B Instruct,tensorrt_llm-h100-bf16-2-latency,tensorrt_llm,18,18,"~18% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 500/2K, 1K/1K"
+1.15.2,Llama 3.1 8B Instruct,tensorrt_llm-b200-fp8-2-latency,tensorrt_llm,35,35,"~35% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 500/2K, 1K/1K"
+1.15.2,Llama 3.1 8B Instruct,tensorrt_llm-gh200_144gb-fp8-2-latency,tensorrt_llm,30,50,"30%-50% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 5K/500, 500/2K, 1K/1K"
+1.15.2,Llama 3.1 8B Instruct,tensorrt_llm-h100-fp8-2-latency,tensorrt_llm,20,20,"~20% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 500/2K, 1K/1K"
+1.15.2,Llama 3.1 8B Instruct,tensorrt_llm-h200_nvl-fp8-2-latency,tensorrt_llm,18,18,"~18% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 500/2K, 1K/1K"
+1.15.2,Llama 3.1 8B Instruct,tensorrt_llm-h200-fp8-2-latency,tensorrt_llm,25,25,"~25% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 500/2K, 1K/1K"
+1.15.2,Llama 3.1 8B Instruct,tensorrt_llm-b200-nvfp4-2-latency,tensorrt_llm,36,36,"~36% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 500/2K, 1K/1K"
+1.15.2,Llama 3.1 8B Instruct,tensorrt_llm-gb200-nvfp4-2-latency,tensorrt_llm,30,30,"~30% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 500/2K, 1K/1K"
+1.15.2,Llama 3.1 8B Instruct,tensorrt_llm-gb200-bf16-2-latency,tensorrt_llm,30,70,"30%-70% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 5K/500, 500/2K, 1K/1K"
+1.15.2,Llama 3.1 8B Instruct,tensorrt_llm-gb200-fp8-2-latency,tensorrt_llm,30,50,"30%-50% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 5K/500, 500/2K, 1K/1K"
+1.15.2,Llama 3.1 8B Instruct,tensorrt_llm-h100-fp8-1-throughput-lora-lora,tensorrt_llm,80,80,~80% throughput degradation compared to OSS vLLM at conc=200 for ISL/OSL 1K/1K
+1.15.2,Llama 3.1 8B Instruct,tensorrt_llm-a100-bf16-1-throughput-lora-lora,tensorrt_llm,55,55,~55% throughput degradation compared to OSS vLLM at conc=200 for ISL/OSL 1K/1K
+1.15.2,Llama 3.1 8B Instruct,vllm-gh200-144gb-bf16-2,vllm,20,20,~20% throughput degradation compared to OSS vLLM for all ISL/OSL
+1.15.2,Llama 3.1 8B Instruct,vllm-h200_nvl-bf16-2,vllm,50,50,~50% throughput degradation compared to OSS vLLM for all ISL/OSL
+1.15.1,Llama 3.1 70B Instruct,tensorrt_llm-a100_sxm4_40gb-bf16-8-latency,tensorrt_llm,18,18,"18% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 500/2K, 1K/1K"
+1.15.1,Llama 3.1 70B Instruct,tensorrt_llm-a100-bf16-8-latency,tensorrt_llm,19,19,"19% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 500/2K, 1K/1K"
+1.15.1,Llama 3.1 70B Instruct,tensorrt_llm-h100-bf16-8-latency,tensorrt_llm,21,21,"21% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 500/2k, 5k/500, 1k/1k"
+1.15.1,Llama 3.1 70B Instruct,tensorrt_llm-rtx6000_blackwell_sv-bf16-4-latency,tensorrt_llm,15,15,"15% throughput degradation compared to OS vLLM and 30% throughput degradation compared to version 1.13.1 at conc=100+ for ISL/OSL 500/2k, 5k/500, 1k/1k"
+1.15.1,Llama 3.1 70B Instruct,tensorrt_llm-b200-fp8-2-latency,tensorrt_llm,12,12,"12% throughput degradation compared to OS vLLM at conc=100+ for 1k/1k, and 40% throughput degradation compared to version 1.13.1 at conc=100+ for ISL/OSL 5k/500"
+1.15.1,Llama 3.1 70B Instruct,tensorrt_llm-h200_nvl-fp8-2-latency,tensorrt_llm,19,19,"19% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 500/2k, 1k/1k"
+1.15.1,Llama 3.1 70B Instruct,tensorrt_llm-b200-nvfp4-2-latency,tensorrt_llm,18,18,18% throughput degradation compared to OSS vLLM at conc=100+ for ISL/OSL 1k/1k
+1.15.1,Llama-3.3-Nemotron-Super-49B-v1.5,tensorrt_llm-gb200-bf16-2-latency,tensorrt_llm,22,22,22% throughput degradation compared to OSS vLLM at conc=100 for ISL/OSL 5k/500
+1.15.1,Llama-3.3-Nemotron-Super-49B-v1.5,tensorrt_llm-gh200_144gb-bf16-2-latency,tensorrt_llm,39,39,39% throughput degradation compared to OSS vLLM and 40% degradation compared to version 1.14 at conc=100 for ISL/OSL 5k/500
+1.15.1,Llama-3.3-Nemotron-Super-49B-v1.5,tensorrt_llm-b200-fp8-2-latency,tensorrt_llm,15,15,15% throughput and 148% Time To First Token (TTFT) performance degradation compared to OSS vLLM and 28% degradation compared to version 1.14 at conc=100 for ISL/OSL 5k/500
+1.15.1,Llama-3.3-Nemotron-Super-49B-v1.5,tensorrt_llm-gb200-fp8-2-latency,tensorrt_llm,59,59,"59% average throughput degradation compared to OSS vLLM at conc=100 for all ISL/OSL 5k/500, 500/2k, and 1k/1k"
+1.15.1,Llama-3.3-Nemotron-Super-49B-v1.5,tensorrt_llm-h200_nvl-fp8-2-latency,tensorrt_llm,25,25,25% throughput degradation compared to OSS vLLM at conc=100 for ISL/OSL 500/2k and 1k/1k
+1.15.1,Llama-3.3-Nemotron-Super-49B-v1.5,tensorrt_llm-h200-fp8-2-latency,tensorrt_llm,16,16,"16% average throughput degradation compared to OSS vLLM at conc=100 for all ISL/OSL 5k/500, 500/2k, and 1k/1k"
+1.15.1,Llama-3.3-Nemotron-Super-49B-v1.5,tensorrt_llm-gh200-nvfp4-1-throughput,tensorrt_llm,17,17,17% average throughput degradation compared to OSS vLLM at conc=100 for all ISL/OSL 500/2k and 1k/1k
+1.15.1,Llama 3.3 70B Instruct,tensorrt_llm-a100_sxm4_40gb-bf16-8-latency,tensorrt_llm,15,15,"~15% throughput degradation compared to vLLM at conc=100+ for ISL/OSL 500/2K, 1K/1K"
+1.15.1,Llama 3.3 70B Instruct,tensorrt_llm-a100-bf16-8-latency,tensorrt_llm,18,18,"~18% throughput degradation compared to vLLM at conc=100+ for ISL/OSL 500/2K, 1K/1K"
+1.15.1,Llama 3.3 70B Instruct,tensorrt_llm-b200-bf16-2-latency,tensorrt_llm,14,14,~14% throughput degradation compared to vLLM at conc=100+ for ISL/OSL 5K/500
+1.15.1,Llama 3.3 70B Instruct,tensorrt_llm-h100_nvl-bf16-8-latency,tensorrt_llm,19,19,~19% throughput degradation compared to vLLM at conc=100+ for ISL/OSL 5K/500
+1.15.1,Llama 3.3 70B Instruct,tensorrt_llm-h100-bf16-8-latency,tensorrt_llm,20,20,"~20% throughput degradation compared to vLLM at conc=100+ for ISL/OSL 500/2k, 1k/1k"
+1.15.1,Llama 3.3 70B Instruct,tensorrt_llm-h200_nvl-fp8-2-latency,tensorrt_llm,12,12,"~12% throughput degradation compared to vLLM at conc=100+ for ISL/OSL 500/2k, 1k/1k"
+1.15.1,Llama 3.3 70B Instruct,tensorrt_llm-h200-fp8-2-latency,tensorrt_llm,12,12,"~12% throughput degradation compared to vLLM at conc=100+ for ISL/OSL 5k/500, 1k/1k"
+1.15.1,Llama 3.3 70B Instruct,tensorrt_llm-gb200-nvfp4-2-latency,tensorrt_llm,40,40,"~40% throughput degradation compared to vLLM at conc=100+ for ISL/OSL 5k/500, 1k/1k"
+1.15.0,Llama-3.3-Nemotron-Super-49B-v1.5,vllm-a100_sxm4_40gb-bf16-8,vllm,10,10,10% throughput degradation compared to OSS vLLM at conc=250 for ISL/OSL 500/2K
+1.15.0,Llama-3.3-Nemotron-Super-49B-v1.5,vllm-a100-bf16-8,vllm,20,20,20% throughput degradation compared to OSS vLLM at conc=1 for ISL/OSL 5k/500
+1.15.0,Llama-3.3-Nemotron-Super-49B-v1.5,vllm-h100-bf16-8,vllm,13,13,13% throughput degradation compared to OSS vLLM at conc=1 for ISL/OSL 20k/2k
+1.15.0,Llama-3.3-Nemotron-Super-49B-v1.5,vllm-h100-fp8-8,vllm,22,22,22% throughput degradation compared to OSS vLLM at conc=1 for ISL/OSL=5k/500

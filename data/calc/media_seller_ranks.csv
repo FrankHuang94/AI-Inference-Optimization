@@ -8,18 +8,18 @@ deepinfra,picture,FLUX.2 [dev],5,9,4,6,own,0,2026-12-31,https://artificialanalys
 deepinfra,picture,FLUX.2 [klein] 4B,3,11,3,10,own,0,2026-12-31,https://artificialanalysis.ai/image/models,B,
 deepinfra,picture,FLUX.2 [klein] 9B,3,9,3,8,own,0,2026-12-31,https://artificialanalysis.ai/image/models,B,
 deepinfra,video,Wan 2.2 A14B,6,6,4,4,own,1,2026-12-31,https://artificialanalysis.ai/video/models,B,
-fal,picture,FLUX.1 [schnell],3,6,3,6,own,0,2026-12-31,https://artificialanalysis.ai/image/models,B,
-fal,picture,FLUX.2 [dev],6;7;8,9,5,6,own,2,2026-12-31,https://artificialanalysis.ai/image/models,B,
-fal,picture,FLUX.2 [klein] 4B,7,11,6,10,own,0,2026-12-31,https://artificialanalysis.ai/image/models,B,
-fal,picture,FLUX.2 [klein] 9B,5,9,5,8,own,0,2026-12-31,https://artificialanalysis.ai/image/models,B,
-fal,picture,Qwen Image,5,5,5,5,own,0,2026-12-31,https://artificialanalysis.ai/image/models,B,
-fal,picture,Z-Image Turbo,4,4,4,4,own,0,2026-12-31,https://artificialanalysis.ai/image/models,B,
-fal,video,LTX-2.3 Fast,4,5,4,5,partner,0,2026-12-31,https://artificialanalysis.ai/video/models,B,
-fal,video,LTX-2.3 Pro,4,5,4,5,partner,0,2026-12-31,https://artificialanalysis.ai/video/models,B,
-fal,video,MiniMax H3 (768p),9,9,7,7,partner,1,2026-12-31,https://artificialanalysis.ai/video/models,B,
-fal,video,Vidu Q3 Pro,3,4,3,4,partner,0,2026-12-31,https://artificialanalysis.ai/video/models,B,
-fal,video,Vidu Q3 Turbo,2,2,2,2,partner,0,2026-12-31,https://artificialanalysis.ai/video/models,B,
-fal,video,Wan 2.2 A14B,1;2;4,6,1,4,not labelled,2,2026-12-31,https://artificialanalysis.ai/video/models,B,
+fal,picture,FLUX.1 [schnell],3,6,3,6,own,0,2026-12-31,https://artificialanalysis.ai/image/models,B,"Marked ""serverless"" in the catalog of fal, 31 December 2026 (https://fal.ai/api/models)"
+fal,picture,FLUX.2 [dev],6;7;8,9,5,6,own,2,2026-12-31,https://artificialanalysis.ai/image/models,B,"Marked ""serverless"" in the catalog of fal, 31 December 2026 (https://fal.ai/api/models)"
+fal,picture,FLUX.2 [klein] 4B,7,11,6,10,own,0,2026-12-31,https://artificialanalysis.ai/image/models,B,"Marked ""serverless"" in the catalog of fal, 31 December 2026 (https://fal.ai/api/models)"
+fal,picture,FLUX.2 [klein] 9B,5,9,5,8,own,0,2026-12-31,https://artificialanalysis.ai/image/models,B,"Marked ""serverless"" in the catalog of fal, 31 December 2026 (https://fal.ai/api/models)"
+fal,picture,Qwen Image,5,5,5,5,own,0,2026-12-31,https://artificialanalysis.ai/image/models,B,"Marked ""serverless"" in the catalog of fal, 31 December 2026 (https://fal.ai/api/models)"
+fal,picture,Z-Image Turbo,4,4,4,4,own,0,2026-12-31,https://artificialanalysis.ai/image/models,B,"Marked ""serverless"" in the catalog of fal, 31 December 2026 (https://fal.ai/api/models)"
+fal,video,LTX-2.3 Fast,4,5,4,5,partner,0,2026-12-31,https://artificialanalysis.ai/video/models,B,23.4 seconds
+fal,video,LTX-2.3 Pro,4,5,4,5,partner,0,2026-12-31,https://artificialanalysis.ai/video/models,B,42.8 seconds
+fal,video,MiniMax H3 (768p),9,9,7,7,partner,1,2026-12-31,https://artificialanalysis.ai/video/models,B,"178.7 seconds on 31 December, 183 on 30 December; label Modified. Two sellers have two offers each"
+fal,video,Vidu Q3 Pro,3,4,3,4,partner,0,2026-12-31,https://artificialanalysis.ai/video/models,B,"99.37 seconds; the others took 95.0, 99.3 and 103.4. No time for the offer of the maker"
+fal,video,Vidu Q3 Turbo,2,2,2,2,partner,0,2026-12-31,https://artificialanalysis.ai/video/models,B,45.9 seconds against 39.8. No time for the offer of the maker
+fal,video,Wan 2.2 A14B,1;2;4,6,1,4,not labelled,2,2026-12-31,https://artificialanalysis.ai/video/models,B,"Three offers of fal: 77.0, 82.2 and 93.0 seconds; two carry the label Modified. Not in its catalog on 31 December 2026, so probably run by fal"
 lightricks,video,LTX-2.3 Fast,3,5,3,5,,0,2026-12-31,https://artificialanalysis.ai/video/models,B,
 lightricks,video,LTX-2.3 Pro,2,5,2,5,,0,2026-12-31,https://artificialanalysis.ai/video/models,B,
 machgen_ai,picture,FLUX.2 [dev],2,9,2,6,,1,2026-12-31,https://artificialanalysis.ai/image/models,B,

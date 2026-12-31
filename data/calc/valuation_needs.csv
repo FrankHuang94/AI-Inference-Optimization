@@ -1,6 +1,6 @@
-company,value_usd_m,run_rate_usd_m,value_in_five_years_usd_m,profit_needed_usd_m,sales_at_10_pct_usd_m,sales_at_20_pct_usd_m,sales_at_30_pct_usd_m,times_todays_sales_at_20_pct
-Fireworks AI,17500.0,1000.0,53406,2670,26703,13351,8901,13.4
-Modal,15750.0,1000.0,48065,2403,24033,12016,8011,12.0
-fal,16000.0,800.0,48828,2441,24414,12207,8138,15.3
-Together AI,8300.0,1200.0,25330,1266,12665,6332,4222,5.3
-Baseten,13000.0,600.0,39673,1984,19836,9918,6612,16.5
+company,round,value_usd_m,run_rate_usd_m,run_rate_of,value_in_five_years_usd_m,profit_needed_usd_m,sales_at_10_pct_usd_m,sales_at_20_pct_usd_m,sales_at_30_pct_usd_m,times_todays_sales_at_20_pct
+Fireworks AI,2026-07,17500.0,1000.0,July 2026,53406,2670,26703,13351,8901,13.4
+Modal,2026-10,15750.0,1000.0,October 2026,48065,2403,24033,12016,8011,12.0
+fal,2026-11,16000.0,800.0,2026 (earlier in the year),48828,2441,24414,12207,8138,15.3
+Together AI,2026-07,8300.0,1200.0,Quarter before July 2026,25330,1266,12665,6332,4222,5.3
+Baseten,2026-12,30000.0,600.0,end of 2026 Q1 (March),91553,4578,45776,22888,15259,

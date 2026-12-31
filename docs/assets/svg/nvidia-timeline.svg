@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 373" width="960" height="373" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Years of selling, then two years of giving away</title>
+<desc id="d">Timeline of NVIDIA&#x27;s inference software from 2006 to October 2026.</desc>
+<defs></defs>
+<rect width="960" height="373" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Years of selling, then two years of giving away</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: product. Orange: money. Green: opened or free. Violet: purchase. Red: own engine dropped.</text>
+<path d="M34.0,92.0 L34.0,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >8 Nov 2006</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >CUDA, a language for its chips</text>
+<circle cx="34.0" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >19 Jun 2016</text>
+<text x="50.0" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >TensorRT, a compiler for finished models</text>
+<circle cx="34.0" cy="184.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >12 Sep 2018</text>
+<text x="50.0" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >The server program later called Triton</text>
+<circle cx="34.0" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >9 Sep 2023</text>
+<text x="50.0" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >TensorRT-LLM, with a closed core</text>
+<circle cx="34.0" cy="277.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >18 Mar 2024</text>
+<text x="50.0" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >NIM: models and engines in a container, for</text>
+<text x="50.0" y="315.5" font-size="12.5" fill="#555555" text-anchor="start" >money</text>
+<path d="M335.3,92.0 L335.3,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >20 Nov 2024</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >$1.5B a year with software: the last figure</text>
+<circle cx="335.3" cy="137.5" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >30 Dec 2024</text>
+<text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Buys Run:ai for a reported $700M</text>
+<circle cx="335.3" cy="184.0" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >18 Mar 2025</text>
+<text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Dynamo appears, free</text>
+<circle cx="335.3" cy="230.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >22 Mar 2025</text>
+<text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >TensorRT-LLM fully open</text>
+<circle cx="335.3" cy="277.0" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >24 Dec 2025</text>
+<text x="351.3" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >License and team of Groq, $17B</text>
+<path d="M636.7,92.0 L636.7,282.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >30 Mar 2026</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >NIM drops its own engine for vLLM</text>
+<circle cx="636.7" cy="137.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Aug 2026</text>
+<text x="652.7" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >NIM free of charge</text>
+<circle cx="636.7" cy="184.0" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >2 Sep 2026</text>
+<text x="652.7" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Agrees to buy Hugging Face</text>
+<circle cx="636.7" cy="230.5" r="6" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >13 Oct 2026</text>
+<text x="652.7" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >Run:ai opened</text>
+<circle cx="636.7" cy="277.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >22 Oct 2026</text>
+<text x="652.7" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >Huang names $2,000 for each chip and</text>
+<text x="652.7" y="315.5" font-size="12.5" fill="#555555" text-anchor="start" >year, as an example</text>
+<text x="28.0" y="361.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv, data/deals.csv and data/revenue.csv; NVIDIA posts, documentation, code history and filings, 2006 to 2026.</text>
+</svg>

@@ -22,7 +22,7 @@ Yuan figures are converted at the rate of the day or the average of the year, by
 
 ## Founding story
 
-Yuan Jinhui left Microsoft's research lab in Beijing and started OneFlow in 2017, an open program for *training* large models. For four years it had no revenue, as Yuan [tells it](https://www.163.com/dy/article/IPT9ADAN0531M1CO.html). Then the team of 40 lived through four employers in one year. In spring 2023 a co-founder of the delivery firm Meituan took it into a new AI lab. The founder fell ill, and in June Meituan bought the lab. In August 35 of the 40 left with Yuan and began again.
+Yuan Jinhui left Microsoft's research lab in Beijing and started OneFlow in 2017, an open program for *training* large models. For four years it had no revenue, as Yuan [tells it](https://www.163.com/dy/article/IPT9ADAN0531M1CO.html). Then the team of 40 lived through four employers in one year. In spring 2023 a co-founder of the delivery firm Meituan took it into a new AI lab. The founder fell ill, and in June Meituan bought the lab. In August 35 of the 40 left with Yuan and began again. The prospectus adds a detail: the old company was in Yuan's hands again by then or soon after. In June 2026 SiliconFlow agreed to buy its inventions for 44.5 million yuan.
 
 The bet had turned round. Few would train models, and everybody would run them. The first product was software to run models faster. It sold badly, says Yuan, because Chinese customers hardly pay for software alone. So from May 2024 the company sold the computing as well.
 
@@ -81,7 +81,7 @@ OneDiff and BizyAir make picture models faster and easier to use. OneDiff has ha
 
 ## Independent performance evidence
 
-![Grid of a state institute's test in August 2026. DeepSeek V4 Pro: speed 1st of 7, calls that worked 98.3%, 6th of 7. Qwen3.5: 2nd of 3, 96.0%, 3rd. GLM-5.1: 2nd of 4, 99.9%, shared 1st. Kimi K2.6: 5th of 5, 99.9%, shared 2nd.](../../assets/svg/siliconflow-caict.svg)
+![Grid of a state institute's test in August 2026. DeepSeek V4 Pro: speed 1st of 7, calls that worked 98.3%, 6th of 7. Qwen3.5: 2nd of 3, 96.0%, 3rd. GLM-5.1: 2nd of 4, 99.9%, shared 1st. Kimi K2.6: 5th of 5, 99.9%, shared 3rd.](../../assets/svg/siliconflow-caict.svg)
 
 **Figure 7. First with one model, last with another.** Source: [CAICT](https://www.caict.ac.cn/kxyj/qwfb/ztbg/202610/P020261023366841562136.pdf), an institute under China's industry ministry, October 2026, grade A.
 

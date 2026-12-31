@@ -1,6 +1,6 @@
 # fal
 
-**Type:** company deep dive 4.3.5 · **Checked:** 2026-12-30 · **Group:** media inference · **Sources:** company posts and prices, four interviews with the founders (most of them on the channels of investors), makers' price pages, one outside test, press on money · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.5 · **Checked:** 2026-12-30 · **Group:** media inference · **Sources:** company posts and prices, four interviews with the founders (most of them on the channels of investors), makers' price pages, two outside tests, press on money · **Reading time:** 9 minutes
 
 ## Snapshot
 
@@ -37,7 +37,7 @@ They also turned down text. ["Hosting language models is not a good business"](h
 
 **Figure 2. A slow engine costs fal, not the customer.** Source: fal.ai, December 2026.
 
-Some models are not run by fal at all. Its documents call them "Partner API" and say that partners host them. How much of the revenue comes from them is the largest gap on this page.
+Some models are not run by fal at all. Its documents call them "Partner API" and say that partners host them. By our count of its [catalog](https://fal.ai/api/models), 249 of 313 offers for clips are of this kind, and 200 of 558 for pictures (31 December 2026). How much of the revenue comes from them is the largest gap on this page.
 
 ## Software stack
 
@@ -73,21 +73,23 @@ fal gives away [FlashPack](https://github.com/fal-ai/flashpack), a fast loader f
 
 ## Independent performance evidence
 
-The best neutral test that we found is by [Artificial Analysis](https://artificialanalysis.ai/video/models). It measures six models that fal sells (31 December 2026, our count in `data/calc/fal_ranks.csv`, grade B). But fal's own [catalog](https://fal.ai/api/models?keywords=minimax%20h3) marks five of the six as "proxy". We read that as run by a partner:
+The best neutral tests that we found are by Artificial Analysis, for [clips](https://artificialanalysis.ai/video/models) and for [pictures](https://artificialanalysis.ai/image/models). They time twelve models that fal sells (31 December 2026, our count in `data/calc/media_seller_ranks.csv`, grade B). fal's own [catalog](https://fal.ai/api/models?keywords=minimax%20h3) shows who runs each one. We read "serverless" as fal and "proxy" as a partner:
 
-| Model | fal's place for speed | Run by |
+| Model | fal's place for speed among the sellers | Run by |
 |---|---|---|
-| Wan 2.2 | 1st, 2nd and 4th of 6, with three versions | Not in the catalog; two versions are shortened, so probably fal |
-| Vidu Q3 Pro | 3rd of 4, all four within 9 seconds | A partner |
-| Vidu Q3 Turbo | 2nd of 2 | A partner |
-| LTX-2.3 Fast and Pro | 4th of 5, both | A partner |
-| MiniMax H3 | Last of 9 | A partner |
+| Clips: Wan 2.2 | 1st of 4 | Not in the catalog, probably fal |
+| Pictures: FLUX.1 schnell | 3rd of 6 | fal |
+| Pictures: FLUX.2 dev, klein 9B, klein 4B | 5th of 6, 5th of 8, 6th of 10 | fal |
+| Pictures: Qwen Image, Z-Image Turbo | Last of 5, last of 4 | fal |
+| Clips: Vidu Q3 Pro and Turbo | 3rd of 4, last of 2 | A partner |
+| Clips: LTX-2.3 Fast and Pro | 4th of 5, both | A partner |
+| Clips: MiniMax H3 | Last of 7 | A partner |
 
-So only the first line says something about fal's own engine. fal's own version of H3, H3 Max, has not been measured there.
+**With open models that it runs itself fal is first once and in the back half five times out of seven.** The test sends one request at a time. It says nothing about many users at once. fal's own version of H3, H3 Max, has not been measured there.
 
-![Bar chart of seconds for a clip of 5 seconds of MiniMax H3. H3 Max: under 3 by fal's own figure, 23.5 through Runware. H3 as published: 111 at its maker, 4 at MachGen. Listed as shortened: 4 at Nunchux, 183 at fal, where a partner runs it.](../../assets/charts/fal-clip.svg)
+![Bar chart of seconds for a clip of 5 seconds of MiniMax H3. H3 Max: under 3 by fal's own figure, 23.5 through Runware. H3 as published: 111 at its maker, 4 at MachGen. Labeled as modified: 4 at Nunchux, 183 at fal, where a partner runs it.](../../assets/charts/fal-clip.svg)
 
-**Figure 5. H3 bought at fal is the slowest of nine offers, although the site lists it as shortened.** Two far smaller companies are first. Source: Artificial Analysis, 30 December 2026, grade B; Runware's example run and fal's own figure, grade D.
+**Figure 5. H3 bought at fal is the slowest of nine offers.** Two far smaller companies are first. Source: Artificial Analysis, 30 December 2026, grade B; Runware's example run and fal's own figure, grade D. The site labels an offer "modified" if it is a faster version, or if one setting of the test is missing or has no effect.
 
 **Quality of H3 Max.** fal wrote in August 2026 that it ranked first in two outside votes. On the site's newer list of December it is 13th, level with the original within the error (grade B).
 
@@ -143,7 +145,7 @@ For a resold model the whole price may count as revenue, while most of it goes o
 
 ## Compute
 
-fal rents. In late 2025 it worked with [about 35 data centers](https://sequoiacap.com/podcast/the-rise-of-generative-media-fals-bet-on-video-infrastructure-and-speed). In summer 2026 it had to limit customers, because machines were missing (its chief executive, relayed by the press, grade E). In November The Information reported, [relayed here](https://www.itiger.com/news/1154829327), that fal has begun to buy NVIDIA chips and wants to pay with debt. The number is not known.
+fal rents. The list of suppliers that see customers' data, [read through an index](https://thirdpartyindex.com/vendors/fal), names Amazon, Google Cloud, Crusoe and Lambda. In late 2025 it worked with [about 35 data centers](https://sequoiacap.com/podcast/the-rise-of-generative-media-fals-bet-on-video-infrastructure-and-speed). In summer 2026 it had to limit customers, because machines were missing (its chief executive, relayed by the press, grade E). In November The Information reported, [relayed here](https://www.itiger.com/news/1154829327), that fal has begun to buy NVIDIA chips and wants to pay with debt. The number is not known.
 
 ## Competitors
 
@@ -154,19 +156,21 @@ fal rents. In late 2025 it worked with [about 35 data centers](https://sequoiaca
 | The makers themselves | Lower or equal prices | One contract for all |
 | Routers such as Lumenfall | Switch sellers by themselves | One seller fewer in the chain |
 
-**One rival leaves.** Together AI ends all its picture and video models on 4 January 2027.
+**One rival leaves.** Together AI ends all its picture and video models on 4 January 2027. On 31 December 2026 its shop already offered none.
+
+The shops for clips and pictures side by side are on [a page of their own](../comparisons/05-media-inference.md).
 
 **Risks of the trade.** In September 2025 three film studios [sued](https://storage.courtlistener.com/recap/gov.uscourts.cacd.987146/gov.uscourts.cacd.987146.60.0.pdf) the companies behind MiniMax's video tool Hailuo. By the defense's paper of June 2026 the case is open against two of them. It is older than H3, on which fal builds its H3 Max. We found no suit that names fal. In December 2026 researchers found [files made to attack](https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/) the way a media host loads its users' add-ons. They think that fal was the target. No break-in is reported.
 
 ## Advantage test
 
-![Bar chart of nine scores from 0 to 5. Capital, neutrality, talent, customers and chips score 3. Open source, lock-in and speed score 2. Data scores 1.](../../assets/charts/fal-advantage.svg)
+![Bar chart of nine scores from 0 to 5. Capital, neutrality, talent, customers and chips score 3. Open source and lock-in score 2. Speed and data score 1.](../../assets/charts/fal-advantage.svg)
 
 **Figure 9. Good marks, no top mark.** Source: this repo's judgment, December 2026, by [one written rule](../../reference/evidence-rules.md#the-advantage-test-on-company-pages); evidence in `data/calc/advantage_scores.csv`.
 
 | Factor | Score | What set the score |
 |---|---|---|
-| Speed or cost lead | 2 | First on Wan 2.2; its other measured offers are run by partners; its own H3 Max is not measured |
+| Speed or cost lead | 1 | First with one open model, in the back half with five of the seven that it runs; dearest of six sellers for closed models; H3 Max is not measured |
 | Workflow lock-in | 2 | Wide range, easy to swap |
 | Influence over open source | 2 | One useful tool |
 | Access to chips | 3 | Many landlords, first chips of its own |

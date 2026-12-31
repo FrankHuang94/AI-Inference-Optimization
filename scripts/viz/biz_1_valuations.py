@@ -1,4 +1,4 @@
-"""Pictures for business case 4.6.1, the high values of inference clouds. Data: data/calc/valuation_multiples.csv, valuation_growth.csv, valuation_needs.csv, valuation_listed.csv."""
+"""Pictures for business case 4.6.1, the high values of inference clouds. Data: data/funding.csv; data/calc/valuation_multiples.csv, valuation_growth.csv, valuation_needs.csv, valuation_totals.csv, valuation_listed.csv, profile_facts.csv."""
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
@@ -36,5 +36,42 @@ def growth():
     K.save(fig, "charts/value-growth.svg", "Source: data/calc/valuation_growth.csv, from the first and the last pair of each company. The line marks 1, no change; bars to its left mean less than before. Scale: each step to the right multiplies.", "Growth in value taken apart", "; ".join(alt))
 
 
+def values():
+    ids = {"fireworks_ai": "Fireworks AI", "modal": "Modal", "fal": "fal", "together_ai": "Together AI", "baseten": "Baseten"}; H = 4.7; alt = []
+    fig, ax = K.figure("From $15 billion to $88 billion in one year".replace("$", "\\$"), "Value of each host after its funding rounds. Each step on the scale is ten times the one before", h=H, left=.08, right=.79, bottom=.13, top=.84)
+    for k, c in ids.items():
+        z = sorted((r for r in K.rows("funding.csv") if r["company_id"] == k and r["valuation_usd_m"] and r["status"] != "reported" and r["date"] >= "2023-06"), key=lambda r: r["date"]); m, col = MARK[c]; x = [int(r["date"][:4]) + (int(r["date"][5:7]) - 1) / 12 for r in z]; y = [float(r["valuation_usd_m"]) / 1000 for r in z]
+        ax.plot(x, y, color=col, lw=2, zorder=2); ax.scatter(x, y, marker=m, color=col, s=80, edgecolors="white", linewidths=1.2, zorder=3); alt.append(f"{c}: " + ", ".join(f"{K.MONTH(r['date'][:7])} {float(r['valuation_usd_m']) / 1000:.3g} billion" for r in z))
+        at = {"Baseten": 34, "Fireworks AI": 21, "fal": 13.4, "Modal": 8.6, "Together AI": 5.5}[c]; ax.scatter([2027.12], [at], marker=m, color=col, s=70, clip_on=False, zorder=4); ax.text(2027.2, at, esc(f"{c} ${y[-1]:.3g}B"), va="center", fontsize=10, fontweight="bold", color=C.INK)
+    ax.set_yscale("log"); ax.set_ylim(.07, 60); ax.set_yticks([.1, 1, 10], [esc("$100M"), esc("$1B"), esc("$10B")]); ax.yaxis.set_minor_locator(K.matplotlib.ticker.NullLocator()); ax.set_xlim(2024, 2027.0); ax.set_xticks([2024, 2025, 2026], ["Jan 2024", "Jan 2025", "Jan 2026"]); ax.grid(axis="x", visible=False)
+    K.save(fig, "charts/value-rounds.svg", "Source: data/funding.csv, company posts and press, grades C to E. Only rounds that were closed or announced; talks are left out. A value is the price of the newest shares times all shares.", "Value of five hosts after each round", "; ".join(alt))
+
+
+def listed():
+    q = {r["ticker"]: r for r in calc("valuation_listed.csv")}; t = {r["what"]: float(r["usd_m"]) for r in calc("valuation_totals.csv")}; host = t["value for one dollar of run rate at those rounds"]
+    items = [(f"{q[k]['company']}: {n}", float(q[k]["enterprise_value_to_last_quarter_x4"]), c) for k, n, c in (("NET", "network, owns Replicate", N), ("CBRS", "chips and a cloud", M), ("SNOW", "software for data", N), ("DDOG", "software for monitoring", N), ("NBIS", "rents out chips", M), ("DOCN", "small cloud", M), ("CRWV", "rents out chips", M))] + [("The five hosts, private rounds", host, G)]
+    items = [(a, v, c, f"{v:.1f}") for a, v, c in sorted(items, key=lambda r: -r[1])]
+    Z.bars("charts/value-listed.svg", "Investors price the five hosts like software, not like chip rental", "Dollars paid for one dollar of yearly sales. Green: hosts. Blue: software and networks. Orange: chips and clouds", items,
+           "Source: company reports for the quarter to September or October 2026 (grade A), share prices of 30 December 2026, our division: all shares plus debt minus cash, by four times the last quarter. Hosts: their last rounds with known sales.", "; ".join(f"{a} {v:.1f}" for a, v, *_ in items), left=.36)
+
+
+def dollar():
+    v = {r["label"]: float(r["value"]) for r in Z.facts("coreweave", "dollar")}; s = v["sales"]; p = lambda k: round(100 * v[k] / s)
+    wear, rest, left, debt = p("wear of chips and machines"), p("everything else it costs to run"), p("left before interest"), p("interest on loans")
+    Z.share("charts/value-dollar.svg", f"Chips that wear out take {wear} cents of each dollar at CoreWeave", f"One dollar of sales in cents, third quarter of 2026. Interest on its loans takes {debt} cents more, so it loses money", [("One dollar", [("wear of chips and machines", wear, M), ("everything else it costs to run", rest, C.WAIT), ("left before interest", left, G)])],
+            "Source: CoreWeave, results of the third quarter of 2026, copy of the release, grade D; our division by sales of $3,661 million.", f"Wear {wear} cents, everything else {rest}, left before interest {left}; interest {debt}", left=.12, small=.04)
+
+
+def needs():
+    q = calc("valuation_needs.csv"); H = 4.1; fig, ax = K.figure("What five more years must bring", "Yearly sales in billions of dollars that would give the investors of the newest round 25% a year", h=H, left=.24, right=.95, bottom=.14, top=.74); alt = []; q = sorted(q, key=lambda r: float(r["sales_at_20_pct_usd_m"])); n = len(q)
+    for i, r in enumerate(q):
+        lo, mid, hi, now = (float(r[k]) / 1000 for k in ("sales_at_30_pct_usd_m", "sales_at_20_pct_usd_m", "sales_at_10_pct_usd_m", "run_rate_usd_m"))
+        ax.plot([lo, hi], [i, i], color=C.TINT[M], lw=13, solid_capstyle="round", zorder=1); ax.scatter([mid], [i], s=110, color=M, zorder=3); ax.scatter([now], [i], s=90, color=G, marker="s", zorder=3); ax.text(mid, i + .27, f"{mid:.1f}", ha="center", fontweight="bold", fontsize=10); ax.text(now, i + .27, f"{now:g}", ha="center", fontweight="bold", fontsize=10)
+        alt.append(f"{r['company']}, round of {K.MONTH(r['round'])}: last known run rate {now:g} billion, needed {mid:.1f} billion at a margin of 20 percent, {lo:.1f} at 30 and {hi:.1f} at 10")
+    ax.set_yticks(range(n), [f"{r['company']}, {K.MONTH(r['round'])}" for r in q]); ax.set_ylim(-.5, n - .35); ax.set_xscale("log"); ax.set_xlim(.45, 70); ax.set_xticks([.5, 1, 2, 5, 10, 20, 50], ["0.5", "1", "2", "5", "10", "20", "50"]); ax.xaxis.set_minor_locator(K.matplotlib.ticker.NullLocator()); ax.grid(axis="y", visible=False)
+    L = K.plt.Line2D; fig.legend(handles=[L([], [], marker="s", color=G, ls="", ms=8, label="last known run rate"), L([], [], marker="o", color=M, ls="", ms=9, label="needed at a margin of 20%"), L([], [], color=C.TINT[M], lw=9, label="between 30% and 10%")], loc="upper left", bbox_to_anchor=(.02, .845), ncols=3, fontsize=10)
+    K.save(fig, "charts/value-needs.svg", "Source: our model, scripts/calc/valuations.py: value times 3.05, worth 20 times its operating profit in five years, no new shares. A calculation, no forecast. Baseten's run rate is of March 2026.", "Sales needed in five years for a return of 25 percent a year", "; ".join(alt))
+
+
 if __name__ == "__main__":
-    multiples(); growth()
+    values(); multiples(); growth(); listed(); dollar(); needs()

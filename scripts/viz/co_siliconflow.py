@@ -82,7 +82,9 @@ def timeline():
                     "Source: data/milestones.csv and data/funding.csv; prospectus, company posts and press, 2017 to 2026.")
 
 
-TIMELINE = []
+TIMELINE = [("sf9-ms-oneflow17", "OneFlow, a program for training large models", N), ("h8-deal-lightyear-oneflow23", "A co-founder of Meituan takes the team into an AI lab", X), ("sf9-ms-founded23", "The team starts again as SiliconFlow", X), ("sf9-ms-tokens24", "Sells tokens as well as software", N), ("di8-fund-sf-prea", "Series Pre-A, $10.5M", M),
+            ("sf9-ms-r1ascend25", "DeepSeek R1 on Huawei's chips", N), ("sf9-ms-overload25", "Too many users: 30 requests an hour each", B), ("c210-ms-cm384-25", "Paper with Huawei on 384 linked chips", N), ("sf9-ms-abroad25", "Opens a service abroad", N), ("di8-fund-sf-b", "Series B, $76.5M at $738M", M),
+            ("di8-ms-sf-prospectus", "Files for the stock exchange in Hong Kong", M), ("sf9-ms-sf-contract26", "Leases computing for 60 months, 3.5 billion yuan", M), ("fund_siliconflow_2026-09-22_37", "State funds and China Mobile's fund join", X), ("sf9-ms-sf-attack26", "Attack; customers' keys are replaced", B)]
 
 if __name__ == "__main__":
     doors(); revenue(); stack(); ascend(); computing(); margins(); caict()

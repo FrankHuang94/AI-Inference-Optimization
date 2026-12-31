@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 464" width="960" height="464" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Closed at the base, open in the middle, and engines from others</title>
+<desc id="d">From others: vLLM and SGLang inside NIM. Open source: Dynamo, NIXL, TensorRT-LLM, Model Optimizer, Run:ai, Slurm. Closed: CUDA tools, TensorRT, cuDNN, 9,330 kernels, the software for Groq chips.</desc>
+<defs></defs>
+<rect width="960" height="464" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Closed at the base, open in the middle, and engines from others</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >What NVIDIA&#x27;s software for running models is made of</text>
+<rect x="28.0" y="80.0" width="904.0" height="40.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="480.0" y="104.5" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Customers: clouds, hosts and companies with NVIDIA chips</text>
+<rect x="28.0" y="132.0" width="904.0" height="72.2" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.5" ></rect>
+<text x="44.0" y="164.1" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >From others</text>
+<text x="44.0" y="182.1" font-size="12" fill="#555555" text-anchor="start" >open engines</text>
+<rect x="182.0" y="144.0" width="366.5" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="365.2" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >vLLM</text>
+<text x="365.2" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >in NIM since the first version</text>
+<rect x="557.5" y="144.0" width="366.5" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="740.8" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >SGLang</text>
+<text x="740.8" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >in NIM again since version 2.1</text>
+<rect x="28.0" y="216.2" width="904.0" height="88.1" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<text x="44.0" y="248.2" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Open source</text>
+<text x="44.0" y="266.2" font-size="12" fill="#555555" text-anchor="start" >NVIDIA&#x27;s own, free</text>
+<text x="44.0" y="282.1" font-size="12" fill="#555555" text-anchor="start" >license</text>
+<rect x="182.0" y="228.2" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="271.4" y="246.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Dynamo, NIXL</text>
+<text x="271.4" y="265.9" font-size="12" fill="#555555" text-anchor="middle" >spread work over servers,</text>
+<text x="271.4" y="281.8" font-size="12" fill="#555555" text-anchor="middle" >move data</text>
+<rect x="369.8" y="228.2" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="459.1" y="246.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >TensorRT-LLM</text>
+<text x="459.1" y="265.9" font-size="12" fill="#555555" text-anchor="middle" >own engine; its kernels are</text>
+<text x="459.1" y="281.8" font-size="12" fill="#555555" text-anchor="middle" >closed</text>
+<rect x="557.5" y="228.2" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="646.9" y="254.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Model Optimizer</text>
+<text x="646.9" y="273.9" font-size="12" fill="#555555" text-anchor="middle" >makes models smaller</text>
+<rect x="745.2" y="228.2" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="834.6" y="254.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Run:ai, Slurm</text>
+<text x="834.6" y="273.9" font-size="12" fill="#555555" text-anchor="middle" >share chips, plan jobs</text>
+<rect x="28.0" y="316.3" width="904.0" height="88.1" rx="8" fill="#fce1e1" stroke="#ec4647" stroke-width="1.5" ></rect>
+<text x="44.0" y="356.3" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Closed</text>
+<text x="44.0" y="374.3" font-size="12" fill="#555555" text-anchor="start" >for NVIDIA chips only</text>
+<rect x="182.0" y="328.3" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#ec4647" stroke-width="1.6" ></rect>
+<text x="271.4" y="354.7" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >CUDA tools</text>
+<text x="271.4" y="374.0" font-size="12" fill="#555555" text-anchor="middle" >language and drivers</text>
+<rect x="369.8" y="328.3" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#ec4647" stroke-width="1.6" ></rect>
+<text x="459.1" y="354.7" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >TensorRT, cuDNN</text>
+<text x="459.1" y="374.0" font-size="12" fill="#555555" text-anchor="middle" >compiler and kernels</text>
+<rect x="557.5" y="328.3" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#ec4647" stroke-width="1.6" ></rect>
+<text x="646.9" y="346.7" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >9,330 kernels</text>
+<text x="646.9" y="366.0" font-size="12" fill="#555555" text-anchor="middle" >compiled, inside</text>
+<text x="646.9" y="381.9" font-size="12" fill="#555555" text-anchor="middle" >TensorRT-LLM</text>
+<rect x="745.2" y="328.3" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#ec4647" stroke-width="1.6" ></rect>
+<text x="834.6" y="354.7" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Groq software</text>
+<text x="834.6" y="374.0" font-size="12" fill="#555555" text-anchor="middle" >compiler and runtime</text>
+<text x="28.0" y="452.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: licenses and release notes of the programs, December 2026.</text>
+</svg>

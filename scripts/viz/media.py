@@ -141,8 +141,8 @@ def case():
 
 def hosts():
     b = lambda k: K.bench("c214-bm-aa-h3-" + k)
-    CC.hbars("charts/media-hosts.svg", "One open model, and waits from 4 seconds to 3 minutes", "Seconds for a 5-second clip. MiniMax H3, by seller", [("Nunchux, Turbo version", b("nunchux-turbo"), C.GOOD), ("MachGen", b("machgen"), C.GOOD), ("MiniMax, the maker", b("minimax"), C.WAIT), ("fal, its H3, listed as shortened", b("fal"), C.BAD)],
-             "Source: Artificial Analysis, medians of three days, 30 December 2026, grade B: chips not known. Nunchux and fal are listed as shortened versions. Quality of each is not tested.", fmt="{:.0f} s", left=.31, h=3.6)
+    CC.hbars("charts/media-hosts.svg", "One open model, and waits from 4 seconds to 3 minutes", "Seconds for a 5-second clip. MiniMax H3, by seller", [("Nunchux, Turbo version", b("nunchux-turbo"), C.GOOD), ("MachGen", b("machgen"), C.GOOD), ("MiniMax, the maker", b("minimax"), C.WAIT), ("fal, its H3, labeled as modified", b("fal"), C.BAD)],
+             "Source: Artificial Analysis, medians of three days, 30 December 2026, grade B: chips not known. Nunchux and fal carry the label \"modified\". Quality of each is not tested.", fmt="{:.0f} s", left=.31, h=3.6)
 
 
 def adoption():

@@ -69,7 +69,7 @@ def rounds():
 
 
 def clip():
-    b = lambda i: float(K.bench(i)); t = [("H3 Max, fal's own figure", 3.0, C.TINT[M], "under 3"), ("H3 at Nunchux, listed as shortened", b("c214-bm-aa-h3-nunchux-turbo"), C.WAIT, None), ("H3 at MachGen, listed as published", b("c214-bm-aa-h3-machgen"), C.WAIT, None), ("H3 Max bought through Runware", b("fal8-bm-runware-h3max"), M, None), ("H3 at its maker", b("c214-bm-aa-h3-minimax"), C.WAIT, None), ("H3 at fal, run by a partner", b("c214-bm-aa-h3-fal"), M, None)]
+    b = lambda i: float(K.bench(i)); t = [("H3 Max, fal's own figure", 3.0, C.TINT[M], "under 3"), ("H3 at Nunchux, labeled as modified", b("c214-bm-aa-h3-nunchux-turbo"), C.WAIT, None), ("H3 at MachGen, as published", b("c214-bm-aa-h3-machgen"), C.WAIT, None), ("H3 Max bought through Runware", b("fal8-bm-runware-h3max"), M, None), ("H3 at its maker", b("c214-bm-aa-h3-minimax"), C.WAIT, None), ("H3 at fal, run by a partner", b("c214-bm-aa-h3-fal"), M, None)]
     fig, ax = K.figure("One model, 4 seconds or 3 minutes: it depends on the seller", "Seconds of waiting for a clip of 5 seconds of MiniMax H3, 2026. Orange: sold by fal.", h=4.4, left=.36, bottom=.14)
     for i, (n, v, c, s) in enumerate(reversed(t)):
         ax.barh(i, v, height=.56, color=c, edgecolor=M if c == C.TINT[M] else "none", lw=1.4); ax.text(v + 2, i, s or (f"{v:.0f}" if v % 1 != .5 else f"{v:.1f}"), va="center", fontweight="bold")

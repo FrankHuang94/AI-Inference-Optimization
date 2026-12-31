@@ -729,7 +729,7 @@ pages:
   path: docs/part-4-companies/deep-dives/nvidia.md
   target_words: 1800
   session: 9
-  status: planned
+  status: draft
 - id: 4.3.15
   part: 4
   type: company_deep_dive
@@ -737,7 +737,7 @@ pages:
   path: docs/part-4-companies/deep-dives/siliconflow.md
   target_words: 1800
   session: 9
-  status: planned
+  status: draft
 - id: 4.3.16
   part: 4
   type: company_deep_dive
@@ -769,7 +769,7 @@ pages:
   path: docs/part-4-companies/profiles/02-clouds.md
   target_words: 1800
   session: 9
-  status: planned
+  status: draft
 - id: 4.4.3
   part: 4
   type: profiles
@@ -849,7 +849,7 @@ pages:
   path: docs/part-4-companies/case-studies/01-valuations.md
   target_words: 900
   session: 9
-  status: planned
+  status: draft
 - id: 4.6.2
   part: 4
   type: business_case
