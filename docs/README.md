@@ -139,7 +139,7 @@ Every page with the question that it answers and its reading time. New here? The
 | 4.6.2 | [Turning an open-source engine into a company](../docs/part-4-companies/case-studies/02-open-source-to-company.md) | How did older firms earn money with a free program? | 8 |
 | 4.6.3 | [The compiler startups](../docs/part-4-companies/case-studies/03-compiler-startups.md) | Why did four firms that sold speed end up with chip makers? | 9 |
 | 4.6.4 | [Why chip makers buy inference software companies](../docs/part-4-companies/case-studies/04-chip-makers-buy-software.md) | Which reasons do the buyers give themselves? | 7 |
-| 4.6.5 | [A price war](../docs/part-4-companies/case-studies/05-price-war.md) | What happens when 48 sellers offer one model? | 10 |
+| 4.6.5 | [A price war](../docs/part-4-companies/case-studies/05-price-war.md) | What happens when 48 sellers offer one model? | 9 |
 | 4.6.6 | [One customer moved in-house, one moved out](../docs/part-4-companies/case-studies/06-in-house-and-out.md) | When does it pay to run a model oneself? | 8 |
 | 4.6.7 | [A lost lead](../docs/part-4-companies/case-studies/07-lost-lead.md) | Why did fal overtake Replicate? | 7 |
 | 4.7 | [In-house teams](../docs/part-4-companies/4.07-in-house-teams.md) | What do the large labs run themselves, and what do they still buy? | 10 |

@@ -135,7 +135,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.6.2 Turning an open-source engine into a company | 1,042 | 900 | 5 | 5 |
 | 4.6.3 The compiler startups | 1,269 | 900 | 5 | 5 |
 | 4.6.4 Why chip makers buy inference software companies | 923 | 900 | 5 | 5 |
-| 4.6.5 A price war | 1,402 | 900 | 5 | 5 |
+| 4.6.5 A price war | 1,399 | 900 | 5 | 5 |
 | 4.6.6 One customer moved in-house, one moved out | 1,143 | 900 | 5 | 5 |
 | 4.6.7 A lost lead | 958 | 900 | 5 | 5 |
 | 4.7 In-house teams | 1,627 | 2,000 | 4 | 4 |

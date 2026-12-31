@@ -1,6 +1,6 @@
 # 4.6.5 A price war
 
-**Type:** business case 4.6.5 · **Checked:** 2026-12-31 · **Question:** what happens to companies when dozens of them sell the same open model? · **Reading time:** 10 minutes
+**Type:** business case 4.6.5 · **Checked:** 2026-12-31 · **Question:** what happens to companies when dozens of them sell the same open model? · **Reading time:** 9 minutes
 
 ## The short version
 
