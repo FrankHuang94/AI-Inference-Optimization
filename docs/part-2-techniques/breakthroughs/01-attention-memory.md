@@ -1,6 +1,6 @@
-# Shrinking attention memory
+# 2.18.1 Shrinking attention memory
 
-**Type:** breakthrough story 2.18.1 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.2](../cards/2.02-efficient-attention.md) · **Reading time:** 6 minutes
+**Type:** breakthrough story 2.18.1 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.2](../cards/2.02-efficient-attention.md) · **Reading time:** 8 minutes
 
 > **In one sentence:** a model writes slowly because it must reread its notes for every word. Sharing the notes, then compressing them, then storing them in only a few layers made them a hundred times smaller.
 

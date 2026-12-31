@@ -1,6 +1,6 @@
-# Guarding the door while the house emptied: Hugging Face's TGI
+# 3.19.3 Guarding the door while the house emptied: Hugging Face's TGI
 
-**Type:** case study 3.19.3 · **Checked:** 2026-12-30 · **Main sources:** TGI's code, license and history, grade A; statements by Hugging Face, grade B to D · **Reading time:** 7 minutes
+**Type:** case study 3.19.3 · **Checked:** 2026-12-30 · **Main sources:** TGI's code, license and history, grade A; statements by Hugging Face, grade B to D · **Reading time:** 9 minutes
 
 ## The short version
 

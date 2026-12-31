@@ -1,11 +1,11 @@
-# A price war
+# 4.6.5 A price war
 
-**Type:** business case 4.6.5 · **Checked:** 2026-12-31 · **Question:** what happens to companies when dozens of them sell the same open model? · **Reading time:** 7 minutes
+**Type:** business case 4.6.5 · **Checked:** 2026-12-31 · **Question:** what happens to companies when dozens of them sell the same open model? · **Reading time:** 10 minutes
 
 ## The short version
 
-- **Of fourteen sellers of 2023, three have done the same thing on their own without a break:** Fireworks, Together and DeepInfra. Five were bought later or emptied by a license, a sixth belonged to Databricks already. Two left the trade and came back in 2026.
-- **We found nobody who names the price as the reason.** The cheapest that took money lives, and so does the dearest.
+- **Of fourteen sellers of 2023, three have done the same thing without a break on their own:** Fireworks, Together and DeepInfra. Five were bought or emptied by a license, a sixth already belonged to Databricks. Two left the trade and came back in 2026.
+- **We found nobody who names the price as the reason.** The cheapest that took money, DeepInfra, lives, and so does the dearest, Amazon.
 - **Four Chinese sellers have opened their books, and they disagree.** Of 100 yuan of sales *through its interface* Zhipu kept 76 in 2022, lost 12 after the price cuts of 2024 and kept 25 in the first half of 2026. SiliconFlow's cloud spent 219 for every 100 that it took in during 2025. MiniMax's platform kept 69 in nine months of 2025.
 - **The newest round is the largest:** 48 sellers of one model in December 2026, at prices that lie 44 times apart for one call of an agent.
 - **The price list does not decide who earns. The chip does.** By our calculation one full hour of a newer chip brings $17 at the maker's price in its cheap hours and $34 in its dear ones. An older chip brings $1.40 and $2.81, at the same speed for the user.

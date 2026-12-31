@@ -1,6 +1,6 @@
-# Anyscale
+# 4.3.12 Anyscale
 
-**Type:** company deep dive 4.3.12 · **Checked:** 2026-12-31 · **Group:** software that spreads AI work over many machines · **Sources:** Ray's code and rules at a fixed state, price lists, a prospectus, company posts, one outside study, press on the failed sale · **Reading time:** 10 minutes
+**Type:** company deep dive 4.3.12 · **Checked:** 2026-12-31 · **Group:** software that spreads AI work over many machines · **Sources:** Ray's code and rules at a fixed state, price lists, a prospectus, company posts, one outside study, press on the failed sale · **Reading time:** 14 minutes
 
 ## Snapshot
 

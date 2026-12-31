@@ -67,6 +67,15 @@ def words(text: str) -> int:
     return len(re.findall(r"[A-Za-z0-9$€¥%][A-Za-z0-9$%.,'’×/+-]*", prose(text)))
 
 
+def pictures(text: str) -> int:
+    return len(re.findall(r"!\[[^\]]*\]\([^)]*\)", text)) + sum(b[0].startswith("```mermaid") for b in FENCE.finditer(text))
+
+
+def minutes(text: str) -> int:
+    """Reading time as printed in the head of a page: 200 words a minute and half a minute for each picture."""
+    return max(1, round(words(text) / 200 + pictures(text) / 2))
+
+
 def slug(heading: str) -> str:
     """GitHub heading anchor."""
     h = re.sub(r"[`*]", "", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", heading)).strip().lower()

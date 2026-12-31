@@ -1,6 +1,6 @@
-# Reasoning models and agents
+# 2.18.11 Reasoning models and agents
 
-**Type:** breakthrough story 2.18.11 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.15](../cards/2.15-structured-output-agents.md) and [page 1.5](../../part-1-foundations/1.5-workloads.md) · **Reading time:** 7 minutes
+**Type:** breakthrough story 2.18.11 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.15](../cards/2.15-structured-output-agents.md) and [page 1.5](../../part-1-foundations/1.5-workloads.md) · **Reading time:** 9 minutes
 
 > **In one sentence:** in 2024 models learned to think before they answer, in 2025 they learned to act, and each step moved the bottleneck of serving to the other side.
 

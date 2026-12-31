@@ -1,11 +1,11 @@
-# Private engines against open-source engines
+# 4.5.4 Private engines against open-source engines
 
 **Type:** comparison 4.5.4 · **Checked:** 2026-12-31 · **Question:** sellers say that their own engine beats the free ones. By how much, for how long, and who measured it? · **Reading time:** 8 minutes
 
 ## The short version
 
 - **The private side wins nearly every published test, and it nearly always runs the test itself.** Of 42 comparisons since 2023 the seller or maker ran 33 alone. Five more set such a run beside public ones.
-- **By how much:** on the same chips the middle of the highest claims was 4 times in 2023 and 2024, and 2 times since, or 2.2 without the two runs in which vLLM met vLLM.
+- **By how much:** on the same chips the middle of the highest claims was 4 times in 2023 and 2024, and 2 times since. (Without two runs that had vLLM on both sides: 2.2.)
 - **Only two closed products were run by a neutral party.** TileRT, with the free vLLM on its reading chips, was level with SGLang at up to 300 tokens a second for each user. At 350 to 442 it did 1.2 to 2.4 times the work. OpenAI's kernels, inside a copy of vLLM, did 1.4 to 6.2 times the best public run, but without code or a record of the run.
 - **The audited contest does not help.** The one paid product in it ran vLLM itself.
 - **For how long:** three leads were matched after 18 to 73 days. For four others we can only date when the open engine got the same feature, after 107 to 347 days.
@@ -26,7 +26,7 @@
 | Upkeep | The owner pays for everything | Shared with rivals and chip makers |
 | Can outsiders check it? | No | Yes |
 
-![Forty-two comparisons as lines from the lowest to the highest claimed gain, 2023 to 2026, on a scale where each step multiplies. Orange: run by the seller or maker. Gray: seller's run beside public ones. Blue: audited contest. Green: neutral site. The audited ones lie at 1, because there vLLM met vLLM.](../../assets/charts/eng-forty.svg)
+![Forty-two named comparisons as lines from the lowest to the highest claimed gain, 2023 to 2026, on a scale where each step multiplies. The highest: 16 for µSmith, 10 for ByteDance under a tiny load, 8.7 for MangoBoost, 8 for Fireworks, 6.18 for OpenAI's kernels. Orange: run by the seller or maker. Gray: seller's run beside public ones. Blue: audited contest. Green: neutral site. The audited ones lie at 1, because there vLLM met vLLM.](../../assets/charts/eng-forty.svg)
 
 **Figure 1. Only four of 42 comparisons had a judge.** In the two audited ones the paid product had vLLM inside. Source: 42 published comparisons, October 2023 to December 2026, collected by one rule, `data/calc/engine_comparisons.csv` with a link for each, grades A to D. Two pages that are gone are left out.
 

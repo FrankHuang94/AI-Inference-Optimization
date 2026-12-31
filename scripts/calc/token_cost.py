@@ -6,7 +6,7 @@ The offline pages docs/interactive/cost-per-token-model.html and build-against-b
 Inputs with their sources: data/calc/cost_inputs.csv. Measured work: data/calc/work_points.csv (InferenceX, December 2026).
 
 A chip-hour that you own = wear + interest + electricity + space + upkeep + people:
-    wear and interest   price of the chip with its share of server, network, storage and installation, paid back in equal yearly parts with interest; nothing is left at the end
+    wear and interest   price of the chip with its share of server, network, storage and installation, paid back in equal yearly parts with interest; in the example nothing is left at the end
     electricity         average draw x PUE (power of the hall for each unit of power of the machines) x price of a kilowatt-hour
     space               most that the server may draw x price of a kilowatt and month
     upkeep              repairs and insurance as a share of the price each year, plus hands and lines by the month
@@ -15,6 +15,7 @@ One call = chip-hour / share of the hours that make paid tokens / calls in a ful
 """
 import csv
 import math
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2] / "data"
@@ -31,15 +32,15 @@ def inputs():
     return {r["input"]: float(r["value"]) for r in rows("calc/cost_inputs.csv")}
 
 
-def chip_hour(price, years, interest, kw, rated, pue, kwh, space, upkeep, hands, people):
-    """Parts of one owned chip-hour in dollars. hands: dollars a month for each chip; people: dollars a year for each chip."""
-    yearly = price * interest / (1 - (1 + interest) ** -years) if interest else price / years; wear = price / years
+def chip_hour(price, years, interest, kw, rated, pue, kwh, space, upkeep, hands, people, left=0):
+    """Parts of one owned chip-hour in dollars. hands: dollars a month for each chip; people: dollars a year for each chip; left: share of the price that the machine still brings at the end."""
+    wear = price * (1 - left) / years; yearly = (price - price * left / (1 + interest) ** years) * interest / (1 - (1 + interest) ** -years) if interest else wear
     return dict(wear=wear / HOURS, interest=(yearly - wear) / HOURS, electricity=kw * pue * kwh, space=rated * space * 12 / HOURS, upkeep=(price * upkeep + hands * 12) / HOURS, people=people / HOURS)
 
 
 def example(**changes):
     v = {**inputs(), **changes}
-    return chip_hour(v["all_in_usd_chip"], v["life_years"], v["interest"], v["kw_average"], v["kw_rated"], v["pue"], v["usd_kwh"], v["space_usd_kw_month"], v["parts_share"] + v["insurance_share"], v["hands_usd_server_month"] / 8, v["people"] * v["person_usd_year"] / v["fleet_chips"])
+    return chip_hour(v["all_in_usd_chip"], v["life_years"], v["interest"], v["kw_average"], v["kw_rated"], v["pue"], v["usd_kwh"], v["space_usd_kw_month"], v["parts_share"] + v["insurance_share"], v["hands_usd_server_month"] / 8, v["people"] * v["person_usd_year"] / v["fleet_chips"], v["resale_share"])
 
 
 def point(result_id=WORK):
@@ -61,18 +62,18 @@ def call_income(p, new, cached, written):
     return (p["read"] * (1 - p["found"]) * new + p["read"] * p["found"] * cached + p["out"] * written) / 1e6
 
 
-def ways(calls, p, price, peak, spare, least, hourly, contract, own, people):
+def ways(calls, p, price, peak, spare, least, hourly, contract, own, people, more=0, unit=8):
     """Dollars a month of four ways to serve `calls` calls a month.
-    peak: busiest hour divided by the average hour; spare: room kept free; least: smallest number of chips that the service may shrink to.
-    A contract and an owned machine are paid for the peak. Chips by the hour follow the load, never below `least`."""
-    mean = calls / 730 / calls_per_hour(p); top = max(least, math.ceil(mean * peak * (1 + spare))); follow = max(least, mean * (1 + spare))
-    return dict(api=calls * call_income(p, *price), hourly=follow * hourly * 730 + people, contract=top * contract * 730 + people, own=top * own * 730 + people, chips=top, use=mean / top)
+    peak: busiest hour divided by the average hour; spare: room kept free; least: smallest number of chips that the service may shrink to; unit: chips in one server.
+    A contract and an owned machine are paid for the peak, in whole servers. Chips by the hour follow the load, never below `least`; they are given back in every empty hour.
+    people: dollars a month for the engine, needed with all chips; more: for the machines, only if one owns them."""
+    mean = calls / 730 / calls_per_hour(p); top = max(least, unit * math.ceil(mean * peak * (1 + spare) / unit)); follow = max(least, mean * (1 + spare))
+    return dict(api=calls * call_income(p, *price), hourly=follow * hourly * 730 + people, contract=top * contract * 730 + people, own=top * own * 730 + people + more, chips=top, use=mean / top)
 
 
 SPLIT = ("450337", "450336")          # fleets of B300 servers with separate readers and writers, nine of ten users at 127.2 and 189.8 tokens a second
 KV_BYTES, CHIP_GB, CHIPS = 890, 180, 8   # notes for each token by the paper (models.csv), memory of a B200, chips in the tested server
 KV_BYTES_VLLM = (1697, 3004)             # what vLLM reserved for a token of this model in the server logs of InferenceX (models.csv, notes)
-RACK_USD, RACK_KW = 91800, 135 / 72     # one GB300 with its share of rack, network and warranties (HIVE, August 2026, machine_prices.csv) and of the rated power of the rack (Lenovo)
 OFFPEAK = (.15, .003, .60)               # DeepSeek's own price for V4.1 Flash 1214 outside its peak hours (row w-pr-ds-02): new, stored, written
 
 
@@ -91,12 +92,21 @@ def by_price(cost, p, price=OFFPEAK):
     return dict(new=price[0] * cost / bill, stored=price[1] * cost / bill, written=price[2] * cost / bill, bill=bill)
 
 
+def machine(chip):
+    """Price and power of another chip, for example(**machine("gb300"))."""
+    r = next(r for r in rows("calc/machine_defaults.csv") if r["chip"] == chip); return {k: float(r[k]) for k in ("all_in_usd_chip", "kw_average", "kw_rated")}
+
+
 def middle_seller():
-    """What a full B200 hour of these tokens brings at the cheapest offer of each seller; the middle seller."""
-    best = {}
+    """What a full B200 hour of these tokens brings, by the cheapest offer of each seller at OpenRouter on 31 December 2026.
+    lowest and middle count discounts and spare capacity that can be taken away; steady_* leave both out."""
+    cut = {r["offer"] for r in rows("calc/price_round_offers.csv") if float(r["discount"] or 0) > 0}; best, firm = {}, {}
     for r in rows("calc/price_war_offers.csv"):
-        v = float(r["b200_income_usd_per_hour"]); best[r["seller"]] = min(v, best.get(r["seller"], 1e9))
-    v = sorted(best.values()); return dict(sellers=len(v), lowest=v[0], middle=(v[(len(v) - 1) // 2] + v[len(v) // 2]) / 2)
+        v = float(r["b200_income_usd_per_hour"])
+        for d in (best, firm) if r["offer"] not in cut and not re.search("spot|flex|batch", r["offer"]) else (best,):
+            d[r["seller"]] = min(v, d.get(r["seller"], 1e9))
+    mid = lambda d: (sorted(d.values())[(len(d) - 1) // 2] + sorted(d.values())[len(d) // 2]) / 2
+    return dict(sellers=len(best), lowest=min(best.values()), middle=mid(best), steady_sellers=len(firm), steady_lowest=min(firm.values()), steady_middle=mid(firm))
 
 
 def sensitivity():
@@ -110,27 +120,42 @@ def sensitivity():
     out += [("91% of the text found in the store", start * step(.91) / step(p["found"])), ("85% of the text found in the store", start * step(.85) / step(p["found"]))]
     out += [(n, call_cost(sum(example(**ch).values()), use, point())) for n, ch in (("Five people for 64 chips", dict(fleet_chips=64)), ("Machine worn out after 3 years", dict(life_years=3)), ("Machine worn out after 6 years", dict(life_years=6)), ("Machine 25% dearer", dict(all_in_usd_chip=1.25 * v["all_in_usd_chip"])),
                                                                                      ("Interest 15%", dict(interest=.15)), ("Interest 6%", dict(interest=.06)), ("Electricity at 18 cents", dict(usd_kwh=.18)), ("Electricity at 4 cents", dict(usd_kwh=.04)))]
-    rack = sum(example(all_in_usd_chip=RACK_USD, kw_rated=RACK_KW, kw_average=RACK_KW * v["kw_average"] / v["kw_rated"]).values()); out += [("GB300 rack, reading split off", call_cost(rack, use, point("450442")))]
+    out += [("A quarter of the price left after 5 years", call_cost(sum(example(resale_share=.24).values()), use, point()))]
+    rack = sum(example(**machine("gb300")).values()); out += [("GB300 rack, reading split off", call_cost(rack, use, point("450442")))]
     ppl = example()["people"]; out += [(n, call_cost(v[k] + ppl, use, point())) for n, k in (("Rented for three years", "contract"), ("Rented for one year", "contract_one_year"), ("Rented by the hour, never switched off", "hourly"))]
     return [dict(change=n, usd_per_1000_calls=round(1000 * x, 3), index=round(100 * x / start)) for n, x in out]
 
 
+TERMS = (("Own chips, five years", None), ("Rented for four to five years", "contract_long"), ("Rented for three years", "contract"), ("Rented for one year", "contract_one_year"), ("Rented by the hour, never given back", "hourly"))
+
+
 def breakeven():
-    """From which share of full use a chip of one's own beats the price for each token. People of an engine team are left out."""
+    """From which share of full use a chip beats the price for each token. People of an engine team are left out."""
     v = inputs(); h = example(); m = middle_seller(); own = sum(h.values()) - h["people"]; bill = by_price(1, point())["bill"]; out = []
-    for way, usd in (("Own chips, five years", own), ("Rented for three years", v["contract"]), ("Rented for one year", v["contract_one_year"]), ("Rented by the hour", v["hourly"])):
-        out.append(dict(way=way, usd_chip_hour=round(usd, 2), **{f"against_{k}_pct": round(100 * usd / x) for k, x in (("the_cheapest_seller", m["lowest"]), ("the_middle_seller", m["middle"]), ("deepseek_cheap_hours", bill), ("deepseek_dear_hours", 2 * bill))}))
+    for way, k in TERMS:
+        usd = v[k] if k else own
+        out.append(dict(way=way, usd_chip_hour=round(usd, 2), **{f"against_{n}_pct": round(100 * usd / x) for n, x in (("the_middle_seller", m["middle"]), ("the_cheapest_steady_price", m["steady_lowest"]), ("the_largest_discount", m["lowest"]), ("deepseek_cheap_hours", bill), ("deepseek_dear_hours", 2 * bill))}))
     return out
 
 
 def team():
-    """API bill a year from which chips with a team of their own cost less: rented for a year, or owned. Middle seller's price."""
+    """API bill a year from which chips with a team of their own cost less. Middle seller's price. engineers: for the engine, needed with all chips; an owner needs two more for the machines (cost_inputs.csv)."""
     v = inputs(); h = example(); m = middle_seller()["middle"]; out = []
-    for way, usd in (("rented for one year", v["contract_one_year"]), ("own chips, five years", sum(h.values()) - h["people"])):
-      for n in (1, 3, 5):
-        for use in (.25, .5, .75):
-            gain = m * use - usd                                                             # dollars that one chip saves in an hour
-            out.append(dict(way=way, people=n, use_pct=round(100 * use), chips=math.ceil(n * v["person_usd_year"] / (gain * HOURS)) if gain > 0 else "", api_bill_usd_year=round(n * v["person_usd_year"] / gain * m * use) if gain > 0 else ""))
+    for way, usd, more in (("rented for one year", v["contract_one_year"], 0), ("rented for three years", v["contract"], 0), ("own chips, five years", sum(h.values()) - h["people"], v["people_machines"])):
+        for n in (1, 3, 5):
+            for use in (.25, .5, .75):
+                gain = m * use - usd; pay = (n + more) * v["person_usd_year"]                    # dollars that one chip saves in an hour; the people of a year
+                out.append(dict(way=way, engineers=n, people=round(n + more), use_pct=round(100 * use), chips=math.ceil(pay / (gain * HOURS)) if gain > 0 else "", api_bill_usd_year=round(pay / gain * m * use) if gain > 0 else ""))
+    return out
+
+
+def crossings(engineers=3, peak=2.5, spare=.25, least=8):
+    """Smallest number of calls a month at which each way with chips costs less than tokens of the middle seller, and stays below up to three billion."""
+    v = inputs(); p = point(); h = example(); own = sum(h.values()) - h["people"]; one = middle_seller()["middle"] / calls_per_hour(p); month = v["person_usd_year"] / 12
+    cost = lambda x: ways(x, p, (0, 0, 0), peak, spare, least, v["hourly"], v["contract"], own, engineers * month, v["people_machines"] * month); xs = [10 ** (5 + i / 1000) for i in range(4478)]; out = []
+    for k, name in (("hourly", "by the hour, given back in every empty hour"), ("contract", "on contract for three years"), ("own", "own chips")):
+        last = max((i for i, x in enumerate(xs) if cost(x)[k] >= x * one), default=-1); x = xs[last + 1] if last + 1 < len(xs) else None; r = cost(x or xs[-1])
+        out.append(dict(way=name, calls_a_month=round(x, -6) if x else "never below three billion", chips=r["chips"], use_pct=round(100 * r["use"]), token_bill_usd_year=round(12 * x * one, -5) if x else ""))
     return out
 
 
@@ -165,5 +190,5 @@ if __name__ == "__main__":
     a, b = by_time(full / use), by_price(full / use, p); print("by time", {k: round(v, 5) for k, v in a.items()}, "stored, if vLLM's own memory counts:", [round(by_time(full / use, kv_bytes=b)["stored"], 5) for b in KV_BYTES_VLLM]); print("by price", {k: round(v, 5) for k, v in b.items()})
     save("cost_hour.csv", [dict(part=k, usd_per_chip_hour=round(v, 3), share_pct=round(100 * v / full)) for k, v in h.items()])
     save("cost_for_a_million.csv", [dict(way=n, **{k: round(x[k], 5) for k in ("new", "stored", "written")}) for n, x in (("by machine time, always full", by_time(full)), ("by machine time, 50% use", a), ("by price list, 50% use", b), ("DeepSeek's price, cheap hours", dict(zip(("new", "stored", "written"), OFFPEAK))))])
-    for n, t in (("one_customer.csv", one_customer()), ("cost_chat.csv", chat()), ("cost_sensitivity.csv", sensitivity()), ("breakeven.csv", breakeven()), ("breakeven_team.csv", team())):
+    for n, t in (("one_customer.csv", one_customer()), ("cost_chat.csv", chat()), ("cost_sensitivity.csv", sensitivity()), ("breakeven.csv", breakeven()), ("breakeven_team.csv", team()), ("breakeven_volume.csv", crossings())):
         save(n, t); [print(r) for r in t]

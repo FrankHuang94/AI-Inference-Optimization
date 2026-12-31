@@ -1,6 +1,6 @@
-# Ready on the day, right after weeks: supporting a new model
+# 3.19.5 Ready on the day, right after weeks: supporting a new model
 
-**Type:** case study 3.19.5 · **Checked:** 2026-12-30 · **Main sources:** git histories and container registry, grade A; our reading of repairs, grade C; engine teams' posts, grade C · **Reading time:** 8 minutes
+**Type:** case study 3.19.5 · **Checked:** 2026-12-30 · **Main sources:** git histories and container registry, grade A; our reading of repairs, grade C; engine teams' posts, grade C · **Reading time:** 9 minutes
 
 ## The short version
 

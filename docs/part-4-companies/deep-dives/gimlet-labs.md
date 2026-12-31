@@ -1,6 +1,6 @@
-# Gimlet Labs
+# 4.3.11 Gimlet Labs
 
-**Type:** company deep dive 4.3.11 · **Checked:** 2026-12-31 · **Group:** software that splits one model over chips of several makers · **Sources:** company posts, papers and job ads, its public code copies, statements of its suppliers, a public benchmark for scale, press on money and customers · **Reading time:** 10 minutes
+**Type:** company deep dive 4.3.11 · **Checked:** 2026-12-31 · **Group:** software that splits one model over chips of several makers · **Sources:** company posts, papers and job ads, its public code copies, statements of its suppliers, a public benchmark for scale, press on money and customers · **Reading time:** 12 minutes
 
 ## Snapshot
 

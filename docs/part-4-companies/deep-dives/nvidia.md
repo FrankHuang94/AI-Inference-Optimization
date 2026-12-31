@@ -1,6 +1,6 @@
-# NVIDIA's inference software
+# 4.3.14 NVIDIA's inference software
 
-**Type:** company deep dive 4.3.14 · **Checked:** 2026-12-31 · **Group:** chip maker, its software business · **Sources:** filings, documentation, release notes, price pages, code history, a customer's post, press · **Reading time:** 10 minutes
+**Type:** company deep dive 4.3.14 · **Checked:** 2026-12-31 · **Group:** chip maker, its software business · **Sources:** filings, documentation, release notes, price pages, code history, a customer's post, press · **Reading time:** 15 minutes
 
 **What this page covers.** Only the software that runs, packages and spreads models, and only as a business. The engine [TensorRT-LLM](../../part-3-frameworks/deep-dives/3.03-tensorrt-llm.md) and the traffic director [Dynamo](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md) have pages of their own. So has the [opening of the closed core](../../part-3-frameworks/case-studies/04-nvidia-opens-software.md).
 

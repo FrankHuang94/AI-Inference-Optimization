@@ -1,6 +1,6 @@
-# Baseten
+# 4.3.1 Baseten
 
-**Type:** company deep dive 4.3.1 · **Checked:** 2026-12-31 · **Group:** inference cloud · **Sources:** company posts, SEC filings, suppliers' filings, five outside tests · **Reading time:** 10 minutes
+**Type:** company deep dive 4.3.1 · **Checked:** 2026-12-31 · **Group:** inference cloud · **Sources:** company posts, SEC filings, suppliers' filings, five outside tests · **Reading time:** 15 minutes
 
 ## Snapshot
 

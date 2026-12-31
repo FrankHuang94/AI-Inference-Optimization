@@ -1,6 +1,6 @@
-# The language that built an engine and stepped aside: SGLang
+# 3.19.2 The language that built an engine and stepped aside: SGLang
 
-**Type:** case study 3.19.2 · **Checked:** 2026-12-30 · **Main sources:** SGLang's code and README at each date, grade A; its own posts, grade C to D · **Reading time:** 7 minutes
+**Type:** case study 3.19.2 · **Checked:** 2026-12-30 · **Main sources:** SGLang's code and README at each date, grade A; its own posts, grade C to D · **Reading time:** 9 minutes
 
 ## The short version
 

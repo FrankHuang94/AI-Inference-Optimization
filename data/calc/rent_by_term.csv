@@ -1,5 +1,6 @@
 chip,term,usd_per_chip_hour,providers,source_url,source_type,as_of,evidence,notes
 B200,by the hour,7.5,39,https://www.amcompute.com/gpu-cloud-prices/data.csv,company_post,2026-12-20,C,"Middle of the lowest list price of each provider; our count from the open file, marketplaces included, rows marked 'check' left out"
+B200,"by the hour, dearest",14.38,1,https://www.amcompute.com/gpu-cloud-prices/data.csv,company_post,2026-12-20,C,"CoreWeave, eight chips in one machine, on demand; AWS follows with 14.24"
 B200,can be taken back,4.65,11,https://www.amcompute.com/gpu-cloud-prices/data.csv,company_post,2026-12-20,C,"Middle of the lowest list price of each provider; our count from the open file, marketplaces included, rows marked 'check' left out"
 B200,1 year,4.67,5,https://www.amcompute.com/gpu-cloud-prices/data.csv,company_post,2026-12-20,C,"Middle of the lowest list price of each provider; our count from the open file, marketplaces included, rows marked 'check' left out"
 B200,3 years,4.09,5,https://www.amcompute.com/gpu-cloud-prices/data.csv,company_post,2026-12-20,C,"Middle of the lowest list price of each provider; our count from the open file, marketplaces included, rows marked 'check' left out"

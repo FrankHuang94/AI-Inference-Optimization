@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 501" width="960" height="501" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 552" width="960" height="552" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
 <title id="t">The more a seller carries, the more it can earn, or lose</title>
-<desc id="d">Grid of seven ways to charge and four risks: empty hours, falling token prices, faults at night, age of the chip. By the token the seller bears all four. By the chip-hour the seller bears the age of the chip, the customer the rest while it rents. Dedicated: the seller bears faults, both share empty hours. Share of savings: the seller bears its own work. License, support and platform in the customer&#x27;s cloud: the customer bears nearly all. Fee of a marketplace: the sellers behind it.</desc>
+<desc id="d">Grid of eight ways to charge and four risks: empty hours, falling token prices, faults at night, age of the chip. By the token the seller bears all four. Chip by the hour: the seller bears empty hours and age, both bear faults. Chip on a contract: the customer bears empty hours and prices, both faults, the seller the age. Machines for one customer: both share empty hours, the seller bears faults and age. Share of savings, license or support, and platform in the customer&#x27;s cloud: the customer bears nearly all. Fee of a marketplace: the sellers behind it.</desc>
 <defs></defs>
-<rect width="960" height="501" fill="#ffffff"/>
+<rect width="960" height="552" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The more a seller carries, the more it can earn, or lose</text>
 <text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Who bears four risks under each way to charge</text>
 <text x="350.6" y="92.0" font-size="13" fill="#555555" text-anchor="middle" font-weight="700" >Empty hours</text>
@@ -18,45 +18,46 @@
 <text x="685.1" y="130.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the seller</text>
 <rect x="772.8" y="104.0" width="159.2" height="44.0" rx="7" fill="#fdeadf" stroke="#f47230" stroke-width="1.3" ></rect>
 <text x="852.4" y="130.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the seller</text>
-<text x="28.0" y="182.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >By the chip-hour</text>
-<rect x="271.0" y="155.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
-<text x="350.6" y="181.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
+<text x="28.0" y="175.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Chip by the hour</text>
+<text x="28.0" y="191.0" font-size="11.5" fill="#555555" text-anchor="start" >on demand</text>
+<rect x="271.0" y="155.0" width="159.2" height="44.0" rx="7" fill="#fdeadf" stroke="#f47230" stroke-width="1.3" ></rect>
+<text x="350.6" y="181.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the seller</text>
 <rect x="438.2" y="155.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
 <text x="517.9" y="181.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
-<rect x="605.5" y="155.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
-<text x="685.1" y="181.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
+<rect x="605.5" y="155.0" width="159.2" height="44.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
+<text x="685.1" y="181.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >both</text>
 <rect x="772.8" y="155.0" width="159.2" height="44.0" rx="7" fill="#fdeadf" stroke="#f47230" stroke-width="1.3" ></rect>
 <text x="852.4" y="181.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the seller</text>
-<text x="28.0" y="226.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Machines for one customer</text>
-<text x="28.0" y="242.0" font-size="11.5" fill="#555555" text-anchor="start" >with the seller&#x27;s software</text>
-<rect x="271.0" y="206.0" width="159.2" height="44.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
-<text x="350.6" y="232.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >both</text>
+<text x="28.0" y="226.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Chip on a contract</text>
+<text x="28.0" y="242.0" font-size="11.5" fill="#555555" text-anchor="start" >for one to five years</text>
+<rect x="271.0" y="206.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="350.6" y="232.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
 <rect x="438.2" y="206.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
 <text x="517.9" y="232.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
-<rect x="605.5" y="206.0" width="159.2" height="44.0" rx="7" fill="#fdeadf" stroke="#f47230" stroke-width="1.3" ></rect>
-<text x="685.1" y="232.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the seller</text>
+<rect x="605.5" y="206.0" width="159.2" height="44.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
+<text x="685.1" y="232.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >both</text>
 <rect x="772.8" y="206.0" width="159.2" height="44.0" rx="7" fill="#fdeadf" stroke="#f47230" stroke-width="1.3" ></rect>
 <text x="852.4" y="232.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the seller</text>
-<text x="28.0" y="284.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Share of the savings</text>
-<rect x="271.0" y="257.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
-<text x="350.6" y="283.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
-<rect x="438.2" y="257.0" width="159.2" height="44.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
-<text x="517.9" y="283.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >both</text>
-<rect x="605.5" y="257.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
-<text x="685.1" y="283.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
-<rect x="772.8" y="257.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
-<text x="852.4" y="283.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
-<text x="28.0" y="335.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >License or support</text>
+<text x="28.0" y="277.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Machines for one customer</text>
+<text x="28.0" y="293.0" font-size="11.5" fill="#555555" text-anchor="start" >with the seller&#x27;s software</text>
+<rect x="271.0" y="257.0" width="159.2" height="44.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
+<text x="350.6" y="283.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >both</text>
+<rect x="438.2" y="257.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="517.9" y="283.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
+<rect x="605.5" y="257.0" width="159.2" height="44.0" rx="7" fill="#fdeadf" stroke="#f47230" stroke-width="1.3" ></rect>
+<text x="685.1" y="283.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the seller</text>
+<rect x="772.8" y="257.0" width="159.2" height="44.0" rx="7" fill="#fdeadf" stroke="#f47230" stroke-width="1.3" ></rect>
+<text x="852.4" y="283.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the seller</text>
+<text x="28.0" y="335.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Share of the savings</text>
 <rect x="271.0" y="308.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
 <text x="350.6" y="334.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
-<rect x="438.2" y="308.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
-<text x="517.9" y="334.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
-<rect x="605.5" y="308.0" width="159.2" height="44.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
-<text x="685.1" y="334.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >both</text>
+<rect x="438.2" y="308.0" width="159.2" height="44.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
+<text x="517.9" y="334.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >both</text>
+<rect x="605.5" y="308.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="685.1" y="334.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
 <rect x="772.8" y="308.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
 <text x="852.4" y="334.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
-<text x="28.0" y="386.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Platform in the customer&#x27;s</text>
-<text x="28.0" y="403.8" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >cloud</text>
+<text x="28.0" y="386.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >License or support</text>
 <rect x="271.0" y="359.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
 <text x="350.6" y="385.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
 <rect x="438.2" y="359.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
@@ -65,15 +66,25 @@
 <text x="685.1" y="385.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >both</text>
 <rect x="772.8" y="359.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
 <text x="852.4" y="385.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
-<text x="28.0" y="437.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Fee of a marketplace</text>
-<rect x="271.0" y="410.0" width="159.2" height="44.0" rx="7" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
-<text x="350.6" y="436.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >sellers behind it</text>
-<rect x="438.2" y="410.0" width="159.2" height="44.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
-<text x="517.9" y="436.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >both</text>
+<text x="28.0" y="437.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Platform in the customer&#x27;s</text>
+<text x="28.0" y="454.8" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >cloud</text>
+<rect x="271.0" y="410.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="350.6" y="436.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
+<rect x="438.2" y="410.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="517.9" y="436.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
 <rect x="605.5" y="410.0" width="159.2" height="44.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
 <text x="685.1" y="436.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >both</text>
-<rect x="772.8" y="410.0" width="159.2" height="44.0" rx="7" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
-<text x="852.4" y="436.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >sellers behind it</text>
-<text x="28.0" y="475.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: price and contract pages named in data/calc/business_models.csv, our reading, December 2026. A host that rents its chips passes the age of the chip on to its</text>
-<text x="28.0" y="489.0" font-size="11" fill="#8a8a8a" text-anchor="start" >cloud.</text>
+<rect x="772.8" y="410.0" width="159.2" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
+<text x="852.4" y="436.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >the customer</text>
+<text x="28.0" y="488.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Fee of a marketplace</text>
+<rect x="271.0" y="461.0" width="159.2" height="44.0" rx="7" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<text x="350.6" y="487.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >sellers behind it</text>
+<rect x="438.2" y="461.0" width="159.2" height="44.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
+<text x="517.9" y="487.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >both</text>
+<rect x="605.5" y="461.0" width="159.2" height="44.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
+<text x="685.1" y="487.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >both</text>
+<rect x="772.8" y="461.0" width="159.2" height="44.0" rx="7" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
+<text x="852.4" y="487.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >sellers behind it</text>
+<text x="28.0" y="526.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: price and contract pages named in data/calc/business_models.csv, our reading, December 2026. A host that rents its chips passes the age of the chip on to its</text>
+<text x="28.0" y="540.0" font-size="11" fill="#8a8a8a" text-anchor="start" >cloud.</text>
 </svg>

@@ -1,6 +1,6 @@
-# Pictures, video and voice: five short profiles
+# 4.4.5 Pictures, video and voice: five short profiles
 
-**Type:** short profiles 4.4.5 · **Checked:** 2026-12-31 · **Question:** who sells pictures, moving pictures and voices made by models, and with what software? · **Reading time:** 9 minutes
+**Type:** short profiles 4.4.5 · **Checked:** 2026-12-31 · **Question:** who sells pictures, moving pictures and voices made by models, and with what software? · **Reading time:** 10 minutes
 
 ## How to read these profiles
 

@@ -1,4 +1,4 @@
-# Why chip makers buy inference software companies
+# 4.6.4 Why chip makers buy inference software companies
 
 **Type:** business case 4.6.4 · **Checked:** 2026-12-31 · **Question:** makers of chips have bought about forty software firms since 2018. What do they say they want, and what happens to the software afterwards? · **Reading time:** 7 minutes
 

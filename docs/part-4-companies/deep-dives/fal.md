@@ -1,6 +1,6 @@
-# fal
+# 4.3.5 fal
 
-**Type:** company deep dive 4.3.5 · **Checked:** 2026-12-31 · **Group:** media inference · **Sources:** company posts and prices, four interviews with the founders (most of them on the channels of investors), makers' price pages, two outside tests, press on money · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.5 · **Checked:** 2026-12-31 · **Group:** media inference · **Sources:** company posts and prices, four interviews with the founders (most of them on the channels of investors), makers' price pages, two outside tests, press on money · **Reading time:** 15 minutes
 
 ## Snapshot
 

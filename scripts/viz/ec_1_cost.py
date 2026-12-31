@@ -4,22 +4,22 @@ import chartkit as K
 import mini_kit as Z
 from company_kit import calc, esc
 
-NAME = dict(wear=("Wear of the machine", C.MONEY), interest=("Interest", C.DRAFT), space=("Space in a hall", C.NETWORK), upkeep=("Repairs, insurance, hands on site", C.WAIT), people=("Engineers", C.MEMORY), electricity=("Electricity", C.COMPUTE))
+NAME = {k: (v, C.MONEY) for k, v in dict(wear="Wear of the machine", interest="Interest", space="Space in a hall", upkeep="Repairs, insurance, hands on site", people="Engineers", electricity="Electricity").items()}
 H = sorted(calc("cost_hour.csv"), key=lambda r: -float(r["usd_per_chip_hour"])); T = sum(float(r["usd_per_chip_hour"]) for r in H)
 Z.bars("charts/cost-hour.svg", f"One chip-hour costs ${T:.2f}, and nearly two thirds of it is the machine", "An owned B200 in a group of 576, over five years, busy or idle", [(NAME[r["part"]][0], float(r["usd_per_chip_hour"]), NAME[r["part"]][1], f"${float(r['usd_per_chip_hour']):.2f}   {r['share_pct']}%") for r in H],
        "Source: our calculation, scripts/calc/token_cost.py, prices of 2026 with a source for each in data/calc/cost_inputs.csv, grades A to E.", f"Bars for the parts of one chip-hour of ${T:.2f}: " + ", ".join(f"{NAME[r['part']][0].lower()} ${float(r['usd_per_chip_hour']):.2f}" for r in H) + ".", left=.33)
 
 # what others say
-Q = {(r["chip"], r["kind"], r["who"]): float(r["usd_per_chip_hour"]) for r in calc("cost_of_a_chip_hour.csv")}; P = {r["term"]: float(r["usd_per_chip_hour"]) for r in calc("rent_by_term.csv") if r["chip"] == "B200"}; G = {r["gpu_price_id"]: float(r["usd_per_gpu_hour"]) for r in K.rows("gpu_prices.csv")}
+Q = {(r["chip"], r["kind"], r["who"]): float(r["usd_per_chip_hour"]) for r in calc("cost_of_a_chip_hour.csv")}; P = {r["term"]: float(r["usd_per_chip_hour"]) for r in calc("rent_by_term.csv") if r["chip"] == "B200"}
 b = lambda kind, who: next(v for (c, k, w), v in Q.items() if c == "B200" and k.startswith(kind) and w.startswith(who))
 L = [("Owner, volume of a giant cloud", b("owner, volume", "Semi"), C.MEMORY), ("Owner, 5 years, adviser American Compute", b("owner, small, 5", "Amer"), C.MEMORY), ("Owner, 5 years, our example", round(T, 2), C.MEMORY), ("Owner, 3 years, American Compute", b("owner, small, 3", "Amer"), C.MEMORY),
-     ("Rented for three years, middle of 5 sellers", P["3 years"], C.MONEY), ("Rented for one year, middle of 5", P["1 year"], C.MONEY), ("By the hour, middle of 39", P["by the hour"], C.MONEY), ("By the hour, dearest list price (Google)", G["cl9-gpu-go-b200"], C.MONEY)]
-Z.bars("charts/cost-who.svg", "The same chip-hour costs from $1.73 to $18.53", "One B200 for one hour. Green: what owners reckon. Orange: rents", [(a, v, c, f"${v:.2f}") for a, v, c in L],
-       "Source: SemiAnalysis at InferenceX, American Compute, Google Cloud, our example; October to December 2026, data/calc/cost_of_a_chip_hour.csv, rent_by_term.csv and data/gpu_prices.csv, grades A to E.", "Bars: " + "; ".join(f"{a} ${v:.2f}" for a, v, _ in L) + ".", left=.42)
+     ("Rented for three years, middle of 5 sellers", P["3 years"], C.MONEY), ("Rented for one year, middle of 5", P["1 year"], C.MONEY), ("By the hour, middle of 39", P["by the hour"], C.MONEY), ("By the hour, dearest bare chip (CoreWeave)", P["by the hour, dearest"], C.MONEY)]
+Z.bars("charts/cost-who.svg", f"The same chip-hour costs from ${L[0][1]:.2f} to ${L[-1][1]:.2f}", "One B200 for one hour. Green: what owners reckon. Orange: rents", [(a, v, c, f"${v:.2f}") for a, v, c in L],
+       "Source: SemiAnalysis at InferenceX, American Compute, our example; October to December 2026, data/calc/cost_of_a_chip_hour.csv and rent_by_term.csv, grades C to E.", "Bars: " + "; ".join(f"{a} ${v:.2f}" for a, v, _ in L) + ".", left=.42)
 
 # five numbers with one name
 U = [("Was the chip busy at all?", "the usual counter", [("Alibaba, single servers: 13% to 34%", "", C.WAIT), ("ByteDance: readers 47%, writers 86%", "", C.WAIT)]), ("How many of its cores worked?", "same chips", [("ByteDance, readers: 37%", "", C.COMPUTE), ("writers: 53%", "", C.COMPUTE)]),
-     ("Average load against the peak", "", [("DeepSeek, one day: 82%", "", C.NETWORK), ("Azure: chat 59%, coding 36%", "", C.NETWORK)]), ("Hours that are rented out", "", [("Assumed in a public cost model: 80%", "", C.MONEY), ("Real figure of a cloud: not found", "", None)]), ("Tokens sold of all possible", "the one that counts", [("Real figure of a host: not found", "", None), ("Our example assumes 50%", "", C.BAD)])]
+     ("Average against the peak", "", [("Machines in use at DeepSeek, one day: 82%", "", C.NETWORK), ("Load at Azure: chat 59%, coding 36%", "", C.NETWORK)]), ("Hours that are rented out", "", [("Assumed in a public cost model: 80%", "", C.MONEY), ("Real figure of a cloud: not found", "", None)]), ("Tokens sold of all possible", "the one that counts", [("Real figure of a host: not found", "", None), ("Our example assumes 50%", "", C.BAD)])]
 Z.grid("svg/cost-use.svg", "\"Use\" has five meanings, and the one that counts is not public", "Ask which one is meant", "Grid of five measures of use. " + "; ".join(f"{a}: {p[0][0]}; {p[1][0]}" for a, _, p in U) + ".", ["One example", "Another"], U, "Source: papers of Alibaba, ByteDance and Microsoft, DeepSeek, American Compute, 2024 to 2026, data/calc/use_rate.csv, grades B to E.", first=245)
 
 # a million tokens

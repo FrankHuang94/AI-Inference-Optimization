@@ -13,9 +13,11 @@ parts_share,0.015,source,American Compute: 1% to 5% a year; Lenovo reckons 12%,h
 insurance_share,0.0075,source,American Compute: 0.5% to 1% a year,https://www.amcompute.com/insights/ai-cluster-cost-breakdown-opex-tco-payback,2026-10,C
 hands_usd_server_month,825,source,"American Compute: $450 for hands and watching, $375 for lines and software",https://www.amcompute.com/insights/ai-cluster-cost-breakdown-opex-tco-payback,2026-10,C
 people,5,our assumption,"Two for the machines, three for the engine, so that somebody is always on call",,2026-12-31,E
+people_machines,2,our assumption,"The part of the five who look after the machines; a renter does not need them. American Compute reckons with one for 576 chips, DeepInfra with one to three",,2026-12-31,E
 person_usd_year,324000,our assumption,"$240,000, the middle of four job ads, plus 35% for taxes, benefits and tools; no shares counted",,2026-12-31,E
 fleet_chips,576,source,Size of the cluster in the capital cost above,https://www.amcompute.com/insights/ai-cluster-cost-breakdown-capex,2026-10,C
 use,0.5,our assumption,Tokens served in a year divided by what the machine could serve; see use_rate.csv for the range,,2026-12-31,E
 contract,4.09,source,"B200 for three years, middle of 5 sellers, American Compute; row in rent_by_term.csv",https://www.amcompute.com/gpu-cloud-prices/data.csv,2026-12-20,C
+contract_long,3.70,source,"B200 for four to five years, middle of 3 sellers, American Compute; row in rent_by_term.csv",https://www.amcompute.com/gpu-cloud-prices/,2026-12-20,C
 contract_one_year,4.67,source,"B200 for one year, middle of 5 sellers, American Compute; row in rent_by_term.csv",https://www.amcompute.com/gpu-cloud-prices/data.csv,2026-12-20,C
 hourly,7.5,source,"B200 by the hour, middle of 39 sellers, American Compute; row in rent_by_term.csv",https://www.amcompute.com/gpu-cloud-prices/data.csv,2026-12-20,C

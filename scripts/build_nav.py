@@ -7,7 +7,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts/checks"))
-from common import FENCE, words  # noqa: E402
+from common import minutes, pictures, words  # noqa: E402
 o = yaml.safe_load((ROOT / "data/outline.yml").read_text())
 MARK = re.compile(r"(<!-- nav:start -->\n).*?(<!-- nav:end -->)", re.S)
 BADGE = {"sample": "sample, ready for review", "draft": "draft", "planned": "planned"}
@@ -46,15 +46,29 @@ def progress():
 
     def row(m):
         t = (ROOT / page[m[2]]["path"]).read_text()
-        pics = len(re.findall(r"!\[[^\]]*\]\([^)]*\)", t)) + sum(b[0].startswith("```mermaid") for b in FENCE.finditer(t))
-        return f"{m[1]}| {words(t):,} |{m[4]}| {pics} |"
+        return f"{m[1]}| {words(t):,} |{m[4]}| {pictures(t)} |"
     size = lambda n: f"{sum(1 for _ in csv.DictReader((ROOT / 'data' / n).open(encoding='utf-8'))):,}"
     s = re.sub(r"^\| ((?:[a-z_]+\.csv(?:, )?)+) \| [\d, ]+ \|", lambda m: f"| {m[1]} | {', '.join(size(n) for n in m[1].split(', '))} |", s, flags=re.M)
     f.write_text(re.sub(r"^(\| ((?:\d|R\.)[\d.]*) [^|]*)\| ([\d,]+) \|([^|]*)\| (\d+) \|", lambda m: row(m) if m[2] in page else m[0], s, flags=re.M))
     return [i for i, p in page.items() if p["status"] != "planned" and i not in known]
 
 
-stale = []
+def times():
+    """Reading time in the head of each page. Page 6.4 and the reference lists get theirs from build_reference.py."""
+    out = []
+    for p in o["pages"]:
+        f = ROOT / p["path"]
+        if p["status"] == "planned" or p["type"] == "reference" or str(p["id"]) == "6.4":
+            continue
+        s = f.read_text(encoding="utf-8"); n = re.sub(r"(\*\*Reading time:\*\* )[^·|\n]*\d+ minutes", lambda m: f"{m[1]}{minutes(s)} minutes", s, count=1)
+        if n != s:
+            out.append(f.name)
+            if "--check" not in sys.argv:
+                f.write_text(n, encoding="utf-8")
+    return out
+
+
+stale = times()
 for f, body in [(ROOT / "README.md", short()), (ROOT / "docs/README.md", full("../"))]:
     s = f.read_text()
     n = MARK.sub(lambda m: m[1] + body + m[2], s)

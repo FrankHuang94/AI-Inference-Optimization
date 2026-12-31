@@ -1,4 +1,4 @@
-# Character.AI: redesigning the model and its cache
+# 2.19.1 Character.AI: redesigning the model and its cache
 
 **Type:** case study 2.19.1 · **Checked:** 2026-12-30 · **Main sources:** the company's posts, grades C and D, and a sworn court filing, grade A · **Reading time:** 9 minutes
 

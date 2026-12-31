@@ -1,6 +1,6 @@
 # Sixty key papers
 
-**Type:** reference · **Checked:** 2026-12-31 · **Question:** which papers made the field, what did each show, and which are worth your evening? · **Reading time:** 15 minutes
+**Type:** reference · **Checked:** 2026-12-31 · **Question:** which papers made the field, what did each show, and which are worth your evening? · **Reading time:** 16 minutes
 
 ## The short version
 

@@ -1,4 +1,4 @@
-# A lost lead
+# 4.6.7 A lost lead
 
 **Type:** business case 4.6.7 · **Checked:** 2026-12-31 · **Question:** Replicate was the first place where anybody could run an open model with one line of code. Why did fal overtake it? · **Reading time:** 7 minutes
 

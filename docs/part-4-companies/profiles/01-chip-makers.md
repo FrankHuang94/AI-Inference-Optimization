@@ -1,6 +1,6 @@
-# Chip makers judged by their software: eight short profiles
+# 4.4.1 Chip makers judged by their software: eight short profiles
 
-**Type:** short profiles 4.4.1 · **Checked:** 2026-12-31 · **Question:** how much of today's models really runs on each chip, and who has to do the work? · **Reading time:** 14 minutes
+**Type:** short profiles 4.4.1 · **Checked:** 2026-12-31 · **Question:** how much of today's models really runs on each chip, and who has to do the work? · **Reading time:** 15 minutes
 
 ## How to read these profiles
 

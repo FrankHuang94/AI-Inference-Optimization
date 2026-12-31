@@ -1,6 +1,6 @@
 # Master timeline
 
-**Type:** reference · **Checked:** 2026-12-31 · **Question:** what happened when, across techniques, engines, models, prices, companies and chips? · **Reading time:** 15 minutes
+**Type:** reference · **Checked:** 2026-12-31 · **Question:** what happened when, across techniques, engines, models, prices, companies and chips? · **Reading time:** 9 minutes
 
 ## The short version
 

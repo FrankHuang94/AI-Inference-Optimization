@@ -136,7 +136,7 @@ add("4.9", 4, "page", "People and origins", d + "4.09-people-origins.md", 1500, 
 d = "docs/part-5-economics/"
 for pid, t, s in [("5.1", "Cost per token from first principles", "cost-per-token"), ("5.2", "Prices over time", "prices"),
                   ("5.3", "Where the margin goes", "margins"), ("5.4", "Business models", "business-models"),
-                  ("5.5", "Demand", "demand"), ("5.6", "Build, rent or buy an API", "build-rent-buy")]:
+                  ("5.5", "Demand", "demand"), ("5.6", "Build, rent or buy the tokens", "build-rent-buy")]:
     add(pid, 5, "page", t, f"{d}{pid}-{s}.md", 1300, 10)
 d = "docs/part-6-synthesis/"
 for pid, t, s in [("6.1", "Which layer captures value?", "value-capture"),

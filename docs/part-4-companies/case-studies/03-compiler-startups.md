@@ -1,6 +1,6 @@
-# The compiler startups
+# 4.6.3 The compiler startups
 
-**Type:** business case 4.6.3 · **Checked:** 2026-12-31 · **Question:** four firms of compiler experts sold speed. Why did all four end up with a maker of chips? · **Reading time:** 7 minutes
+**Type:** business case 4.6.3 · **Checked:** 2026-12-31 · **Question:** four firms of compiler experts sold speed. Why did all four end up with a maker of chips? · **Reading time:** 9 minutes
 
 ## The short version
 

@@ -1,6 +1,6 @@
-# Platforms and token sellers: six short profiles
+# 4.4.3 Platforms and token sellers: six short profiles
 
-**Type:** short profiles 4.4.3 · **Checked:** 2026-12-31 · **Question:** what does a seller still own when engine, router and chips come from others? · **Reading time:** 11 minutes
+**Type:** short profiles 4.4.3 · **Checked:** 2026-12-31 · **Question:** what does a seller still own when engine, router and chips come from others? · **Reading time:** 12 minutes
 
 ## How to read these profiles
 

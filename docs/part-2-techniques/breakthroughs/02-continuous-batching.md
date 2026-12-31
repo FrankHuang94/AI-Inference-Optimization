@@ -1,6 +1,6 @@
-# Continuous batching
+# 2.18.2 Continuous batching
 
-**Type:** breakthrough story 2.18.2 · **Checked:** 2026-12-30 · **Mechanism:** [page 1.4](../../part-1-foundations/1.4-batching-speed-cost.md) and [card 2.11](../cards/2.11-scheduling-routing.md) · **Reading time:** 6 minutes
+**Type:** breakthrough story 2.18.2 · **Checked:** 2026-12-30 · **Mechanism:** [page 1.4](../../part-1-foundations/1.4-batching-speed-cost.md) and [card 2.11](../cards/2.11-scheduling-routing.md) · **Reading time:** 8 minutes
 
 > **In one sentence:** in July 2022 a Korean team let requests join and leave a machine after every single word, and the waste of empty seats disappeared.
 

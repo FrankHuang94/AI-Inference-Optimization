@@ -1,6 +1,6 @@
-# A gap that starts anew with every model: AMD's software
+# 3.19.6 A gap that starts anew with every model: AMD's software
 
-**Type:** case study 3.19.6 · **Checked:** 2026-12-30 · **Main sources:** public daily tests (InferenceX), grade B; source code, grade A; SemiAnalysis and AMD, grade C to D · **Reading time:** 8 minutes
+**Type:** case study 3.19.6 · **Checked:** 2026-12-30 · **Main sources:** public daily tests (InferenceX), grade B; source code, grade A; SemiAnalysis and AMD, grade C to D · **Reading time:** 12 minutes
 
 ## The short version
 

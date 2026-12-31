@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 399" width="960" height="399" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
 <title id="t">&quot;Use&quot; has five meanings, and the one that counts is not public</title>
-<desc id="d">Grid of five measures of use. Was the chip busy at all?: Alibaba, single servers: 13% to 34%; ByteDance: readers 47%, writers 86%; How many of its cores worked?: ByteDance, readers: 37%; writers: 53%; Average load against the peak: DeepSeek, one day: 82%; Azure: chat 59%, coding 36%; Hours that are rented out: Assumed in a public cost model: 80%; Real figure of a cloud: not found; Tokens sold of all possible: Real figure of a host: not found; Our example assumes 50%.</desc>
+<desc id="d">Grid of five measures of use. Was the chip busy at all?: Alibaba, single servers: 13% to 34%; ByteDance: readers 47%, writers 86%; How many of its cores worked?: ByteDance, readers: 37%; writers: 53%; Average against the peak: Machines in use at DeepSeek, one day: 82%; Load at Azure: chat 59%, coding 36%; Hours that are rented out: Assumed in a public cost model: 80%; Real figure of a cloud: not found; Tokens sold of all possible: Real figure of a host: not found; Our example assumes 50%.</desc>
 <defs></defs>
 <rect width="960" height="399" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >&quot;Use&quot; has five meanings, and the one that counts is not public</text>
@@ -19,11 +19,11 @@
 <text x="441.8" y="181.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >ByteDance, readers: 37%</text>
 <rect x="610.5" y="155.0" width="321.5" height="44.0" rx="7" fill="#e3effc" stroke="#257de0" stroke-width="1.3" ></rect>
 <text x="771.2" y="181.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >writers: 53%</text>
-<text x="28.0" y="233.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Average load against the peak</text>
+<text x="28.0" y="233.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Average against the peak</text>
 <rect x="281.0" y="206.0" width="321.5" height="44.0" rx="7" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.3" ></rect>
-<text x="441.8" y="232.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >DeepSeek, one day: 82%</text>
+<text x="441.8" y="232.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Machines in use at DeepSeek, one day: 82%</text>
 <rect x="610.5" y="206.0" width="321.5" height="44.0" rx="7" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.3" ></rect>
-<text x="771.2" y="232.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Azure: chat 59%, coding 36%</text>
+<text x="771.2" y="232.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Load at Azure: chat 59%, coding 36%</text>
 <text x="28.0" y="284.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Hours that are rented out</text>
 <rect x="281.0" y="257.0" width="321.5" height="44.0" rx="7" fill="#fdeadf" stroke="#f47230" stroke-width="1.3" ></rect>
 <text x="441.8" y="283.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Assumed in a public cost model: 80%</text>

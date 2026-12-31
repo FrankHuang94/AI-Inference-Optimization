@@ -1,6 +1,6 @@
-# DeepSeek: the V3/R1 inference system, with its arithmetic rebuilt
+# 2.19.2 DeepSeek: the V3/R1 inference system, with its arithmetic rebuilt
 
-**Type:** case study 2.19.2 · **Checked:** 2026-12-29 · **Main source:** one company post, grade C · **Reading time:** 8 minutes
+**Type:** case study 2.19.2 · **Checked:** 2026-12-29 · **Main source:** one company post, grade C · **Reading time:** 12 minutes
 
 ## The short version
 

@@ -1,6 +1,6 @@
-# Same model, different answers
+# 2.19.10 Same model, different answers
 
-**Type:** case study 2.19.10 · **Checked:** 2026-12-30 · **Main sources:** two independent testers, grade A; we recounted the raw logs of one · **Reading time:** 8 minutes
+**Type:** case study 2.19.10 · **Checked:** 2026-12-30 · **Main sources:** two independent testers, grade A; we recounted the raw logs of one · **Reading time:** 10 minutes
 
 ## The short version
 

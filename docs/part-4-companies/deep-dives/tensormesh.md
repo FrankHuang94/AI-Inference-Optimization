@@ -1,6 +1,6 @@
-# Tensormesh (LMCache)
+# 4.3.9 Tensormesh (LMCache)
 
-**Type:** company deep dive 4.3.9 · **Checked:** 2026-12-31 · **Group:** cache and memory software · **Sources:** company posts, manual and price list, a podcast with the chief executive, raw records of one test that we counted again, three university tests · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.9 · **Checked:** 2026-12-31 · **Group:** cache and memory software · **Sources:** company posts, manual and price list, a podcast with the chief executive, raw records of one test that we counted again, three university tests · **Reading time:** 13 minutes
 
 ## Snapshot
 

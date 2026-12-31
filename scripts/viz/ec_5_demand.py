@@ -17,8 +17,8 @@ K.save(fig, "charts/demand-openrouter.svg", "Source: data file of OpenRouter's S
 
 # two phases on two panels
 V = {r["pv_id"]: r for r in calc("price_volume.csv")}; g = lambda i, k: float(V[i][k])
-L = [("OpenRouter, 5 January to 13 July", "dm-pv-or-h1"), ("OpenRouter, 13 July to 23 November", "dm-pv-or-h2"), ("US firms at Ramp, January to July", "dm-pv-ramp-h1"), ("US firms at Ramp, July to November", "dm-pv-ramp-h2"), ("One model cut by 90%, 19 days", "dm-pv-luna")]
-Z.dots("charts/demand-phases.svg", "From July on, buyers turned nearly the whole saving into more tokens", "How many times as much as at the start of each period. Left of 1 means less", [(n, [(g(i, "price_ratio"), C.INK2, "D", f"{g(i, 'price_ratio'):.2g}"), (g(i, "spend_ratio"), C.MONEY, "s", f"_{g(i, 'spend_ratio'):.2g}"), (g(i, "tokens_ratio"), C.COMPUTE, "o", f"{g(i, 'tokens_ratio'):.2g}")]) for n, i in L],
+L = [("OpenRouter, 5 January to 13 July", "dm-pv-or-h1"), ("OpenRouter, 13 July to 23 November", "dm-pv-or-h2"), ("Firms at Ramp, January to July", "dm-pv-ramp-h1"), ("Firms at Ramp, July to November", "dm-pv-ramp-h2"), ("One model cut by 90%, 19 days", "dm-pv-luna")]
+Z.dots("charts/demand-phases.svg", "From July on, the lower price went mostly into more tokens", "How many times as much as at the start of each period. Left of 1 means less", [(n, [(g(i, "price_ratio"), C.INK2, "D", f"{g(i, 'price_ratio'):.2g}"), (g(i, "spend_ratio"), C.MONEY, "s", f"_{g(i, 'spend_ratio'):.2g}"), (g(i, "tokens_ratio"), C.COMPUTE, "o", f"{g(i, 'tokens_ratio'):.2g}")]) for n, i in L],
        "Source: OpenRouter; Ramp, through a copy of its data by Agentic Assets of 2 December 2026; OpenRouter's test with GPT-5.6 Luna, July and August 2026; data/calc/price_volume.csv, grade C.", "Dot chart. " + "; ".join(f"{n}: price {g(i, 'price_ratio'):.2g}, money {g(i, 'spend_ratio'):.2g}, tokens {g(i, 'tokens_ratio'):.2g}" for n, i in L) + ".",
        left=.33, log=True, ticks=[.1, .25, .5, 1, 2, 4, 8, 16], legend=[(C.INK2, "D", "price of a token"), (C.MONEY, "s", "money spent"), (C.COMPUTE, "o", "tokens")])
 
@@ -35,11 +35,11 @@ K.save(fig, "charts/demand-light.svg", "Source: Fouquet and Pearson, 2012, table
        f"Line by decade from {E[0][0]} to {E[-1][0]}. The answer to price lies above 1 for most of the time until about 1890, peaks at {max(v for _, v in E):.1f}, and stays below 1 after 1900.")
 
 # China
-T = [r for r in calc("tokens_over_time.csv") if r["organization"] == "China, all firms" and r["scope"] == "National total"]; lab = [r["period"].replace("end of ", "").replace("middle of 2025", "mid-2025").replace("early ", "early ").replace("2025", "2025") for r in T]
-lab = ["early 2024", "early 2025", "mid-2025", "end of 2025", "March 2026", "June 2026", "Nov. 2026"]; v = [float(r["trillion_per_day"]) for r in T]; assert len(v) == 7
-fig, ax = K.figure("China's official count grew twelvefold in eleven months", "Trillion tokens a day. Each step up is ten times as much", h=3.9, left=.08, right=.97, bottom=.17, top=.80); ax.plot(range(7), v, color=C.COMPUTE, marker="o", ms=7)
+T = [r for r in calc("tokens_over_time.csv") if r["organization"] == "China, all firms" and r["scope"] == "National total"]
+lab = ["early 2024", "early 2025", "mid-2025", "end of 2025", "March 2026", "June 2026", "Nov. 2026"]; v = [float(r["trillion_per_day"]) for r in T]; assert len(v) == 7; when = [date(2024, 1, 31), date(2025, 1, 31), date(2025, 6, 30), date(2025, 12, 31), date(2026, 3, 31), date(2026, 6, 15), date(2026, 11, 30)]; other = next(float(r["trillion_per_day"]) for r in calc("tokens_over_time.csv") if r["token_id"] == "dm-tok-cnr-2606")
+fig, ax = K.figure("China's official count, with a break in 2026", "Trillion tokens a day. Each step up is ten times as much", h=4.2, left=.08, right=.97, bottom=.17, top=.82); ax.plot(when, v, color=C.COMPUTE, marker="o", ms=7); ax.scatter([when[5]], [other], s=70, facecolors="white", edgecolors=C.INK2, linewidths=1.8, zorder=4); ax.annotate(f"{other:g}, state radio for June", (when[5], other), xytext=(9, -9), textcoords="offset points", fontsize=10, color=C.INK)
 for i, x in enumerate(v):
-    ax.annotate(f"{x:,g}", (i, x), xytext=(0, 9), textcoords="offset points", ha="center", fontweight="bold", fontsize=11)
-ax.set_yscale("log"); ax.set_ylim(.05, 6000); ax.set_xticks(range(7), lab); ax.yaxis.set_major_formatter(lambda y, _: f"{y:,g}"); ax.yaxis.set_minor_locator(K.matplotlib.ticker.NullLocator())
-K.save(fig, "charts/demand-china.svg", "Source: National Data Administration of China, survey of April 2026 and later statements, data/calc/tokens_over_time.csv, grade B. State radio gives 175 for June 2026, so the rule may have become wider during that year.", "China's official count grew twelvefold in eleven months",
-       "Line on a multiplying scale: " + ", ".join(f"{a} {b:,g}" for a, b in zip(lab, v)) + " trillion tokens a day.")
+    ax.annotate(f"{x:,g}", (when[i], x), xytext=(-4 if i > 3 else 0, 9), textcoords="offset points", ha="right" if i > 3 else "center", fontweight="bold", fontsize=11)
+ax.set_yscale("log"); ax.set_ylim(.05, 6000); ax.set_xlim(date(2023, 12, 1), date(2027, 1, 15)); ax.set_xticks([date(y, 1, 1) for y in (2024, 2025, 2026, 2027)], ["2024", "2025", "2026", "2027"]); ax.yaxis.set_major_formatter(lambda y, _: f"{y:,g}"); ax.yaxis.set_minor_locator(K.matplotlib.ticker.NullLocator())
+K.save(fig, "charts/demand-china.svg", "Source: National Data Administration of China, survey of April 2026 and later statements, data/calc/tokens_over_time.csv, grade B. State radio gives 175 for June 2026, so the rule may have become wider during that year.", "China's official count, with a break in 2026",
+       "Line on a multiplying scale: " + ", ".join(f"{a} {b:,g}" for a, b in zip(lab, v)) + f" trillion tokens a day. A second count for June 2026 gives {other:g}.")

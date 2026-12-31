@@ -13,6 +13,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts/checks"))
+import common  # noqa: E402
 REF = ROOT / "docs/reference"
 PAGE = {str(p["id"]): p for p in yaml.safe_load((ROOT / "data/outline.yml").read_text(encoding="utf-8"))["pages"]}
 MONTH = "January February March April May June July August September October November December".split()
@@ -47,13 +49,22 @@ def related(*ids):
     return ["## Related pages", "", "- " + " · ".join(f"[{PAGE[i]['title'].rstrip('.')}]({to(PAGE[i]['path'])})" for i in ids if PAGE[i]["status"] != "planned"), ""]
 
 
+def chips():
+    """The chips that the pages name most, from data/hardware_generations.csv, with the middle rent of December 2026."""
+    h = {x["hardware_id"]: x for x in rows("hardware_generations.csv")}; rent = {x["chip"]: x for x in rows("calc/rent_by_term.csv") if x["term"] == "by the hour"}; out = []
+    for n in rows("calc/chip_names.csv"):
+        x = h[n["hardware_id"]]; when = f"announced {day(x['announced'][:7])}" if x["announced"] else f"on sale {day(x['shipped'][:7])}"; r = rent.get(n["rent_row"])
+        out.append(f"| {n['short']} | {x['vendor'].split(' (')[0]}, {when} | {n['what_it_is']} | {float(x['memory_gb']):g} GB | {'$%.2f' % float(r['usd_per_chip_hour']) if r else ''} |" if x["memory_gb"] else f"| {n['short']} | {x['vendor']} | {n['what_it_is']} | | |")
+    return ["## Chips by name", "", "From old to new, by maker.", "", "| Name | Maker and date | What it is | Fast memory of one chip | Rent by the hour |", "|---|---|---|---|---|"] + out + ["", "Rents are the middle of public price lists on 20 December 2026 (American Compute, grade C; for the GB300 only four sellers). Blank: we have no such count. More on [page 3.18](../part-3-frameworks/3.18-hardware.md). Source: `data/hardware_generations.csv`.", ""]
+
+
 def glossary():
     r = sorted(rows("glossary.csv"), key=lambda x: re.sub(r"[^a-z0-9]", "", x["term"].lower().replace("µ", "u")))
     out = head("Glossary", "reference", "what does this word mean, in one plain sentence?", "for looking up",
-               [f"**{len(r)} words**, each in plain English, with the page that explains it.", "Some words mean two things. Kernel, router, foundry and Triton are the usual traps; the entry says so.",
+               [f"**{len(r)} words**, each in plain English. The page behind each is where the idea is used, often in plainer words.", "[Chips by name](#chips-by-name): which one is newer, which one is a rack, and what an hour costs.", "Our own words beside the trade words are listed on [page 0.1](../part-0-start-here/0.1-one-page-map.md).", "Some words mean two things. Kernel, router, foundry and Triton are the usual traps; the entry says so.",
                 "Words in capital letters stand under their letters: TTFT is under \"Time to first token\"."])
     out += ["## Where the words belong", "", f"![Request path from question to answer, with the words of this glossary placed where they are used: tokens and gateway at the entrance, scheduler and batch in the engine, KV cache beside it, kernels and chips below, and the measures of speed at the exit.]({to('docs/assets/svg/glossary-path.svg')})", "",
-            "**Figure 1. The words follow the request, from the text that comes in to the money.** Source: this repo, `data/glossary.csv`, December 2026.", "", "## The words", ""]
+            "**Figure 1. The words follow the request, from the text that comes in to the money.** Source: this repo, `data/glossary.csv`, December 2026.", ""] + chips() + ["## The words", ""]
     letter = ""
     for x in r:
         a = re.sub(r"[^A-Z]", "", x["term"].upper().replace("µ", "U"))[:1] or "#"
@@ -135,7 +146,7 @@ def diligence():
     here = ROOT / "docs/part-6-synthesis"; rel = lambda f: os.path.relpath(ROOT / f, here).replace(os.sep, "/")
     link = lambda i: f"[{i}]({rel(PAGE[i]['path'])})" if PAGE[i]["status"] != "planned" else i
     r = rows("diligence.csv"); types = list(dict.fromkeys(x["company_type"] for x in r)); keys = [x for x in r if x["key"] == "yes"]; money = sum(x["theme"] == "Money" for x in r)
-    out = ["# One hundred diligence questions", "", "**Type:** page 6.4 · **Checked:** 2026-12-31 · **Question:** what should anybody ask who wants to understand a company in this field? · **Reading time:** 12 minutes", "", "## The short version", "",
+    out = ["# 6.4 One hundred diligence questions", "", "**Type:** page 6.4 · **Checked:** 2026-12-31 · **Question:** what should anybody ask who wants to understand a company in this field? · **Reading time:** 12 minutes", "", "## The short version", "",
            f"- **{len(r)} questions for {len(types) - 2} kinds of companies,** with a first group for all of them and a last one for a firm that is being sold. The {len(keys)} most important come with a strong and an evasive answer.",
            "- **A strong answer has a number, a date and a limit.** An evasive one has an adjective.",
            "- **Half of the work can be done before the talk,** from price lists, code, status pages and lists of suppliers.",
@@ -177,10 +188,10 @@ def minutes(i):
 
 
 QUESTIONS = [("Where do the time and the money go when a model answers?", "0.2;1.1;1.4;5.1"), ("Which techniques are there, and how much does each really save?", "2.0;2.3;2.6;2.7"), ("Which of them combine well, and which cancel out?", "2.17;2.19.2"),
-             ("Which layer matters most: model, kernel, engine, cluster or chip?", "2.19.7;3.15;3.18"), ("Who are the companies, and what is their advantage?", "4.1;4.5.1;4.5.4;4.8"), ("Why did token prices fall so fast, and who can still earn?", "5.2;5.3;4.6.5"),
+             ("Which layer matters most: model, kernel, engine, cluster or chip?", "2.0;2.19.7;3.15;5.1"), ("Who are the companies, and what is their advantage?", "4.1;4.5.1;4.5.4;4.8"), ("Why did token prices fall so fast, and who can still earn?", "5.2;5.3;4.6.5"),
              ("How did it all begin, and who earned the money?", "2.0;3.0;4.0;4.9"), ("How are the engines built, and which one fits which job?", "3.15;3.1;3.2;3.3"), ("What if AI writes fast code itself?", "2.16;4.5.4;4.7;6.2")]
 GOALS = [("Follow a talk between engineers", "0.2;1.1;1.3;2.11", "conversation guide", "docs/reference/conversation-guide.md"), ("Judge a speed claim", "0.3;1.4;3.16;2.17", "roofline explorer", "docs/interactive/roofline-explorer.html"), ("Judge a company", "4.2;4.5.4;5.3;6.4", "company database", "docs/database.html"),
-         ("Choose an engine", "3.15;3.16;2.19.8", "framework comparison explorer", "docs/interactive/framework-comparison-explorer.html"), ("Understand the money", "5.1;5.2;5.6;4.6.6", "cost-per-token model", "docs/interactive/cost-per-token-model.html"), ("See it run", "3.17;1.2;2.7", "tiny engine", "labs/tiny-engine/README.md")]
+         ("Choose an engine", "3.15;3.16;2.19.8", "framework comparison explorer", "docs/interactive/framework-comparison-explorer.html"), ("Understand the money", "5.1;5.2;5.6;4.6.6", "cost-per-token model", "docs/interactive/cost-per-token-model.html"), ("Judge NVIDIA's lead in software", "3.9;6.2;3.19.6;4.3.14", "framework comparison explorer", "docs/interactive/framework-comparison-explorer.html"), ("See it run", "3.17;1.2;2.7", "tiny engine", "labs/tiny-engine/README.md")]
 
 
 def fast_path():
@@ -189,10 +200,10 @@ def fast_path():
         routes.setdefault(x["route"], []).append(x)
     total = {k: sum(minutes(x["page"]) for x in v) for k, v in routes.items()}; name = list(routes); tidy = lambda m: f"{m} minutes" if m < 100 else f"about {round(m / 30) / 2:g} hours"
     out = head("Fast path", "reference", "what should I read first if I do not have time for everything?", "3 minutes",
-               [f"**{name[0]}:** three pages give the whole picture.", f"**{name[1]}:** eight more explain why the experts disagree.", f"**{name[2]}:** fourteen more, and you can hold your own in a talk with an engineer or a founder.",
-                "Each route stands on the one before it. If you have one single question, use the table below instead."])
+               [f"**{name[0]}:** three pages give the whole picture.", f"**{name[1]}:** eight more explain how it works and where the money goes.", f"**{name[2]}:** fourteen more, and you can hold your own in a talk with an engineer or a founder.",
+                "Each route stands on the one before it. If you have one single question, use the tables below instead.", "Reading times count 200 words a minute and half a minute for each picture."])
     out += ["## Three routes", "", f"![Three lines like a subway map. Half an hour: three stops. One evening: eight stops. A weekend: fourteen stops. Each line starts where the one before it ends.]({to('docs/assets/svg/fast-path-map.svg')})", "",
-            "**Figure 1. Stop where your time ends. Each line is complete in itself.** Source: this repo, `data/fast_path.csv`, December 2026.", ""]
+            "**Figure 1. Stop where your time ends. Each line builds on the one before it.** Source: this repo, `data/fast_path.csv`, December 2026.", ""]
     for k, v in routes.items():
         out += [f"### {k} ({tidy(total[k])})", "", "| Stop | Page | Minutes | Why |", "|---|---|---|---|"] + [f"| {x['step']} | [{x['page']} {PAGE[x['page']]['title'].rstrip('.')}]({to(PAGE[x['page']]['path'])}) | {minutes(x['page'])} | {x['why']} |" for x in v] + [""]
     out += ["## By question", "", "These are the nine questions that the repo was built to answer.", "", "| Question | Read |", "|---|---|"] + [f"| {q} | {see(i)} |" for q, i in QUESTIONS] + [""]
@@ -207,6 +218,7 @@ for i, f in (("R.1", glossary), ("R.2", papers), ("R.3", timeline), ("R.5", fast
     if PAGE[i]["status"] == "planned":
         continue
     s, p = re.sub(r"\n{3,}", "\n\n", "\n".join(f())).rstrip() + "\n", ROOT / PAGE[i]["path"]
+    s = re.sub(r"(\*\*Reading time:\*\* )\d+ minutes$", lambda m: f"{m[1]}{common.minutes(s)} minutes", s, count=1, flags=re.M)
     if "--check" in sys.argv:
         if not p.exists() or p.read_text(encoding="utf-8") != s:
             print(f"  ERROR: {PAGE[i]['path']} is out of date; run `make reference`"); bad += 1

@@ -1,6 +1,6 @@
-# fal and other sellers of pictures and video
+# 4.5.5 fal and other sellers of pictures and video
 
-**Type:** comparison 4.5.5 · **Checked:** 2026-12-31 · **Question:** six shops sell the same models for pictures and clips. Where do they differ? · **Reading time:** 6 minutes
+**Type:** comparison 4.5.5 · **Checked:** 2026-12-31 · **Question:** six shops sell the same models for pictures and clips. Where do they differ? · **Reading time:** 8 minutes
 
 ## The short version
 

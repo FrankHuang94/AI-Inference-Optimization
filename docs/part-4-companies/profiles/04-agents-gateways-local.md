@@ -1,6 +1,6 @@
-# Agents, gateways and local programs: five short profiles
+# 4.4.4 Agents, gateways and local programs: five short profiles
 
-**Type:** short profiles 4.4.4 · **Checked:** 2026-12-31 · **Question:** who sells the pieces around the model: the room in which an agent works, the door to many models, the program on your own computer? · **Reading time:** 9 minutes
+**Type:** short profiles 4.4.4 · **Checked:** 2026-12-31 · **Question:** who sells the pieces around the model: the room in which an agent works, the door to many models, the program on your own computer? · **Reading time:** 11 minutes
 
 ## How to read these profiles
 

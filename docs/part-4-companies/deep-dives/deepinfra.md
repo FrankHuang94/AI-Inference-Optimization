@@ -1,6 +1,6 @@
-# DeepInfra
+# 4.3.6 DeepInfra
 
-**Type:** company deep dive 4.3.6 · **Checked:** 2026-12-31 · **Group:** inference cloud · **Sources:** company posts, two interviews with the chief executive, its public code and status feed, a marketplace's public prices, seven outside tests · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.6 · **Checked:** 2026-12-31 · **Group:** inference cloud · **Sources:** company posts, two interviews with the chief executive, its public code and status feed, a marketplace's public prices, seven outside tests · **Reading time:** 16 minutes
 
 ## Snapshot
 

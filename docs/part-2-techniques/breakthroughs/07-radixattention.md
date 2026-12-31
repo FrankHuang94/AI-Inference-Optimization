@@ -1,6 +1,6 @@
-# RadixAttention and the price of a cached token
+# 2.18.7 RadixAttention and the price of a cached token
 
-**Type:** breakthrough story 2.18.7 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.3](../cards/2.03-prefix-caching.md) · **Reading time:** 6 minutes
+**Type:** breakthrough story 2.18.7 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.3](../cards/2.03-prefix-caching.md) · **Reading time:** 8 minutes
 
 > **In one sentence:** in December 2023 one engine stopped throwing its notes away, and within a year text that a model had seen before had its own line on the price list.
 

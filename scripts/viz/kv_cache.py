@@ -41,11 +41,10 @@ def saved_work():
 def sizes():
     m = [r for r in K.rows("models.csv") if r["model_id"] not in ("llama-3.3-70b", "llama-3.1-8b")]
     m.sort(key=lambda r: -float(r["kv_bytes_per_token"]))
-    fig, ax = K.figure("Model designers cut the cache for a long conversation by a factor of 580", "KV cache for 100,000 tokens, in GB. Each mark is ten times the last.", h=5.6, left=.27, bottom=.17, right=.95)
+    fig, ax = K.figure(f"From Llama 3.1 70B to DeepSeek V4.1 Flash the cache shrank {next(float(r['kv_bytes_per_token']) for r in m if r['name'] == 'Llama 3.1 70B') / float(m[-1]['kv_bytes_per_token']):.0f} times", "KV cache for 100,000 tokens. On this scale each mark is ten times the last", h=5.6, left=.27, bottom=.17, right=.95)
     for i, r in enumerate(m[::-1]):
         v = float(r["kv_bytes_per_token"]) / 1e4
-        ax.barh(i, v, left=0, height=.56, color=C.MEMORY); ax.text(v * 1.12, i, f"{v:.1f} GB" if v >= 1 else f"{v * 1000:.0f} MB", va="center", fontweight="bold", fontsize=10.5)
-        ax.text(v * 1.12 * (2.15 if v >= 1 else 2.3), i, "" if r["simple_formula"] == "yes" else "", va="center")
+        ax.plot([.03, v], [i, i], color=C.GRID, lw=2, zorder=1); ax.scatter([v], [i], s=110, color=C.MEMORY, zorder=3, edgecolors="white"); ax.text(v * 1.2, i, f"{v:.1f} GB" if v >= 1 else f"{v * 1000:.0f} MB", va="center", fontweight="bold", fontsize=10.5)
     ax.set_yticks(range(len(m)), [f"{r['name']}, {r['released'][:4]}" for r in m[::-1]]); ax.set_xscale("log"); ax.set_xlim(.03, 260); ax.minorticks_off(); ax.set_xticks([.1, 1, 10, 100], ["100 MB", "1 GB", "10 GB", "100 GB"]); ax.grid(axis="y", visible=False)
     K.save(fig, "charts/kv-sizes.svg", "Source: data/models.csv, computed from published configuration files, in each maker's own cache format. Growth per token only: Qwen3.5 and Kimi K3.1 also hold a fixed 189 MB and 449 MB for each conversation. Engines may reserve more.",
            "KV cache for a 100,000-token conversation", "; ".join(f"{r['name']}: {float(r['kv_bytes_per_token']) / 1e4:.2f} GB" for r in m))

@@ -1,6 +1,6 @@
-# When optimization goes wrong: three infrastructure bugs
+# 2.19.9 When optimization goes wrong: three infrastructure bugs
 
-**Type:** case study 2.19.9 · **Checked:** 2026-12-30 · **Main source:** the company's own review, grade C · **Reading time:** 8 minutes
+**Type:** case study 2.19.9 · **Checked:** 2026-12-30 · **Main source:** the company's own review, grade C · **Reading time:** 11 minutes
 
 > Anthropic made the author of this page. The main source is Anthropic's own account, and nobody outside has checked its numbers. The page treats it like any other company.
 

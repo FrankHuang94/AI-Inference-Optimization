@@ -39,9 +39,9 @@ class Calculators(unittest.TestCase):
     P = T.point(); POINT = json.dumps(dict(n=P["new"], c=P["cached"], w=P["written"], i=P["read"], o=P["out"], f=P["found"]))
 
     def test_chip_hour_and_call(self):
-        v = T.inputs(); o = dict(price=v["all_in_usd_chip"], years=v["life_years"], interest=v["interest"], kw=v["kw_average"], rated=v["kw_rated"], pue=v["pue"], kwh=v["usd_kwh"], space=v["space_usd_kw_month"], upkeep=v["parts_share"] + v["insurance_share"], hands=v["hands_usd_server_month"] / 8, people=v["people"] * v["person_usd_year"] / v["fleet_chips"])
+        v = T.inputs(); o = dict(price=v["all_in_usd_chip"], years=v["life_years"], interest=v["interest"], kw=v["kw_average"], rated=v["kw_rated"], pue=v["pue"], kwh=v["usd_kwh"], space=v["space_usd_kw_month"], upkeep=v["parts_share"] + v["insurance_share"], hands=v["hands_usd_server_month"] / 8, people=v["people"] * v["person_usd_year"] / v["fleet_chips"], left=.24)
         got = js("cost-per-token-model", f"[m.chipHour({json.dumps(o)}),m.callsPerHour({self.POINT}),m.callCost(3.55,.5,{self.POINT}),m.income({self.POINT},{json.dumps(list(T.OFFPEAK))})]")
-        for k, x in T.example().items():
+        for k, x in T.example(resale_share=.24).items():
             self.assertAlmostEqual(got[0][k], x, places=9, msg=k)
         for a, b in zip(got[1:], (T.calls_per_hour(self.P), T.call_cost(3.55, .5, self.P), T.call_income(self.P, *T.OFFPEAK))):
             self.assertAlmostEqual(a / b, 1, places=9)
@@ -49,8 +49,8 @@ class Calculators(unittest.TestCase):
     def test_four_ways(self):
         v = T.inputs(); own = sum(T.example().values()) - T.example()["people"]; people = 3 * v["person_usd_year"] / 12
         for calls in (1e5, 5e6, 2.3e8, 3e9):
-            a = T.ways(calls, self.P, T.OFFPEAK, 2.5, .25, 8, v["hourly"], v["contract"], own, people)
-            b = js("build-against-buy-calculator", f"m.ways({calls},{self.POINT},{json.dumps(list(T.OFFPEAK))},{json.dumps(dict(peak=2.5, spare=.25, least=8, hourly=v['hourly'], contract=v['contract'], own=own, people=people))})")
+            a = T.ways(calls, self.P, T.OFFPEAK, 2.5, .25, 8, v["hourly"], v["contract"], own, people, more=2 * v["person_usd_year"] / 12)
+            b = js("build-against-buy-calculator", f"m.ways({calls},{self.POINT},{json.dumps(list(T.OFFPEAK))},{json.dumps(dict(peak=2.5, spare=.25, least=8, hourly=v['hourly'], contract=v['contract'], own=own, people=people, more=2 * v['person_usd_year'] / 12, unit=8))})")
             for k in a:
                 self.assertAlmostEqual(b[k] / a[k], 1, places=9, msg=(k, calls))
 
@@ -68,24 +68,31 @@ class Numbers(unittest.TestCase):
 
     def test_cost_page(self):
         h = T.example(); full = sum(h.values()); use = T.inputs()["use"]; m = T.by_time(full / use); s = {r["change"]: r["index"] for r in T.sensitivity()}
-        self.has("part-5-economics/5.1-cost-per-token.md", f"An owned chip costs about ${full:.2f} an hour", f"are {round(100 * (h['wear'] + h['interest']) / full)}% of the sum", f"about {round(100 * m['written'])} cents written, {round(100 * m['new'])} cents new and {100 * m['stored']:.3f} cents stored",
+        self.has("part-5-economics/5.1-cost-per-token.md", f"An owned chip costs about ${full:.2f} an hour", f"are {round(100 * (h['wear'] + h['interest']) / full)}% of the sum", f"about {round(100 * m['written'])} cents written, {round(100 * m['new'])} cents new and {100 * m['stored']:.3f} to {100 * T.by_time(full / use, kv_bytes=T.KV_BYTES_VLLM[1])['stored']:.3f} cents stored",
                  f"moves the cost of a call by {s['Electricity at 18 cents'] - 100}%", f"raise the cost by {s['Five people for 64 chips'] - 100}%")
         c = {(r["model"][:7], r["speed_9_of_10"]): r["cost_share_of_list_pct"] for r in T.chat()}
-        self.has("part-5-economics/5.1-cost-per-token.md", f"costs {c[('MiniMax', '48.1')]}% of its usual list price at 48 tokens a second and {c[('MiniMax', '100.0')]}% at 100", f"costs {c[('Qwen3.5', '59.5')]}% of DeepInfra's price at 60 tokens a second, {c[('Qwen3.5', '140.7')]}% at 141 and {c[('Qwen3.5', '267.0')]}% at 267")
+        self.has("part-5-economics/5.1-cost-per-token.md", f"costs {c[('MiniMax', '48.1')]}% of its usual list price at 48 tokens a second and {c[('MiniMax', '100.0')]}% at 100", f"with guesses, costs {c[('Qwen3.5', '59.5')]}% of DeepInfra's price at 60 tokens a second, {c[('Qwen3.5', '140.7')]}% at 141 and {c[('Qwen3.5', '267.0')]}% at 267")
 
     def test_saved_results_are_fresh(self):
-        for name, t in (("cost_chat.csv", T.chat()), ("cost_sensitivity.csv", T.sensitivity()), ("breakeven.csv", T.breakeven()), ("breakeven_team.csv", T.team()), ("one_customer.csv", T.one_customer())):
+        for name, t in (("cost_chat.csv", T.chat()), ("cost_sensitivity.csv", T.sensitivity()), ("breakeven.csv", T.breakeven()), ("breakeven_team.csv", T.team()), ("breakeven_volume.csv", T.crossings()), ("one_customer.csv", T.one_customer())):
             self.assertEqual([{k: str(v) for k, v in r.items()} for r in t], rows(f"calc/{name}"), f"{name}: run scripts/calc/token_cost.py")
 
     def test_buy_page(self):
-        b = {r["way"]: r for r in T.breakeven()}; mid = "against_the_middle_seller_pct"; t = {(r["way"], r["people"], r["use_pct"]): r["api_bill_usd_year"] for r in T.team()}
-        self.has("part-5-economics/5.6-build-rent-buy.md", f"own chips pay from {b['Own chips, five years'][mid]} percent use, chips rented for three years from {b['Rented for three years'][mid]} percent, for one year from {b['Rented for one year'][mid]}, by the hour from {b['Rented by the hour'][mid]}",
-                 f"an own one only at {b['Own chips, five years']['against_the_cheapest_seller_pct']}% use", f"three engineers then need a bill of ${t[('own chips, five years', 3, 75)] / 1e6:.1f} to ${t[('own chips, five years', 3, 50)] / 1e6:.1f} million", f"they would need ${t[('own chips, five years', 3, 25)] / 1e6:.0f} million")
+        b = {r["way"].split(",")[0]: r for r in T.breakeven()}; mid, low = "against_the_middle_seller_pct", "against_the_cheapest_steady_price_pct"; t = {(r["way"], r["engineers"], r["use_pct"]): r["api_bill_usd_year"] / 1e6 if r["api_bill_usd_year"] else None for r in T.team()}; v = [r["calls_a_month"] / 1e6 for r in T.crossings()]; own, year = "own chips, five years", "rented for one year"
+        m = T.middle_seller(); per = 1000 / T.calls_per_hour(T.point()); keep = sum(T.example(life_years=3).values()) - T.example()["people"]
+        self.has("part-5-economics/5.6-build-rent-buy.md", f"own chips pay from {b['Own chips'][mid]} percent, chips rented for three years from {b['Rented for three years'][mid]} percent, for one year from {b['Rented for one year'][mid]}, by the hour and never given back from {b['Rented by the hour'][mid]}",
+                 f"An own chip needs {b['Own chips'][low]}% of its full work, one rented for a year {b['Rented for one year'][low]}%", f"a three-year contract at {b['Rented for three years'][low]}%", f"One engineer, rented chips: {t[year, 1, 75]:.1f} to {t[year, 1, 50]:.1f} million dollars, own chips {t[own, 1, 75]:.1f} to {t[own, 1, 50]:.1f}. Three: {t[year, 3, 75]:.1f} to {t[year, 3, 50]:.1f} and {t[own, 3, 75]:.1f} to {t[own, 3, 50]:.1f}",
+                 f"own chips would need a bill of ${t[own, 3, 25]:.0f} million", f"about {round(v[0], -1):.0f} million calls a month", f"from about {round(v[2], -1):.0f} million calls", f"asks {100 * m['lowest'] * per:.0f} cents for 1,000 calls", f"cheapest steady price is {100 * m['steady_lowest'] * per:.0f} cents", f"${m['middle'] * per:.2f} for 1,000 calls, middle of {m['sellers']} sellers", f"costs its owner ${keep:.2f}", f"the middle is {100 * (m['steady_middle'] / m['middle'] - 1):.0f}% higher")
 
     def test_price_page(self):
-        x = {(r["line"], r["date"][:4]): float(r["index_first_100"]) for r in rows("calc/price_index.csv")}; rises = rows("calc/price_rises.csv")
-        self.has("part-5-economics/5.2-prices.md", f"All {len(rows('calc/price_history.csv'))} dated prices", f"We found {len(rises)} since 2025, {sum(r['date'] >= '2026' for r in rises)} of them in 2026 or on the first day of 2027",
-                 f"A token of the best model {x[('best model of the day, chat mix', '2026')]:.0f}.", f"The same ability {x[('same ability: MMLU of about 69% at DeepInfra', '2026')]:g}.")
+        import price_moves as M
+        x = {(r["line"], r["date"][:4]): r for r in rows("calc/price_index.csv")}; rises = rows("calc/price_rises.csv"); years, models = M.same_model(); y = next(r for r in years if r["year"] == "2026"); late = [r for r in rises if r["date"] >= "2026"]; one = M.one_score(); best = "best model of the day, "
+        for f, n in ((M.mix, "chat mix"), (M.call, "one call of an agent")):
+            for d, v, i in M.best(f):
+                self.assertAlmostEqual(float(x[best + n, d[:4]]["value"]), v, places=3, msg="run scripts/calc/price_moves.py")
+        self.has("part-5-economics/5.2-prices.md", f"All {sum(bool(r['date_from'] and r['input_usd_per_mtok'] and r['output_usd_per_mtok']) and r['date_from'] <= '2026-12-31' for r in rows('calc/price_history.csv'))} prices with a known first day", f"we count {y['rises']} rises and {y['cuts']} cuts at 13 sellers. Another {sum(r['kind'].startswith('new model') for r in late)} new models", f"and {len(late)} of the {len(rises)} came in 2026 or on the first day of 2027",
+                 f"Of {models['models']} models at 13 sellers we found no second price for {models['kept']}.** For {models['cut']} there were only cuts, for {models['rise']} only rises, for {models['both']} both", f"fell {one['openai_times']:.0f} times in fifteen and a half months", f"for the same score fell {one['market_times']:.0f} times",
+                 f"A token of the best model {float(x[best + 'chat mix', '2026']['index_first_100']):.0f}.", f"A call of an agent to the best model {float(x[best + 'one call of an agent', '2026']['index_first_100']):.0f}.", f"The same ability {float(x['same ability: MMLU of about 69% at DeepInfra', '2026']['index_first_100']):g}.", f"With that model the line would stand at {M.best(M.mix, M.LABS + ('Google',))[-1][2]:.0f}")
         chain = [float(r["times_cheaper"]) for r in rows("calc/price_decomposition.csv") if r["chain"].startswith("A") and r["step"] != "0"]; whole = 1
         for v in chain:
             whole *= v

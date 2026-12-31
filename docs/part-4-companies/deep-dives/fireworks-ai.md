@@ -1,6 +1,6 @@
-# Fireworks AI
+# 4.3.2 Fireworks AI
 
-**Type:** company deep dive 4.3.2 · **Checked:** 2026-12-31 · **Group:** inference cloud · **Sources:** company posts and documentation, customers' own posts, SEC filings of suppliers, a court file, five outside tests · **Reading time:** 10 minutes
+**Type:** company deep dive 4.3.2 · **Checked:** 2026-12-31 · **Group:** inference cloud · **Sources:** company posts and documentation, customers' own posts, SEC filings of suppliers, a court file, five outside tests · **Reading time:** 16 minutes
 
 ## Snapshot
 

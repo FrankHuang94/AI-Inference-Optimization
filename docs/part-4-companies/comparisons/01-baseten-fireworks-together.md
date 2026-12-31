@@ -1,6 +1,6 @@
-# Baseten, Fireworks and Together
+# 4.5.1 Baseten, Fireworks and Together
 
-**Type:** comparison 4.5.1 · **Checked:** 2026-12-31 · **Question:** three companies sell answers of the same open models. What is the difference? · **Reading time:** 5 minutes
+**Type:** comparison 4.5.1 · **Checked:** 2026-12-31 · **Question:** three companies sell answers of the same open models. What is the difference? · **Reading time:** 8 minutes
 
 ## The short version
 

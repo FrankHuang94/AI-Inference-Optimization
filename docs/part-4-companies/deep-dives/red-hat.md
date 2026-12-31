@@ -1,6 +1,6 @@
-# Red Hat
+# 4.3.13 Red Hat
 
-**Type:** company deep dive 4.3.13 · **Checked:** 2026-12-31 · **Group:** paid care for free engines · **Sources:** IBM's reports, life-cycle rules, price lists of resellers and clouds, Red Hat's own security database, code histories, MLPerf tables, company posts · **Reading time:** 11 minutes
+**Type:** company deep dive 4.3.13 · **Checked:** 2026-12-31 · **Group:** paid care for free engines · **Sources:** IBM's reports, life-cycle rules, price lists of resellers and clouds, Red Hat's own security database, code histories, MLPerf tables, company posts · **Reading time:** 13 minutes
 
 ## Snapshot
 

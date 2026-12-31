@@ -1,6 +1,6 @@
-# Modal and other serverless platforms
+# 4.5.2 Modal and other serverless platforms
 
-**Type:** comparison 4.5.2 · **Checked:** 2026-12-31 · **Question:** some sellers rent a chip only while your program runs. What does that really cost, and how fast does it start? · **Reading time:** 7 minutes
+**Type:** comparison 4.5.2 · **Checked:** 2026-12-31 · **Question:** some sellers rent a chip only while your program runs. What does that really cost, and how fast does it start? · **Reading time:** 8 minutes
 
 ## The short version
 

@@ -1,6 +1,6 @@
-# The cache as the center of the system
+# 2.18.9 The cache as the center of the system
 
-**Type:** breakthrough story 2.18.9 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.5](../cards/2.05-kv-cache-offloading.md) · **Reading time:** 6 minutes
+**Type:** breakthrough story 2.18.9 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.5](../cards/2.05-kv-cache-offloading.md) · **Reading time:** 8 minutes
 
 > **In one sentence:** in June 2024 a Chinese chat company and a university showed that the most valuable thing in a serving system is not the chip but the notes it has already made.
 

@@ -1,4 +1,4 @@
-# Prompt caching at API providers: how a systems trick became a price
+# 2.19.5 Prompt caching at API providers: how a systems trick became a price
 
 **Type:** case study 2.19.5 · **Checked:** 2026-12-30 · **Main sources:** the sellers' price pages, grade A to B; the cost of serving is our estimate, grade E · **Reading time:** 9 minutes
 

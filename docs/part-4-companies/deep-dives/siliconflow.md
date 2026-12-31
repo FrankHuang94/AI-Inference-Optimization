@@ -1,6 +1,6 @@
-# SiliconFlow
+# 4.3.15 SiliconFlow
 
-**Type:** company deep dive 4.3.15 · **Checked:** 2026-12-31 · **Group:** inference cloud, China · **Sources:** its draft prospectus with audited accounts, price pages and release notes, a paper with Huawei, a state institute's test, interviews · **Reading time:** 10 minutes
+**Type:** company deep dive 4.3.15 · **Checked:** 2026-12-31 · **Group:** inference cloud, China · **Sources:** its draft prospectus with audited accounts, price pages and release notes, a paper with Huawei, a state institute's test, interviews · **Reading time:** 16 minutes
 
 **Why this company?** We wanted one Chinese provider among the sixteen firms. SiliconFlow is the only one of the five that we compared whose audited accounts could be opened at the end of 2026. The other four are PPIO, Infinigence AI, Novita AI and Approaching.AI. PPIO filed twice for the stock exchange, and both filings have lapsed. For no American seller that lives mainly from the tokens of open models did we find such a document.
 
@@ -146,7 +146,7 @@ All figures are grade A. Of the loss of 2025, 158 million yuan are shares for st
 
 It owns no chips. Five suppliers took 71% of its purchases in 2025, among them Alibaba and Huawei, both shareholders. In June 2026 it signed for computing over 60 months, worth 3,491 million yuan, about $514 million, with a supplier that it does not name.
 
-**One year of that contract is 12.6 times the revenue of 2025** (our division). It is also more than all the money that the company has raised so far: about 3.4 billion yuan by its own count, about 2.8 billion by the paper Caixin (grade E).
+**One year of that contract is 12.6 times the revenue of 2025** (our division). It is more than all the money that the company has raised so far: about 3.4 billion yuan by its own count, about 2.8 billion by the paper Caixin (grade E).
 
 ## Competitors
 

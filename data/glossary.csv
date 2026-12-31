@@ -41,7 +41,7 @@ lora,LoRA,The basics,A small add-on that changes a model's behavior without chan
 embedding,Embedding,The basics,"Text turned into a list of numbers, so that similar texts lie close together.",4.1
 reranker,Reranker,The basics,A small model that sorts search results by how well they fit.,4.1
 retrieval,Retrieval,The basics,Fetching fitting documents and putting them into the prompt. Often called RAG.,2.3
-batch-job,Batch job,The basics,"Work that may wait for hours, such as sorting a million documents over night. Sold at about half the price.",1.5
+batch-job,Batch job,The basics,"Work that may wait for hours, such as sorting a million documents overnight. Sold at about half the price.",1.5
 workload,Workload,The basics,"The kind of traffic: how long the prompts and answers are, how many come at once, and how much repeats.",1.5
 session,Session,The basics,"One user's or agent's whole conversation, with many requests that build on each other.",1.5
 benchmark,Benchmark,The basics,A fixed test that allows a comparison.,0.3
@@ -60,8 +60,8 @@ explicit-caching,Explicit caching,Attention and the cache,The customer marks whi
 implicit-caching,Implicit caching,Attention and the cache,The seller finds repeated beginnings by itself.,2.3
 time-to-live,Time to live,Attention and the cache,"How long stored notes are kept, for example five minutes or an hour.",2.3
 eviction,Eviction,Attention and the cache,Throwing out old notes when the memory is full.,2.3
-multi-query-attention,Multi-query attention,Attention and the cache,"All heads share one set of keys and values. The smallest notes, with some loss.",2.2
-grouped-query-attention,Grouped-query attention,Attention and the cache,Groups of heads share a set. The usual form today. Short: GQA.,2.2
+multi-query-attention,Multi-query attention,Attention and the cache,"All heads share one set of keys and values. Smaller notes than with groups, with some loss.",2.2
+grouped-query-attention,Grouped-query attention,Attention and the cache,"Groups of heads share one set of keys and values. The usual form in open models of 2023 and 2024, today mostly one part of a mix.",2.2
 multi-head-latent-attention,Multi-head latent attention,Attention and the cache,DeepSeek's form: the notes are stored compressed. Short: MLA.,2.2
 linear-attention,Linear attention,Attention and the cache,Attention that keeps a fixed state instead of notes that grow.,2.2
 sparse-attention,Sparse attention,Attention and the cache,Looking at a chosen part of the text instead of all of it.,2.2
@@ -74,7 +74,7 @@ kv-compression,KV compression,Attention and the cache,"Making the notes smaller 
 kv-offloading,KV offloading,Attention and the cache,"Moving notes out of the chip's memory to the processor, to a drive or to another machine.",2.5
 cache-tier,Cache tier,Attention and the cache,"One shelf in the order chip memory, server memory, drive, network store. Each is larger and slower than the one before.",2.5
 lmcache,LMCache,Attention and the cache,"An open program that moves notes between chip, server, drive and network.",3.6
-mooncake,Mooncake,Attention and the cache,"Moonshot's shared store for notes, open since 2024.",2.18.9
+mooncake,Mooncake,Attention and the cache,"Moonshot's shared store for notes. Its transfer software is open since November 2024, the store since March 2025.",2.18.9
 cacheblend,CacheBlend,Attention and the cache,A method of LMCache's makers to reuse text from the middle of a prompt.,2.3
 copy-on-write,Copy-on-write,Attention and the cache,Two requests share one page of notes until one of them changes it.,2.18.4
 bit,Bit,Numbers and formats,The smallest unit of information. A weight in 16 bits needs twice the room of one in 8.,2.6
@@ -107,7 +107,7 @@ queue,Queue,Engine and scheduling,The waiting line in front of the engine.,2.11
 chunked-prefill,Chunked prefill,Engine and scheduling,"Reading a long prompt in pieces, between the words that others are waiting for.",2.11
 preemption,Preemption,Engine and scheduling,"Stopping a request to make room, and continuing it later.",2.11
 pagedattention,PagedAttention,Engine and scheduling,"vLLM's idea of 2023: store the notes in small pages, wherever there is room.",2.18.4
-page,Page,Engine and scheduling,"A small block of notes, in vLLM for 16 tokens.",2.18.4
+page,Page,Engine and scheduling,"A small block of notes, in vLLM for 64 tokens (16 until November 2026).",2.18.4
 fragmentation,Fragmentation,Engine and scheduling,Memory that is free but cut into useless gaps.,2.18.4
 kernel-launch,Kernel launch,Engine and scheduling,Each start of a small program on the chip. Many starts cost time.,2.1
 overlap-scheduling,Overlap scheduling,Engine and scheduling,Planning the next step on the processor while the chip still works on this one.,3.2
@@ -181,7 +181,7 @@ active-parameters,Active parameters,"Clusters, chips and memory",The weights tha
 router-in-a-model,Router (in a model),"Clusters, chips and memory",The small part that picks the experts for each token. Not the router in front of the servers.,2.9
 load-imbalance,Load imbalance,"Clusters, chips and memory",Some experts or servers have much more to do than others.,2.9
 redundant-experts,Redundant experts,"Clusters, chips and memory",Spare copies of busy experts.,2.9
-megawatt,Megawatt,"Clusters, chips and memory",The unit in which data centers are rented and built. One holds about seven NVL72 racks.,5.1
+megawatt,Megawatt,"Clusters, chips and memory","The unit in which data centers are rented and built. One feeds about six racks of 72 chips of the GB300 kind, cooling included.",5.1
 pue,PUE,"Clusters, chips and memory",Power of the whole hall divided by the power of the machines. 1.2 means 20% for cooling and losses.,5.1
 data-center,Data center,"Clusters, chips and memory",A building full of servers with power and cooling.,5.1
 neocloud,Neocloud,"Clusters, chips and memory",A young cloud that lives mainly from renting out AI chips.,4.1
@@ -200,7 +200,7 @@ cuda,CUDA,Compilers and kernels,NVIDIA's language and tools for its chips.,3.9
 rocm,ROCm,Compilers and kernels,AMD's counterpart to NVIDIA's CUDA.,3.19.6
 triton,Triton,Compilers and kernels,OpenAI's language for writing kernels in Python. NVIDIA also has a server with this name.,3.9
 cutlass,CUTLASS,Compilers and kernels,NVIDIA's open building blocks for the fastest kernels.,3.9
-flashattention,FlashAttention,Compilers and kernels,A kernel for attention that avoids trips to slow memory. In every engine.,2.18.3
+flashattention,FlashAttention,Compilers and kernels,A kernel for attention that avoids trips to slow memory. The idea is in every large engine.,2.18.3
 flashinfer,FlashInfer,Compilers and kernels,A library of kernels made for serving.,3.9
 xla,XLA,Compilers and kernels,"Google's compiler, used for its TPU.",3.8
 tvm,TVM,Compilers and kernels,An open compiler of 2018 for many chips. OctoML was built on it.,3.8
@@ -208,7 +208,7 @@ mlir,MLIR,Compilers and kernels,A kit for building compilers.,3.8
 mojo,Mojo,Compilers and kernels,Modular's programming language for kernels.,4.3.10
 torch-compile,torch.compile,Compilers and kernels,The compiler inside PyTorch.,3.8
 pytorch,PyTorch,Compilers and kernels,The most used open library for building and training models.,3.8
-jax,JAX,Compilers and kernels,Google's library for the same purpose.,3.8
+jax,JAX,Compilers and kernels,Google's library for building and training models.,3.14
 onnx,ONNX,Compilers and kernels,An open file format for moving models between tools.,3.8
 tensorrt,TensorRT,Compilers and kernels,"NVIDIA's compiler for finished models, strong with pictures.",3.8
 operator,Operator,Compilers and kernels,"One step in a model, such as multiplying two tables.",2.1
@@ -230,7 +230,7 @@ sparsity,Sparsity,Shrinking models,The share of zeros in a model.,2.13
 distillation,Distillation,Shrinking models,Training a small model on the answers of a large one.,2.13
 teacher-student,"Teacher, student",Shrinking models,The large and the small model in distillation.,2.13
 expert-pruning,Expert pruning,Shrinking models,Removing whole experts from a model.,2.13
-knowledge-transfer,Knowledge transfer,Shrinking models,What the student takes over from the teacher.,2.13
+knowledge-transfer,Knowledge transfer,Shrinking models,"What a small model, the student, takes over from a large one, the teacher.",2.13
 small-language-model,Small language model,Shrinking models,A model of a few billion weights that can run on one chip or a phone.,2.12
 diffusion-model,Diffusion model,"Pictures, video and voice",A model that makes a picture by cleaning up noise in several passes.,2.14
 denoising-step,Denoising step,"Pictures, video and voice",One pass in which a picture model cleans up noise. Fewer passes mean a faster picture.,2.14
@@ -246,9 +246,9 @@ multimodal,Multimodal,"Pictures, video and voice","Takes in more than text, for 
 encoder,Encoder,"Pictures, video and voice",The part of a model that turns a picture or sound into tokens.,2.14
 diffusers,Diffusers,"Pictures, video and voice",The most used open library for picture models.,3.13
 agent,Agent,Agents,"A program that lets a model work in a loop: think, use a tool, read the result, go on.",1.5
-agent-loop,Agent loop,Agents,"One round of an agent's work: think, use a tool, read the result. A task may take hundreds.",1.5
+agent-loop,Agent loop,Agents,"The cycle of an agent's work: think, use a tool, read the result, go on. A task takes from a few rounds to hundreds.",1.5
 coding-agent,Coding agent,Agents,"An agent that reads and changes program code. Claude Code, Codex and Cursor are examples.",2.19.6
-turn,Turn,Agents,One request within the loop of an agent.,2.19.6
+turn,Turn,Agents,"One request of a person to an agent, with all the calls that follow. Some papers call each single call a turn.",2.19.6
 tool,Tool,Agents,"A program that an agent may call: search, a calculator, a terminal.",2.15
 mcp,MCP,Agents,"An open standard for offering tools to models, begun by Anthropic.",3.12
 sandbox,Sandbox,Agents,A closed computer in which an agent may run code without doing harm outside. Also called a room.,3.12
@@ -278,7 +278,7 @@ trace,Trace,Measuring,A record of real requests that can be played back in a tes
 inferencex,InferenceX,Measuring,A public site that tests chips and engines all the time. Once called InferenceMAX.,0.3
 agentx,AgentX,Measuring,The test of InferenceX with recorded coding sessions.,0.3
 mlperf,MLPerf,Measuring,The audited contest of the industry.,0.3
-evidence-grade,Evidence grade,Measuring,This repo's mark from A (independent or audited) to E (press or estimate).,
+evidence-grade,Evidence grade,Measuring,"This repo's mark for proof, from A (independent test or public record) to E (press report or estimate).",
 company-claim,Company claim,Measuring,A number that only the seller has measured.,0.3
 reproducible,Reproducible,Measuring,Others can run the same test and get the same result.,0.3
 token-price,Token price,Business and money,"What a seller asks for a million tokens, apart for new, cached and written ones.",5.2
@@ -289,8 +289,8 @@ batch-discount,Batch discount,Business and money,"The lower price for work that 
 priority-tier,Priority tier,Business and money,Faster service for a higher price.,4.5.1
 flex-tier,Flex tier,Business and money,Cheaper service that may be slow or refused.,4.5.1
 gross-margin,Gross margin,Business and money,What is left of sales after the direct costs. For a host mainly the rent of chips.,5.3
-operating-margin,Operating margin,Business and money,"What is left after staff, research and sales as well.",5.3
-compute-margin,Compute margin,Business and money,"Sales less the cost of computing only. The labs' favorite, and not comparable with gross margin.",5.3
+operating-margin,Operating margin,Business and money,"What is left of sales after direct costs, staff, research and selling.",5.3
+compute-margin,Compute margin,Business and money,"Sales less the cost of running models, often for paying users only. Not comparable with the gross margin.",5.3
 cost-of-revenue,Cost of revenue,Business and money,The direct costs in the accounts. Firms draw the line differently.,5.3
 recognized-revenue,Recognized revenue,Business and money,"Sales that were earned in the period, by the rules of accounting.",4.6.1
 run-rate,Run rate,Business and money,One month or quarter projected to a year. Not a year's sales.,4.6.1
@@ -320,19 +320,19 @@ switching-cost,Switching cost,Business and money,What it costs a customer to lea
 lock-in,Lock-in,Business and money,"A high switching cost, made on purpose or not.",6.1
 vertical-integration,Vertical integration,Business and money,One firm owning several steps of the chain.,6.1
 elasticity,Elasticity,Business and money,How strongly demand grows when the price falls. Above 1 total spending rises.,5.5
-jevons-paradox,Jevons paradox,Business and money,Cheaper use of a resource can raise its total use. Named after a book on coal of 1865.,5.5
+jevons-paradox,Jevons paradox,Business and money,"Cheaper use of a resource can raise its total use. Named after the economist W. Stanley Jevons, who wrote on coal in 1865.",5.5
 open-core,Open core,Business and money,"The basis is free, extras cost money.",4.6.2
 support-contract,Support contract,Business and money,"Money for repairs, answers and long-lived versions of a free program.",4.3.13
 marketplace,Marketplace,Business and money,A shop in which many sellers offer the same models.,4.3.16
 prepaid-credit,Prepaid credit,Business and money,Money paid before use.,4.3.16
 data-residency,Data residency,Business and money,The promise that data stay in one country.,4.1
 zero-data-retention,Zero data retention,Business and money,The promise that texts are not stored.,4.1
-subprocessor,Subprocessor,Business and money,A supplier that may see a customer's data. Firms must list them.,4.5.1
+subprocessor,Subprocessor,Business and money,A supplier that may see a customer's data. Many firms publish a list.,4.5.1
 vllm,vLLM,Programs and services by name,"The most used open engine, begun at Berkeley in 2023. A foundation holds its name.",3.1
 sglang,SGLang,Programs and services by name,"vLLM's closest open rival, strong with shared text and new models.",3.2
 tensorrt-llm,TensorRT-LLM,Programs and services by name,NVIDIA's own open engine.,3.3
 nvidia-dynamo,NVIDIA Dynamo,Programs and services by name,"NVIDIA's open layer above the engines: routing, split, planning.",3.4
-nim,NIM,Programs and services by name,NVIDIA's paid packages of models with an engine.,4.3.14
+nim,NIM,Programs and services by name,NVIDIA's packages of a model with an engine. Free of charge since about August 2026. Support costs money.,4.3.14
 llm-d,llm-d,Programs and services by name,"An open layer above vLLM for Kubernetes, by Red Hat, Google, IBM and others.",3.5
 llama-cpp,llama.cpp,Programs and services by name,The open engine for private computers.,3.7
 ollama,Ollama,Programs and services by name,The easiest door to local models. Runs mostly on llama.cpp.,4.4.4
@@ -345,7 +345,7 @@ mindie,MindIE,Programs and services by name,Huawei's engine for its Ascend chips
 rtp-llm,RTP-LLM,Programs and services by name,Alibaba's own engine.,4.7
 deepinfer,DeepInfer,Programs and services by name,"The core of DeepSeek's engine, opened in October 2026.",4.7
 mantle,Mantle,Programs and services by name,Amazon's engine under its service Bedrock.,4.7
-tilert,TileRT,Programs and services by name,A closed engine that beats the open ones at very high speeds.,4.5.4
+tilert,TileRT,Programs and services by name,"A closed engine by the team Tile-AI. In one neutral test it was level with SGLang at normal speeds and ahead at high ones, with the free vLLM on its reading chips.",4.5.4
 bedrock,Bedrock,Programs and services by name,Amazon's service for models of many makers.,4.4.2
 foundry-microsoft,Foundry (Microsoft),Programs and services by name,Microsoft's service for models of many makers.,4.4.2
 hugging-face,Hugging Face,Programs and services by name,The library in which most open models lie.,4.4.3
@@ -362,7 +362,7 @@ artificial-analysis,Artificial Analysis,Programs and services by name,A site tha
 tape-out,Tape-out,Work between chips and software,The day on which a chip design goes to the factory. A useful picture for a model release that cannot be changed.,6.1
 foundry-chips,Foundry (chips),Work between chips and software,A factory that makes chips for others.,6.1
 design-house,Design house,Work between chips and software,A firm that designs chips and has no factory.,6.1
-design-software,Design software,Work between chips and software,The tools with which chips are designed. Two firms sell most of them.,6.1
+design-software,Design software,Work between chips and software,The tools with which chips are designed. Three firms sell most of them.,6.1
 process-node,Process node,Work between chips and software,"A generation of chip making, such as 3 nanometers.",3.18
 chiplet,Chiplet,Work between chips and software,One of several small chips in one package.,3.18
 packaging,Packaging,Work between chips and software,Joining chips and memory into one part.,3.18
@@ -376,3 +376,16 @@ verifier,Verifier,AI that writes code,The program that checks whether a kernel i
 unit-test,Unit test,AI that writes code,A small automatic check of one piece of code.,2.16
 superoptimizer,Superoptimizer,AI that writes code,A program that searches for the shortest program with the same result. An idea of 1987.,2.16
 autotuning,Autotuning,AI that writes code,Trying many settings by machine and keeping the fastest.,2.16
+notes,Notes,Attention and the cache,Our word for the KV cache: what a model keeps on text that it has read.,1.3
+seat,"Seat, slot",Engine and scheduling,The place of one request in a running batch.,1.4
+stored-text,Stored text,Attention and the cache,"Our word for text whose notes are kept, so that it need not be read again. Trade word: cached tokens.",2.3
+guessing-ahead,Guessing ahead,Engine and scheduling,Our word for speculative decoding.,2.7
+smaller-numbers,Smaller numbers,Numbers and formats,Our word for quantization.,2.6
+reading-writing-apart,Reading and writing apart,Work between chips and software,"Our word for disaggregation, also ""a split"": two groups of machines, one for prefill and one for decode.",2.8
+spread-experts,"Spread experts, wide layout",Work between chips and software,Our words for wide expert parallelism: the parts of one expert model lie on many chips.,2.9
+conductor,Conductor,Engine and scheduling,"Our word for the software above many engines, such as Dynamo or llm-d. Trade word: orchestrator.",3.4
+training-by-trial,Training by trial,The basics,"Our word for reinforcement learning: the model answers, a score comes back, the model is adjusted.",3.15
+semianalysis,SemiAnalysis,Programs and services by name,A research firm on chips and AI. It runs the public benchmark InferenceX.,3.16
+epoch-ai,Epoch AI,Programs and services by name,A research group that measures models and the price of their answers.,5.2
+prospectus,Prospectus,Business and money,The document that a firm must publish before it lists its shares. The best public source on young firms.,4.6.5
+recorded-launch,Recorded launch,Compilers and kernels,"The commands for one step of a model are recorded once and replayed, so that the processor does not hold up the chip.",2.1

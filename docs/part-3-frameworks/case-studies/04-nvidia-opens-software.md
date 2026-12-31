@@ -1,6 +1,6 @@
-# Why the chip maker gave its software away: TensorRT-LLM and Dynamo
+# 3.19.4 Why the chip maker gave its software away: TensorRT-LLM and Dynamo
 
-**Type:** case study 3.19.4 · **Checked:** 2026-12-30 · **Main sources:** source code and release notes, grade A to B; NVIDIA's filings, calls and posts, grade A to D · **Reading time:** 8 minutes
+**Type:** case study 3.19.4 · **Checked:** 2026-12-30 · **Main sources:** source code and release notes, grade A to B; NVIDIA's filings, calls and posts, grade A to D · **Reading time:** 10 minutes
 
 ## The short version
 

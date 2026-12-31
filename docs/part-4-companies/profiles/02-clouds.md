@@ -1,6 +1,6 @@
-# Large clouds and GPU clouds: six short profiles
+# 4.4.2 Large clouds and GPU clouds: six short profiles
 
-**Type:** short profiles 4.4.2 · **Checked:** 2026-12-31 · **Question:** with what software do the clouds run models, and what does a developer get? · **Reading time:** 11 minutes
+**Type:** short profiles 4.4.2 · **Checked:** 2026-12-31 · **Question:** with what software do the clouds run models, and what does a developer get? · **Reading time:** 15 minutes
 
 ## How to read these profiles
 

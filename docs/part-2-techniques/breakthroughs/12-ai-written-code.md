@@ -1,6 +1,6 @@
-# AI systems that write inference code
+# 2.18.12 AI systems that write inference code
 
-**Type:** breakthrough story 2.18.12 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.16](../cards/2.16-ai-written-inference.md) · **Reading time:** 7 minutes
+**Type:** breakthrough story 2.18.12 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.16](../cards/2.16-ai-written-inference.md) · **Reading time:** 9 minutes
 
 > **In one sentence:** machines have searched for faster code since 1987, but only when a language model proposed the code and an honest test judged it did the search reach the programs that serve AI itself.
 

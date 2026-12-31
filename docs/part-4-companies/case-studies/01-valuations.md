@@ -1,6 +1,6 @@
-# How inference clouds reached very high valuations
+# 4.6.1 How inference clouds reached very high valuations
 
-**Type:** business case 4.6.1 · **Checked:** 2026-12-31 · **Question:** why are firms that few had heard of in 2023 worth $88 billion together at the end of 2026, and what must come true? · **Reading time:** 7 minutes
+**Type:** business case 4.6.1 · **Checked:** 2026-12-31 · **Question:** why are firms that few had heard of in 2023 worth $88 billion together at the end of 2026, and what must come true? · **Reading time:** 9 minutes
 
 ## The short version
 

@@ -1,6 +1,6 @@
-# Modal
+# 4.3.4 Modal
 
-**Type:** company deep dive 4.3.4 · **Checked:** 2026-12-31 · **Group:** serverless and developer platform · **Sources:** company posts and prices, two interviews with the chief executive, filings of Modal and of a supplier, customers' own pages, five outside tests · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.4 · **Checked:** 2026-12-31 · **Group:** serverless and developer platform · **Sources:** company posts and prices, two interviews with the chief executive, filings of Modal and of a supplier, customers' own pages, five outside tests · **Reading time:** 15 minutes
 
 ## Snapshot
 

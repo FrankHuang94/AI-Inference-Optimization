@@ -898,7 +898,7 @@ About $3.55. The machine and the interest on it are 64%. ([5.1](../part-5-econom
 
 <details><summary><b>146.</b> What does a million tokens cost to make at half use?</summary>
 
-About 34 cents written, 7 cents new, and 0.025 cents read again from a store. ([5.1](../part-5-economics/5.1-cost-per-token.md))
+By our example about 34 cents written, 7 cents new, and 0.025 to 0.083 cents read again from a store. ([5.1](../part-5-economics/5.1-cost-per-token.md))
 
 </details>
 
@@ -928,7 +928,7 @@ The same chip did 7.5 times the work at the same speed. Part of it is a wider la
 
 <details><summary><b>151.</b> Which three prices move in three different ways?</summary>
 
-A fixed ability falls fast. A fixed model hardly moves. The best model of the day is no cheaper than three years ago. ([5.2](../part-5-economics/5.2-prices.md))
+A fixed ability falls fast. A fixed model hardly moves. A token of the best model of the day is no cheaper than three years ago. ([5.2](../part-5-economics/5.2-prices.md))
 
 </details>
 
@@ -944,21 +944,21 @@ Four points. Its range goes from 6 to 117,290. ([5.2](../part-5-economics/5.2-pr
 
 </details>
 
-<details><summary><b>154.</b> How many of 174 models of nine makers kept their list price while they were on sale?</summary>
+<details><summary><b>154.</b> How often does the list price of one and the same model change?</summary>
 
-142. ([5.2](../part-5-economics/5.2-prices.md))
+Seldom. Of 247 models at 13 sellers we found no second price for 191. ([5.2](../part-5-economics/5.2-prices.md))
 
 </details>
 
-<details><summary><b>155.</b> One test score became 363 times cheaper in 15 months. What did the largest share?</summary>
+<details><summary><b>155.</b> OpenAI's price for one test score fell 363 times. How far did the market's price for that score fall, and why?</summary>
 
-Two cuts of the price list made 25 times of it. Shorter answers made most of the rest. ([5.2](../part-5-economics/5.2-prices.md))
+108 times, because Google sold the same score for less on the first day. Two cuts on OpenAI's list made 25 times of the 363, shorter answers most of the rest. ([5.2](../part-5-economics/5.2-prices.md))
 
 </details>
 
 <details><summary><b>156.</b> How much cheaper did a model of the same size get at one seller in three years?</summary>
 
-4.9 times. The rent of the chip fell 2.3 times in the same time. ([5.2](../part-5-economics/5.2-prices.md))
+4.9 times at DeepInfra, and hardly at all at the three others that we follow. The rent of the chip fell 2.3 times by a broad index. ([5.2](../part-5-economics/5.2-prices.md))
 
 </details>
 
@@ -968,13 +968,13 @@ It got 15 times longer, while the written token got 5 times cheaper. ([5.2](../p
 
 </details>
 
-<details><summary><b>158.</b> Which year first saw many price rises?</summary>
+<details><summary><b>158.</b> Were there more price rises or price cuts in 2026?</summary>
 
-2026. We found 26 rises since 2025, 20 of them in 2026 or on the first day of 2027. ([5.2](../part-5-economics/5.2-prices.md))
+More cuts. For one and the same model we count 35 cuts and 15 rises. Another 16 new models opened dearer than the ones that they follow. ([5.2](../part-5-economics/5.2-prices.md))
 
 </details>
 
-<details><summary><b>159.</b> Who keeps the most of 100 dollars of sales in autumn 2026?</summary>
+<details><summary><b>159.</b> Who keeps the most of 100 dollars of its own sales in autumn 2026?</summary>
 
 The makers of memory, 72 to 83 as operating profit. NVIDIA keeps 67, TSMC 59. ([5.3](../part-5-economics/5.3-margins.md))
 
@@ -988,7 +988,7 @@ About 6 before interest, and minus 17.5 after it. ([5.3](../part-5-economics/5.3
 
 <details><summary><b>161.</b> What is the difference between a gross and an operating margin?</summary>
 
-The gross margin takes off direct costs. The operating margin takes off staff, research and sales as well. ([5.3](../part-5-economics/5.3-margins.md))
+The gross margin takes off direct costs. The operating margin also takes off research, sales and offices. ([5.3](../part-5-economics/5.3-margins.md))
 
 </details>
 
@@ -1004,7 +1004,7 @@ The gross margin takes off direct costs. The operating margin takes off staff, r
 
 </details>
 
-<details><summary><b>164.</b> Which risk does a seller of tokens carry that a seller of chip-hours does not?</summary>
+<details><summary><b>164.</b> Which risks does a seller of tokens carry that a seller of chips on contract does not?</summary>
 
 Empty hours, and falling token prices. ([5.4](../part-5-economics/5.4-business-models.md))
 
@@ -1016,33 +1016,33 @@ Less. OpenRouter's 5.5% brought 4.8 cents on a million paid tokens in January 20
 
 </details>
 
-<details><summary><b>166.</b> Which way of charging keeps the most of each dollar?</summary>
+<details><summary><b>166.</b> Does a license keep more of each dollar than a machine?</summary>
 
-A license or support: 38 to 85 of 100 as gross margin. But few dollars go there. ([5.4](../part-5-economics/5.4-business-models.md))
+It can. SiliconFlow sells both: 82 of 100 as gross margin on licenses, minus 119 in its cloud. At Z.ai licenses left 38. ([5.4](../part-5-economics/5.4-business-models.md))
 
 </details>
 
 <details><summary><b>167.</b> What do customers pay extra for on machines of their own at a host?</summary>
 
-A model of their own, a promise of speed, or a wall around the data. The work itself costs 2.5 times as much. ([5.4](../part-5-economics/5.4-business-models.md))
+A model of their own, a promise of speed, or a wall around the data. With busy and quiet hours the same work costs 2.5 times as much. ([5.4](../part-5-economics/5.4-business-models.md))
 
 </details>
 
-<details><summary><b>168.</b> Tokens got 84% cheaper on OpenRouter in 2026. What happened to the bill?</summary>
+<details><summary><b>168.</b> Tokens got much cheaper on OpenRouter in 2026. What happened to the bill?</summary>
 
-It grew 8.4 times, because tokens grew 52 times. ([5.5](../part-5-economics/5.5-demand.md))
-
-</details>
-
-<details><summary><b>169.</b> Did cheaper tokens start the growth?</summary>
-
-No. From January to July US firms bought 3.7 times the tokens at a price that rose by about a fifth. Agents came first (our reading). ([5.5](../part-5-economics/5.5-demand.md))
+It grew 6.6 times, because paid tokens grew about 36 times (four weeks at each end, January to November). ([5.5](../part-5-economics/5.5-demand.md))
 
 </details>
 
-<details><summary><b>170.</b> Why did the average token get cheaper?</summary>
+<details><summary><b>169.</b> Did cheaper tokens start the growth of 2026?</summary>
 
-It became another kind of token: read again from a store, for an open model. Lower list prices of the same model explain nothing. ([5.5](../part-5-economics/5.5-demand.md))
+Not alone. From January to July the firms in Ramp's data bought 3.7 times the tokens at a price that hardly moved. We think that agents mattered most. ([5.5](../part-5-economics/5.5-demand.md))
+
+</details>
+
+<details><summary><b>170.</b> Why did the average token on OpenRouter get cheaper?</summary>
+
+Mostly it became another kind of token: read again from a store, for an open model. Cuts of the same model explain almost nothing there. ([5.5](../part-5-economics/5.5-demand.md))
 
 </details>
 
@@ -1052,21 +1052,21 @@ Thrift can raise total use. Britain spent more on light for a century, and less 
 
 </details>
 
-<details><summary><b>172.</b> From which share of busy hours does a chip of one's own beat the middle price for tokens?</summary>
+<details><summary><b>172.</b> From which share of its full work does a chip of one's own beat the middle price for tokens?</summary>
 
-24%. One rented by the hour needs 56%. Engineers are not counted. ([5.6](../part-5-economics/5.6-build-rent-buy.md))
+24%. One rented for three years needs 30%. One by the hour that is never given back needs 56%. Engineers are not counted. ([5.6](../part-5-economics/5.6-build-rent-buy.md))
 
 </details>
 
 <details><summary><b>173.</b> How large must the yearly token bill be to carry three engineers?</summary>
 
-About $2 to $3 million, with rented chips that are busy 50% to 75% of the time. ([5.6](../part-5-economics/5.6-build-rent-buy.md))
+About $2 to $3 million, if the chips do 50% to 75% of their full work. With a daily peak of 2.5 times the average, own chips need about $7 million. ([5.6](../part-5-economics/5.6-build-rent-buy.md))
 
 </details>
 
 <details><summary><b>174.</b> What turns the answer to "buy tokens or run it yourself" round?</summary>
 
-A model that only you have, and work that fills the night. ([5.6](../part-5-economics/5.6-build-rent-buy.md))
+A model that only you have, work that fills the night, and text that no seller may see. ([5.6](../part-5-economics/5.6-build-rent-buy.md))
 
 </details>
 
@@ -1080,19 +1080,19 @@ They divide their average hour by their busiest one. ([5.6](../part-5-economics/
 
 <details><summary><b>176.</b> Which three things have kept a margin in the chip industry?</summary>
 
-A scarce good, a gate that everybody must pass, and a product without a rival. ([6.1](../part-6-synthesis/6.1-value-capture.md))
+A scarce good, a gate that every buyer must pass, and a product without a rival. ([6.1](../part-6-synthesis/6.1-value-capture.md))
 
 </details>
 
 <details><summary><b>177.</b> How many of the three does a host of open models have?</summary>
 
-None. The model, the interface and the engine are the same everywhere. ([6.1](../part-6-synthesis/6.1-value-capture.md))
+None, by our judgment. The model, the interface and the engine are the same everywhere. ([6.1](../part-6-synthesis/6.1-value-capture.md))
 
 </details>
 
 <details><summary><b>178.</b> How large is the toll of design software on world chip sales?</summary>
 
-1% to 3%. It is a fine business, and a small one beside the chip makers. ([6.1](../part-6-synthesis/6.1-value-capture.md))
+0.8% to 1.6% for the software alone, in two quarters of 2025 and 2026. It is a fine business, and a small one beside the chip makers. ([6.1](../part-6-synthesis/6.1-value-capture.md))
 
 </details>
 
@@ -1102,9 +1102,9 @@ It makes chips, clouds and models more useful. Those who sell these pay for it a
 
 </details>
 
-<details><summary><b>180.</b> What do investors pay for one dollar of sales at the makers of memory, and at Anthropic?</summary>
+<details><summary><b>180.</b> What do investors pay for one dollar of yearly sales at the makers of memory, and at Anthropic?</summary>
 
-2.5 to 3 dollars, and 30. ([6.1](../part-6-synthesis/6.1-value-capture.md))
+2.5 to 3 dollars, and 30, at the pace of the last quarter. ([6.1](../part-6-synthesis/6.1-value-capture.md))
 
 </details>
 

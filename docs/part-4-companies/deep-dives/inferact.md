@@ -1,6 +1,6 @@
-# Inferact (vLLM)
+# 4.3.7 Inferact (vLLM)
 
-**Type:** company deep dive 4.3.7 · **Checked:** 2026-12-31 · **Group:** engine company · **Sources:** company posts, its contract and documentation, vLLM's governance files and git history, a marketplace's public counts · **Reading time:** 10 minutes
+**Type:** company deep dive 4.3.7 · **Checked:** 2026-12-31 · **Group:** engine company · **Sources:** company posts, its contract and documentation, vLLM's governance files and git history, a marketplace's public counts · **Reading time:** 14 minutes
 
 ## Snapshot
 

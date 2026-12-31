@@ -1,6 +1,6 @@
-# Cursor and Fireworks: when the old file is the guess
+# 2.19.4 Cursor and Fireworks: when the old file is the guess
 
-**Type:** case study 2.19.4 · **Checked:** 2026-12-30 · **Main source:** posts by the two companies, grade D for speed · **Reading time:** 8 minutes
+**Type:** case study 2.19.4 · **Checked:** 2026-12-30 · **Main source:** posts by the two companies, grade D for speed · **Reading time:** 9 minutes
 
 ## The short version
 

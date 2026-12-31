@@ -1,6 +1,6 @@
-# Splitting prefill from decode
+# 2.18.8 Splitting prefill from decode
 
-**Type:** breakthrough story 2.18.8 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.8](../cards/2.08-prefill-decode-split.md) · **Reading time:** 6 minutes
+**Type:** breakthrough story 2.18.8 · **Checked:** 2026-12-30 · **Mechanism:** [card 2.8](../cards/2.08-prefill-decode-split.md) · **Reading time:** 8 minutes
 
 > **In one sentence:** two teams gave the two jobs of a model to different machines, and three years later chips are sold for only one of them.
 

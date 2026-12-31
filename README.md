@@ -57,8 +57,8 @@ The full rules are [here](docs/reference/evidence-rules.md).
 | 2 | Optimization techniques ★ | 40 | 78,000 |
 | 3 | Frameworks and software systems ★ | 25 | 56,000 |
 | 4 | Company landscape ★ | 41 | 76,000 |
-| 5 | Economics | 6 | 8,000 |
-| 6 | Synthesis | 5 | 8,000 |
+| 5 | Economics | 6 | 10,000 |
+| 6 | Synthesis | 5 | 9,000 |
 | Reference | Glossary, papers, timeline, conversation guide, flashcards | 6 | 18,000 |
 <!-- nav:end -->
 
