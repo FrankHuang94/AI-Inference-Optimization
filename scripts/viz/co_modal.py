@@ -60,7 +60,7 @@ def kimi():
         ax.text(x[0] + dx, y[0] + dy, t, fontweight="bold", va="center", fontsize=11)
     ax.annotate("", (bx[2], ay[2] - .12) if False else (ax_[2] - 12, ay[2] - .02), (bx[2] + 10, by[2] + .05), arrowprops=dict(arrowstyle="->", color=C.INK2, lw=1.6))
     ax.text(150, 1.98, f"four users:\n{ay[2] / by[2]:.1f} times the work", ha="right", fontsize=10.5); ax.annotate("", (ax_[3] + 3, ay[3] - .14), (bx[0] + 2, by[0] + .13), arrowprops=dict(arrowstyle="->", color=M, lw=1.6, ls=(0, (5, 3))))
-    ax.text(170, .62, "Modal's 5.6 times:\none user before,\nsix users after", fontsize=10.5, color=C.INK, va="center")
+    ax.text(170, .62, "Modal's 5.6 times,\nas we read it: one user\nbefore, six after", fontsize=10.5, color=C.INK, va="center")
     ax.set_xlabel("Tokens a second for each user"); ax.set_ylabel("Million tokens a minute for each GPU"); ax.set_xlim(0, 440); ax.set_ylim(0, 3)
     K.save(fig, "charts/modal-kimi.svg", "Source: Modal, chart in \"Trillion tokens, trillion parameters\", 2026, read by us within about 2%; grade D. Requests of about 100,000 tokens with 500 tokens of answer; engine SGLang.", "Speed for each user against work for each GPU, before and after Modal's changes",
            "; ".join(f"{k} users: {a:g} to {b:g} tokens a second, {c:g} to {d:g} million tokens a minute" for k, a, b, c, d in zip(u, bx, ax_, by, ay)))

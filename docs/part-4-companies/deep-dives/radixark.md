@@ -68,17 +68,17 @@ The new work is about training, not serving. When a model learns from trial and 
 
 ## Contributions to open source
 
-![Diagram. The charity LMSYS owns SGLang. Two of its eight officers founded RadixArk, one works at Meta. RadixArk raised $100 million; the charity had an income of $0.9 million in 2025.](../../assets/svg/radixark-owner.svg)
+![Diagram. The charity LMSYS owns SGLang. Of its eight officers two or three work at RadixArk and one at Meta. RadixArk raised $100 million; the charity had an income of $0.9 million in 2025.](../../assets/svg/radixark-owner.svg)
 
 **Figure 6. SGLang does not belong to RadixArk.** Source: [LMSYS](https://www.lmsys.org/about), tax data for 2025 and the [consortium post](https://www.lmsys.org/blog/2026-11-12-sglang-consortium), November 2026.
 
 ![Bar chart of the 18 people who drive merges in SGLang: RadixArk 9, Meta 4, others 5.](../../assets/charts/radixark-seats.svg)
 
-**Figure 7. Nine of 18, and there are no votes.** Source: SGLang's [list of maintainers](https://github.com/sgl-project/sglang/blob/48602b700b00aab999a28a1925c8012bec4c604a/.github/MAINTAINER.md), December 2026; `data/calc/maintainers_by_employer.csv`. These 18 may accept changes and skip the checks. Others with write access may accept them after the checks; how many is not public.
+**Figure 7. Nine of the 18, and half of a double key.** Source: SGLang's [list of maintainers](https://github.com/sgl-project/sglang/blob/48602b700b00aab999a28a1925c8012bec4c604a/.github/MAINTAINER.md), December 2026; `data/calc/maintainers_by_employer.csv`. These 18 may accept changes and skip the checks. Others with write access may accept them after the checks; how many is not public. The file names no votes. New people are chosen through two persons, one at Meta and the head of RadixArk.
 
 **It has happened before.** LMSYS began in 2023 as a group from several universities. Its other famous project, Chatbot Arena, left to become a company. In January 2026 that company was [worth $1.7 billion](https://siliconangle.com/2026/01/06/ai-evaluation-startup-lmarena-raises-150m-1-7b-valuation/) (grade E). LMSYS calls such a project "graduated". SGLang has stayed with the charity, and the company grew beside it.
 
-**How much of the code does it write?** The answer depends on the rule. From July to December 2026, 2% of SGLang's changes had an address of RadixArk as author, 275 of 11,923. Count every change by a person who has ever used such an address, and it is 23%. Add people whose job is known only from posts, and it is 34%. Four of these people alone wrote 23%.
+**How much of the code does it write?** The answer depends on the rule. From July to December 2026, 2% of SGLang's changes had an address of RadixArk as author, 275 of 11,923. Count every change by a person who has ever used such an address, and it is 23%. Add people whose job is known only from posts, and it is 34%. Four of these people alone wrote 22%.
 
 vLLM's rules say that seats belong to people and not to companies. SGLang has no such text. Since November 2026 a consortium of nine companies, RadixArk among them, gives advice, with two meetings a year on the plan. By its own words the maintainers ["keep responsibility"](https://www.lmsys.org/blog/2026-11-12-sglang-consortium) for technical decisions.
 
@@ -86,7 +86,7 @@ vLLM's rules say that seats belong to people and not to companies. SGLang has no
 
 We found no outside speed test of its service, because there is no public service to test. Moonshot, which checks everybody who serves its Kimi models, names RadixArk as the [reference for SGLang](https://github.com/MoonshotAI/Kimi-Vendor-Verifier) on Kimi K3. Its answers match the maker's (grade C). For the newer Kimi K3.1 Pro it is not on the list.
 
-The one speed figure comes from a supplier. DigitalOcean prints [more than 3,500 tokens a second](https://www.digitalocean.com/customers/radixark) for each AMD chip with DeepSeek V4. The figure is from the public benchmark [InferenceX](https://inferencex.semianalysis.com/), June 2026. At that load each user got about 4 tokens a second there, slower than most people read. It measures SGLang on an AMD chip, not RadixArk's service (grade C).
+The one speed figure comes from a supplier. DigitalOcean prints [more than 3,500 tokens a second](https://www.digitalocean.com/customers/radixark) for each AMD chip with DeepSeek V4. The figure is from the public benchmark [InferenceX](https://inferencex.semianalysis.com/api/v1/benchmarks/history?model=DeepSeek-V4-Pro&isl=8192&osl=1024), June 2026, and counts text read and written together. On 11 June each chip read about 3,200 tokens a second and wrote about 400. Each user got 4 a second, slower than most people read, and waited 48 seconds for the first word. It measures SGLang on an AMD chip, not RadixArk's service (grade C).
 
 ## Customer case study
 
@@ -135,7 +135,7 @@ RadixArk rents. DigitalOcean [names it](https://www.digitalocean.com/customers/r
 
 ## Advantage test
 
-![Bar chart of nine scores from 0 to 5. Neutrality, talent and influence over open source score 4. Capital, customers and access to chips score 2. Data, lock-in and speed score 1.](../../assets/charts/radixark-advantage.svg)
+![Bar chart of nine scores from 0 to 5. Talent and influence over open source score 4. Neutrality scores 3. Capital, customers and access to chips score 2. Data, lock-in and speed score 1.](../../assets/charts/radixark-advantage.svg)
 
 **Figure 8. Everything strong is in the project, nothing yet in the business.** Source: this repo's judgment, December 2026, by [one written rule](../../reference/evidence-rules.md#the-advantage-test-on-company-pages); evidence in `data/calc/advantage_scores.csv`.
 
@@ -148,7 +148,7 @@ RadixArk rents. DigitalOcean [names it](https://www.digitalocean.com/customers/r
 | Customer relationships | 2 | Praise by name, no payer; its one case has only its own numbers |
 | Proprietary workload data | 1 | Little traffic of its own |
 | Talent | 4 | Four of the most active authors of SGLang |
-| Neutrality | 4 | Chips of five makers |
+| Neutrality | 3 | The free engine runs on chips of five makers. On which chips its paid platform runs is not public |
 | Access to capital | 2 | One round of $100M |
 
 **Could a well-funded rival copy this in 12 months?** Not the position in SGLang. The paid part, probably: large labs write training software of their own.
@@ -159,7 +159,7 @@ RadixArk rents. DigitalOcean [names it](https://www.digitalocean.com/customers/r
 
 **Bull.** Companies begin to train open models on their own work. RadixArk holds the whole chain for that and does not have to win the price war for tokens.
 
-**Bear.** Most of its users pay nothing. Its engine belongs to a small charity. Two of its eight officers founded RadixArk and one works at Meta; for the other five we found no employer. Its investors sell the chips between which it should be neutral: NVIDIA, AMD and MediaTek, and the heads of Intel and Broadcom.
+**Bear.** Most of its users pay nothing. Its engine belongs to a small charity. Two of its eight officers founded RadixArk. A third very likely works there, by an address in the code history. One works at Meta; for the other four we found no employer. Its investors sell the chips between which it should be neutral: NVIDIA, AMD and MediaTek, and the heads of Intel and Broadcom.
 
 **The fact that would settle it:** a public price list, or a named customer who pays for the platform.
 

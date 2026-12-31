@@ -38,7 +38,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.0 History | 4,365 | 4,500 | 8 | 8 |
 | 2.1 Kernels and compilers | 2,660 | 2,800 | 11 | 8 |
 | 2.2 Efficient attention | 2,489 | 2,800 | 12 | 8 |
-| 2.3 Prefix caching | 2,676 | 2,800 | 10 | 8 |
+| 2.3 Prefix caching | 2,694 | 2,800 | 10 | 8 |
 | 2.4 KV cache compression | 2,508 | 2,800 | 12 | 8 |
 | 2.5 KV cache offloading | 2,737 | 2,800 | 9 | 8 |
 | 2.6 Quantization | 2,542 | 2,800 | 12 | 8 |
@@ -49,8 +49,8 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.11 Scheduling and cache-aware routing | 2,703 | 2,800 | 11 | 8 |
 | 2.12 Model routing and cascades | 2,596 | 2,800 | 12 | 8 |
 | 2.13 Pruning and distillation | 2,604 | 2,800 | 13 | 8 |
-| 2.14 Pictures, video and voice | 2,714 | 2,800 | 12 | 8 |
-| 2.15 Structured output and agents | 2,714 | 2,800 | 11 | 8 |
+| 2.14 Pictures, video and voice | 2,723 | 2,800 | 12 | 8 |
+| 2.15 Structured output and agents | 2,718 | 2,800 | 11 | 8 |
 | 2.16 AI-written inference code | 2,724 | 2,800 | 12 | 8 |
 | 2.17 How techniques combine | 2,917 | 3,000 | 6 | 6 |
 | 2.18.1 Shrinking attention memory | 1,115 | 1,200 | 5 | 5 |
@@ -76,9 +76,9 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.19.9 When optimization goes wrong | 1,579 | 1,500 | 6 | 5 |
 | 2.19.10 Same model, different answers | 1,445 | 1,500 | 6 | 5 |
 | 3.0 History of the engines | 3,866 | 4,000 | 10 | 8 |
-| 3.1 vLLM | 2,950 | 3,000 | 14 | 8 |
-| 3.2 SGLang | 2,855 | 3,000 | 11 | 8 |
-| 3.3 TensorRT-LLM | 2,900 | 3,000 | 10 | 8 |
+| 3.1 vLLM | 2,954 | 3,000 | 14 | 8 |
+| 3.2 SGLang | 2,860 | 3,000 | 11 | 8 |
+| 3.3 TensorRT-LLM | 2,921 | 3,000 | 10 | 8 |
 | 3.4 NVIDIA Dynamo | 3,041 | 3,000 | 10 | 8 |
 | 3.5 llm-d and Kubernetes | 2,724 | 3,000 | 10 | 8 |
 | 3.6 The cache layer | 2,818 | 3,000 | 9 | 8 |
@@ -100,18 +100,18 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 3.19.4 NVIDIA opens its software | 1,361 | 1,500 | 5 | 5 |
 | 3.19.5 A new model on release day | 1,294 | 1,500 | 6 | 5 |
 | 3.19.6 AMD's software gap | 1,715 | 1,500 | 6 | 5 |
-| 4.0 How the industry formed | 4,034 | 4,000 | 10 | 8 |
-| 4.1 Market map and twelve briefs | 5,916 | 6,000 | 10 | 8 |
-| 4.2 The database | 574 | | 4 | 4 |
-| 4.3.1 Baseten | 2,298 | 1,800 | 8 | 5 |
-| 4.3.2 Fireworks AI | 2,084 | 1,800 | 10 | 5 |
-| 4.3.3 Together AI | 1,933 | 1,800 | 9 | 5 |
-| 4.3.4 Modal | 1,832 | 1,800 | 10 | 5 |
-| 4.3.5 fal | 1,757 | 1,800 | 9 | 5 |
-| 4.3.6 DeepInfra | 1,950 | 1,800 | 10 | 5 |
-| 4.3.7 Inferact | 1,887 | 1,800 | 8 | 5 |
-| 4.3.8 RadixArk | 1,731 | 1,800 | 8 | 5 |
-| 4.3.9 Tensormesh | 1,724 | 1,800 | 8 | 5 |
+| 4.0 How the industry formed | 4,186 | 4,000 | 10 | 8 |
+| 4.1 Market map and twelve briefs | 6,056 | 6,000 | 10 | 8 |
+| 4.2 The database | 589 | | 4 | 4 |
+| 4.3.1 Baseten | 2,299 | 1,800 | 8 | 5 |
+| 4.3.2 Fireworks AI | 2,223 | 1,800 | 10 | 5 |
+| 4.3.3 Together AI | 2,052 | 1,800 | 9 | 5 |
+| 4.3.4 Modal | 1,958 | 1,800 | 10 | 5 |
+| 4.3.5 fal | 1,867 | 1,800 | 9 | 5 |
+| 4.3.6 DeepInfra | 2,117 | 1,800 | 10 | 5 |
+| 4.3.7 Inferact | 1,913 | 1,800 | 8 | 5 |
+| 4.3.8 RadixArk | 1,782 | 1,800 | 8 | 5 |
+| 4.3.9 Tensormesh | 1,786 | 1,800 | 8 | 5 |
 
 Most pages run a tenth to a fifth below their targets. The build spec calls the word count a ceiling, so they were not padded.
 

@@ -8,10 +8,10 @@
 |---|---|
 | What it does | Runs open AI models on machines of its own and sells the output by the token at low prices |
 | Founded | September 2022, Palo Alto, California |
-| Latest round | Series B, $107M, [May 2026](https://deepinfra.com/blog/deepinfra-series-b) (grade D). No value was given. A marketplace for private shares lists only $71.5M, at a value of $263M (grade E, row in `data/funding.csv`). The rest may be credit |
-| Revenue | Above $105M a year, run rate (one month times twelve), September 2026, by its own word (grade D) |
+| Latest round | Series B, $107M, [May 2026](https://deepinfra.com/blog/deepinfra-series-b) (grade D). No value was given. Two databases list $263M and $428M, and one of them only $71.5M of shares (grade E, row in `data/funding.csv`). The rest may be credit or came later; nobody says |
+| Revenue | Above $105M a year, run rate (a short period scaled to a year; which one is not stated), September 2026, by its own word (grade D) |
 | Chips | **Owned,** in rented halls |
-| Verdict | **Temporary advantage.** Low costs from its own machines, with about 30 people. Nothing holds a customer except price and habit |
+| Verdict | **Temporary advantage.** Low costs from its own machines, with about 30 people. Little holds a customer of the shared service except price and habit |
 
 (Conflict note: Anthropic made the author of this page. DeepInfra resells nine Claude models and passes those prompts to Anthropic. [NVIDIA](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation) and [Samsung](https://www.anthropic.com/news/series-h) have invested in both companies.)
 
@@ -37,7 +37,7 @@ It offers no tuning of models. Of its 94 text models 21 are resold, among them C
 
 ## Software stack
 
-![Three layers. Private: about 1,800 changes to copies of open engines. Open source: vLLM, TensorRT-LLM, SGLang, Dynamo, ModelOpt. Owned: NVIDIA chips in nine rented halls.](../../assets/svg/deepinfra-stack.svg)
+![Three layers. Private: about 900 different changes to copies of open engines. Open source: vLLM, TensorRT-LLM, SGLang, Dynamo, ModelOpt. Owned: NVIDIA chips in nine rented halls.](../../assets/svg/deepinfra-stack.svg)
 
 **Figure 3. The opposite of Baseten: borrowed engines, owned chips.** Source: DeepInfra posts and public code, December 2026.
 
@@ -57,15 +57,15 @@ The company also [documents](https://deepinfra.com/blog/nvidia-blackwell-efficie
 
 **In a commodity, the lowest cost wins.** The company says it in one line: ["owning your infrastructure"](https://deepinfra.com/about) gives control over cost.
 
-![Bar chart for one hour of a B300. Owner, all costs: $2.80 over five years, $4.14 over three. Tenant: $5.07 with a three-year contract, $5.62 to $18.80 by the minute at 28 sellers, middle $9.25, DeepInfra $5.89.](../../assets/charts/deepinfra-own.svg)
+![Bar chart for one hour of a B300. Owner, all costs: $2.80 over five years, $4.14 over three. Tenant: $5.07 with a three-year contract, $5.62 to $18.80 without a contract at 28 sellers, middle $9.25, DeepInfra $5.89.](../../assets/charts/deepinfra-own.svg)
 
-**Figure 4. Compare the same three years: $4.14 for the owner, $5.07 for the tenant.** Source: [DeepInfra](https://deepinfra.com/blog/own-vs-rent-b300-gpu-cluster-cost), 28 December 2026, grade C; `data/calc/b300_own_or_rent.csv`.
+**Figure 4. Spread over three years: $4.14 for the owner, $5.07 for the tenant.** Source: [DeepInfra](https://deepinfra.com/blog/own-vs-rent-b300-gpu-cluster-cost), 28 December 2026, grade C; `data/calc/b300_own_or_rent.csv`.
 
-The first figures are for a cluster that the customer owns and DeepInfra runs. Over three years the owner pays 18% less than a tenant with a contract of the same length. The advertised $2.80 needs five years in which the chip stays useful and busy. Whoever owns gains when rents rise, as in 2026, and loses when they fall.
+The first figures are for a cluster that the customer owns and DeepInfra runs. Spread over three years it costs 18% less than a rental for three years, and staff is included. But the owner must sign for five years; DeepInfra offers no shorter contract. The advertised $2.80 needs all five, with a chip that stays useful and busy. Whoever owns gains when rents rise, as in 2026, and loses when they fall.
 
 ## Contributions to open source
 
-DeepInfra changes the open engines a lot and sends almost nothing back. Its public copies of TensorRT-LLM, Dynamo and vLLM hold about 900 different changes of its own, or 1,800 if each version branch counts again. Three from its addresses were accepted by the main projects in 2026 (`data/calc/company_commits.csv`), at least five with the private addresses of its staff. A line in 337 of its 436 changes to Dynamo names Claude as a co-author.
+DeepInfra changes the open engines a lot and sends almost nothing back. Its public copies of TensorRT-LLM, Dynamo and vLLM hold about 900 different changes of its own, or 1,800 if each version branch counts again. Three from its addresses were accepted by TensorRT-LLM and LMCache in 2026 (`data/calc/company_commits.csv`), at least five with the private addresses of its staff. Four of five of its changes to Dynamo name Claude as a co-author.
 
 ## Independent performance evidence
 
@@ -75,16 +75,18 @@ DeepInfra changes the open engines a lot and sends almost nothing back. Its publ
 
 Four more outside tests cover several sellers. The pages on Baseten, Fireworks, Together, Modal and DeepInfra print the same four (`data/calc/outside_tests.csv`).
 
-| Test | DeepInfra | The other four |
+| Test | DeepInfra | The others in the same test |
 |---|---|---|
-| [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also works for sellers) | 1.83 seconds for the typical answer, ninth of ten; 95.5% right, **4% failed**, above the site's limit of 1% | 0.33 to 1.95 seconds; 95.8% to 99.5% right, up to 1% failed |
-| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, seven models (A) | 0.6 to 6.7 points behind the best seller, through a marketplace | 0 to 6.8 points, once 72. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C) | 100% and 87% | 72% to 100% |
+| [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also sells its tests to vendors) | 1.83 seconds for the typical answer, ninth of ten, and 17 for the slowest 1%, last; 95.5% of all 600 right, **4% never came**, above the site's limit of 1% | 0.33 to 1.95 and 3.2 to 12 seconds; 95.8% to 99.5% right, up to 1% failed |
+| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, seven tests on five models (B) | 0.6 to 6.7 points behind the best seller, through a marketplace | 0 to 6.8 points; Fireworks through a marketplace also 11, 21 and 72, mostly because answers never came. Modal not in it. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines as downloaded: 73% and 76%) | 100% and 87% | 72% to 100%; Modal not in it |
 | Moonshot, late 2026, Kimi K3.1 Pro | Not in it | See the other pages |
 
+Moonshot makes these models and is a partner of Fireworks, Together and Modal, by their own posts.
+
 - **Price and quality.** [Four universities](https://arxiv.org/html/2609.37902v1) compared sellers in a paper of September 2026. DeepInfra was the cheapest in 12 of 17 cases. Its answers were at the top for one Llama model and at the bottom for a small one, a gap that the authors do not count as proven. Their finding for the whole market: a higher price buys speed, not better answers.
-- **Broken orders to tools.** An agent orders a program to run in a fixed form. On 10 October 2025 26% of DeepInfra's orders for one Kimi model were broken, about as many as at Baseten, Fireworks and Together. Two weeks later none were. On the next model, in November, 13% were broken again. In December 2026 its offers stand in the middle of the field ([.txt](https://providers.dottxt.ai/providers/deepinfra.json), grade B).
-- **A trap for agents.** On two GLM models it [loses the whole saved prompt](https://raw.githubusercontent.com/sst/models.dev/26e745ff8de22d2cc5ee9e5ee2847da82b8e6a27/providers/deepinfra/models/zai-org/GLM-5.3.toml) when a system message arrives in the middle of a chat. Baseten and Fireworks keep it (grade B).
+- **Broken orders to tools.** An agent starts a program by writing an order in a fixed form. On 10 October 2025 26% of the orders written at DeepInfra with one Kimi model were broken, about as many as at Baseten, Fireworks and Together. Two weeks later none were. On the next model, in November, 13% were broken again. In December 2026 its offers stand in the middle on average, from 5th of 20 to 34th of 36 ([.txt](https://providers.dottxt.ai/providers/deepinfra.json), grade B; .txt sells a cure for broken calls).
+- **A trap for agents.** On two GLM models it [loses the whole saved prompt](https://raw.githubusercontent.com/sst/models.dev/26e745ff8de22d2cc5ee9e5ee2847da82b8e6a27/providers/deepinfra/models/zai-org/GLM-5.3.toml) when a system message, a hidden instruction to the model, arrives in the middle of a chat. Baseten and Fireworks keep it (grade B).
 
 **Reliability.** Its status page is written by its own probes, not by hand. It shows 41 major outages of single models from October to December 2026, half of them shorter than 53 minutes. The longest lasted ten and a half days: [Hy4-flash](https://status.deepinfra.com/models/hy4-flash), from 23 November to 4 December. Of the 114 models that were measured for more than 60 days, the middle one was up 99.998% of the time. Hy4-flash was newer and is not among them (`data/calc/status_pages.csv`).
 
@@ -111,9 +113,10 @@ Keln does not print the total. The 59 million are 1,440 turns of the middle leng
 | Evidence level | Who |
 |---|---|
 | Customer's own words | [LiveKit](https://livekit.com/legal/sub-processors) lists it as a supplier, beside Baseten, Groq, Modal and others |
-| Joint case with numbers | Latitude |
-| Quoted by DeepInfra | Venice AI. LiveKit speaks of ["many billions of tokens per day"](https://www.financialcontent.com/article/gnwcq-2026-9-29-deepinfra-surpasses-100m-arr-triples-token-volume). humans& [ordered](https://finance.yahoo.com/technology/ai/articles/deepinfra-humans-partner-power-next-130000366.html) a cluster of more than 1,000 B300; its co-founder Georges Harik was a lead investor in DeepInfra's last round and had co-founded imo |
-| Through marketplaces | At most about 39% of its tokens come through OpenRouter (our division of two public counts) |
+| Named in the customer's legal list of suppliers | 10 companies in [one index](https://thirdpartyindex.com/vendors/deepinfra), among them LiveKit, Telnyx and Requesty |
+| Joint case, numbers by the sellers | Latitude |
+| Quoted or named by DeepInfra | Venice AI, OpenCode. LiveKit speaks of ["many billions of tokens per day"](https://www.financialcontent.com/article/gnwcq-2026-9-29-deepinfra-surpasses-100m-arr-triples-token-volume). humans& [ordered](https://finance.yahoo.com/technology/ai/articles/deepinfra-humans-partner-power-next-130000366.html) a cluster of more than 1,000 B300; its co-founder Georges Harik was a lead investor in DeepInfra's last round and had co-founded imo |
+| Through marketplaces | Between about 39% and 71% of its tokens come through OpenRouter, depending on which of its two totals is right, 40 or 22 trillion a week (our division) |
 
 Over the last 30 days it sold more tokens of other makers' models on [OpenRouter](https://openrouter.ai/provider/deepinfra) than anyone else: 71 trillion, or 10% of all such tokens (`data/calc/openrouter_sellers.csv`). In the last week Morph passed it, 18 trillion against 16.
 
@@ -171,7 +174,7 @@ No customer who has left and says so was found. On a marketplace leaving takes n
 | Workflow lock-in | 2 | Several offers, all behind a standard interface; no tuning |
 | Influence over open source | 1 | Takes much, gives little |
 | Access to chips | 3 | Owns them; size unknown |
-| Customer relationships | 3 | LiveKit gives its own limits and volume. Most customers come by themselves |
+| Customer relationships | 3 | LiveKit gives its own demands and volume. Most customers come by themselves |
 | Proprietary workload data | 1 | Keeps no prompts |
 | Talent | 2 | Skilled in running machines cheaply |
 | Neutrality | 3 | Any open model, NVIDIA chips only |
@@ -189,7 +192,7 @@ No customer who has left and says so was found. On a marketplace leaving takes n
 
 **The fact that would settle it:** revenue for each chip-hour, against the $5.89 for which DeepInfra rents out the same chip.
 
-The nearest semiconductor comparison is a maker of standard memory chips. The product is the same everywhere, buyers switch for a cent, and the lowest cost for each bit wins. That cost has come from the newest machines, so a memory maker must keep buying, and so must DeepInfra. The comparison breaks on entry. A memory factory costs billions. A new token seller can start with rented chips and a free engine.
+The nearest semiconductor comparison is a maker of standard memory chips. The product is the same everywhere, buyers switch for a cent, and the lowest cost for each bit wins. There the lowest cost comes from the newest machines, so a memory maker must keep buying. DeepInfra's founder bets on the opposite, on old machines that stay busy. The comparison breaks on entry. A memory factory costs billions. A new token seller can start with rented chips and a free engine.
 
 ## Related pages
 

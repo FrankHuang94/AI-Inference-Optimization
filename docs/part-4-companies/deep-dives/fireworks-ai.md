@@ -11,9 +11,9 @@
 | Latest round | Series D, $1.505B at $17.5B after the new money, [closed in July 2026](https://www.orrick.com/News/2026/07/Fireworks-AI-Closes-Over-1-5-Billion-in-Series-D-Funding) (grade D) |
 | Revenue | Above $1B a year, run rate, July 2026, by its own word. Nothing newer. See [Revenue](#revenue) |
 | Chips | Rented; plans to own some from January 2027 |
-| Verdict | **Temporary advantage.** A fast engine and a rare team. Two break-ins in one autumn cost it two well-known customers |
+| Verdict | **Temporary advantage.** A fast engine and a rare team. Two break-ins were found within a month, and two well-known customers left |
 
-(Conflict note: Anthropic made the author of this page. Fireworks sells open models as a cheaper choice than Anthropic's Claude, and passes some work on to Claude. Lightspeed, Sequoia, Insight, Menlo, Bessemer and NVIDIA have invested [in both](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation), and so have [T. Rowe Price](https://www.anthropic.com/news/series-h) and [AMD](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm). A false copy of Anthropic's Claude Code plug-in was part of the break-in that Figure 8 tells.)
+(Conflict note: Anthropic made the author of this page. Fireworks sells open models as a cheaper choice than Anthropic's Claude, and passes some work on to Claude. Lightspeed, Sequoia, Insight, Menlo, Bessemer and NVIDIA have invested [in both](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation), and so have [T. Rowe Price](https://www.anthropic.com/news/series-h), the [Ontario Teachers' Pension Plan](https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation) and [AMD](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm). A false copy of Anthropic's Claude Code plug-in was part of the break-in that Figure 8 tells.)
 
 ## Founding story
 
@@ -43,7 +43,7 @@ Fireworks sorts customers by patience, as airlines do:
 
 **Figure 4. The same answer costs $4.80 now or $0.30 later.** Source: Fireworks documentation, 30 December 2026.
 
-One product is missing. The cheap [batch service](https://docs.fireworks.ai/guides/batch-inference) is closed since the break-ins. Its documentation sends users to another product.
+One product is missing, the cheap [batch service](https://docs.fireworks.ai/guides/batch-inference). Fireworks calls it paused. It takes no new jobs, and the documentation sends users to another product.
 
 ## Software stack
 
@@ -81,12 +81,14 @@ The engine is closed. In 2026 its addresses made five commits to vLLM, SGLang, T
 
 Four more outside tests cover several sellers. The pages on Baseten, Fireworks, Together, Modal and DeepInfra print the same four (`data/calc/outside_tests.csv`).
 
-| Test | Fireworks | The other four |
+| Test | Fireworks | The others in the same test |
 |---|---|---|
-| [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also works for sellers) | 1.95 seconds for the typical answer, last of ten; 99.5% right, none failed | 0.33 to 1.83 seconds; 95.5% to 99.3% right, up to 4% failed |
-| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, six models (A) | 0.4 to 3.5 points behind the best seller; through the marketplace OpenRouter once 72 points | 0 to 6.8 points. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C) | 100% and 100% | 72% to 100% |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and coding tasks (C) | 98.6%, and 75.4% | 98.0% to 100%, and 73.5% to 76.4% |
+| [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also sells its tests to vendors) | 1.95 seconds for the typical answer, last of ten, and 10.5 for the slowest 1%, sixth; 99.5% right, none failed | 0.33 to 1.83 and 3.2 to 17 seconds; 95.5% to 99.3% right, up to 4% failed |
+| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, six tests on four models (B) | Own service: 0.4 to 3.5 points behind the best seller. Through a marketplace 1.8 to 5.4 in three tests, and **11, 21 and 72** in three others, mostly because answers never came | 0 to 6.8 points; Modal not in it. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines as downloaded: 73% and 76%) | 100% and 100% | 72% to 100%; Modal not in it |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 98.6%, and 75.4% | 98.0% to 100%, and 73.5% to 76.4%; DeepInfra not in it |
+
+Moonshot makes these models and is a partner of [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal), by their own posts. In its coding test all eleven results lie within about three tasks, so their order means little.
 
 **Reliability.** The [status page](https://status.fireworks.ai/history) shows 189 notices of trouble from October to 30 December 2026, most of them one slow model for about 14 minutes. Rivals post by other rules, so the number cannot be compared (`data/calc/status_pages.csv`).
 
@@ -96,11 +98,11 @@ Four more outside tests cover several sellers. The pages on Baseten, Fireworks, 
 
 ![Two charts. Left: 14.6 cents a request on Claude Opus 4.8, 3.2 on GLM 5.2, about 4.7 with fallback requests counted. Right: Opus is 3.6 times dearer for input, 5.7 for output, and 4.6 times as measured.](../../assets/charts/fireworks-faros.svg)
 
-**Figure 7. The saving is a price gap between two models, not a feat of the engine.** Source: Faros AI, 11 August 2026, grade C; `data/prices.csv`.
+**Figure 7. The gap between the two price lists alone would give such a saving.** Source: Faros AI, 11 August 2026, grade C; `data/prices.csv`.
 
 **Checking the arithmetic.** $225.04 ÷ 7,015 requests is $0.032. $1,572.52 ÷ 10,756 is $0.146. That is 78% less. List prices alone predict 3.6 to 5.7 times. The measured 4.6 lies between. But the two weeks are not the same. Opus was measured three weeks earlier, with other people and tasks, and Faros itself calls the comparison directional.
 
-**The other lesson.** GLM 5.2 cannot read pictures. So 13% of the answers still came from Opus, and 4% of the sessions broke at the seam. Twelve users answered a survey. Their middle score for quality was 4 out of 7, neither better nor worse than usual. Faros paused the rollout all the same. Eight weeks later Fireworks took GLM 5.2 off its shared service. Its successor costs the same, except for cached text, which costs 86% more.
+**The other lesson.** GLM 5.2 cannot read pictures. So 13% of the answers still came from Opus, and 4% of the sessions broke at the seam. Sixteen of 28 people answered a survey, and twelve of them had surely used GLM. Their middle score for quality was 4 out of 7, neither better nor worse than usual. Faros paused the rollout all the same. Eight weeks later Fireworks took GLM 5.2 off its shared service. Its successor costs the same, except for cached text, which costs 86% more.
 
 ## Customers
 
@@ -108,8 +110,9 @@ Four more outside tests cover several sellers. The pages on Baseten, Fireworks, 
 |---|---|
 | Customer's own words | [GitHub](https://docs.github.com/en/copilot/reference/ai-models/model-hosting), [GitLab](https://runbooks.gitlab.com/ai-gateway/code-suggestions/), [Harvey](https://www.harvey.ai/blog/post-training-update-harvey-tenet), [Vercel](https://vercel.com/blog/v0-composite-model-family) |
 | Named in the customer's legal list of suppliers | 85 companies in [one index](https://thirdpartyindex.com/vendors/fireworks), on 30 December 2026, among them GitHub, GitLab, Harvey and Shopify |
-| Own words, and gone | [Cursor](https://cursor.com/blog/security-incident-update), [Notion](https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor); [Ramp](https://trust.ramp.com) paused a part; Uber [cut off its access](https://www.theregister.com/security/2026/11/17/hackers-smash-n-grab-ai-vendor-take-off-with-license-data-of-uber-drivers/5310464) |
+| Own words, and gone or in doubt | [Cursor](https://cursor.com/blog/security-incident-update), [Notion](https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor); [Ramp](https://trust.ramp.com) paused a part. Uber [cut Fireworks off from its data](https://www.theregister.com/security/2026/11/17/hackers-smash-n-grab-ai-vendor-take-off-with-license-data-of-uber-drivers/5310464); whether it stays a customer is not known |
 | Joint case with numbers | [Juicebox, Genspark, Heidi](https://fireworks.ai/customers) and others |
+| Logo on its site only | [Samsung, DoorDash](https://fireworks.ai/) |
 
 **What happened in autumn 2026:**
 

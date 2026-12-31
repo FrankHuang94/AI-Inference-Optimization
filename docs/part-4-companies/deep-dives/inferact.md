@@ -11,7 +11,7 @@
 | Latest round | Seed, $150M at $800M, [January 2026](https://inferact.ai/news/introducing-inferact-building-the-future-of-ai-inference) (grade D). Before or after the new money: not stated |
 | Revenue | We found no figure |
 | Chips | Rented; suppliers not named |
-| Verdict | **Unproven.** Its founders wrote the first version of the engine. We found nobody who says in public that they pay |
+| Verdict | **Unproven.** One of its founders wrote most of the first version of the engine. We found nobody who says in public that they pay |
 
 (Conflict note: Anthropic made the author of this page. Lightspeed led one of Anthropic's rounds and co-led another. Sequoia and Altimeter were among the leads of its [Series H](https://www.anthropic.com/news/series-h). All three own a part of Inferact. Claude handles about 31% of the tokens of an agent that Inferact uses [in-house](https://inferact.ai/news/agent-v-connecting-people-and-agents-for-autonomous-inference). And 60% of the changes that came from Inferact's addresses to vLLM since July 2026 name Claude as co-author, mostly Claude Opus 5.5.)
 
@@ -39,7 +39,7 @@ vLLM came out of a laboratory at Berkeley. Four of its makers run the company: S
 
 ![Three layers. Private: control layer, engine components installed at customers, AI agents. Open source: vLLM, kernels for TPU and AMD, guessers. Rented: GPUs and TPUs.](../../assets/svg/inferact-stack.svg)
 
-**Figure 3. What is sold is the running, not the program.** Source: Inferact's contract and posts, November and December 2026.
+**Figure 3. A free engine at the core, a licensed platform around it.** Source: Inferact's contract and posts, November and December 2026.
 
 The [contract](https://inferact.ai/msa) of 3 November 2026 lists "inference engine components" among the software that is installed at a customer. It forbids customers to decompile it and to publish performance results. It does not say in which form the engine comes, or how it differs from the free one. Open-source parts keep their own licenses. The chief executive [writes](https://inferact.ai/news/building-autonomous-inference-system) of one deployment that open source and production ran "on one branch".
 
@@ -107,7 +107,7 @@ We found nobody who says in public that they pay Inferact. Users of the free eng
 
 ## Pricing
 
-Its own list mostly repeats the maker's prices. On the marketplace OpenRouter the same company asks other prices, in both directions. A fast version of DeepSeek V4.1 Flash 1214 cost $3.65 for a million output tokens. That is ten times what its own list asks for the standard version, and the highest of 71 offers. Kimi K3 cost less than on its list.
+Its own list mostly repeats the maker's prices. On the marketplace OpenRouter the same company asks other prices, in both directions. A fast version of DeepSeek V4.1 Flash 1214 cost $3.65 for a million output tokens. That is ten times what its own list asks for the standard version, and the highest of 72 offers. Kimi K3 cost less than on its list.
 
 ## Revenue
 
@@ -117,7 +117,7 @@ We found **no figure**, not even from the press. What can be counted is the mark
 
 **Figure 7. Quick with a new model, and gone again.** Source: [OpenRouter](https://openrouter.ai/provider/inferact-vllm), December 2026, grade A for the counts; `data/calc/flash1214_daily.csv`.
 
-On 14 December 2026 DeepSeek published a new model. Six of the eight sellers that we looked at sold it within two days, Inferact among them. On Inferact's best day Together and Morph sold more. Two weeks later nearly all of its volume was gone; the last break came overnight. Why is not known. On 30 December it sold only a fast version there, at the highest price of all. Over all models it went from 2.8 trillion tokens a day to 0.05.
+On 14 December 2026 DeepSeek published a new model. Six of the eight sellers that we looked at, the maker and Inferact among them, sold it by the next day, all eight by the day after. On Inferact's best day, the 17th, Together and Morph sold more. Two days later 88% of its volume was gone, and by the 26th nearly all. Why is not known. On 30 December it sold only a fast version there, at the highest price of all. Over all models it went from 2.8 trillion tokens a day to 0.05.
 
 ## Compute
 
@@ -128,7 +128,7 @@ Inferact rents GPUs, runs AMD chips for customers and uses Google's TPUs. In Nov
 | Rival | Why a customer might choose it | Why a customer might choose Inferact |
 |---|---|---|
 | The free engine | No price, no contract, readable code | Somebody else runs it |
-| Red Hat | Support for a few cents an hour; a large company behind it | The people who wrote the engine |
+| Red Hat | Support for a few cents an hour; a large company behind it | Many of the people who lead the engine |
 | [RadixArk](radixark.md) | The engine SGLang, and training | vLLM, and a public price |
 | [Baseten](baseten.md), [Fireworks](fireworks-ai.md) | Years of practice as a host | Prepares some models before their release; TPU as well |
 
@@ -142,13 +142,13 @@ Inferact rents GPUs, runs AMD chips for customers and uses Google's TPUs. In Nov
 
 | Factor | Score | What set the score |
 |---|---|---|
-| Speed or cost lead | 1 | No outside test of its service. Good results of the free engine are open to every rival |
+| Speed or cost lead | 1 | No outside test of its speed or cost. Good results of the free engine are open to every rival |
 | Workflow lock-in | 2 | An installed platform behind a standard interface |
 | Influence over open source | 4 | Three of the five deciding seats in vLLM, without owning the name |
 | Access to chips | 2 | Rents; three chip makers help |
-| Customer relationships | 2 | It says that it runs production for two labs; the numbers are its own, and no payer speaks |
+| Customer relationships | 2 | Two labs announce with it that it runs production for them. The only numbers are its own, and nobody says that it pays |
 | Proprietary workload data | 2 | Finds changes to the engine on real traffic; may not train on it |
-| Talent | 4 | One of the two first authors of the vLLM paper and five of its eleven leads |
+| Talent | 4 | The founder who wrote most of the first version of vLLM, and five of its eleven leads |
 | Neutrality | 4 | NVIDIA, AMD and Google chips in use |
 | Access to capital | 2 | One round of $150M |
 

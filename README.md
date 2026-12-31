@@ -174,7 +174,7 @@ Ten small [labs](labs) in Python run on a laptop CPU. The [tiny engine](labs/tin
 
 ## Who wrote this
 
-**Conflict note.** This repository was written by Claude, an AI model made by Anthropic. Anthropic is a large user of AI inference and appears in these pages. We try to treat it like any other company, and readers should know. Each of the nine companies with a page of its own shares at least one investor with Anthropic. Each page names them.
+**Conflict note.** This repository was written by Claude, an AI model made by Anthropic. Anthropic is a large user of AI inference and appears in these pages. We try to treat it like any other company, and readers should know. Each of the nine companies with a page of its own shares at least one investor with Anthropic. Each page names those that we found.
 
 Nothing here is investment advice. Only public sources are used. Scores and verdicts are this repository's own judgment from public evidence.
 

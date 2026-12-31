@@ -33,13 +33,13 @@ def stack():
     Q.stack("svg/inferact-stack.svg", "The engine is free. What surrounds it is sold", "Only parts that Inferact has documented", "Customers and users: MiniMax, Tencent, Prime Intellect and others",
             [("Private", "own code", C.COMPUTE, [("Control layer", "runs and watches the servers"), ("Engine components", "installed at customers; how they differ from vLLM is not said"), ("Agent V", "AI agents that search for better settings")]),
              ("Open source", "anyone can use it", C.INK2, [("vLLM", "owned by a foundation; five of eleven leads work here"), ("TPU and AMD kernels", "opened by Inferact in 2026"), ("Guessers, 4-bit models", "37 files on Hugging Face")]),
-             ("Rented", "paid to others", C.MONEY, [("GPUs by NVIDIA and AMD", "suppliers not named"), ("Google TPUs", "through a partnership")])],
+             ("Rented", "paid to others", C.MONEY, [("GPUs by NVIDIA", "suppliers not named; AMD chips at customers"), ("Google TPUs", "through a partnership")])],
             "Source: Inferact contract of 3 November 2026, documentation and posts; Hugging Face and GitHub, December 2026.",
             "Private: control layer, engine components installed at customers, Agent V. Open source: vLLM, TPU and AMD kernels, guessers. Rented: NVIDIA and AMD GPUs, Google TPUs.")
 
 
 def seats():
-    Q.seats("charts/inferact-seats.svg", "vLLM", "Inferact", "A quarter of the seats, and three of the five that decide a dispute", "People who may merge code into vLLM, by employer, and lead seats below them. 62 people, 11 leads.",
+    Q.seats("charts/inferact-seats.svg", "vLLM", "Inferact", "A quarter of the seats, and three of the five that decide a dispute", "People who may accept changes to vLLM, by employer, and lead seats below them. 62 people, 11 leads.",
             "Source: vLLM's list of committers and governance rules, 30 December 2026; employers from commit addresses, posts and profiles, data/calc/maintainers_by_employer.csv. IBM owns Red Hat. Above the 11 stand five lead maintainers, three of whom run Inferact.", lead=True)
 
 
@@ -47,8 +47,8 @@ def agent():
     r = Q.calc("vllm_agent_weeks.csv"); r = [q for q in r if "2026-09-01" <= q["week_from"] <= "2026-12-21"]
     fig, ax = K.figure("A robot's name on half of all changes, and what it means", "Share of vLLM's changes that name the account vllm-agent as a co-author, by week, 2026", h=4.3, bottom=.17)
     x = [day(q["week_from"]) for q in r]; y = [100 * int(q["name_as_coauthor"]) / int(q["changes"]) for q in r]
-    ax.bar(x, y, width=5, color=C.WAIT); ax.axvline(D.date(2026, 10, 14), color=C.INK2, lw=1.5, ls=(0, (6, 4)))
-    ax.text(D.date(2026, 10, 12), 55, "14 October: the test robot starts\nto bring old proposals up to date.\nEach time it leaves this name", ha="right", va="top", fontsize=10)
+    ax.bar(x, y, width=5, color=C.WAIT); ax.axvline(D.date(2026, 10, 9), color=C.INK2, lw=1.5, ls=(0, (6, 4)))
+    ax.text(D.date(2026, 10, 7), 55, "14 October: the test robot starts\nto bring old proposals up to date.\nEach time it leaves this name", ha="right", va="top", fontsize=10)
     ax.text(x[-1], y[-1] + 1.5, f"{y[-1]:.0f}%", ha="center", fontweight="bold"); ax.set_ylim(0, 68); ax.set_yticks([0, 20, 40, 60], ["0", "20%", "40%", "60%"]); ax.grid(axis="x", visible=False)
     ax.set_xticks([D.date(2026, 9, 1), D.date(2026, 10, 1), D.date(2026, 11, 1), D.date(2026, 12, 1)], ["Sep", "Oct", "Nov", "Dec"])
     K.save(fig, "charts/inferact-agent.svg", "Source: git history of vLLM, 30 December 2026, our count, data/calc/vllm_agent_weeks.csv; change 61592 of 14 October. As the only author the account made 11 changes since July.",
@@ -83,7 +83,7 @@ def pipeline():
 
 
 def advantage():
-    Q.advantage("charts/inferact-advantage.svg", ME, "Inferact", "Strong in people, chips and the project; weak where money is made")
+    Q.advantage("charts/inferact-advantage.svg", ME, "Inferact", "Strong in people, neutrality and the project; weak where money is made")
 
 
 if __name__ == "__main__":

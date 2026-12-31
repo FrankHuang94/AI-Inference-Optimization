@@ -73,18 +73,20 @@ fal gives away [FlashPack](https://github.com/fal-ai/flashpack), a fast loader f
 
 ## Independent performance evidence
 
-The best neutral test that we found is by [Artificial Analysis](https://artificialanalysis.ai/video/models). It measures fal on five open models (31 December 2026, our count in `data/calc/fal_ranks.csv`, grade B):
+The best neutral test that we found is by [Artificial Analysis](https://artificialanalysis.ai/video/models). It measures six models that fal sells (31 December 2026, our count in `data/calc/fal_ranks.csv`, grade B). But fal's own [catalog](https://fal.ai/api/models?keywords=minimax%20h3) marks five of the six as "proxy". We read that as run by a partner:
 
-| Model | fal's place for speed | Offers measured |
+| Model | fal's place for speed | Run by |
 |---|---|---|
-| Wan 2.2 | 1st, 2nd and 4th, with three versions | 6 |
-| Vidu Q3 Pro | 2nd | 4 |
-| LTX-2.3 Fast and LTX-2.3 Pro | 4th and 4th | 5 and 5 |
-| MiniMax H3 | Last | 9 |
+| Wan 2.2 | 1st, 2nd and 4th of 6, with three versions | Not in the catalog; two versions are shortened, so probably fal |
+| Vidu Q3 Pro and Turbo | As fast as the maker's own offer, to a tenth of a second | A partner |
+| LTX-2.3 Fast and Pro | 4th of 5, both | A partner |
+| MiniMax H3 | Last of 9 | A partner |
 
-![Bar chart of seconds for a clip of 5 seconds of MiniMax H3. H3 Max: under 3 by fal's own figure, 23.5 through Runware. H3 as published: 111 at its maker, 4 at MachGen. Listed as shortened: 4 at Nunchux, 183 at fal.](../../assets/charts/fal-clip.svg)
+So only the first line says something about fal's own engine. fal's own version of H3, H3 Max, has not been measured there.
 
-**Figure 5. On its weakest model fal is last, and two far smaller companies are first.** Source: Artificial Analysis, 30 December 2026, grade B; Runware's example run and fal's own figure, grade D. The site lists fal's own H3 as a shortened version, and it was still the slowest of nine offers.
+![Bar chart of seconds for a clip of 5 seconds of MiniMax H3. H3 Max: under 3 by fal's own figure, 23.5 through Runware. H3 as published: 111 at its maker, 4 at MachGen. Listed as shortened: 4 at Nunchux, 183 at fal, where a partner runs it.](../../assets/charts/fal-clip.svg)
+
+**Figure 5. Plain H3 bought at fal is the slowest of nine offers, and two far smaller companies are first.** Source: Artificial Analysis, 30 December 2026, grade B; Runware's example run and fal's own figure, grade D.
 
 **Quality of H3 Max.** fal wrote in August 2026 that it ranked first in two outside votes. On the site's newer list of December it is 13th, level with the original within the error (grade B).
 
@@ -109,8 +111,9 @@ Lumenfall, a router that sends work to several sellers, [prints](https://lumenfa
 | Evidence level | Who |
 |---|---|
 | Customer's own words | [Prism](https://news.ycombinator.com/item?id=47338789), a small video company. We found no large one |
+| Named in the customer's legal list of suppliers | 22 companies in [one index](https://thirdpartyindex.com/vendors/fal), on 31 December 2026, among them Adobe, Canva, ElevenLabs, Figma and Genspark |
 | Joint case with numbers | Facetune, Dream Labs, Kotoba, Layer |
-| Quoted by fal | Canva, Quora, Genspark, Perplexity (its chief executive has invested in fal) |
+| Quoted by fal | Quora, Perplexity (its chief executive has invested in fal) and others |
 
 One quote shows why this order matters. In 2025 fal printed that it ran [40% of the official picture and video bots](https://blog.fal.ai/fal-raises-49m-series-b-to-power-the-future-of-ai-video/) on Quora's Poe, signed by Quora's chief executive. The [case page](https://fal.ai/case-studies/quora) now has the same sentence with 50% and another name.
 
@@ -120,7 +123,7 @@ One quote shows why this order matters. In 2025 fal printed that it ran [40% of 
 
 **Figure 7. For closed models convenience costs extra, or nothing.** Source: list prices, 30 December 2026, `data/calc/fal_price_ratio.csv`. At list price fal was cheaper on none of the 20 closed models that we compared. Short offers, by fal or by the maker, can change that for weeks. What large customers pay is not public.
 
-**A strange shelf.** MiniMax, the maker of H3, sells versions of its own model by four outside firms on [its price page](https://platform.minimax.io/docs/guides/pricing-paygo). For a small picture (768 lines) fal's H3 Max costs 8 cents a second there and its Turbo version 4, MachGen's version 4 and Nunchux's 3. The maker has become a shop for faster versions of its own model.
+**A strange shelf.** MiniMax, the maker of H3, sells versions of its own model by four outside firms on [its price page](https://platform.minimax.io/docs/guides/pricing-paygo). For a clip with 768 lines fal's H3 Max costs 8 cents a second there and its Turbo version 4, MachGen's version 4 and Nunchux's 3. The maker has become a shop for faster versions of its own model.
 
 ## Revenue
 
@@ -162,12 +165,12 @@ fal rents. In late 2025 it worked with [about 35 data centers](https://sequoiaca
 
 | Factor | Score | What set the score |
 |---|---|---|
-| Speed or cost lead | 2 | First on one open model of five, last on another |
+| Speed or cost lead | 2 | First on Wan 2.2; its other measured offers are run by partners; its own H3 Max is not measured |
 | Workflow lock-in | 2 | Wide range, easy to swap |
 | Influence over open source | 2 | One useful tool |
 | Access to chips | 3 | Many landlords, first chips of its own |
 | Customer relationships | 3 | Cases with numbers, few independent voices |
-| Proprietary workload data | 1 | Knows what sells; does not learn from the content of requests |
+| Proprietary workload data | 1 | Knows what sells. We found no sign that it learns from requests; its [terms](https://fal.ai/legal/terms-of-service) allow it |
 | Talent | 3 | A small, strong kernel team |
 | Neutrality | 3 | Sells almost everybody, on NVIDIA only |
 | Access to capital | 3 | $1.65B raised in 2026 |

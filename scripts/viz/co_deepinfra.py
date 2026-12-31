@@ -15,7 +15,7 @@ N, M, X, B, G = C.COMPUTE, C.MONEY, C.NETWORK, C.BAD, C.GOOD
 def timeline():
     column_timeline("svg/deepinfra-timeline.svg", "The same business from the first day, only larger", "Blue: product. Orange: money. Violet: partner. Green: growth.",
                     "Timeline of DeepInfra from September 2022 to December 2026.",
-                    [("di8-ms-founded", "Founded by three builders of the messenger imo", C.INK2), ("di8-ms-stealth", "Comes out of hiding with $8M; sells cheap tokens from its own machines", M), ("di8-fund-deepinfra-a", "Series A, $18M", M), ("di8-ms-blackwell", "With NVIDIA: one model at a quarter of the cost", X), ("di8-ms-hf", "Can be chosen on Hugging Face", X),
+                    [("di8-ms-founded", "Founded by three builders of the messenger imo", C.INK2), ("di8-ms-llama2", "Llama 2 for $1 a million tokens; first offer on 2 August", N), ("di8-ms-stealth", "Comes out of hiding with $8M", M), ("di8-fund-deepinfra-a", "Series A, $18M", M), ("di8-ms-blackwell", "With NVIDIA: one model at a quarter of the cost", X), ("di8-ms-hf", "Can be chosen on Hugging Face", X),
                      ("fund_deepinfra_2026-05-04_20", "Series B, $107M; nearly 5 trillion tokens a week", M), ("di8-ms-toronto", "First site outside the US, in Toronto", N), ("di8-ms-arr100", "Run rate above $105M; 22 trillion tokens a week", G), ("di8-ms-tok40", "More than 40 trillion tokens a week, by its own word", G)],
                     "Source: data/milestones.csv and data/funding.csv; company posts and an interview, 2022 to 2026.")
 
@@ -23,17 +23,17 @@ def timeline():
 def doors():
     Q.doors("svg/deepinfra-doors.svg", "Tokens, chips by the minute, or a whole cluster that you own", "List prices of 30 December 2026",
             [("Shared service", "More than 200 open models behind one address", "Pay per million tokens", "DeepSeek V4.1 Flash 1214: $0.098 in, $0.294 out"), ("Private endpoints and chips", "Your model, or a bare machine, by the minute", "Pay per GPU-hour", "H100 at $2.90, B300 at $5.89"),
-             ("DeepCluster", "You buy 256 to 5,000 chips; DeepInfra builds and runs them", "Five-year contract", "About $2.80 a chip-hour, all included"), ("Rooms for agents", "Closed machines and hosted agents", "Pay per hour or month", "From $0.054 an hour")],
+             ("DeepCluster", "You buy 256 to 5,000 chips; DeepInfra builds and runs them", "Five-year contract", "About $2.80 a chip-hour, all included"), ("Sandboxes", "Closed rooms in which agents run code", "Pay per hour or month", "From $0.054 an hour")],
             "Source: DeepInfra price pages, opened 30 December 2026.")
 
 
 def stack():
     Q.stack("svg/deepinfra-stack.svg", "Other people's engines on its own machines", "Only parts that DeepInfra or its public code shows", "Customers: Latitude, LiveKit, Venice AI; many through the marketplace OpenRouter",
-            [("Private", "own code", C.COMPUTE, [("About 1,800 changes", "to copies of the open engines; visible, but not sent back"), ("Router and price classes", "Priority, Flex and Batch")]),
+            [("Private", "own code", C.COMPUTE, [("About 900 changes", "to copies of the open engines; visible, but not sent back"), ("Router and price classes", "Priority, Flex and Batch")]),
              ("Open source", "anyone can use it", C.INK2, [("vLLM, TensorRT-LLM, SGLang", "it names each as an engine"), ("NVIDIA Dynamo", "spreads work over machines"), ("ModelOpt", "packs weights into 4 bits")]),
              ("Owned", "in rented halls", C.INK, [("NVIDIA chips only", "from A100 to B300; number not published"), ("Eight sites in the US, one in Canada", "buildings belong to operators")])],
             "Source: DeepInfra posts of June and December 2026; git history of its public copies, 30 December 2026.",
-            "Private: about 1,800 changes to copies of open engines, router and price classes. Open source: vLLM, TensorRT-LLM, SGLang, Dynamo, ModelOpt. Owned: NVIDIA chips in nine rented halls.")
+            "Private: about 900 different changes to copies of open engines, router and price classes. Open source: vLLM, TensorRT-LLM, SGLang, Dynamo, ModelOpt. Owned: NVIDIA chips in nine rented halls.")
 
 
 def ranks():
@@ -93,8 +93,8 @@ def history():
 
 def own():
     q = Q.calc("b300_own_or_rent.csv"); mine = next(float(r["usd_per_gpu_hour"]) for r in K.rows("gpu_prices.csv") if r["provider"] == "DeepInfra" and "B300" in r["gpu"].split() and not any(k in r["terms"].lower() for k in ("old price", "taken back", "reserved", "spot", "cluster")))
-    items = [(r["what"], float(r["usd_per_b300_hour"]), C.TINT[M] if r["kind"] == "owner" else C.WAIT) for r in q]; items.insert(4, ("Tenant by the minute at DeepInfra", mine, M))
-    fig, ax = K.figure("Over the same three years owning costs 18% less", "US dollars for one hour of a B300. Light: all costs of an owner. Gray and orange: rent.", h=4.6, left=.44, bottom=.13)
+    items = [(r["what"], float(r["usd_per_b300_hour"]), C.TINT[M] if r["kind"] == "owner" else C.WAIT) for r in q]; items.insert(4, ("Tenant without a contract at DeepInfra", mine, M))
+    fig, ax = K.figure("Spread over three years owning costs 18% less, but the contract runs five", "US dollars for one hour of a B300. Light: all costs of an owner. Gray and orange: rent.", h=4.6, left=.44, bottom=.13)
     for i, (t, v, c) in enumerate(reversed(items)):
         ax.barh(i, v, height=.58, color=c, edgecolor=M if c == C.TINT[M] else "none", lw=1.4); ax.text(v + .2, i, f"\\${v:.2f}", va="center", fontweight="bold")
     ax.set_yticks(range(len(items)), [q[0] for q in reversed(items)], fontsize=10); ax.set_xlim(0, 21); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)

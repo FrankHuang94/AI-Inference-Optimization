@@ -69,8 +69,8 @@ def margins():
     for k in g:
         heads.append(len(ticks)); ticks.append(-y); names.append(k[0].upper() + k[1:]); y += .95
         for r in sorted((r for r in q if r["group"] == k), key=lambda r: float(r["gross_margin_pct"])):
-            v, soft = float(r["gross_margin_pct"]), r["evidence"] == "E" and r["company"] != "Snowflake"
-            ax.barh(-y, v, height=.7, color=C.TINT[col[k]] if soft else col[k], edgecolor=col[k], lw=1.2); ax.text(v + (2 if v > 0 else -2), -y, f"{v:g}%".replace("-", "−"), va="center", ha="left" if v > 0 else "right", fontweight="bold", fontsize=9.6); ticks.append(-y); names.append(f"{r['company']}: {r['what']}"); y += 1
+            v, soft = float(r["gross_margin_pct"]), r["evidence"] == "E"
+            ax.barh(-y, v, height=.7, color=C.TINT.get(col[k], C.PANEL) if soft else col[k], edgecolor=col[k], lw=1.2); ax.text(v + (2 if v > 0 else -2), -y, f"{v:g}%".replace("-", "−"), va="center", ha="left" if v > 0 else "right", fontweight="bold", fontsize=9.6); ticks.append(-y); names.append(f"{r['company']}: {r['what']}"); y += 1
         y += .35
     ax.axvline(0, color=C.INK, lw=1.2); ax.set_yticks(ticks, names, fontsize=9.2); [z.set(fontweight="bold", color=C.INK, fontsize=10) for i, z in enumerate(ax.get_yticklabels()) if i in heads]; ax.tick_params(axis="y", length=0); ax.set_xlim(-150, 105); ax.set_ylim(-y + .4, .7); ax.set_xticks([]); ax.grid(False); [z.set_visible(False) for z in ax.spines.values()]
     K.save(fig, "charts/market-margins.svg", "Source: filings, releases and press, 2025 to the third quarter of 2026; data/calc/market_margins.csv with a period, a grade and a link for each. The firms do not cut their accounts in the same way: do not rank single bars.",
@@ -113,14 +113,14 @@ def cloud():
     for ax, t, items in zip(axs, ("GLM-5.3 (2026)", f"gpt-oss-120b (2025), {len(old)} sellers"), (new, old)):
         top = max(v for _, v, _ in items)
         for k, (n, v, w) in enumerate(reversed(items)):
-            ax.barh(k, v, height=.62, color=(C.WAIT, M, C.INK2)[w]); ax.text(v + top * .02, k, f"\\${v:.2f}", va="center", fontweight="bold", fontsize=9.4); alt.append(f"{t} at {n} {v:.2f}")
+            ax.barh(k, v, height=.62, color=(C.WAIT, M, C.INK2)[w]); ax.text(v + top * .02, k, f"\\${v + 1e-9:.2f}", va="center", fontweight="bold", fontsize=9.4); alt.append(f"{t} at {n} {v:.2f}")
         ax.set_yticks(range(len(items)), [n for n, *_ in reversed(items)], fontsize=9.4); ax.set_title(t, fontsize=11.2, loc="left", fontweight="bold", pad=8); ax.set_xlim(0, top * 1.24); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
     K.save(fig, "charts/market-cloud.svg", "Source: list prices of 29 and 30 December 2026, data/prices.csv and data/calc/fixed_model_gpt_oss_120b.csv. Cached text left out. Speed, number format and guarantees differ. OpenAI publishes the weights of gpt-oss-120b; we found no price of its own.", "Price of two open models at large clouds and other sellers", "; ".join(alt))
 
 
 def labs():
     q = calc("lab_engines.csv"); g = [("Built on an open engine", G, lambda r: r["base"].startswith(("Built", "Partly"))), ("Left an open base for their own", X, lambda r: r["base"].startswith("Own, ")), ("No open base named", C.INK, lambda r: r["base"].startswith(("Own;", "Nothing")))]
-    t0 = f"{sum(g[0][2](r) or g[1][2](r) for r in q)} of {len(q)} labs name an open engine as their start".replace("7 of 13", "Seven of thirteen")
+    t0 = f"{sum(g[0][2](r) or g[1][2](r) for r in q)} of {len(q)} labs name an open engine as a base, today or earlier".replace("7 of 13", "Seven of thirteen")
     h = 62; most = max(sum(f(r) for r in q) for *_, f in g); s = SVG(960, 118 + most * (h + 8) + 34, t0, "; ".join(f"{t}: " + ", ".join(f"{r['lab']} ({r['engine']}, {r['base']})" for r in q if f(r)) for t, _, f in g)); s.heading(t0, "Name of the engine and its origin, as far as the labs say so in public")
     for k, (t, c, f) in enumerate(g):
         x = 28 + k * 306; s.text(x + 146, 102, t, 13.5, bold=True, anchor="middle")

@@ -55,7 +55,7 @@ We found no post that explains the turn from tokens to software. Our reading: a 
 | CacheBlend | Finds a text again anywhere in a prompt and repairs a part of it: 15% of the tokens with looked-up documents, about 60% with search agents (one model) | [By kind of work](https://tensormesh.ai/blog/cacheblend-measured-how-much-non-prefix-caching-speeds-up-agentic-workloads/) 0.9 to 3.4 times sooner. "Up to 3.65" is one data set | D |
 | [2.5 Offloading](../../part-2-techniques/cards/2.05-kv-cache-offloading.md) | Puts notes on drives instead of in expensive memory | [IBM](https://community.ibm.com/community/user/blogs/vincent-hsu/2026/10/15/to-cut-infrastructure-costs-put-ai-context-on-storage): 94% of the work with a sixth of the memory. Prices missing | D |
 
-**What the repair costs.** CacheBlend's answers were right in 66.0% of cases against 67.3% without it, by the company's own test. Without the repair the loss on one test was 17 points. An [outside test](https://arxiv.org/abs/2610.18014) of October 2026 found a hard case. Two agents share a text, but their tasks conflict. A full reading was right in 86% of the cases, CacheBlend in 7%. When the model was allowed to think first, it was 90% against about 70% (grade C: small models, a task built to be hard, and authors with a rival method).
+**What the repair costs.** CacheBlend's answers were right in 66.0% of cases against 67.3% without it, by the company's own test. Without the repair the loss on one test was 17 points. A [paper](https://arxiv.org/abs/2610.18014) of October 2026 looked at a hard case: two agents share a text, but their tasks conflict. On the worst of three public tasks a full reading was right in 86% of the cases, a copy of the published CacheBlend method in 7%. With time to think first it was 90% against 72%, and on the other two tasks 100% against 93% and 93% against 88%. (Grade C: small models; the copy comes from a rival's code, not from Tensormesh.)
 
 **A silent fault, told by the company itself.** With one setting at its default, a share of the answers of gpt-oss came back wrong, and no log showed it. 27 of 96 questions failed, against 4 with the right setting ([release notes](https://docs.tensormesh.ai/v1.1.0/release-notes.md), October 2026). The default has been changed since.
 
@@ -67,7 +67,7 @@ In the same interview Jiang explains why the project is free. "The pipe itself i
 
 ## Contributions to open source
 
-Tensormesh leads LMCache. Seven of its [18 maintainers](https://github.com/LMCache/LMCache/blob/c6a810d74f9aac7ba56dbb90516e5e32f5b61c73/MAINTAINERS.md) and at least 38% of the changes in six months come from there. The others work at Intel, IBM, Samsung, AMD, NVIDIA, ByteDance and RadixArk, among others.
+Tensormesh leads LMCache. Seven of its [18 maintainers](https://github.com/LMCache/LMCache/blob/c6a810d74f9aac7ba56dbb90516e5e32f5b61c73/MAINTAINERS.md) and at least 36% of the changes in six months come from there, counted by the names of its people. By address it is 8% of the year's changes. The others work at Intel, IBM, Samsung, AMD, NVIDIA, ByteDance and RadixArk, among others.
 
 ![Bar chart of 658 public benchmark results that keep notes outside the chip: 457 use the engine's own store, 128 Mooncake, 60 others, 13 LMCache.](../../assets/charts/tensormesh-runs.svg)
 
@@ -109,7 +109,7 @@ The post speaks of "roughly 70% less spend" for each request that is served with
 
 | Evidence level | Who |
 |---|---|
-| Customer's own words | [GMI Cloud](https://www.gmicloud.ai/en/blog/dedicated-inference-replies-that-start-at-once-and-stay-fast-a-look-inside-the-engine): "a dedicated KV cache layer from Tensormesh". No number there. A [joint test](https://www.gmicloud.ai/en/blog/gmi-cloud-achieves-4x-llm-performance-boost-with-tensormesh) of December 2025 with artificial chats gives 4 times (grade D) |
+| Customer's own words | [GMI Cloud](https://www.gmicloud.ai/en/blog/dedicated-inference-replies-that-start-at-once-and-stay-fast-a-look-inside-the-engine): "a dedicated KV cache layer from Tensormesh". No number there. A [joint test](https://www.gmicloud.ai/en/blog/gmi-cloud-achieves-4x-llm-performance-boost-with-tensormesh) of December 2025 with artificial chats gives a first word 4 times sooner with drives and 1.4 times with memory only (grade D) |
 | Joint tests, partners | IBM, Momento, AMD, Red Hat, SUSE, Datadog |
 | Users of the free LMCache in their own words | Cohere, Amazon, Google, VAST Data |
 
@@ -123,7 +123,7 @@ The platform is sold by quote. The token service made its name with one line: ca
 
 **Figure 7. DeepSeek nearly gave the same gift. Others did not.** Source: our calculation from `data/prices.csv` and `data/calc/fixed_model_gpt_oss_120b.csv`, April and December 2026.
 
-With DeepSeek's small models the price of cached text fell from a fifth of the normal price (V4 Flash, April) to a fiftieth (V4.1 Flash, December). In our whole price table of December the middle is a tenth. For gpt-oss-120b, the model of this calculation, 12 of 17 sellers list no discount at all.
+Tensormesh made cached text free on 15 April 2026. DeepSeek asked a fifth of the normal price for it when V4 Flash appeared on 24 April, and a [tenth of that](https://thenextweb.com/news/deepseek-v4-pro-price-cut-75-percent) three days later: a fiftieth, as it does today. In our whole price table of December the middle is a tenth. For gpt-oss-120b, the model of this calculation, 12 of 17 sellers list no discount at all.
 
 ## Revenue
 
@@ -142,7 +142,7 @@ Tensormesh owns no chips that we know of. Who supplied the token service was nev
 | NVIDIA | Comes with the chips. It is an investor as well | Not bound to one maker |
 | WEKA, VAST, DDN, MinIO | Shelf and software from one hand | Works with many shelves |
 
-**Security.** In October 2026 a hole became public through which one message could run any program on the cache server. LMCache closed it after 8 days (7 to 15 October), the paid platform after 11.
+**Security.** In October 2026 a [hole](https://osv.dev/vulnerability/CVE-2026-105192) became public through which one message could run any program on the cache server. LMCache closed it after 8 days (7 to 15 October), the paid platform after 11.
 
 ## Advantage test
 
@@ -189,7 +189,7 @@ The nearest semiconductor comparison is a firm that writes the controller softwa
 - [B] Tensormesh, manual and release notes, version 1.1.0, December 2026. <https://docs.tensormesh.ai/v1.1.0/release-notes.md>
 - [C] Momento and Tensormesh (2026-11-23), post and records. <https://tensormesh.ai/blog/cacheblend-valkey-agent-swarms/>
 - [B] Frank Li, UNSW Sydney (2026-09-14). <https://arxiv.org/abs/2609.15021>
-- [C] Paper on sharing notes between agents with other tasks (October 2026). <https://arxiv.org/abs/2610.18014>
+- [C] Hong Kong University of Science and Technology (Guangzhou) and others (2026-10-13). LatentRemedy. <https://arxiv.org/abs/2610.18014>
 - [B] University of North Texas and SageShield (2026-12-21). <https://arxiv.org/abs/2610.21241>
 - [D] IBM (2026-10-15). <https://community.ibm.com/community/user/blogs/vincent-hsu/2026/10/15/to-cut-infrastructure-costs-put-ai-context-on-storage>
 - [C] GMI Cloud (2026-12-10). <https://www.gmicloud.ai/en/blog/dedicated-inference-replies-that-start-at-once-and-stay-fast-a-look-inside-the-engine>

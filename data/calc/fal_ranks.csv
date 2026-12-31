@@ -1,6 +1,7 @@
-model,places_of_fal,offers_measured,note,as_of,source_url,evidence
-Wan 2.2 A14B,"1st, 2nd and 4th",6,three offers of fal,2026-12-31,https://artificialanalysis.ai/video/models,B
-Vidu Q3 Pro,2nd,4,,2026-12-31,https://artificialanalysis.ai/video/models,B
-LTX-2.3 Fast,4th,5,,2026-12-31,https://artificialanalysis.ai/video/models,B
-LTX-2.3 Pro,4th,5,,2026-12-31,https://artificialanalysis.ai/video/models,B
-MiniMax H3,9th,9,the site lists this offer as a shortened version of the model,2026-12-31,https://artificialanalysis.ai/video/models,B
+model,places_of_fal,offers_measured,run_by,note,as_of,source_url,evidence
+Wan 2.2 A14B,"1st, 2nd and 4th",6,not in the catalog on 31 December 2026,"three offers of fal: 77.0, 82.2 and 93.0 seconds; two are listed as shortened",2026-12-31,https://artificialanalysis.ai/video/models,B
+Vidu Q3 Pro,4th,5,"a partner (""proxy"" in the catalog)",99.37 seconds; the maker's own offer took 99.34,2026-12-31,https://artificialanalysis.ai/video/models,B
+Vidu Q3 Turbo,3rd,3,"a partner (""proxy"")","45.9 seconds, the same as the maker's own offer",2026-12-31,https://artificialanalysis.ai/video/models,B
+LTX-2.3 Fast,4th,5,"a partner (""proxy"")",23.4 seconds,2026-12-31,https://artificialanalysis.ai/video/models,B
+LTX-2.3 Pro,4th,5,"a partner (""proxy"")",42.8 seconds,2026-12-31,https://artificialanalysis.ai/video/models,B
+MiniMax H3 (768p),9th,9,"a partner (""proxy"")","178.7 seconds on 31 December, 183 on 30 December; the site lists this offer as a shortened version",2026-12-31,https://artificialanalysis.ai/video/models,B

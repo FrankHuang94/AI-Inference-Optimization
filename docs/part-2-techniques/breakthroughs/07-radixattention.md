@@ -63,7 +63,7 @@ In live use at Chatbot Arena, 52% of the input of one model and 74% of another w
 
 ![Bar chart of launch prices for text seen before. Google 50% as announced, plus rent for storage. Moonshot by time and by call. DeepSeek 10%, automatic. Anthropic 10%, with 1.25 times for writing. OpenAI 50%, automatic.](../../assets/charts/radix-prices.svg)
 
-**Figure 5. Five sellers in twenty weeks, with five different ideas of a price.** Source: price notes of 2024, in `data/prices.csv`.
+**Figure 5. Five sellers in twenty weeks, with five different ideas of a price.** Source: price notes of 2024, in `data/prices.csv`. (Anthropic, one of the five, made the author of this page.)
 
 **Who was first?** Google announced the first price and opened the first service. DeepSeek is often named instead. It was third. It was the first to make it automatic and free of storage fees.
 

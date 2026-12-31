@@ -40,7 +40,7 @@ def waves():
 
 
 def entry_exit():
-    q = [r for r in calc("industry_by_year.csv") if int(r["year"]) >= 2016]; fig, ax = K.figure("Most came in 2023. Most left in 2026", "Companies that run, speed up or route models of others. Up: founded. Down: sold, closed or team hired away.", h=5.0, bottom=.17)
+    q = [r for r in calc("industry_by_year.csv") if int(r["year"]) >= 2016]; fig, ax = K.figure("The largest class came in 2023, the most exits in 2026", "Companies that run, speed up or route models of others. Up: founded. Down: sold, closed or team hired away.", h=5.0, bottom=.17)
     for i, r in enumerate(q):
         a, b = int(r["founded"]), int(r["left"]); late = r["year"] == "2026"
         ax.bar(i, a, width=.66, color=N if not late else C.TINT[N], edgecolor=N, lw=1.2); ax.text(i, a + .7, str(a), ha="center", va="bottom", fontweight="bold")
@@ -75,7 +75,7 @@ def fates():
 
 def ideas():
     r = [("2018", "A compiler for any chip (TVM)", "OctoML", "OctoML's own first product (our reading)"), ("2022", "Continuous batching (Orca)", "FriendliAI; every seller of tokens since", "Servers that fill a batch before they start"), ("Aug 2022", "Open weights for pictures", "Replicate, fal", "Banana's private copies (our reading)"),
-         ("Jun 2023", "A free engine (vLLM)", "Dozens of sellers without an engine of their own; later Inferact", "DeepSparse, TGI and Infire: their owners turned to the free engines"), ("Jul 2023", "Open weights for text (Llama 2)", "At least eight sellers within half a year", "None that we could prove"), ("2018", "Small locked machines (Firecracker, gVisor)", "Seven years later: E2B, Daytona, Modal's rooms", "Cloud desktops for programmers"),
+         ("Jun 2023", "A free engine (vLLM)", "Dozens of sellers without an engine of their own; later Inferact", "DeepSparse, TGI and Infire: their owners turned to the free engines"), ("Jul 2023", "Open weights for text (Llama 2)", "Goods for DeepInfra, Fireworks, Anyscale and others within four months", "None that we could prove"), ("2018", "Small locked machines (Firecracker, gVisor)", "Seven years later: E2B, Daytona, Modal's rooms", "Cloud desktops for programmers"),
          ("Jan 2025", "Large open models that think (R1)", "Demand for DeepInfra, SiliconFlow and others", "Small sellers without margin, such as Luchen"), ("Feb 2025", "Kernels written by AI", "Standard Kernel, Wafer, Gimlet Labs", "None that we could prove")]
     h = 62; s = SVG(960, 120 + len(r) * (h + 8) + 34, "An idea seldom stays a product. It makes room for a service", "Eight ideas, which companies they made and what they made pointless: " + "; ".join(f"{b} made {c}, hurt {d}" for _, b, c, d in r)); s.heading("An idea seldom stays a product. It makes room for a service", "Middle: the idea and its date. Left: what it made. Right: what it made pointless.")
     s.text(172, 102, "Made", 13.5, bold=True, anchor="middle"); s.text(480, 102, "The idea", 13.5, bold=True, anchor="middle"); s.text(788, 102, "Made pointless", 13.5, bold=True, anchor="middle")
@@ -91,15 +91,15 @@ def price():
     fig.text(.03, .94, "Within months the same model had many sellers and falling prices", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, .88, "List price in dollars for a million written tokens", fontsize=10.5, color=C.INK2, va="center")
     ax = axs[0]; col = {"Together AI": M, "DeepInfra": N, "Anyscale": X, "MosaicML": C.INK2}; a = [r for r in a if r["seller"] in col and r["date"] < "2024"]
     for s, c in col.items():
-        z = [(D.date.fromisoformat(r["date"]), float(r["usd_per_million_tokens"])) for r in a if r["seller"] == s]; ax.plot(*zip(*z), color=c, lw=2, zorder=2); ax.scatter(*zip(*z), s=52, color=c, edgecolors="white", zorder=3)
-    for day, y, t, c, ha in ((D.date(2023, 8, 14), 3.12, "Together \\$3.00", M, "left"), (D.date(2023, 8, 26), .70, "DeepInfra \\$1.00", N, "center"), (D.date(2023, 9, 20), 1.12, "Anyscale \\$1.00", X, "center"), (D.date(2023, 10, 20), 2.12, "MosaicML \\$2.00", C.INK2, "center"), (D.date(2023, 11, 13), .60, "Together \\$0.90", M, "center")):
+        z = [(D.date.fromisoformat(r["date"]), float(r["usd_per_million_tokens"])) for r in a if r["seller"] == s]; ax.scatter(*zip(*z), s=70, color=c, edgecolors="white", zorder=3)
+    for day, y, t, c, ha in ((D.date(2023, 8, 14), 3.12, "Together \\$3.00", M, "left"), (D.date(2023, 8, 26), .70, "DeepInfra \\$1.00", N, "center"), (D.date(2023, 9, 20), 1.15, "Anyscale \\$1.00", X, "center"), (D.date(2023, 10, 20), 2.12, "MosaicML \\$2.00", C.INK2, "center"), (D.date(2023, 11, 13), .60, "Together \\$0.90", M, "center")):
         ax.text(day, y, t, fontsize=9.8, color=C.INK, ha=ha, fontweight="bold")
     ax.set_title("Models of the 70-billion class, 2023", fontsize=11.5, loc="left", fontweight="bold", pad=10); ax.set_ylim(0, 3.5); ax.set_yticks([0, 1, 2, 3], ["0", "\\$1", "\\$2", "\\$3"]); ax.set_xlim(D.date(2023, 8, 1), D.date(2023, 12, 6)); ax.set_xticks([D.date(2023, m, 1) for m in (8, 9, 10, 11, 12)], ["Aug", "Sep", "Oct", "Nov", "Dec"]); ax.grid(axis="x", visible=False)
     ax = axs[1]
     for i, r in enumerate(reversed(b)):
         v = float(r["usd_output"]); ax.barh(i, v, height=.6, color=M if r["seller"] != "Mistral" else C.INK2); ax.text(v + .03, i, f"\\${v:.2f}" if v else "free", va="center", fontweight="bold", fontsize=10)
     ax.set_yticks(range(len(b)), [r["seller"] + (" (maker)" if r["seller"] == "Mistral" else "") for r in reversed(b)], fontsize=10); ax.set_title("Mixtral, a week after its release", fontsize=11.5, loc="left", fontweight="bold", pad=10); ax.set_xlim(0, 2.4); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
-    K.save(fig, "charts/industry-price-2023.svg", "Source: left, price posts of the sellers and two price lists by others, 2023 (number formats differ); right, SemiAnalysis, 18 December 2023, grade E; read tokens cost less at some. data/calc/price_70b.csv, mixtral_prices.csv.", "Falling prices of open models in 2023",
+    K.save(fig, "charts/industry-price-2023.svg", "Source: left, price posts of the sellers and two price lists by others, 2023 (number formats differ; dots are days with a proven price, and the day of a cut is mostly unknown); right, SemiAnalysis, 18 December 2023, grade E; read tokens cost less at some. data/calc/price_70b.csv, mixtral_prices.csv.", "Falling prices of open models in 2023",
            "70-billion class: " + "; ".join(f"{r['date']} {r['seller']} {r['usd_per_million_tokens']}" for r in a) + ". Mixtral output: " + "; ".join(f"{r['seller']} {r['usd_output']}" for r in b))
 
 
@@ -109,7 +109,7 @@ def buyers():
         t[r["period"], r["buyer"]] += int(r["companies"])
     q = calc("industry_buyers_check.csv")[0]
     kind = [("chip maker", N, "makers of chips"), ("cloud or token host", M, "clouds and token sellers"), ("software, data, security or other firm", C.INK2, "software, data and security firms"), ("model maker", X, "AI labs"), ("phone maker", C.WAIT, "Apple")]
-    fig, ax = K.figure("Chip makers bought first. In 2026 the clouds bought most", f"Buyers in {sum(t.values())} sales, licenses and team hires around inference; chip, voice and coding firms are included", h=4.0, left=.13, bottom=.15, top=.66)
+    fig, ax = K.figure("Chip makers bought first. In 2026 the clouds bought most", f"Buyers in {sum(t.values())} sales, licenses and team hires around inference; chip and voice firms are included", h=4.0, left=.13, bottom=.15, top=.66)
     for i, p in enumerate(("2026", "to 2025")):
         s = sum(t[p, k] for k, *_ in kind); x = 0
         for k, c, _ in kind:
@@ -150,12 +150,12 @@ def money():
 
 
 def pivots():
-    r = [("Baseten", "2019", "a screen editor for building AI apps", "running a customer's models"), ("fal", "2021", "tools for data teams", "pictures, clips and sound by the piece"), ("Modal", "2021", "functions for data teams", "inference, and rooms for agents"), ("Together AI", "2022", "idle GPUs pooled around the internet", "tokens, tuning and clusters from data centers"), ("Fireworks AI", "2022", "a cloud for every PyTorch model", "tokens and tuning of language models"),
+    r = [("Baseten", "2019", "a screen editor for building AI apps", "running a customer's models"), ("fal", "2021", "tools for data teams", "pictures, clips and sound by the piece"), ("Modal", "2021", "functions for data teams", "the same functions, now mostly for AI, and rooms for agents"), ("Together AI", "2022", "idle GPUs pooled around the internet", "tokens, tuning and clusters from data centers"), ("Fireworks AI", "2022", "a cloud for every PyTorch model", "tokens and tuning of language models"),
          ("DeepInfra", "2022", "cheap answers from its own machines", "the same, only larger")]
-    h = 50; s = SVG(960, 122 + len(r) * (h + 8) + 34, "The five richest hosts do not sell what they began with", "; ".join(f"{a} ({y}): first {b}, now {c}" for a, y, b, c in r)); s.heading("The five richest hosts do not sell what they began with", "DeepInfra, last row, is the exception among the large ones.")
+    h = 50; s = SVG(960, 122 + len(r) * (h + 8) + 34, "Four of the five richest hosts replaced their first product", "; ".join(f"{a} ({y}): first {b}, now {c}" for a, y, b, c in r)); s.heading("Four of the five richest hosts replaced their first product", "Modal kept its functions and found new buyers for them. DeepInfra, last row, never changed.")
     s.text(44, 104, "Founded", 12.5, C.INK2, bold=True); s.text(236, 104, "First product", 12.5, C.INK2, bold=True); s.text(610, 104, "What it lives on now", 12.5, C.INK2, bold=True)
     for i, (a, y, b, c) in enumerate(r):
-        t = 114 + i * (h + 8); same = a == "DeepInfra"; s.text(44, t + 22, a, 14.5, bold=True); s.text(44, t + 40, y, 12, C.INK2)
+        t = 114 + i * (h + 8); same = a in ("DeepInfra", "Modal"); s.text(44, t + 22, a, 14.5, bold=True); s.text(44, t + 40, y, 12, C.INK2)
         s.box(224, t, 320, h, "", b, C.INK2, body_size=13, fill="#ffffff"); s.box(598, t, 334, h, "", c, G if not same else C.INK2, body_size=13, fill=C.TINT[G] if not same else "#ffffff"); s.line(548, t + h / 2, 594, t + h / 2, C.INK2, 1.8, arrow=True)
     s.source("Source: the companies' own accounts, on the deep-dive pages of Part 4, 2019 to 2026."); s.save("svg/industry-pivots.svg")
 

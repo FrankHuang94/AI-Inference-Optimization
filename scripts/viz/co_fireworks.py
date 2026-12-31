@@ -84,12 +84,12 @@ def breakins():
     near_misses("svg/fireworks-breakins.svg", "Two break-ins, and what the customers did", "All dates 2026. Each line is told by the party that it names.",
                 "Table of seven events from August to November 2026: two break-ins at Fireworks, a first bulletin that later ones widened, stolen data used against Cursor, Notion and Cursor leaving, and lawsuits against Uber and Fireworks.",
                 [("3 Aug to 7 Oct", "First break-in", "Stolen internal credentials and a hole in one service. Secrets, model files and data sets of a small number of customers. At Uber, a customer, data of 149,346 people", "Fireworks, bulletin of 17 November; Uber's report to Oregon (The Register)"),
-                 ("9 Oct", "First bulletin", "No sign that models, data sets or personal data were touched", "Two later bulletins had to widen this"),
+                 ("9 Oct", "First bulletin", "No sign that models, data sets or personal data were touched", "Fireworks, first bulletin. Two later ones widened it"),
                  ("23 to 30 Oct", "Second break-in", "Through a hacked cloud provider. Billing data of all accounts; data sets, models or secrets of a small number", "Fireworks, bulletin of 17 November"),
                  ("To 29 Oct", "Cursor", "A key that it had given to Fireworks opens stored data (day not given). With another stolen credential the attacker plants a false copy of Anthropic's Claude Code plug-in in Cursor's store. Anthropic's product was not at fault", "Cursor, 13 November"),
                  ("3 Nov", "Notion", "Cuts the connection, deletes its data the next day. Under 1% of its workspaces were touched", "Notion's advisory"),
                  ("13 Nov", "Cursor", "Has moved all its traffic away from Fireworks", "Cursor, 13 November"),
-                 ("17 Nov", "Uber's drivers", "Sue Uber and Fireworks over the stolen data. We found no ruling", "Complaint, federal court in San Francisco")],
+                 ("17 Nov", "A driver of Uber", "Sues Uber and Fireworks for all whose data was stolen. We found no ruling", "Complaint, federal court in San Francisco")],
                 "Source: Fireworks AI security bulletins, Cursor and Notion, October and November 2026; The Register and court file 3:26-cv-13917, 17 November 2026.", heads=("When", "Who", "What happened", "Who says so"), cols=(118, 150, 350, 286), last=False)
 
 
@@ -97,7 +97,7 @@ def faros():
     r = {q["benchmark_id"]: q for q in K.rows("benchmarks.csv")}["fw8-bm-faros-pilot"]
     new = float(r["throughput"]); old = 1572.52 / 10756; mix = .87 * new + .13 * old
     fig, (a, b) = K.plt.subplots(1, 2, figsize=(9.6, 4.3), gridspec_kw=dict(width_ratios=[1.1, 1])); fig.subplots_adjust(top=.7, bottom=.2, left=.04, right=.97, wspace=.5)
-    fig.text(.03, 1 - .32 / 4.3, "A fifth of the cost, and the price list explains it", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 4.3, "Faros AI sends its Claude Code requests to GLM 5.2 on Fireworks for five days, July 2026", fontsize=10.5, color=C.INK2, va="center")
+    fig.text(.03, 1 - .32 / 4.3, "A fifth of the cost, about what the price lists predict", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 4.3, "Faros AI sends its Claude Code requests to GLM 5.2 on Fireworks for five days, July 2026", fontsize=10.5, color=C.INK2, va="center")
     a.set_title("US cents for each request", loc="left", fontsize=11.5, fontweight="bold")
     for i, (v, c, t) in enumerate([(old, C.INK2, "Claude Opus 4.8"), (new, C.MONEY, "GLM 5.2 on\nFireworks"), (mix, C.TINT[C.MONEY], "with 13% sent back\nto Opus (model)")]):
         a.bar(i, v * 100, width=.56, color=c, edgecolor=C.MONEY if i == 2 else "none", lw=1.4); a.text(i, v * 100 + .35, f"{v * 100:.1f}", ha="center", fontweight="bold")
@@ -108,7 +108,7 @@ def faros():
     for i, (t, v) in enumerate(reversed(rows)):
         b.barh(i, v, height=.5, color=C.MONEY if i == 0 else C.WAIT); b.text(v + .1, i, f"{v:.1f}×", va="center", fontweight="bold")
     b.set_yticks(range(4), [q[0] for q in reversed(rows)], fontsize=10); b.set_xlim(0, 7); b.set_xticks([]); b.grid(False); b.spines["bottom"].set_visible(False)
-    K.save(fig, "charts/fireworks-faros.svg", "Source: Faros AI, 11 August 2026, grade C; list prices of July 2026 in data/prices.csv. The two costs come from different meters. The third bar is our arithmetic.",
+    K.save(fig, "charts/fireworks-faros.svg", "Source: Faros AI, 11 August 2026, grade C; list prices of July 2026 in data/prices.csv. The two costs come from different meters, weeks, people and tasks. The third bar is our arithmetic.",
            "Faros AI: cost of a coding request on two models", f"Opus 4.8 {old * 100:.1f} cents a request, GLM 5.2 on Fireworks {new * 100:.1f}, with 13 percent of requests sent back to Opus about {mix * 100:.1f}. Price ratios: " + ", ".join(f"{t} {v:.1f}" for t, v in rows))
 
 

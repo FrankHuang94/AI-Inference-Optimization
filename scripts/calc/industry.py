@@ -10,6 +10,7 @@ Money: announced or closed rounds of equity with a published amount. Left out: l
 still aiming for, and talks that the press reported. We looked for companies that ended, so the counts are no survival rate, and every sum of money is "at least".
 """
 import csv
+import re
 from collections import defaultdict
 from pathlib import Path
 
@@ -89,7 +90,9 @@ def buyers():
 def buyers_and_leavers():
     """How the buyers' table and the count of leavers fit together: which purchases are of counted firms, and in which state."""
     z = [r for r in rows("calc/shakeout.csv") if r["what_happened"] in ("sold", "team hired away", "merged") or (r["what_happened"] == "closed" and r["buyer"])]
-    left = sum(c["status"] in ("acquired", "license_and_hire") for c in ours()); n = lambda s: sum(r["status"].startswith(s) for r in z)
+    plain = lambda s: re.sub(r"[^a-z0-9]", "", re.sub(r"\(.*?\)", "", s.lower())); gone = {plain(c["name"]) for c in ours() if c["status"] in ("acquired", "license_and_hire", "closed")}
+    known = lambda x: x in gone or (len(x) > 4 and any(g.startswith(x) for g in gone))                      # "Seldon" is "Seldon Technologies"
+    left = sum(any(known(plain(x)) for x in [r["name"], *re.findall(r"\(first ([^)]*)\)", r["name"])]) for r in z); n = lambda s: sum(r["status"].startswith(s) for r in z)
     return [dict(purchases=len(z), of_firms_counted_as_left=left, of_others=len(z) - left, agreed_not_closed=n("agreed"), closing_day_not_found=n("announced"))]
 
 

@@ -1,6 +1,6 @@
 # Modal
 
-**Type:** company deep dive 4.3.4 · **Checked:** 2026-12-30 · **Group:** serverless and developer platform · **Sources:** company posts and prices, two interviews with the chief executive, filings of Modal and of a supplier, customers' own pages, four outside tests · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.4 · **Checked:** 2026-12-30 · **Group:** serverless and developer platform · **Sources:** company posts and prices, two interviews with the chief executive, filings of Modal and of a supplier, customers' own pages, five outside tests · **Reading time:** 9 minutes
 
 ## Snapshot
 
@@ -10,10 +10,10 @@
 | Founded | 2021, New York |
 | Latest round | Series D, $750M at $15.75B, [October 2026](https://modal.com/blog/1-billion-annualized-run-rate-series-d) (grade D). A filing shows $602M of it as sold six days later |
 | Revenue | Above $1B a year, run rate, October 2026, by its own word (grade D) |
-| Chips | All rented. Its legal list names 22 companies; the chief executive speaks of almost 25 |
+| Chips | All rented. Its legal list names 22 hosting companies; the chief executive speaks of almost 25 |
 | Verdict | **Temporary advantage.** The best-known way to run code on borrowed chips. Rivals offer the same at similar prices, and its customers buy from them as well |
 
-(Conflict note: Anthropic made the author of this page. Accel, which led Modal's latest round, General Catalyst and Menlo Ventures have invested [in both](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation). Work of Anthropic's Claude Managed Agents runs in Modal's *sandboxes*, closed rooms in which an agent may run code without doing harm.)
+(Conflict note: Anthropic made the author of this page. Accel, which led Modal's latest round, General Catalyst and Menlo Ventures have invested [in both](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation). Work of Anthropic's Claude Managed Agents and Claude Science runs in Modal's *sandboxes*, closed rooms in which an agent may run code without doing harm.)
 
 ## Founding story
 
@@ -81,15 +81,19 @@ The platform is closed. Around it Modal gives more than most:
 
 **Figure 6. Second for speed on one model, 26th on another.** Source: [Artificial Analysis](https://artificialanalysis.ai/leaderboards/providers), 30 December 2026; ranks are our count, grade B.
 
-Three more outside tests cover several sellers. The pages on Baseten, Fireworks, Together, Modal and DeepInfra print the same ones (`data/calc/outside_tests.csv`).
+Four more outside tests cover several sellers. Modal is in two of them. The pages on Baseten, Fireworks, Together, Modal and DeepInfra print the same four (`data/calc/outside_tests.csv`).
 
-| Test | Modal | The other four |
+| Test | Modal | The others in the same test |
 |---|---|---|
-| [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also works for sellers) | 0.57 seconds for the typical answer, second of ten; 99.3% right, none failed | 0.33 to 1.95 seconds; 95.5% to 99.5% right, up to 4% failed |
+| [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also sells its tests to vendors) | 0.57 seconds for the typical answer and 3.3 for the slowest 1%, second of ten in both; 99.3% right, none failed | 0.33 to 1.95 and 3.2 to 17 seconds; 95.5% to 99.5% right, up to 4% failed |
 | Epoch AI, December 2025, and Moonshot, November 2025 | Not in them | See the other pages |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: orders to tools, and coding tasks (C) | 100%, and 76.4%, the best of twelve | 98.0% to 99.8%, and 73.5% to 75.4% |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 100%, and 76.4% | 98.0% to 99.8%, and 73.5% to 75.4%; DeepInfra not in it |
 
-From 3 to 30 December Modal carried [40% of the tokens](https://openrouter.ai/provider/modal) of GLM-5.4 on the marketplace OpenRouter (our count, `data/calc/glm54_openrouter_share.csv`), much of it on three days. On 31 December it was 21%. In all models together it is small there, with about a seventh of DeepInfra's volume.
+Moonshot makes these models and is a partner of [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal), by their own posts. In its coding test all eleven results lie within about three tasks, so their order means little.
+
+From 3 to 30 December Modal carried [40% of the tokens](https://openrouter.ai/provider/modal) of GLM-5.4 on the marketplace OpenRouter (our count, `data/calc/glm54_openrouter_share.csv`), much of it on three days. On 30 and 31 December it was 18% to 22%. In all models together it is small there, with about a seventh of DeepInfra's volume.
+
+**Rooms for agents.** In an [outside test](https://aimultiple.com/ai-agent-sandbox) of December 2026 Modal opened a room in 0.67 seconds, eighth of eleven sellers. The same build job took 132 seconds there, longer than anywhere else (grade B). With a hundred rooms at once it was third of ten in another test. [Page 3.12](../../part-3-frameworks/layers/3.12-structured-output-runtimes.md) has both.
 
 **We found no outside test of its main promise, the fast start of a GPU.**
 
@@ -169,7 +173,7 @@ We found no named customer who left.
 |---|---|---|
 | Speed or cost lead | 2 | Second on one model, near the end on another |
 | Workflow lock-in | 3 | Code is written around its library |
-| Influence over open source | 2 | Helps to run gVisor; small in the engines |
+| Influence over open source | 2 | Helps to maintain gVisor; small in the engines |
 | Access to chips | 3 | Many landlords, one contract over five years |
 | Customer relationships | 4 | Customers speak for themselves; about 24 [engineers](https://www.latent.space/p/modal-d) tune models together with them |
 | Proprietary workload data | 2 | Learns for one customer at a time |
@@ -179,7 +183,7 @@ We found no named customer who left.
 
 **Could a well-funded rival copy this in 12 months?** Most of it is on offer elsewhere. Five rivals print guides for moving away from Modal, among them [Runpod](https://docs.runpod.io/migrate/modal) and [Vercel](https://vercel.com/kb/guide/migrate-from-modal-sandboxes-to-vercel-sandbox). The pool of thousands of customers is harder to copy than the software.
 
-**Verdict: temporary.** The fast start has no outside test. But customers pay more than $1 billion a year for the service as a whole (its own figure), so it works. What it does not have is something that rivals lack. Nothing on this page keeps the next customer from choosing three sellers at once.
+**Verdict: temporary.** The fast start has no outside test. But by its own figure its yearly run rate passed $1 billion in October 2026, so many customers want the service as a whole. What it does not have is something that rivals lack. Nothing on this page keeps the next customer from choosing three sellers at once.
 
 ## Bull case, bear case
 

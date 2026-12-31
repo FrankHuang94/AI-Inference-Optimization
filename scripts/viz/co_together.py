@@ -58,9 +58,9 @@ def lead():
         t = f"{lo:g} to {hi:g}" if lo and hi and not mid else f"{mid:g}" if mid and not lo else f"{mid:g}\n({lo:g} to {hi:g})" if mid else f"up to {hi:g}"
         ax.text(i, (hi or mid) + .22, t, ha="center", va="bottom", fontweight="bold", fontsize=10.5)
     ax.axhline(1, color=C.INK2, lw=1.5, ls=(0, (6, 4))); ax.text(-.42, .9, "1 = no lead", fontsize=9.5, color=C.INK2, va="top")
-    ax.set_xticks(range(len(r)), [f"{K.MONTH(q['date'])}\n" + "\n".join(wrap("against " + q["against"], 9, 80)) for q in r], fontsize=9); ax.set_xlim(-.5, len(r) - .5); ax.set_ylim(.5, 4.7); ax.set_yticks([1, 2, 3, 4], ["1×", "2×", "3×", "4×"]); ax.grid(axis="x", visible=False)
+    ax.set_xticks(range(len(r)), [f"{K.MONTH(q['date'])}\n" + "\n".join(wrap("against " + q["against"], 9, 80)) for q in r], fontsize=9); ax.set_xlim(-.5, len(r) - .5); ax.set_ylim(.5, 5.3); ax.set_yticks([1, 2, 3, 4], ["1×", "2×", "3×", "4×"]); ax.grid(axis="x", visible=False)
     fig.legend(handles=[K.plt.Line2D([], [], marker="o", color=c, ls="", ms=9, label=k) for k, c in col.items()], loc="upper left", bbox_to_anchor=(.02, .865), ncols=3, fontsize=10)
-    K.save(fig, "charts/together-lead.svg", "Source: Together AI posts, 2023 to 2026, all grade D; data/calc/together_lead.csv. Hollow: only an upper limit is given. In the highest of the six pairs of November 2026 Together used eight chips and the other side four.",
+    K.save(fig, "charts/together-lead.svg", "Source: Together AI posts, 2023 to 2026, all grade D; data/calc/together_lead.csv. Hollow: only an upper limit is given. July 2024: read by us from two charts, with one request and with 16 at once. In the highest of the six pairs of November 2026 Together used eight chips and the other side four.",
            "Together AI's claimed lead over open engines", "; ".join(f"{q['date']}, {q['kind']}: {q['low'] or ''} {q['middle'] or ''} {q['high'] or ''} times against {q['against']}" for q in r))
 
 

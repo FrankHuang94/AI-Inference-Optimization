@@ -2,6 +2,6 @@ what,usd_per_b300_hour,kind,source_url,note
 "Owner, all costs, over five years",2.80,owner,https://deepinfra.com/blog/own-vs-rent-b300-gpu-cluster-cost,"256 GPUs, contract of five years, run by DeepInfra"
 "Owner, all costs, over three years",4.14,owner,https://deepinfra.com/blog/own-vs-rent-b300-gpu-cluster-cost,"The same offer, spread over three years"
 "Tenant with a three-year contract, middle of the market",5.07,tenant,https://deepinfra.com/blog/own-vs-rent-b300-gpu-cluster-cost,"Quoted there from American Compute, 1 December 2026"
-"Tenant by the minute, cheapest of 28 sellers",5.62,tenant,https://deepinfra.com/blog/own-vs-rent-b300-gpu-cluster-cost,Same source
-"Tenant by the minute, middle of 28 sellers",9.25,tenant,https://deepinfra.com/blog/own-vs-rent-b300-gpu-cluster-cost,Same source
-"Tenant by the minute, dearest of 28 sellers",18.80,tenant,https://deepinfra.com/blog/own-vs-rent-b300-gpu-cluster-cost,"Same source, CoreWeave"
+"Tenant without a contract, cheapest of 28 sellers",5.62,tenant,https://deepinfra.com/blog/own-vs-rent-b300-gpu-cluster-cost,Same source
+"Tenant without a contract, middle of 28 sellers",9.25,tenant,https://deepinfra.com/blog/own-vs-rent-b300-gpu-cluster-cost,Same source
+"Tenant without a contract, dearest of 28 sellers",18.80,tenant,https://deepinfra.com/blog/own-vs-rent-b300-gpu-cluster-cost,"Same source, CoreWeave"

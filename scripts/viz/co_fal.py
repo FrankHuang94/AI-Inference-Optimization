@@ -69,12 +69,12 @@ def rounds():
 
 
 def clip():
-    b = lambda i: float(K.bench(i)); t = [("H3 Max, fal's own figure", 3.0, C.TINT[M], "under 3"), ("H3 at Nunchux, listed as shortened", b("c214-bm-aa-h3-nunchux-turbo"), C.WAIT, None), ("H3 at MachGen, listed as published", b("c214-bm-aa-h3-machgen"), C.WAIT, None), ("H3 Max bought through Runware", b("fal8-bm-runware-h3max"), M, None), ("H3 at its maker", b("c214-bm-aa-h3-minimax"), C.WAIT, None), ("H3 at fal, listed as shortened", b("c214-bm-aa-h3-fal"), M, None)]
-    fig, ax = K.figure("One model, 4 seconds or 3 minutes: it depends on the seller", "Seconds of waiting for a clip of 5 seconds of MiniMax H3, 2026. Orange: served by fal.", h=4.4, left=.36, bottom=.14)
+    b = lambda i: float(K.bench(i)); t = [("H3 Max, fal's own figure", 3.0, C.TINT[M], "under 3"), ("H3 at Nunchux, listed as shortened", b("c214-bm-aa-h3-nunchux-turbo"), C.WAIT, None), ("H3 at MachGen, listed as published", b("c214-bm-aa-h3-machgen"), C.WAIT, None), ("H3 Max bought through Runware", b("fal8-bm-runware-h3max"), M, None), ("H3 at its maker", b("c214-bm-aa-h3-minimax"), C.WAIT, None), ("H3 at fal, run by a partner", b("c214-bm-aa-h3-fal"), M, None)]
+    fig, ax = K.figure("One model, 4 seconds or 3 minutes: it depends on the seller", "Seconds of waiting for a clip of 5 seconds of MiniMax H3, 2026. Orange: sold by fal.", h=4.4, left=.36, bottom=.14)
     for i, (n, v, c, s) in enumerate(reversed(t)):
         ax.barh(i, v, height=.56, color=c, edgecolor=M if c == C.TINT[M] else "none", lw=1.4); ax.text(v + 2, i, s or (f"{v:.0f}" if v % 1 != .5 else f"{v:.1f}"), va="center", fontweight="bold")
     ax.set_yticks(range(len(t)), [q[0] for q in reversed(t)]); ax.set_xlim(0, 200); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
-    K.save(fig, "charts/fal-clip.svg", "Source: Artificial Analysis, December 2026 (Nunchux, MachGen, the maker, H3 at fal; four of nine measured offers; grade B); one example run on Runware's page (grade D); fal, August 2026, time on a machine that is already running (grade D). Sizes and routes differ.", "Seconds for a five-second clip of MiniMax H3", "; ".join(f"{n} {s or round(v)} seconds" for n, v, _, s in t))
+    K.save(fig, "charts/fal-clip.svg", "Source: Artificial Analysis, December 2026 (Nunchux, MachGen, the maker, H3 at fal; four of nine measured offers; grade B); one example run on Runware's page (grade D); fal, August 2026, time on a machine that is already running (grade D). The word partner is our reading of the mark \"proxy\" in fal's catalog. Sizes and routes differ.", "Seconds for a five-second clip of MiniMax H3", "; ".join(f"{n} {s or round(v)} seconds" for n, v, _, s in t))
 
 
 def facetune():

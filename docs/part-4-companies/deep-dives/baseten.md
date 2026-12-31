@@ -13,9 +13,9 @@
 | Chips | Rented |
 | Verdict | **Temporary advantage.** Strong execution and customer ties; little that a well-funded rival could not copy |
 
-(Conflict note: Anthropic made the author of this page. Altimeter, which co-led Baseten's last two rounds, also co-led Anthropic's [Series H](https://www.anthropic.com/news/series-h). Sands Capital, D. E. Shaw Ventures and NVIDIA have [invested in both](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation). So has Spark Capital; one of its partners [joined Anthropic's board](https://www.anthropic.com/news/anthropic-series-c) in 2023. The open models that Baseten runs compete with Anthropic's Claude.)
+(Conflict note: Anthropic made the author of this page. Altimeter, which co-led Baseten's last two rounds, also co-led Anthropic's [Series H](https://www.anthropic.com/news/series-h). Sands Capital, D. E. Shaw Ventures and NVIDIA have [invested in both](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation), and so have [General Atlantic and WCM](https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation), [Sound Ventures, Google](https://www.anthropic.com/news/anthropic-series-c) (in Baseten through its sister CapitalG) and Spark Capital, whose partner joined Anthropic's board in 2023. Baseten's open models compete with Anthropic's Claude.)
 
-Baseten calls itself the "operating system for intelligence". In plain terms, it rents GPUs from many clouds, tunes open-source engines, and sells the result with hands-on engineering help.
+Baseten calls itself the "operating system for intelligence". It rents GPUs from many clouds, tunes open engines, and sells the result with engineers who help.
 
 ## Founding story
 
@@ -41,7 +41,7 @@ The first product, in 2021, was a tool for building machine-learning apps, compl
 
 **Figure 3. Three ways in, from least to most control.** Source: Baseten pricing page and documentation, 29 December 2026.
 
-Around this core Baseten has added model training (Loops), a service that picks a model for each request (Router), and closed rooms in which AI agents run code (Sandboxes). It bought Parsed and Blaxel and hired the team behind Inferless. No prices were disclosed.
+Around this core Baseten has added model training (Loops), a service that picks a model for each request (Router), and closed rooms in which AI agents run code (Sandboxes). It bought Parsed and Blaxel and hired the team behind Inferless.
 
 ## Software stack
 
@@ -63,13 +63,13 @@ Only techniques Baseten has documented appear here.
 | [2.6 Quantization](../../part-2-techniques/cards/2.06-quantization.md) | 4-bit formats made in-house | Listed among several changes in the same GLM-5.2 post | D |
 | [2.16 AI-written kernels](../../part-2-techniques/cards/2.16-ai-written-inference.md) | Agents write GPU code used in production | Time for each step of a picture down 42.3% on Qwen-Image and 15.2% on FLUX.2; tokens a second up 5.5% on MiniMax M3 ([August 2026](https://www.baseten.co/blog/agentic-kernels-in-production/)) | D |
 
-Conditions are missing for most of these, hence the grade D. Baseten also publishes limits. Its [stack guide](https://www.baseten.co/resources/guide/the-baseten-inference-stack/) says speculation is switched off when servers are busy. Another post says that [EAGLE guessers](https://www.baseten.co/blog/how-to-train-custom-eagle-3-heads-for-speculative-decoding) typically see 1.5 to 2.5 times lower latency in production, against the 4 to 6 times that papers report.
+Conditions are missing for most of these. Baseten also publishes limits. Its [stack guide](https://www.baseten.co/resources/guide/the-baseten-inference-stack/) says speculation is switched off when servers are busy. Another post says that [EAGLE guessers](https://www.baseten.co/blog/how-to-train-custom-eagle-3-heads-for-speculative-decoding) typically see 1.5 to 2.5 times lower latency in production, against the 4 to 6 times that papers report.
 
 ## The insight behind the company
 
 **Treat every cloud as one pool.** GPUs were scarce in 2024, and no single supplier was enough. Baseten built software that spreads a customer's model across [more than 20 clouds](https://www.baseten.co/blog/how-we-secure-100-clusters-across-20-clouds/) and moves it when capacity runs short. That let Baseten grow without owning data centers.
 
-The second insight was commercial. Many customers want engineers, not only software. Baseten sends its own to tune the model with the customer.
+The second insight was commercial. Many customers want engineers, not only software, and Baseten sends its own.
 
 ## Contributions to open source
 
@@ -81,9 +81,9 @@ The second insight was commercial. Many customers want engineers, not only softw
 | TensorRT-LLM | No commit from a Baseten address. In March 2026 NVIDIA took over [its code](https://github.com/basetenlabs/sa_spec) for one way of guessing, with credit |
 | vLLM | No commit from a Baseten address in 2026 |
 
-Baseten leads none of the main engines. Others steer them: Inferact, RadixArk and NVIDIA.
+Baseten leads none of the main engines. Inferact, RadixArk and NVIDIA do.
 
-**A risk below it.** NVIDIA has deleted the compiled path of TensorRT-LLM. Baseten's [documentation](https://docs.baseten.co/engines) still offered it in December 2026. Baseten must then keep an old version alive itself or move those customers. That is our reading ([page 3.3](../../part-3-frameworks/deep-dives/3.03-tensorrt-llm.md)).
+**A risk below it.** NVIDIA has deleted the compiled path of TensorRT-LLM. Baseten's [documentation](https://docs.baseten.co/engines) still offered it in December 2026. Our reading ([page 3.3](../../part-3-frameworks/deep-dives/3.03-tensorrt-llm.md)): it must keep an old version alive itself or move those customers.
 
 ## Independent performance evidence
 
@@ -95,18 +95,18 @@ The site times how long an offer takes to finish a set of tasks. The figure show
 
 Four more outside tests cover several sellers. The pages on Baseten, Fireworks, Together, Modal and DeepInfra print the same four (`data/calc/outside_tests.csv`).
 
-| Test | Baseten | The other four |
+| Test | Baseten | The others in the same test |
 |---|---|---|
-| [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also works for sellers) | 0.33 seconds for the typical answer, **first of ten**; 95.8% right, none failed | 0.57 to 1.95 seconds; 95.5% to 99.5% right, up to 4% failed |
-| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions (A) | One model, through a marketplace: 4.7 points behind the best seller, ninth of twelve | 0 to 6.8 points, once 72. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C) | **72%** on the older one; not in the table of the newer | 72% to 100% |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and coding tasks (C) | 98.0%, and 74.6% | 98.6% to 100%, and 73.5% to 76.4%; DeepInfra is not in it |
+| [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also sells its tests to vendors) | 0.33 seconds for the typical answer and 3.2 for the slowest 1%, **first of ten** in both; 95.8% right, none failed | 0.57 to 1.95 and 3.3 to 17 seconds; 95.5% to 99.5% right, up to 4% failed |
+| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, one model (B) | 4.7 points behind the best seller, ninth of twelve, through a marketplace | 0 to 6.8 points; Fireworks through a marketplace also 11, 21 and 72, mostly because answers never came. Modal not in it. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines as downloaded: 73% and 76%) | **72%** on the older one; not in the table of the newer | 72% to 100%; Modal not in it |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 98.0%, and 74.6% | 98.6% to 100%, and 73.5% to 76.4%; DeepInfra not in it |
 
-Baseten's claim to win [95% of customer trials](https://www.baseten.co/blog/announcing-baseten-150m-series-d/) comes without conditions, so we give it no weight.
+Moonshot makes these models and is a partner of Fireworks, Together and Modal, by their own posts.
 
 ## Customer case study
 
-**Zed, a code editor, February 2025.** Zed was about to launch a feature that predicts a programmer's next edit. The answer must appear before the programmer moves on. Its [stated targets](https://zed.dev/blog/edit-prediction) were 200 milliseconds for the typical request and 500 for the slowest tenth. At first it was "way over our latency budget".
+**Zed, a code editor, February 2025.** Zed was about to launch a feature that predicts a programmer's next edit, before the programmer moves on. Its [stated targets](https://zed.dev/blog/edit-prediction) were 200 milliseconds for the typical request and 500 for the slowest tenth. At first it was "way over our latency budget".
 
 Zed then chose Baseten. The [listed changes](https://www.baseten.co/resources/customers/zed-industries-serves-2x-faster-code-completions-with-baseten/) were a different engine (TensorRT-LLM in place of vLLM), KV caching, tuned speculative decoding and machines in more regions.
 
@@ -114,9 +114,9 @@ Zed then chose Baseten. The [listed changes](https://www.baseten.co/resources/cu
 
 **Figure 6. Zed confirms the targets were met; the multiples come from Baseten.** Source: Zed, 13 February 2025; Baseten, 25 July 2025, grade D.
 
-**Checking the arithmetic.** 3.6 times the throughput means the same traffic needs 1 ÷ 3.6 = 28% of the GPUs, if load is steady. Milliseconds, GPU type and price were not published. So we can check the logic but not the result.
+**Checking the arithmetic.** 3.6 times the throughput means the same traffic needs 1 ÷ 3.6 = 28% of the GPUs, if load is steady. Milliseconds, GPU type and price were not published.
 
-**The other lesson.** Baseten says the switch took less than a day with no code changes. That ease brought the customer in, and it would let the customer leave.
+**The other lesson.** Baseten says the switch took less than a day with no code changes. That ease would also let the customer leave.
 
 ## Customers
 
@@ -125,10 +125,10 @@ Zed then chose Baseten. The [listed changes](https://www.baseten.co/resources/cu
 | Customer's own words | [Zed](https://zed.dev/blog/edit-prediction), [Harvey](https://www.harvey.ai/blog/post-training-open-legal-agents-with-baseten-research) |
 | Quoted by name in Baseten or press material | [Abridge](https://markets.financialcontent.com/stocks/article/bizwire-2026-1-23-baseten-raises-300m-at-a-5b-valuation-to-power-a-multi-model-future), [Canva](https://www.unite.ai/?p=547727) |
 | Joint case study with numbers | [Notion](https://www.baseten.co/resources/customers/how-notion-acheived-2-3x-lower-latency-with-ai-meeting-notes/), [OpenEvidence](https://www.baseten.co/resources/customers/openevidence-delivers-instant-medical-information-with-baseten/), [Speechify](https://www.baseten.co/resources/customers/speechify-real-time-text-to-speech/), [Writer](https://www.baseten.co/resources/customers/writer/), [Superhuman](https://www.baseten.co/resources/customers/superhuman/) and others |
-| Named in the customer's legal list of suppliers | [Cursor](https://thirdpartyindex.com/vendors/cursor), since September 2026 |
+| Named in the customer's legal list of suppliers | 94 companies in [one index](https://thirdpartyindex.com/vendors/baseten), more than at the other hosts here, among them HubSpot, Datadog, Zendesk, Vercel and Cursor |
 | Named by Baseten only | [Cognition and Coinbase](https://www.baseten.co/blog/announcing-our-series-g/), [Clay](https://www.baseten.co/blog/announcing-baseten-s-300m-series-e/) |
 
-Harvey [also works with Fireworks](https://harvey.ai/blog/post-training-update-harvey-tenet). Two providers at once are common, and that limits either one's pricing power. The share of the largest customers is not disclosed.
+Harvey [also works with Fireworks](https://harvey.ai/blog/post-training-update-harvey-tenet). Two providers at once are common, and that limits either one's pricing power.
 
 ## Pricing
 
@@ -136,11 +136,11 @@ Harvey [also works with Fireworks](https://harvey.ai/blog/post-training-update-h
 
 **Figure 7. Baseten lists a B300 at $15.00 an hour; one three-year order works out at about $4.52 if every hour is billed.** Source: provider price pages, 29 and 30 December 2026; WhiteFiber filing, August 2026; `data/gpu_prices.csv`.
 
-The two prices are for different things: a three-year order for 1,392 chips, or by the minute with software, support and idle time included. Between them lies the rent for a bare B300 on demand. It runs from $5.89 at DeepInfra, which owns its chips, over $9.50 at Lambda and Nebius to $18.80 at CoreWeave. None of these gaps is a margin. They show where a margin must come from: keeping rented chips busy.
+The two prices are for different things: a three-year order for 1,392 chips, or by the minute with software, support and idle time included. For comparison, a B300 without a contract costs $5.62 to $18.80 an hour at 28 sellers, $9.25 in the middle ([page 4.3.6](deepinfra.md)). None of these gaps is a margin. They show where a margin must come from: keeping rented chips busy.
 
-Rivals' figures are not fully alike either. Modal bills processor and memory on top. For an H100 with the same 16 processors and 118 GiB, Modal's list price is $5.61 and Baseten's $6.50, a gap of 14% and not of 34%.
+Modal bills processor and memory on top. For the same whole machine with an H100 it asks $5.61 and Baseten $6.50, a gap of 14% and not of 34%.
 
-Token prices match Fireworks on several models and are higher on others. Per million tokens, input then output:
+Of eleven models that Baseten and Fireworks both sell, ten cost the same, and one is dearer at Baseten. Per million tokens, input then output:
 
 | Model | Baseten | Fireworks |
 |---|---|---|
@@ -148,7 +148,7 @@ Token prices match Fireworks on several models and are higher on others. Per mil
 | DeepSeek V4.1 Flash 1214 | $0.25 / $1.00 | $0.15 / $0.60 |
 | GLM-5.3 | $1.40 / $4.40 | $1.40 / $4.40 |
 
-For text seen before the order turns: a million tokens of GLM-5.3 cost $0.14 at Baseten and $0.26 at Fireworks. Baseten's fast tiers cost 1.5 to 2 times its standard rate.
+For text seen before it depends on the model: GLM-5.3 costs $0.14 at Baseten and $0.26 at Fireworks, DeepSeek V4.1 Flash 1214 $0.005 and $0.003. Baseten's fast tiers cost 1.5 to 2 times its standard rate.
 
 ## Revenue
 
@@ -161,7 +161,7 @@ We found **no revenue figure in dollars** published by Baseten.
 | Tripled since June | Run rate; no base given | June to December 2026 | Company release | D |
 | Customers' spending above 400% of a year earlier | Net dollar retention | Year to December 2026 | Company release | D |
 
-Some sites multiply these numbers and print a December figure. We do not, because no June figure was disclosed. Neither were gross margin and profit.
+Some sites multiply these numbers into a December figure. We do not, because no June figure was disclosed. Neither were gross margin and profit.
 
 ## Compute
 
@@ -182,9 +182,9 @@ Long orders secure supply while GPU rents rise, and become a burden if demand sl
 | Big clouds | Existing contracts and data | Speed, and freedom to use many clouds. Microsoft [sells models served by Baseten](https://www.baseten.co/blog/baseten-is-now-available-on-microsoft-foundry/) since November 2026 |
 | Do it yourself with vLLM | No markup | Skills and time |
 
-**Why customers leave.** We found no named customer who has said it left. We did find that [Runpod](https://docs.runpod.io/migrate/baseten.md) and [fal](https://fal.ai/docs/documentation/development/migrate-from-baseten.md) publish step-by-step guides for moving off Baseten.
+**Why customers leave.** We found no named customer who has said it left. [Runpod](https://docs.runpod.io/migrate/baseten.md) and [fal](https://fal.ai/docs/documentation/development/migrate-from-baseten.md) print guides for moving off Baseten.
 
-**Reliability.** Baseten advertises [99.99% uptime](https://www.baseten.co/blog/how-we-built-multi-cloud-capacity-management/). Its [status page](https://status.baseten.co/history) lists 64 incidents from July to 21 December 2026: 1 critical, 14 major and 49 minor. The critical one took every shared model API down for 21 minutes on 11 November. How many customers each one touched the page does not say. Rivals' numbers do not help: from October to December one posted none and another 189, because each decides what to report (`data/calc/status_pages.csv`).
+**Reliability.** Baseten advertises [99.99% uptime](https://www.baseten.co/blog/how-we-built-multi-cloud-capacity-management/). Its [status page](https://status.baseten.co/history) lists 64 incidents from July to 21 December 2026: 1 critical, 14 major and 49 minor. The critical one took every shared model API down for 21 minutes on 11 November. Rivals' numbers do not help: from October to December one posted none and another 189, because each decides what to report (`data/calc/status_pages.csv`).
 
 ## Advantage test
 

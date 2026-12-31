@@ -13,7 +13,7 @@
 | Chips | Mostly rented, some owned |
 | Verdict | **Temporary advantage.** First-rate research, and most of it is public |
 
-(Conflict note: Anthropic made the author of this page. General Catalyst and Coatue have invested [in both](https://www.anthropic.com/news/series-h), and so have [Salesforce Ventures](https://www.anthropic.com/news/anthropic-series-c) and [NVIDIA](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation). Together sells open models as a cheaper choice than Anthropic's Claude. In the published experiments the agents of its compiler ran on Claude Code with Claude Opus 5.5, and Claude Code alone was the rival in some of them.)
+(Conflict note: Anthropic made the author of this page. General Catalyst and Coatue have invested [in both](https://www.anthropic.com/news/series-h), and so have [Salesforce Ventures](https://www.anthropic.com/news/anthropic-series-c) and [NVIDIA](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation) and [SK Telecom](https://www.anthropic.com/news/skt-partnership-announcement). Together sells open models as a cheaper choice than Anthropic's Claude. In the published experiments the agents of its compiler ran on Claude Code with Claude Opus 5.5, and Claude Code alone was the rival in some of them.)
 
 ## Founding story
 
@@ -51,8 +51,8 @@ Two of its customer stories name an open engine: [vLLM](https://www.together.ai/
 
 | Technique | What it says it does | Its own number | Grade |
 |---|---|---|---|
-| [2.16 AI-written software](../../part-2-techniques/cards/2.16-ai-written-inference.md) | Agents, here Claude Opus 5.5, rewrite the *kernels* of live models, the small programs that do the arithmetic on the chip | 1.04 to 1.76 times the best public result, middle 1.24, in [six pairs](https://arxiv.org/abs/2611.14681) with one user. In the highest one Together used eight chips and the other side four | D |
-| [2.7 Speculative decoding](../../part-2-techniques/cards/2.07-speculative-decoding.md) | ATLAS, a small model that drafts the next words and learns from live traffic | [2.65 times](https://www.together.ai/blog/adaptive-learning-speculator-system-atlas) normal writing, its best case. The jump from 105 to 501 tokens a second in the same post also contains smaller numbers and a fixed guesser | D |
+| [2.16 AI-written software](../../part-2-techniques/cards/2.16-ai-written-inference.md) | Agents, here Claude Opus 5.5, rewrite the *kernels* of live models, the small programs that do the arithmetic on the chip | 1.04 to 1.76 times the best public result, middle 1.24, in [six pairs](https://arxiv.org/abs/2611.14681) with one user. In the highest one Together used eight chips and the other side four; by its paper the rival's software was no faster on eight | D |
+| [2.7 Speculative decoding](../../part-2-techniques/cards/2.07-speculative-decoding.md) | ATLAS, a small model that drafts the next words and learns from live traffic | [2.65 to 3.18 times](https://www.together.ai/blog/adaptive-learning-speculator-system-atlas) the speed without a guesser with one user, 1.41 to 1.96 with eight. Over its own fixed guesser 1.39 to 1.75. All after it had fully adapted to one narrow set of questions | D |
 | [2.11 Scheduling](../../part-2-techniques/cards/2.11-scheduling-routing.md) | Sends prompts that nobody has read yet to a pool of their own | [Up to 35% to 40%](https://www.together.ai/blog/cache-aware-disaggregated-inference) more requests | D |
 | [2.6 Quantization](../../part-2-techniques/cards/2.06-quantization.md) | Prints the number format beside each price | [14 of 23 offers](https://docs.together.ai/docs/serverless-models) run in 4 bits; three state no format | B |
 
@@ -64,9 +64,9 @@ Two of its customer stories name an open engine: [vLLM](https://www.together.ai/
 
 The research is real. What it is worth as a lead can be read in Together's own posts:
 
-![Dots and bars from 2023 to 2026. The claimed lead over open engines: up to 3 times, 4 times, 2.5 to 3 times, then 1.24 times for each user in 2025, 1.31 times the work in May 2026, and in November 2026 1.24 times for one user and 1.3 to 3 times the work with many.](../../assets/charts/together-lead.svg)
+![Dots and bars from 2023 to 2026. The claimed lead in speed for each user: about 3 times in 2024, 1.24 in 2025, 1.31 and 1.24 in 2026. In the work of the machine: up to 4.5 times in 2024, 2.5 to 3 in 2025, 1.3 to 3 in 2026. One claim of 2023, up to 3 times, does not say which.](../../assets/charts/together-lead.svg)
 
-**Figure 5. The claimed lead depends on what is measured.** Source: Together posts, 2023 to 2026, all grade D. For one user it has shrunk from 4 times to about 1.2. For the work of a machine with many users Together still [claims](https://www.together.ai/polymorphic-inference) 1.3 to 3 times the best open engines. We found no outside test of that.
+**Figure 5. The claimed lead depends on what is measured.** Source: Together posts, 2023 to 2026, all grade D. In speed for one user it has shrunk from about 3 times in 2024 to about 1.2 or 1.3. For the work of a machine with many users Together still [claims](https://www.together.ai/polymorphic-inference) 1.3 to 3 times the best open engines. We found no outside test of that.
 
 Together also reports its failures. In 2026 it deleted the giant kernels that it had written by hand. They had served ["one model, one batch size, and one customer"](https://www.together.ai/blog/road-to-together-compiler).
 
@@ -82,14 +82,14 @@ FlashAttention and Mamba come from its scientists, but the code belongs to unive
 
 Four more outside tests cover several sellers. The pages on Baseten, Fireworks, Together, Modal and DeepInfra print the same four (`data/calc/outside_tests.csv`).
 
-| Test | Together | The other four |
+| Test | Together | The others in the same test |
 |---|---|---|
-| [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also works for sellers) | 0.61 seconds for the typical answer, third of ten; 98.5% right, 1% failed | 0.33 to 1.95 seconds; 95.5% to 99.5% right, up to 4% failed |
-| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, seven models (A) | 0 to 3.4 points behind the best seller | 0.4 to 6.7 points, once 72 through a marketplace. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C) | 72% and 85%, through a marketplace | 72% to 100% |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and coding tasks (C) | 99.8%, and 73.5%, the lowest of twelve | 98.0% to 100%, and 74.6% to 76.4% |
+| [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also sells its tests to vendors) | 0.61 seconds for the typical answer, third of ten, but 12.4 for the slowest 1%, eighth; 98.5% right, 1% failed | 0.33 to 1.95 and 3.2 to 17 seconds; 95.5% to 99.5% right, up to 4% failed |
+| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, seven tests on five models (B) | Own service: 0 to 3.4 points behind the best seller. Through a marketplace 1.4 to 6.8 | 0.4 to 6.7 points; Fireworks through a marketplace also 11, 21 and 72, mostly because answers never came. Modal not in it. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines as downloaded: 73% and 76%) | 72% and 85%, through a marketplace | 72% to 100%; Modal not in it |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 99.8%, and 73.5% | 98.0% to 100%, and 74.6% to 76.4%; DeepInfra not in it |
 
-Moonshot makes the model and has been [Together's partner](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) since July 2026. Its two tests are not the same, so they do not prove a repair.
+Moonshot makes these models and is a partner of [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal), by their own posts. In its coding test all eleven results lie within about three tasks, so their order means little. Its two tests are not the same, so they do not prove that Together repaired anything.
 
 **Clusters.** SemiAnalysis rents and tests GPU clusters. It rated Together Gold in March 2025, Silver in November, and [Bronze](https://newsletter.semianalysis.com/p/clustermax-30-the-industry-standard) in September 2026, mainly for reliability (grade B). It adds that clusters are not Together's main source of revenue.
 
@@ -105,7 +105,7 @@ Moonshot makes the model and has been [Together's partner](https://www.together.
 
 **Figure 7. Two suppliers tell the success of one product.** Source: [Together](https://www.together.ai/customers/decagon); [Modal and Decagon](https://decagon.ai/blog/real-time-voice-ai-on-modal), November 2025; [The New York Times](https://thestar.com.my/tech/tech-news/2026/07/02/as-companies-race-for-cheaper-ai-options-this-startup-pitches-a-solution), July 2026.
 
-**Checking the arithmetic.** Decagon's co-founder told the newspaper that moved tasks cost a fifth to a seventh as much. That is 14% to 20% of the old bill. Together says "sixfold", against closed models such as GPT-5 mini, which is 17%. The two accounts agree. The 400 milliseconds are the model's part of a turn, not the whole wait. Dollars, tokens, chips and the share that runs at Together are missing.
+**Checking the arithmetic.** Decagon's co-founder told the newspaper that moved tasks cost a fifth to a seventh as much. That is 14% to 20% of the old bill. Together says "nearly 6×", against closed models such as GPT-5 mini, which is 17%. The two accounts agree. The 400 milliseconds are the model's part of a turn, not the whole wait. Dollars, tokens, chips and the share that runs at Together are missing.
 
 **The other lesson.** Both sellers claim one product, and Decagon lists at least [six hosts](https://thirdpartyindex.com/vendors/decagon) (grade E). A happy customer is still not a captive one.
 
@@ -156,7 +156,7 @@ The gap between what it pays and what it charges is not profit. Idle hours, powe
 | [DeepInfra](deepinfra.md) | Cheaper tokens | Training, clusters, research help |
 | CoreWeave, Nebius | More reliable clusters | Models ready to use |
 
-SemiAnalysis knows several ["exceptionally unhappy customers"](https://newsletter.semianalysis.com/p/clustermax-30-the-industry-standard) and ties the trouble to one rented site in Canada, with outages that lasted whole weekends. It adds that other sites may be better.
+SemiAnalysis knows several ["exceptionally unhappy customers"](https://newsletter.semianalysis.com/p/clustermax-30-the-industry-standard) and ties the trouble to one rented site in Canada, with outages that lasted whole weekends. It adds that other sites may be better, and it also blames Together itself, for "unforced errors" of its support.
 
 ## Advantage test
 

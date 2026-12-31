@@ -129,7 +129,7 @@ Covers the history of the engines (3.0), the deep dives 3.2 to 3.7 and the tiny 
 | 3.0 | Ten versions of vLLM on one chip | Small old model, number format not stated; two of the authors' reasons do not fit the tagged code | Grade C; their reasons are not repeated |
 | 3.0 | The start of DeepSeek's private engine | "Over a year" before April 2025 | "By April 2024" |
 | 3.0 | Why SGLang's downloads reached 507 million | One tool, 36 versions, 12.4 million times each; nobody explained it | "In our reading" |
-| 3.2 | RadixArk's share of the commits | 3% or 22%, depending on how private addresses are matched | The range is printed |
+| 3.2 | RadixArk's share of the commits | 2%, 23% or 34%, depending on how private addresses are matched | The range is printed |
 | 3.2 | Meta saves more than half of its chips | No conditions | Grade D |
 | 3.2 | InferenceX pairs | Dates and recipes differ inside a pair | Three readings for each pair, and a caution |
 | 3.3 | Why NVIDIA deleted the compiler path and why NIM moved to vLLM | No reason published | Said on the page; our reading is marked |

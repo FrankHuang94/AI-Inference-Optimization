@@ -17,7 +17,7 @@ def timeline():
     column_timeline("svg/radixark-timeline.svg", "About two years of spare-time work, then a company", "Blue: software. Orange: money. Violet: partner or group. Green: adoption.",
                     "Timeline from October 2023, when the SGLang repository began, to December 2026.",
                     [("b07-ms-repo23", "Ying Sheng makes the first commit of SGLang", N), ("b07-ms-blog24", "SGLang is shown to the public", N), ("f32-ms-nonprofit24", "LMSYS, the group behind it, becomes a charity", X), ("f32-ms-spinout26", "Press: a company of its makers, worth $400M", M),
-                     ("fund_radixark_2026-05-05_22", "RadixArk launches: $100M at $400M", M), ("en8-ms-tokenspeed26", "One day later other SGLang authors show a rival engine", N), ("en8-ms-sgltpu26", "SGLang on Google's TPU", X), ("en8-ms-scitix26", "The GPU cloud ScitiX names it as a customer", G),
+                     ("fund_radixark_2026-05-05_22", "RadixArk launches: $100M at $400M", M), ("en8-ms-tokenspeed26", "One day later a rival engine appears, TokenSpeed", N), ("en8-ms-sgltpu26", "SGLang on Google's TPU", X), ("en8-ms-scitix26", "The GPU cloud ScitiX names it as a customer", G),
                      ("en8-ms-miles26", "Miles 0.1, open software for training", N), ("b07-ms-consortium26", "Nine companies found the SGLang Consortium", X), ("en8-ms-daisyrose26", "First model of its own, trained on private software", N), ("en8-ms-nemotron26", "Joins NVIDIA's coalition for open models", X)],
                     "Source: data/milestones.csv and data/funding.csv; company and project posts, TechCrunch, 2023 to 2026.")
 
@@ -41,17 +41,17 @@ def opposite():
     near_misses("svg/radixark-opposite.svg", "Two companies, two different answers", "What each keeps private and how each means to earn", "Table comparing Inferact and RadixArk on five questions.",
                 [("The free engine", "vLLM; a foundation owns the name", "SGLang; a charity owns it"), ("A private engine?", "Not said: the contract does not tell how the installed engine differs from the free one", "No private copy, says the chief executive"), ("What is private", "Control layer, agents that search for settings", "Software for training"),
                  ("Sells tokens in public", "Yes, since November 2026, with a price list", "No"), ("Seats in the project", "16 of 62; 5 of 11 leads; 3 of the 5 that decide a dispute", "9 of the 18 who drive merges")],
-                "Source: Inferact contract and price page, November and December 2026; interview with Ying Sheng, 36Kr, 5 August 2026; lists of maintainers, 30 December 2026.", heads=("", "Inferact", "RadixArk"), cols=(200, 352, 352), last=False)
+                "Source: Inferact contract and price page, November and December 2026; interview with Ying Sheng, 36Kr, 5 August 2026; lists of maintainers, 30 December 2026.", heads=("", "Inferact", "RadixArk"), cols=(200, 352, 352), last=False, strong=False)
 
 
 def owner():
-    s = SVG(960, 372, "Who owns SGLang", "SGLang belongs to the charity LMSYS, which had an income of 0.9 million dollars in 2025. Its officers include both founders of RadixArk, which raised 100 million, and Lianmin Zheng, who works at Meta. Nine companies form a consortium that advises on the roadmap.")
+    s = SVG(960, 372, "Who owns SGLang", "SGLang belongs to the charity LMSYS, which had an income of 0.9 million dollars in 2025. Its eight officers include both founders of RadixArk, which raised 100 million, very likely a third person from there, and Lianmin Zheng, who works at Meta. Nine companies form a consortium that advises on the roadmap.")
     s.heading("The engine belongs to a charity that took in $0.9 million in 2025", "Who owns SGLang, who decides, and who pays. The numbers at the arrows: officers of the charity")
     s.box(380, 84, 200, 58, "SGLang", "free to use, Apache license", N, size=16)
     s.box(330, 196, 300, 74, "LMSYS, a charity", "owns SGLang; income of 2025: $0.9 million", G, size=15)
     s.line(480, 194, 480, 146, C.INK2, 2, arrow=True); s.text(492, 174, "owns", 12.5, C.INK2)
     s.box(28, 196, 220, 74, "RadixArk", "raised $100 million; 9 of 18 people who drive merges", M, size=15)
-    s.line(250, 233, 326, 233, C.INK2, 2, arrow=True); s.text(288, 222, "2 of 8", 12, C.INK2, anchor="middle")
+    s.line(250, 233, 326, 233, C.INK2, 2, arrow=True); s.text(288, 222, "2 or 3 of 8", 12, C.INK2, anchor="middle")
     s.box(712, 196, 220, 74, "Meta", "employs the co-lead; 4 of 18 who drive merges", C.INK2, size=15)
     s.line(710, 233, 634, 233, C.INK2, 2, arrow=True); s.text(672, 222, "1 of 8", 12, C.INK2, anchor="middle")
     s.box(200, 300, 560, 34, "Consortium of nine companies, RadixArk among them: gives advice", "", X, size=13.5)
