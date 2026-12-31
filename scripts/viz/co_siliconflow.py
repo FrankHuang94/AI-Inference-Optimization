@@ -23,8 +23,8 @@ def doors():
 
 def revenue():
     q = Z.facts(ME, "revenue_2025")
-    Z.bars("charts/siliconflow-revenue.svg", "Installed software was still the largest part of the revenue", "Million yuan, 2025, audited", [(r["label"][0].upper() + r["label"][1:], float(r["value"]), G if "software" in r["label"] else M, f"{float(r['value']):.1f}") for r in q],
-           "Source: draft prospectus of 30 June 2026, grade A. Whole revenue: 55.3 million yuan, about $7.7 million.", "; ".join(f"{r['label']} {float(r['value']):.1f}" for r in q), left=.32)
+    Z.bars("charts/siliconflow-revenue.svg", "In 2025 the cloud overtook installed software, 53% against 47%", "Million yuan, 2025, audited", [(r["label"][0].upper() + r["label"][1:], float(r["value"]), G if "software" in r["label"] else M, f"{float(r['value']):.1f}") for r in q],
+           "Source: draft prospectus of 30 June 2026, grade A. Whole revenue: 55.3 million yuan, about $7.7 million. Orange: the cloud, tokens and reserved machines.", "; ".join(f"{r['label']} {float(r['value']):.1f}" for r in q), left=.32)
 
 
 def stack():
@@ -69,7 +69,7 @@ def caict():
     for r in Z.facts(ME, "caict"):
         sp, pl, ok, po = r["value"].split(";"); a, n = (int(x) for x in pl.split(" of ")); c = lambda x, y: G if x == 1 else B if x >= y - 1 and y > 3 or x == y else None; k = int(po.replace("shared ", "").split(" of ")[0]); m = int(po.split(" of ")[1])
         rows.append((r["label"], "", [(f"{float(sp):.0f} tokens a second", f"place {pl}", c(a, n)), (f"{ok}% of calls worked", ("shared place " + po[7:]) if "shared" in po else f"place {po}", G if k <= 2 and "shared" in po else c(k, m))]))
-    Z.grid("svg/siliconflow-caict.svg", "A state institute's test: first with one model, last with another", "Short questions to all sellers of the same model, August 2026", "; ".join(f"{a}: {x[0][0]}, {x[0][1]}; {x[1][0]}, {x[1][1]}" for a, _, x in rows), ("Speed", "Reliability"), rows,
+    Z.grid("svg/siliconflow-caict.svg", "A state institute's test: level with the best on one model, last with another", "Short questions to all sellers of the same model, August 2026", "; ".join(f"{a}: {x[0][0]}, {x[0][1]}; {x[1][0]}, {x[1][1]}" for a, _, x in rows), ("Speed", "Reliability"), rows,
            "Source: CAICT, Token service performance monitoring report, 23 October 2026, grade A. Number format and chips of the sellers are not stated.", legend=[(G, "first or shared first two"), (B, "last or next to last"), (C.PANEL, "between")], first=200)
 
 
@@ -84,7 +84,7 @@ def timeline():
 
 TIMELINE = [("sf9-ms-oneflow17", "OneFlow, a program for training large models", N), ("h8-deal-lightyear-oneflow23", "A co-founder of Meituan takes the team into an AI lab", X), ("sf9-ms-founded23", "The team starts again as SiliconFlow", X), ("sf9-ms-tokens24", "Sells tokens as well as software", N), ("di8-fund-sf-prea", "Series Pre-A, $10.5M", M),
             ("sf9-ms-r1ascend25", "DeepSeek R1 on Huawei's chips", N), ("sf9-ms-overload25", "Too many users: 30 requests an hour each", B), ("c210-ms-cm384-25", "Paper with Huawei on 384 linked chips", N), ("sf9-ms-abroad25", "Opens a service abroad", N), ("di8-fund-sf-b", "Series B, $76.5M at $738M", M),
-            ("di8-ms-sf-prospectus", "Files for the stock exchange in Hong Kong", M), ("sf9-ms-sf-contract26", "Leases computing for 60 months, 3.5 billion yuan", M), ("fund_siliconflow_2026-09-22_37", "State funds and China Mobile's fund join", X), ("sf9-ms-sf-attack26", "Attack; customers' keys are replaced", B)]
+            ("di8-ms-sf-prospectus", "Files for the stock exchange in Hong Kong", M), ("sf9-ms-sf-contract26", "Leases computing for 60 months, 3.5 billion yuan", M), ("fund_siliconflow_2026-09-22_37", "State funds and China Mobile's fund join", X), ("sf9-ms-sf-attack26", "Tells of an attack; keys are replaced", B)]
 
 if __name__ == "__main__":
     doors(); revenue(); stack(); ascend(); computing(); margins(); caict()

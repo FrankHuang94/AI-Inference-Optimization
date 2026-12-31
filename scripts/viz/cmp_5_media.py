@@ -28,7 +28,7 @@ def speed():
     name = {"nunchux_ai": "Nunchux", "prodia": "Prodia", "machgen_ai": "MachGen", "deepinfra": "DeepInfra", "replicate": "Replicate", "fal": "fal", "runware": "Runware", "wavespeedai": "WaveSpeedAI"}; q = {r["seller"]: r for r in calc("media_rank_summary.csv")}
     big = ("fal", "runware", "wavespeedai"); items = [(f"{n} ({q[k]['models']})", 100 * float(q[k]["share_of_rivals_faster_middle"]), M if k in big else N, f"{100 * float(q[k]['share_of_rivals_faster_middle']):.0f}%") for k, n in name.items()]
     Z.bars("charts/media-speed.svg", "The shops with the longest lists are the slowest", "Share of rivals that deliver the same model sooner, middle of all models. In brackets: models measured", items,
-           "Source: Artificial Analysis, pictures and video, 31 December 2026, one request at a time; places are our count, data/calc/media_rank_summary.csv, grade B. Orange: the three widest shops. Their own fast versions, such as fal's H3 Max, are not measured. The test says nothing about heavy load.",
+           "Source: Artificial Analysis, pictures and video, 31 December 2026, one request at a time; places are our count, data/calc/media_rank_summary.csv, grade B. Orange: the three widest shops. Nunchux is measured with versions that it has altered, Runware with plain ones, the others with a mix. fal's H3 Max is not measured. The test says nothing about heavy load.",
            "; ".join(f"{a}: {t} of rivals faster" for a, _, _, t in items), left=.2, xmax=100)
 
 

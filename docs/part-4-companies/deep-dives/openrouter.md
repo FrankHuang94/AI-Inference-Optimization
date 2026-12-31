@@ -2,18 +2,18 @@
 
 **Type:** company deep dive 4.3.16 · **Checked:** 2026-12-31 · **Group:** routing · **Sources:** its posts, documentation, public statistics and code, a long interview with its chief executive, Stripe, the press · **Reading time:** 9 minutes
 
-**Why this company?** The plan for this part leaves one place open. OpenRouter runs no model and owns no chip. But it is the one shop in which nearly all sellers of this field stand side by side, with price, speed and errors in public. Much of what this repository knows about prices comes from there. Whoever steers that shop has a say in who of the others lives.
+**Why this company?** One of our sixteen places was kept for a surprise. OpenRouter runs no model and owns no chip. But it is the one shop in which nearly all sellers of this field stand side by side, with price, speed and errors in public. Much of what this repository knows about prices comes from there. Whoever steers that shop has a say in who of the others lives.
 
 ## Snapshot
 
 | | |
 |---|---|
-| What it does | One account, one address and one bill for almost any AI model. It passes each request on to one of 109 sellers and keeps 5.5% of the money that customers pay in |
+| What it does | One account, one address and one bill for almost any AI model. It passes each request on to one of 109 sellers and adds a fee of 5.5% when customers buy credits |
 | Founded | 2023, New York |
-| State | Belongs to the payment firm Stripe since [10 November 2026](https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026). The price is not published. The New York Times wrote $7.5 billion, other papers $7 to $10 billion (grade E) |
-| Revenue | Never published. Outside estimates of about $140 million a year in the summer of 2026 (grade E) |
+| State | Belongs to the payment firm Stripe [since November 2026](https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026). The price is not published. The New York Times wrote $7.5 billion, other papers more than $7 and more than $8 billion (grade E) |
+| Revenue | Never published. An outside estimate of $140 million a year (July 2026, grade E) does not fit OpenRouter's own figures |
 | Chips | None, owned or rented |
-| Verdict | **Durable lead, so far.** Rivals have asked for no fee for more than a year and stand far behind. How much the lead earns is another question |
+| Verdict | **Temporary advantage, with the clearest lead of our sixteen.** Rivals without a fee stand far behind, but one of them is growing fast. How much the lead earns is another question |
 
 (Conflict note: Anthropic made the author of this page. Menlo Ventures, Sequoia, AMP and NVIDIA have invested [in both](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation), and so has [Google](https://www.anthropic.com/news/anthropic-series-c), here through its fund CapitalG. Anthropic sells its models at OpenRouter, and Claude took 42% to 54% of the money that customers spent there on the four large closed labs in each week since October.)
 
@@ -21,7 +21,7 @@
 
 Alex Atallah had co-founded OpenSea, a market for digital collectibles. On 18 March 2023, at 43 minutes past midnight in California, the first code of [Window AI](https://github.com/alexanderatallah/window.ai) was saved. It was a small add-on for the browser: the user picks a model once, and every website may ask it. The fourth change, 52 minutes later, reads "add button for stripe". Louis Vichy, who had written the kit for such add-ons, sent in changes, and so the two met.
 
-The add-on had no room to show which model is good at what. It was ["not the right form factor for LLMs"](https://latent.space/p/openrouter), Atallah said later. In May 2023 the shop behind it became the product.
+The add-on had no room to show which model is good at what. It was ["not the right form factor for LLMs"](https://latent.space/p/openrouter), Atallah said later (the transcript mixes up the two speakers). In May 2023 the shop behind it became the product.
 
 For some months OpenRouter was also a seller. It ran rare models itself, with vLLM on machines rented from [Modal](modal.md), because nobody else did. That ended in 2024.
 
@@ -43,7 +43,7 @@ What proved the idea was a price war. In December 2023 [eight sellers](../case-s
 
 **Figure 3. The fee is taken when credits are bought, not when they are used.** Source: price page and [rules for sellers](https://openrouter.ai/docs/guides/community/for-providers), December 2026.
 
-A discount that users see is paid by the seller. We found no fee for sellers and no paid place in the ranking. Free models are given away by their sellers, sometimes in exchange for the text: three of the 109 sellers train on what customers send.
+A discount that users see is paid by the seller. We found no fee for sellers and no paid place in the ranking. Free models are given away by their sellers, sometimes in exchange for the text: three of the 109 sellers, DeepSeek, NVIDIA and Liquid, train on what customers send.
 
 ## Software stack
 
@@ -56,8 +56,8 @@ A discount that users see is paid by the seller. We found no fee for sellers and
 | Technique | What it says it does | Its own number | Grade |
 |---|---|---|---|
 | [2.11 Choosing a seller](../../part-2-techniques/cards/2.11-scheduling-routing.md) | Works out what a *good* answer costs at each seller: the price really paid, plus the waiting, plus the failures | See Figure 5 | C |
-| [2.3 Prefix caching](../../part-2-techniques/cards/2.03-prefix-caching.md) | Keeps a conversation with the seller that has read it before | 85% of paid prompt text came from a cache in November 2026, 28% in January | C |
-| [2.12 Choosing a model](../../part-2-techniques/cards/2.12-model-routing-cascades.md) | Picks a model by the question | An outside test found the older version 25% behind the best single model | B |
+| [2.3 Prefix caching](../../part-2-techniques/cards/2.03-prefix-caching.md) | Keeps a conversation with the seller that has read it before | 85% of paid prompt text came from a cache in November 2026, 28% in January. That is the whole marketplace, thanks mostly to agents and to the sellers' own work, by its report | C |
+| [2.12 Choosing a model](../../part-2-techniques/cards/2.12-model-routing-cascades.md) | Picks a model by the question | Researchers with a rival method found the older version [25% less accurate](https://arxiv.org/abs/2601.07206) than the best single model. Failed calls counted as wrong, and it chose from other models | B |
 | [2.15 Tools](../../part-2-techniques/cards/2.15-structured-output-agents.md) | Counts broken orders to tools for each seller and prints them | 0.12% of 22.8 million requests to one model on 30 December | A |
 
 ![Pairs of bars, old rule against new rule. First word 1,007 against 837 milliseconds. Slowest 5%: 4.6 against 3.7 seconds. Requests refused at least once: 7.1% against 3.8%. Cost of a request: 100 against 106.](../../assets/charts/openrouter-rule.svg)
@@ -82,9 +82,9 @@ Small kits only. Its [plug-in for Vercel's AI kit](https://github.com/OpenRouter
 
 ## Independent performance evidence
 
-**We found no neutral test of the service as it is today.** A [test by AIMultiple](https://aimultiple.com/ai-gateways) with an old model gives 0.40 to 0.45 seconds for the first word, level with buying from Together directly, and the longest time of five for a long answer (grade C). Tests by rivals show it a little slower than their own gateways. They did not use the same sellers behind it.
+**We found no neutral test of the service as it is today.** A [test by AIMultiple](https://aimultiple.com/ai-gateways) with an old model gives 0.40 to 0.45 seconds for the first word, level with buying from Together directly. A long answer took 25 seconds, against 11 from Together directly (grade C). In a [rival's test](https://dev.to/smakosh/openrouter-vs-vercel-vs-llmgateway-performance-1f6a) the first word took 1.39 seconds against 0.91 (grade C). The two did not use the same seller behind them.
 
-Others trust its numbers. An institute of the US government [cites its counts](https://openrouter.ai/data) as a measure of which models are used.
+Others trust its numbers. An institute of the US government cites its counts as a measure of which models are used, [says OpenRouter](https://openrouter.ai/data).
 
 **Reliability.** From October to December 2026 it posted nine notices of trouble. Six concerned one seller or one model, none the whole service. In February 2026 it was down [twice for about half an hour](https://openrouter.ai/blog/announcements/openrouter-outages-on-february-17-and-19-2026/), and its customers saw the message "user not found".
 
@@ -116,15 +116,19 @@ We found no customer who names it with a number on a page of their own. Mercor's
 | Vercel, Hugging Face | None |
 | LiteLLM | None. The customer runs it |
 
-Before June 2025 the fee was 5% plus 35 cents, by its [own table](https://openrouter.ai/blog/announcements/simplifying-our-platform-fee/). So it has hardly moved in years in which token prices fell by most of their value.
+Before June 2025 the fee was 5% plus 35 cents, by its [own table](https://openrouter.ai/blog/announcements/simplifying-our-platform-fee/). The change made most purchases a little cheaper and large ones a little dearer. So the fee has hardly moved in years in which token prices fell by most of their value.
 
 ## Revenue
 
-We found no figure from the company. Estimates by the research firm Sacra run from $50 million at the end of 2025 to $140 million in July 2026 (grade E), and Sacra's pages contradict each other. What the company publishes is *spending of customers*: a yearly rate above $100 million in May 2025. Spending is not revenue. Of $100 spent, OpenRouter keeps about $5.50, and less when large customers bring their own keys.
+We found no figure from the company. Estimates by the research firm Sacra run from $50 million at the end of 2025 to [$140 million in July 2026](https://sacra.com/research/openrouter-growing-29-mom-at-140m-year/) (grade E), and Sacra's pages contradict each other.
+
+**The higher estimate is too high by OpenRouter's own numbers.** Its [report](https://openrouter.ai/state-of-ai) names the last full week of November as the one with the highest spending of the year. 250 trillion tokens went through, and a million paid tokens cost $0.14 on average. That is at most $35 million. A fee of 5.5% on such a week, all year long, is about $100 million (our calculation; contracts and customers' own keys are not counted).
+
+What the company publishes is *spending of customers*: a yearly rate above $100 million in May 2025. Spending is not revenue. Of $100 spent, OpenRouter keeps about $5.50, and less when large customers bring their own keys.
 
 ## Compute
 
-None. It keeps no notes of models either; the sellers do.
+None. It does not store the working memory of a conversation either; the sellers do.
 
 ## Competitors
 
@@ -138,9 +142,9 @@ None. It keeps no notes of models either; the sellers do.
 
 OpenRouter prints its own break-even. With servers for $200 a month, LiteLLM is cheaper from about [$3,600 of spending a month](https://openrouter.ai/blog/insights/openrouter-vs-litellm/). That works out: 200 ÷ 0.055 is 3,636.
 
-**The autumn that tested the trust.** In November 2026 a security firm reported that text had been stolen at [three hosts](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens) which it did not name. Three days later OpenRouter [dropped three sellers](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/), without names, and took the label "no storage" from 125 offers. It says that its own systems were not broken into. Since December it hides bait in requests to every seller.
+**The autumn that tested the trust.** In November 2026 a security firm reported that text had been stolen at [three hosts](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens) which it did not name. Three days later OpenRouter [dropped three sellers](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/), without names, and took the label "no storage" from 125 offers. Eight sellers, among them Together AI, Novita and Prime Intellect, published notices of their own. It says that its own systems were not broken into. Since December it hides bait in requests to every seller.
 
-![Two bars. What the 109 sellers say about prompts: 61 store none, 11 for a limited time, 28 keep them, 9 unknown. Since 24 December four tiers: provisional, safety retention, standard, verified.](../../assets/charts/openrouter-sellers.svg)
+![One bar. What the 109 sellers say about prompts: 61 store none, 11 keep them for a limited time, 28 keep them, 9 unknown.](../../assets/charts/openrouter-sellers.svg)
 
 **Figure 7. Promises are cheap. Only one seller has passed an audit so far.** Source: [list of sellers](https://openrouter.ai/providers) and [post on the tiers](https://openrouter.ai/blog/announcements/securing-the-inference-supply-chain/), December 2026.
 
@@ -148,7 +152,7 @@ A seller can also reach the top tier through a check by Stripe, OpenRouter's own
 
 ## Advantage test
 
-![Bar chart of nine scores from 0 to 5. Capital and neutrality score 4. Customer relationships score 3. Talent, data, chips, open source and lock-in score 2. Speed scores 1.](../../assets/charts/openrouter-advantage.svg)
+![Bar chart of nine scores from 0 to 5. Capital and neutrality score 4. Customer relationships score 3. Talent, data, open source and lock-in score 2. Speed and chips score 1.](../../assets/charts/openrouter-advantage.svg)
 
 **Figure 8. Our nine factors do not measure its best one: both sides of the counter are full.** Source: this repo's judgment, December 2026, by [one written rule](../../reference/evidence-rules.md#the-advantage-test-on-company-pages); evidence in `data/calc/advantage_scores.csv`.
 
@@ -157,7 +161,7 @@ A seller can also reach the top tier through a check by Stripe, OpenRouter's own
 | Speed or cost lead | 1 | No outside test of today's service, and a fee where rivals take none |
 | Workflow lock-in | 2 | Keys, budgets and rules in one place, behind a standard interface |
 | Influence over open source | 2 | One plug-in that is loaded a lot; the router is closed |
-| Access to chips | 2 | 109 sellers bring them, and none has promised anything |
+| Access to chips | 1 | The sellers bring them, and none has promised anything |
 | Customer relationships | 3 | Sentry and Mercor speak with numbers, on OpenRouter's site |
 | Proprietary workload data | 2 | The widest view of this market that we know of. Only OpenRouter itself has measured what it brings |
 | Talent | 2 | Good marketplace builders, no known authors of engines |
@@ -166,7 +170,9 @@ A seller can also reach the top tier through a check by Stripe, OpenRouter's own
 
 **Could a well-funded rival copy this in 12 months?** The software, yes. Vercel and Cloudflare have it. The crowd on both sides of the counter, less quickly. Sellers go where the buyers are, and buyers look where most sellers are.
 
-**Verdict: durable, so far.** It is the only one of our sixteen company pages that ends with this word, and here is why. Vercel has offered the [same service without a cut](https://vercel.com/blog/ai-gateway-is-now-generally-available) since August 2025. In November 2026 it carried [more than 100 trillion tokens a month](https://vercel.com/i/what-is-an-ai-gateway), about a tenth of OpenRouter's 1,100 trillion (both by their own count). Hugging Face opened a counter without a fee in January 2025. After 22 months it [handed the routing to OpenRouter](https://openrouter.ai/blog/announcements/hugging-face-inference-providers/). On credits OpenRouter has never cut its fee. For customers with keys of their own it did: since October 2025 the first part of each month is free. The word applies to the lead in traffic. It does not say that a share of a falling price is a good business.
+**Verdict: temporary, with the clearest lead of our sixteen.** Our rule keeps the word "durable" for a firm whose rivals have tried for a year and failed. Here one failed and one did not. Hugging Face opened a counter without a fee in January 2025. After 22 months it [handed the routing to OpenRouter](https://openrouter.ai/blog/announcements/hugging-face-inference-providers/). Vercel has offered the [same service without a cut](https://vercel.com/blog/ai-gateway-is-now-generally-available) since August 2025, and it grows. In the summer of 2026 it spoke of ["tens of trillions"](https://vercel.com/blog/ai-gateway-production-index-july-2026) of tokens a month, in November of [more than 100 trillion](https://vercel.com/i/what-is-an-ai-gateway). OpenRouter carried 182 to 250 trillion a *week* that month (all by their own count).
+
+What speaks for a lasting lead is the fee. OpenRouter still takes 5.5% where others take nothing, and the traffic stays. For customers with keys of their own it gave way: since October 2025 the first part of each month is free.
 
 ## Bull case, bear case
 
@@ -174,7 +180,7 @@ A seller can also reach the top tier through a check by Stripe, OpenRouter's own
 
 **Bear.** OpenRouter takes a share of a price that falls, while rivals take nothing. Large customers bring their own keys. A theft at one seller hurts the shop's name. And the owner earns money from the sellers between whom the shop is meant to choose.
 
-**The fact that would settle it:** the fee on its price page at the end of 2027, set beside the weekly spending that its own reports print.
+**The fact that would settle it:** the fee on its price page at the end of 2027, set beside Vercel's traffic and the weekly spending that OpenRouter's own reports print.
 
 The nearest semiconductor comparison is a distributor that also publishes how often each maker's parts fail. Buyers come for the table and stay for the single invoice. The comparison breaks on stock. A distributor buys parts and carries the risk. OpenRouter never owns a token.
 

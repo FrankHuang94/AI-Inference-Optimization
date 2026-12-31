@@ -3,7 +3,7 @@
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="352.8pt" viewBox="0 0 691.2 352.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
 <title>Advantage scores for Inferact</title>
-<desc>Neutrality across chips and models 4; Talent 4; Influence over open source 4; Access to capital 2; Proprietary workload data 2; Customer relationships 2; Access to chips 2; Workflow lock-in 2; Speed or cost lead 1</desc>
+<desc>Neutrality across chips and models 4; Talent 4; Influence over open source 4; Access to capital 2; Proprietary workload data 2; Customer relationships 2; Access to chips 2; Workflow lock-in 2; Speed or cost lead 2</desc>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -1090,8 +1090,8 @@ z
    </g>
    <g id="patch_3">
     <path d="M 228.096 285.89525
-L 313.8048 285.89525
-L 313.8048 273.729417
+L 399.5136 285.89525
+L 399.5136 273.729417
 L 228.096 273.729417
 z
 " clip-path="url(#p5058f5da3c)" style="fill: #a9a9a9"/>
@@ -1176,30 +1176,8 @@ L 656.64 304.144
 " style="fill: none; stroke: #e4e6ea; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_16">
-    <!-- 1 -->
-    <g style="fill: #191919" transform="translate(319.804416 282.669755) scale(0.11 -0.11)">
-     <defs>
-      <path id="DejaVuSans-Bold-14" d="M 750 831
-L 1813 831
-L 1813 3847
-L 722 3622
-L 722 4441
-L 1806 4666
-L 2950 4666
-L 2950 831
-L 4013 831
-L 4013 0
-L 750 0
-L 750 831
-z
-" transform="scale(0.015625)"/>
-     </defs>
-     <use xlink:href="#DejaVuSans-Bold-14"/>
-    </g>
-   </g>
-   <g id="text_17">
     <!-- 2 -->
-    <g style="fill: #191919" transform="translate(405.513216 258.338089) scale(0.11 -0.11)">
+    <g style="fill: #191919" transform="translate(405.513216 282.669755) scale(0.11 -0.11)">
      <defs>
       <path id="DejaVuSans-Bold-15" d="M 1844 884
 L 3897 884
@@ -1224,6 +1202,12 @@ L 1844 884
 z
 " transform="scale(0.015625)"/>
      </defs>
+     <use xlink:href="#DejaVuSans-Bold-15"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- 2 -->
+    <g style="fill: #191919" transform="translate(405.513216 258.338089) scale(0.11 -0.11)">
      <use xlink:href="#DejaVuSans-Bold-15"/>
     </g>
    </g>

@@ -32,8 +32,8 @@ def stack():
 
 def money():
     q = Z.facts(ME, "money"); items = [(r["label"], float(r["value"]), G if "sold" in r["label"] else M, f"${float(r['value']):g}B") for r in q]
-    Z.bars("charts/nvidia-money.svg", "NVIDIA pays far more for software firms than it said it earns with software", "Billions of dollars. Orange: paid or agreed, 2025 and 2026. Green: sold in one year", items,
-           "Source: NVIDIA filings of 2026 (grade A); earnings call of November 2024 (grade C), the last public figure for software. Groq also makes chips.", "; ".join(f"{a}: {v:g} billion dollars" for a, v, *_ in items), left=.42)
+    Z.bars("charts/nvidia-money.svg", "Three deals cost far more than NVIDIA last said it earns with software", "Billions of dollars. Orange: paid or agreed, 2025 and 2026. Green: sold in one year", items,
+           "Source: NVIDIA filings of 2026 (grade A); earnings call of November 2024 (grade C), the last public figure for software. Single payments against a yearly rate. Groq designs chips; its price is for a license. Hugging Face is agreed, not closed.", "; ".join(f"{a}: {v:g} billion dollars" for a, v, *_ in items), left=.42)
 
 
 def people():

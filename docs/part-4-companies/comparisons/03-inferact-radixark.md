@@ -4,10 +4,10 @@
 
 ## The short version
 
-- **The engines are close.** On 31 pairs of public runs vLLM was ahead 13 times and SGLang 14 times. Four pairs were level.
+- **Neither engine wins overall, and the wrong choice is costly.** On 31 pairs of public runs vLLM was ahead 13 times and SGLang 14 times. Four pairs were level. But on one server the winner did 1.5 times the work in the typical pair, and up to 4.4 times.
 - **The projects are not built alike.** vLLM belongs to a foundation, with seats spread over more than ten employers. SGLang belongs to a small charity, and half of the people who drive its merges work at RadixArk.
 - **The companies bet on different things.** [Inferact](../deep-dives/inferact.md) sells tokens today, with a price list. [RadixArk](../deep-dives/radixark.md) keeps the engine free and hopes to earn with training.
-- **For most users the company does not decide.** Both engines run without it, and larger firms sell support for either.
+- **For speed the company does not decide.** Both engines run without it, and larger firms sell support for either. For security it is worth a question who closes a hole, and how fast.
 
 (Conflict note: Anthropic made the author of this page. It shares investors with both companies: Lightspeed, Sequoia and Altimeter with Inferact; Spark, Accel, NVIDIA and AMD with RadixArk. Claude is a co-author of many changes that both companies made to the engines.)
 
@@ -19,22 +19,23 @@
 | The name belongs to | A foundation | The charity LMSYS |
 | Written rules for disputes | Yes. Five lead maintainers decide, three of them at Inferact | We found none |
 | Version | 0.36, about every two weeks | 1.0, since December 2026 |
-| Public Python projects that use it | 1,821 | 54 |
+| Public Python projects that use it, [study of August 2026](https://arxiv.org/abs/2608.03036) | 1,821 | 54 |
 | The company began | November 2025 | August 2025 |
-| Money raised | $150M at $800M | $100M at $400M |
+| Money raised | $150M at $800M (before or after the money is not stated) | $100M at $400M after the money |
 | Sold with a public price | Tokens | Nothing |
 | Kept private | Control layer, and search for better settings. How its installed engine differs from the free one is not said | Software for training |
+| Security | 115 advisories in public databases, 83 of them of 2026 | Ten weaknesses, five of them critical. A policy for reporting them since 15 December 2026 |
 | A customer who says that it pays | None that we found | None that we found |
 
 ![Stacked bars. vLLM, 62 people: Inferact 16, Red Hat and IBM 15, chip makers 16, Meta 4, others 11. SGLang, 18 people: RadixArk 9, chip makers 2, Meta 4, others 3.](../../assets/charts/engines-seats.svg)
 
 **Figure 1. vLLM could lose any one employer and go on. SGLang could hardly lose RadixArk.** The second half is our reading. Source: lists of both projects, 30 December 2026, `data/calc/maintainers_by_employer.csv`.
 
-**Who writes the code?** Not mainly these two. By address AMD wrote three times as much in 2026 as the company around the engine, in vLLM and in SGLang alike.
+**Who writes the code?** No company alone. Counted by person, Inferact wrote 14.1% of vLLM's changes in 2026, AMD 13.5% and Red Hat 8.1%. RadixArk wrote 23.1% of SGLang's. By company address alone AMD is far ahead in both, because the staff of the two young firms mostly use private addresses.
 
 ![Bar charts of the share of changes in 2026 by company address. vLLM: AMD 11.3%, Intel 4.6%, Red Hat 3.8%, Inferact 3.5%, NVIDIA 2.9%, Meta 0.9%. SGLang: AMD 6.1%, NVIDIA 3.0%, Intel 2.5%, RadixArk 2.0%, Meta 0.5%.](../../assets/charts/engines-authors.svg)
 
-**Figure 2. Chip makers do a large part of the work on both.** Source: git histories, 2026, `data/calc/company_commits.csv`. Most changes carry a private address. Counted by person, whatever the address, it is 14.1% for Inferact, 13.5% for AMD and 8.1% for Red Hat in vLLM, and 23.1% for RadixArk in SGLang (`data/calc/vllm_by_company.csv`, `project_share_new.csv`).
+**Figure 2. By address the chip makers do the largest part of the work on both.** Source: git histories, 2026, `data/calc/company_commits.csv`. More than half of the changes carry a private address. The counts by person stand in `data/calc/vllm_by_company.csv` and `project_share_new.csv`. The note in the picture gives ranges for July to December.
 
 ## What the tests say
 
@@ -50,17 +51,17 @@
 
 **Figure 3. Each engine has a layout in which it wins more often.** Source: [InferenceX](https://inferencex.semianalysis.com), September to December 2026, `data/calc/sglang_vllm_pairs.csv`.
 
-These tests measure the free engines. **Neither company's own service has an outside speed test.** For Inferact there is a count of broken orders to tools: with eight models it stood anywhere from first to 55th of 56 ([.txt](https://providers.dottxt.ai/providers/inferact-vllm.json), December 2026). RadixArk has no public service to test.
+These tests measure the free engines. **On the companies' own services there is little.** For Inferact we have one reading: its fast version of DeepSeek V4.1 Flash was the fastest of 71 offers on [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) on 31 December 2026, and the dearest (grade A). For Inferact there is also a count of broken orders to tools: with eight models it stood anywhere from first to 55th of 56 ([.txt](https://providers.dottxt.ai/providers/inferact-vllm.json), December 2026). Moonshot's [check of Kimi K3](https://github.com/MoonshotAI/Kimi-Vendor-Verifier) finds both near the maker: 69.5% and 66.7% of the coding tasks solved, against 67.5% (grade C; both are its reference partners). RadixArk has no public service to test.
 
 ![Dot chart of ten models with the days until a stable version of each engine. vLLM was first with gpt-oss, V3.2, V4, MiniMax M3 and V4.1 Flash; SGLang with Qwen3.5, Kimi K3, Muse Spark, Kimi K3.1 Pro and Ergo.](../../assets/charts/engines-days.svg)
 
-**Figure 4. With new models it is a draw.** Source: git histories and package index, 2025 and 2026, `data/calc/zero_days.csv`; the full story is [case 3.19.5](../../part-3-frameworks/case-studies/05-day-zero-support.md).
+**Figure 4. For a stable version it is a draw. In the main code vLLM is quicker, first with six models of ten against three.** Source: git histories and package index, 2025 and 2026, `data/calc/zero_days.csv`; the full story is [case 3.19.5](../../part-3-frameworks/case-studies/05-day-zero-support.md).
 
 ## Which one for which job
 
 | The job | Our reading |
 |---|---|
-| You run the engine yourself | Choose by a test on your own traffic ([page 3.15](../../part-3-frameworks/3.15-comparison-guide.md)). The company does not matter |
+| You run the engine yourself | Choose by a test on your own traffic ([page 3.15](../../part-3-frameworks/3.15-comparison-guide.md)). For speed the company does not matter. For security, ask who closes a hole and how fast. In November 2026 a stranger broke into the host NEAR AI [through SGLang](https://thehackernews.com/2026/11/sglang-rce-exploit-breaches-near-ai.html) (press, grade E) |
 | You want a contract for support | Neither company publishes a price for it. By the year Red Hat asks about $0.29 a chip-hour for vLLM, and NVIDIA $0.51 for both engines. By the hour it is $0.05 to $0.74 and $1.00 ([page 4.3.13](../deep-dives/red-hat.md)) |
 | Somebody else shall run it, today | Inferact has a price list. But so do the [older hosts](01-baseten-fireworks-together.md), with years of practice |
 | You train models by trial and error, with the engine in the loop | SGLang and RadixArk's free tool Miles |

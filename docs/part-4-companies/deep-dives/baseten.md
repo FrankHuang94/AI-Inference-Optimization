@@ -81,7 +81,7 @@ Many customers want engineers, not only software, and Baseten sends its own.
 | TensorRT-LLM | No commit from a Baseten address. In March 2026 NVIDIA took over [its code](https://github.com/basetenlabs/sa_spec) for one way of guessing, with credit |
 | vLLM | No commit from a Baseten address in 2026 |
 
-Baseten leads none of the main engines. Inferact, RadixArk and NVIDIA do.
+Baseten leads neither of the two main open engines. Inferact and RadixArk do.
 
 **A risk below it.** NVIDIA has deleted the compiled path of TensorRT-LLM. Baseten's [documentation](https://docs.baseten.co/engines) still offered it in December 2026. Our reading ([page 3.3](../../part-3-frameworks/deep-dives/3.03-tensorrt-llm.md)): it must keep an old version alive itself or move those customers.
 
@@ -102,7 +102,9 @@ Four more outside tests, printed alike on the pages of all five hosts (`data/cal
 | [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines SGLang and vLLM as downloaded: 73% and 76% on the older model, 96% and 87% on the newer) | **72%** on the older one; not in the table of the newer | 72% to 100%; Modal not in it |
 | [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 98.0%, and 74.6% | 98.6% to 100%, and 73.5% to 76.4%; DeepInfra not in it |
 
-Moonshot makes these models. It gave [Baseten](https://www.baseten.co/blog/how-to-build-a-day-zero-api-for-kimi-k3/) the weights of Kimi K3 early, and [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal) call themselves its partners.
+**Rooms for agents.** In a [test by ComputeSDK](https://www.computesdk.com/benchmarks/sandboxes/burst-tti) of 25 December 2026, 100 rooms at once, Baseten's Blaxel opened a room in 0.32 seconds in the middle, 9th of 55 (grade C; the tester sells a router to these sellers).
+
+Moonshot makes the Kimi models. It gave [Baseten](https://www.baseten.co/blog/how-to-build-a-day-zero-api-for-kimi-k3/) the weights of Kimi K3 early, and [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal) call themselves its partners.
 
 ## Customer case study
 
@@ -184,7 +186,7 @@ Long orders secure supply, and become a burden if demand slows. Baseten is said 
 
 **Reliability.** Baseten advertises [99.99% uptime](https://www.baseten.co/blog/how-we-built-multi-cloud-capacity-management/). Its [status page](https://status.baseten.co/history) lists 64 incidents from July to 21 December 2026, 15 of them major or critical. One took every shared model API down for 21 minutes on 11 November. Rivals count by other rules (`data/calc/status_pages.csv`).
 
-**Security.** In July 2026 the security firm Strix, a possible customer, [found a key](https://www.strix.ai/blog/baseten-harbor-github-pat-takeover) of 2023 in a public program file. It gave full rights to Baseten's main code. The hole was closed within a day. We found no public word on whether others had used the key (grade C).
+**Security.** In July 2026 the security firm Strix, a possible customer, [found a key](https://www.strix.ai/blog/baseten-harbor-github-pat-takeover) of 2023 in a public program file. It gave full rights to Baseten's main code and to private code made for single customers, which the finder did not open. The hole was closed within a day. We found no public word on whether others had used the key (grade C).
 
 ## Advantage test
 
