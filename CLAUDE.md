@@ -102,6 +102,7 @@ The four samples of Session 1 were approved as the pattern on 29 December 2026: 
 - Before you print one middle, look for two groups inside. When a few long jobs carry the sum, give the typical case as well. Use average lengths for cost sums, not a sample request.
 - A series compared by its first and last day rests on two runs. Give the middle of three days at each end.
 - **Every count needs its rule beside it:** which folders, dates and words, by address or by person. List what you left out. Two counts of one thing that disagree are a finding: open the items one by one.
+- **"How many rose, how many fell" needs a list that a script builds from one written rule.** A list of examples counts what was looked for.
 - Counts of our own tables go stale. Tie them to the files in a test. After a change search for the old number in pages, captions, cards and pictures.
 - "Most" means more than half. **"Nobody", "never", "no engine", "the first" need a search and a source, or "that we found".**
 - When a claim has no newer figure, print the date beside it. Look up a missing value before you draw a conclusion around it.

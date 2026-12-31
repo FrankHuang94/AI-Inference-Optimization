@@ -1032,7 +1032,7 @@ pages:
   path: docs/part-5-economics/5.1-cost-per-token.md
   target_words: 1300
   session: 10
-  status: draft
+  status: final
 - id: '5.2'
   part: 5
   type: page
@@ -1040,7 +1040,7 @@ pages:
   path: docs/part-5-economics/5.2-prices.md
   target_words: 1300
   session: 10
-  status: draft
+  status: final
 - id: '5.3'
   part: 5
   type: page
@@ -1048,7 +1048,7 @@ pages:
   path: docs/part-5-economics/5.3-margins.md
   target_words: 1300
   session: 10
-  status: draft
+  status: final
 - id: '5.4'
   part: 5
   type: page
@@ -1056,7 +1056,7 @@ pages:
   path: docs/part-5-economics/5.4-business-models.md
   target_words: 1300
   session: 10
-  status: draft
+  status: final
 - id: '5.5'
   part: 5
   type: page
@@ -1064,7 +1064,7 @@ pages:
   path: docs/part-5-economics/5.5-demand.md
   target_words: 1300
   session: 10
-  status: draft
+  status: final
 - id: '5.6'
   part: 5
   type: page
@@ -1072,7 +1072,7 @@ pages:
   path: docs/part-5-economics/5.6-build-rent-buy.md
   target_words: 1300
   session: 10
-  status: draft
+  status: final
 - id: '6.1'
   part: 6
   type: page
@@ -1080,7 +1080,7 @@ pages:
   path: docs/part-6-synthesis/6.1-value-capture.md
   target_words: 1400
   session: 10
-  status: draft
+  status: final
 - id: '6.2'
   part: 6
   type: page
@@ -1088,7 +1088,7 @@ pages:
   path: docs/part-6-synthesis/6.2-ai-written-optimization.md
   target_words: 1400
   session: 10
-  status: draft
+  status: final
 - id: '6.3'
   part: 6
   type: page
@@ -1096,7 +1096,7 @@ pages:
   path: docs/part-6-synthesis/6.3-scenarios.md
   target_words: 1400
   session: 10
-  status: draft
+  status: final
 - id: '6.4'
   part: 6
   type: page
@@ -1104,7 +1104,7 @@ pages:
   path: docs/part-6-synthesis/6.4-diligence-questions.md
   target_words: 1400
   session: 10
-  status: draft
+  status: final
 - id: '6.5'
   part: 6
   type: page
@@ -1112,7 +1112,7 @@ pages:
   path: docs/part-6-synthesis/6.5-nine-answers.md
   target_words: 1400
   session: 10
-  status: draft
+  status: final
 - id: R.1
   part: 9
   type: reference
@@ -1120,7 +1120,7 @@ pages:
   path: docs/reference/glossary.md
   target_words: 0
   session: 10
-  status: draft
+  status: final
 - id: R.2
   part: 9
   type: reference
@@ -1128,7 +1128,7 @@ pages:
   path: docs/reference/key-papers.md
   target_words: 0
   session: 10
-  status: draft
+  status: final
 - id: R.3
   part: 9
   type: reference
@@ -1136,7 +1136,7 @@ pages:
   path: docs/reference/master-timeline.md
   target_words: 0
   session: 10
-  status: draft
+  status: final
 - id: R.4
   part: 9
   type: reference
@@ -1144,7 +1144,7 @@ pages:
   path: docs/reference/conversation-guide.md
   target_words: 0
   session: 10
-  status: draft
+  status: final
 - id: R.5
   part: 9
   type: reference
@@ -1152,7 +1152,7 @@ pages:
   path: docs/reference/fast-path.md
   target_words: 0
   session: 10
-  status: draft
+  status: final
 - id: R.6
   part: 9
   type: reference
@@ -1160,4 +1160,4 @@ pages:
   path: docs/reference/flashcards.md
   target_words: 0
   session: 10
-  status: draft
+  status: final

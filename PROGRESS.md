@@ -146,7 +146,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 5.3 Where the margin goes | 1,837 | 1,300 | 5 | 4 |
 | 5.4 Business models | 1,486 | 1,300 | 4 | 4 |
 | 5.5 Demand | 1,887 | 1,300 | 5 | 4 |
-| 5.6 Build, rent or buy an API | 2,105 | 1,300 | 4 | 4 |
+| 5.6 Build, rent or buy an API | 2,108 | 1,300 | 4 | 4 |
 | 6.1 Which layer captures value? | 2,267 | 1,400 | 5 | 4 |
 | 6.2 What AI-written optimization changes | 2,438 | 1,400 | 5 | 4 |
 | 6.3 Scenarios to 2030 | 2,470 | 1,400 | 5 | 4 |
@@ -164,6 +164,23 @@ Most pages of Parts 0 to 3 run a tenth to a fifth below their targets. The compa
 Also done: 14 offline pages of 14 and the offline company database, 24 animations of 24, and 10 labs, two more than planned.
 
 ## Independent reviews
+
+**Session 10, Parts 5 and 6 and the reference pages.** Seven reviewers who had not seen the drafting notes worked on 31 December 2026: five on the pages, one as a fresh reader who answered the nine questions from the repo alone, and one on the refreshed facts and the counts. They reported 243 material and 135 minor points, some of them more than once. The fresh reader answered six of the nine questions well and three in part. The largest changes:
+
+- **5.3, one dollar:** the pieces had added up to $1.11, because interest was counted on top. They now add up, and the script stops if they do not.
+- **6.2, machine-written code:** the page had said that no outsider had repeated a result. The organizers of a contest had rerun one, at 4.42 times standard SGLang.
+- **6.5, combining techniques:** "most pairs overlap" was wrong. Of 35 pairs with evidence six do.
+- **Ties of Anthropic:** several were missing, among them the shares that all three makers of memory bought in 2026.
+- **Glossary and reading routes:** a table of chip names, a mark for the usual gain of each technique, and reading times by one rule.
+
+**The corrections were checked again.** Six fresh checkers judged them 277 times: 186 were right, 54 incomplete, and 37 had brought in a new error. They found 38 further material points. All were corrected, each at its source. The largest:
+
+- **5.6, buy or run:** people who look after machines are needed with a contract as well, so own chips look better than before, from about 340 million calls of an agent a month. The daily peak decides that result, and the page had not said so.
+- **5.2, prices:** a name error had hidden two rises, and the list of dearer models followed no rule. There is now a rule and a table of 110 pairs. It shows a turn: until August 2026 most new models with a new price opened dearer, since September cheaper.
+- **5.5, demand:** two sentences had given Ramp words that it did not say.
+- **6.1:** the grid of three tests now follows its own rule.
+
+@@LAST@@
 
 **Session 9, the new pages and Part 4 as a whole.** Six reviewers who had not seen the drafting notes worked on 31 December 2026: one on the seven deep dives, one on the short profiles, one on the comparisons, one on the business cases, one on in-house teams, deals and people, and one on Part 4 as one book. They reported 257 material and 206 minor points, some of them more than once. The largest changes:
 
@@ -408,8 +425,8 @@ See the [verification log](docs/reference/verify-log.md) for every caution, conf
 24. **The short profiles are short.** For most of the 35 firms two or three outside facts carry the judgment. The index sorts them by our reading.
 25. **Small numbers.** What becomes of a product after a sale (75 purchases, 6 licenses with hiring, 6 hires), how long an engine's lead lasts (7) and what an origin in a laboratory is worth (41 firms) are patterns, not proofs.
 26. **Case 4.6.6 has no bill after the move.** The saving is our arithmetic from the customer's own study.
-27. **The cost of a token on 5.1 and 5.6 is a model.** The price of the machine, the loan and the space come from one adviser that earns when firms buy servers. The hours in use, the staff and the five years are assumptions. Both offline calculators let a reader change them.
-28. **Prices over time rest partly on volunteers.** 150 of the 346 rows behind page 5.2 come from two public price files kept by volunteers, and the choice of "the best model of the day" is ours.
+27. **The cost of a token on 5.1 and 5.6 is a model.** The price of the machine, the loan and the space come from one adviser that earns when firms buy servers. The hours in use, the daily peak, the staff and the five years are assumptions, and the peak decides whether own chips ever pay. Both offline calculators let a reader change them.
+28. **Prices over time rest partly on volunteers.** 150 of the 357 rows behind page 5.2 come from two public price files kept by volunteers. The choice of "the best model of the day" and of the model that a new one follows is ours.
 29. **Margins follow different rules.** The 62 rows behind page 5.3 mix audited books, leaks and estimates. The dollar that is followed from customer to factory is a sketch.
 30. **Demand is seen through two windows,** one marketplace and one payment firm. The large labs count tokens by rules that do not match, or do not count in public.
 31. **Part 6 is judgment.** The verdict on who keeps the profit, the four scenarios, the thresholds of the signposts and the confidence in the nine answers are this repo's own reading. No probabilities are given, because we have none to give.

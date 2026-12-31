@@ -150,31 +150,31 @@ Every page with the question that it answers and its reading time. New here? The
 
 | Page | Title | What it answers | Minutes |
 |---|---|---|---|
-| 5.1 | [Cost per token from first principles](../docs/part-5-economics/5.1-cost-per-token.md) (draft) | What does it cost to make a token, and which of the many inputs matters? | 11 |
-| 5.2 | [Prices over time](../docs/part-5-economics/5.2-prices.md) (draft) | How fast do tokens get cheaper, and how much of that is cheaper computing? | 15 |
-| 5.3 | [Where the margin goes](../docs/part-5-economics/5.3-margins.md) (draft) | Of a dollar that a customer pays for AI answers, who keeps how much? | 12 |
-| 5.4 | [Business models](../docs/part-5-economics/5.4-business-models.md) (draft) | How do firms charge for inference, what does each way earn, and how does it fail? | 9 |
-| 5.5 | [Demand](../docs/part-5-economics/5.5-demand.md) (draft) | Agents, long thinking and falling prices: do buyers spend more in the end, or less? | 12 |
-| 5.6 | [Build, rent or buy the tokens](../docs/part-5-economics/5.6-build-rent-buy.md) (draft) | When does it pay to run a model yourself instead of buying its tokens? | 13 |
+| 5.1 | [Cost per token from first principles](../docs/part-5-economics/5.1-cost-per-token.md) | What does it cost to make a token, and which of the many inputs matters? | 11 |
+| 5.2 | [Prices over time](../docs/part-5-economics/5.2-prices.md) | How fast do tokens get cheaper, and how much of that is cheaper computing? | 15 |
+| 5.3 | [Where the margin goes](../docs/part-5-economics/5.3-margins.md) | Of a dollar that a customer pays for AI answers, who keeps how much? | 12 |
+| 5.4 | [Business models](../docs/part-5-economics/5.4-business-models.md) | How do firms charge for inference, what does each way earn, and how does it fail? | 9 |
+| 5.5 | [Demand](../docs/part-5-economics/5.5-demand.md) | Agents, long thinking and falling prices: do buyers spend more in the end, or less? | 12 |
+| 5.6 | [Build, rent or buy the tokens](../docs/part-5-economics/5.6-build-rent-buy.md) | When does it pay to run a model yourself instead of buying its tokens? | 13 |
 
 ### Part 6. Synthesis
 
 | Page | Title | What it answers | Minutes |
 |---|---|---|---|
-| 6.1 | [Which layer captures value?](../docs/part-6-synthesis/6.1-value-capture.md) (draft) | Which layer of inference keeps the money, and what does the chip industry teach about it? | 14 |
-| 6.2 | [What AI-written optimization changes](../docs/part-6-synthesis/6.2-ai-written-optimization.md) (draft) | If AI can write fast inference code itself, what happens to the firms whose product is optimization? | 15 |
-| 6.3 | [Scenarios to 2030](../docs/part-6-synthesis/6.3-scenarios.md) (draft) | How could the business of inference look in 2030, and what would show it early? | 15 |
-| 6.4 | [One hundred diligence questions](../docs/part-6-synthesis/6.4-diligence-questions.md) (draft) | What should anybody ask who wants to understand a company in this field? | 15 |
-| 6.5 | [The nine answers on one page](../docs/part-6-synthesis/6.5-nine-answers.md) (draft) | What does this whole repo say, in ten minutes, and how sure is it? | 13 |
+| 6.1 | [Which layer captures value?](../docs/part-6-synthesis/6.1-value-capture.md) | Which layer of inference keeps the money, and what does the chip industry teach about it? | 14 |
+| 6.2 | [What AI-written optimization changes](../docs/part-6-synthesis/6.2-ai-written-optimization.md) | If AI can write fast inference code itself, what happens to the firms whose product is optimization? | 15 |
+| 6.3 | [Scenarios to 2030](../docs/part-6-synthesis/6.3-scenarios.md) | How could the business of inference look in 2030, and what would show it early? | 15 |
+| 6.4 | [One hundred diligence questions](../docs/part-6-synthesis/6.4-diligence-questions.md) | What should anybody ask who wants to understand a company in this field? | 15 |
+| 6.5 | [The nine answers on one page](../docs/part-6-synthesis/6.5-nine-answers.md) | What does this whole repo say, in ten minutes, and how sure is it? | 13 |
 
 ### Reference
 
 | Page | Title | What it answers | Minutes |
 |---|---|---|---|
-| R.1 | [Glossary](../docs/reference/glossary.md) (draft) | What does this word mean, in one plain sentence? |  |
-| R.2 | [Sixty key papers](../docs/reference/key-papers.md) (draft) | Which papers made the field, what did each show, and which are worth your evening? | 16 |
-| R.3 | [Master timeline](../docs/reference/master-timeline.md) (draft) | What happened when, across techniques, engines, models, prices, companies and chips? | 10 |
-| R.4 | [Conversation guide](../docs/reference/conversation-guide.md) (draft) | How do I follow, and steer, a talk about AI inference with an engineer, a founder, a cloud seller, a buyer or an investor? | 8 |
-| R.5 | [Fast path](../docs/reference/fast-path.md) (draft) | What should I read first if I do not have time for everything? | 4 |
-| R.6 | [Flashcards](../docs/reference/flashcards.md) (draft) | Can you explain it without looking? | 90 |
+| R.1 | [Glossary](../docs/reference/glossary.md) | What does this word mean, in one plain sentence? |  |
+| R.2 | [Sixty key papers](../docs/reference/key-papers.md) | Which papers made the field, what did each show, and which are worth your evening? | 16 |
+| R.3 | [Master timeline](../docs/reference/master-timeline.md) | What happened when, across techniques, engines, models, prices, companies and chips? | 10 |
+| R.4 | [Conversation guide](../docs/reference/conversation-guide.md) | How do I follow, and steer, a talk about AI inference with an engineer, a founder, a cloud seller, a buyer or an investor? | 8 |
+| R.5 | [Fast path](../docs/reference/fast-path.md) | What should I read first if I do not have time for everything? | 4 |
+| R.6 | [Flashcards](../docs/reference/flashcards.md) | Can you explain it without looking? | 90 |
 <!-- nav:end -->
