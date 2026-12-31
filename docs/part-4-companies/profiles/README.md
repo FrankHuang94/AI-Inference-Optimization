@@ -79,9 +79,9 @@ Thirteen of the 35 sell answers of open models and stand in at least one of thes
 
 | Seller | [Math test](https://simonwillison.net/2025/Aug/15/inconsistent-performance/), August 2025: right answers with gpt-oss-120b | [Hard questions](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: points behind the best seller | Orders to tools in the right form, [2025](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md) and [late 2026](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md) | Places by time, December 2026 |
 |---|---|---|---|---|
-| Groq | 86.7% | 2.6 to 3.2 (3 results) | 100% in 2025 | other models, on their page |
-| Cerebras | 93.3% | 1.8 to 26.4 (2 results) | not in it | other models, on their page |
-| SambaNova | not in it | 0 to 22.2 (3 results) | not in it | other models, on their page |
+| Groq | 86.7% | 2.6 to 3.2 (3 results) | 100% in 2025 | other models, see its page |
+| Cerebras | 93.3% | 1.8 to 26.4 (2 results) | not in it | other models, see its page |
+| SambaNova | not in it | 0 to 22.2 (3 results) | not in it | other models, see its page |
 | AWS | 83.3% | 0 to 9.8 (3 results) | 97.3% in 2026 | 17 of 21; 5 of 22 |
 | Google Cloud | 83.3% | 1.1 to 4.1 (5 results) | 85.76% in 2025 | not counted |
 | Microsoft | 80.0% | not in it | 100% in 2026 | not counted |
@@ -93,7 +93,7 @@ Thirteen of the 35 sell answers of open models and stand in at least one of thes
 | Multiverse | 36.7% | not in it | not in it | 7 of 21 |
 | Wafer | not in it | not in it | not in it | 27 of 29; 16 of 22; 6 of 21; 15 of 22 |
 
-The numbers come from `data/calc/short_tests.csv` (grades B and C). "Not counted" means that we had no permission to read the list by program. Groq and Microsoft had reached 93.3% five days after the first test, and Google came to the list only then. The tests are one to two years apart, and each uses other models.
+The numbers come from `data/calc/short_tests.csv` (grades B and C). The places are our count of 30 December 2026 in the list of [Artificial Analysis](https://artificialanalysis.ai/leaderboards/providers). "Not counted" means that we read its terms before we came to this seller: they forbid automated reading. Groq and Microsoft had reached 93.3% five days after the first test, and Google came to the list only then. The tests are up to sixteen months apart, and each uses other models.
 
 **Two patterns (our reading).** The free engine is the floor. Whoever sells speed must beat it every month. Whoever sells something else must only keep up. And a demo is not a service. Many first places come from one request at a time, or from the firm itself.
 
