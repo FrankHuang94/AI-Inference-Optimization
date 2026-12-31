@@ -10,7 +10,7 @@
 - In the second half of 2026 NVIDIA's people made 760 changes to vLLM and SGLang. In all of 2024 it was seven.
 - **The arithmetic explains more than the statements,** in our reading. One percent of a year's data center sales is $1.9 billion. At the end of 2024 all of NVIDIA's software, service and support brought in $1.5 to 2 billion a year.
 - We found no stated reason for opening the engine's core. Every motive on this page is marked as said or as our reading.
-- *Conflict note.* NVIDIA committed in November 2025 to [invest up to $10 billion](https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships) in Anthropic, which makes Claude. Claude wrote this page.
+- *Conflict note.* NVIDIA committed in November 2025 to [invest up to $10 billion](https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships) in Anthropic, which makes Claude. When Anthropic listed in November 2026, NVIDIA was one of seven companies that together [bought $26.0 billion](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) of its shares. Claude wrote this page.
 
 The products are on [page 3.3](../deep-dives/3.03-tensorrt-llm.md) and [page 3.4](../deep-dives/3.04-nvidia-dynamo.md).
 
@@ -69,7 +69,7 @@ The notes of version 2.0.1 name a design rule, "one-container, one-backend". The
 |---|---|---|---|
 | Did users come back to TensorRT-LLM? | Reports opened: 1,372 in 2024, 714 in 2025, 279 in 2026. Fewer reports are no count of users | Probably not | C |
 | Do rivals' engines run NVIDIA's kernels? | On a B200 vLLM and SGLang use them by default ([chapter 3.9](../layers/3.09-kernels.md)) | Yes | A |
-| Is Dynamo used? | Three large clouds offer or document it, and three sellers say that they use it ([page 3.4](../deep-dives/3.04-nvidia-dynamo.md)). We found no revenue figure | Yes, how much is not known | C |
+| Is Dynamo used? | Three large clouds offer or document it, and four sellers say that they use it ([page 3.4](../deep-dives/3.04-nvidia-dynamo.md)). We found no revenue figure | Yes, how much is not known | C |
 | Does the software earn money? | $1.5 billion a year in November 2024. We found no newer figure in six later calls | Little | C |
 
 **We see no sign that opening the engine won users back.** It may not have been meant to.

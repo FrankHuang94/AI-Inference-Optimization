@@ -7,7 +7,7 @@ c214-pr-fal-wan22t,fal,"Wan 2.2 A14B turbo, 720p",clip,0.10,2026-12-30,https://f
 c214-pr-fal-h3,fal,"MiniMax H3, 768p",second of video,0.06,2026-12-30,https://fal.ai/models/minimax/h3/text-to-video,official_docs,2026-12-30,2026-12-30,B,
 c214-pr-fal-h3max,fal,"H3 Max, 768p",second of video,0.08,2026-12-30,https://fal.ai/models/minimax/h3-max/text-to-video,official_docs,2026-12-30,2026-12-30,B,fal's own faster version costs MORE than the original.
 c214-pr-fal-h3maxt,fal,"H3 Max Turbo, 768p",second of video,0.04,2026-12-30,https://fal.ai/models/minimax/h3-max-turbo/text-to-video,official_docs,2026-12-30,2026-12-30,B,
-c214-pr-mm-h3hs,MiniMax,"MiniMax-H3-Highspeed, 768p",second of video,0.06,2026-12-30,https://platform.minimax.io/docs/guides/pricing-paygo,official_docs,2026-12-30,2026-12-30,B,H3 at 2K $0.13; H3-Lite 768p $0.04. Unit read from column position: [VERIFY].
+c214-pr-mm-h3hs,MiniMax,"MiniMax-H3-Highspeed, 768p",second of video,0.06,2026-12-30,https://platform.minimax.io/docs/guides/pricing-paygo,official_docs,2026-12-30,2026-12-30,B,"H3 at 2K $0.13; H3-Lite 768p $0.04. The page says ""Output Video per second"", so the unit is confirmed (30 December 2026)."
 c214-pr-nun-h3t,Nunchux,"MiniMax H3 Turbo, 768p",second of video,0.028,2026-12-30,https://nunchux.ai/pricing,official_docs,2026-12-30,2026-12-30,B,Measured at 4.2 s a clip by Artificial Analysis. H3 Fast: $0.03.
 c214-pr-rw-h3max,Runway,"H3 Max, 768p",second of video,0.08,2026-12-30,https://docs.dev.runwayml.com/guides/pricing/,official_docs,2026-12-30,2026-12-30,B,8 credits at $0.01. Runway resells other makers' models beside its own.
 c214-pr-rw-gen45,Runway,Gen-4.5,second of video,0.12,2026-12-30,https://docs.dev.runwayml.com/guides/pricing/,official_docs,2026-12-30,2026-12-30,B,12 credits at $0.01.
@@ -23,3 +23,113 @@ c214-pr-bfl-vf,Black Forest Labs,"FLUX 3.1 Video Fast, HD",second of video,0.10,
 c214-pr-bfl-vq,Black Forest Labs,"FLUX 3.1 Video Quality, HD",second of video,0.12,2026-12-30,https://bfl.ai/pricing,official_docs,2026-12-30,2026-12-30,B,List price; 25% off until 6 January.
 c214-pr-rep-dev,Replicate,FLUX.1 [dev],image,0.025,2026-12-30,https://replicate.com/pricing,official_docs,2026-12-30,2026-12-30,B,
 c214-pr-rep-sch,Replicate,FLUX.1 [schnell],image,0.003,2026-12-30,https://replicate.com/pricing,official_docs,2026-12-30,2026-12-30,B,Shown as $3.00 per thousand images. Same 8.3 ratio as at fal.
+fal8-pr-seed25-fal,fal,"Seedance 2.5, 720p",second of video,0.473,2026-12-30,https://fal.ai/models/bytedance/seedance-2.5/text-to-video,official_docs,2026-12-30,2026-12-30,B,"$21.40 per million tokens, twice the list price of the maker."
+fal8-pr-seed25-maker,BytePlus (ByteDance),"Seedance 2.5, 720p",second of video,0.231,2026-12-30,https://docs.byteplus.com/en/docs/ModelArk/1544106,official_docs,2026-12-30,2026-12-30,B,"Computed: 1280 x 720 x 24 / 1,024 = 21,600 tokens a second, times $10.70 per million. The page prints only the token price."
+fal8-pr-seed25-rep,Replicate,"Seedance 2.5, 720p",second of video,0.2312,2026-12-30,https://replicate.com/bytedance/seedance-2.5,official_docs,2026-12-30,2026-12-30,B,Without video input.
+fal8-pr-seed25-rw,Runware,"Seedance 2.5, 720p",second of video,0.23305,2026-12-30,https://runware.ai/models/bytedance-seedance-2-5,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-seed25-ws,WaveSpeedAI,"Seedance 2.5, 720p",second of video,0.36,2026-12-30,https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video,official_docs,2026-12-30,2026-12-30,B,List price; the page shows a sale price of $0.324.
+fal8-pr-seed25-runway,Runway,"Seedance 2.5, 720p",second of video,0.3,2026-12-30,https://docs.dev.runwayml.com/guides/pricing/,official_docs,2026-12-30,2026-12-30,B,30 credits at $0.01.
+fal8-pr-seed26-fal,fal,"Seedance 2.6, 720p",second of video,0.505,2026-12-30,https://fal.ai/models/bytedance/seedance-2.6/text-to-video,official_docs,2026-12-30,2026-12-30,B,"Computed: 1280 x 720 x 24 / 1,024 = 21,600 tokens a second, times $23.40 per million, twice the list price of the maker. The page prints only the token price."
+fal8-pr-seed26-maker,BytePlus (ByteDance),"Seedance 2.6, 720p",second of video,0.253,2026-12-30,https://docs.byteplus.com/en/docs/ModelArk/1544106,official_docs,2026-12-30,2026-12-30,B,"Computed: 1280 x 720 x 24 / 1,024 = 21,600 tokens a second, times $11.70 per million."
+fal8-pr-seed20f-fal,fal,"Seedance 2.0 Fast, 720p",second of video,0.2419,2026-12-30,https://fal.ai/models/bytedance/seedance-2.0/fast/text-to-video,official_docs,2026-12-30,2026-12-30,B,$11.20 per million tokens against $5.60 at the maker.
+fal8-pr-seed20f-maker,BytePlus (ByteDance),"Seedance 2.0 Fast, 720p",second of video,0.121,2026-12-30,https://docs.byteplus.com/en/docs/ModelArk/1544106,official_docs,2026-12-30,2026-12-30,B,"Computed: 1280 x 720 x 24 / 1,024 = 21,600 tokens a second, times $5.60 per million."
+fal8-pr-sdr55-fal,fal,"Seedream 5.5, up to 1.5K",image,0.03,2026-12-30,https://fal.ai/models/bytedance/seedream/v5.5/text-to-image,official_docs,2026-12-30,2026-12-30,B,2K $0.0525 and 4K $0.1185: 1.5 times the maker at every size.
+fal8-pr-sdr55-maker,BytePlus (ByteDance),"Seedream 5.5, up to 1.5K",image,0.02,2026-12-30,https://docs.byteplus.com/en/docs/ModelArk/1544106,official_docs,2026-12-30,2026-12-30,B,"2K $0.035, 4K $0.079."
+fal8-pr-sdr55-rw,Runware,"Seedream 5.5, up to 1.5K",image,0.02,2026-12-30,https://runware.ai/models/bytedance-seedream-5-5,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-sdr55-ws,WaveSpeedAI,"Seedream 5.5, up to 1.5K",image,0.02,2026-12-30,https://wavespeed.ai/models/bytedance/seedream-v5.5,official_docs,2026-12-30,2026-12-30,B,List price; the page shows a sale price of $0.019.
+fal8-pr-nb3-fal,fal,"Gemini Nano Banana 3, 1K",image,0.0395,2026-12-30,https://fal.ai/models/google/nano-banana-3,official_docs,2026-12-30,2026-12-30,B,"Computed: 1,120 picture tokens at $35.294 per million. The page prints only the token price."
+fal8-pr-nb3-maker,Google,"Gemini Nano Banana 3, 1K",image,0.0336,2026-12-30,https://ai.google.dev/gemini-api/docs/pricing,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-nb3-rep,Replicate,"Gemini Nano Banana 3, 1K",image,0.0336,2026-12-30,https://replicate.com/google/nano-banana-3,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-nb3-rw,Runware,"Gemini Nano Banana 3, 1K",image,0.0336,2026-12-30,https://runware.ai/models/google-gemini-nano-banana-3,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-nb3-ws,WaveSpeedAI,"Gemini Nano Banana 3, 1K",image,0.04,2026-12-30,https://wavespeed.ai/models/google/nano-banana-3/text-to-image,official_docs,2026-12-30,2026-12-30,B,List price; the page shows a sale price of $0.036.
+fal8-pr-nb2-fal,fal,"Gemini 3.1 Flash Image (Nano Banana 2), 1K",image,0.08,2026-12-30,https://fal.ai/models/fal-ai/nano-banana-2,official_docs,2026-12-30,2026-12-30,B,Google: $0.067 (row c214-pr-goog-nb2).
+fal8-pr-nb2-rep,Replicate,"Gemini 3.1 Flash Image (Nano Banana 2), 1K",image,0.067,2026-12-30,https://replicate.com/google/nano-banana-2,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-nb2-rw,Runware,"Gemini 3.1 Flash Image (Nano Banana 2), 1K",image,0.06895,2026-12-30,https://runware.ai/models/google-nano-banana-2,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-nb2-ws,WaveSpeedAI,"Gemini 3.1 Flash Image (Nano Banana 2), 1K",image,0.07,2026-12-30,https://wavespeed.ai/models/google/nano-banana-2/text-to-image,official_docs,2026-12-30,2026-12-30,B,List price; the page shows a sale price of $0.063.
+fal8-pr-nbpro-fal,fal,"Gemini 3 Pro Image, 1K or 2K",image,0.15,2026-12-30,https://fal.ai/models/fal-ai/nano-banana-pro,official_docs,2026-12-30,2026-12-30,B,Google: $0.134 (row c214-pr-goog-pro).
+fal8-pr-nbpro-rep,Replicate,"Gemini 3 Pro Image, 1K or 2K",image,0.15,2026-12-30,https://replicate.com/google/nano-banana-pro,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-nbpro-rw,Runware,"Gemini 3 Pro Image, 1K or 2K",image,0.138,2026-12-30,https://runware.ai/models/google-nano-banana-pro,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-nbpro-ws,WaveSpeedAI,"Gemini 3 Pro Image, 1K or 2K",image,0.14,2026-12-30,https://wavespeed.ai/models/google/nano-banana-pro/text-to-image,official_docs,2026-12-30,2026-12-30,B,List price; the page shows a sale price of $0.126.
+fal8-pr-veo31-fal,fal,"Veo 3.1, 1080p with sound",second of video,0.4,2026-12-30,https://fal.ai/models/fal-ai/veo3.1,official_docs,2026-12-30,2026-12-30,B,Without sound $0.20.
+fal8-pr-veo31-maker,Google Cloud,"Veo 3.1, 1080p with sound",second of video,0.4,2026-12-30,https://cloud.google.com/vertex-ai/generative-ai/pricing,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-veo31-rep,Replicate,"Veo 3.1, with sound",second of video,0.4,2026-12-30,https://replicate.com/google/veo-3.1,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-veo31-rw,Runware,"Veo 3.1, 1080p with sound",second of video,0.4,2026-12-30,https://runware.ai/models/google-veo-3-1,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-veo31-ws,WaveSpeedAI,"Veo 3.1, 1080p with sound",second of video,0.4,2026-12-30,https://wavespeed.ai/models/google/veo3.1/text-to-video,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-veo31f-fal,fal,"Veo 3.1 Fast, 1080p with sound",second of video,0.15,2026-12-30,https://fal.ai/models/fal-ai/veo3.1/fast,official_docs,2026-12-30,2026-12-30,B,"Same price at 720p, where Google charges $0.10."
+fal8-pr-veo31f-maker,Google Cloud,"Veo 3.1 Fast, 1080p with sound",second of video,0.12,2026-12-30,https://cloud.google.com/vertex-ai/generative-ai/pricing,official_docs,2026-12-30,2026-12-30,B,720p $0.10.
+fal8-pr-veo31f-rep,Replicate,"Veo 3.1 Fast, with sound",second of video,0.15,2026-12-30,https://replicate.com/google/veo-3.1-fast,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-veo31f-rw,Runware,"Veo 3.1 Fast, 1080p with sound",second of video,0.12,2026-12-30,https://runware.ai/models/google-veo-3-1-fast,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-veo31f-ws,WaveSpeedAI,"Veo 3.1 Fast, 1080p with sound",second of video,0.12,2026-12-30,https://wavespeed.ai/models/google/veo3.1-fast/text-to-video,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-kl30-fal,fal,"Kling 3.0 Pro, 1080p, no sound",second of video,0.112,2026-12-30,https://fal.ai/models/fal-ai/kling-video/v3/pro/text-to-video,official_docs,2026-12-30,2026-12-30,B,"With sound $0.168, as at the maker."
+fal8-pr-kl30-maker,Kling (Kuaishou),"Kling 3.0, 1080p, no sound",second of video,0.112,2026-12-30,https://kling.ai/dev/pricing,official_docs,2026-12-30,2026-12-30,B,0.8 units at $0.14. Read from the data inside the page; the visible text loads later.
+fal8-pr-kl30-rep,Replicate,"Kling 3.0 Pro, no sound",second of video,0.224,2026-12-30,https://replicate.com/kwaivgi/kling-v3-video,official_docs,2026-12-30,2026-12-30,B,Twice the list price of the maker.
+fal8-pr-kl30-rw,Runware,"Kling 3.0 Pro, 1080p, no sound",second of video,0.112,2026-12-30,https://runware.ai/models/klingai-video-3-0-pro,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-kl30-ws,WaveSpeedAI,"Kling 3.0 Pro, no sound",second of video,0.112,2026-12-30,https://wavespeed.ai/models/kwaivgi/kling-v3.0-pro/text-to-video,official_docs,2026-12-30,2026-12-30,B,$0.56 for 5 seconds.
+fal8-pr-kl30-runway,Runway,"Kling 3.0 Pro, no sound",second of video,0.12,2026-12-30,https://docs.dev.runwayml.com/guides/pricing/,official_docs,2026-12-30,2026-12-30,B,12 credits at $0.01.
+fal8-pr-kl30-each,each::labs,"Kling v3 Pro, no sound",second of video,0.112,2026-12-30,https://www.eachlabs.ai/pricing,official_docs,2026-12-30,2026-12-30,B,"Page gives a range of $0.112 to $0.196, depending on sound."
+fal8-pr-kl40-fal,fal,"Kling 4.0, 720p",second of video,0.157,2026-12-30,https://fal.ai/models/kling/v4/text-to-video,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-kl40-rw,Runware,"Kling 4.0, 720p",second of video,0.157,2026-12-30,https://runware.ai/models/klingai-video-4-0,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-kl40-ws,WaveSpeedAI,"Kling 4.0, 720p",second of video,0.157,2026-12-30,https://wavespeed.ai/models/kwaivgi/kling-v4.0/text-to-video,official_docs,2026-12-30,2026-12-30,B,List price; the page shows a sale price of $0.1413.
+fal8-pr-h3-maker,MiniMax,"MiniMax-H3, 768p",second of video,0.08,2026-12-30,https://platform.minimax.io/docs/guides/pricing-paygo,official_docs,2026-12-30,2026-12-30,B,fal charges $0.06 for the open weights (row c214-pr-fal-h3).
+fal8-pr-h3-rep,Replicate,"MiniMax H3, 768p",second of video,0.08,2026-12-30,https://replicate.com/minimax/h3,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-h3-rw,Runware,"MiniMax H3, 768p",second of video,0.08,2026-12-30,https://runware.ai/models/minimax-h3,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-h3-ws,WaveSpeedAI,"MiniMax H3 (interface of the maker), 768p",second of video,0.1,2026-12-30,https://wavespeed.ai/models/minimax/h3/text-to-video,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-h3-wsown,WaveSpeedAI,"MiniMax H3 (open weights on its own engine), 768p",second of video,0.08,2026-12-30,https://wavespeed.ai/models/wavespeed-ai/minimax-h3/text-to-video,official_docs,2026-12-30,2026-12-30,B,List price; the page shows a sale price of $0.04.
+fal8-pr-h3-each,each::labs,"MiniMax H3, 768p",second of video,0.09,2026-12-30,https://www.eachlabs.ai/pricing,official_docs,2026-12-30,2026-12-30,B,"Page gives a range of $0.09 to $0.13, depending on resolution."
+fal8-pr-h3max-mm,MiniMax,"MiniMax-H3-Max (provider: fal), 768p",second of video,0.08,2026-12-30,https://platform.minimax.io/docs/guides/pricing-paygo,official_docs,2026-12-30,2026-12-30,B,"The maker of the open model sells the tuned version of fal on its own price page, at the price of fal."
+fal8-pr-h3max-rw,Runware,"H3 Max, 768p",second of video,0.08,2026-12-30,https://runware.ai/models/minimax-h3-max,official_docs,2026-12-30,2026-12-30,B,A rival resells it at the same price.
+fal8-pr-h3maxt-mm,MiniMax,"MiniMax-H3-Max-Turbo (provider: fal), 768p",second of video,0.04,2026-12-30,https://platform.minimax.io/docs/guides/pricing-paygo,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-h3maxt-rw,Runware,"H3 Max Turbo, 768p",second of video,0.04,2026-12-30,https://runware.ai/models/minimax-h3-max-turbo,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-h3mg-mm,MiniMax,"MiniMax-H3-MG (provider: MachGen), 768p",second of video,0.04,2026-12-30,https://platform.minimax.io/docs/guides/pricing-paygo,official_docs,2026-12-30,2026-12-30,B,2K $0.10.
+fal8-pr-h3nc-mm,MiniMax,"MiniMax-H3-NC (provider: Nunchux AI), 768p",second of video,0.03,2026-12-30,https://platform.minimax.io/docs/guides/pricing-paygo,official_docs,2026-12-30,2026-12-30,B,"Nunchux itself: H3 Turbo $0.028, H3 Fast $0.03 (row c214-pr-nun-h3t)."
+fal8-pr-h3hyper-prodia,Prodia,"MiniMax H3 Hyper, 768p, 5 seconds",clip,0.0885,2026-12-30,https://www.prodia.com/,official_docs,2026-12-30,2026-12-30,B,Offer until 31 December 2026. Its own shortened version; $0.0177 a second.
+fal8-pr-h3fast-prodia,Prodia,"MiniMax H3 Fast, 768p, 5 seconds",clip,0.2307,2026-12-30,https://www.prodia.com/,official_docs,2026-12-30,2026-12-30,B,Offer until 31 December 2026; $0.0461 a second.
+fal8-pr-wan30-fal,fal,"Wan 3.0, 720p",second of video,0.1,2026-12-30,https://fal.ai/models/alibaba/wan-3.0/text-to-video,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-wan30-maker,Alibaba Cloud,"Wan 3.0, 720p",second of video,0.1,2026-12-30,https://www.alibabacloud.com/help/en/model-studio/model-pricing,official_docs,2026-12-30,2026-12-30,B,International endpoint in Singapore.
+fal8-pr-wan30-rw,Runware,"Wan 3.0, 720p",second of video,0.1,2026-12-30,https://runware.ai/models/alibaba-wan3-0,official_docs,2026-12-30,2026-12-30,B,List price; the site announced 70% off on 30 December.
+fal8-pr-wan30-ws,WaveSpeedAI,"Wan 3.0, 720p",second of video,0.1,2026-12-30,https://wavespeed.ai/models/alibaba/wan-3.0/text-to-video,official_docs,2026-12-30,2026-12-30,B,List price; the page shows a sale price of $0.09.
+fal8-pr-wan22-ws,WaveSpeedAI,"Wan 2.2 A14B, 720p",second of video,0.06,2026-12-30,https://wavespeed.ai/models/wavespeed-ai/wan-2.2/t2v-720p,official_docs,2026-12-30,2026-12-30,B,"$0.30 for 5 seconds. fal: $0.08 (row c214-pr-fal-wan22), endpoint ends on 4 January 2027."
+fal8-pr-ltx25p-fal,fal,"LTX-2.5 Pro, 720p",second of video,0.12,2026-12-30,https://fal.ai/models/lightricks/ltx-2.5/text-to-video/pro,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-ltx25p-maker,Lightricks (LTX),"LTX-2.5 Pro, 720p",second of video,0.12,2026-12-30,https://ltx.io/model/api,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-ltx25p-rw,Runware,"LTX-2.5 Pro, 720p",second of video,0.12,2026-12-30,https://runware.ai/models/lightricks-ltx-2-5-pro,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-ltx25f-fal,fal,"LTX-2.5 Fast, 720p",second of video,0.09,2026-12-30,https://fal.ai/models/lightricks/ltx-2.5/text-to-video/fast,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-ltx25f-maker,Lightricks (LTX),"LTX-2.5 Fast, 720p",second of video,0.09,2026-12-30,https://ltx.io/model/api,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-ltx25f-rw,Runware,"LTX-2.5 Fast, 720p",second of video,0.09,2026-12-30,https://runware.ai/models/lightricks-ltx-2-5-fast,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-ltx25f-prodia,Prodia,"LTX 2.5 Fast, up to 1280 x 704, 10 seconds",clip,0.0465,2026-12-30,https://www.prodia.com/,official_docs,2026-12-30,2026-12-30,B,Offer until 31 December 2026; about half a cent a second. Slightly smaller picture than 720p.
+fal8-pr-flux3v-fal,fal,"FLUX 3 video, 720p",second of video,0.17,2026-12-30,https://fal.ai/models/blackforestlabs/flux-3/text-to-video,official_docs,2026-12-30,2026-12-30,B,1080p $0.29.
+fal8-pr-flux3v-maker,Black Forest Labs,"FLUX 3 Video, HD",second of video,0.15,2026-12-30,https://bfl.ai/pricing,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-flux3max-fal,fal,"FLUX 3 Max, 720p",second of video,0.17,2026-12-30,https://fal.ai/models/blackforestlabs/flux-3-max/text-to-video,official_docs,2026-12-30,2026-12-30,B,The version tuned by fal costs the same as the original there.
+fal8-pr-flux31v-fal,fal,"FLUX 3.1 video, 720p",second of video,0.12,2026-12-30,https://fal.ai/models/blackforestlabs/flux-3.1/text-to-video,official_docs,2026-12-30,2026-12-30,B,List price; 25% off until 6 January 2027. Maker: $0.12 (row c214-pr-bfl-vq).
+fal8-pr-flux31i-fal,fal,"FLUX 3.1 Image, 1K",image,0.03,2026-12-30,https://fal.ai/models/blackforestlabs/flux-3.1/text-to-image,official_docs,2026-12-30,2026-12-30,B,Maker: $0.03 (row c214-pr-bfl-31q).
+fal8-pr-flux2pro-fal,fal,"FLUX.2 [pro], first megapixel",first megapixel,0.03,2026-12-30,https://fal.ai/models/fal-ai/flux-2-pro,official_docs,2026-12-30,2026-12-30,B,Each further megapixel $0.015.
+fal8-pr-flux2pro-maker,Black Forest Labs,"FLUX.2 [pro], first megapixel",first megapixel,0.03,2026-12-30,https://bfl.ai/pricing,official_docs,2026-12-30,2026-12-30,B,Each further megapixel $0.015.
+fal8-pr-flux2pro-rep,Replicate,"FLUX.2 [pro], first megapixel",first megapixel,0.03,2026-12-30,https://replicate.com/black-forest-labs/flux-2-pro,official_docs,2026-12-30,2026-12-30,B,$0.015 for each run plus $0.015 for each megapixel.
+fal8-pr-flux2pro-rw,Runware,"FLUX.2 [pro], first megapixel",first megapixel,0.03,2026-12-30,https://runware.ai/models/bfl-flux-2-pro,official_docs,2026-12-30,2026-12-30,B,Each further megapixel $0.015.
+fal8-pr-flux2dev-fal,fal,FLUX.2 [dev],megapixel,0.012,2026-12-30,https://fal.ai/models/fal-ai/flux-2,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-flux2dev-rep,Replicate,"FLUX.2 [dev], fast mode",megapixel,0.012,2026-12-30,https://replicate.com/black-forest-labs/flux-2-dev,official_docs,2026-12-30,2026-12-30,B,Regular mode $0.014.
+fal8-pr-flux2dev-rw,Runware,"FLUX.2 [dev], 1024 x 1024",image,0.013,2026-12-30,https://runware.ai/models/bfl-flux-2-dev,official_docs,2026-12-30,2026-12-30,B,From an example run on the page.
+fal8-pr-flux2dev-nun,Nunchux,"FLUX.2 [dev], fastest tier",megapixel,0.007,2026-12-30,https://nunchux.ai,official_docs,2026-12-30,2026-12-30,B,Its own four-bit version.
+fal8-pr-flux1dev-rw,Runware,"FLUX.1 [dev], 1024 x 1024, 28 steps",image,0.00572,2026-12-30,https://runware.ai/models/bfl-flux-1-dev,official_docs,2026-12-30,2026-12-30,B,From an example run on the page. fal and Replicate: $0.025.
+fal8-pr-flux1dev-ws,WaveSpeedAI,FLUX.1 [dev],image,0.012,2026-12-30,https://wavespeed.ai/models/wavespeed-ai/flux-dev,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-flux1dev-nun,Nunchux,"FLUX.1 [dev], cheapest tier",megapixel,0.008,2026-12-30,https://nunchux.ai,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-schnell-rw,Runware,"FLUX.1 [schnell], 720p",image,0.0019,2026-12-30,https://runware.ai/models/bfl-flux-1-schnell,official_docs,2026-12-30,2026-12-30,B,From an example run on the page. fal and Replicate: $0.003.
+fal8-pr-schnell-ws,WaveSpeedAI,FLUX.1 [schnell],image,0.003,2026-12-30,https://wavespeed.ai/models/wavespeed-ai/flux-schnell,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-schnell-nun,Nunchux,"FLUX.1 [schnell], cheapest tier",megapixel,0.0006,2026-12-30,https://nunchux.ai,official_docs,2026-12-30,2026-12-30,B,A fifth of the price at fal.
+fal8-pr-zimg-maker,Alibaba Cloud,Z-Image Turbo,image,0.015,2026-12-30,https://www.alibabacloud.com/help/en/model-studio/model-pricing,official_docs,2026-12-30,2026-12-30,B,Prompt rewriting off. Three times the price at fal ($0.005): for an open model the maker is the dearest seller.
+fal8-pr-zimg-rep,Replicate,"Z-Image Turbo, 1 megapixel",image,0.005,2026-12-30,https://replicate.com/prunaai/z-image-turbo,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-zimg-rw,Runware,"Z-Image Turbo, 1024 x 1024",image,0.0023,2026-12-30,https://runware.ai/models/alibaba-z-image-turbo,official_docs,2026-12-30,2026-12-30,B,From an example run on the page.
+fal8-pr-zimg-ws,WaveSpeedAI,Z-Image Turbo,image,0.005,2026-12-30,https://wavespeed.ai/models/wavespeed-ai/z-image/turbo,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-zimg-nun,Nunchux,"Z-Image Turbo, cheapest tier",megapixel,0.0012,2026-12-30,https://nunchux.ai,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-qwen2512-fal,fal,Qwen-Image-2512,megapixel,0.02,2026-12-30,https://fal.ai/models/fal-ai/qwen-image-2512,official_docs,2026-12-30,2026-12-30,B,Rounded up to the next megapixel.
+fal8-pr-qwen2512-rep,Replicate,Qwen-Image-2512,image,0.02,2026-12-30,https://replicate.com/qwen/qwen-image-2512,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-qwen2512-ws,WaveSpeedAI,Qwen-Image-2512,image,0.02,2026-12-30,https://wavespeed.ai/models/wavespeed-ai/qwen-image/text-to-image-2512,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-qwen2512-nun,Nunchux,"Qwen-Image-2512, cheapest tier",megapixel,0.012,2026-12-30,https://nunchux.ai,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-gpt26-fal,fal,GPT-Image-2.6 Sunburst,million output tokens,30.0,2026-12-30,https://fal.ai/models/openai/gpt-image-2.6/sunburst/text-to-image,official_docs,2026-12-30,2026-12-30,B,Same as OpenAI (row c214-pr-oai-img).
+fal8-pr-el3-fal,fal,"Eleven v3, text to speech","1,000 characters",0.1,2026-12-30,https://fal.ai/models/fal-ai/elevenlabs/tts/eleven-v3,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-el3-maker,ElevenLabs,"Eleven v3, text to speech","1,000 characters",0.08,2026-12-30,https://elevenlabs.io/pricing/api,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-el4-fal,fal,"Eleven v4, text to speech","1,000 characters",0.08,2026-12-30,https://fal.ai/models/elevenlabs/tts/eleven-v4,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-el4-maker,ElevenLabs,"Eleven v4, text to speech","1,000 characters",0.08,2026-12-30,https://elevenlabs.io/pricing/api,official_docs,2026-12-30,2026-12-30,B,v4 Turbo $0.04.
+fal8-pr-scribe2-fal,fal,"Scribe v2, speech to text",hour of sound,0.48,2026-12-30,https://fal.ai/models/fal-ai/elevenlabs/speech-to-text/scribe-v2,official_docs,2026-12-30,2026-12-30,B,$0.008 a minute.
+fal8-pr-scribe2-maker,ElevenLabs,"Scribe v2, speech to text",hour of sound,0.2,2026-12-30,https://elevenlabs.io/pricing/api,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-hail23-fal,fal,"Hailuo 2.3, 768p, 6 seconds",clip,0.28,2026-12-30,https://fal.ai/models/fal-ai/minimax/hailuo-2.3/standard/text-to-video,official_docs,2026-12-30,2026-12-30,B,
+fal8-pr-hail23-maker,MiniMax,"Hailuo 2.3, 768p, 6 seconds",clip,0.28,2026-12-30,https://platform.minimax.io/docs/guides/pricing-paygo,official_docs,2026-12-30,2026-12-30,B,

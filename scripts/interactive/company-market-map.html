@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company market map</title>
+<style>
+/*BASE*/
+main{max-width:1160px}
+.layer{display:grid;grid-template-columns:150px 1fr;gap:14px;border-top:1px solid var(--grid);padding:12px 0}.layer>div:first-child{font-weight:700}.layer>div:first-child small{margin-top:3px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:12px}
+.cat{background:var(--panel);border-radius:10px;padding:10px 12px}.cat h2{font-size:14.5px;display:flex;justify-content:space-between;gap:8px}.cat h2 span{color:var(--ink2);font-weight:400;font-size:13px;white-space:nowrap}
+.co{font-size:12.5px;padding:2px 9px;margin:0 5px 5px 0;border-radius:99px;border:1.5px solid var(--c,var(--line));line-height:1.5}
+.co.gone{border-style:dashed;color:var(--ink2);text-decoration:line-through}.co.nk{border-style:dotted}.co[aria-pressed=true]{color:#fff}.co.new{font-weight:700}
+#d{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;min-height:118px}#d p{margin:3px 0;font-size:14.5px}
+@media(max-width:640px){.layer{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>Company market map: who entered, and who left</h1>
+<p class="sub">Every company of our database, sorted by what it sells. Move the year to see the market fill up and thin out.</p>
+<div class="controls">
+<label>Year <output id="yo"></output><input id="y" type="range" min="2014" max="2026" step="1" value="2026"><small>Shown: companies at work, or gone, by the end of that year</small></label>
+<label>Color shows <select id="c"><option value="t">What became of it</option><option value="o">Whose chips it runs on</option><option value="v">Last published value</option></select></label>
+<label>Search <input id="s" type="search" placeholder="engine, France, Cursor" style="width:100%;margin-top:4px"></label>
+</div>
+<div class="key" id="key" style="margin-top:12px"></div>
+<svg id="bars" viewBox="0 0 960 112" role="img" aria-label="Companies at work in each year"></svg>
+<p class="verdict" id="v" aria-live="polite"></p>
+<div id="d"><p>Pick a company to read what it sells, who paid for it and where the facts come from.</p></div>
+<div id="m"></div>
+<details><summary>How to read this map</summary>
+<p>The bars count companies at work (green) and gone (orange) by the end of each year, but only those whose year of founding we know. The others appear in the map with a dotted border, from the first year in which our files show them: a round, a deal or a sale. For twenty large firms the year is that in which they began this business, not that of the firm. Others that came to AI later, such as Cloudflare, stand with the year of the firm, so the early bars are somewhat too high. We searched for companies that had ended, so the share of those that are gone is too high. "Gone" means bought, team hired away, or closed; some, such as Groq, go on under the old name with another business.</p>
+<p>Claude, made by Anthropic, compiled these data. Anthropic has an entry of its own under the same rules.</p></details>
+</main>
+<script>
+/*LIB*/
+const CO=/*COMPANIES*/;
+const L=[['Choose for the user','which model, which seller',['routing_orchestration']],['Sell the answer','by the token, picture or second',['inference_cloud','media_inference','serverless_platform','large_cloud']],['Run it yourself','in a lab, or on your own device',['ai_lab','local_edge']],['Build the engine','the program that serves the model',['engine_company','cache_memory_software']],['Make it lighter','faster code, smaller models',['compiler_optimization','model_compression']],['Make the chip','and the software that comes with it',['chip_maker']]];
+const G={inference_cloud:'Inference clouds',serverless_platform:'Serverless platforms',media_inference:'Media inference',engine_company:'Engine companies',cache_memory_software:'Cache and memory software',compiler_optimization:'Compilers and optimization',routing_orchestration:'Routing and orchestration',model_compression:'Model compression',large_cloud:'Large clouds',ai_lab:'AI labs, in-house',local_edge:'Local and edge',chip_maker:"Chip makers' software"};
+const usd=m=>m==null?'':m>=1000?'$'+fmt(m/1000,m>=1e5?0:2)+'B':'$'+fmt(m,1)+'M',yr=d=>d?+d.slice(0,4):0,out=['acquired','closed','license_and_hire'];
+const start=c=>c.y0,end=c=>out.includes(c.t)?(yr(c.e)||9999):9999;
+const K={t:[['Independent or listed','good',c=>['independent','public'].includes(c.t)],['Part of a larger company, or sale agreed','network',c=>['subsidiary','acquisition_pending'].includes(c.t)],['Bought, or team hired away','money',c=>['acquired','license_and_hire'].includes(c.t)],['Closed','bad',c=>c.t==='closed']],
+o:[['Owns chips','memory',c=>c.o==='owns'],['Rents them','money',c=>c.o==='rents'],['Both','network',c=>c.o==='mixed'],["Runs on the customer's, or needs none",'compute',c=>['customer','none'].includes(c.o)],['Not disclosed','wait',()=>true]],
+v:[['$10B or more','money',c=>c.v>=1e4],['$1B to $10B','draft',c=>c.v>=1e3],['Below $1B','compute',c=>c.v>0],['None published','wait',()=>true]]};
+const S={y:2026,c:'t',s:''};let pick='';
+const tone=c=>(K[S.c].find(k=>k[2](c))||['','wait'])[1];
+const KN=CO.filter(c=>c.f);
+function bars(){const ys=[];for(let y=2014;y<=2026;y++)ys.push(y);const mx=Math.max(...ys.map(y=>KN.filter(c=>start(c)<=y).length)),w=920/ys.length;
+$('bars').innerHTML=ys.map((y,i)=>{const all=KN.filter(c=>start(c)<=y),off=all.filter(c=>end(c)<=y).length,on=all.length-off,h=on/mx*74,g=off/mx*74,x=20+i*w+w*.2;return `<rect x="${x}" y="${92-h}" width="${w*.6}" height="${h}" fill="${col('good')}" opacity="${y===S.y?1:.45}"/><rect x="${x}" y="${92-h-g}" width="${w*.6}" height="${Math.max(0,g-1)}" fill="${col('money')}" opacity="${y===S.y?1:.45}"/><text x="${x+w*.3}" y="${88-h-g}" text-anchor="middle" font-size="12" font-weight="700" fill="${col('ink')}">${on}${off?' + '+off:''}</text><text x="${x+w*.3}" y="107" text-anchor="middle" font-size="12" fill="${col('ink2')}">${y}</text>`}).join('')}
+function draw(){const w=S.s.trim().toLowerCase(),y=+S.y;$('yo').textContent=y;$('key').innerHTML=K[S.c].map(([n,k])=>`<span><i style="background:var(--${k})"></i>${n}</span>`).join('')+'<span>struck through: bought, hired away or closed by then</span><span><b>bold</b>: began that year</span><span>dotted: year of founding not found, not in the bars</span>';bars();
+const all=CO.filter(c=>start(c)<=y&&(!w||c.x.includes(w))),off=all.filter(c=>end(c)<=y),neu=all.filter(c=>c.f&&start(c)===y),left=all.filter(c=>end(c)===y);
+const on=all.length-off.length,part=all.filter(c=>end(c)>y&&['subsidiary','acquisition_pending'].includes(c.t)).length,un=all.filter(c=>!c.f).length;
+$('v').textContent=!all.length?`No company matches "${S.s}" in ${y}.`:`${y}: ${on} at work${y===2026&&part?` (${on-part} stand alone, ${part} are part of a firm or have agreed to a sale)`:''}, ${neu.length} new and ${left.length} gone within the year${left.length?' ('+left.slice(0,6).map(c=>c.n.split(' (')[0]).join(', ')+(left.length>6?' and others':'')+')':''}.${un?` For ${un} of all shown we found no year of founding.`:''}`;
+$('m').innerHTML=L.map(([a,b,gs])=>`<div class="layer"><div>${a}<small>${b}</small></div><div class="cats">${gs.map(g=>{const l=all.filter(c=>c.g===g),o=l.filter(c=>end(c)<=y).length;return `<section class="cat"><h2>${G[g]}<span>${l.length-o}${o?`, ${o} gone`:''}</span></h2>${l.map(c=>`<button class="co${end(c)<=y?' gone':''}${c.f&&start(c)===y?' new':''}${c.f?'':' nk'}" style="--c:var(--${tone(c)})" data-i="${esc(c.i)}" aria-pressed="false">${esc(c.n.split(' (')[0])}</button>`).join('')||'<small>None yet</small>'}</section>`}).join('')}</div></div>`).join('')}
+$('m').addEventListener('click',e=>{const b=e.target.closest('.co');if(!b)return;const c=CO.find(q=>q.i===b.dataset.i);$('m').querySelectorAll('[aria-pressed=true]').forEach(q=>q.setAttribute('aria-pressed',false));b.setAttribute('aria-pressed',true);pick=c.i;
+const r=c.rs.filter(q=>q.s!=='reported').slice(-1)[0],k=c.re.filter(q=>!q.o).slice(-1)[0]||c.re.slice(-1)[0],s=c.sb;
+$('d').innerHTML=`<p><b>${esc(c.n)}</b>${c.f?`, founded ${c.f.slice(0,4)}`:''}${c.ls?`, in this business since ${c.ls.slice(0,4)}`:''}${c.c?', '+esc(c.c):''}${c.e?`, ended as an independent company ${c.e.slice(0,4)}`:''}</p><p>${esc(c.p)}</p>${s?`<p><b>${c.t==='acquisition_pending'?'Sale agreed with':s.k==='license_and_hire'?'Team hired by':'Bought by'} ${esc(s.b)}</b>, ${s.d.slice(0,4)}${c.t==='acquisition_pending'?', not closed':''}.</p>`:''}`+(c.r?`<p>Announced funding in our file: ${usd(c.r)}. Newest round: ${esc(r.n)}, ${r.d.slice(0,4)}${r.v?', at '+usd(r.v):''}.</p>`:'')+(k?`<p>Newest revenue figure: ${k.a?esc(k.q)+' '+usd(k.a):esc(k.q)}, ${({recognized:'recognized revenue',run_rate:'run rate',bookings:'bookings',forecast:'forecast',not_stated:'kind not stated'})[k.t]}, ${esc(k.p)}, said by ${esc(k.w)}, grade ${k.g}.</p>`:'')+`<p><a href="${esc(c.u)}">Source of the row</a>, grade ${c.gr}${c.pg?` · <a href="${esc(c.pg)}">Our deep dive</a>`:''}</p>`});
+for(const k in S)$(k).addEventListener('input',e=>{S[k]=k==='y'?+e.target.value:e.target.value;draw()});draw();
+</script>
+</body>
+</html>

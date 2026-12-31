@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Who owns SGLang</title>
+<desc id="d">SGLang belongs to the charity LMSYS, which had an income of 0.9 million dollars in 2025. Its eight officers include both founders of RadixArk, which raised 100 million, very likely a third person from there, and Lianmin Zheng, who works at Meta. Nine companies form a consortium that advises on the roadmap.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="372" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The engine belongs to a charity that took in $0.9 million in 2025</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Who owns SGLang, who decides, and who pays. The numbers at the arrows: officers of the charity</text>
+<rect x="380.0" y="84.0" width="200.0" height="58.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="480.0" y="108.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="700" >SGLang</text>
+<text x="480.0" y="128.6" font-size="12.5" fill="#555555" text-anchor="middle" >free to use, Apache license</text>
+<rect x="330.0" y="196.0" width="300.0" height="74.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="480.0" y="227.6" font-size="15" fill="#191919" text-anchor="middle" font-weight="700" >LMSYS, a charity</text>
+<text x="480.0" y="248.0" font-size="12.5" fill="#555555" text-anchor="middle" >owns SGLang; income of 2025: $0.9 million</text>
+<path d="M480.0,194.0 L480.0,146.0" fill="none" stroke="#555555" stroke-width="2" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="492.0" y="174.0" font-size="12.5" fill="#555555" text-anchor="start" >owns</text>
+<rect x="28.0" y="196.0" width="220.0" height="74.0" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="138.0" y="219.4" font-size="15" fill="#191919" text-anchor="middle" font-weight="700" >RadixArk</text>
+<text x="138.0" y="239.8" font-size="12.5" fill="#555555" text-anchor="middle" >raised $100 million; 9 of 18</text>
+<text x="138.0" y="256.2" font-size="12.5" fill="#555555" text-anchor="middle" >people who drive merges</text>
+<path d="M250.0,233.0 L326.0,233.0" fill="none" stroke="#555555" stroke-width="2" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="288.0" y="222.0" font-size="12" fill="#555555" text-anchor="middle" >2 or 3 of 8</text>
+<rect x="712.0" y="196.0" width="220.0" height="74.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="822.0" y="219.4" font-size="15" fill="#191919" text-anchor="middle" font-weight="700" >Meta</text>
+<text x="822.0" y="239.8" font-size="12.5" fill="#555555" text-anchor="middle" >employs the co-lead; 4 of 18 who</text>
+<text x="822.0" y="256.2" font-size="12.5" fill="#555555" text-anchor="middle" >drive merges</text>
+<path d="M710.0,233.0 L634.0,233.0" fill="none" stroke="#555555" stroke-width="2" stroke-linejoin="round" marker-end="url(#a555555)" />
+<text x="672.0" y="222.0" font-size="12" fill="#555555" text-anchor="middle" >1 of 8</text>
+<rect x="200.0" y="300.0" width="560.0" height="34.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="480.0" y="321.4" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Consortium of nine companies, RadixArk among them: gives advice</text>
+<text x="28.0" y="360.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: LMSYS, about page and tax data for 2025 (ProPublica); SGLang&#x27;s list of maintainers, 30 December 2026; consortium post, 12 November 2026.</text>
+</svg>

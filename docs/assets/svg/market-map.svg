@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 616" width="960" height="616" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Twelve kinds of company between a user and a chip</title>
+<desc id="d">What the user meets: 10. AI labs (14 of 19 stand alone), 3. Media inference (19 of 25 stand alone), 11. Local software (9 of 12 stand alone); Who picks the seller: 7. Routing (17 of 29 stand alone); Who runs the model: 1. Inference clouds (41 of 43 stand alone), 2. Serverless platforms (10 of 43 stand alone), 9. Large clouds (8 of 10 stand alone); Software that makes it faster: 4. Engine companies (9 of 11 stand alone), 5. Cache and memory (8 of 12 stand alone), 8. Compression (10 of 20 stand alone), 6. Compilers (11 of 23 stand alone); What it runs on: 12. Chip makers (21 of 26 stand alone)</desc>
+<defs></defs>
+<rect width="960" height="616" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Twelve kinds of company between a user and a chip</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Counts: companies in our database that stand alone today, out of all that we found.</text>
+<text x="28.0" y="119.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >What the user</text>
+<text x="28.0" y="136.8" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >meets</text>
+<rect x="168.0" y="80.0" width="248.0" height="88.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.5" ></rect>
+<text x="180.0" y="103.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >10. AI labs</text>
+<text x="180.0" y="122.0" font-size="11.5" fill="#555555" text-anchor="start" >14 of 19 stand alone</text>
+<text x="180.0" y="140.0" font-size="11.5" fill="#555555" text-anchor="start" >OpenAI, Anthropic, Google, DeepSeek</text>
+<rect x="426.0" y="80.0" width="248.0" height="88.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.5" ></rect>
+<text x="438.0" y="103.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >3. Media inference</text>
+<text x="438.0" y="122.0" font-size="11.5" fill="#555555" text-anchor="start" >19 of 25 stand alone</text>
+<text x="438.0" y="140.0" font-size="11.5" fill="#555555" text-anchor="start" >fal, Runware, Runway, ElevenLabs</text>
+<rect x="684.0" y="80.0" width="248.0" height="88.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.5" ></rect>
+<text x="696.0" y="103.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >11. Local software</text>
+<text x="696.0" y="122.0" font-size="11.5" fill="#555555" text-anchor="start" >9 of 12 stand alone</text>
+<text x="696.0" y="140.0" font-size="11.5" fill="#555555" text-anchor="start" >Ollama, LM Studio, Argmax</text>
+<text x="28.0" y="219.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Who picks the</text>
+<text x="28.0" y="236.8" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >seller</text>
+<rect x="168.0" y="180.0" width="764.0" height="88.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.5" ></rect>
+<text x="180.0" y="203.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >7. Routing</text>
+<text x="180.0" y="222.0" font-size="11.5" fill="#555555" text-anchor="start" >17 of 29 stand alone</text>
+<text x="180.0" y="240.0" font-size="11.5" fill="#555555" text-anchor="start" >OpenRouter, LiteLLM, Hugging Face, LangChain, Anyscale</text>
+<text x="28.0" y="319.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Who runs the</text>
+<text x="28.0" y="336.8" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >model</text>
+<rect x="168.0" y="280.0" width="248.0" height="88.0" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.5" ></rect>
+<text x="180.0" y="303.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >1. Inference clouds</text>
+<text x="180.0" y="322.0" font-size="11.5" fill="#555555" text-anchor="start" >41 of 43 stand alone</text>
+<text x="180.0" y="340.0" font-size="11.5" fill="#555555" text-anchor="start" >Baseten, Fireworks, Together, DeepInfra</text>
+<rect x="426.0" y="280.0" width="248.0" height="88.0" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.5" ></rect>
+<text x="438.0" y="303.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >2. Serverless platforms</text>
+<text x="438.0" y="322.0" font-size="11.5" fill="#555555" text-anchor="start" >10 of 43 stand alone</text>
+<text x="438.0" y="340.0" font-size="11.5" fill="#555555" text-anchor="start" >Modal, Runpod, E2B, Daytona</text>
+<rect x="684.0" y="280.0" width="248.0" height="88.0" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.5" ></rect>
+<text x="696.0" y="303.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >9. Large clouds</text>
+<text x="696.0" y="322.0" font-size="11.5" fill="#555555" text-anchor="start" >8 of 10 stand alone</text>
+<text x="696.0" y="340.0" font-size="11.5" fill="#555555" text-anchor="start" >AWS, Google Cloud, Microsoft, Alibaba</text>
+<text x="28.0" y="419.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Software that</text>
+<text x="28.0" y="436.8" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >makes it faster</text>
+<rect x="168.0" y="380.0" width="183.5" height="88.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<text x="180.0" y="403.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >4. Engine companies</text>
+<text x="180.0" y="422.0" font-size="11.5" fill="#555555" text-anchor="start" >9 of 11 stand alone</text>
+<text x="180.0" y="440.0" font-size="11.5" fill="#555555" text-anchor="start" >Inferact, RadixArk, Red Hat</text>
+<rect x="361.5" y="380.0" width="183.5" height="88.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<text x="373.5" y="403.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >5. Cache and memory</text>
+<text x="373.5" y="422.0" font-size="11.5" fill="#555555" text-anchor="start" >8 of 12 stand alone</text>
+<text x="373.5" y="440.0" font-size="11.5" fill="#555555" text-anchor="start" >Tensormesh, VAST, WEKA</text>
+<rect x="555.0" y="380.0" width="183.5" height="88.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<text x="567.0" y="403.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >8. Compression</text>
+<text x="567.0" y="422.0" font-size="11.5" fill="#555555" text-anchor="start" >10 of 20 stand alone</text>
+<text x="567.0" y="440.0" font-size="11.5" fill="#555555" text-anchor="start" >Multiverse, Nota, Unsloth</text>
+<rect x="748.5" y="380.0" width="183.5" height="88.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<text x="760.5" y="403.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >6. Compilers</text>
+<text x="760.5" y="422.0" font-size="11.5" fill="#555555" text-anchor="start" >11 of 23 stand alone</text>
+<text x="760.5" y="440.0" font-size="11.5" fill="#555555" text-anchor="start" >Gimlet, Wafer, Luminal</text>
+<text x="28.0" y="528.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >What it runs on</text>
+<rect x="168.0" y="480.0" width="764.0" height="88.0" rx="8" fill="#dcf5ef" stroke="#00b894" stroke-width="1.5" ></rect>
+<text x="180.0" y="503.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >12. Chip makers</text>
+<text x="180.0" y="522.0" font-size="11.5" fill="#555555" text-anchor="start" >21 of 26 stand alone</text>
+<text x="180.0" y="540.0" font-size="11.5" fill="#555555" text-anchor="start" >AMD, Google, Huawei, Cerebras, Qualcomm; NVIDIA is counted with the engine companies</text>
+<text x="28.0" y="604.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/companies.csv, 30 December 2026. Rows from the user at the top to the chip at the bottom; the place of each group is our reading.</text>
+</svg>

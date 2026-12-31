@@ -5,6 +5,7 @@ import io
 import re
 import sys
 import os
+from html import escape
 from pathlib import Path
 
 import matplotlib
@@ -60,7 +61,7 @@ def figure(title, sub="", w=9.6, h=5.0, top=.80, bottom=.17, left=.09, right=.96
 
 def save(fig, rel, source, title, desc):
     """Save as SVG with a source line, a <title> and a <desc> for screen readers. Fails if text is clipped or overlaps."""
-    desc = desc.replace("\\$", "$")         # the backslash is for matplotlib only
+    title, desc = (escape(x.replace("\\$", "$"), quote=False) for x in (title, desc))         # the backslash is for matplotlib only; a bare & breaks the file
     fig.set_dpi(72)                          # one pixel is one point, as in the saved file
     W, H = fig.get_size_inches() * 72
     src = fig.text(.03, .02, "", fontsize=8, color=C.INK3, va="bottom", linespacing=1.35)
@@ -82,7 +83,8 @@ def save(fig, rel, source, title, desc):
         fig.draw(rd)
     fig_level = {id(t) for t in fig.texts}
     boxes, hidden, ticks = [], set(), set()
-    for ax in fig.axes:                      # ticks beyond the axis limits exist as objects but are not drawn
+    for ax in fig.axes:                      # ticks beyond the axis limits exist as objects but are not drawn. Panel titles are cut at the border like tick labels
+        ticks |= {id(x) for x in (ax.title, ax._left_title, ax._right_title)}
         for axis, lim in ((ax.xaxis, ax.get_xlim()), (ax.yaxis, ax.get_ylim())):
             lo, hi = sorted(lim)
             hidden |= {id(x) for k in axis.get_major_ticks() if not lo - 1e-9 <= k.get_loc() <= hi + 1e-9 for x in (k.label1, k.label2)}

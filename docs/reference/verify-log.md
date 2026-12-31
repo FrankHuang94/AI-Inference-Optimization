@@ -2,6 +2,68 @@
 
 What we could not confirm, what conflicts, and what could not be opened. Newest session first.
 
+## Session 8, 30 and 31 December 2026
+
+Covers the history of the industry (4.0), the market map (4.1), the database (4.2) and eight company pages (4.3.2 to 4.3.9).
+
+### Claims used on a page with a caution
+
+| Page | Claim | Problem | How the page handles it |
+|---|---|---|---|
+| 4.0 | 70 of 172 firms have left | We searched for leavers. 79 of 170 founding years rest on directories or the press; for Tile-AI and Systalyze we found none that a source states, and for Chutes only the start of the service | "No survival rate", in the short version, the text and the pictures; the grade of each year stands in `data/calc/company_life.csv` |
+| 4.0 | 2023 is the largest class | Young firms are unknown until they raise money | "Whether 2023 was the peak we do not know"; the school Y Combinator is named as a check |
+| 4.0 | Sale price divided by money raised | Prices are of different kinds, sums of rounds are often incomplete, three deals are open | "Read this as an order" |
+| 4.0 | Which idea made or removed which business | Few firms said so themselves | The data file marks the company's word and our reading, row by row |
+| 4.0 | Money by year | Rounds with a published amount only; some are promises | "At least"; the rule stands in `scripts/calc/industry.py` |
+| 4.1 | Margins | 18 lines in five groups, from filings, releases and estimates that are cut differently | "Do not rank single bars"; estimates and leaks are pale |
+| 4.1 | A shelf for notes pays from 5 to 50 uses a month | Our model from one test and two list prices | Called an example of ours, with the inputs |
+| 4.1 | Risk of becoming a commodity | Judgment | Said beside the table |
+| 4.1 | Margins of Anthropic and OpenAI | One from a filing, one leaked, and not of one kind | "Must not be ranked" |
+| 4.1 | Which engine a lab runs | From papers, filings and job advertisements; for Google no description was found | A grade for each in `data/calc/lab_engines.csv` |
+| 4.3.x | Nine advantage scores for each company | Judgment | One written rule, facts for and against in `data/calc/advantage_scores.csv` |
+| 4.3.x | Ranks for speed and cost | Our count from a table by Artificial Analysis on one day; the site's terms forbid copying its table | Only our ranks are stored |
+| 4.3.x | Notices on status pages | Each company decides what it reports | Said wherever a count is used |
+| 4.3.4 | Kimi K2.6, 2.0 to 2.2 times | Read by us from Modal's chart, within about 2% | Said in the source line |
+| 4.3.4 | Who else its customers use | From a catalog that copies companies' supplier lists | Grade C |
+| 4.3.5 | Series F, and revenue above $800M | Press relaying Bloomberg; the revenue from an unnamed person | Grade E |
+| 4.3.5 | What fal earns on a resold model | Nobody says how it is booked | Said on the page |
+| 4.3.6 | The split of an agent's bill | Our calculation from a rival's test; $0.24 is not explained | Shown as "not explained" |
+| 4.3.6 | Place by price | One marketplace, one evening, one kind of turn | Rule in the picture |
+| 4.3.7 | A robot's name on half of all changes | Explained by us from one change of October 2026 | The change is linked |
+| 4.3.8 | Has begun to charge for hosting | One unnamed person, January 2026 | Grade E |
+| 4.3.8 | Share of SGLang's changes | 2%, 23% or 34%, by three rules | All three stand on the page |
+| 4.3.9 | A swarm of agents, 3.4 or 3.7 times, and at least 1.10 | Two sellers' test, replayed at ten times the real speed; the chip's own cache was off; the new method ran out of requests | Counted again by us; the figures and the conditions stand on the page |
+| 4.3.9 | How many sellers give no discount on cached text | 12 of 17 sellers of one model *list* none; some may give one without saying so | "List no discount" |
+| 4.3.1 | About 50 commits to Dynamo | 44 of them come from one engineer with a private address; that this person still works there we could not check | Said in the table |
+
+### Conflicts between sources
+
+- **DeepInfra's Series B:** $107M by the company, $71.5M in shares by Forge. The page prints both.
+- **Founding years:** ten firms have two years in public sources (MiniMax, MatX, Enfabrica, Brium, Not Diamond, Prime Intellect, Novita AI, Mirai, Sail Research, Nunchux). We use one and name the other in `data/calc/company_life.csv`.
+- **DeepInfra's main engine:** vLLM in a post of 29 June 2026, TensorRT-LLM in a post of 30 June. Both stand on the page.
+- **DeepInfra in Toronto:** new inference capacity (July) against "all inference in the United States" (December).
+- **Modal in February 2026:** $50M by the press, $60M already in September 2025 by its chief executive.
+- **fal's first product:** "paying customers" (2025) against "not a single dollar" (2026), both by the founders.
+- **fal's revenue in October 2025:** above $100M by a founder, $200M by the press.
+- **Who ended the sale of Anyscale:** "mutually agreed" (Nscale), "we've decided to walk away" (Anyscale), Nscale short of cash (press).
+- **OpenRouter's price:** $7.5B, over $7B or over $8B, by three papers. Stripe names none.
+- **Portkey:** about $140M when agreed, $117M booked.
+- **SiliconFlow's round of June 2026:** the press added several rounds to $294M. The prospectus shows 740 million yuan.
+- **Pliops:** the filing of Astera Labs gives the price without the name, a trade site gives the name.
+- **The Series G of Baseten** has two values, $26B and $30B, for two parts of the money.
+
+### Could not open
+
+The Information, Bloomberg, the Financial Times and Business Wire (read through others, graded E); GeekWire, HPCwire, Axios, Forbes; Dealroom; posts on X; the full prospectuses of Anthropic and Nscale (too large for the page reader); the price pages of Picovoice and Azure; the sites of Predibase, Clarifai, Mystic and CentML; GitHub's web pages. The web archive cannot be reached from here.
+
+### Not found
+
+Margin or profit of Baseten, Fireworks, Together, Modal, fal or DeepInfra. Any revenue figure of Inferact, RadixArk or Tensormesh. A price list of RadixArk. A named end customer of Tensormesh. The split between fal's own and resold models. The number of chips at any of the eight firms. An outside test of Modal's fast start of a GPU. A named customer who left Modal, fal or DeepInfra. A dollar price for 59 of the 79 sales on page 4.0. The bankruptcy of a company that mainly sells tokens. Inference revenue of any large cloud.
+
+### Links
+
+One helper wanted to test all outside links of the new rows at once. This session's permission system refused that command, and nobody ran it another way. The links were opened one by one while facts were checked, and compared offline with saved pages. `make check-external` has not been run in Session 8.
+
 ## Session 7, 30 December 2026
 
 Covers the layer chapters (3.8 to 3.14), the comparison (3.15), measuring (3.16), hardware (3.18) and the framework cases (3.19).
@@ -67,7 +129,7 @@ Covers the history of the engines (3.0), the deep dives 3.2 to 3.7 and the tiny 
 | 3.0 | Ten versions of vLLM on one chip | Small old model, number format not stated; two of the authors' reasons do not fit the tagged code | Grade C; their reasons are not repeated |
 | 3.0 | The start of DeepSeek's private engine | "Over a year" before April 2025 | "By April 2024" |
 | 3.0 | Why SGLang's downloads reached 507 million | One tool, 36 versions, 12.4 million times each; nobody explained it | "In our reading" |
-| 3.2 | RadixArk's share of the commits | 3% or 22%, depending on how private addresses are matched | The range is printed |
+| 3.2 | RadixArk's share of the commits | 2%, 23% or 34%, depending on how private addresses are matched | The range is printed |
 | 3.2 | Meta saves more than half of its chips | No conditions | Grade D |
 | 3.2 | InferenceX pairs | Dates and recipes differ inside a pair | Three readings for each pair, and a caution |
 | 3.3 | Why NVIDIA deleted the compiler path and why NIM moved to vLLM | No reason published | Said on the page; our reading is marked |
@@ -98,7 +160,7 @@ GitHub's web pages (issues, pull requests, release pages); NVIDIA's bulletin pag
 
 ### Not found
 
-A reason for the end of Dynamo's cache manager, of SGLang's queue order, of NVIDIA's compiler path, or of FasterTransformer, TorchServe and DeepSpeed-MII. Revenue of RadixArk, Tensormesh, or for llm-d and Dynamo. A survey of companies by engine. An outside test of LMCache's new server, of llm-d against Dynamo with repeated prompts and equal engine builds, or of Dynamo on AMD chips.
+A reason for the end of Dynamo's cache manager, of SGLang's queue order, of NVIDIA's compiler path, or of FasterTransformer, TorchServe and DeepSpeed-MII. Revenue of RadixArk, Tensormesh, or for llm-d and Dynamo. A survey of companies by engine. (An outside test of LMCache's new server was missing until Session 8 found two, now on page 3.6.) An outside test of llm-d against Dynamo with repeated prompts and equal engine builds, or of Dynamo on AMD chips.
 
 ## Session 5, 30 December 2026
 

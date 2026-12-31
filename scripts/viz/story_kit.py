@@ -15,8 +15,8 @@ def two_panels(rel, title, sub, desc, left, right, source, h=390):
     s.source(source); s.save(rel)
 
 
-def near_misses(rel, title, sub, desc, rows, source, heads=("When", "Who", "What they had", "What was missing, or made it work"), cols=(92, 214, 300, 298), last=True):
-    """rows of four texts. With last=True the final row is the one that made it, in green; the others are neutral."""
+def near_misses(rel, title, sub, desc, rows, source, heads=("When", "Who", "What they had", "What was missing, or made it work"), cols=(92, 214, 300, 298), last=True, strong=True):
+    """rows of four texts. With last=True the final row is the one that made it, in green; the others are neutral. strong=False: no column is stressed."""
     size = 12.5; xs = [28]
     for w in cols[:-1]:
         xs.append(xs[-1] + w)
@@ -29,7 +29,7 @@ def near_misses(rel, title, sub, desc, rows, source, heads=("When", "Who", "What
         win = last and k == len(rows) - 1
         s.rect(28, y, sum(cols), h, C.TINT[C.GOOD] if win else C.PANEL, C.GOOD if win else C.GRID, 1.4)
         for i, (x, w, t) in enumerate(zip(xs, cols, r)):
-            s.text(x + 10, y + 21, ("✓ " if win and i == 3 else "") + t, size, C.INK if i < 2 or win else C.INK2, i == 1, maxw=w - 18)
+            s.text(x + 10, y + 21, ("✓ " if win and i == 3 else "") + t, size, C.INK if i < 2 or win or not strong else C.INK2, i == 1 and strong, maxw=w - 18)
         y += h + 6
     s.source(source); s.save(rel)
 

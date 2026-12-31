@@ -35,6 +35,28 @@ Model · hardware and chip count · software version · precision · input and o
 9. **Framework facts have a version.** Code links use the commit pinned in `data/frameworks.csv`.
 10. **Anything unverified is marked `[VERIFY]`** and listed in the [verification log](verify-log.md).
 
+## The advantage test on company pages
+
+Every company deep dive scores nine factors from 0 to 5 by the same rule. The scores are this repo's judgment. The facts for and against each one are in `data/calc/advantage_scores.csv`. The score is for what the company itself sells. In general: 0 none, 1 weak, 2 some, 3 clear but copyable, 4 strong, 5 hard to copy with proof. In detail:
+
+| Factor | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Speed or cost lead | Mostly in the back half of independent ranks, or no outside test of the speed or cost of what the company itself sells | Near the front with some products, in the middle or behind with others | In the front third with most measured products | First or second with most of them | The same for a year or longer |
+| Workflow lock-in | A standard interface and nothing else | A broad product on standard interfaces | Customers write code for it that must be rewritten to leave | It also holds data or state that is hard to move | Customers who tried to leave and came back, on record |
+| Influence over open source | Uses it | Owns a small tool, sends changes regularly, or helps to maintain a library of others | Owns or leads a widely used library, or is among the main writers of an engine | Leads one of the main engines | Leads it and controls its name and most of the votes |
+| Access to chips | The customer brings them | Rents from a few sellers | Rents from many with long orders, or owns a small fleet | Owns a large fleet, or has first call on supply | Builds its own chips, or data centers on a large scale |
+| Customer relationships | Anonymous use | Logos and praise, or cases whose numbers only the seller gives | Cases from real use with numbers that a customer gives, too | Customers speak for themselves, and its engineers build with them | Contracts over years, or retention, shown in a filing |
+| Proprietary workload data | None, or only counts of what sells | Improves its product with what it sees in customers' requests, within limits | The same, with a gain that outsiders have measured | Rivals cannot get like data | That lead has lasted a year or longer |
+| Talent | Few known names | A solid team | A strong team in a small market where people move | Main authors of methods or tools for running models that the whole field uses work there | They stayed for years while rivals tried to hire them |
+| Neutrality across chips and models | One chip and one family of models | One chip maker, few models | Any open model on many clouds, in practice one chip maker | Several chip makers in production | Any chip and any model, confirmed by customers |
+| Access to capital | Under $50M raised | $50M to $500M | More than $500M, but rivals can match it | A profitable business or a strong parent pays | The balance sheet of a very large company |
+
+Some additions. For the speed or cost lead we count the ranks for speed and the ranks for cost apart, and the better of the two decides. A fast tier counts as a product of its own. If only a side business has been measured, that counts, and the page says so. Good results of a free engine are no lead for the company behind it, because every rival can use the engine. In the same way, chips on which only the free engine runs do not count for the neutrality of the company behind it. Customer relationships lose one point if well-known customers left after trouble in the last year, or if a neutral source reports a group of unhappy ones. A factor for which we found no evidence gets the lower of two possible scores.
+
+The verdict follows from the evidence and not from the sum. Paying customers prove that a product works, not that it leads. A service with a large public run rate counts as proven to work even without an outside test. **Durable:** rivals have tried for a year or more and failed. **Temporary:** the strengths are real and can be copied. **Unproven:** the company is too young, or its main claim has no outside evidence.
+
+**Do not add the scores up.** The factors favor different kinds of firms. Engine companies do well on open source by their nature and badly on chips. Hosts with a public price list are measured more often than others. Two companies with the same sum can be very different.
+
 ## Sources to avoid
 
 Ranking sites, generated comparison pages and SEO blogs may supply a name to look up, never a fact. Quotes stay under 15 words and carry a link.

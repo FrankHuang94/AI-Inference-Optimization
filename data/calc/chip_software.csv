@@ -1,0 +1,23 @@
+maker,reach,sells,note,source_url,evidence
+NVIDIA,main code,"Chips, racks; software mostly free",Also its own engine and router,https://github.com/vllm-project/vllm,A
+AMD,main code,Chips,,https://github.com/vllm-project/vllm,A
+Intel,main code,Chips,Its Gaudi chips use a plug-in,https://github.com/vllm-project/vllm-gaudi,A
+Google,plug-in,"Rented TPUs, whole systems since 2026",,https://github.com/vllm-project/vllm-torchtpu,A
+Huawei,plug-in,"Chips, racks, cloud",Has an engine of its own as well,https://github.com/vllm-project/vllm-ascend,A
+Qualcomm,plug-in,"Cards, racks, custom chips",Owns Modular since July 2026,https://github.com/qualcomm/vllm-qaic,A
+Moore Threads,plug-in,Chips and clusters,,https://github.com/MooreThreads/vllm_musa,A
+Tenstorrent,plug-in,"Cards, designs",,https://github.com/tenstorrent/vllm-tt-plugin,A
+Rebellions,plug-in,"Cards, racks",,https://pypi.org/project/vllm-rbln/,A
+Cambricon,plug-in,Cards,Two changes in public,https://github.com/Cambricon/vllm-mlu,A
+Axelera AI,plug-in,Small cards,Marked experimental,https://github.com/axelera-ai-hub/vllm-axelera,A
+FuriosaAI,own engine,"Cards, servers",Understands vLLM's interface,https://developer.furiosa.ai/latest/en/furiosa_llm/intro.html,B
+Cerebras,own engine,Mostly tokens from its own cloud,67% of revenue in the third quarter of 2026,https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073366/cbrsannouncesfinancialresu.htm,A
+SambaNova,own engine,"Cloud, racks",,https://sambanova.ai/,D
+Etched,own engine,Racks,First rack to Jane Street in August 2026,https://www.etched.com/progress/from-zero-to-one,D
+Positron AI,own engine,Racks,,https://www.positron.ai/,D
+Groq,left,Tokens; its old technology is licensed to NVIDIA,,https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud,D
+Graphcore,left,Engineering for its owner SoftBank,,https://find-and-update.company-information.service.gov.uk/company/10185006/filing-history,A
+Untether AI,left,Bankrupt in October 2025,,https://betakit.com/untether-ai-files-for-bankruptcy-following-amd-acquihire/,E
+Hailo,left,Sold to Microchip in September 2026,,https://finance.yahoo.com/technology/ai/articles/microchip-mchp-closes-hailo-deal-225731812.html,E
+Taalas,left,Sold to AMD in November 2026 for $2.9B,,https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000191/amd-20260926.htm,A
+Biren,no public code,Chips and clusters,Says that its software works with vLLM and SGLang; we found no public code,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091700530.pdf,A

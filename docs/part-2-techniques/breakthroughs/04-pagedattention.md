@@ -70,7 +70,7 @@ Eleven days after the launch, Hugging Face built it into its own server. NVIDIA 
 
 For three years, hardly anyone at the project. The first money was a grant from the investor a16z in August 2023, explicitly not an investment. The code began its move to a foundation in July 2024 and joined the PyTorch Foundation in May 2025, so no company owns it. Red Hat bought Neural Magic, a company with many vLLM developers, in January 2025.
 
-In January 2026 several creators founded **Inferact** and raised $150 million, with a16z among the leaders. [Page 3.1](../../part-3-frameworks/deep-dives/3.01-vllm.md) tells who controls the project today.
+Several creators founded **Inferact** in November 2025. In January 2026 it raised $150 million, with a16z among the leaders. [Page 3.1](../../part-3-frameworks/deep-dives/3.01-vllm.md) tells who controls the project today.
 
 ## What replaced or improved it
 

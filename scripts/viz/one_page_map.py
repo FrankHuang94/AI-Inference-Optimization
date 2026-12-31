@@ -41,7 +41,7 @@ def crowd():
     co = K.rows("companies.csv"); n = Counter(GROUP[c["group"]][0] for c in co); assert sum(n.values()) == len(co)
     gone = Counter(GROUP[c["group"]][0] for c in co if c["status"] in ("acquired", "closed", "acquisition_pending", "license_and_hire", "subsidiary"))
     order = [k for k, _ in n.most_common()]
-    fig, ax = K.figure("Most companies crowd into one layer: selling the service", f"Companies in this repo's database today, by layer. {len(co)} so far, of about 150 planned.", h=4.7, left=.27, bottom=.15, right=.95, top=.76)
+    fig, ax = K.figure("Most companies crowd into one layer: selling the service", f"The {len(co)} companies in this repo's database, by layer", h=4.7, left=.27, bottom=.15, right=.95, top=.76)
     for i, k in enumerate(order[::-1]):
         a, g = n[k] - gone[k], gone[k]
         ax.barh(i, a, height=.56, color=C.INK2); ax.barh(i, g, left=a, height=.56, color=C.WAIT); ax.text(n[k] + .3, i, str(n[k]), va="center", fontweight="bold")
@@ -77,7 +77,7 @@ def routes():
     s = SVG(960, 330, "Four ways to read this repo", "Four routes: understand the basics, understand a technique, judge a company, and check a claim.")
     s.heading("Four ways in, depending on your question", "Pages marked with a circle are still planned")
     r = [("How does it work?", ["0.2 One request", "1.1 Read and write", "1.3 The KV cache", "1.4 Batching"], C.INK2), ("How did it get cheap?", ["2.0 The history", "2.7 Speculative decoding", "DeepSeek case study", "○ 5.2 Prices over time"], C.INK2),
-         ("Who has an advantage?", ["3.1 vLLM", "Baseten", "○ 4.1 Market map", "○ 6.1 Which layer wins"], C.INK2), ("Can I trust a number?", ["0.3 Reading a claim", "Evidence rules", "Verification log", "Audit of older notes"], C.INK2)]
+         ("Who has an advantage?", ["3.1 vLLM", "Baseten", "4.1 Market map", "○ 6.1 Which layer wins"], C.INK2), ("Can I trust a number?", ["0.3 Reading a claim", "Evidence rules", "Verification log", "Audit of older notes"], C.INK2)]
     for i, (t, ps, c) in enumerate(r):
         x = 28 + i * 230
         s.rect(x, 84, 214, 206, C.TINT.get(c, C.PANEL), c, 1.5); s.text(x + 16, 112, t, 14.5, bold=True, maxw=186)

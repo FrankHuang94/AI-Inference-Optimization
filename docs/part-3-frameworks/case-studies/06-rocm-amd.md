@@ -9,7 +9,7 @@
 - **The answer depends on NVIDIA's year.** Against the B300 of 2025 it is 0.70, and against the rack of 2025 it is 0.46 for each chip. Against the rack of 2026 it is 0.07. The tester calls those results a preview, and for only two of the nine models can others get NVIDIA's software.
 - **The gap opens with every new model. In seven of the fourteen cases that we followed it closed again.** The first took 52 days in April 2026, the quickest 15 in October and December. The other seven never got there while they were tested.
 - **Machines for testing were too few.** AMD's best-known critic calls this one of the major risks for its software, and does not blame the engineers.
-- *Conflict note.* Anthropic, which makes Claude, already runs on the MI355X that this page measures. In July 2026 it agreed to deploy up to two gigawatts of AMD's next chips. AMD committed to invest up to $5 billion in Anthropic, and Claude helps to write AMD's software. The coding sessions in the tests are recorded from Claude Code. Claude also wrote this page.
+- *Conflict note.* Anthropic, which makes Claude, already runs on the MI355X that this page measures. In July 2026 it agreed to deploy up to two gigawatts of AMD's next chips. AMD committed to invest up to $5 billion in Anthropic. In November it was one of seven companies that together [bought $26.0 billion](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) of Anthropic's shares, and so was NVIDIA. Claude helps to write AMD's software. The coding sessions in the tests are recorded from Claude Code. Claude also wrote this page.
 
 ## The organization and its workload
 
@@ -152,7 +152,7 @@ The nearest semiconductor comparison is yield. Each new product starts low, and 
 
 ## Sources
 
-- [B] InferenceX, results from September 2025 to December 2026, read by us; `data/calc/amd_*.csv`. <https://inferencex.semianalysis.com>
+- [B] InferenceX, results from September 2025 to December 2026, read by us; `data/calc/amd_*.csv`, the middle for each month in `amd_median.csv`. <https://inferencex.semianalysis.com>
 - [A] vLLM source code and test settings; counts in `data/calc/amd_tests.csv`
 - [C] SemiAnalysis (2024-12-22, 2025-04-23, 2026-02-16, 2026-07-25). <https://newsletter.semianalysis.com/p/can-amd-break-the-cuda-moat-amd-advancing>
 - [D] AMD (2026-07-22). Agreement with Anthropic. <https://ir.amd.com/news-events/press-releases/detail/1292>

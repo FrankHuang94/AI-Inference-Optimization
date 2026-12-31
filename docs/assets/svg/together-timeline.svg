@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 436" width="960" height="436" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">From idle university computers to a cloud of rented chips</title>
+<desc id="d">Timeline of Together AI from June 2022 to January 2027.</desc>
+<defs></defs>
+<rect width="960" height="436" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >From idle university computers to a cloud of rented chips</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: product or research. Orange: money or price. Violet: purchase or supplier. Red: something went wrong.</text>
+<path d="M34.0,92.0 L34.0,345.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="34.0" cy="91.0" r="6" fill="#555555" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Jun 2022</text>
+<text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Starts with a plan to pool idle GPUs</text>
+<circle cx="34.0" cy="137.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >17 Nov 2022</text>
+<text x="50.0" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Runs a Stanford test on idle university</text>
+<text x="50.0" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >GPUs</text>
+<circle cx="34.0" cy="200.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="205.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >17 Apr 2023</text>
+<text x="50.0" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >RedPajama, open training text</text>
+<circle cx="34.0" cy="247.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="252.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >14 Jul 2023</text>
+<text x="50.0" y="269.0" font-size="12.5" fill="#555555" text-anchor="start" >Sells access and clusters from data centers</text>
+<circle cx="34.0" cy="293.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="298.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >17 Jul 2023</text>
+<text x="50.0" y="315.5" font-size="12.5" fill="#555555" text-anchor="start" >Tri Dao, of FlashAttention, joins</text>
+<circle cx="34.0" cy="340.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="345.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >13 Nov 2023</text>
+<text x="50.0" y="362.0" font-size="12.5" fill="#555555" text-anchor="start" >Its engine goes on sale; a 70B model falls</text>
+<text x="50.0" y="378.5" font-size="12.5" fill="#555555" text-anchor="start" >from $3.00 to $0.90</text>
+<path d="M335.3,92.0 L335.3,345.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="335.3" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >18 Jul 2024</text>
+<text x="351.3" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >One model in three number formats</text>
+<circle cx="335.3" cy="137.5" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="142.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >12 Dec 2024</text>
+<text x="351.3" y="159.5" font-size="12.5" fill="#555555" text-anchor="start" >Buys CodeSandbox</text>
+<circle cx="335.3" cy="184.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="189.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >20 Feb 2025</text>
+<text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >Series B, $305M at $3.3B</text>
+<circle cx="335.3" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >10 Oct 2025</text>
+<text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >ATLAS, a guesser that learns from traffic</text>
+<circle cx="335.3" cy="277.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="282.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >6 Nov 2025</text>
+<text x="351.3" y="299.0" font-size="12.5" fill="#555555" text-anchor="start" >SemiAnalysis lowers its clusters from Gold</text>
+<text x="351.3" y="315.5" font-size="12.5" fill="#555555" text-anchor="start" >to Silver</text>
+<circle cx="335.3" cy="340.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="351.3" y="345.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >1 Jul 2026</text>
+<text x="351.3" y="362.0" font-size="12.5" fill="#555555" text-anchor="start" >Series C, $800M at $8.3B</text>
+<path d="M636.7,92.0 L636.7,345.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="636.7" cy="91.0" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >Aug 2026</text>
+<text x="652.7" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Chips from IBM, Larsen &amp; Toubro and</text>
+<text x="652.7" y="129.5" font-size="12.5" fill="#555555" text-anchor="start" >HUMAIN</text>
+<circle cx="636.7" cy="154.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="159.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >23 Sep 2026</text>
+<text x="652.7" y="176.0" font-size="12.5" fill="#555555" text-anchor="start" >Rating falls to Bronze</text>
+<circle cx="636.7" cy="200.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="205.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >4 Nov 2026</text>
+<text x="652.7" y="222.5" font-size="12.5" fill="#555555" text-anchor="start" >A compiler run by AI agents</text>
+<circle cx="636.7" cy="247.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="252.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >21 Nov 2026</text>
+<text x="652.7" y="269.0" font-size="12.5" fill="#555555" text-anchor="start" >Says that stored prompts were stolen</text>
+<circle cx="636.7" cy="293.5" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="298.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >3 Dec 2026</text>
+<text x="652.7" y="315.5" font-size="12.5" fill="#555555" text-anchor="start" >Renews old chips at a price 72% higher</text>
+<circle cx="636.7" cy="340.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="652.7" y="345.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >4 Jan 2027</text>
+<text x="652.7" y="362.0" font-size="12.5" fill="#555555" text-anchor="start" >Pictures and video leave the shared service</text>
+<text x="652.7" y="378.5" font-size="12.5" fill="#555555" text-anchor="start" >(planned)</text>
+<text x="28.0" y="424.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv and data/funding.csv; company posts, SemiAnalysis, a supplier&#x27;s SEC filing, 2022 to 2026.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 432" width="960" height="432" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The serving engine is open. The training software is not</title>
+<desc id="d">Private: training back end and sandbox service. Open source: SGLang, Miles, guessers. Rented: DigitalOcean with AMD chips, ScitiX with NVIDIA chips.</desc>
+<defs></defs>
+<rect width="960" height="432" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The serving engine is open. The training software is not</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Only parts that RadixArk has documented</text>
+<rect x="28.0" y="80.0" width="904.0" height="40.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="480.0" y="104.5" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Users quoted by name: Cognition, Reflection AI, AWS Kiro, Modal</text>
+<rect x="28.0" y="132.0" width="904.0" height="72.2" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<text x="44.0" y="164.1" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Private</text>
+<text x="44.0" y="182.1" font-size="12" fill="#555555" text-anchor="start" >own code</text>
+<rect x="182.0" y="144.0" width="366.5" height="48.2" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="365.2" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Training back end</text>
+<text x="365.2" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >uses 37% of a chip&#x27;s peak, by its own count</text>
+<rect x="557.5" y="144.0" width="366.5" height="48.2" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="740.8" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Sandbox service</text>
+<text x="740.8" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >built on an open project</text>
+<rect x="28.0" y="216.2" width="904.0" height="72.2" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.5" ></rect>
+<text x="44.0" y="248.3" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Open source</text>
+<text x="44.0" y="266.3" font-size="12" fill="#555555" text-anchor="start" >anyone can use it</text>
+<rect x="182.0" y="228.2" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="302.7" y="246.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >SGLang</text>
+<text x="302.7" y="265.9" font-size="12" fill="#555555" text-anchor="middle" >belongs to the charity LMSYS</text>
+<rect x="432.3" y="228.2" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="553.0" y="246.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Miles</text>
+<text x="553.0" y="265.9" font-size="12" fill="#555555" text-anchor="middle" >training; began as a copy of slime</text>
+<rect x="682.7" y="228.2" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="803.3" y="246.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Guessers, 4-bit models</text>
+<text x="803.3" y="265.9" font-size="12" fill="#555555" text-anchor="middle" >37 files on Hugging Face</text>
+<rect x="28.0" y="300.4" width="904.0" height="72.2" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.5" ></rect>
+<text x="44.0" y="332.5" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Rented</text>
+<text x="44.0" y="350.5" font-size="12" fill="#555555" text-anchor="start" >paid to others</text>
+<rect x="182.0" y="312.4" width="366.5" height="48.2" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="365.2" y="330.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >DigitalOcean</text>
+<text x="365.2" y="350.1" font-size="12" fill="#555555" text-anchor="middle" >AMD MI350X</text>
+<rect x="557.5" y="312.4" width="366.5" height="48.2" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="740.8" y="330.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >ScitiX</text>
+<text x="740.8" y="350.1" font-size="12" fill="#555555" text-anchor="middle" >NVIDIA B200, H200, H100</text>
+<text x="28.0" y="420.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: RadixArk posts, 2026; interview of 5 August 2026; DigitalOcean and ScitiX, 2026.</text>
+</svg>

@@ -116,7 +116,7 @@ The two agree within 3%. But the formula was measured on two chips and only proj
 
 In April 2025 OpenAI released GPT-4.1, trained to write only changed lines. The same post still recommended Predicted Outputs for full rewrites. In May, a year and a day after the famous post, Cursor added a [search-and-replace tool](https://cursor.com/changelog/0-50) and called it nearly twice as fast on a sample file. It came first to Anthropic's models. In April 2026 it wrote that each model now gets the editing format it was trained on. OpenAI will close the last models with Predicted Outputs on 14 January 2027.
 
-We could not confirm whether Cursor still runs the merging model. The last proof is from July 2025. Its own newer models use ordinary speculation.
+We could not confirm whether Cursor still runs the merging model. The last proof is from July 2025. Its own newer models use ordinary speculation. And the partnership is over: after a break-in at Fireworks, Cursor wrote in November 2026 that it had [moved all its traffic away](https://cursor.com/blog/security-incident-update).
 
 ## The lesson
 

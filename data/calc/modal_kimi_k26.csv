@@ -1,0 +1,5 @@
+users_at_once,before_tokens_per_s_per_user,after_tokens_per_s_per_user,before_million_tokens_per_min_per_gpu,after_million_tokens_per_min_per_gpu,source_url,note
+1,141,395,0.47,0.99,https://modal.com/blog/trillion-tokens-trillion-parameters,"Read from Modal's chart, within about 2%. Kimi K2.6 on four B200, about 100,000 tokens in and 500 out, SGLang"
+2,122,336,0.76,1.63,https://modal.com/blog/trillion-tokens-trillion-parameters,Read from Modal's chart
+4,89,250,1.13,2.49,https://modal.com/blog/trillion-tokens-trillion-parameters,Read from Modal's chart
+6,66,176,1.25,2.54,https://modal.com/blog/trillion-tokens-trillion-parameters,Read from Modal's chart

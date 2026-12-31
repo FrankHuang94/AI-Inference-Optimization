@@ -64,7 +64,7 @@ It did not remove the habit everywhere. Moonshot's own newest system ties each s
 
 ## Who made money
 
-![Four boxes. Moonshot served more users on the same chips. Approaching.AI, which two of the authors helped to start, raised over 1 billion yuan. Tensormesh raised 24.5 million dollars. Buyers pay little for cached text.](../../assets/svg/center-money.svg)
+![Four boxes. Moonshot served more users on the same chips. Approaching.AI, which two of the authors helped to start, raised over 1 billion yuan. Tensormesh raised 28.5 million dollars. Buyers pay little for cached text.](../../assets/svg/center-money.svg)
 
 **Figure 4. The idea earned money through a company that two of its authors helped to start.** Source: company statements, 2025 and 2026, grade D.
 

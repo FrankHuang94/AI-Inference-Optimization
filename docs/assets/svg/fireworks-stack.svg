@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 464" width="960" height="464" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">The engine is its own; the chips belong to others</title>
+<desc id="d">Private: FireAttention engine, FireOptimizer, Ultra-loop, Virtual Cloud and Nexus. Open source: PyTorch, FlashAttention-4, its cookbook and Eval Protocol. Rented: more than 20 suppliers, among them IREN, Era4, AWS, Oracle, Microsoft and TensorWave.</desc>
+<defs></defs>
+<rect width="960" height="464" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The engine is its own; the chips belong to others</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Only parts that Fireworks or a supplier has documented</text>
+<rect x="28.0" y="80.0" width="904.0" height="40.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="480.0" y="104.5" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Customers: GitHub, GitLab, Harvey, Vercel and others</text>
+<rect x="28.0" y="132.0" width="904.0" height="88.1" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<text x="44.0" y="172.1" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Private</text>
+<text x="44.0" y="190.1" font-size="12" fill="#555555" text-anchor="start" >own code</text>
+<rect x="182.0" y="144.0" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="271.4" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >FireAttention</text>
+<text x="271.4" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >serving engine and kernels,</text>
+<text x="271.4" y="197.6" font-size="12" fill="#555555" text-anchor="middle" >for NVIDIA and AMD</text>
+<rect x="369.8" y="144.0" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="459.1" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >FireOptimizer</text>
+<text x="459.1" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >picks number format,</text>
+<text x="459.1" y="197.6" font-size="12" fill="#555555" text-anchor="middle" >layout and guesser</text>
+<rect x="557.5" y="144.0" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="646.9" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Ultra-loop</text>
+<text x="646.9" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >AI agents that propose and</text>
+<text x="646.9" y="197.6" font-size="12" fill="#555555" text-anchor="middle" >test engine changes</text>
+<rect x="745.2" y="144.0" width="178.8" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="834.6" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Virtual Cloud, Nexus</text>
+<text x="834.6" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >places work over clouds;</text>
+<text x="834.6" y="197.6" font-size="12" fill="#555555" text-anchor="middle" >picks a model</text>
+<rect x="28.0" y="232.1" width="904.0" height="72.2" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.5" ></rect>
+<text x="44.0" y="264.2" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Open source</text>
+<text x="44.0" y="282.2" font-size="12" fill="#555555" text-anchor="start" >anyone can use it</text>
+<rect x="182.0" y="244.1" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="302.7" y="262.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >PyTorch</text>
+<text x="302.7" y="281.8" font-size="12" fill="#555555" text-anchor="middle" >in a build of its own</text>
+<rect x="432.3" y="244.1" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="553.0" y="262.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >FlashAttention-4</text>
+<text x="553.0" y="281.8" font-size="12" fill="#555555" text-anchor="middle" >base of the one kernel that it opened</text>
+<rect x="682.7" y="244.1" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="803.3" y="262.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Cookbook, Eval Protocol</text>
+<text x="803.3" y="281.8" font-size="12" fill="#555555" text-anchor="middle" >recipes and tests, its own projects</text>
+<rect x="28.0" y="316.3" width="904.0" height="88.5" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.5" ></rect>
+<text x="44.0" y="356.6" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Rented</text>
+<text x="44.0" y="374.6" font-size="12" fill="#555555" text-anchor="start" >paid to others</text>
+<rect x="182.0" y="328.3" width="178.8" height="64.5" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="271.4" y="346.7" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >More than 20</text>
+<text x="271.4" y="363.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >suppliers</text>
+<text x="271.4" y="382.3" font-size="12" fill="#555555" text-anchor="middle" >press, July 2026</text>
+<rect x="369.8" y="328.3" width="178.8" height="64.5" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="459.1" y="346.9" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >IREN, Era4</text>
+<text x="459.1" y="366.2" font-size="12" fill="#555555" text-anchor="middle" >contracts over several</text>
+<text x="459.1" y="382.1" font-size="12" fill="#555555" text-anchor="middle" >years</text>
+<rect x="557.5" y="328.3" width="178.8" height="64.5" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="646.9" y="346.7" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >AWS, Oracle,</text>
+<text x="646.9" y="363.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Microsoft</text>
+<text x="646.9" y="382.3" font-size="12" fill="#555555" text-anchor="middle" >named partners</text>
+<rect x="745.2" y="328.3" width="178.8" height="64.5" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="834.6" y="354.9" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >TensorWave</text>
+<text x="834.6" y="374.2" font-size="12" fill="#555555" text-anchor="middle" >AMD chips only</text>
+<text x="28.0" y="452.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Fireworks AI posts and documentation, 2024 to 2026; IREN filings, November 2025 and July 2026; CNBC, 16 July 2026.</text>
+</svg>

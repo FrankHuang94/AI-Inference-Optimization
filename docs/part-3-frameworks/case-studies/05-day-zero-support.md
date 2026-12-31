@@ -128,7 +128,7 @@ The nearest semiconductor comparison is a new product at a foundry. If it uses c
 
 ## Sources
 
-- [A] Git histories of vLLM, SGLang, TensorRT-LLM, llama.cpp and MLX-LM; Docker Hub. Counts in `data/calc/zero_days.csv`, `zero_types.csv` and `zero_correct.csv`
+- [A] Git histories of vLLM, SGLang, TensorRT-LLM, llama.cpp and MLX-LM; Docker Hub. Counts in `data/calc/zero_days.csv`, `zero_types.csv`, `zero_footprint.csv` and `zero_correct.csv`
 - [C] vLLM (2026-07-22). Kimi K3 preview. <https://vllm.ai/blog/2026-07-22-kimi-k3-preview>
 - [B] DeepSeek (2025-11-17). Note in the model card of V3.2-Exp. <https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp/blob/main/README.md>
 - [A] InferenceX, results for DeepSeek V4 Pro (2026). <https://inferencex.semianalysis.com>

@@ -30,7 +30,7 @@ def draw(p):
 
 
 r = Report("visuals")
-HELP = {"svgkit.py", "chartkit.py", "palette.py", "timeline.py", "story_kit.py", "engine_kit.py"}
+HELP = {"svgkit.py", "chartkit.py", "palette.py", "timeline.py", "story_kit.py", "engine_kit.py", "company_kit.py"}
 names = {}
 for p in sorted((ROOT / "scripts/viz").glob("*.py")):          # one picture, one script: a second script must not overwrite the first
     for f in set(re.findall(r'"((?:svg|charts|anim)/[\w.-]+\.svg)"', p.read_text(encoding="utf-8"))):

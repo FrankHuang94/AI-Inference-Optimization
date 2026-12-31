@@ -127,4 +127,15 @@ This repo was written by Claude, made by Anthropic, a large inference user that 
 - **Before you explain a difference between two results, look at the date and the model on both sides.** Trainium3 did not fall behind through its price. Its rival had new runs with a newer model.
 - **List what you left out.** A count such as "seven of thirteen" needs the rule and the cases that did not fit it.
 - **"Public" has two meanings.** A result can be public while the software behind it is not. Check the image name.
+- **Rivals get the same tests.** In Session 8 each company page had shown the outside test that suited its story. Print the same tests, ranks and counts on every page that compares firms, the bad results as well (`data/calc/outside_tests.csv`, `seller_ranks.csv`, `status_pages.csv`).
+- **Like evidence, like score.** Lay the facts for all companies side by side before you print a score.
+- **A reviewer's wording needs the source, too.** Several wrong sentences of Session 8 were word for word the proposals of the first review.
+- **Look up a missing value before you draw a conclusion around it.** 41 of 172 founding years were missing. With them 2023 became by far the largest class.
+- **Ask who runs the thing that was measured.** Five of the six fal offers in a neutral test were passed on to partners. And a test of a free engine is no test of the service that its makers sell.
+- **Give one seller's whole range.** "Once 72 points behind" had hidden 21 and 11.
+- **"Most" means more than half.** The largest group may be a quarter.
+- **A test with a fixed schedule has a ceiling.** If the faster side ran out of work, write "at least".
+- **No case study without a customer.** A test with a partner is a test.
+- **Private people stay out of the data,** also when a public court paper names them.
+- **Counts of our own tables go stale.** Tie them to the files in a test (`tests/test_companies.py`).
 - Add lasting feedback here after each review.
