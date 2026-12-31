@@ -106,6 +106,7 @@ The nearest semiconductor comparison is memory chips. Many factories make the sa
 - [OpenRouter](../deep-dives/openrouter.md), the shop in which the third round takes place
 - [DeepInfra](../deep-dives/deepinfra.md) and [Baseten, Fireworks and Together compared](../comparisons/01-baseten-fireworks-together.md)
 - [SiliconFlow](../deep-dives/siliconflow.md), a token seller with public books
+- [5.2 Prices over time](../../part-5-economics/5.2-prices.md)
 
 ## Sources
 

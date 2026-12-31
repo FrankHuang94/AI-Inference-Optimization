@@ -82,6 +82,7 @@ The post says "up to 40%", probably for the whole group (our reading). If it hel
 - [In-house teams](../4.07-in-house-teams.md) · [private engines against open ones](../comparisons/04-private-vs-open-engines.md)
 - [Baseten](../deep-dives/baseten.md) · [AWS in short](../profiles/02-clouds.md)
 - [The engine change](../../part-2-techniques/case-studies/08-engine-migration.md)
+- [5.6 Build, rent or buy an API](../../part-5-economics/5.6-build-rent-buy.md)
 
 ## Sources
 

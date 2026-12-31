@@ -112,6 +112,7 @@ It breaks at that check. Two circuits can be *proven* equal. Two kernels are onl
 - [2.1 Kernels, compilers and graph optimization](../cards/2.01-kernels-compilers-graph.md)
 - [FlashAttention](03-flashattention.md), written by hand
 - [When optimization goes wrong](../case-studies/09-when-optimization-goes-wrong.md)
+- [6.2 What AI-written optimization changes](../../part-6-synthesis/6.2-ai-written-optimization.md)
 
 ## Sources
 

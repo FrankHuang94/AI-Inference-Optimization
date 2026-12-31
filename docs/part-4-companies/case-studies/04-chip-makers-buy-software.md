@@ -81,6 +81,7 @@ The nearest semiconductor comparison is a chip factory that buys a design-softwa
 
 - [NVIDIA](../deep-dives/nvidia.md) · [Modular](../deep-dives/modular.md) · [the compiler startups](03-compiler-startups.md) · [deals](../4.08-deals.md)
 - [NVIDIA opens its software](../../part-3-frameworks/case-studies/04-nvidia-opens-software.md) · [AMD and the gap that comes back](../../part-3-frameworks/case-studies/06-rocm-amd.md)
+- [6.1 Which layer captures value?](../../part-6-synthesis/6.1-value-capture.md)
 
 ## Sources
 

@@ -176,6 +176,7 @@ The nearest semiconductor comparison is the design kit that a chip factory gives
 - [TensorRT-LLM](../../part-3-frameworks/deep-dives/3.03-tensorrt-llm.md), [Dynamo](../../part-3-frameworks/deep-dives/3.04-nvidia-dynamo.md), [NVIDIA opens its software](../../part-3-frameworks/case-studies/04-nvidia-opens-software.md)
 - [Why chip makers buy software companies](../case-studies/04-chip-makers-buy-software.md), [deals](../4.08-deals.md)
 - [Where the hardware matters](../../part-3-frameworks/3.18-hardware.md)
+- [6.3 Scenarios to 2030](../../part-6-synthesis/6.3-scenarios.md)
 
 ## Sources
 

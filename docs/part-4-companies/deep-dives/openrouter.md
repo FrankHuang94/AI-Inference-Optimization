@@ -189,6 +189,7 @@ The nearest semiconductor comparison is a distributor that also publishes how of
 - [Orchestration and routing](../../part-3-frameworks/layers/3.11-orchestration-routing.md) and [model routing](../../part-2-techniques/cards/2.12-model-routing-cascades.md)
 - [A price war](../case-studies/05-price-war.md), with prices from its shelves
 - [Market map, brief 7](../4.01-market-map.md#7-routing-and-orchestration)
+- [5.5 Demand](../../part-5-economics/5.5-demand.md)
 
 ## Sources
 

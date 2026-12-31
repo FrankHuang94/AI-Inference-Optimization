@@ -96,6 +96,7 @@ The nearest semiconductor comparison is a design house without a factory. It is 
 
 - [Baseten](../deep-dives/baseten.md), [Fireworks AI](../deep-dives/fireworks-ai.md), [Together AI](../deep-dives/together-ai.md), [Modal](../deep-dives/modal.md), [fal](../deep-dives/fal.md)
 - [Three hosts side by side](../comparisons/01-baseten-fireworks-together.md), [a price war](05-price-war.md), [how the industry formed](../4.00-history.md)
+- [5.3 Where the margin goes](../../part-5-economics/5.3-margins.md)
 
 ## Sources
 

@@ -135,6 +135,7 @@ The nearest semiconductor comparison is a wafer bank. A customer pays the foundr
 - [RadixAttention and the price of a cached token](../breakthroughs/07-radixattention.md)
 - [Coding-agent traffic](06-coding-agent-traffic.md)
 - [DeepSeek's inference system](02-deepseek-inference-system.md)
+- [5.2 Prices over time](../../part-5-economics/5.2-prices.md)
 
 ## Sources
 

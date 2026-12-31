@@ -75,9 +75,9 @@ def money():
 
 def routes():
     s = SVG(960, 330, "Four ways to read this repo", "Four routes: understand the basics, understand a technique, judge a company, and check a claim.")
-    s.heading("Four ways in, depending on your question", "Pages marked with a circle are still planned")
-    r = [("How does it work?", ["0.2 One request", "1.1 Read and write", "1.3 The KV cache", "1.4 Batching"], C.INK2), ("How did it get cheap?", ["2.0 The history", "2.7 Speculative decoding", "DeepSeek case study", "○ 5.2 Prices over time"], C.INK2),
-         ("Who has an advantage?", ["3.1 vLLM", "Baseten", "4.1 Market map", "○ 6.1 Which layer wins"], C.INK2), ("Can I trust a number?", ["0.3 Reading a claim", "Evidence rules", "Verification log", "Audit of older notes"], C.INK2)]
+    s.heading("Four ways in, depending on your question", "Four pages each. Ten more minutes: page 6.5, the nine answers")
+    r = [("How does it work?", ["0.2 One request", "1.1 Read and write", "1.3 The KV cache", "1.4 Batching"], C.INK2), ("How did it get cheap?", ["2.0 The history", "2.7 Speculative decoding", "DeepSeek case study", "5.2 Prices over time"], C.INK2),
+         ("Who has an advantage?", ["3.1 vLLM", "Baseten", "4.1 Market map", "6.1 Which layer wins"], C.INK2), ("Can I trust a number?", ["0.3 Reading a claim", "Evidence rules", "Verification log", "2.17 Two tricks at once"], C.INK2)]
     for i, (t, ps, c) in enumerate(r):
         x = 28 + i * 230
         s.rect(x, 84, 214, 206, C.TINT.get(c, C.PANEL), c, 1.5); s.text(x + 16, 112, t, 14.5, bold=True, maxw=186)

@@ -95,6 +95,7 @@ The nearest semiconductor comparison is three assembly houses that package the s
 - [Baseten](../deep-dives/baseten.md), [Fireworks AI](../deep-dives/fireworks-ai.md), [Together AI](../deep-dives/together-ai.md), [DeepInfra](../deep-dives/deepinfra.md)
 - [Same model, different answers](../../part-2-techniques/case-studies/10-same-model-different-answers.md)
 - [Private engines against open ones](04-private-vs-open-engines.md)
+- [5.4 Business models](../../part-5-economics/5.4-business-models.md)
 
 ## Sources
 
