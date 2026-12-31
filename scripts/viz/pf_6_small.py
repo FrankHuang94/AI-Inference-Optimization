@@ -21,12 +21,12 @@ def unsloth():
 
 def multiverse():
     get = lambda k: sorted(float(r["value"].split(";")[-1]) for r in Z.facts("multiverse_computing", k)); a, b = get("kept_company"), get("kept_outside"); H = 3.2; fig, ax = K.figure("What is left after halving a model depends on who picks the tests", "Quasar 1.2 against its original GLM-5.3. Each dot is one test. 100% = as good as the original", h=H, left=.24, right=.96, top=.74, bottom=.22)
-    for i, (v, c, n) in enumerate(((b, B, "eight outside tests"), (a, M, "six tests on its page"))):
+    for i, (v, c, n) in enumerate(((b, B, "eight outside tests"), (a, M, "six on its page, three by an outsider"))):
         seen = {}
         for x in v:
             j = seen.get(round(x), 0); seen[round(x)] = j + 1; ax.scatter([x], [i + .16 * j], s=90, color=c, edgecolors="white", linewidths=1.2, zorder=3)
         m = sorted(v)[len(v) // 2] if len(v) % 2 else (sorted(v)[len(v) // 2 - 1] + sorted(v)[len(v) // 2]) / 2; ax.plot([m, m], [i - .28, i + .28], color=C.INK, lw=2, zorder=2); ax.text(m, i - .42, f"middle {m:.0f}%", ha="center", fontsize=9.6)
-    ax.set_yticks([0, 1], ["eight outside tests", "six tests on its page"]); ax.set_ylim(-.6, 1.5); ax.set_xlim(45, 106); ax.set_xticks([50, 60, 70, 80, 90, 100], [f"{x}%" for x in (50, 60, 70, 80, 90, 100)]); ax.grid(axis="y", visible=False)
+    ax.set_yticks([0, 1], ["eight more\noutside tests", "six tests on its page,\nthree run by an outsider"]); ax.set_ylim(-.6, 1.5); ax.set_xlim(45, 106); ax.set_xticks([50, 60, 70, 80, 90, 100], [f"{x}%" for x in (50, 60, 70, 80, 90, 100)]); ax.grid(axis="y", visible=False)
     K.save(fig, "charts/small-multiverse.svg", "Source: Multiverse Computing, model page (grade C); Artificial Analysis (grade B); both read on 31 December 2026. Our division.", "Share of the original's score that a halved model keeps", f"Company tests: {', '.join(f'{x:.0f}' for x in a)} percent. Outside tests: {', '.join(f'{x:.0f}' for x in b)} percent")
 
 
@@ -39,12 +39,16 @@ def wafer():
 def weka():
     q = Z.facts("weka", "baseline"); lab = ["Server memory, real sessions of agents", "Chip memory only", "Server memory made small for the test", "Server memory, far too much work", "Reading the text again (vLLM)", "Reading the text again (TensorRT-LLM)"]
     items = [(n, float(r["value"]), c, f"{float(r['value']):g} times") for n, r, c in zip(lab, q, (N, N, N, N, C.WAIT, C.WAIT))]
-    Z.bars("charts/small-weka.svg", "The same shelf is 1.5 or 76 times better. It depends on the rival", "Published gain of WEKA's shelf for notes, by what it was compared with", items, "Source: WEKA, CoreWeave, Oracle, Nebius and Firmus, June 2025 to September 2026, grades C and D. The measures differ: waiting time, words or requests. Each step to the right multiplies.", "; ".join(f"against {a}: {t}" for a, _, _, t in items), left=.38, log=True)
+    Z.dots("charts/small-weka.svg", "The same shelf is 1.5 or 76 times better. It depends on the comparison", "Published gain of WEKA's shelf for notes, by what it was compared with. The scale multiplies", [(a, [(v, c, "o", t)]) for a, v, c, t in items], "Source: WEKA, CoreWeave, Oracle, Nebius and Firmus, June 2025 to September 2026, grades C and D. The measures differ: waiting time, words or requests.", "; ".join(f"against {a}: {t}" for a, _, _, t in items), left=.38, log=True, ticks=[2, 5, 10, 20, 50], fmt="{:g} times")
 
 
 def vast():
-    q = Z.facts("vast_data", "few_customers"); lab = ["All customers", "More than $100 million each", "More than $1 billion each"]; items = [(n, float(r["value"]), c, f"{'more than ' if i == 0 else ''}{int(float(r['value'])):,}") for i, (n, r, c) in enumerate(zip(lab, q, (C.WAIT, M, M)))]
-    Z.bars("charts/small-vast.svg", "Fourteen customers carry the firm", "Customers of VAST Data by what they have committed in three quarters of 2026", items, "Source: VAST Data, release of 5 November 2026, grade D. The sums include the hardware of partners. Each step to the right multiplies.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.3, log=True)
+    q = {r["label"]: int(float(r["value"])) for r in Z.facts("vast_data", "few_customers")}; big, huge = q["customers with more than $100 million each"], q["of these with more than $1 billion each"]; total = q["customers in all"]; wide = 50; H = 4.1
+    fig, ax = K.figure(Z.esc("Fourteen of more than 1,000 customers promised over $10 billion"), Z.esc("One dot for each customer of VAST Data. Orange: over $100 million each in three quarters. Large: over $1 billion"), h=H, left=.03, right=.97, top=.8, bottom=.12)
+    for a, b, c, s in ((big, total, C.WAIT, 22), (huge, big, M, 60), (0, huge, M, 150)):
+        ax.scatter([k % wide for k in range(a, b)], [-(k // wide) for k in range(a, b)], s=s, color=c, linewidths=0, zorder=3 if c == M else 2)
+    ax.set_xlim(-1, wide); ax.set_ylim(-(total // wide) + .2, 1); ax.axis("off")
+    K.save(fig, "charts/small-vast.svg", "Source: VAST Data, release of 5 November 2026, grade D. The sums include the hardware of partners. The share of the total is not given.", "Customers of VAST Data by the size of their promises", f"more than {total:,} customers; {big} with more than 100 million dollars each; {huge} of these with more than 1 billion each")
 
 
 if __name__ == "__main__":

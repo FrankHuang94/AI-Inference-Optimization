@@ -24,21 +24,21 @@ def novita():
 
 
 def cloudflare():
-    text = [("Own engine Infire replaces vLLM", "for one model", N), ("GLM 5.3 runs on SGLang", "a leak of 155 answers is told", M), ("Infire is given away", "new models will not run on it", X), ("DeepSeek V4.1 Flash runs on vLLM", "with traffic control of its own", N)]
+    text = [("Own engine Infire replaces vLLM", "for one model", N), ("GLM 5.3 runs on SGLang", "a leak of 155 answers is told", B), ("Infire is given away", "new models will not run on it", G), ("DeepSeek V4.1 Flash runs on vLLM", "with traffic control of its own", N)]
     items = [(day(r["value"]), f"{a}: {b}", c) for r, (a, b, c) in zip(Z.facts("cloudflare", "engines"), text)]
-    Z.strip("svg/plat-cloudflare.svg", "Sixteen months with an engine of its own", "What ran the models on Cloudflare's network", "; ".join(f"{d}: {a}" for d, a, _ in items), items, "Source: posts on Cloudflare's blog, 27 August 2025 to 23 December 2026.")
+    Z.strip("svg/plat-cloudflare.svg", "Sixteen months with an engine of its own", "What ran the models on Cloudflare's network. Blue: engine. Green: opened to all. Red: trouble", "; ".join(f"{d}: {a}" for d, a, _ in items), items, "Source: posts on Cloudflare's blog, 27 August 2025 to 23 December 2026.")
 
 
 def huggingface():
-    text = [("Own engine TGI gets only repairs", "users are sent to vLLM", M), ("Team of llama.cpp joins", "an engine for small machines", G), ("Break-in is told", "by agents of an OpenAI test", B), ("Sale to NVIDIA is signed", "not closed", M), ("Router goes to OpenRouter", "", M), ("Brussels takes the case", "must allow the sale first", X)]
+    text = [("Own engine TGI gets only repairs", "users are sent to vLLM", B), ("Team of llama.cpp joins", "an engine for small machines", X), ("Break-in is told", "by agents of an OpenAI test", B), ("Sale to NVIDIA is signed", "not closed", X), ("Router goes to OpenRouter", "", X), ("Brussels takes the case", "must allow the sale first", C.WAIT)]
     items = [(day(r["value"]), f"{a}: {b}" if b else a, c) for r, (a, b, c) in zip(Z.facts("hugging_face", "year"), text)]
-    Z.strip("svg/plat-huggingface.svg", "A year of letting go", "Hugging Face, December 2025 to December 2026", "; ".join(f"{d}: {a}" for d, a, _ in items), items, "Source: rows in data/milestones.csv and data/calc/profile_facts.csv, with a link for each date.")
+    Z.strip("svg/plat-huggingface.svg", "A year of letting go", "Hugging Face, December 2025 to December 2026. Red: dropped or trouble. Violet: another party", "; ".join(f"{d}: {a}" for d, a, _ in items), items, "Source: rows in data/milestones.csv and data/calc/profile_facts.csv, with a link for each date.")
 
 
 def runpod():
     q = {r["label"]: r["value"] for r in Z.facts("runpod", "starts")}; lo, hi = two(q["First start of a new endpoint, small chip"]); got, of = two(q["Requests that got such a start"])
-    items = [("advertised: a paused program wakes up", float(q["Advertised: a paused program wakes up"]), G, "0.2 seconds"), ("full start, model on a network disk", float(q["Full start, weights on a network disk"]), N, "68"), ("full start, model downloaded", float(q["Full start, weights downloaded"]), N, "98"), ("new address, small chip", hi, N, f"{lo:.0f} to {hi:.0f}"), ("new address, H100", float(q["First start of a new endpoint, H100"]), N, "591")]
-    Z.bars("charts/plat-runpod.svg", f"Five ways to start, one advertised. {got:.0f} of {of:.0f} requests got it", "Seconds until a program answers. Each step to the right multiplies", items, "Source: Runpod, price page of 31 December 2026 and own tests of 24 November 2026 (Qwen2.5-7B, vLLM 0.33.0, RTX 4090 unless noted), grade C.", "; ".join(f"{x}: {t}" for x, _, _, t in items), left=.36, log=True)
+    items = [("advertised: a paused program wakes up", float(q["Advertised: a paused program wakes up"]), G, "0.2"), ("full start, model on a network disk", float(q["Full start, weights on a network disk"]), N, "68"), ("full start, model downloaded", float(q["Full start, weights downloaded"]), N, "98"), ("new address, small chip", hi, N, f"{lo:.0f} to {hi:.0f}"), ("new address, H100", float(q["First start of a new endpoint, H100"]), N, "591")]
+    Z.dots("charts/plat-runpod.svg", f"Five ways to start, one advertised. {got:.0f} of {of:.0f} requests got it", "Seconds until a program answers. Each line to the right is ten times as long", [(a, [(v, c, "o", t)]) for a, v, c, t in items], "Source: Runpod, price page of 31 December 2026 and own tests of 24 November 2026 (Qwen2.5-7B, vLLM 0.33.0, RTX 4090 unless noted), grade C.", "; ".join(f"{x}: {t}" for x, _, _, t in items), left=.36, log=True, ticks=[1, 10, 100], fmt="{:g} s")
 
 
 def vercel():

@@ -8,9 +8,9 @@ This page covers Unsloth, Multiverse Computing, Wafer, WEKA and VAST Data. The f
 
 - **"Bits"** means the size of each number in a model. Fewer bits make a smaller file and a less exact model ([card 2.6](../../part-2-techniques/cards/2.06-quantization.md)).
 - **"Notes"** are what a model keeps about a text it has read, its KV cache. A larger shelf for them saves reading the same text again ([card 2.5](../../part-2-techniques/cards/2.05-kv-cache-offloading.md)).
-- **One rule for all five:** ask what a gain is compared with. On this page the same product is 1.5 or 76 times better, depending on the rival.
+- **One rule for all five:** ask what a gain is compared with. On this page the same product is 1.5 or 76 times better, depending on what it was compared with. None of the six comparisons is with a competing product.
 
-(Conflict note: Anthropic made the author of this page. Lightspeed has invested in Unsloth and [Anthropic](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation), NVIDIA in WEKA, VAST Data and Anthropic, Fidelity in VAST Data and Anthropic. AMD holds shares of Wafer and Anthropic. WEKA's test data are partly recorded from Claude Code.)
+(Conflict note: Anthropic made the author of this page. Lightspeed has invested in Unsloth and [Anthropic](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation), NVIDIA in WEKA, VAST Data and Anthropic, Fidelity in VAST Data and Anthropic. AMD holds shares of Wafer and Anthropic. WEKA's test data are partly recorded from Claude Code. One of the five authors of the study behind Figure 1 is [on leave at Anthropic](../4.09-people-origins.md).)
 
 ## Unsloth
 
@@ -32,27 +32,27 @@ This page covers Unsloth, Multiverse Computing, Wafer, WEKA and VAST Data. The f
 
 ## Multiverse Computing
 
-**The firm.** Founded 2019 in San Sebastián as a maker of quantum software. The Spanish state holds shares. In 2025 it had sales of 11.1 million euros and a loss of about 24 million, by a [press report](https://www.democrata.es/economia/multiverse-dispara-sus-perdidas-hasta-rozar-los-24-millones-en-2025-en-plena-expansion/) of its accounts (grade E). A round of up to $570 million, announced in July 2026, has not been reported as closed.
+**The firm.** Founded 2019 in San Sebastián as a maker of quantum software. The Spanish state holds shares. In 2025 it had sales of 11.1 million euros and a loss of about 24 million, by a [press report](https://www.democrata.es/economia/multiverse-dispara-sus-perdidas-hasta-rozar-los-24-millones-en-2025-en-plena-expansion/) of its accounts (grade E). A round of up to $570 million, [announced in July 2026](https://thequantuminsider.com/2026/07/27/multiverse-computing-announces-series-c-fundraising-targeting-up-to-570-million/), is called closed by some papers. We found no notice of the firm that says so.
 
 **Offer and price.** Smaller versions of open models, by the token or as files. Its Quasar 1.2, made from GLM-5.3, costs [$0.33](https://docs.compactif.ai/pricing/) for a million written tokens. The original costs $0.64 in the same shop.
 
 **Software.** The method is closed and called "quantum-inspired". The open files show something more familiar. HyperNova 60B has the same parts as OpenAI's gpt-oss-120b, only fewer: 32 of 36 layers and 80 of 128 experts (our reading of the files). That is [pruning and training again](../../part-2-techniques/cards/2.13-pruning-sparsity-distillation.md).
 
-![Two rows of dots for the share of GLM-5.3's score that Quasar 1.2 keeps. Six tests chosen by the company: 79% to 101%. Eight outside tests: 51% to 79%.](../../assets/charts/small-multiverse.svg)
+![Two rows of dots for the share of GLM-5.3's score that Quasar 1.2 keeps. Six tests that the company shows, three of them run by an outsider: 79% to 101%. Eight more outside tests: 51% to 79%.](../../assets/charts/small-multiverse.svg)
 
 **Figure 2. The choice of tests decides.** Source: Multiverse's page and [Artificial Analysis](https://artificialanalysis.ai/models/quasar-1-2-358b), 31 December 2026, grades C and B.
 
-**Outside evidence.** In eight outside tests Quasar keeps 51% to 79% of the original's score, 69% in the middle. The loss is largest for agents and for not inventing facts. The company promises less than 5% as a rule. Four authors of the consultancy Sopra Steria found [25.6% less energy](https://arxiv.org/abs/2507.08836) for each token with a smaller Llama (grade B).
+**Outside evidence.** Artificial Analysis ran eleven tests on both models. Quasar keeps 51% to 93% of the original's score, 73% in the middle. The firm shows the three best of them. The loss is largest for agents and for not inventing facts. The company promises less than 5% as a rule. In August 2025 its smaller gpt-oss-120b solved [36.7% of a math test](https://simonwillison.net/2025/Aug/15/inconsistent-performance/) in which the best sellers of the original reached 93.3%. As a seller of the full GLM-5.4 it was the cheapest of 21 and 7th by time. Four authors of the consultancy Sopra Steria found [25.6% less energy](https://arxiv.org/abs/2507.08836) for each token with a smaller Llama (grade B).
 
-**Trouble.** Its own probes wrote 95 notices from October to December 2026.
+**Trouble.** Its own probes wrote 95 notices from October to December 2026, most of them short. Quasar was reachable [98.7%](https://status.compactif.ai/) of the time.
 
-**Judgment.** Half the size at half the price, with a real loss. The first outside test above 90% would change this. **To watch in 2027:** that test, and the closing of the round.
+**Judgment.** Half the size at half the price, with a real loss. **To watch in 2027:** a middle above 90% over all outside tests, and the closing of the round.
 
 ## Wafer
 
 **The firm.** Founded 2025, San Francisco, 21 people. It began with an agent that rewrites slow code for chips. That product ["did not find traction"](https://www.wing.vc/content/investing-in-wafer), writes one of its investors. So the maker of a tool became a seller of tokens. In September 2026 it raised $40 million at $220 million. The same investor speaks of about $8 million a year (grade D).
 
-**Offer and price.** Sixteen open models by the token, among the cheapest. GLM-5.3 costs [$0.179 read and $1.40 written](https://www.wafer.ai/pricing.md). Text that is already stored costs almost the same as new text, and that is unusual. For agents, which send mostly stored text, the price advantage shrinks.
+**Offer and price.** Sixteen open models by the token, among the cheapest. GLM-5.3 costs [$0.179 read and $1.40 written](https://www.wafer.ai/pricing.md). With GLM-5.3 and two other models text that is already stored costs almost as much as new text. For agents, which send mostly stored text, the price advantage shrinks there. With most of its models stored text costs a fifth or less.
 
 **Software.** SGLang and AMD's own engine, on rented chips. Closed is the agent that searches for the best settings and writes kernels.
 
@@ -62,7 +62,7 @@ This page covers Unsloth, Multiverse Computing, Wafer, WEKA and VAST Data. The f
 
 Of its four records on AMD chips three needed no new kernel. Wafer says so itself. The gain came from the search for settings.
 
-**Outside evidence.** Cheap and mostly slow: 27th of 29, 16th of 22, 15th of 22 and 6th of 21 by speed at Artificial Analysis, 3rd to 9th by cost (30 December 2026, our count, grade B). It has no result in InferenceX. A customer, the learning app [Brilliant](https://www.wafer.ai/cases/brilliant), tells of half the bill and three times the speed of its former seller (grade C).
+**Outside evidence.** Cheap and mostly slow: 27th of 29, 16th of 22, 15th of 22 and 6th of 21 by time at Artificial Analysis, 3rd to 9th by cost (30 December 2026, our count, grade B). It has no result in InferenceX. A customer, the learning app [Brilliant](https://www.wafer.ai/cases/brilliant), tells of half the bill and three times the speed of its former seller, because it could stop writing answers in advance (grade C). An outside firm [tested its promise](https://www.wafer.ai/security) to keep no customer data in December: five of six points tested, all met (told by Wafer, grade C).
 
 **Trouble.** In its last forty days of 2026 the service was reachable 99.56% of the time.
 
@@ -76,13 +76,13 @@ Of its four records on AMD chips three needed no new kernel. Wafer says so itsel
 
 **Software.** Closed. The plug-in for the free cache program LMCache now counts as outdated. For tests WEKA gives away [a replay tool](https://www.weka.io/article/meet-weka-kvlab) with recorded sessions of agents.
 
-![Bar chart of published gains of WEKA's shelf, by rival. Against server memory with real sessions 1.5, against chip memory only 3.7, against server memory made small 4.2, against server memory far too small 10, against reading again 20 and 76.](../../assets/charts/small-weka.svg)
+![Dot chart of published gains of WEKA's shelf, by what it was compared with. Against server memory with real sessions 1.5, against chip memory only 3.7, against server memory made small 4.2, against server memory far too small 10, against reading again 20 and 76.](../../assets/charts/small-weka.svg)
 
-**Figure 4. The same shelf, 1.5 or 76 times better.** Source: WEKA and partners, 2025 and 2026, own tests, grades C and D.
+**Figure 4. The same shelf, 1.5 or 76 times better, by what it was compared with.** Some gains are waiting time, others amounts of work. Source: WEKA and partners, 2025 and 2026, own tests, grades C and D.
 
-**Outside evidence.** Since September 2026 there is an official test, [MLPerf Storage 3.0](https://github.com/mlcommons/storage_results_v3.0). It measures how fast a store hands out notes, not what a user gains. A cloud entered a system with WEKA. It read 425 GiB a second, the third most of ten, and used more space for it than most (our count, `data/calc/mlperf_storage_kv.csv`, grade A).
+**Outside evidence.** Since September 2026 there is an official test, [MLPerf Storage 3.0](https://github.com/mlcommons/storage_results_v3.0). It measures how fast a store hands out notes, not what a user gains. A cloud entered a system with WEKA. Among the shared stores of eight sellers it was third, fourth and last in the three settings, and it used more space than most (our count, `data/calc/mlperf_storage_kv.csv`, grade A).
 
-**Trouble.** The server maker HPE stopped selling its software in 2026 (press, grade E).
+**Trouble.** The server maker HPE stopped selling the software of WEKA and of two others in 2026, to push its own (press, grade E).
 
 **Judgment.** Useful when the notes do not fit into the server's memory. WEKA says that itself. **To watch in 2027:** the comparison with server memory that it has promised.
 
@@ -94,13 +94,13 @@ Of its four records on AMD chips three needed no new kernel. Wafer says so itsel
 
 **Software.** Closed. For notes VAST is the lowest shelf, and free programs above it decide what goes there. Its [guides](https://docs.vastdata.com/develop/docs/inference) cover vLLM, LMCache, Mooncake, SGLang and NVIDIA's Dynamo.
 
-![Three bars: more than 1,000 customers, 14 of them with more than 100 million dollars each, 4 with more than 1 billion each.](../../assets/charts/small-vast.svg)
+![A field of 1,000 dots, one for each customer. Fourteen are orange, with more than 100 million dollars each, and four of these are large, with more than 1 billion each.](../../assets/charts/small-vast.svg)
 
-**Figure 5. Fourteen customers carry the firm.** Source: VAST Data, November 2026, grade D. The sums include the hardware of partners.
+**Figure 5. Fourteen of more than 1,000 customers promised over $10 billion in three quarters.** What share of the total that is VAST does not say. Source: [VAST Data](https://www.vastdata.com/press-releases/leading-ai-builders-massive-commitments-vast-powered-infrastructure), November 2026, grade D. The sums include the hardware of partners.
 
-**Outside evidence.** None for notes. It has never entered the MLPerf test. Its own and its partners' tests show the first word 2.1 to 127 times sooner. All of them compare with reading the text again or with chip memory only. With the same store the free program on top made the gain 2.5 or 4.9 times.
+**Outside evidence.** None for notes that we found. It is not among the twelve sellers in the MLPerf test of such notes. Its own and its partners' tests show the first word 2.1 to 127 times sooner. All of them compare with reading the text again or with chip memory only. With the same store the free program on top made the gain 2.5 or 4.9 times.
 
-**Trouble.** Hackers claim data from its customer system. That is not confirmed.
+**Trouble.** On 18 December 2026 a group claimed to hold about 317,000 records from its customer system ([Calcalist](https://www.calcalistech.com/ctechnews/article/ozrcmahci), grade E). Nobody has confirmed it. We found no comment by VAST.
 
 **Judgment.** The store under several large AI clouds. We found no customer that says it keeps a model's notes there. **To watch in 2027:** the papers for a stock-market listing.
 

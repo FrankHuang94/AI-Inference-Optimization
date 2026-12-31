@@ -7,7 +7,7 @@
 <text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Eight chip makers, state of 31 December 2026</text>
 <rect x="28.0" y="74.0" width="12.0" height="12.0" rx="3" fill="#008a17" stroke="none" stroke-width="1.5" ></rect>
 <text x="46.0" y="84.0" font-size="12.5" fill="#555555" text-anchor="start" >open to outsiders</text>
-<rect x="170.0" y="74.0" width="12.0" height="12.0" rx="3" fill="#f47230" stroke="none" stroke-width="1.5" ></rect>
+<rect x="170.0" y="74.0" width="12.0" height="12.0" rx="3" fill="#a9a9a9" stroke="none" stroke-width="1.5" ></rect>
 <text x="188.0" y="84.0" font-size="12.5" fill="#555555" text-anchor="start" >partly</text>
 <rect x="242.8" y="74.0" width="12.0" height="12.0" rx="3" fill="#ec4647" stroke="none" stroke-width="1.5" ></rect>
 <text x="260.8" y="84.0" font-size="12.5" fill="#555555" text-anchor="start" >closed or missing</text>
@@ -24,7 +24,7 @@
 <text x="28.0" y="206.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Cerebras</text>
 <rect x="156.0" y="179.0" width="253.3" height="44.0" rx="7" fill="#fce1e1" stroke="#ec4647" stroke-width="1.3" ></rect>
 <text x="282.7" y="205.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Cerebras alone</text>
-<rect x="417.3" y="179.0" width="253.3" height="44.0" rx="7" fill="#fdeadf" stroke="#f47230" stroke-width="1.3" ></rect>
+<rect x="417.3" y="179.0" width="253.3" height="44.0" rx="7" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
 <text x="544.0" y="198.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >for reading only</text>
 <text x="544.0" y="213.2" font-size="11.5" fill="#555555" text-anchor="middle" >on GPUs of others</text>
 <rect x="678.7" y="179.0" width="253.3" height="44.0" rx="7" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
@@ -32,7 +32,7 @@
 <text x="28.0" y="257.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >SambaNova</text>
 <rect x="156.0" y="230.0" width="253.3" height="44.0" rx="7" fill="#fce1e1" stroke="#ec4647" stroke-width="1.3" ></rect>
 <text x="282.7" y="256.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >SambaNova alone</text>
-<rect x="417.3" y="230.0" width="253.3" height="44.0" rx="7" fill="#fdeadf" stroke="#f47230" stroke-width="1.3" ></rect>
+<rect x="417.3" y="230.0" width="253.3" height="44.0" rx="7" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
 <text x="544.0" y="249.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >private plug-in</text>
 <text x="544.0" y="264.2" font-size="11.5" fill="#555555" text-anchor="middle" >vllm-rdu</text>
 <rect x="678.7" y="230.0" width="253.3" height="44.0" rx="7" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
@@ -57,10 +57,10 @@
 <rect x="156.0" y="383.0" width="253.3" height="44.0" rx="7" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
 <text x="282.7" y="402.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >anybody</text>
 <text x="282.7" y="417.2" font-size="11.5" fill="#555555" text-anchor="middle" >the code is open</text>
-<rect x="417.3" y="383.0" width="253.3" height="44.0" rx="7" fill="#fdeadf" stroke="#f47230" stroke-width="1.3" ></rect>
+<rect x="417.3" y="383.0" width="253.3" height="44.0" rx="7" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
 <text x="544.0" y="402.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >own open plug-ins</text>
 <text x="544.0" y="417.2" font-size="11.5" fill="#555555" text-anchor="middle" >for both</text>
-<rect x="678.7" y="383.0" width="253.3" height="44.0" rx="7" fill="#fdeadf" stroke="#f47230" stroke-width="1.3" ></rect>
+<rect x="678.7" y="383.0" width="253.3" height="44.0" rx="7" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
 <text x="805.3" y="409.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >one press test</text>
 <text x="28.0" y="461.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >d-Matrix</text>
 <rect x="156.0" y="434.0" width="253.3" height="44.0" rx="7" fill="#fce1e1" stroke="#ec4647" stroke-width="1.3" ></rect>
@@ -77,7 +77,7 @@
 <rect x="417.3" y="485.0" width="253.3" height="44.0" rx="7" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
 <text x="544.0" y="504.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >plug-in for vLLM</text>
 <text x="544.0" y="519.2" font-size="11.5" fill="#555555" text-anchor="middle" >main code of SGLang</text>
-<rect x="678.7" y="485.0" width="253.3" height="44.0" rx="7" fill="#fdeadf" stroke="#f47230" stroke-width="1.3" ></rect>
+<rect x="678.7" y="485.0" width="253.3" height="44.0" rx="7" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.3" ></rect>
 <text x="805.3" y="504.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >only by a rival</text>
 <text x="805.3" y="519.2" font-size="11.5" fill="#555555" text-anchor="middle" >and by DeepSeek</text>
 <text x="28.0" y="564.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: code of vLLM and SGLang, December 2026; model lists and documentation of the firms; data/calc/outside_tests.csv.</text>

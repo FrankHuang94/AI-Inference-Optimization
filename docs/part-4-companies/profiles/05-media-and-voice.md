@@ -11,7 +11,7 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 - **Four of the five move toward the machine.** Runware builds containers full of chips, Decart writes kernels for three makers, Deepgram and ElevenLabs run machines of their own. Only WaveSpeedAI wants to own nothing. That is our reading.
 - The largest seller of this trade, [fal](../deep-dives/fal.md), has its own page. Six shops for pictures are [compared here](../comparisons/05-media-inference.md).
 
-(Conflict note: Anthropic made the author of this page. Insight Partners has invested in Runware and [Anthropic](https://www.anthropic.com/news/series-h), Sequoia and NVIDIA in Decart and Anthropic, NVIDIA in Deepgram as well, and at least eleven investors in both ElevenLabs and Anthropic. The press reported in 2026 that Anthropic had thought of buying Decart. Amazon, its buyer, owns a part of Anthropic. ElevenLabs supplies voices to Anthropic and buys Claude. Runware and WaveSpeedAI resell Claude.)
+(Conflict note: Anthropic made the author of this page. Insight Partners has invested in Runware and [Anthropic](https://www.anthropic.com/news/series-h), Sequoia and NVIDIA in Decart and Anthropic, NVIDIA in Deepgram as well, and at least eleven investors in both ElevenLabs and Anthropic. By the press Anthropic [negotiated to buy Decart](https://www.techtimes.com/articles/331388/20261124/amazon-decart-acquisition-reported-75b-buys-chip-software-founders-not-lucy-oasis-models.htm) for about $6 billion in the summer of 2026 and withdrew (grade E). Amazon, its buyer, owns a part of Anthropic. ElevenLabs supplies voices to Anthropic and buys Claude. Runware and WaveSpeedAI resell Claude.)
 
 ## Runware
 
@@ -21,11 +21,11 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 
 **Software.** A closed engine and a router with one shared store of models. For customers' own language models it uses the open vLLM. Its special idea lies around the chip. Rented GPUs of the same type had given very different results, and the firm [traced it](https://runware.ai/about) to the clock of the processor beside them. So it built its own servers (its account, grade D). A developer needs a key and changes the model by changing a name.
 
-![Bar chart in megawatts: goal for 2027 1,000, sites in talks 397, containers assembled by the end of 2026 41.](../../assets/charts/voice-runware.svg)
+![Bar chart in megawatts: goal for 2027 1,000, sites in talks 397, containers to be assembled by the end of 2026 41.](../../assets/charts/voice-runware.svg)
 
-**Figure 1. The plan is 24 times what has been built.** Source: Runware's [post](https://runware.ai/blog/runware-factory-sonic-pods-nvidia-dsx-pod) of October 2026 and its page on the containers, grade D. One of seven planned regions was live in December.
+**Figure 1. The goal for 2027 is 24 times what Runware meant to have built by the end of 2026.** How many containers are finished is not known. Source: Runware's [post](https://runware.ai/blog/runware-factory-sonic-pods-nvidia-dsx-pod) of October 2026 and its page on the containers, grade D. One of seven planned regions was live in December.
 
-**Outside evidence.** Slow. Twelve of its models are measured, and it is last with three. With the nine that it runs itself four fifths of the rivals are faster. We found no test of the containers.
+**Outside evidence.** Slow. Twelve of its models are measured. It is last with three, and first with two that partners run for it. With the nine that it runs itself four fifths of the rivals are faster. We found no test of the containers.
 
 **Trouble.** Nineteen incidents in ninety days, eight of them large. Its own pages disagree on how many requests it has served: 10 billion or 20.
 
@@ -43,7 +43,7 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 
 **Figure 2. The same model, three prices in one shop.** Source: [WaveSpeedAI](https://wavespeed.ai/models/wavespeed-ai/minimax-h3/text-to-video), 31 December 2026, grade B.
 
-**Outside evidence.** Last with five of eight measured models. Its own fast versions are not in the test.
+**Outside evidence.** Last with five of eight measured models. Its own version of MiniMax H3 is not in the test.
 
 **Trouble.** Two large incidents in ninety days. It does not mark who runs a model.
 
@@ -51,7 +51,7 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 
 ## Decart
 
-**The firm.** Founded 2023, Tel Aviv and the United States, a little over a hundred people by its own page. **It is being split.** In November 2026 Amazon agreed to buy the software that speeds up chips, together with its team. The sale [needs approval](https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization) and had not closed at the end of December. The live video models stay outside.
+**The firm.** Founded 2023, Tel Aviv and the United States, a little over a hundred people by its own page. **It is to be split.** In November 2026 Amazon agreed to buy the software that speeds up chips, together with its team. The sale [needs approval](https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization) and had not closed at the end of December. The live video models stay outside.
 
 **Offer and price.** The software, named DOS, goes to clouds and labs by contract. The video models change a running picture live, for [2 cents a second](https://docs.platform.decart.ai/getting-started/pricing).
 
@@ -59,7 +59,7 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 
 ![Two bars: the whole company at about 4 billion dollars in May 2026, its software and team at about 7.5 billion in November 2026.](../../assets/charts/voice-decart.svg)
 
-**Figure 3. The part cost more than the whole.** Source: press, 2026, grade E; the sale is not closed. A part of the price is pay for people who stay five years.
+**Figure 3. The part is to cost more than the whole.** Source: press, 2026, grade E; the sale is not closed. A part of the price is pay for people who stay five years.
 
 **Outside evidence.** None that we found. The best figure comes from the buyer: Decart's video ran [four times faster at half the cost of GPUs](https://www.aboutamazon.com/news/aws/trainium-3-ultraserver-faster-ai-training-lower-cost) on Amazon's chip. Model and rival chip are not named.
 
@@ -79,9 +79,9 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 
 **Figure 4. Listening is 1.5% of the bill for a talking machine.** Source: [Meduzzen](https://meduzzen.com/blog/build-ai-voice-agent-backend/), a customer, April 2026, grade C. About 62 cents a minute in all.
 
-**Outside evidence.** Its model Nova-3 is the fastest of 65 offers, 28th for errors and 41st for price.
+**Outside evidence.** Its model Nova-3 is the fastest of 65 offers, 28th for errors and 41st for price. Its own voice stands 88th of 121 in the votes of listeners.
 
-**Trouble.** On 7 December 2026 customers' own machines could not reach the license server for [14 minutes](https://thirdpartyindex.com/vendors/deepgram). The notice was marked critical. Amazon had written that moving to its chip gives "11 to 70 percent" more work for a dollar. In November the [post](https://aws.amazon.com/blogs/machine-learning/how-deepgram-optimized-voice-ai-at-scale-with-aws-trainium/) was changed "for accuracy", and the number is gone.
+**Trouble.** [Twenty incidents](https://thirdpartyindex.com/vendors/deepgram) in ninety days, four of them large (our count). Two hit the weak spot. Customers' own machines had trouble with the license server for two hours on 29 November 2026 and could not reach it for 14 minutes on 7 December. Amazon had written that moving to its chip gives "11 to 70 percent" more work for a dollar. In November the [post](https://aws.amazon.com/blogs/machine-learning/how-deepgram-optimized-voice-ai-at-scale-with-aws-trainium/) was changed "for accuracy", and the number is gone.
 
 **Judgment.** Speed on cheap cards, in a trade in which open models catch up. **To watch in 2027:** whether Daily closes, and whether the Trainium number returns with a baseline.
 
@@ -97,9 +97,9 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 
 **Figure 5. Advertised delay and measured delay.** Source: ElevenLabs' price page and documentation; Artificial Analysis, December 2026, grade B. The firm's own figures leave out the network.
 
-**Outside evidence.** Listeners voted two of its voices 5th and 6th of 121. No other offer was both as good and as fast as its v4 Turbo. Its transcription has the second-fewest errors of 65.
+**Outside evidence.** Listeners voted two of its voices 5th and 6th of 121. Its cheap fast one, Flash v2.5, came 71st, and version 3 Conversational 22nd. No other offer was both as good and as fast as its v4 Turbo. Its transcription has the second-fewest errors of 65.
 
-**Trouble.** Forty-eight incidents in ninety days, seventeen of them large. A lawsuit about voices used for training was filed in the United States; we saw it only in search results.
+**Trouble.** Forty-eight incidents in ninety days, seventeen of them large. In May 2026 journalists, narrators and voice actors filed a [proposed class action](https://www.loevy.com/wp-content/uploads/2026/05/Eleven-Labs-BIPA-Complaint.pdf) in Illinois. They say that ElevenLabs used their voices for training without consent. By the press similar suits went to large clouds. Nothing is decided.
 
 **Judgment.** The best-loved voices, at falling prices, with rivals close behind at half the price. **To watch in 2027:** whether the outside delay comes down to the advertised one.
 

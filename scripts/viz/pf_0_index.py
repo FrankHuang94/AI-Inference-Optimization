@@ -14,10 +14,10 @@ Q = calc("short_profiles.csv"); GROUPS = list(dict.fromkeys(r["group"] for r in 
 
 def engines():
     f = lambda k: [r["name"] for r in Q if r["engine"] == k]; cut = lambda v, n: [v[i:i + n] for i in range(0, len(v), n)]; rows = []
-    for name, key, col, n in (("Its own, closed", "own_closed", N, 6), ("Open, by others or with others", "open", G, 5), ("No engine needed", "none", C.WAIT, 6), ("Not stated", "not_stated", M, 6)):
+    for name, key, col, n in (("Its own, closed", "own_closed", N, 6), ("Open, by others or with others", "open", G, 5), ("No engine needed", "none", C.WAIT, 6), ("Not stated", "not_stated", C.INK2, 6)):
         for i, part in enumerate(cut(f(key), n)):
             rows.append((f"{name}: {len(f(key))}" if i == 0 else "", [(p, "", col) for p in part]))
-    Z.layers("svg/short-engines.svg", "Fifteen of 35 run on open engines, twelve on their own", "The engine behind what customers buy, 31 December 2026", "; ".join(f"{k}: {', '.join(f(k))}" for k in ("own_closed", "open", "none", "not_stated")), rows, "Source: the six profile pages, data/calc/short_profiles.csv, December 2026, our sorting.", first=150)
+    Z.layers("svg/short-engines.svg", f"{len(f('open'))} of {len(Q)} run on open engines, {len(f('own_closed'))} on their own", "The engine behind what customers buy, 31 December 2026", "; ".join(f"{k}: {', '.join(f(k))}" for k in ("own_closed", "open", "none", "not_stated")), rows, "Source: the six profile pages, data/calc/short_profiles.csv, December 2026, our sorting.", first=150)
 
 
 def tests():
@@ -29,7 +29,7 @@ def security():
     items = []
     for g in GROUPS:
         z = [r for r in Q if r["group"] == g]; k = sum(r["security_case_2026"] == "yes" for r in z); items.append((g, 100 * k / len(z), B if k else C.WAIT, f"{k} of {len(z)}"))
-    Z.bars("charts/short-security.svg", "Whoever holds strangers' keys and programs gets the trouble", "Firms that told of a hole, a leak or a break-in in 2026, share of each group", items, "Source: notices of the firms and public lists of holes, 2026, data/calc/short_profiles.csv, our count. None means that we found none.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.3)
+    Z.bars("charts/short-security.svg", f"{sum(r['security_case_2026'] == 'yes' for r in Q)} of {len(Q)} firms had a security case in 2026, that we found", "A hole, a leak or a break-in, told by the firm or by the finder. Share of each group", items, "Source: notices of the firms and public lists of holes, 2026, data/calc/short_profiles.csv, our count. None means that we found none.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.3)
 
 
 def age():

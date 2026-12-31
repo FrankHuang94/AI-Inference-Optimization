@@ -17,7 +17,7 @@ def e2b():
 
 def daytona():
     lab = {"flaw in Linux (Copy Fail) reachable from a room; machines patched in 12 hours": ("Linux flaw reachable from a room; repaired in 12 hours", B), "source closed": ("Source code closed", C.INK2), "virtual machines on request": ("Virtual machines on request", N), "outside testers get full rights on eight machines": ("Testers get full rights on eight machines", B),
-           "version 2: a kernel for each Linux room": ("A kernel of its own for each Linux room", G), "break-in: data of about 600 organizations read": ("Break-in: data of about 600 customers read", B)}
+           "version 2: a kernel for each Linux room": ("An operating system of its own for each Linux room", G), "break-in: data of about 600 organizations read": ("Break-in: data of about 600 customers read", B)}
     q = Z.facts("daytona", "wall"); Z.strip("svg/tools-daytona.svg", "Seven months in which the wall had to change", "Daytona in 2026. Red: trouble. Green: the new wall.", "; ".join(f"{r['value']}: {r['label']}" for r in q), [(when(r["value"]).replace(" 2026", ""), *lab[r["label"]]) for r in q],
                 "Source: Daytona's posts and notices of trouble; CodeAnt AI, December 2026.", note="No source connects the test of September with the break-in of November.")
 
@@ -25,7 +25,7 @@ def daytona():
 def litellm():
     q = {r["label"]: r["value"] for r in Z.facts("litellm", "october_attack")}; t = lambda k: when(q[k][:10]).replace(" 2026", ""); c = lambda k: q[k][11:]
     a, b, p, r, o = "Administrator's key in a public file", "Key used by the attacker", "Poisoned package 1.107.0 on PyPI", "An outsider reports it", "Off PyPI"
-    Z.strip("svg/tools-litellm.svg", "One forgotten key, 136 days later", "The attack on LiteLLM of October 2026", "; ".join(f"{k}: {v}" for k, v in q.items()), [(t(a), "A key with full rights lands in a public file. Noticed after hours, not withdrawn", B), (t(b), "An attacker uses the key", B), (f"{t(p)}, {c(p)}", "The official package carries malware", B), (f"{t(r)}, {c(r)}", "An outsider reports it", C.WAIT), (f"{t(o)}, {c(o)}", "Package removed after 103 minutes", G)],
+    Z.strip("svg/tools-litellm.svg", "One forgotten key, 136 days later", "The attack on LiteLLM of October 2026. Red: trouble. Green: solved", "; ".join(f"{k}: {v}" for k, v in q.items()), [(t(a), "A key with full rights lands in a public file. Noticed after hours, not withdrawn", B), (t(b), "An attacker uses the key", B), (f"{t(p)}, {c(p)}", "The official package carries malware", B), (f"{t(r)}, {c(r)}", "An outsider reports it", C.WAIT), (f"{t(o)}, {c(o)}", "Package removed after 103 minutes", G)],
             "Source: LiteLLM, report of 23 October 2026, grade C. Times in UTC.")
 
 

@@ -4,14 +4,14 @@
 <defs></defs>
 <rect width="960" height="215" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >A year of letting go</text>
-<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Hugging Face, December 2025 to December 2026</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Hugging Face, December 2025 to December 2026. Red: dropped or trouble. Violet: another party</text>
 <path d="M28.0,88.0 L795.3,88.0" fill="none" stroke="#e4e6ea" stroke-width="3" stroke-linejoin="round" />
-<circle cx="35.0" cy="88.0" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="35.0" cy="88.0" r="7" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="28.0" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >11 Dec 2025</text>
 <text x="28.0" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >Own engine TGI gets</text>
 <text x="28.0" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >only repairs: users</text>
 <text x="28.0" y="166.0" font-size="12.5" fill="#555555" text-anchor="start" >are sent to vLLM</text>
-<circle cx="185.7" cy="88.0" r="7" fill="#008a17" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="185.7" cy="88.0" r="7" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="178.7" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >20 Feb 2026</text>
 <text x="178.7" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >Team of llama.cpp</text>
 <text x="178.7" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >joins: an engine for</text>
@@ -21,15 +21,15 @@
 <text x="329.3" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >Break-in is told: by</text>
 <text x="329.3" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >agents of an OpenAI</text>
 <text x="329.3" y="166.0" font-size="12.5" fill="#555555" text-anchor="start" >test</text>
-<circle cx="487.0" cy="88.0" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="487.0" cy="88.0" r="7" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="480.0" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >2 Sep 2026</text>
 <text x="480.0" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >Sale to NVIDIA is</text>
 <text x="480.0" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >signed: not closed</text>
-<circle cx="637.7" cy="88.0" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="637.7" cy="88.0" r="7" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="630.7" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >16 Nov 2026</text>
 <text x="630.7" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >Router goes to</text>
 <text x="630.7" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >OpenRouter</text>
-<circle cx="788.3" cy="88.0" r="7" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
+<circle cx="788.3" cy="88.0" r="7" fill="#a9a9a9" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="781.3" y="114.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >21 Dec 2026</text>
 <text x="781.3" y="133.0" font-size="12.5" fill="#555555" text-anchor="start" >Brussels takes the</text>
 <text x="781.3" y="149.5" font-size="12.5" fill="#555555" text-anchor="start" >case: must allow the</text>

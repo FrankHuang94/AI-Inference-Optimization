@@ -19,9 +19,9 @@ Baseten rents GPUs from many clouds, tunes open engines, and sells the result wi
 
 ## Founding story
 
-Tuhin Srivastava, Philip Howes and Amir Haghighat [met at Gumroad](https://greylock.com/portfolio-news/baseten-self-serve-apps-for-ml/), an online store for creators, in 2012. They built models to catch fraud and struggled to run them in production. Srivastava and Howes later founded Shape, [bought by Reflektive](https://www.prnewswire.com/news-releases/reflektive-acquires-shape-leveraging-people-analytics-innovation-for-real-time-performance-management-and-growth-300669954.html) in 2018. Pankaj Gupta, a former Uber engineer, is the fourth founder.
+Tuhin Srivastava, Philip Howes and Amir Haghighat [met at Gumroad](https://greylock.com/portfolio-news/baseten-self-serve-apps-for-ml/), an online store for creators, in 2012. They built models to catch fraud and struggled to run them in production. Srivastava and Howes founded Shape, [bought by Reflektive](https://www.prnewswire.com/news-releases/reflektive-acquires-shape-leveraging-people-analytics-innovation-for-real-time-performance-management-and-growth-300669954.html) in 2018. Pankaj Gupta, a former Uber engineer, is the fourth founder.
 
-The first product, in 2021, was a tool for building machine-learning apps, complete with a drag-and-drop screen editor. Haghighat has said that for three years ["the company wasn't working"](https://www.baseten.co/blog/building-the-future-of-ai-infrastructure-amir-haghighat/). The change came around 2022. Customers began putting AI models in front of users, where slow answers lose sales. Baseten dropped the app builder and kept the part that ran the models.
+The first product, in 2021, was a tool for building machine-learning apps with a drag-and-drop editor. Haghighat has said that for three years ["the company wasn't working"](https://www.baseten.co/blog/building-the-future-of-ai-infrastructure-amir-haghighat/). The change came around 2022. Customers began putting AI models in front of users, where slow answers lose sales. Baseten dropped the app builder and kept the part that ran the models.
 
 ## Timeline
 
@@ -49,11 +49,9 @@ Around this core Baseten has added model training (Loops), closed rooms in which
 
 **Figure 4. Baseten owns the middle layer; the engines are shared with rivals and the chips belong to others.** Source: Baseten posts and docs, 2024 to 2026; supplier filings, August and October 2026.
 
-Baseten says it uses ["OSS frameworks like TensorRT-LLM, SGLang, and vLLM"](https://www.baseten.co/blog/nvidia-dynamo-day-baseten-inference-stack/), picks one for each workload, and then hardens it. (OSS: open-source software.)
+Baseten says it uses ["OSS frameworks like TensorRT-LLM, SGLang, and vLLM"](https://www.baseten.co/blog/nvidia-dynamo-day-baseten-inference-stack/), picks one for each workload, and then hardens it.
 
 ## Technical approach
-
-Only techniques Baseten has documented appear here.
 
 | Technique | What it says it does | Its own claim | Grade |
 |---|---|---|---|
@@ -93,16 +91,16 @@ Baseten leads neither of the two main open engines. Inferact and RadixArk do.
 
 The site times how long an offer takes to finish a set of tasks. The figure shows every open model with at least eight measured offers, as on the pages of its rivals. On GLM-5.4 Baseten was 16th of 21 for speed but fourth cheapest per task. These are public APIs. Much of Baseten's business is private deployments that nobody outside can measure.
 
-Four more outside tests, printed alike on the pages of all five hosts (`data/calc/outside_tests.csv`):
+Four more outside tests, printed alike for all five hosts:
 
 | Test | Baseten | Our other four hosts, where tested |
 |---|---|---|
 | [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also sells its tests to vendors) | 0.33 seconds for the typical answer and 3.2 for the slowest 1%, **first of ten** in both; 95.8% right, none failed | 0.57 to 1.95 and 3.3 to 17 seconds; 95.5% to 99.5% right, up to 4% failed |
-| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, one model (B) | 4.7 points behind the best seller, ninth of twelve, through a marketplace | 0.1 to 2.4 points on this model; Modal not in it. The other tests stand on [their pages](fireworks-ai.md). Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
+| [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, one model (B) | 4.7 points behind the best seller, ninth of twelve, through a marketplace | 0.1 to 2.4 points on this model; Modal not in it. Differences below about 4 [mean little](../../part-2-techniques/case-studies/10-same-model-different-answers.md) |
 | [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines SGLang and vLLM as downloaded: 73% and 76% on the older model, 96% and 87% on the newer) | **72%** on the older one; not in the table of the newer | 72% to 100%; Modal not in it |
 | [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 98.0%, and 74.6% | 98.6% to 100%, and 73.5% to 76.4%; DeepInfra not in it |
 
-**Rooms for agents.** In a [test by ComputeSDK](https://www.computesdk.com/benchmarks/sandboxes/burst-tti) of 25 December 2026, 100 rooms at once, Baseten's Blaxel opened a room in 0.32 seconds in the middle, 9th of 55 (grade C; the tester sells a router to these sellers).
+**Rooms for agents.** With 100 rooms opened at once, Baseten's Blaxel needed 0.32 seconds, 9th of 55 ([ComputeSDK](https://www.computesdk.com/benchmarks/sandboxes/burst-tti), 25 December 2026; C, for the tester sells a router).
 
 Moonshot makes the Kimi models. It gave [Baseten](https://www.baseten.co/blog/how-to-build-a-day-zero-api-for-kimi-k3/) the weights of Kimi K3 early, and [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal) call themselves its partners.
 
@@ -116,7 +114,7 @@ Zed then chose Baseten. The [listed changes](https://www.baseten.co/resources/cu
 
 **Figure 6. Zed confirms the targets were met; the multiples come from Baseten.** Source: Zed, 13 February 2025; Baseten, 25 July 2025, grade D.
 
-**Checking the arithmetic.** 3.6 times the throughput means the same traffic needs 1 ÷ 3.6 = 28% of the GPUs, if load is steady. Milliseconds, GPU type and price were not published. The switch took less than a day, says Baseten. That ease would also let the customer leave.
+**Checking the arithmetic.** 3.6 times the throughput means the same traffic needs 1 ÷ 3.6 = 28% of the GPUs, if load is steady. Milliseconds, GPU type and price were not published. The switch took less than a day, says Baseten. That ease also lets a customer leave.
 
 ## Customers
 
@@ -184,9 +182,9 @@ Long orders secure supply, and become a burden if demand slows. Baseten is said 
 
 **Why customers leave.** We found no named customer who has said it left. [Runpod](https://docs.runpod.io/migrate/baseten.md) and [fal](https://fal.ai/docs/documentation/development/migrate-from-baseten.md) print guides for moving off Baseten.
 
-**Reliability.** Baseten advertises [99.99% uptime](https://www.baseten.co/blog/how-we-built-multi-cloud-capacity-management/). Its [status page](https://status.baseten.co/history) lists 64 incidents from July to 21 December 2026, 15 of them major or critical. One took every shared model API down for 21 minutes on 11 November. Rivals count by other rules (`data/calc/status_pages.csv`).
+**Reliability.** Baseten advertises [99.99% uptime](https://www.baseten.co/blog/how-we-built-multi-cloud-capacity-management/). Its [status page](https://status.baseten.co/history) lists 64 incidents from July to 21 December 2026, 15 of them major or critical. One took every shared model API down for 21 minutes on 11 November. Rivals count by other rules.
 
-**Security.** In July 2026 the security firm Strix, a possible customer, [found a key](https://www.strix.ai/blog/baseten-harbor-github-pat-takeover) of 2023 in a public program file. It gave full rights to Baseten's main code and to private code made for single customers, which the finder did not open. The hole was closed within a day. We found no public word on whether others had used the key (grade C).
+**Security.** In July 2026 the security firm Strix, a possible customer, [found a key](https://www.strix.ai/blog/baseten-harbor-github-pat-takeover) of 2023 in a public program file. It gave full rights to Baseten's main code and to private code of single customers. The hole was closed within a day. We found no public word on whether others had used the key (grade C).
 
 ## Advantage test
 
@@ -218,7 +216,7 @@ Long orders secure supply, and become a burden if demand slows. Baseten is said 
 
 **The fact that would settle it:** gross margin after GPU costs, together with how much of the growth comes from a few large customers. Neither is public. A stock-market filing would show both.
 
-The nearest semiconductor comparison is an outsourced assembly and test company in a boom: real skill and full lines, but the customer owns the design and the supplier owns the scarce input. It breaks down because a change of supplier is quick here, for Baseten and for its customers alike.
+The nearest semiconductor comparison is an outsourced assembly and test company in a boom: real skill and full lines, but the customer owns the design and the supplier owns the scarce input. It breaks down because changing supplier is quick here, for Baseten and its customers alike.
 
 ## Related pages
 

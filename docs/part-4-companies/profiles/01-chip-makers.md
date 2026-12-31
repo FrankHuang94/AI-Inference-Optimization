@@ -6,19 +6,20 @@
 
 This page covers Groq, Cerebras, SambaNova, Etched, AMD, Tenstorrent, d-Matrix and Huawei. [NVIDIA](../deep-dives/nvidia.md) has its own page. Every profile has the same order: the firm, the offer and its price, the software, outside evidence, trouble, our judgment. The subject is the software. The chips are on page [3.18](../../part-3-frameworks/3.18-hardware.md).
 
-- **One question decides:** a new open model comes out today. Who brings it to this chip? With AMD and Huawei it is the makers of the open engines, together with the firm. With Tenstorrent anybody may try. With the other five it is the firm alone.
-- **Speed places** ("first of 13") are our count of the list of sellers at [Artificial Analysis](https://artificialanalysis.ai/leaderboards/providers) on 31 December 2026, grade B.
+- **One question decides:** a new open model comes out today. Who brings it to this chip? With AMD and Huawei it is the makers of the open engines, together with the firm. With Tenstorrent anybody may try. With the other five it is the firm alone, at d-Matrix together with one partner.
+- **Speed places** ("first of 13") are our count of the list of sellers at [Artificial Analysis](https://artificialanalysis.ai/leaderboards/providers) on 31 December 2026, by tokens a second, grade B. Four more tests stand for all token sellers alike in [one table](README.md#the-same-tests-for-all-who-sell-tokens).
+- **Two other names:** InferenceX is a public test bench for chips and engines. MLPerf is an audited contest of the industry.
 - **"Weights"** are the numbers that make up a model. A customer's "own weights" are a model that it has changed itself.
 
 ![Table of eight chip makers with three columns. Who fits a new model: AMD and Huawei with the open engines, Tenstorrent and anybody, the others alone. Place in vLLM or SGLang: AMD and Huawei in the main projects, Tenstorrent an open plug-in, SambaNova a private one, Cerebras for reading only, the rest none found. Outside speed test: AMD, Groq, Cerebras and SambaNova yes, Tenstorrent one press test, Etched and d-Matrix none, Huawei only by a rival.](../../assets/svg/chips-table.svg)
 
 **Figure 1. Only two of the eight have the open engines on their side.** Source: vLLM and SGLang code of December 2026; model lists of the firms, 31 December 2026; `data/calc/outside_tests.csv`.
 
-(Conflict note: Anthropic made the author of this page. AMD, NVIDIA and Google hold shares of Anthropic, and AMD supplies it from 2027. Investors that several of these firms share with Anthropic are Fidelity, BlackRock, Altimeter, T. Rowe Price, Sequoia, Jane Street, Temasek and QIA. Claude models wrote parts of Huawei's plug-in and of AMD's repairs.)
+(Conflict note: Anthropic made the author of this page. AMD, NVIDIA and Google hold shares of Anthropic, and AMD supplies it from 2027. Among the investors that several of these firms share with Anthropic are Fidelity, BlackRock, Altimeter, T. Rowe Price, Sequoia, Jane Street, Temasek, QIA, Coatue and Blackstone. Claude models wrote parts of Huawei's plug-in and of AMD's repairs.)
 
 ## Groq
 
-**The firm.** Founded 2016. In December 2025 NVIDIA paid $17.0 billion for a license to its technology and hired its founder and many engineers. That was no purchase of the firm ([page 4.8](../4.08-deals.md)). What stayed is a cloud with a new chief executive, the third in twelve months. It raised [$1 billion](https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud) in 2026, with NVIDIA among the investors by press reports.
+**The firm.** Founded 2016. In December 2025 NVIDIA took a license to its technology for $17.0 billion, [$13.0 billion of it paid at once](https://s201.q4cdn.com/141608511/files/doc_financials/2026/q4/10K-NVDA.pdf), and hired its founder and many engineers. That was no purchase of the firm ([page 4.8](../4.08-deals.md)). What stayed is a cloud with a new chief executive, the third in twelve months. It raised [$1 billion](https://groq.com/newsroom/groq-closes-usd350-million-series-a-building-the-world-s-leading-ai-inference-cloud) in 2026, with NVIDIA among the investors by its own plan and by the press.
 
 **Offer and price.** Open models by the token on its own chip, the LPU. Gpt-oss-120b costs [$0.33 read and $0.71 written](https://console.groq.com/docs/models), after a rise on 1 December. Until then it was $0.15 and $0.60.
 
@@ -26,17 +27,17 @@ This page covers Groq, Cerebras, SambaNova, Etched, AMD, Tenstorrent, d-Matrix a
 
 ![Three bars: 10 models open to everybody, of which 4 write text; 4 models by contract only; 12 models shut since the license.](../../assets/charts/chips-groq.svg)
 
-**Figure 2. The shelf has shrunk to four models that write text.** Source: Groq's list of [models](https://console.groq.com/docs/models) and [deprecations](https://console.groq.com/docs/deprecations), 31 December 2026, our count, grade B.
+**Figure 2. Ten models for everybody, four of them write text.** Five of the twelve were shut only for customers without a contract. In the year before the license Groq had shut 22. Source: Groq's list of [models](https://console.groq.com/docs/models) and [deprecations](https://console.groq.com/docs/deprecations), 31 December 2026, our count, grade B.
 
-**Outside evidence.** Fast: first or second in all five lists where it stands. Dear in four of them. On right answers Epoch AI put it 10th, 10th and 13th of 18 in December 2025.
+**Outside evidence.** Fast: first or second in all five lists where it stands. Dear in four of them. On right answers Epoch AI put it 10th, 10th and 13th of 18 in December 2025. In Moonshot's check of November 2025 every order to a tool had the right form, but Groq called tools at the right moment in only 70% of the cases (the bar was 80%, grade C).
 
-**Trouble.** Two Llama models were shut for everybody but contract customers. The free plan [shrank to 100 requests a day](https://www.grizzlypeaksoftware.com/articles/p/groq-free-tier-in-2027-whats-left-after-a-year-of-cuts-veoij16h) for each model, a blog reports (grade E). Two former engineers with shares are [suing the directors](https://www.cnbc.com/2026/10/05/nvidia-groq-deal-stockholder-lawsuit.html) over the deal. Groq calls the suit "meritless".
+**Trouble.** The free plan now allows [100 requests a day](https://console.groq.com/docs/rate-limits) for each large model (grade B). A blog remembers [1,000](https://www.grizzlypeaksoftware.com/articles/p/groq-free-tier-in-2027-whats-left-after-a-year-of-cuts-veoij16h) (grade E). Two former engineers with shares are [suing the directors](https://www.cnbc.com/2026/10/05/nvidia-groq-deal-stockholder-lawsuit.html) over the deal. Groq calls the suit "meritless".
 
 **Judgment.** It licensed its recipe, lost its cooks, and plans to buy the finished dish back: racks with NVIDIA's version of its own chip. **To watch in 2027:** the number of models that everybody can buy.
 
 ## Cerebras
 
-**The firm.** Founded 2015. It makes a chip as large as a whole wafer. Listed since May 2026. Third quarter 2026: [$210.8 million](https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073366/cbrsannouncesfinancialresu.htm) of sales, $141.9 million of it from the cloud and other services (grade A). OpenAI alone brought [$72.4 million](https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073494/cbrs-20260930.htm).
+**The firm.** Founded 2015. It makes a chip as large as a whole wafer. Listed since May 2026. Third quarter 2026: [$210.8 million](https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073366/cbrsannouncesfinancialresu.htm) of sales, $141.9 million of it from the cloud and other services (grade A). OpenAI alone brought [$72.4 million](https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073494/cbrs-20260930.htm). It has also [lent Cerebras](https://techcrunch.com/2026/05/04/openais-cozy-partner-cerebras-is-on-track-for-a-blockbuster-ipo/) about $1 billion and may buy more than 33 million of its shares.
 
 **Offer and price.** Answers by the token, reserved capacity, or machines. Gpt-oss-120b costs $0.35 and $0.75, and repeated text gets no discount.
 
@@ -44,11 +45,11 @@ This page covers Groq, Cerebras, SambaNova, Etched, AMD, Tenstorrent, d-Matrix a
 
 ![Three bars: 3 models with a public price, 55 sets of weights by contract, 7 models withdrawn from the public shelf in 2026.](../../assets/charts/chips-cerebras.svg)
 
-**Figure 3. Three on the shelf, 55 behind the counter.** Source: Cerebras, lists of [public](https://inference-docs.cerebras.ai/models/overview) and [dedicated](https://inference-docs.cerebras.ai/dedicated/overview.md) models, 31 December 2026, our count, grade B.
+**Figure 3. Three for everybody, 55 by contract, these three included.** Source: Cerebras, lists of [public](https://inference-docs.cerebras.ai/models/overview) and [dedicated](https://inference-docs.cerebras.ai/dedicated/overview.md) models, 31 December 2026, our count, grade B.
 
-**Outside evidence.** The fastest seller of gpt-oss-120b, first of 13 and first of 12, and the dearest both times. Its answers reached [91.8%](https://artificialanalysis.ai/articles/endpoint-accuracy-index-v1-1) of the reference in October, with an uncertainty from 84.9% to 98.7%. We found no explanation ([case 2.19.10](../../part-2-techniques/case-studies/10-same-model-different-answers.md)).
+**Outside evidence.** The fastest seller of gpt-oss-120b, first of 13 and first of 12, and the dearest both times. Its answers reached [91.8%](https://artificialanalysis.ai/articles/endpoint-accuracy-index-v1-1) of the reference in October, with an uncertainty from 84.9% to 98.7%. We found no explanation ([case 2.19.10](../../part-2-techniques/case-studies/10-same-model-different-answers.md)). In December 2025 Epoch AI had it 4th of 18 with one model and 11th of 15 with another, 26 points behind, because 39% of the answers were cut off or never came.
 
-**Trouble.** A short seller, a firm that earns when the share falls, wrote in October that a wafer lasts about two years. Cerebras [denies it](https://www.cerebras.ai/blog/what-it-took-to-build-wafer-scale-and-why-it-lasts) and points to a test for ten years. Its own books assume three to five.
+**Trouble.** A short seller, a firm that earns when the share falls, wrote in October that a wafer lasts about two years. Cerebras [denies it](https://www.cerebras.ai/blog/what-it-took-to-build-wafer-scale-and-why-it-lasts) and points to a test for ten years. In December a shareholder [sued](https://esgnews.com/cerebras-ipo-lawsuit-chip-lifespan/) on the same ground. Cerebras had raised the life in its books from one to three years [to three to five](https://www.cerebras.ai/blog/what-it-took-to-build-wafer-scale-and-why-it-lasts). No court has ruled. Its [status page](https://status.cerebras.ai/) shows 23 notices of trouble in 2026.
 
 **Judgment.** The top speed at the top price, with two customers for 72% of sales. **To watch in 2027:** whether that share falls.
 
@@ -80,9 +81,9 @@ This page covers Groq, Cerebras, SambaNova, Etched, AMD, Tenstorrent, d-Matrix a
 
 ![Five bars of percent gained by code that OpenAI's models wrote for Etched chips: 14 for reading Kimi K3, 21 for one kernel, then 27, 49 and 116 for DeepSeek-V3.1 with 1, 16 and 256 users.](../../assets/charts/chips-etched.svg)
 
-**Figure 5. At full load the tuned code had reached less than half of what was possible.** Source: [OpenAI and Etched](https://openai.com/index/faster-inference-with-etched/), 18 December 2026, own test, grade D. No speed in tokens is given.
+**Figure 5. With 256 users the new code did more than twice the work of the tuned code.** Source: [OpenAI and Etched](https://openai.com/index/faster-inference-with-etched/), 18 December 2026, own test, grade D. No speed in tokens is given.
 
-**Outside evidence.** None. A job ad of December seeks a person to bring the chip to InferenceX, Artificial Analysis and MLPerf.
+**Outside evidence.** None that we found. A job ad of December seeks a person to bring the chip to InferenceX, Artificial Analysis and MLPerf.
 
 **Trouble.** The great speeds that it claimed in 2024 were never shown to outsiders, that we found.
 
@@ -100,7 +101,7 @@ This page covers Groq, Cerebras, SambaNova, Etched, AMD, Tenstorrent, d-Matrix a
 
 **Figure 6. Nearly half of the accepted repairs only made a model run or answer correctly.** Source: Hyperloom's list and the histories of both engines, 2 December 2026, our count, grade A.
 
-**Outside evidence.** 2,703 of 7,568 runs in InferenceX are on AMD. Two MI355X did 17% to 27% more work in December than in October, by newer software alone ([Artificial Analysis](https://artificialanalysis.ai/hardware-inference-stack/datacenter), our division, grade A).
+**Outside evidence.** 2,703 of 7,568 runs in InferenceX are on AMD. How they compare with NVIDIA is told in [case 3.19.6](../../part-3-frameworks/case-studies/06-rocm-amd.md).
 
 **Trouble.** A flaw in the library that links its chips let a neighbor in the network [run code](https://www.amd.com/en/resources/product-security/bulletin/amd-sb-6033.html). It was repaired in July and made public in September 2026. And vLLM installs with one line only for one version of Python. With an older one the program for NVIDIA arrives, and fails.
 
@@ -116,11 +117,11 @@ This page covers Groq, Cerebras, SambaNova, Etched, AMD, Tenstorrent, d-Matrix a
 
 ![Four steps with the number of language models on each: experimental 16, functional 72, complete 28, top performance 0.](../../assets/charts/chips-tenstorrent.svg)
 
-**Figure 7. By its own marks the open software is half way.** Functional means at least a tenth of the possible speed, complete at least half of it. Source: Tenstorrent, [release list 0.29.0](https://github.com/tenstorrent/tt-inference-server/tree/a75c3561d4a1a005816f35778d85c992800a023a), 30 December 2026, 116 pairs of language model and machine, our count, grade A.
+**Figure 7. By its own marks the open software is halfway for language models.** Functional means at least a tenth of the possible speed, complete at least half of it. For pictures, sound and video 43 of 46 entries are "complete". Source: Tenstorrent, [release list 0.29.0](https://github.com/tenstorrent/tt-inference-server/tree/a75c3561d4a1a005816f35778d85c992800a023a), 30 December 2026, 116 pairs of language model and machine, our count, grade A.
 
-**Outside evidence.** One press test, second hand: 255 tokens a second for one user where the firm claims 350 (grade E). It is not in InferenceX.
+**Outside evidence.** One press test, second hand: before the launch in April 2026 EE Times saw [255 tokens a second](https://www.indexbox.io/blog/tenstorrent-launches-galaxy-blackhole-server-and-cluster/) for one user with DeepSeek R1. The firm says "up to 350" (grade E). It is not in InferenceX.
 
-**Trouble.** One of its models, GLM-5.3, was reachable only [94.2%](https://status.tenstorrent.com/) of the last ninety days.
+**Trouble.** One of its models, GLM-5.3, was reachable only [94.2%](https://status.tenstorrent.com/) of the last ninety days. Most of the gaps were announced as maintenance.
 
 **Judgment.** It is the most open of all and grades itself honestly. A surprise: on the marketplace OpenRouter it sold 1.402 trillion tokens in thirty days, more than Groq, Cerebras and SambaNova together. It is cheap there, not fast. Which chips serve three of its five models is not public. **To watch in 2027:** the first language model marked "top performance".
 
@@ -132,15 +133,15 @@ This page covers Groq, Cerebras, SambaNova, Etched, AMD, Tenstorrent, d-Matrix a
 
 **Software.** Closed, except for one tool. In 2026 it bought [Wallaroo](https://www.unite.ai/d-matrix-buys-wallaroo-to-orchestrate-inference-across-chips/), whose program steers models over mixed chips.
 
-![Bars of tokens a second for one user with gpt-oss-120b, with the number of chips: one OpenAI Jalapeno 832, two H100 with 24 d-Matrix cards 543, five GB200 527, eight H100 275.](../../assets/charts/chips-dmatrix.svg)
+![Bars of tokens a second for one user with gpt-oss-120b, with the number of chips: one OpenAI Jalapeno 832, two H100 with 24 d-Matrix cards of two chips each 543, five GB200 527, eight H100 275.](../../assets/charts/chips-dmatrix.svg)
 
-**Figure 8. Twenty-six chips for one fast answer.** Source: [d-Matrix](https://www.d-matrix.ai/from-20b-to-120b-heterogeneous-attention-ffn-disaggregation-for-gpt-oss-120b-with-d-matrix-corsair-and-nvidia-h100/), December 2026, own test, grade D; the other three from InferenceX, grade B. The last bar is for each of four users.
+**Figure 8. Two GPUs and 24 cards, 50 chips in all, for one fast answer.** Source: [d-Matrix](https://www.d-matrix.ai/from-20b-to-120b-heterogeneous-attention-ffn-disaggregation-for-gpt-oss-120b-with-d-matrix-corsair-and-nvidia-h100/), December 2026, own test, grade D; the other three from InferenceX, grade B. The last bar is for each of four users.
 
-**Outside evidence.** None.
+**Outside evidence.** None that we found.
 
 **Trouble.** A card has 2 gigabytes of fast memory. For a model of middle size d-Matrix needed 24 of them. It also bent the choice of experts toward those already loaded. It says so: 92.1% of the words stay the same.
 
-**Judgment.** It cuts every layer of a model between two makers' chips over an ordinary network. That is new. NVIDIA does the same with a chip of its own. **To watch in 2027:** a first outside result.
+**Judgment.** It cuts every layer of a model between two makers' chips over an ordinary network. We know of no earlier example. NVIDIA does the same with a chip of its own. **To watch in 2027:** a first outside result.
 
 ## Huawei
 
@@ -154,11 +155,11 @@ This page covers Groq, Cerebras, SambaNova, Etched, AMD, Tenstorrent, d-Matrix a
 
 **Figure 9. The plug-in for a foreign engine gets more work than Huawei's own engine.** Source: main branches on GitHub, January to December 2026, our count, grade A. MindIE's home is another site, so its count may be too low.
 
-**Outside evidence.** None that is neutral. Engineers of JD.com got [1.4 to 1.7 times](https://arxiv.org/abs/2510.14686) MindIE's work from the same chips with their own engine (grade B, old versions). DeepSeek [writes](https://github.com/deepseek-ai/DeepInfer) that at its night price one Ascend 950DT earns $17.6 an hour and one NVIDIA SM100 $47.5 (grade C).
+**Outside evidence.** None that is neutral. Engineers of JD.com got [1.2 to 1.7 times](https://arxiv.org/abs/2510.14686) MindIE's work from the same chips with their own engine (grade B, old versions). DeepSeek [writes](https://raw.githubusercontent.com/deepseek-ai/DeepInfer/main/doc/inference_deployment_qa.md) that at its night price one Ascend 950DT earns $17.6 an hour and one NVIDIA SM100 $47.5 (grade C).
 
-**Trouble.** American export rules make the use of several Ascend chips a legal risk (press summary, grade E). vLLM's own test job for Ascend is switched off.
+**Trouble.** By [American guidance of May 2025](https://www.bis.gov/media/1575) the use of the Ascend 910B, 910C and 910D may break export rules (grade A). It does not name the 950 that DeepSeek uses. vLLM's own [test job for Ascend](https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/.buildkite/hardware_tests/ascend_npu.yaml) was switched off for a time. On 31 December it ran again, and it may fail without stopping a release.
 
-**Judgment.** We found no other Chinese chip maker inside both open engines with a top lab in production on its chips. The price is hundreds of engineers. **To watch in 2027:** whether the plug-in follows vLLM within two versions. In December it was six behind.
+**Judgment.** We found no other Chinese chip maker inside both open engines with a top lab in production on its chips. The price is a large team (our reading): 863 people wrote in the plug-in within a year, not all of them Huawei's. **To watch in 2027:** whether the plug-in follows vLLM within two versions. At the end of December its stable version was six behind, its test version one.
 
 ## Related pages
 

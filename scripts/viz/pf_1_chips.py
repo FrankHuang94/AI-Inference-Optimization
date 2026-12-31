@@ -11,10 +11,10 @@ F = lambda c, k: [(r["label"], float(r["value"])) for r in Z.facts(c, k)]
 
 
 def table():
-    y = lambda a, b="": (a, b, G); n = lambda a, b="": (a, b, B); m = lambda a, b="": (a, b, M); w = lambda a, b="": (a, b, None)
+    y = lambda a, b="": (a, b, G); n = lambda a, b="": (a, b, B); m = lambda a, b="": (a, b, C.WAIT); w = lambda a, b="": (a, b, None)
     rows = [("Groq", "", [n("Groq alone"), n("none found"), y("yes")]), ("Cerebras", "", [n("Cerebras alone"), m("for reading only", "on GPUs of others"), y("yes")]), ("SambaNova", "", [n("SambaNova alone"), m("private plug-in", "vllm-rdu"), y("yes")]), ("Etched", "", [n("Etched alone"), n("none found"), n("none")]),
             ("AMD", "", [y("the engine projects", "with AMD"), y("in the main code", "of both"), y("yes, many")]), ("Tenstorrent", "", [y("anybody", "the code is open"), m("own open plug-ins", "for both"), m("one press test")]), ("d-Matrix", "", [n("d-Matrix", "and one partner"), n("none found"), n("none")]), ("Huawei", "", [y("the engine projects", "with Huawei"), y("plug-in for vLLM", "main code of SGLang"), m("only by a rival", "and by DeepSeek")])]
-    Z.grid("svg/chips-table.svg", "Who does the work when a new model comes out", "Eight chip makers, state of 31 December 2026", "; ".join(f"{a}: {'; '.join((q[0] + ' ' + q[1]).strip() for q in p)}" for a, _, p in rows), ("Who fits a new model", "In vLLM or SGLang", "Outside speed test"), rows, "Source: code of vLLM and SGLang, December 2026; model lists and documentation of the firms; data/calc/outside_tests.csv.", legend=[(G, "open to outsiders"), (M, "partly"), (B, "closed or missing")], first=120)
+    Z.grid("svg/chips-table.svg", "Who does the work when a new model comes out", "Eight chip makers, state of 31 December 2026", "; ".join(f"{a}: {'; '.join((q[0] + ' ' + q[1]).strip() for q in p)}" for a, _, p in rows), ("Who fits a new model", "In vLLM or SGLang", "Outside speed test"), rows, "Source: code of vLLM and SGLang, December 2026; model lists and documentation of the firms; data/calc/outside_tests.csv.", legend=[(G, "open to outsiders"), (C.WAIT, "partly"), (B, "closed or missing")], first=120)
 
 
 def shelf(cid, rel, title, labels, source, colors):
@@ -53,7 +53,7 @@ def tenstorrent():
 
 def dmatrix():
     q = F("d_matrix", "chips_for_speed"); items = [(a, v, X if "d-Matrix" in a else N, f"{v:.0f}") for a, v in q]
-    Z.bars("charts/chips-dmatrix.svg", "How many chips one fast answer takes", "Tokens a second for one user, model gpt-oss-120b", items, "Source: d-Matrix, 17 December 2026, own test, grade D; the other three from InferenceX, grade B. The last bar is for each of four users at once.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.33)
+    Z.bars("charts/chips-dmatrix.svg", "What one fast answer takes", "Tokens a second for one user, model gpt-oss-120b", items, "Source: d-Matrix, 17 December 2026, own test, grade D; the other three from InferenceX, grade B. A d-Matrix card holds two chips. The last bar is for each of four users at once.", "; ".join(f"{a}: {t}" for a, _, _, t in items), left=.33)
 
 
 def huawei():
@@ -64,5 +64,5 @@ def huawei():
 if __name__ == "__main__":
     table()
     shelf("groq", "charts/chips-groq.svg", "Groq's shelf: ten models for all, and four of them write text", ["for everybody, with a price", "by contract only", "shut since the license of December 2025"], "Source: Groq, lists of models and deprecations, 31 December 2026, our count, grade B. Four of the ten write text; the others do speech or safety checks.", (G, M, C.WAIT))
-    shelf("cerebras", "charts/chips-cerebras.svg", "Cerebras: three on the shelf, 55 behind the counter", ["for everybody, with a price", "by contract (sets of weights)", "withdrawn from the shelf in 2026"], "Source: Cerebras, lists of public and dedicated models, 31 December 2026, our count, grade B.", (G, M, C.WAIT))
+    shelf("cerebras", "charts/chips-cerebras.svg", "Cerebras: three models for everybody, 55 by contract", ["for everybody, with a price", "by contract (sets of weights)", "withdrawn from the shelf in 2026"], "Source: Cerebras, lists of public and dedicated models, 31 December 2026, our count, grade B.", (G, M, C.WAIT))
     sambanova(); etched(); amd(); tenstorrent(); dmatrix(); huawei()

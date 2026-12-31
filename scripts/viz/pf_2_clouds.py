@@ -35,17 +35,17 @@ def microsoft():
 
 
 def nebius():
-    q = [r for r in Z.facts("nebius", "deals") if "all three" not in r["label"]]; H = 3.5; fig, ax = K.figure("Nebius paid for people and hopes, not for programs", "Three purchases of 2026, million dollars. Orange: price. Blue: the part of it that the accounts call technology", h=H, left=.05, right=.97, top=.75, bottom=.17); alt = []
+    q = [r for r in Z.facts("nebius", "deals") if "all three" not in r["label"]]; H = 3.5; fig, ax = K.figure("Nebius paid for people and hopes, not for programs", "Two purchases and one license with a team (Clarifai), 2026, million dollars. Orange: price. Blue: technology in it", h=H, left=.05, right=.97, top=.75, bottom=.17); alt = []
     for i, r in enumerate(q):
         a, b = (float(x) for x in r["value"].split(";")); ax.bar(i - .2, a, width=.36, color=M); ax.bar(i + .2, b, width=.36, color=N); ax.text(i - .2, a + 6, f"{a:g}", ha="center", fontweight="bold"); ax.text(i + .2, b + 6, f"{b:g}", ha="center", fontweight="bold"); alt.append(f"{r['label'].split(':')[0]}: price {a:g}, technology {b:g}")
     ax.set_xticks(range(len(q)), [r["label"].split(":")[0] for r in q]); ax.set_yticks([]); ax.set_ylim(0, 390); ax.grid(False); ax.spines["left"].set_visible(False)
-    K.save(fig, "charts/clouds-nebius.svg", "Source: Nebius, accounts to 30 September 2026, note 3, grade A. Most of the rest is goodwill. Another $549 million for Eigen AI counts as pay for staff who stay.", "Price and technology in three purchases by Nebius", "; ".join(alt))
+    K.save(fig, "charts/clouds-nebius.svg", "Source: Nebius, accounts to 30 September 2026, note 3, grade A. Most of the rest is goodwill. Another $549 million for Eigen AI counts as pay for staff who stay.", "Price and technology in three deals by Nebius", "; ".join(alt))
 
 
 def coreweave():
     d = {r["label"]: r["value"] for r in Z.facts("coreweave", "tools")}; day = lambda k: K.MONTH(d[k][:7])
-    Z.strip("svg/clouds-coreweave.svg", "Three bought tools, one door", "How CoreWeave put software in front of its chips", "; ".join(f"{k}: {v}" for k, v in d.items()),
-            [(day("Weights & Biases bought"), "Buys Weights & Biases, the workbench of many model builders", M), (day("OpenPipe announced"), "Buys OpenPipe, a tool for tuning models", M), (day("OpenPipe stops serving models"), "OpenPipe's own service ends", B), (day("one name for all: CoreWeave Forge"), "One name for all tools and the service for models: Forge", N)],
+    Z.strip("svg/clouds-coreweave.svg", "Two bought tools, one door", "How CoreWeave put software in front of its chips. Violet: purchase. Red: ended. Blue: product", "; ".join(f"{k}: {v}" for k, v in d.items()),
+            [(day("Weights & Biases bought"), "Buys Weights & Biases, the workbench of many model builders", X), (day("OpenPipe announced"), "Buys OpenPipe, a tool for tuning models", X), (day("OpenPipe stops serving models"), "OpenPipe's own service ends", B), (day("one name for all: CoreWeave Forge"), "One name for all tools and the service for models: Forge", N)],
             "Source: CoreWeave, annual report for 2025 and posts, May 2025 to September 2026.")
 
 

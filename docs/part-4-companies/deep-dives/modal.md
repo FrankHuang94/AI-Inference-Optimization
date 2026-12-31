@@ -93,7 +93,7 @@ Moonshot makes these models. It gave [Baseten](https://www.baseten.co/blog/how-t
 
 From 3 to 30 December Modal carried [40% of the tokens](https://openrouter.ai/provider/modal) of GLM-5.4 on the marketplace OpenRouter (our count, `data/calc/glm54_openrouter_share.csv`), much of it on three days. On 30 and 31 December it was 18% to 22%. In all models together it is small there, with about a seventh of DeepInfra's volume.
 
-**Rooms for agents.** In an [outside test](https://aimultiple.com/ai-agent-sandbox) of December 2026 Modal opened a room in 0.67 seconds, eighth of eleven sellers. The same build job took 132 seconds there, longer than anywhere else (grade B). With a hundred rooms at once it was third of ten in another test. [Page 3.12](../../part-3-frameworks/layers/3.12-structured-output-runtimes.md) has both.
+**Rooms for agents.** In an [outside test](https://aimultiple.com/ai-agent-sandbox) of December 2026 Modal opened a room in 0.67 seconds, eighth of eleven sellers. The same build job took 132 seconds there, longer than anywhere else (grade B). With a hundred rooms at once it needed 0.65 seconds, 15th of 55 ([ComputeSDK](https://www.computesdk.com/benchmarks/sandboxes/burst-tti), 25 December 2026; C, for the tester sells a router). [Page 3.12](../../part-3-frameworks/layers/3.12-structured-output-runtimes.md) has more.
 
 **We found no outside test of its main promise, the fast start of a GPU.**
 

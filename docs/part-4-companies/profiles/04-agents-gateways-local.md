@@ -9,6 +9,7 @@ This page covers E2B, Daytona, LiteLLM, Ollama and LM Studio. None of them makes
 - A *room* (or sandbox) is a closed computer in which an agent may run code without doing harm outside.
 - A *gateway* is one address behind which many sellers of models stand, with one bill and one set of rules.
 - A *wrapper* is a program that makes an engine easy to use and adds little of its own.
+- A *wall* is what keeps the program in one room away from the machine and from the other rooms. The strongest usual one gives each room an operating system of its own. Such walls have holes, too. Amazon closed two in its free program Firecracker in 2026, in [April](https://aws.amazon.com/security/security-bulletins/2026-015-aws) and in [November](https://aws.amazon.com/security/security-bulletins/rss/2026-169-aws/). Anthropic had reported the first. E2B, Daytona and Vercel build on Firecracker. In one search for each we found no word on whether their rooms had been open to them.
 
 The larger firms of the same trades have their own pages: [Modal](../deep-dives/modal.md) for rooms, [OpenRouter](../deep-dives/openrouter.md) for gateways, [Vercel and Cloudflare](03-platforms.md) for both.
 
@@ -16,11 +17,11 @@ The larger firms of the same trades have their own pages: [Modal](../deep-dives/
 
 ## E2B
 
-**The firm.** Founded 2023, San Francisco and Prague, independent. It has raised $38 million by its own word. In October 2026 it had a yearly run rate of [$120 million](https://cc.cz/i-cesi-maji-svoji-ai-raketu-za-rok-vyrostli-ze-170-milionu-na-26-miliardy-a-to-bez-obchodniho-tymu/), one month times twelve, up from $8 million a year before (grades D and E).
+**The firm.** Founded 2023, San Francisco and Prague, independent. It has raised $38 million by its own word. In November 2026 its [release](https://www.financialcontent.com/article/bizwire-2026-11-5-e2b-which-gives-ai-agents-their-own-cloud-computers-passes-120-million-in-annual-recurring-revenue-with-100-inbound) spoke of a yearly run rate of $120 million in the headline and of $100 million in the text (grade D). A year before it had been [$8 million](https://cc.cz/i-cesi-maji-svoji-ai-raketu-za-rok-vyrostli-ze-170-milionu-na-26-miliardy-a-to-bez-obchodniho-tymu/) (press, grade E).
 
 **Offer and price.** A small computer for each session of an agent, by the second. With two processors and four gigabytes of memory it costs [$0.166 an hour](https://docs.e2b.dev/faq/calculate-sandbox-price.md). Sleeping rooms are free. There are no GPUs. A developer writes one call after a one-line installation.
 
-**Software.** Every room is a virtual machine with a kernel of its own, made with Amazon's open program Firecracker. The code is open. But since September 2026 the free version works on [one machine only](https://raw.githubusercontent.com/e2b-dev/runtime/main/self-host.md). For more machines there is a contract.
+**Software.** Every room is a virtual machine with an operating system of its own, made with Amazon's open program Firecracker. The code is open. But since September 2026 the ready-made free version works on [one machine only](https://raw.githubusercontent.com/e2b-dev/runtime/main/self-host.md). For more there is a contract, or a team that builds the setup itself.
 
 ![Three bars: months for each billion rooms started. The first billion took 39 months, the second about 4.5, the third 1.](../../assets/charts/tools-e2b.svg)
 
@@ -28,9 +29,9 @@ The larger firms of the same trades have their own pages: [Modal](../deep-dives/
 
 **Outside evidence.** One [neutral test](https://aimultiple.com/ai-agent-sandbox) of December 2026: a room starts in 0.48 seconds in the typical case, and one build job took 97 seconds, eighth of eleven sellers. A [study of the walls](https://arxiv.org/abs/2606.08433) found that none of 28 probes told a guest anything about the host.
 
-**Trouble.** A failed update stopped new rooms for 23 minutes in January 2026.
+**Trouble.** On 24 June 2026 the whole service was [down for 29 minutes](https://status.e2b.dev/incidents/01KVYDD98RNPD48XQ9RREZFPN3/write-up). In January a failed update had stopped new rooms for 23. A [hole in its Python package](https://intel.aikido.dev/cve/AIKIDO-2026-11070), closed in June, let a prepared text run commands inside a room.
 
-**Judgment.** The largest count of rooms that we found, behind a wall that is free for everybody. **To watch in 2027:** whether the free version gets a second machine back.
+**Judgment.** The largest count of rooms that we found, behind a wall that is free for everybody. **To watch in 2027:** whether the ready-made free version gets a second machine back.
 
 ## Daytona
 
@@ -38,9 +39,9 @@ The larger firms of the same trades have their own pages: [Modal](../deep-dives/
 
 **Offer and price.** Rooms with Linux, Windows or macOS, with or without a GPU. The same small room costs $0.166 an hour if the customer names no region, [$0.190 in the United States](https://www.daytona.com/docs/regions), $0.331 in a named city.
 
-**Software.** Since November 2026 each Linux room is a [Firecracker machine](https://www.daytona.com/docs/en/sandboxes/) as at E2B. Before that, and still on the older platform, the rooms were containers that share one kernel. Daytona closed its source code in June 2026, because AI finds holes in open code, it says.
+**Software.** Since November 2026 each Linux room is a [Firecracker machine](https://www.daytona.com/docs/en/sandboxes/) as at E2B. Before that, and still on the older platform, the rooms were containers that share one operating system. Daytona [closed its source code](https://www.daytona.com/blog/updates/daytona-is-going-closed-source) in June 2026, because AI finds holes in open code. It cites research by Anthropic and Google.
 
-![Row of six dates in 2026: a flaw in Linux reachable from a room in April, source closed in June, virtual machines on request in July, testers with full rights in September, a kernel for each room in November, a break-in in late November.](../../assets/svg/tools-daytona.svg)
+![Row of six dates in 2026: a flaw in Linux reachable from a room in April, source closed in June, virtual machines on request in July, testers with full rights in September, an operating system for each room in November, a break-in in late November.](../../assets/svg/tools-daytona.svg)
 
 **Figure 2. The year in which the wall had to change.** Source: Daytona's posts and notices; CodeAnt AI, 2026, grades B and C.
 
@@ -56,7 +57,7 @@ The larger firms of the same trades have their own pages: [Modal](../deep-dives/
 
 **Offer and price.** A free gateway that a company runs on its own servers: one address, budgets and rules for 140 sellers of models. Sign-on, records and support come with a yearly contract, priced [by the number of requests](https://www.litellm.ai/pricing), "never per token".
 
-**Software.** Open, in Python, with a faster version in Rust in test. A developer changes one line to change the model. The package was loaded 132.6 million times in thirty days, machines included.
+**Software.** Open, in Python, with a faster version in Rust in test. A developer changes one line to change the model. The package was downloaded 132.6 million times in thirty days, machines included.
 
 ![Row of dates: an administrator's key in a public file on 27 May 2026, used by an attacker on 10 October, a poisoned package on 21 October at 11:39, reported at 12:06, removed at 13:23.](../../assets/svg/tools-litellm.svg)
 
@@ -64,7 +65,7 @@ The larger firms of the same trades have their own pages: [Modal](../deep-dives/
 
 **Outside evidence.** We found no neutral test of its speed. Okta writes on its own site that its gateway is ["powered by LiteLLM"](https://www.okta.com/blog/ai/okta-ai-security-unified-gateway/).
 
-**Trouble.** Twice in 2026 strangers put a poisoned version into the official package. In March it stole keys from every machine that loaded it for about 40 minutes. The October case is Figure 3. The first came through a tool of another firm, the second through its own mistake.
+**Trouble.** Twice in 2026 strangers put a poisoned version into the official package. In March a version that stole keys was online for [about 40 minutes](https://docs.litellm.ai/blog/security-update-march-2026) by LiteLLM's account and for [about three hours](https://snyk.io/articles/poisoned-security-scanner-backdooring-litellm) by that of the security firm Snyk. The October case is Figure 3. The first came through a tool of another firm, the second through its own mistake.
 
 **Judgment.** The free standard inside company networks. Its weak spot is the idea itself, for a gateway holds the keys to every model that a company uses. **To watch in 2027:** whether there is a third case.
 
@@ -82,7 +83,7 @@ The larger firms of the same trades have their own pages: [Modal](../deep-dives/
 
 **Outside evidence.** [Mozilla.ai](https://blog.mozilla.ai/benchmarking-local-llm-servers-llama-cpp-llamafile-lm-studio-and-ollama/) (September 2026, maker of a rival) ran the same model files on several machines. With a small model on a server chip Ollama wrote 225 tokens a second and plain llama.cpp 364. With a large model they were level. The wrapper adds a nearly fixed time to every word, and only fast models feel it.
 
-**Trouble.** The US database of flaws holds 32 entries for Ollama, 16 of them from 2026. The worst new one let a prepared model plant a program.
+**Trouble.** The [US database of flaws](https://nvd.nist.gov/vuln/search) holds 32 entries for Ollama, 16 of them from 2026 (our count, grade B). The worst new one let a prepared model plant a program.
 
 **Judgment.** The usual door to local models. Everything behind the door is free elsewhere. **To watch in 2027:** a revenue figure.
 
@@ -98,9 +99,9 @@ The larger firms of the same trades have their own pages: [Modal](../deep-dives/
 
 **Figure 5. What the comfort costs.** Source: Mozilla.ai, September 2026, grade B; one user. On a Mac the difference is a few percent.
 
-**Outside evidence.** Beside Figure 5: its agent solves 52.4% of the tasks in Hugging Face's [test of agents](https://huggingface.co/spaces/harness-hub/harness-leaderboard/raw/main/CHANGELOG.md), level with four others in first place.
+**Outside evidence.** Beside Figure 5: its agent shares the first place with four others in Hugging Face's [test of agents](https://huggingface.co/spaces/harness-hub/harness-leaderboard/raw/main/CHANGELOG.md), a score of results and cost. Hosted models did the thinking there, not a computer at home.
 
-**Trouble.** Six flaws recorded since October 2026. With the worst a stranger could run programs over the network without a password. It has been repaired.
+**Trouble.** Six flaws recorded since October 2026. With the [worst](https://www.zerodayinitiative.com/advisories/ZDI-26-1121/) a stranger could run programs over the network without a password. It has been repaired.
 
 **Judgment.** The most finished program of its kind, on engines that belong to others. **To watch in 2027:** whether Splash replaces both borrowed engines.
 
