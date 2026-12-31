@@ -27,15 +27,15 @@ Words are visible prose and tables, without code, captions or the Sources list (
 
 | Page | Words | Target | Pictures | Minimum |
 |---|---|---|---|---|
-| 0.1 One-page map | 1,305 | 1,500 | 4 | 4 |
+| 0.1 One-page map | 1,326 | 1,500 | 4 | 4 |
 | 0.2 Life of one request | 1,579 | 2,000 | 4 | 4 |
 | 0.3 Reading a performance claim | 1,772 | 2,000 | 5 | 4 |
 | 1.1 Prefill and decode | 1,639 | 1,900 | 5 | 4 |
 | 1.2 Roofline | 1,646 | 1,900 | 4 | 4 |
 | 1.3 KV cache | 1,534 | 1,900 | 6 | 4 |
-| 1.4 Batching | 1,486 | 1,900 | 5 | 4 |
-| 1.5 Workloads | 1,472 | 1,900 | 5 | 4 |
-| 2.0 History | 4,415 | 4,500 | 8 | 8 |
+| 1.4 Batching | 1,490 | 1,900 | 5 | 4 |
+| 1.5 Workloads | 1,474 | 1,900 | 5 | 4 |
+| 2.0 History | 4,422 | 4,500 | 8 | 8 |
 | 2.1 Kernels and compilers | 2,660 | 2,800 | 11 | 8 |
 | 2.2 Efficient attention | 2,489 | 2,800 | 12 | 8 |
 | 2.3 Prefix caching | 2,694 | 2,800 | 10 | 8 |
@@ -51,8 +51,8 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.13 Pruning and distillation | 2,604 | 2,800 | 13 | 8 |
 | 2.14 Pictures, video and voice | 2,767 | 2,800 | 12 | 8 |
 | 2.15 Structured output and agents | 2,718 | 2,800 | 11 | 8 |
-| 2.16 AI-written inference code | 2,953 | 2,800 | 12 | 8 |
-| 2.17 How techniques combine | 2,917 | 3,000 | 6 | 6 |
+| 2.16 AI-written inference code | 2,958 | 2,800 | 12 | 8 |
+| 2.17 How techniques combine | 2,921 | 3,000 | 6 | 6 |
 | 2.18.1 Shrinking attention memory | 1,135 | 1,200 | 5 | 5 |
 | 2.18.2 Continuous batching | 1,085 | 1,200 | 6 | 5 |
 | 2.18.3 FlashAttention | 1,109 | 1,200 | 6 | 5 |
@@ -64,12 +64,12 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.18.9 The cache as the center | 1,124 | 1,200 | 5 | 5 |
 | 2.18.10 Giant expert models on a rack | 1,106 | 1,200 | 6 | 5 |
 | 2.18.11 Reasoning models and agents | 1,128 | 1,200 | 6 | 5 |
-| 2.18.12 AI-written inference code | 1,149 | 1,200 | 6 | 5 |
+| 2.18.12 AI-written inference code | 1,154 | 1,200 | 6 | 5 |
 | 2.19.1 Character.AI | 1,394 | 1,500 | 5 | 5 |
 | 2.19.2 DeepSeek case study | 1,501 | 1,500 | 8 | 5 |
 | 2.19.3 Moonshot and Mooncake | 1,578 | 1,500 | 6 | 5 |
 | 2.19.4 Cursor and Fireworks | 1,380 | 1,500 | 5 | 5 |
-| 2.19.5 Prompt caching prices | 1,392 | 1,500 | 5 | 5 |
+| 2.19.5 Prompt caching prices | 1,396 | 1,500 | 5 | 5 |
 | 2.19.6 Coding-agent traffic | 1,437 | 1,500 | 6 | 5 |
 | 2.19.7 vLLM and SGLang on a rack | 1,534 | 1,500 | 6 | 5 |
 | 2.19.8 Moving to another engine | 1,465 | 1,500 | 5 | 5 |
@@ -90,18 +90,18 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 3.12 Structured output and agent runtimes | 1,895 | 2,000 | 6 | 5 |
 | 3.13 Media frameworks | 1,725 | 2,000 | 6 | 5 |
 | 3.14 One framework, many chips | 1,877 | 2,000 | 5 | 5 |
-| 3.15 Framework comparison | 2,000 | 2,000 | 5 | 4 |
+| 3.15 Framework comparison | 2,007 | 2,000 | 5 | 4 |
 | 3.16 Measuring performance | 1,799 | 2,000 | 6 | 4 |
 | 3.17 The tiny engine | 2,359 | 3,000 | 6 | 4 |
-| 3.18 Hardware | 3,867 | 4,000 | 7 | 6 |
+| 3.18 Hardware | 3,872 | 4,000 | 7 | 6 |
 | 3.19.1 vLLM's redesign | 1,450 | 1,500 | 5 | 5 |
 | 3.19.2 SGLang's language | 1,305 | 1,500 | 5 | 5 |
 | 3.19.3 The end of TGI | 1,373 | 1,500 | 5 | 5 |
 | 3.19.4 NVIDIA opens its software | 1,408 | 1,500 | 5 | 5 |
 | 3.19.5 A new model on release day | 1,294 | 1,500 | 6 | 5 |
 | 3.19.6 AMD's software gap | 1,715 | 1,500 | 6 | 5 |
-| 4.0 How the industry formed | 4,308 | 4,000 | 10 | 8 |
-| 4.1 Market map and twelve briefs | 6,484 | 6,000 | 11 | 8 |
+| 4.0 How the industry formed | 4,313 | 4,000 | 10 | 8 |
+| 4.1 Market map and twelve briefs | 6,497 | 6,000 | 11 | 8 |
 | 4.2 The database | 589 |  | 4 | 4 |
 | 4.3.1 Baseten | 2,298 | 1,800 | 8 | 5 |
 | 4.3.2 Fireworks AI | 2,267 | 1,800 | 10 | 5 |
@@ -116,9 +116,9 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.3.11 Gimlet Labs | 1,689 | 1,800 | 7 | 5 |
 | 4.3.12 Anyscale (Ray) | 2,112 | 1,800 | 7 | 5 |
 | 4.3.13 Red Hat inference (Neural Magic, llm-d) | 1,797 | 1,800 | 9 | 5 |
-| 4.3.14 NVIDIA's inference software business | 2,251 | 1,800 | 7 | 5 |
+| 4.3.14 NVIDIA's inference software business | 2,255 | 1,800 | 7 | 5 |
 | 4.3.15 SiliconFlow | 2,300 | 1,800 | 9 | 5 |
-| 4.3.16 OpenRouter (the wild card) | 2,298 | 1,800 | 8 | 5 |
+| 4.3.16 OpenRouter (the wild card) | 2,300 | 1,800 | 8 | 5 |
 | 4.4 Thirty-five short profiles | 1,700 | 600 | 4 | 4 |
 | 4.4.1 Chip makers judged by their software | 2,124 | 2,400 | 9 | 5 |
 | 4.4.2 Large clouds and GPU clouds | 2,200 | 1,800 | 7 | 5 |
@@ -126,32 +126,32 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.4.4 Agents, gateways and local programs | 1,622 | 1,500 | 5 | 5 |
 | 4.4.5 Pictures, video and voice | 1,459 | 1,500 | 5 | 5 |
 | 4.4.6 Smaller models, faster kernels, shelves for notes | 1,556 | 1,500 | 5 | 5 |
-| 4.5.1 Baseten, Fireworks and Together | 1,255 | 900 | 4 | 4 |
+| 4.5.1 Baseten, Fireworks and Together | 1,258 | 900 | 4 | 4 |
 | 4.5.2 Modal and other serverless platforms | 1,100 | 900 | 4 | 4 |
 | 4.5.3 vLLM with Inferact, and SGLang with RadixArk | 1,026 | 900 | 4 | 4 |
-| 4.5.4 Private engines against open-source engines | 1,296 | 900 | 4 | 4 |
+| 4.5.4 Private engines against open-source engines | 1,298 | 900 | 4 | 4 |
 | 4.5.5 fal and other media-inference providers | 1,139 | 900 | 4 | 4 |
-| 4.6.1 How inference clouds reached very high valuations | 1,289 | 900 | 6 | 5 |
+| 4.6.1 How inference clouds reached very high valuations | 1,294 | 900 | 6 | 5 |
 | 4.6.2 Turning an open-source engine into a company | 1,041 | 900 | 5 | 5 |
 | 4.6.3 The compiler startups | 1,268 | 900 | 5 | 5 |
-| 4.6.4 Why chip makers buy inference software companies | 917 | 900 | 5 | 5 |
-| 4.6.5 A price war | 1,400 | 900 | 5 | 5 |
-| 4.6.6 One customer moved in-house, one moved out | 1,135 | 900 | 5 | 5 |
+| 4.6.4 Why chip makers buy inference software companies | 922 | 900 | 5 | 5 |
+| 4.6.5 A price war | 1,398 | 900 | 5 | 5 |
+| 4.6.6 One customer moved in-house, one moved out | 1,142 | 900 | 5 | 5 |
 | 4.6.7 A lost lead | 957 | 900 | 5 | 5 |
-| 4.7 In-house teams | 1,616 | 2,000 | 4 | 4 |
-| 4.8 Deals | 1,823 | 2,000 | 6 | 4 |
+| 4.7 In-house teams | 1,620 | 2,000 | 4 | 4 |
+| 4.8 Deals | 1,828 | 2,000 | 6 | 4 |
 | 4.9 People and origins | 1,432 | 1,500 | 7 | 4 |
 | 5.1 Cost per token from first principles | 1,408 | 1,300 | 5 | 4 |
-| 5.2 Prices over time | 1,403 | 1,300 | 6 | 4 |
+| 5.2 Prices over time | 1,467 | 1,300 | 6 | 4 |
 | 5.3 Where the margin goes | 1,204 | 1,300 | 5 | 4 |
 | 5.4 Business models | 1,235 | 1,300 | 4 | 4 |
 | 5.5 Demand | 1,287 | 1,300 | 5 | 4 |
 | 5.6 Build, rent or buy an API | 1,344 | 1,300 | 4 | 4 |
-| 6.1 Which layer captures value? | 1,487 | 1,400 | 5 | 4 |
+| 6.1 Which layer captures value? | 1,490 | 1,400 | 5 | 4 |
 | 6.2 What AI-written optimization changes | 1,619 | 1,400 | 5 | 4 |
-| 6.3 Scenarios to 2030 | 1,498 | 1,400 | 5 | 4 |
+| 6.3 Scenarios to 2030 | 1,499 | 1,400 | 5 | 4 |
 | 6.4 One hundred diligence questions | 2,446 | 1,400 | 4 | 4 |
-| 6.5 The nine answers on one page | 1,380 | 1,400 | 4 | 4 |
+| 6.5 The nine answers on one page | 1,389 | 1,400 | 4 | 4 |
 | R.1 Glossary | 5,422 |  | 1 | 1 |
 | R.2 Sixty key papers | 3,041 |  | 1 | 1 |
 | R.3 Master timeline | 1,797 |  | 1 | 1 |

@@ -52,14 +52,14 @@ The full rules are [here](docs/reference/evidence-rules.md).
 <!-- nav:start -->
 | Part | Focus | Pages | Words |
 |---|---|---|---|
-| 0 | Start here | 3 | 4,700 |
-| 1 | Foundations | 5 | 7,800 |
+| 0 | Start here | 3 | 5,000 |
+| 1 | Foundations | 5 | 8,000 |
 | 2 | Optimization techniques ★ | 40 | 78,000 |
 | 3 | Frameworks and software systems ★ | 25 | 56,000 |
-| 4 | Company landscape ★ | 41 | 75,600 |
-| 5 | Economics | 6 | 7,900 |
-| 6 | Synthesis | 5 | 8,400 |
-| Reference | Glossary, papers, timeline, conversation guide, flashcards | 6 | 17,500 |
+| 4 | Company landscape ★ | 41 | 76,000 |
+| 5 | Economics | 6 | 8,000 |
+| 6 | Synthesis | 5 | 8,000 |
+| Reference | Glossary, papers, timeline, conversation guide, flashcards | 6 | 18,000 |
 <!-- nav:end -->
 
 ★ marks the three main parts. [All pages by question](docs/README.md).

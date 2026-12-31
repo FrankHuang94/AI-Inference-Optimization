@@ -3,7 +3,7 @@
 <desc id="d">The engine plans each step and uses four parts: the model, the memory, the guessers and the template. Each box names the number of lines and the matching part in vLLM.</desc>
 <defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
 <rect width="960" height="366" fill="#ffffff"/>
-<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Five parts, 513 lines</text>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Five parts, 514 lines</text>
 <text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Each part has a counterpart in a real engine. Lines include the comments</text>
 <rect x="28.0" y="150.0" width="250.0" height="118.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
 <text x="153.0" y="195.4" font-size="15" fill="#191919" text-anchor="middle" font-weight="700" >THE ENGINE</text>

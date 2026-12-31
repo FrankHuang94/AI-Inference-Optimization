@@ -35,7 +35,7 @@ def short():
     out = ["| Part | Focus | Pages | Words |", "|---|---|---|---|"]
     for k, name in o["parts"].items():
         pages = [p for p in o["pages"] if p["part"] == k]
-        n = round(sum(words((ROOT / p["path"]).read_text(encoding="utf-8")) for p in pages if p["status"] != "planned"), -2)
+        n = round(sum(words((ROOT / p["path"]).read_text(encoding="utf-8")) for p in pages if p["status"] != "planned"), -3)
         out.append(f"| {'Reference' if k == 9 else k} | {'Glossary, papers, timeline, conversation guide, flashcards' if k == 9 else name + (' ★' if k in (2, 3, 4) else '')} | {len(pages)} | {n:,} |")
     return "\n".join(out) + "\n"
 
