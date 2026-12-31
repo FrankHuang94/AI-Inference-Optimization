@@ -1,10 +1,10 @@
 # Progress
 
-**Last session:** 8 (30 and 31 December 2026) · **State:** Parts 0 to 3 and the audit are finished; Part 4 has 12 of its 35 pages · **Data refreshed:** 30 and 31 December 2026
+**Last session:** 9 (31 December 2026) · **State:** Parts 0 to 4 and the audit are finished · **Data refreshed:** 30 and 31 December 2026
 
 ## Exact next step
 
-**Merge the Session 8 pull request into `main`, then start Session 9:** the last seven deep dives (4.3.10 to 4.3.16), thirty-five short profiles (4.4), five comparisons (4.5), seven business cases (4.6), in-house teams (4.7), deals (4.8), people (4.9), and a review of all of Part 4. Read "Ready for Session 9" below first.
+**Merge the Session 9 pull request into `main`, then start Session 10:** Parts 5 and 6, the reference pages, the fast path, a fresh-reader test, a refresh of old facts and the final checks. Read "Ready for Session 10" below first.
 
 ## Session log
 
@@ -17,8 +17,8 @@
 | **5** | Breakthrough stories; remaining 2.19 cases; review Part 2 | Done; merged on 30 December 2026 |
 | **6** | 3.0; 3.2 to 3.7; 3.17 tiny engine | Done; merged on 30 December 2026 |
 | **7** | 3.8 to 3.16; 3.18; 3.19; review Part 3 | Done; merged on 30 December 2026 |
-| **8** | Company database; 4.0; 4.1; first eight deep dives | Done; pull request to merge |
-| 9 | Remaining deep dives; 4.4 to 4.9; review Part 4 | Not started |
+| **8** | Company database; 4.0; 4.1; first eight deep dives | Done; merged on 31 December 2026 |
+| **9** | Remaining deep dives; 4.4 to 4.9; review Part 4 | Done; pull request to merge |
 | 10 | Parts 5 and 6; reference; fast path; final checks | Not started |
 
 ## Pages against target
@@ -102,7 +102,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 3.19.6 AMD's software gap | 1,715 | 1,500 | 6 | 5 |
 | 4.0 How the industry formed | 4,213 | 4,000 | 10 | 8 |
 | 4.1 Market map and twelve briefs | 6,208 | 6,000 | 10 | 8 |
-| 4.2 The database | 589 | | 4 | 4 |
+| 4.2 The database | 589 |  | 4 | 4 |
 | 4.3.1 Baseten | 2,297 | 1,800 | 8 | 5 |
 | 4.3.2 Fireworks AI | 2,234 | 1,800 | 10 | 5 |
 | 4.3.3 Together AI | 2,063 | 1,800 | 9 | 5 |
@@ -112,8 +112,37 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.3.7 Inferact | 1,932 | 1,800 | 8 | 5 |
 | 4.3.8 RadixArk | 1,782 | 1,800 | 8 | 5 |
 | 4.3.9 Tensormesh | 1,791 | 1,800 | 8 | 5 |
+| 4.3.10 Modular | 1,945 | 1,800 | 7 | 5 |
+| 4.3.11 Gimlet Labs | 1,515 | 1,800 | 7 | 5 |
+| 4.3.12 Anyscale (Ray) | 1,622 | 1,800 | 7 | 5 |
+| 4.3.13 Red Hat inference (Neural Magic, llm-d) | 1,522 | 1,800 | 9 | 5 |
+| 4.3.14 NVIDIA's inference software business | 1,870 | 1,800 | 7 | 5 |
+| 4.3.15 SiliconFlow | 1,891 | 1,800 | 9 | 5 |
+| 4.3.16 OpenRouter (the wild card) | 2,046 | 1,800 | 8 | 5 |
+| 4.4 Thirty-five short profiles | 1,100 | 600 | 4 | 4 |
+| 4.4.1 Chip makers judged by their software | 1,720 | 2,400 | 9 | 5 |
+| 4.4.2 Large clouds and GPU clouds | 1,599 | 1,800 | 7 | 5 |
+| 4.4.3 Token sellers and platforms | 1,303 | 1,800 | 6 | 5 |
+| 4.4.4 Agents, gateways and local programs | 1,356 | 1,500 | 5 | 5 |
+| 4.4.5 Pictures, video and voice | 1,323 | 1,500 | 5 | 5 |
+| 4.4.6 Smaller models, faster kernels, shelves for notes | 1,325 | 1,500 | 5 | 5 |
+| 4.5.1 Baseten, Fireworks and Together | 1,016 | 900 | 4 | 4 |
+| 4.5.2 Modal and other serverless platforms | 862 | 900 | 4 | 4 |
+| 4.5.3 vLLM with Inferact, and SGLang with RadixArk | 821 | 900 | 4 | 4 |
+| 4.5.4 Private engines against open-source engines | 868 | 900 | 4 | 4 |
+| 4.5.5 fal and other media-inference providers | 984 | 900 | 4 | 4 |
+| 4.6.1 How inference clouds reached very high valuations | 1,084 | 900 | 6 | 5 |
+| 4.6.2 Turning an open-source engine into a company | 871 | 900 | 5 | 5 |
+| 4.6.3 The compiler startups | 1,065 | 900 | 5 | 5 |
+| 4.6.4 Why chip makers buy inference software companies | 874 | 900 | 5 | 5 |
+| 4.6.5 A price war | 1,058 | 900 | 5 | 5 |
+| 4.6.6 One customer moved in-house, one moved out | 806 | 900 | 5 | 5 |
+| 4.6.7 A lost lead | 811 | 900 | 5 | 5 |
+| 4.7 In-house teams | 1,221 | 2,000 | 4 | 4 |
+| 4.8 Deals | 1,296 | 2,000 | 6 | 4 |
+| 4.9 People and origins | 1,233 | 1,500 | 7 | 4 |
 
-Most pages of Parts 0 to 3 run a tenth to a fifth below their targets. The pages of Part 4 run up to a quarter above them, because the reviews added tests and conditions. Session 9 should shorten them when it reviews Part 4 as a whole.
+Most pages of Parts 0 to 3 run a tenth to a fifth below their targets. The company pages of Session 8 run up to a quarter above them, because the reviews added tests and conditions. The pages of Session 9 are closer to the target, and 4.7 to 4.9 stay below it.
 
 Also done: 10 interactive pages of 14 and the offline company database, 24 animations of 24, and 10 labs, two more than planned.
 
@@ -255,20 +284,18 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 | citations.csv | 8 | | New. How often the 2018 paper on guessing ahead was cited, by year |
 | audit_pages.csv, audit_findings.csv | 147, 445 | | Source of the audit page |
 
-## Ready for Session 9
+## Ready for Session 10
 
-- **The pattern for company pages:** `scripts/viz/company_kit.py` draws doors, stack, rounds, ranks, advantage, price lists and merge rights by one rule. Scores go into `data/calc/advantage_scores.csv`, nine rows for each company, by the rule in `docs/reference/evidence-rules.md`.
-- **4.3.10 Modular** belongs to Qualcomm since 28 July 2026 ($3.1 billion in shares). Decide whether the page follows Modular inside Qualcomm or another firm. **4.3.12 Anyscale** is independent again since 9 December 2026 and begins to sell chips with its software. **4.3.15** has a candidate on evidence: SiliconFlow, whose prospectus shows the first full accounts of a token seller.
-- **Wild card (4.3.16), candidates from Session 8:** OpenRouter with Stripe (its fee and its rules), E2B or Daytona (rooms for agents), Decart (software for owners of chips, sale to Amazon not closed), SiliconFlow if it is not 4.3.15.
-- **4.4 profiles:** `data/companies.csv` has a row with source, money and state for every candidate.
-- **4.5 comparisons:** the pages 4.3.1 to 4.3.9 hold the scores, `data/calc/seller_ranks.csv` the ranks of five sellers on one day, `data/calc/modal_same_machine.csv` prices for the same machine, `data/calc/fal_price_ratio.csv` prices against the maker.
-- **4.6 cases:** the raw material is on page 4.0 (compilers, price war, what a sale meant for customers) and in `data/calc/raised_vs_sold.csv`, `mixtral_prices.csv` and `shakeout.csv`. Cursor and Notion moved away from Fireworks (page 4.3.2).
-- **4.7 in-house teams:** `data/calc/lab_engines.csv`, twelve labs with a source for each.
-- **4.8 deals:** 140 rows in `data/deals.csv`. NVIDIA and Hugging Face, Amazon and Decart, and Palo Alto Networks and Applied Compute had not closed on 30 December 2026.
-- **Three questions for the owner,** open since Session 1 or found by a reviewer: early commits show a private email address; `BUILD_SPEC_inference.md` (line 53) and `CLAUDE.md` (the reader line) describe the reader's profession in a public repository; `CLAUDE.md` in `data_tech_db_claude` names an employer. We changed nothing, because these are the owner's files.
-- **Company pages are tied to tables by tests:** `tests/test_companies.py` compares scores, counts and conflict notes. New companies must be added to its list and to `calc/outside_tests.csv` if they sell tokens.
-- **Check first:** whether those deals have closed, Anthropic's first quarterly report as a listed company, results of Cerebras, whether SiliconFlow is listed, and Modal's price list.
-- **Name Anthropic's ties** with a source on every page, in the short note under the snapshot.
+- **Scope:** Part 5 (six pages on economics), Part 6 (five pages of synthesis), the reference pages, the fast path, a fresh-reader test, a refresh of facts older than 30 days, final checks and the final report.
+- **5.1 and 5.3, cost and margin:** `data/calc/market_margins.csv` (18 public margins), `scripts/calc/price_war.py` (what a million tokens costs a seller), `scripts/calc/valuations.py`, `data/calc/valuation_listed.csv` (listed clouds and software firms), the accounts of SiliconFlow (page 4.3.15).
+- **5.2, prices over time:** `data/prices.csv` (450 rows), `data/calc/price_weekly.csv`, `price_70b.csv`, `mixtral_prices.csv`.
+- **5.4, business models:** the comparisons 4.5.1 and 4.5.2, support prices in `data/calc/support_prices.csv`, `data/calc/serverless_bill.csv`.
+- **5.5, demand:** Vercel's and OpenRouter's shares by month (pages 4.4.3 and 4.3.16).
+- **5.6, build, rent or buy:** case 4.6.6 gives two break-even sums (`scripts/calc/inhouse_cases.py`), page 4.3.12 a third (`scripts/calc/anyscale_case.py`).
+- **6.1 and 6.3:** the sixteen score tables (`data/calc/advantage_scores.csv`), the deals (`data/calc/deal_results.csv`), the engine leads (`data/calc/engine_leads.csv`).
+- **6.2, AI-written optimization:** card 2.16, µSmith on page 4.5.4, AMD's agents on 4.4.1, Gimlet on 4.3.11.
+- **Check first:** whether the European Commission has decided on Hugging Face, whether Decart, Applied Compute and Koyeb have closed, whether Anthropic has reported as a listed company, and new releases of vLLM, SGLang and Dynamo since the pinned ones.
+- **Decisions for the owner:** what to do with numbers from Artificial Analysis (see the [verification log](docs/reference/verify-log.md), "Terms of a source"). Open since Session 1: early commits show a private email address; `BUILD_SPEC_inference.md` and `CLAUDE.md` describe the reader's profession; `CLAUDE.md` in `data_tech_db_claude` names an employer. We changed nothing, because these are the owner's files.
 
 ## Findings that affect later sessions
 
@@ -326,6 +353,9 @@ See the [verification log](docs/reference/verify-log.md) for every caution, conf
 18. **Case 3.19.6 rests on one benchmark.** The mix of models and chips changed during the year, so "the gap" is a range and not a line.
 19. One claim on 3.8, vLLM without its compiler, is marked `[VERIFY]`.
 20. Results previewed on 21 December for AI-written kernels cannot be repeated by outsiders yet.
-21. **Part 4 rests largely on the companies' own words.** 45% of the revenue figures and 44% of the funding rounds are grade E, and no host has published a margin or a profit. Filings on sec.gov refused automated reading in this session, so facts from them rest on rows read earlier.
+21. **Part 4 rests largely on the companies' own words.** 40% of the revenue figures and 43% of the funding rounds are grade E, and no American host has published a margin or a profit. Filings on sec.gov refused automated reading in this session, so facts from them rest on rows read earlier.
 22. **The advantage scores are judgments by one rule.** Firms with a public price list are measured more often than others, and a private deployment is measured by nobody. The scores should not be added up.
 23. **Nearly half of the founding years** on page 4.0 come from directories or the press and may be off by one.
+24. **The short profiles are short.** For most of the 35 firms two or three outside facts carry the judgment. The index sorts them by our reading.
+25. **Small numbers.** What becomes of a product after a sale (75 cases), how long an engine's lead lasts (7) and what an origin in a laboratory is worth (41 firms) are patterns, not proofs.
+26. **Case 4.6.6 has no bill after the move.** The saving is our arithmetic from the customer's own study.

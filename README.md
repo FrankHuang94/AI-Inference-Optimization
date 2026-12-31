@@ -4,7 +4,7 @@
 
 A visual, sourced knowledge base. Software comes first: techniques, engines, frameworks and the companies built on them. Chips appear only where they change the software.
 
-> **Status, 30 December 2026: Parts 0 to 3 are written. Part 4 has its history, the market map, the company database and nine company pages.** The rest is planned. See [progress](PROGRESS.md) and the [full contents](docs/README.md).
+> **Status, 31 December 2026: Parts 0 to 4 are written.** Parts 5 (economics) and 6 (synthesis) are planned. See [progress](PROGRESS.md) and the [full contents](docs/README.md).
 
 ## Start here
 
@@ -84,6 +84,34 @@ Every company is scored by [the same written rule](docs/reference/evidence-rules
 | [Inferact](docs/part-4-companies/deep-dives/inferact.md) | How does the team behind vLLM earn money with something free? |
 | [RadixArk](docs/part-4-companies/deep-dives/radixark.md) | Why does the team behind SGLang say that its engine is not the business? |
 | [Tensormesh](docs/part-4-companies/deep-dives/tensormesh.md) | Will anybody pay for a shelf for a model's notes? |
+| [Modular](docs/part-4-companies/deep-dives/modular.md) | What did Qualcomm get for three billion dollars? |
+| [Gimlet Labs](docs/part-4-companies/deep-dives/gimlet-labs.md) | Can one model run on the chips of two makers at once, and does it pay? |
+| [Anyscale](docs/part-4-companies/deep-dives/anyscale.md) | What is a company worth that steers a widely used free program? |
+| [Red Hat](docs/part-4-companies/deep-dives/red-hat.md) | Who pays for a free engine that stands still? |
+| [NVIDIA](docs/part-4-companies/deep-dives/nvidia.md) | Why does a chip maker give its inference software away? |
+| [SiliconFlow](docs/part-4-companies/deep-dives/siliconflow.md) | What do the accounts of a token seller show? |
+| [OpenRouter](docs/part-4-companies/deep-dives/openrouter.md) | How does a shop with 5.5% earn from falling prices? |
+| [Thirty-five short profiles](docs/part-4-companies/profiles/README.md) | Who else is there, from Groq to VAST Data? |
+| [In-house teams](docs/part-4-companies/4.07-in-house-teams.md) | What do the large labs run themselves, and what do they still buy? |
+| [Deals](docs/part-4-companies/4.08-deals.md) | What becomes of a product after its maker is sold? |
+| [People and origins](docs/part-4-companies/4.09-people-origins.md) | Which laboratories stand behind the companies? |
+
+## Side by side: five comparisons and seven business cases
+
+| Page | Question |
+|---|---|
+| [Baseten, Fireworks and Together](docs/part-4-companies/comparisons/01-baseten-fireworks-together.md) | Three hosts, one market: where do they differ? |
+| [Serverless platforms](docs/part-4-companies/comparisons/02-serverless-platforms.md) | Why does the same small job cost $12 or $770 a month? |
+| [Inferact and RadixArk](docs/part-4-companies/comparisons/03-inferact-radixark.md) | vLLM or SGLang, and does the company behind it matter? |
+| [Private engines against open ones](docs/part-4-companies/comparisons/04-private-vs-open-engines.md) | Who is faster, and who measured it? |
+| [Media inference](docs/part-4-companies/comparisons/05-media-inference.md) | Six shops sell the same models. What is the difference? |
+| [High valuations](docs/part-4-companies/case-studies/01-valuations.md) | What must come true for a host to be worth $30 billion? |
+| [An open engine becomes a company](docs/part-4-companies/case-studies/02-open-source-to-company.md) | How did older firms earn money with a free program? |
+| [The compiler startups](docs/part-4-companies/case-studies/03-compiler-startups.md) | Why did four firms that sold speed end up with chip makers? |
+| [Chip makers buy software](docs/part-4-companies/case-studies/04-chip-makers-buy-software.md) | Which reasons do the buyers give themselves? |
+| [A price war](docs/part-4-companies/case-studies/05-price-war.md) | What happens when 48 sellers offer one model? |
+| [One customer in, one out](docs/part-4-companies/case-studies/06-in-house-and-out.md) | When does it pay to run a model oneself? |
+| [A lost lead](docs/part-4-companies/case-studies/07-lost-lead.md) | Why did fal overtake Replicate? |
 
 ## The stories: twelve ideas that made inference cheap
 
