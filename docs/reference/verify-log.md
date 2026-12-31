@@ -34,7 +34,7 @@ Covers the last seven company pages (4.3.10 to 4.3.16), thirty-five short profil
 | 4.6.6 | Fin's bill after the move | Not public; our arithmetic from its own study | "Our arithmetic" in the text and the picture |
 | 4.6.7 | Why fal overtook Replicate | Nobody says it; the founders name neither fal nor money | "Our reading", with what speaks against it |
 | 4.7 | Changes by company address | Two thirds of all changes show no company | "A zero is no proof" |
-| 4.8 | What became of 84 products (72 purchases, 6 licenses with hiring, 6 hires) | Our look at sites and notices on one day; dead sites count as ended | Rule and links in `data/calc/deal_results.csv` |
+| 4.8 | What became of 85 products (73 purchases, 6 licenses with hiring, 6 hires) | Our look at sites and notices on one day; dead sites count as ended | Rule and links in `data/calc/deal_results.csv` |
 | 4.9 | Founders from a laboratory | A written rule; four weak cases | Counts without and with the weak cases |
 
 ### `[VERIFY]` later

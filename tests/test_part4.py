@@ -90,6 +90,16 @@ class Index(unittest.TestCase):
                 s = text(f"deep-dives/{path.get(c, c)}.md"); self.assertRegex(s, rf"\*\*Verdict: {word.lower()}", c); self.assertRegex(s, rf"\| Verdict \| \*\*{word}", c)
         self.assertIn("Eleven have a temporary advantage, five an unproven one, none a durable one", text("4.01-market-map.md"))
 
+    def test_deals_are_counted_in_three_forms(self):
+        import deal_results as D
+        from collections import Counter
+        s = text("4.08-deals.md"); n = len(D.rows()); k, l, h = D.known(), D.known("license"), D.known("hire"); c = Counter(r["result_kind"] for r in k)
+        self.assertIn(f"**{n} deals since 2023**", s); self.assertIn(f"For {len(k)} completed purchases we know the result: {c['kept']} products are still on offer, {c['folded_in']} went into the buyer's own, {c['closed']} ended, {c['opened']} was given away", s)
+        self.assertIn(f"Source: our look at {len(k)} products", s); self.assertIn(f"Prices are missing for {sum(not r['price'] for r in D.rows())} of the {n}", s)
+        self.assertEqual((len(h), {r["result_kind"] for r in h}, len(l), sum(r["result_kind"] == "kept" for r in l)), (6, {"closed"}, 6, 4))
+        for g, name in (("chip makers", "Chip makers"), ("clouds and hosts", "Clouds and hosts"), ("other buyers", "Other buyers"), ("AI labs", "AI labs")):
+            z = Counter(r["result_kind"] for r in k if r["group"] == g); self.assertRegex(s, rf"{name} {sum(z.values())}: {z['kept']}\D")
+
     def test_labs_are_sorted_alike(self):
         a, b = text("4.01-market-map.md"), text("4.07-in-house-teams.md")
         for group in ("DeepSeek, Z.ai, Mistral, Meta", "Moonshot, MiniMax, Thinking Machines"):
