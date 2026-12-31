@@ -1,6 +1,6 @@
 # CLAUDE.md: working rules
 
-Read this first, then `PROGRESS.md`. `BUILD_SPEC_inference.md` is the source of truth for scope. Unless the owner says otherwise, build **one row of its session table per session**, then stop and report.
+Read this first, then `PROGRESS.md`. `BUILD_SPEC_inference.md` is the source of truth for scope. All ten sessions of its table are done. What is left is the **monthly refresh**: the prompt in its Appendix A, then "What ages first" in `PROGRESS.md`. One refresh for each session, then stop and report.
 
 ## What this is
 
@@ -55,6 +55,7 @@ A visual, sourced knowledge base on how AI inference is made faster and cheaper,
 - `data/outline.yml`: page list and status (`planned`, `draft`, `sample`, `final`). `make nav` rebuilds the contents tables.
 - `data/templates.yml`: required headings, pictures and word range per page type.
 - `data/*.csv`: facts. Schema in `data/schema.yml`, guide in `docs/reference/data-schema.md`.
+- `docs/reference/` lists (glossary, papers, timeline, fast path, flashcards) and page 6.4 are built from `data/` by `make reference`; never edit them by hand.
 - `scripts/viz/<page>.py`: one script per page draws all its pictures. `make visuals` runs them all.
 - `scripts/interactive/`: sources of the offline pages (shared style, small chart library, data markers). `make interactive` writes `docs/interactive/*.html`; never edit the built files, except the older speculative-decoding simulator. `labs/`: CPU labs. `tests/`: tests for labs, simulators and calculations.
 - Links to the earlier repos: `https://github.com/FrankHuang94/<repo>/blob/HEAD/<path>`. **Check its verdict in `data/audit_pages.csv` before linking it**; audit it first if it has none. Never modify those repos.
@@ -68,6 +69,7 @@ make visuals          # redraw every picture
 make nav              # rebuild contents tables from data/outline.yml
 make interactive      # rebuild the offline pages after changing data/ or scripts/interactive
 make audit            # rebuild the audit tables from data/audit_*.csv
+make reference        # rebuild glossary, papers, timeline, fast path, flashcards and page 6.4 from data/
 make check-external   # open every outside link (slow, needs the network)
 ```
 

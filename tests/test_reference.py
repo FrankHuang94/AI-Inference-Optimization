@@ -68,6 +68,12 @@ class Reference(unittest.TestCase):
             text = numbers((ROOT / PAGE[r["page"]]["path"]).read_text(encoding="utf-8")) | {"2022", "2023", "2024", "2025", "2026"}
             self.assertFalse(numbers(r["question"] + " " + r["answer"]) - text, (r["page"], r["question"]))
 
+    def test_front_door(self):
+        """The counts in README.md are those of the files."""
+        s = (ROOT / "README.md").read_text(encoding="utf-8"); n = {k: len(rows(f"{k}.csv")) for k in ("companies", "funding", "revenue", "deals", "benchmarks", "prices", "milestones", "frameworks", "visuals")}
+        self.assertIn(f"{len(PAGE)} pages, {n['visuals']} pictures, 14 pages to play with", s)
+        self.assertIn(f"{n['companies']} companies, {n['funding']} funding rounds, {n['revenue']} revenue figures, {n['deals']} deals, {n['benchmarks']:,} measurements, {n['prices']} token prices, {n['milestones']:,} dated events and {n['frameworks']} programs", s)
+
     def test_framework_rules(self):
         """The rules of the framework comparison explorer follow page 3.15."""
         js = 'const {fits}=require(process.argv[1]);const f=(o)=>Object.fromEntries(fits(o).map(x=>[x.id,x.s]));console.log(JSON.stringify([f({where:"server",chip:"nvidia",load:"chat",owner:false}),f({where:"server",chip:"amd",load:"chat",owner:false}),f({where:"one",chip:"apple",load:"chat",owner:false}),f({where:"many",chip:"nvidia",load:"agent",owner:true})]))'
