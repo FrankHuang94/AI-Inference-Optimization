@@ -4,7 +4,7 @@
 
 *Inference* is running a finished AI model to get an answer. It happens every time somebody asks. This is a visual, sourced book about it: 131 pages, 873 pictures, 14 pages to play with, a searchable database of companies, and the tables behind it all. Software comes first. Chips appear where they change the software.
 
-**For whom:** you know business, finance or chips, and you do not write software. Code is explained in plain English first and shown second.
+**For whom:** you know business, finance or chips, and you do not write software. Code is explained in plain English first and shown second. 简体中文: a [Chinese translation of all pages](zh-CN/README.md), for reference only.
 
 > **Status: complete on 31 December 2026.** Prices, versions and deals age within weeks. Each page names the day on which it was checked, and [this list](PROGRESS.md#what-ages-first) says what will be wrong first.
 

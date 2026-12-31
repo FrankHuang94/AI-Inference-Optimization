@@ -1,10 +1,10 @@
 # Progress
 
-**Last session:** 10 (31 December 2026) · **State:** all parts are written · **Data refreshed:** 31 December 2026
+**Last session:** 10 (31 December 2026) · **State:** all parts are written, with a Chinese reference translation · **Data refreshed:** 31 December 2026
 
 ## Exact next step
 
-**Merge the pull request of Session 10 into `main`.** That ends the build. After that the repo needs a monthly refresh: use the prompt in Appendix A of `BUILD_SPEC_inference.md`, start with "What ages first" below, then with the 51 signposts in `data/calc/signposts.csv`.
+**Merge the pull request with the Chinese translation into `main`.** The ten sessions of the build are merged. After that the repo needs a monthly refresh: use the prompt in Appendix A of `BUILD_SPEC_inference.md`, start with "What ages first" below, then with the 51 signposts in `data/calc/signposts.csv`. At the end of a refresh run `make zh-status` and bring the Chinese pages that it lists up to date (see "The Chinese translation" below).
 
 ## Session log
 
@@ -19,7 +19,8 @@
 | **7** | 3.8 to 3.16; 3.18; 3.19; review Part 3 | Done; merged on 30 December 2026 |
 | **8** | Company database; 4.0; 4.1; first eight deep dives | Done; merged on 31 December 2026 |
 | **9** | Remaining deep dives; 4.4 to 4.9; review Part 4 | Done; merged on 31 December 2026 |
-| **10** | Parts 5 and 6; reference; fast path; fresh-reader test; refresh; final checks | Done; pull request to merge |
+| **10** | Parts 5 and 6; reference; fast path; fresh-reader test; refresh; final checks | Done; merged on 31 December 2026 |
+| **Extra** | Simplified Chinese translation in `zh-CN/`, for reference only, asked for by the owner | Done; pull request to merge |
 
 ## Pages against target
 
@@ -382,6 +383,20 @@ Sentences that will be wrong soon, with the day. The pages name their date.
 | February 2027 | First report of Anthropic as a listed company; results of all clouds and memory makers for the fourth quarter | 5.3, 5.5, 6.1, 6.3 |
 | First half of 2027 | Decision on NVIDIA and Hugging Face; Decart, Applied Compute and Koyeb may close | ten pages; search for "had not closed" |
 | Any day | An outside repeat of GPT-Ada's kernels | 2.16, 4.1, 4.5.4, 6.2, 6.3 |
+
+## The Chinese translation
+
+Asked for by the owner on 31 December 2026: a Simplified Chinese version in a folder of its own, for reference only. It lives in `zh-CN/` and starts at [`zh-CN/README.md`](zh-CN/README.md).
+
+- **Covered:** all 131 pages, the README, the contents page and the evidence rules. The words of the seven flow diagrams and our own notes beside code are translated, too.
+- **Left in English:** the words inside pictures, the offline pages, the lists of sources, code, data tables, the working files (this one, the build spec, the verification log, the data guide, the picture rules, the audit).
+- **English is the source.** Nobody but Claude has read the Chinese text. Quotes of English speakers are translations.
+- **Checked by script:** every number and link of every paragraph against the English one, bold marks, leftover English, lost hedges and negations, the agreed terms, sentences left out, and the display of every page.
+- **First review:** four fresh readers compared 38 pages line by line. They found 152 points, 47 of them wrong in meaning, and no missing sentence and no wrong number. All were corrected, and the same kinds of slips were searched for on every page.
+- **Second check:** two fresh readers read only the 695 lines corrected until then. They found 35 more points, four of them wrong in meaning; one was a speed a second that read as an amount a day. All were corrected; nobody has checked these last corrections.
+- **Read again by the translator:** eighteen more pages line by line, among them the rest of the fast path, the rest of Part 5 and the glossary (one more wrong meaning). On the other 76 pages the key points, headings, figure titles, bold openings, short table cells and about 980 sentences with a comparison or a condition (none reversed, about thirty unclear). The rest of the text of those 76 pages has had no second reading.
+- **Found on the way:** pages 2.10 and 3.18 gave TileRT's lead at the highest speed as 2.3 times. The data say 2.40 (`data/calc/tilert_vs_open.csv`), as pages 4.5.4 and 6.3 do. Corrected in both languages.
+- **Keeping it current:** each page carries the fingerprint of its English page. `make zh-status` lists the ones that are older. Change the Chinese text by hand, then run `python scripts/checks/zh_status.py --stamp zh-CN/<page>`.
 
 ## Decisions for the owner
 

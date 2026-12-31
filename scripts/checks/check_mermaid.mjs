@@ -9,7 +9,7 @@ const out = process.argv[2]; const walk = d => fs.readdirSync(d, { withFileTypes
 const b = await pw.chromium.launch(); const p = await b.newPage({ viewport: { width: 1100, height: 900 } });
 await p.setContent('<div id="x"></div>'); await p.addScriptTag({ path: lib });
 let n = 0, bad = 0;
-for (const f of ['README.md', ...walk('docs').filter(f => f.endsWith('.md'))]) {
+for (const f of ['README.md', ...['docs', 'zh-CN'].filter(d => fs.existsSync(d)).flatMap(walk).filter(f => f.endsWith('.md'))]) {
   if (!fs.existsSync(f)) continue; let i = 0;
   for (const m of fs.readFileSync(f, 'utf8').matchAll(/^```mermaid\n([\s\S]*?)^```/gm)) {
     n++; i++;
