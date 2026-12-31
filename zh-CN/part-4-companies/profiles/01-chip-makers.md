@@ -8,7 +8,7 @@
 
 ## 如何阅读这些简介
 
-本页涵盖 Groq、Cerebras、SambaNova、Etched、AMD、Tenstorrent、d-Matrix 和华为。[NVIDIA](../deep-dives/nvidia.md) 有自己的一页。每篇简介次序相同：公司、产品与价格、软件、外部证据、麻烦、我们的判断。主题是软件。芯片见第 [3.18 一章讲完硬件](../../part-3-frameworks/3.18-hardware.md) 页。
+本页涵盖 Groq、Cerebras、SambaNova、Etched、AMD、Tenstorrent、d-Matrix 和华为。[NVIDIA](../deep-dives/nvidia.md) 有自己的一页。每篇简介次序相同：公司、产品与价格、软件、外部证据、麻烦、我们的判断。主题是软件。芯片见 [3.18 一章讲完硬件](../../part-3-frameworks/3.18-hardware.md)。
 
 - **一个问题就能区分：** 今天出了一个新的开放模型，由谁把它带到这款芯片上？对 AMD 和华为，是开源引擎的制作者与公司一起。对 Tenstorrent，任何人都可以尝试。对其余五家，只有公司自己，d-Matrix 则与一个伙伴一起。
 - **速度名次**（如“13 个中第一”）由我们于 2026 年 12 月 31 日在 [Artificial Analysis](https://artificialanalysis.ai/leaderboards/providers) 的卖家榜单中按每秒词元数统计，等级 B。另外四项测试，对所有词元卖家以同样方式列在[一张表](README.md#the-same-tests-for-all-who-sell-tokens)里。

@@ -1,4 +1,4 @@
-# 2.19.8 一个线上业务团队更换引擎：Superhuman
+# 2.19.8 一个线上服务团队更换引擎：Superhuman
 
 > 仅供参考的中文译文，以[英文原文](../../../docs/part-2-techniques/case-studies/08-engine-migration.md)为准。图中文字为英文。
 
@@ -14,7 +14,7 @@
 - 出了四次问题，**四次都是客户发现的**。
 - 不到一年后，该模型又在另一家供应商处运行在 vLLM 上。引擎换了，公司自己的网关没有换。这就是启示。
 
-## 机构与负载
+## 机构与工作负载
 
 Grammarly 在人们打字时标出错误。没有人主动要求它，所以模型一直在运行。该公司说有 [4,000 万日活用户](https://blog.superhuman.com/scaling-gec-inference/)，每周约 1,000 亿个请求。
 

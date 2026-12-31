@@ -15,7 +15,7 @@
 - **用于测试的机器太少。** 最有名的 AMD 批评者称这是其软件的主要风险之一，并不怪罪工程师。
 - *利益冲突说明。* 开发 Claude 的 Anthropic 已在本页所测的 MI355X 上运行。2026 年 7 月，它同意部署最多两吉瓦的 AMD 下一代芯片。AMD 承诺向 Anthropic 投资最多 50 亿美元。11 月，AMD 是合计[买入 260 亿美元](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) Anthropic 股份的七家公司之一，NVIDIA 也是。Claude 帮助编写 AMD 的软件。测试中的编程会话录制自 Claude Code。本页也由 Claude 撰写。
 
-## 机构与负载
+## 机构与工作负载
 
 AMD 出售与 NVIDIA 竞争的加速器。它的大客户有能力自己编写内核。其他所有人都指望开放引擎能用。
 

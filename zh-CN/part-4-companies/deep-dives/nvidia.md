@@ -139,7 +139,7 @@ NVIDIA 不出售答案，所以其他公司页面上的外部测试不适用。�
 
 **收购方面的麻烦。** 美国司法部正在审查 Groq 交易的结构是否[为了避开审查](https://thenextweb.com/news/doj-nvidia-groq-licensing-antitrust-review)（《纽约时报》，2026 年 9 月，经转述，等级 E）。它还[关注了](https://www.tomshardware.com/tech-industry/artificial-intelligence/dept-of-justice-reportedly-probes-nvidia-over-usd13-billion-hugging-face-ai-platform-acquisition-concerns-raised-over-competition-in-ai-and-pressure-on-customers) Hugging Face 和 Slurm 的制作者（Reuters，经转述，等级 E）。NVIDIA 称 Groq 的故事是“美国制度按设计运转的绝佳例子”。两家美国机构在 12 月 17 日写道，这类大型交易[必须事先申报](https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf)。对 Hugging Face，NVIDIA 自己[请求](https://ieu-monitoring.com/editorial/eu-commission-to-review-nvidias-proposed-acquisition-of-hugging-face/1257079)欧盟委员会审查，在审查结束之前不得完成交易。
 
-**软件方面的麻烦。** 2026 年 5 月，NVIDIA 关闭了其[服务器 Triton 的一个漏洞](https://www.tenable.com/cve/CVE-2026-24207)，评分为 10 分中的 9.8 分，陌生人不必登录就能进入。2025 年 8 月，安全公司 Wiz 展示过如何[完全接管](https://www.infosecurity-magazine.com/news/vulnerabilities-nvidias-triton/)一台 Triton 服务器。在一次检索中，我们没有找到以这种方式真正入侵的报告。十二个 NIM 模型（包括 Kimi K3 的容器）将在 [2027 年 1 月 17 日](https://docs.nvidia.com/nim/large-language-models/2.1.8/resources/eol-notices)失去支持。NVIDIA 承诺至少提前 30 天通知。页面没有写明它在哪一天告知客户。2026 年 5 月，一些以声音为业的人起诉 NVIDIA 和另外八家公司，称其未经同意用他们的声音进行训练（[新闻报道](https://capitolnewsillinois.com/news/tech-giants-sued-over-stealing-voices-of-well-known-journalists-voice-actors-to-train-ai/)，等级 E）。
+**软件方面的麻烦。** 2026 年 5 月，NVIDIA 关闭了其[服务程序 Triton 的一个漏洞](https://www.tenable.com/cve/CVE-2026-24207)，评分为 10 分中的 9.8 分，陌生人不必登录就能进入。2025 年 8 月，安全公司 Wiz 展示过如何[完全接管](https://www.infosecurity-magazine.com/news/vulnerabilities-nvidias-triton/)一台运行 Triton 的服务器。在一次检索中，我们没有找到以这种方式真正入侵的报告。十二个 NIM 模型（包括 Kimi K3 的容器）将在 [2027 年 1 月 17 日](https://docs.nvidia.com/nim/large-language-models/2.1.8/resources/eol-notices)失去支持。NVIDIA 承诺至少提前 30 天通知。页面没有写明它在哪一天告知客户。2026 年 5 月，一些以声音为业的人起诉 NVIDIA 和另外八家公司，称其未经同意用他们的声音进行训练（[新闻报道](https://capitolnewsillinois.com/news/tech-giants-sued-over-stealing-voices-of-well-known-journalists-voice-actors-to-train-ai/)，等级 E）。
 
 **它收购的公司后来怎样，** 见关于[交易](../4.08-deals.md)和[编译器创业公司](../case-studies/03-compiler-startups.md)的页面。
 
@@ -156,7 +156,7 @@ NVIDIA 不出售答案，所以其他公司页面上的外部测试不适用。�
 | 对开源的影响力 | 3 | 拥有广泛使用的部件；两个主要引擎一个也不领导 |
 | 获取芯片的能力 | 5 | 自己制造 |
 | 客户关系 | 2 | 赞扬和案例都关于免费软件；没有人谈到付费版 |
-| 独有的负载数据 | 1 | 可用发给其免费模型的文字进行训练；没有展示对其软件的收益 |
+| 独有的工作负载数据 | 1 | 可用发给其免费模型的文字进行训练；没有展示对其软件的收益 |
 | 人才 | 4 | 整个领域都在使用的格式和内核的作者 |
 | 中立性 | 3 | 任何模型，任何大型云，只用一家厂商的芯片 |
 | 融资能力 | 5 | 世界上最大公司之一的资产负债表 |

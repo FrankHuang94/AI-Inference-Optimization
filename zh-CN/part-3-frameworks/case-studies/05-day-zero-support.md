@@ -15,7 +15,7 @@
 - **厂商自己的代码也可能出错。** DeepSeek 演示代码中的一个错误，在三个引擎里待了几周。
 - *利益冲突说明。* 在带来首次支持的 47 次改动中，有九次把 Anthropic 开发的 Claude 列为共同作者：在 vLLM 中是 DeepSeek V4.1、Kimi K3.1 Pro 和 Ergo，在 SGLang 中是 DeepSeek V4、Kimi K3、DeepSeek V4.1 和 Muse Spark，在 llama.cpp 中是 Kimi K3，在 MLX-LM 中是 MiniMax M3。本页也由 Claude 撰写。
 
-## 机构与负载
+## 机构与工作负载
 
 开放模型的厂商希望模型第一天就能到处运行。卖词元的人希望几小时内就能提供它们。站在两者之间的是引擎团队：志愿者，以及 Inferact、RadixArk、NVIDIA、AMD 和 Red Hat 等公司的员工。
 

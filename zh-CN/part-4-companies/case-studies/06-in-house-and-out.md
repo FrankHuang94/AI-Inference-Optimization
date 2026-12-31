@@ -23,7 +23,7 @@
 
 **图 1. 两次搬迁都不是最后一次。** 来源：两家公司的博文和演讲，2025 和 2026 年，等级 C 至 E，大多见 `data/milestones.csv` 中的各行。
 
-**Fin，收回自办。** 该智能体替其他公司回答客户的问题。2023 年，它在预留机器上用 GPT-4 运行，公司如今写道，那是[“亏本的！”](https://fin.ai/blog/apex-3)每次对话需要几个步骤，其中一步改写问题，使搜索能找到答案。到 2026 年初，这一步在 Qwen 3 14B 上运行，由 Fin 继续训练，机器在 AWS。Intercom 的 Fergal Reid 说，用 GPT-4.1 时，它[“可能是每月二十五万美元左右”](https://chainofthought.show/podcast/49-how-intercom-cut-250k-month-by-ditching-gpt-for-qwen/)。紧接着又说：“我记不清确切数字了”。据 Reid 说，这次搬迁省下了“几乎全部”。2026 年 3 月，主要步骤也跟着搬了：从 Claude Sonnet 4.0 换到自己的模型。
+**Fin，收回自办。** 该智能体替其他公司回答客户的问题。2023 年，它在预留机器上用 GPT-4 运行，公司如今写道，那是[“亏本的！”](https://fin.ai/blog/apex-3)。每次对话需要几个步骤，其中一步改写问题，使搜索能找到答案。到 2026 年初，这一步在 Qwen 3 14B 上运行，由 Fin 继续训练，机器在 AWS。Intercom 的 Fergal Reid 说，用 GPT-4.1 时，它[“可能是每月二十五万美元左右”](https://chainofthought.show/podcast/49-how-intercom-cut-250k-month-by-ditching-gpt-for-qwen/)。紧接着又说：“我记不清确切数字了”。据 Reid 说，这次搬迁省下了“几乎全部”。2026 年 3 月，主要步骤也跟着搬了：从 Claude Sonnet 4.0 换到自己的模型。
 
 **Salesforce，转为外购。** 它为专门的工作训练许多小模型。每个模型都由一个团队租用机器并选择引擎。计划必须假设[“最坏情况的流量，结果是昂贵的过度配置”](https://engineering.salesforce.com/how-amazon-bedrock-cmi-cut-ai-model-onboarding-time-by-75/)。2025 年，它把一些模型移到 Amazon Bedrock 的一项服务，该服务运行客户自己的模型，并按分钟计费。
 
@@ -57,7 +57,7 @@
 
 12,500 美元可以支付九块 A100 芯片整整一个月。满载时它们能处理 1.65 万亿词元。旧账单买到的文字远没有这么多。所以如果研究中的比例成立，自己的机器可以有 70% 至 98% 的时间闲着，成本仍是二十分之一。
 
-**Salesforce。** 买来的一小时要 3.43 美元。自己的机器按小时租用时为 2.61 美元。那么买来的**贵到 1.32 倍**，但没有人调用时不计费。
+**Salesforce。** 买来的一小时要 3.43 美元。自己的机器按小时租用时为 2.61 美元。那么买来的价格**为 1.32 倍**，但没有人调用时不计费。
 
 ![图 4. 忙碌时间低于 76% 时购买划算；与预留数年的机器相比，则要低于 25% 至 38%。](../../../docs/assets/charts/inout-break-even.svg)
 
@@ -85,7 +85,7 @@
 
 - [4.7 大公司的自有团队](../4.07-in-house-teams.md) · [4.5.4 私有引擎对开源引擎](../comparisons/04-private-vs-open-engines.md)
 - [4.3.1 Baseten](../deep-dives/baseten.md) · [4.4.2 大型云与 GPU 云：六家短简介](../profiles/02-clouds.md)
-- [2.19.8 一个线上业务团队更换引擎：Superhuman](../../part-2-techniques/case-studies/08-engine-migration.md)
+- [2.19.8 一个线上服务团队更换引擎：Superhuman](../../part-2-techniques/case-studies/08-engine-migration.md)
 - [5.6 自建、租用还是买词元](../../part-5-economics/5.6-build-rent-buy.md)
 
 ## 来源（保留原文）

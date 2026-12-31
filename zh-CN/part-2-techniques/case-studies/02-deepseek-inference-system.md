@@ -13,7 +13,7 @@
 - **著名的 545% 是利润除以成本。** 按通常的毛利率计算是 85%，而且只涵盖 GPU 租金。DeepSeek 自己说，实际收入低得多。
 - 长久的启示在软件。收益来自把模型、缓存和网络作为一个系统来运行。
 
-## 机构与负载
+## 机构与工作负载
 
 DeepSeek 是一家中国 AI 实验室，训练权重公开的模型，并通过网站、应用和 API 提供服务。数字涵盖 V3 和 R1 合计，时间为北京时间 2025 年 2 月 27 日中午起的 24 小时（[第 6 天博文](https://github.com/deepseek-ai/open-infra-index/blob/56d86855fcf6e08fdfd45ce6280bd24322c93351/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md)）。
 

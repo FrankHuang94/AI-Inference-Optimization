@@ -454,7 +454,7 @@ Kimi 的服务，围绕一个共享的笔记存储建立。它的传输软件自
 
 <details><summary><b>72.</b> 模型开始在作答之前思考，带来了什么变化？</summary>
 
-答案变长：中间的答案在聊天中有 129 个词元，推理型模型的答案有 1,666 个。写出成为主要成本。（[2.18.11 推理型模型与智能体](../part-2-techniques/breakthroughs/11-reasoning-agents.md)）
+答案变长：中间的答案在聊天中有 129 个词元，在推理型模型中有 1,666 个。写出成为主要成本。（[2.18.11 推理型模型与智能体](../part-2-techniques/breakthroughs/11-reasoning-agents.md)）
 
 </details>
 
@@ -786,7 +786,7 @@ OctoAI、Deci 和 CentML 归了 NVIDIA，Modular 归了 Qualcomm。Neural Magic 
 
 </details>
 
-<details><summary><b>127.</b> 哪些工作收回来，哪些放出去？</summary>
+<details><summary><b>127.</b> 哪些工作收回自办，哪些转为外购？</summary>
 
 忙的工作收回自办，闲的工作转为外购。自己的机器按峰值付钱。（[4.6.6 一个客户收回自办，一个客户转为外购](../part-4-companies/case-studies/06-in-house-and-out.md)）
 

@@ -16,7 +16,7 @@
 - **我们的模型或许能说明它为何如此令人困惑。** 把用户固定在一台服务器上的路由，让大多数人看不到故障，却一次又一次地击中其余的人。
 - 其他公司讲过非常相似的故事。这是一类故障，而不是一家公司倒霉的一个月。
 
-## 机构与负载
+## 机构与工作负载
 
 Anthropic 通过自己的服务、Amazon Bedrock 和 Google 的云平台（当时叫 Vertex AI）提供 Claude。它使用三个家族的芯片：Amazon 的 Trainium、NVIDIA 的 GPU 和 Google 的 TPU。其复盘说，一个大模型分布在[“几十块或更多芯片”](https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues)上。
 

@@ -69,7 +69,7 @@
 | 2.19.5 | [API 供应商的提示词缓存：一个系统技巧如何变成一种价格](part-2-techniques/case-studies/05-prompt-caching-pricing.md) | 为什么标价更低的卖家可能更贵？ | 9 |
 | 2.19.6 | [编程智能体的流量：52 个人的智能体到底发送了什么](part-2-techniques/case-studies/06-coding-agent-traffic.md) | 52 个人的智能体到底发送了什么？ | 10 |
 | 2.19.7 | [机柜上的 vLLM 与 SGLang：每一步贡献了多少](part-2-techniques/case-studies/07-rack-scale-vllm-sglang.md) | 25 倍的提升里，哪一步是机柜的功劳？ | 11 |
-| 2.19.8 | [一个线上业务团队更换引擎：Superhuman](part-2-techniques/case-studies/08-engine-migration.md) | 如何在一项繁忙的服务底下更换引擎？ | 10 |
+| 2.19.8 | [一个线上服务团队更换引擎：Superhuman](part-2-techniques/case-studies/08-engine-migration.md) | 如何在一项繁忙的服务底下更换引擎？ | 10 |
 | 2.19.9 | [当优化出错：三个基础设施故障](part-2-techniques/case-studies/09-when-optimization-goes-wrong.md) | 三个故障如何隐藏了几个星期？ | 11 |
 | 2.19.10 | [同一个模型，不同的答案](part-2-techniques/case-studies/10-same-model-different-answers.md) | 两个卖家出售同一个模型，卖的是同一样东西吗？ | 10 |
 

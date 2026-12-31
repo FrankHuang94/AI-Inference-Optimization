@@ -16,7 +16,7 @@
 
 Mooncake 背后的想法，以及还有谁想到过，见[故事 2.18.9](../breakthroughs/09-mooncake.md)。本页看的是一家公司的服务及其账目。
 
-## 机构与负载
+## 机构与工作负载
 
 Kimi 以能读长文档出名。2025 年 2 月，该公司写到[“数千个节点”](https://www.usenix.org/system/files/fast25-qin.pdf)和每天超过 1,000 亿词元（未说明条件，等级 D）。
 

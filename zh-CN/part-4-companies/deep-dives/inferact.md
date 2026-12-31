@@ -104,7 +104,7 @@ vLLM 这个名字是一个基金会的[注册商标](https://lfprojects.org/poli
 |---|---|
 | 客户自述 | [Prime Intellect](https://www.primeintellect.ai/blog/prime-inference)：与 Inferact 和 NVIDIA “密切合作开发”。它没有说自己付费 |
 | 带数字的案例，只由 Inferact 讲述 | MiniMax |
-| 联合新闻稿 | [腾讯](https://inferact.ai/news/tencent-partnership)：Inferact 为它在线上运行模型 Hy4 |
+| 联合新闻稿 | [腾讯](https://inferact.ai/news/tencent-partnership)：Inferact 在生产环境中为它运行其自有模型 Hy4 |
 | 在其网站上具名引用 | MiniMax、Prime Intellect、月之暗面、阿里巴巴的 Qwen 团队、Applied Compute、AMD |
 
 我们没有找到任何公开说自己付费给 Inferact 的人。免费引擎的用户不是客户。
@@ -146,12 +146,12 @@ Inferact 租用 GPU，为客户运行 AMD 芯片，并使用 Google 的 TPU。20
 
 | 因素 | 评分 | 评分依据 |
 |---|---|---|
-| 速度或成本领先 | 2 | 在一个市场平台的一个模型上，71 个报价中最快也最贵。免费引擎的好成绩对每个对手都开放 |
+| 速度或成本领先 | 2 | 在一个市场平台的一个模型上，71 个在售版本中最快也最贵。免费引擎的好成绩对每个对手都开放 |
 | 流程锁定 | 2 | 标准接口后面的本地部署平台 |
 | 对开源的影响力 | 4 | vLLM 五个决定席位中的三个，但不拥有这个名字 |
 | 获取芯片的能力 | 2 | 租用；有三家芯片厂商相助 |
 | 客户关系 | 2 | 两家实验室与它一起宣布由它运行其生产环境。仅有的数字是它自己的，没有人说自己付费 |
-| 独有的负载数据 | 2 | 在真实流量上发现引擎的改进；不得用它训练 |
+| 独有的工作负载数据 | 2 | 在真实流量上发现引擎的改进；不得用它训练 |
 | 人才 | 4 | 写了 vLLM 第一个版本大部分的创始人，以及十一位负责人中的五位 |
 | 中立性 | 4 | 使用 NVIDIA、AMD 和 Google 的芯片 |
 | 融资能力 | 2 | 一轮 1.5 亿美元 |

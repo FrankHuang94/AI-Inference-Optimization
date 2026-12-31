@@ -57,9 +57,9 @@
 
 **外部证据。** 在一个模型上较弱。[2026 年 10 月](https://artificialanalysis.ai/models/gpt-oss-120b/providers)，这项服务上的 gpt-oss-120b 达到参照服务器得分的 78.2%（等级 B）。在 Epoch AI 的测试中，Google 落后最好的卖家 1.1 至 4.1 分。在[四所大学的研究](https://arxiv.org/html/2609.37902v1)中，它在一个模型上最后，差距很小。
 
-**麻烦。** 2026 年 12 月 24 日和 25 日，一名入侵者从一个单独的测试云中[复制了](https://en.money.it/alphabet-8-k-gemini-4-code-copied-cybersecurity-incident)两个 Gemini 模型的代码。Alphabet 向股市提交的报告说，没有发现客户数据被触及的迹象（新闻报道引申报文件，等级 E）。10 月 21 日，[十六个开放模型](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models)离开词元服务，距通知三个月。安全研究人员展示，平台上的恶意智能体[得到了过多的权限](https://unit42.paloaltonetworks.com/double-agents-vertex-ai/)。2026 年 5 月，一些配音者提起九宗诉讼，称 Google、Amazon、Microsoft、NVIDIA 等未经同意用他们的声音进行训练（[新闻报道](https://capitolnewsillinois.com/news/tech-giants-sued-over-stealing-voices-of-well-known-journalists-voice-actors-to-train-ai/)，等级 E）。
+**麻烦。** 2026 年 12 月 24 日和 25 日，一名入侵者从一个单独的测试云中[复制了](https://en.money.it/alphabet-8-k-gemini-4-code-copied-cybersecurity-incident)两个 Gemini 模型的代码。Alphabet 向股市提交的报告说，没有发现客户数据被触及的迹象（新闻报道引申报文件，等级 E）。10 月 21 日，[十六个开放模型](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models)离开词元服务，距通知三个月。安全研究人员展示，平台上的恶意智能体[得到了过多的权限](https://unit42.paloaltonetworks.com/double-agents-vertex-ai/)。2026 年 5 月，一些以声音为业的人提起九宗诉讼，称 Google、Amazon、Microsoft、NVIDIA 等未经同意用他们的声音进行训练（[新闻报道](https://capitolnewsillinois.com/news/tech-giants-sued-over-stealing-voices-of-well-known-journalists-voice-actors-to-train-ai/)，等级 E）。
 
-**判断。** Google 自己就靠它送出去的开源路由器运转。路由器明天就能被照搬，TPU 则不能。**2027 年留意：** 还有多少开放模型按词元出售。
+**判断。** Google 自己就靠它送出去的开源路由软件运转。路由软件明天就能被照搬，TPU 则不能。**2027 年留意：** 还有多少开放模型按词元出售。
 
 <a id="microsoft"></a>
 
