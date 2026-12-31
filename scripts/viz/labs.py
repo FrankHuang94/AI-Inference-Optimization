@@ -13,7 +13,7 @@ N, M, X, B, G = C.COMPUTE, C.MONEY, C.NETWORK, C.BAD, C.GOOD
 def engines():
     have = {r["lab"]: r for r in calc("lab_engines.csv")}; want = [("On an open engine today", [("DeepSeek", "DeepInfer, from vLLM", G), ("Z.ai", "on SGLang", G), ("Mistral", "on vLLM", G), ("Meta", "on SGLang", G)]),
             ("Own, after an open one", [("SpaceXSI (once xAI)", "SGLang until November 2026", X), ("Perplexity", "ROSE, before that TensorRT-LLM", X), ("Alibaba", "RTP-LLM, from an old kit of NVIDIA", X)]),
-            ("Own, no open base named", [("OpenAI", "", N), ("Anthropic", "", N), ("Google DeepMind", "", N)]), ("", [("ByteDance", "xLLM", N), ("Amazon (Bedrock)", "Mantle", N)]), ("Not stated today", [("Moonshot", "vLLM at least until 2025", C.INK2), ("MiniMax", "", C.INK2), ("Thinking Machines", "served by Crusoe", C.INK2)])]
+            ("Own, no open base named", [("OpenAI", "", N), ("Anthropic", "", N), ("Google DeepMind", "", N)]), ("", [("ByteDance", "xLLM", N), ("Amazon (Bedrock)", "Mantle", N)]), ("Not stated today", [("Moonshot", "own vLLM in April 2026", C.INK2), ("MiniMax", "", C.INK2), ("Thinking Machines", "served by Crusoe", C.INK2)])]
     names = [a for _, p in want for a, *_ in p]
     if sorted(names) != sorted(have): raise SystemExit(f"lab_engines.csv and the picture differ: {set(names) ^ set(have)}")
     Z.layers("svg/labs-engines.svg", "Eight of fifteen name an open engine as a base, today or earlier", "What the labs have told about the engine behind their models", "; ".join(f"{a}: {b}" for _, p in want for a, b, _ in p), want, "Source: code, filings, papers, job ads and talks, 2023 to 2026, data/calc/lab_engines.csv, grades A to E.", first=150)

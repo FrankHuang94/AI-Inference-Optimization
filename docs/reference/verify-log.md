@@ -34,7 +34,7 @@ Covers the last seven company pages (4.3.10 to 4.3.16), thirty-five short profil
 | 4.6.6 | Fin's bill after the move | Not public; our arithmetic from its own study | "Our arithmetic" in the text and the picture |
 | 4.6.7 | Why fal overtook Replicate | Nobody says it; the founders name neither fal nor money | "Our reading", with what speaks against it |
 | 4.7 | Changes by company address | Two thirds of all changes show no company | "A zero is no proof" |
-| 4.8 | What became of 75 products | Our look at sites and notices on one day | Rule and links in `data/calc/deal_results.csv` |
+| 4.8 | What became of 82 products (71 purchases, 11 licenses with hiring) | Our look at sites and notices on one day | Rule and links in `data/calc/deal_results.csv` |
 | 4.9 | Founders from a laboratory | A written rule; three weak cases | Counts without and with the weak cases |
 
 ### `[VERIFY]` later
@@ -68,7 +68,7 @@ Bloomberg, The Information, the Financial Times, Forbes, Axios, Business Wire an
 
 ### Not found
 
-A margin of any American host. Any revenue figure of Inferact, RadixArk, Tensormesh, Anyscale (as an amount), Groq, SambaNova, Etched, Tenstorrent or d-Matrix. Sales, customers or staff of Red Hat's AI business. A customer of Gimlet Labs in its own words. The number of people who work on the engine at any large lab. An outside repeat of any seller's engine comparison. A neutral test of fast starts of GPUs. A firm that left Replicate and says so by name. A price for 59 of the 93 deals. What any school earned from vLLM, SGLang or LMCache.
+A margin of any American host. Any revenue figure of Inferact, RadixArk, Tensormesh, Anyscale (as an amount), Groq, SambaNova, Etched, Tenstorrent or d-Matrix. Sales, customers or staff of Red Hat's AI business. A customer of Gimlet Labs in its own words. The number of people who work on the engine at any large lab. An outside repeat of any seller's engine comparison. A neutral test of fast starts of GPUs. A firm that left Replicate and says so by name. A price for 62 of the 96 deals on page 4.8. What any school earned from vLLM, SGLang or LMCache.
 
 ### Links
 

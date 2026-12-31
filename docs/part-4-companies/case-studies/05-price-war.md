@@ -16,7 +16,7 @@
 
 **Round one, December 2023.** On 11 December the French firm Mistral presented its open model Mixtral. A week later eight sellers offered it, from $1.96 for a million written tokens down to nothing ([page 4.0](../4.00-history.md) has the chart). We looked up what became of them, and of everybody else who sold the largest Llama 2 model to the public by one of three lists: a [price comparison](https://arjunbansal.substack.com/p/which-llama-2-inference-api-should-i-use) of October 2023, a [speed test](https://raw.githubusercontent.com/ray-project/llmperf-leaderboard/main/README.md) of December, and a [price file](https://raw.githubusercontent.com/BerriAI/litellm/cc873ba9385c06c53b38492483e296e6895ba6f1/model_prices_and_context_window.json) of January 2024.
 
-![Fourteen sellers by what became of them. Independent and still selling others' models: Fireworks, Together, DeepInfra. Maker that now also sells others' models: Mistral. Part of a cloud: Amazon Bedrock. Bought or emptied by a license: Groq, Lepton, OctoAI, Replicate, OpenRouter, and MosaicML before it began. Left in 2024 and came back in 2026: Perplexity, Anyscale. No sign of life: neets.ai.](../../assets/svg/pricewar-sellers.svg)
+![Fourteen sellers by what became of them. Independent and still selling others' models: Fireworks, Together, DeepInfra. Maker that now also sells others' models: Mistral. Part of a cloud: Amazon Bedrock. Bought or emptied by a license: Groq, Lepton, OctoAI, Replicate, OpenRouter, and MosaicML before it began. Left from 2024 on and came back in 2026: Perplexity, Anyscale. No sign of life: neets.ai.](../../assets/svg/pricewar-sellers.svg)
 
 **Figure 1. NVIDIA alone took three of the fourteen.** Source: `data/calc/price_war_sellers.csv`, from three lists of October 2023 to January 2024.
 
@@ -88,7 +88,7 @@ That also helps to explain the lowest prices. An offer that looks absurd may com
 ## What was not disclosed
 
 - The cost of a token at any American seller. None has published one.
-- Why Anyscale and Perplexity stopped in 2024, and why both came back in 2026. Neither named the price.
+- Why Anyscale stopped in August 2024 and Perplexity between May 2024 and August 2025, and why both came back in 2026. Neither named the price.
 - How long the discounts run, and which offers lose money on purpose.
 - Who gave up selling the older models. The marketplace prints no list of leavers.
 

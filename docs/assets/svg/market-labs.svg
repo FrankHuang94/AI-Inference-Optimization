@@ -1,63 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 572" width="960" height="572" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
-<title id="t">Nine of fifteen labs name an open engine as a base, today or earlier</title>
-<desc id="d">On an open engine: DeepSeek (DeepInfer, Built from vLLM), Z.ai (No name given, Built on SGLang), Mistral (No name given, Built on vLLM), Meta (SGLang, After an engine of its own and vLLM), Thinking Machines (Served by Crusoe; contributes to SGLang, SGLang by its commits); Left an open base for their own: Moonshot (Mooncake platform, Built on vLLM at least until 2024; today not stated), Alibaba (RTP-LLM, Own, from NVIDIA&#x27;s old FasterTransformer), SpaceXSI (once xAI) (New engine since November 2026, Own, after SGLang), Perplexity (ROSE, Own since 2025; NVIDIA&#x27;s TensorRT-LLM in 2023); No open base named: OpenAI (No name given; Teacup for its own chip, Own; no open base named), Anthropic (No name given, Own; no open base named), Google DeepMind (No name given, Own; XLA, Pallas and Pathways named), ByteDance (xLLM, Own; no open base named), MiniMax (No name given, Own; no open base named), Amazon (Bedrock) (Mantle, Own; no open base named)</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 562" width="960" height="562" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Eight of fifteen labs name an open engine as a base, today or earlier</title>
+<desc id="d">On an open engine today: DeepSeek (DeepInfer, Built from vLLM), Z.ai (No name given, Built on SGLang), Mistral (No name given, Built on vLLM), Meta (SGLang, After an engine of its own and vLLM); Own, after an open one: Alibaba (RTP-LLM, Own, from NVIDIA&#x27;s old FasterTransformer), SpaceXSI (once xAI) (New engine since November 2026, Own, after SGLang), Perplexity (ROSE, Own since 2025; NVIDIA&#x27;s TensorRT-LLM in 2023); Own, no open base named: OpenAI (No name given; Teacup for its own chip, Own; no open base named), Anthropic (No name given, Own; no open base named), Google DeepMind (No name given, Own; XLA, Pallas and Pathways named), ByteDance (xLLM, Own; no open base named), Amazon (Bedrock) (Mantle, Own; no open base named); Not stated today: Moonshot (Mooncake platform, Not stated today; vLLM of its own in a paper of April 2026), MiniMax (No name given, Not stated), Thinking Machines (Served by Crusoe, engine not named, Not stated; contributes to SGLang)</desc>
 <defs></defs>
-<rect width="960" height="572" fill="#ffffff"/>
-<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Nine of fifteen labs name an open engine as a base, today or earlier</text>
+<rect width="960" height="562" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Eight of fifteen labs name an open engine as a base, today or earlier</text>
 <text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Name of the engine and its origin, as far as the labs say so in public</text>
-<text x="174.0" y="102.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >On an open engine</text>
-<rect x="28.0" y="114.0" width="292.0" height="62.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
-<text x="174.0" y="139.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >DeepSeek</text>
-<text x="174.0" y="158.5" font-size="11.5" fill="#555555" text-anchor="middle" >DeepInfer. Built from vLLM</text>
-<rect x="28.0" y="184.0" width="292.0" height="62.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
-<text x="174.0" y="209.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Z.ai</text>
-<text x="174.0" y="228.5" font-size="11.5" fill="#555555" text-anchor="middle" >No name given. Built on SGLang</text>
-<rect x="28.0" y="254.0" width="292.0" height="62.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
-<text x="174.0" y="279.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Mistral</text>
-<text x="174.0" y="298.5" font-size="11.5" fill="#555555" text-anchor="middle" >No name given. Built on vLLM</text>
-<rect x="28.0" y="324.0" width="292.0" height="62.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
-<text x="174.0" y="349.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Meta</text>
-<text x="174.0" y="368.5" font-size="11.5" fill="#555555" text-anchor="middle" >SGLang. After an engine of its own and vLLM</text>
-<rect x="28.0" y="394.0" width="292.0" height="62.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
-<text x="174.0" y="412.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Thinking Machines</text>
-<text x="174.0" y="430.9" font-size="11.5" fill="#555555" text-anchor="middle" >Served by Crusoe; contributes to SGLang.</text>
-<text x="174.0" y="446.1" font-size="11.5" fill="#555555" text-anchor="middle" >SGLang by its commits</text>
-<text x="480.0" y="102.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Left an open base for their own</text>
-<rect x="334.0" y="114.0" width="292.0" height="62.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
-<text x="480.0" y="132.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Moonshot</text>
-<text x="480.0" y="150.9" font-size="11.5" fill="#555555" text-anchor="middle" >Mooncake platform. Built on vLLM at least until</text>
-<text x="480.0" y="166.0" font-size="11.5" fill="#555555" text-anchor="middle" >2024; today not stated</text>
-<rect x="334.0" y="184.0" width="292.0" height="62.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
-<text x="480.0" y="202.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Alibaba</text>
-<text x="480.0" y="220.9" font-size="11.5" fill="#555555" text-anchor="middle" >RTP-LLM. Own, from NVIDIA&#x27;s old</text>
-<text x="480.0" y="236.0" font-size="11.5" fill="#555555" text-anchor="middle" >FasterTransformer</text>
-<rect x="334.0" y="254.0" width="292.0" height="62.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
-<text x="480.0" y="272.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >SpaceXSI (once xAI)</text>
-<text x="480.0" y="290.9" font-size="11.5" fill="#555555" text-anchor="middle" >New engine since November 2026. Own, after</text>
-<text x="480.0" y="306.1" font-size="11.5" fill="#555555" text-anchor="middle" >SGLang</text>
-<rect x="334.0" y="324.0" width="292.0" height="62.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
-<text x="480.0" y="342.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Perplexity</text>
-<text x="480.0" y="360.9" font-size="11.5" fill="#555555" text-anchor="middle" >ROSE. Own since 2025; NVIDIA&#x27;s TensorRT-LLM in</text>
-<text x="480.0" y="376.1" font-size="11.5" fill="#555555" text-anchor="middle" >2023</text>
-<text x="786.0" y="102.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >No open base named</text>
-<rect x="640.0" y="114.0" width="292.0" height="62.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
-<text x="786.0" y="139.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >OpenAI</text>
-<text x="786.0" y="158.5" font-size="11.5" fill="#555555" text-anchor="middle" >No name given; Teacup for its own chip</text>
-<rect x="640.0" y="184.0" width="292.0" height="62.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
-<text x="786.0" y="209.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Anthropic</text>
-<text x="786.0" y="228.5" font-size="11.5" fill="#555555" text-anchor="middle" >No name given</text>
-<rect x="640.0" y="254.0" width="292.0" height="62.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
-<text x="786.0" y="279.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Google DeepMind</text>
-<text x="786.0" y="298.5" font-size="11.5" fill="#555555" text-anchor="middle" >No name given</text>
-<rect x="640.0" y="324.0" width="292.0" height="62.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
-<text x="786.0" y="349.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >ByteDance</text>
-<text x="786.0" y="368.5" font-size="11.5" fill="#555555" text-anchor="middle" >xLLM</text>
-<rect x="640.0" y="394.0" width="292.0" height="62.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
-<text x="786.0" y="419.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >MiniMax</text>
-<text x="786.0" y="438.5" font-size="11.5" fill="#555555" text-anchor="middle" >No name given</text>
-<rect x="640.0" y="464.0" width="292.0" height="62.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
-<text x="786.0" y="489.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Amazon (Bedrock)</text>
-<text x="786.0" y="508.5" font-size="11.5" fill="#555555" text-anchor="middle" >Mantle</text>
-<text x="28.0" y="546.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: papers, filings, code and job advertisements of the labs, 2023 to 2026; data/calc/lab_engines.csv with a link for each. DeepSeek published the core of its engine in</text>
-<text x="28.0" y="560.0" font-size="11" fill="#8a8a8a" text-anchor="start" >October 2026.</text>
+<text x="136.0" y="102.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >On an open engine today</text>
+<rect x="28.0" y="114.0" width="217.0" height="74.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="136.5" y="145.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >DeepSeek</text>
+<text x="136.5" y="164.5" font-size="11.5" fill="#555555" text-anchor="middle" >DeepInfer. Built from vLLM</text>
+<rect x="28.0" y="196.0" width="217.0" height="74.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="136.5" y="227.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Z.ai</text>
+<text x="136.5" y="246.5" font-size="11.5" fill="#555555" text-anchor="middle" >No name given. Built on SGLang</text>
+<rect x="28.0" y="278.0" width="217.0" height="74.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="136.5" y="309.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Mistral</text>
+<text x="136.5" y="328.5" font-size="11.5" fill="#555555" text-anchor="middle" >No name given. Built on vLLM</text>
+<rect x="28.0" y="360.0" width="217.0" height="74.0" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="136.5" y="384.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Meta</text>
+<text x="136.5" y="402.9" font-size="11.5" fill="#555555" text-anchor="middle" >SGLang. After an engine of its own</text>
+<text x="136.5" y="418.1" font-size="11.5" fill="#555555" text-anchor="middle" >and vLLM</text>
+<text x="365.0" y="102.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Own, after an open one</text>
+<rect x="257.0" y="114.0" width="217.0" height="74.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="365.5" y="138.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Alibaba</text>
+<text x="365.5" y="156.9" font-size="11.5" fill="#555555" text-anchor="middle" >RTP-LLM. Own, from NVIDIA&#x27;s old</text>
+<text x="365.5" y="172.0" font-size="11.5" fill="#555555" text-anchor="middle" >FasterTransformer</text>
+<rect x="257.0" y="196.0" width="217.0" height="74.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="365.5" y="220.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >SpaceXSI (once xAI)</text>
+<text x="365.5" y="238.9" font-size="11.5" fill="#555555" text-anchor="middle" >New engine since November 2026.</text>
+<text x="365.5" y="254.0" font-size="11.5" fill="#555555" text-anchor="middle" >Own, after SGLang</text>
+<rect x="257.0" y="278.0" width="217.0" height="74.0" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="365.5" y="302.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Perplexity</text>
+<text x="365.5" y="320.9" font-size="11.5" fill="#555555" text-anchor="middle" >ROSE. Own since 2025; NVIDIA&#x27;s</text>
+<text x="365.5" y="336.1" font-size="11.5" fill="#555555" text-anchor="middle" >TensorRT-LLM in 2023</text>
+<text x="594.0" y="102.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Own, no open base named</text>
+<rect x="486.0" y="114.0" width="217.0" height="74.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="594.5" y="138.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >OpenAI</text>
+<text x="594.5" y="156.9" font-size="11.5" fill="#555555" text-anchor="middle" >No name given; Teacup for its own</text>
+<text x="594.5" y="172.0" font-size="11.5" fill="#555555" text-anchor="middle" >chip</text>
+<rect x="486.0" y="196.0" width="217.0" height="74.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="594.5" y="227.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Anthropic</text>
+<text x="594.5" y="246.5" font-size="11.5" fill="#555555" text-anchor="middle" >No name given</text>
+<rect x="486.0" y="278.0" width="217.0" height="74.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="594.5" y="309.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Google DeepMind</text>
+<text x="594.5" y="328.5" font-size="11.5" fill="#555555" text-anchor="middle" >No name given</text>
+<rect x="486.0" y="360.0" width="217.0" height="74.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="594.5" y="391.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >ByteDance</text>
+<text x="594.5" y="410.5" font-size="11.5" fill="#555555" text-anchor="middle" >xLLM</text>
+<rect x="486.0" y="442.0" width="217.0" height="74.0" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="594.5" y="473.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Amazon (Bedrock)</text>
+<text x="594.5" y="492.5" font-size="11.5" fill="#555555" text-anchor="middle" >Mantle</text>
+<text x="823.0" y="102.0" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Not stated today</text>
+<rect x="715.0" y="114.0" width="217.0" height="74.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="823.5" y="138.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Moonshot</text>
+<text x="823.5" y="156.9" font-size="11.5" fill="#555555" text-anchor="middle" >Not stated today; vLLM of its own</text>
+<text x="823.5" y="172.0" font-size="11.5" fill="#555555" text-anchor="middle" >in a paper of April 2026</text>
+<rect x="715.0" y="196.0" width="217.0" height="74.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="823.5" y="227.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >MiniMax</text>
+<text x="823.5" y="246.5" font-size="11.5" fill="#555555" text-anchor="middle" >Not stated</text>
+<rect x="715.0" y="278.0" width="217.0" height="74.0" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="823.5" y="309.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Thinking Machines</text>
+<text x="823.5" y="328.5" font-size="11.5" fill="#555555" text-anchor="middle" >Not stated; contributes to SGLang</text>
+<text x="28.0" y="536.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: papers, filings, code and job advertisements of the labs, 2023 to 2026; data/calc/lab_engines.csv with a link for each. DeepSeek published the core of its engine in</text>
+<text x="28.0" y="550.0" font-size="11" fill="#8a8a8a" text-anchor="start" >October 2026.</text>
 </svg>

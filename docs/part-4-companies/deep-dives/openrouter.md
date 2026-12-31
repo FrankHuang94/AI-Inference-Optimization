@@ -35,9 +35,9 @@ What proved the idea was a price war. In December 2023 [eight sellers](../case-s
 
 ## What customers buy
 
-![Four ways to buy: standard at 5.5% on top of each purchase, business at 8%, own keys free up to $25,000 a month, and a contract. The tokens cost the seller's list price everywhere.](../../assets/svg/openrouter-doors.svg)
+![Four ways to buy: standard at 5.5% on top of each purchase, business at 8%, own keys free up to $25,000 a month, and a contract. The tokens cost what the seller asks at OpenRouter.](../../assets/svg/openrouter-doors.svg)
 
-**Figure 2. The tokens cost what the seller asks. OpenRouter lives on the fee.** Source: [price page](https://openrouter.ai/pricing), 31 December 2026.
+**Figure 2. The tokens cost what the seller asks there. OpenRouter lives on the fee.** A seller may ask another price on its own site: for one model Perplexity and Cloudflare asked less than half as much at OpenRouter ([case 4.6.5](../case-studies/05-price-war.md)). Source: [price page](https://openrouter.ai/pricing), 31 December 2026.
 
 ![Flow of money. A customer pays $105.50. OpenRouter keeps $5.50. The seller receives its list price for each token, up to $100.](../../assets/svg/openrouter-money.svg)
 
@@ -138,7 +138,7 @@ None. It does not store the working memory of a conversation either; the sellers
 | Cloudflare's gateway | Already stands in front of many websites | Switches between sellers by itself |
 | [LiteLLM](../profiles/04-agents-gateways-local.md) | Requests stay in the company's own network | Nobody has to run it |
 | AWS, Google, Microsoft | An existing contract | New models on the first day |
-| The seller itself | No fee | One bill for all |
+| The seller itself | No fee, but not always the same price | One bill for all |
 
 OpenRouter prints its own break-even. With servers for $200 a month, LiteLLM is cheaper from about [$3,600 of spending a month](https://openrouter.ai/blog/insights/openrouter-vs-litellm/). That works out: 200 ÷ 0.055 is 3,636.
 

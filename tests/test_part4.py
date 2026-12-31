@@ -30,7 +30,7 @@ class Comparisons(unittest.TestCase):
         n = {r["group"][6:]: int(r["companies"]) for r in rows("host_customers.csv")}
         self.assertIn(f"{n['two of the three'] + n['all three']} of {n['one of the three'] + n['two of the three'] + n['all three']} companies", s)
         gap = {r["model"]: float(r["dearest_to_cheapest"]) for r in agent}
-        self.assertEqual((round(100 * gap["GLM-5.3"] - 100), round(100 * gap["DeepSeek V4.1 Flash 1214"] - 100)), (36, 67)); self.assertIn("by 36% and 67%", s)
+        self.assertEqual((round(100 * gap["GLM-5.3"] - 100), round(100 * gap["DeepSeek V4.1 Flash 1214"] - 100)), (36, 67)); self.assertIn("asks 36% and 67% more", s)
 
     def test_training_lists(self):
         q = {(r["host"], r["model"]): r for r in rows("training_prices.csv")}

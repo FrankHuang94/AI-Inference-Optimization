@@ -122,7 +122,7 @@ All three sums are right (`scripts/calc/anyscale_case.py`). The post names one c
 
 ## Pricing
 
-Tokens came back on 15 December 2026, after more than two years. Its volume on OpenRouter is small, 41st of 122 sellers (`data/calc/anyscale_openrouter_daily.csv`). The first service had started in September 2023 at $1 for a million tokens and closed in August 2024. We found no published reason. Prices had fallen below cost by then ([page 4.0](../4.00-history.md)).
+Tokens came back on 15 December 2026, after more than two years. Its volume on OpenRouter is small, 41st of the 100 sellers with any traffic in the week to 29 December (`data/calc/openrouter_sellers.csv`; its own days in `anyscale_openrouter_daily.csv`). The first service had started in September 2023 at $1 for a million tokens and closed in August 2024. We found no published reason. An analyst had written in December 2023 that all such offers lost money (grade E, [page 4.0](../4.00-history.md)). Anyscale itself did not name the price.
 
 ## Revenue
 

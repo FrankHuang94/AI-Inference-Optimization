@@ -19,7 +19,7 @@ Baseten rents GPUs from many clouds, tunes open engines, and sells the result wi
 
 ## Founding story
 
-Tuhin Srivastava, Philip Howes and Amir Haghighat [met at Gumroad](https://greylock.com/portfolio-news/baseten-self-serve-apps-for-ml/), an online store for creators, in 2012. They built models to catch fraud and struggled to run them in production. Srivastava and Howes founded Shape, [bought by Reflektive](https://www.prnewswire.com/news-releases/reflektive-acquires-shape-leveraging-people-analytics-innovation-for-real-time-performance-management-and-growth-300669954.html) in 2018. Pankaj Gupta, a former Uber engineer, is the fourth founder.
+Tuhin Srivastava, Philip Howes and Amir Haghighat [met at Gumroad](https://greylock.com/portfolio-news/baseten-self-serve-apps-for-ml/), an online store, in 2012. They built models to catch fraud and struggled to run them in production. Srivastava and Howes founded Shape, [bought by Reflektive](https://www.prnewswire.com/news-releases/reflektive-acquires-shape-leveraging-people-analytics-innovation-for-real-time-performance-management-and-growth-300669954.html) in 2018. Pankaj Gupta, a former Uber engineer, is the fourth founder.
 
 The first product, in 2021, was a tool for building machine-learning apps with a drag-and-drop editor. Haghighat has said that for three years ["the company wasn't working"](https://www.baseten.co/blog/building-the-future-of-ai-infrastructure-amir-haghighat/). The change came around 2022. Customers began putting AI models in front of users, where slow answers lose sales. Baseten dropped the app builder and kept the part that ran the models.
 
@@ -210,13 +210,13 @@ Long orders secure supply, and become a burden if demand slows. Baseten is said 
 
 ## Bull case, bear case
 
-**Bull.** Companies replace expensive closed models with cheaper open ones. They want help and one supplier for training, serving and agents. Baseten becomes the default, and its live traffic makes its guessers and routing better than anyone's.
+**Bull.** Companies replace expensive closed models with cheaper open ones. They want help, and one supplier for training, serving and agents. Baseten becomes the default, and its live traffic makes its guessers and routing better than anyone's.
 
 **Bear.** Open engines and AI-written kernels erase speed differences. Customers split traffic between providers and push prices down. Baseten is left with long GPU contracts and falling prices.
 
 **The fact that would settle it:** gross margin after GPU costs, together with how much of the growth comes from a few large customers. Neither is public. A stock-market filing would show both.
 
-The nearest semiconductor comparison is an outsourced assembly and test company in a boom: real skill and full lines, but the customer owns the design and the supplier owns the scarce input. It breaks down because changing supplier is quick here, for Baseten and its customers alike.
+The nearest semiconductor comparison is an outsourced assembly and test company in a boom: real skill and full lines, but the customer owns the design and the supplier owns the scarce input. It breaks down because changing supplier is quick here, for both sides.
 
 ## Related pages
 
