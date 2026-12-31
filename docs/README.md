@@ -133,7 +133,7 @@ Every page with the question that it answers and its reading time. New here? The
 | 4.5.1 | [Baseten, Fireworks and Together](../docs/part-4-companies/comparisons/01-baseten-fireworks-together.md) | Three hosts, one market: where do they differ? | 8 |
 | 4.5.2 | [Modal and other serverless platforms](../docs/part-4-companies/comparisons/02-serverless-platforms.md) | Why does the same small job cost $12 or $770 a month? | 8 |
 | 4.5.3 | [vLLM with Inferact, and SGLang with RadixArk](../docs/part-4-companies/comparisons/03-inferact-radixark.md) | Is it vLLM or SGLang, and does the company behind it matter? | 7 |
-| 4.5.4 | [Private engines against open-source engines](../docs/part-4-companies/comparisons/04-private-vs-open-engines.md) | Who is faster, and who measured it? | 9 |
+| 4.5.4 | [Private engines against open-source engines](../docs/part-4-companies/comparisons/04-private-vs-open-engines.md) | Who is faster, and who measured it? | 8 |
 | 4.5.5 | [fal and other media-inference providers](../docs/part-4-companies/comparisons/05-media-inference.md) | Six shops sell the same models. What is the difference? | 8 |
 | 4.6.1 | [How inference clouds reached very high valuations](../docs/part-4-companies/case-studies/01-valuations.md) | What must come true for a host to be worth $30 billion? | 9 |
 | 4.6.2 | [Turning an open-source engine into a company](../docs/part-4-companies/case-studies/02-open-source-to-company.md) | How did older firms earn money with a free program? | 8 |

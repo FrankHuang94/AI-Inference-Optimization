@@ -129,7 +129,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.5.1 Baseten, Fireworks and Together | 1,259 | 900 | 4 | 4 |
 | 4.5.2 Modal and other serverless platforms | 1,101 | 900 | 4 | 4 |
 | 4.5.3 vLLM with Inferact, and SGLang with RadixArk | 1,027 | 900 | 4 | 4 |
-| 4.5.4 Private engines against open-source engines | 1,301 | 900 | 4 | 4 |
+| 4.5.4 Private engines against open-source engines | 1,299 | 900 | 4 | 4 |
 | 4.5.5 fal and other media-inference providers | 1,140 | 900 | 4 | 4 |
 | 4.6.1 How inference clouds reached very high valuations | 1,295 | 900 | 6 | 5 |
 | 4.6.2 Turning an open-source engine into a company | 1,042 | 900 | 5 | 5 |

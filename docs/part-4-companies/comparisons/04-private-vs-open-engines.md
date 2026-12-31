@@ -1,6 +1,6 @@
 # 4.5.4 Private engines against open-source engines
 
-**Type:** comparison 4.5.4 · **Checked:** 2026-12-31 · **Question:** sellers say that their own engine beats the free ones. By how much, for how long, and who measured it? · **Reading time:** 9 minutes
+**Type:** comparison 4.5.4 · **Checked:** 2026-12-31 · **Question:** sellers say that their own engine beats the free ones. By how much, for how long, and who measured it? · **Reading time:** 8 minutes
 
 ## The short version
 
@@ -30,7 +30,7 @@
 
 **Figure 1. Only four of 42 comparisons had a judge.** In the two audited ones the paid product had vLLM inside. Source: 42 published comparisons, October 2023 to December 2026, collected by one rule, `data/calc/engine_comparisons.csv` with a link for each, grades A to D. Two pages that are gone are left out.
 
-**How we chose them.** One side is an engine that a firm keeps closed, the other an open one. There is a number, and we could open the page. The gains differ in kind: speed for one user, work of a machine, or time to an answer. Modular's engine counts as private, because its core was closed until October 2026. So does MangoBoost's paid product, although its core is vLLM.
+**How we chose them.** One side is an engine that a firm keeps closed, the other an open one. There is a number, and the page opens. The gains differ in kind: speed for one user, work of a machine, or time to an answer. Modular's engine counts as private, because its core was closed until October 2026. So does MangoBoost's paid product, although its core is vLLM.
 
 ## What the tests say
 
