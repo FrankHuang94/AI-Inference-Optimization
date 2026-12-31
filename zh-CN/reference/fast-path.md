@@ -80,7 +80,7 @@
 
 | 你想 | 阅读 | 然后试试 |
 |---|---|---|
-| 听懂工程师之间的谈话 | [0.2 一个请求的一生](../part-0-start-here/0.2-life-of-one-request.md) · [1.1 预填充与解码](../part-1-foundations/1.1-prefill-and-decode.md) · [1.3 KV 缓存](../part-1-foundations/1.3-kv-cache.md) · [2.11 调度与缓存感知路由](../part-2-techniques/cards/2.11-scheduling-routing.md) | [对话指南](../../docs/reference/conversation-guide.md) |
+| 听懂工程师之间的谈话 | [0.2 一个请求的一生](../part-0-start-here/0.2-life-of-one-request.md) · [1.1 预填充与解码](../part-1-foundations/1.1-prefill-and-decode.md) · [1.3 KV 缓存](../part-1-foundations/1.3-kv-cache.md) · [2.11 调度与缓存感知路由](../part-2-techniques/cards/2.11-scheduling-routing.md) | [对话指南](conversation-guide.md) |
 | 判断一条速度宣称 | [0.3 如何看懂一条性能宣称](../part-0-start-here/0.3-reading-performance-claims.md) · [1.4 批处理与速度—成本曲线](../part-1-foundations/1.4-batching-speed-cost.md) · [3.16 性能的测量与调试](../part-3-frameworks/3.16-measuring-performance.md) · [2.17 各种技术如何组合](../part-2-techniques/2.17-how-techniques-combine.md) | [屋顶线浏览器](../../docs/interactive/roofline-explorer.html) |
 | 判断一家公司 | [4.2 公司数据库](../part-4-companies/4.02-database.md) · [4.5.4 私有引擎对开源引擎](../part-4-companies/comparisons/04-private-vs-open-engines.md) · [5.3 利润去了哪里](../part-5-economics/5.3-margins.md) · [6.4 一百个尽职调查问题](../part-6-synthesis/6.4-diligence-questions.md) | [公司数据库](../../docs/database.html) |
 | 选择引擎 | [3.15 框架比较与选型指南](../part-3-frameworks/3.15-comparison-guide.md) · [3.16 性能的测量与调试](../part-3-frameworks/3.16-measuring-performance.md) · [2.19.8 一个生产团队更换引擎：Superhuman](../part-2-techniques/case-studies/08-engine-migration.md) | [框架比较浏览器](../../docs/interactive/framework-comparison-explorer.html) |
@@ -94,8 +94,8 @@
 - 证据表。等有人引用其中的数字时再来看。
 - 单个公司的深度解析。等某家公司的名字出现时再读那一篇。
 
-不认识的词？查[术语表](../../docs/reference/glossary.md)。
+不认识的词？查[术语表](glossary.md)。
 
 ## 相关页面
 
-- [0.1 一页总图](../part-0-start-here/0.1-one-page-map.md) · [术语表](../../docs/reference/glossary.md) · [对话指南](../../docs/reference/conversation-guide.md) · [6.5 一页纸上的九个答案](../part-6-synthesis/6.5-nine-answers.md)
+- [0.1 一页总图](../part-0-start-here/0.1-one-page-map.md) · [术语表](glossary.md) · [对话指南](conversation-guide.md) · [6.5 一页纸上的九个答案](../part-6-synthesis/6.5-nine-answers.md)

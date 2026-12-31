@@ -4,7 +4,7 @@
 
 <!-- source: docs/README.md sha256:77dc28fe8503e777 -->
 
-每一页都列出它回答的问题和阅读时间（按英文原文计算）。第一次来？[快速通道](reference/fast-path.md)有三条路线，[术语表](../docs/reference/glossary.md)解释各个词。
+每一页都列出它回答的问题和阅读时间（按英文原文计算）。第一次来？[快速通道](reference/fast-path.md)有三条路线，[术语表](reference/glossary.md)解释各个词。
 
 **可以动手操作的页面**（英文，下载后用浏览器打开）：[批处理模拟器](../docs/interactive/batching-simulator.html) · [突破时间线](../docs/interactive/breakthrough-timeline.html) · [自建还是购买计算器](../docs/interactive/build-against-buy-calculator.html) · [公司市场地图](../docs/interactive/company-market-map.html) · [每词元成本模型](../docs/interactive/cost-per-token-model.html) · [框架比较浏览器](../docs/interactive/framework-comparison-explorer.html) · [KV 缓存计算器](../docs/interactive/kv-cache-calculator.html) · [预填充与解码分离模拟器](../docs/interactive/prefill-decode-split-simulator.html) · [前缀缓存模拟器](../docs/interactive/prefix-cache-simulator.html) · [价格历史浏览器](../docs/interactive/price-history-explorer.html) · [请求生命周期浏览器](../docs/interactive/request-lifecycle-explorer.html) · [屋顶线浏览器](../docs/interactive/roofline-explorer.html) · [推测解码模拟器](../docs/interactive/speculative-decoding-simulator.html) · [技术叠加计算器](../docs/interactive/technique-stacking-calculator.html) · [公司数据库](../docs/database.html)
 
@@ -174,9 +174,9 @@
 
 | 页 | 标题 | 回答什么 | 分钟 |
 |---|---|---|---|
-| R.1 | [术语表](../docs/reference/glossary.md)（英文） | 这个词用一句大白话说是什么意思？ |  |
-| R.2 | [六十篇关键论文](../docs/reference/key-papers.md)（英文） | 哪些论文造就了这个领域，每篇说明了什么，哪些值得你花一个晚上？ | 16 |
-| R.3 | [总时间线](../docs/reference/master-timeline.md)（英文） | 技术、引擎、模型、价格、公司和芯片：什么时候发生了什么？ | 11 |
-| R.4 | [对话指南](../docs/reference/conversation-guide.md)（英文） | 与工程师、创始人、云销售、买家或投资人谈 AI 推理时，如何跟上并引导谈话？ | 8 |
+| R.1 | [术语表](reference/glossary.md) | 这个词用一句大白话说是什么意思？ |  |
+| R.2 | [六十篇关键论文](reference/key-papers.md) | 哪些论文造就了这个领域，每篇说明了什么，哪些值得你花一个晚上？ | 16 |
+| R.3 | [总时间线](reference/master-timeline.md) | 技术、引擎、模型、价格、公司和芯片：什么时候发生了什么？ | 11 |
+| R.4 | [对话指南](reference/conversation-guide.md) | 与工程师、创始人、云销售、买家或投资人谈 AI 推理时，如何跟上并引导谈话？ | 8 |
 | R.5 | [快速通道](reference/fast-path.md) | 如果没有时间全读，我该先读什么？ | 4 |
-| R.6 | [抽认卡](../docs/reference/flashcards.md)（英文） | 不看答案，你能解释它吗？ | 90 |
+| R.6 | [抽认卡](reference/flashcards.md) | 不看答案，你能解释它吗？ | 90 |
