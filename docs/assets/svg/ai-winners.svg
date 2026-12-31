@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 501" width="960" height="501" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">Who gains when code gets cheap</title>
+<desc id="d">Grid of seven groups with what helps, what hurts and our reading. Labs with traffic: gain. Makers of chips with weak software: gain. Free engines: gain. NVIDIA: open. Hosts: open. Sellers of speed alone: lose. Kernel engineers: open.</desc>
+<defs></defs>
+<rect width="960" height="501" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Who gains when code gets cheap</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Our reading, December 2026</text>
+<text x="349.3" y="92.0" font-size="13" fill="#555555" text-anchor="middle" font-weight="700" >What helps</text>
+<text x="584.0" y="92.0" font-size="13" fill="#555555" text-anchor="middle" font-weight="700" >What hurts</text>
+<text x="818.7" y="92.0" font-size="13" fill="#555555" text-anchor="middle" font-weight="700" >Our reading</text>
+<text x="28.0" y="131.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Labs with traffic</text>
+<rect x="236.0" y="104.0" width="226.7" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
+<text x="349.3" y="123.0" font-size="13" fill="#191919" text-anchor="middle" >own writer, own chips</text>
+<text x="349.3" y="138.2" font-size="11.5" fill="#555555" text-anchor="middle" >best writers not for sale</text>
+<rect x="470.7" y="104.0" width="226.7" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
+<text x="584.0" y="130.5" font-size="13" fill="#191919" text-anchor="middle" >rivals have one, too</text>
+<rect x="705.3" y="104.0" width="226.7" height="44.0" rx="7" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
+<text x="818.7" y="130.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >gain</text>
+<text x="28.0" y="175.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Chips with weak software</text>
+<text x="28.0" y="191.0" font-size="11.5" fill="#555555" text-anchor="start" >AMD and others</text>
+<rect x="236.0" y="155.0" width="226.7" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
+<text x="349.3" y="174.0" font-size="13" fill="#191919" text-anchor="middle" >127 programs moved</text>
+<text x="349.3" y="189.2" font-size="11.5" fill="#555555" text-anchor="middle" >in six months</text>
+<rect x="470.7" y="155.0" width="226.7" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
+<text x="584.0" y="174.0" font-size="13" fill="#191919" text-anchor="middle" >few test machines</text>
+<text x="584.0" y="189.2" font-size="11.5" fill="#555555" text-anchor="middle" >under a tenth of NVIDIA&#x27;s</text>
+<rect x="705.3" y="155.0" width="226.7" height="44.0" rx="7" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
+<text x="818.7" y="181.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >gain</text>
+<text x="28.0" y="226.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Free engines</text>
+<text x="28.0" y="242.0" font-size="11.5" fill="#555555" text-anchor="start" >vLLM, SGLang</text>
+<rect x="236.0" y="206.0" width="226.7" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
+<text x="349.3" y="225.0" font-size="13" fill="#191919" text-anchor="middle" >AI named in 46% and 18%</text>
+<text x="349.3" y="240.2" font-size="11.5" fill="#555555" text-anchor="middle" >of changes, late December</text>
+<rect x="470.7" y="206.0" width="226.7" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
+<text x="584.0" y="232.5" font-size="13" fill="#191919" text-anchor="middle" >people must read it all</text>
+<rect x="705.3" y="206.0" width="226.7" height="44.0" rx="7" fill="#dcf0df" stroke="#008a17" stroke-width="1.3" ></rect>
+<text x="818.7" y="232.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >gain</text>
+<text x="28.0" y="284.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >NVIDIA</text>
+<rect x="236.0" y="257.0" width="226.7" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
+<text x="349.3" y="276.0" font-size="13" fill="#191919" text-anchor="middle" >uses agents itself</text>
+<text x="349.3" y="291.2" font-size="11.5" fill="#555555" text-anchor="middle" >and writes SGLang&#x27;s fast path</text>
+<rect x="470.7" y="257.0" width="226.7" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
+<text x="584.0" y="283.5" font-size="13" fill="#191919" text-anchor="middle" >its wall gets lower</text>
+<rect x="705.3" y="257.0" width="226.7" height="44.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
+<text x="818.7" y="283.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >open</text>
+<text x="28.0" y="335.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Hosts of open models</text>
+<rect x="236.0" y="308.0" width="226.7" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
+<text x="349.3" y="334.5" font-size="13" fill="#191919" text-anchor="middle" >scarce chips, operation</text>
+<rect x="470.7" y="308.0" width="226.7" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
+<text x="584.0" y="327.0" font-size="13" fill="#191919" text-anchor="middle" >a lead lasts weeks</text>
+<text x="584.0" y="342.2" font-size="11.5" fill="#555555" text-anchor="middle" >18, 65 and 73 days</text>
+<rect x="705.3" y="308.0" width="226.7" height="44.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
+<text x="818.7" y="334.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >open</text>
+<text x="28.0" y="386.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Sellers of speed alone</text>
+<rect x="236.0" y="359.0" width="226.7" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
+<text x="349.3" y="385.5" font-size="13" fill="#191919" text-anchor="middle" >correctness as a product</text>
+<rect x="470.7" y="359.0" width="226.7" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
+<text x="584.0" y="385.5" font-size="13" fill="#191919" text-anchor="middle" >5 of 7 host models now</text>
+<rect x="705.3" y="359.0" width="226.7" height="44.0" rx="7" fill="#fce1e1" stroke="#ec4647" stroke-width="1.3" ></rect>
+<text x="818.7" y="385.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >lose</text>
+<text x="28.0" y="437.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="700" >Kernel engineers</text>
+<rect x="236.0" y="410.0" width="226.7" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
+<text x="349.3" y="429.0" font-size="13" fill="#191919" text-anchor="middle" >more job ads than in 2025</text>
+<text x="349.3" y="444.2" font-size="11.5" fill="#555555" text-anchor="middle" >US, January to August</text>
+<rect x="470.7" y="410.0" width="226.7" height="44.0" rx="7" fill="#f5f6f8" stroke="#e4e6ea" stroke-width="1.3" ></rect>
+<text x="584.0" y="436.5" font-size="13" fill="#191919" text-anchor="middle" >juniors: no figures</text>
+<rect x="705.3" y="410.0" width="226.7" height="44.0" rx="7" fill="#fdf1d3" stroke="#f2a600" stroke-width="1.3" ></rect>
+<text x="818.7" y="436.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >open</text>
+<text x="28.0" y="489.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: this repo&#x27;s judgment; facts from data/calc/ai_code_evidence.csv, engine_leads.csv and kernel_jobs.csv, 2026, grades A to E.</text>
+</svg>

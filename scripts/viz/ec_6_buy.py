@@ -40,7 +40,7 @@ K.save(fig, "charts/buy-volume.svg", "Source: our calculation, scripts/calc/toke
        f"Lines on multiplying scales. Buying by the token grows with use. The three ways with chips are flat until about ten million calls and then rise. Own chips become cheaper than tokens from about {m(round(cross['own'], -7)) if cross['own'] else 'nowhere'} calls a month.")
 
 # the bill that a team needs
-R = calc("breakeven_team.csv"); fig, ax = K.figure(esc("Three engineers need an API bill of about $2 to $3 million a year"), "Smallest yearly bill for tokens at which rented chips with a team of one's own cost less", h=4.1, left=.17, bottom=.12, top=.72, right=.95)
+R = [r for r in calc("breakeven_team.csv") if r["way"] == "rented for one year"]; fig, ax = K.figure(esc("Three engineers need an API bill of about $2 to $3 million a year"), "Smallest yearly bill for tokens at which rented chips with a team of one's own cost less", h=4.1, left=.17, bottom=.12, top=.72, right=.95)
 for i, n in enumerate((5, 3, 1)):
     for use, c, mk in ((75, C.GOOD, "o"), (50, C.MONEY, "s")):
         v = float(next(r["api_bill_usd_year"] for r in R if r["people"] == str(n) and r["use_pct"] == str(use))) / 1e6; ax.scatter([v], [i], s=110, color=c, marker=mk, edgecolors="white", zorder=3); ax.annotate(f"${v:.1f} m", (v, i), xytext=(0, 10 if mk == "s" else -19), textcoords="offset points", ha="center", fontweight="bold", fontsize=10.5)

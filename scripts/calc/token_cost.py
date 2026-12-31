@@ -70,17 +70,18 @@ def ways(calls, p, price, peak, spare, least, hourly, contract, own, people):
 
 
 SPLIT = ("450337", "450336")          # fleets of B300 servers with separate readers and writers, nine of ten users at 127.2 and 189.8 tokens a second
-KV_BYTES, CHIP_GB, CHIPS = 890, 180, 8   # notes for each token (models.csv), memory of a B200, chips in the tested server
+KV_BYTES, CHIP_GB, CHIPS = 890, 180, 8   # notes for each token by the paper (models.csv), memory of a B200, chips in the tested server
+KV_BYTES_VLLM = (1697, 3004)             # what vLLM reserved for a token of this model in the server logs of InferenceX (models.csv, notes)
 RACK_USD, RACK_KW = 91800, 135 / 72     # one GB300 with its share of rack, network and warranties (HIVE, August 2026, machine_prices.csv) and of the rated power of the rack (Lenovo)
 OFFPEAK = (.15, .003, .60)               # DeepSeek's own price for V4.1 Flash 1214 outside its peak hours (row w-pr-ds-02): new, stored, written
 
 
-def by_time(cost, result_id=WORK):
+def by_time(cost, result_id=WORK, kv_bytes=KV_BYTES):
     """Share one full chip-hour among three kinds of text. Stored text pays for the memory that it fills; new and written text share the rest by machine time.
     A chip that only reads handles k new tokens in the time in which a chip that only writes makes one; k is read from fleets that do the two jobs apart."""
     t = {r["result_id"]: r for r in rows("calc/work_points.csv")}; p = point(result_id); a, b = (t[x] for x in SPLIT)
     k = [(float(x["speed_9_of_10"]), float(x["new_tps_reading_chip"]) / float(x["written_tps_writing_chip"])) for x in (a, b)]; k = k[0][1] + (k[1][1] - k[0][1]) * (p["speed"] - k[0][0]) / (k[1][0] - k[0][0])
-    held = float(t[result_id]["sessions"]) / CHIPS * p["read"] * KV_BYTES / 1e9 / CHIP_GB; rest = cost * (1 - held); units = p["new"] / k + p["written"]; M = 3600 / 1e6
+    held = float(t[result_id]["sessions"]) / CHIPS * p["read"] * kv_bytes / 1e9 / CHIP_GB; rest = cost * (1 - held); units = p["new"] / k + p["written"]; M = 3600 / 1e6
     return dict(new=rest * (p["new"] / k) / units / (p["new"] * M), stored=cost * held / (p["cached"] * M), written=rest * p["written"] / units / (p["written"] * M), reads_for_one_written=k, memory_held=held)
 
 
@@ -123,22 +124,27 @@ def breakeven():
 
 
 def team():
-    """API bill a year from which a rented fleet (one year) with a team of its own costs less. Middle seller's price."""
-    v = inputs(); m = middle_seller()["middle"]; out = []
-    for n in (1, 3, 5):
+    """API bill a year from which chips with a team of their own cost less: rented for a year, or owned. Middle seller's price."""
+    v = inputs(); h = example(); m = middle_seller()["middle"]; out = []
+    for way, usd in (("rented for one year", v["contract_one_year"]), ("own chips, five years", sum(h.values()) - h["people"])):
+      for n in (1, 3, 5):
         for use in (.25, .5, .75):
-            gain = m * use - v["contract_one_year"]                                          # dollars that one chip saves in an hour
-            out.append(dict(people=n, use_pct=round(100 * use), chips=math.ceil(n * v["person_usd_year"] / (gain * HOURS)) if gain > 0 else "", api_bill_usd_year=round(n * v["person_usd_year"] / gain * m * use) if gain > 0 else ""))
+            gain = m * use - usd                                                             # dollars that one chip saves in an hour
+            out.append(dict(way=way, people=n, use_pct=round(100 * use), chips=math.ceil(n * v["person_usd_year"] / (gain * HOURS)) if gain > 0 else "", api_bill_usd_year=round(n * v["person_usd_year"] / gain * m * use) if gain > 0 else ""))
     return out
 
 
-def chat(price=(.30, 1.20)):
-    """The same chip-hour with chat of fixed length (8,192 in, 1,024 out), no stored text, no guesses: MiniMax M3 on two B200, vLLM, 4 August 2026; usual list price of the model."""
+def chat():
+    """The same chip-hour with chat of fixed length (8,192 in, 1,024 out) and no stored text, against the usual list price of the model.
+    MiniMax M3 without guesses (two B200, vLLM, 4 August 2026) and Qwen3.5 397B with guesses, in the 8 bits in which DeepInfra sells it (four B200, SGLang, 18 September 2026)."""
     full = sum(example().values()) / inputs()["use"]; out = []
-    for r in rows("calc/work_points.csv"):
-        if r["load"].startswith("chat") and r["speed_9_of_10"]:
-            bill = 3600 * (float(r["new_tps_chip"]) * price[0] + float(r["written_tps_chip"]) * price[1]) / 1e6; out.append(dict(result_id=r["result_id"], speed_9_of_10=r["speed_9_of_10"], tokens_at_list_price_usd_per_hour=round(bill, 2), cost_share_of_list_pct=round(100 * full / bill)))
-    return sorted(out, key=lambda r: float(r["speed_9_of_10"]))
+    price = next((float(r["input_usd_per_mtok"]), float(r["output_usd_per_mtok"])) for r in rows("prices.csv") if r["price_id"] == "di8-pr-now-q35")
+    todo = [("MiniMax M3, 4-bit, no guesses", (.30, 1.20), [r for r in rows("calc/work_points.csv") if r["load"].startswith("chat")]), ("Qwen3.5 397B, 8-bit, guesses", price, [r for r in rows("calc/chat_points.csv") if (r["precision"], r["speculation"]) == ("fp8", "mtp")])]
+    for name, usd, points in todo:
+        for r in sorted((r for r in points if r["speed_9_of_10"]), key=lambda r: float(r["speed_9_of_10"])):
+            bill = 3600 * (float(r["new_tps_chip"]) * usd[0] + float(r["written_tps_chip"]) * usd[1]) / 1e6
+            out.append(dict(model=name, result_id=r["result_id"], speed_9_of_10=r["speed_9_of_10"], tokens_at_list_price_usd_per_hour=round(bill, 2), cost_share_of_list_pct=round(100 * full / bill)))
+    return out
 
 
 def one_customer(calls=1e8, peak=2.5, spare=.25):
@@ -156,7 +162,7 @@ def save(name, t):
 if __name__ == "__main__":
     h = example(); full = sum(h.values()); p = point(); use = inputs()["use"]
     print({k: round(v, 3) for k, v in h.items()}, round(full, 3)); print("calls in a full hour", round(calls_per_hour(p)), "cents a call", round(100 * call_cost(full, use, p), 4), "at DeepSeek's price in cheap hours", round(100 * call_income(p, *OFFPEAK), 4)); print("middle seller", middle_seller())
-    a, b = by_time(full / use), by_price(full / use, p); print("by time", {k: round(v, 5) for k, v in a.items()}); print("by price", {k: round(v, 5) for k, v in b.items()})
+    a, b = by_time(full / use), by_price(full / use, p); print("by time", {k: round(v, 5) for k, v in a.items()}, "stored, if vLLM's own memory counts:", [round(by_time(full / use, kv_bytes=b)["stored"], 5) for b in KV_BYTES_VLLM]); print("by price", {k: round(v, 5) for k, v in b.items()})
     save("cost_hour.csv", [dict(part=k, usd_per_chip_hour=round(v, 3), share_pct=round(100 * v / full)) for k, v in h.items()])
     save("cost_for_a_million.csv", [dict(way=n, **{k: round(x[k], 5) for k in ("new", "stored", "written")}) for n, x in (("by machine time, always full", by_time(full)), ("by machine time, 50% use", a), ("by price list, 50% use", b), ("DeepSeek's price, cheap hours", dict(zip(("new", "stored", "written"), OFFPEAK))))])
     for n, t in (("one_customer.csv", one_customer()), ("cost_chat.csv", chat()), ("cost_sensitivity.csv", sensitivity()), ("breakeven.csv", breakeven()), ("breakeven_team.csv", team())):
