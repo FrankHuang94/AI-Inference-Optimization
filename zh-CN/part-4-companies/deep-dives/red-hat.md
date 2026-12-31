@@ -118,9 +118,9 @@ ChatGPT 终结了那个计划。大语言模型需要 GPU。首席执行官 Bria
 
 Red Hat 不公布价格。经销商和云会公布。
 
-![图 8. 比 NVIDIA 便宜：按年为 1.8 倍，按小时为 1.3 至 20 倍，套餐各不相同。](../../../docs/assets/charts/redhat-price.svg)
+![图 8. 比 NVIDIA 便宜：按年只要其 1.8 分之一，按小时只要其 1.3 至 20 分之一，套餐各不相同。](../../../docs/assets/charts/redhat-price.svg)
 
-**图 8. 比 NVIDIA 便宜：按年为 1.8 倍，按小时为 1.3 至 20 倍，套餐各不相同。** 来源：AWS Marketplace、[CDW](https://www.cdw.com/product/red-hat-ai-inference-server-premium-subscription-1-year-1-physical-vi/8441002) 和 [NVIDIA 的价目表](https://docs.nvidia.com/ai-enterprise/planning-resource/licensing-guide/pricing/)，2026 年 12 月，由我们相除，`data/calc/support_prices.csv`。
+**图 8. 比 NVIDIA 便宜：按年只要其 1.8 分之一，按小时只要其 1.3 至 20 分之一，套餐各不相同。** 来源：AWS Marketplace、[CDW](https://www.cdw.com/product/red-hat-ai-inference-server-premium-subscription-1-year-1-physical-vi/8441002) 和 [NVIDIA 的价目表](https://docs.nvidia.com/ai-enterprise/planning-resource/licensing-guide/pricing/)，2026 年 12 月，由我们相除，`data/calc/support_prices.csv`。
 
 在 Amazon 带八块 H100 的机器上，每芯片每小时 6.88 美元，这种照料另加 1% 至 11%。价目表也在引导买家。按一家[日本经销商](https://redhat.sios.jp/price_list)的价格，照料八块芯片，在 Red Hat 的 Linux 上每年 320 万日元，在它的 Kubernetes 上 890 万日元，包含一切的完整套餐则是 600 万日元（`data/calc/redhat_server_of_8.csv`，2026 年 12 月，等级 A）。所以想要 Kubernetes 的人最终会选完整套餐。在 IBM Cloud 上，同样的软件用来出售词元：gpt-oss-120b 读取 0.10 美元，写出 0.45 美元。
 

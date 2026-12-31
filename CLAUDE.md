@@ -58,6 +58,7 @@ A visual, sourced knowledge base on how AI inference is made faster and cheaper,
 - `docs/reference/` lists (glossary, papers, timeline, fast path, flashcards) and page 6.4 are built from `data/` by `make reference`; never edit them by hand.
 - `scripts/viz/<page>.py`: one script per page draws all its pictures. `make visuals` runs them all.
 - `scripts/interactive/`: sources of the offline pages (shared style, small chart library, data markers). `make interactive` writes `docs/interactive/*.html`; never edit the built files, except the older speculative-decoding simulator. `labs/`: CPU labs. `tests/`: tests for labs, simulators and calculations.
+- `zh-CN/`: every page in Simplified Chinese, for reference only. **English is the source; write there first.** `make zh-status` lists the Chinese pages whose English page has changed. Bring the Chinese text up to date, then run `python scripts/checks/zh_status.py --stamp <page>`.
 - Links to the earlier repos: `https://github.com/FrankHuang94/<repo>/blob/HEAD/<path>`. **Check its verdict in `data/audit_pages.csv` before linking it**; audit it first if it has none. Never modify those repos.
 
 ## Commands

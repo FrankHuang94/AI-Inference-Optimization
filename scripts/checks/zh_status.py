@@ -1,6 +1,7 @@
 """List the Chinese reference pages in zh-CN/ whose English page has changed since they were translated.
 
-    python scripts/checks/zh_status.py
+    python scripts/checks/zh_status.py                     the list
+    python scripts/checks/zh_status.py --stamp PAGE ...    after a Chinese page was brought up to date by hand
 
 Each translated page names its English page and that page's fingerprint in a comment near the top. The list is
 information only: a stale translation does not stop `make check`, because the English pages are the source.
@@ -33,7 +34,19 @@ def scan(root=ROOT):
     return current, stale, broken
 
 
+def stamp(name, root=ROOT):
+    """Write the fingerprint of today's English page into one Chinese page. Only after the Chinese text was updated."""
+    page = root / name; text = page.read_text(encoding="utf-8"); mark = MARK.search(text)
+    if not mark:
+        raise SystemExit(f"{name}: no source comment")
+    new = f"<!-- source: {mark.group(1)} sha256:{fingerprint((root / mark.group(1)).read_text(encoding='utf-8'))} -->"
+    page.write_text(text.replace(mark.group(0), new, 1), encoding="utf-8")
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["--stamp"]:
+        for name in sys.argv[2:]:
+            stamp(name)
     current, stale, broken = scan()
     print(f"Chinese pages: {len(current)} current, {len(stale)} older than their English page, {len(broken)} without a source")
     for name in stale:
