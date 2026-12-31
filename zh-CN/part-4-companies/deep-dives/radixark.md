@@ -31,7 +31,7 @@
 
 ![图 1. 公司比引擎年轻近两年。](../../../docs/assets/svg/radixark-timeline.svg)
 
-**图 1. 公司比引擎年轻近两年。** 来源：`data/milestones.csv`和`data/funding.csv`，2023 至 2026 年。
+**图 1. 公司比引擎年轻近两年。** 来源：`data/milestones.csv` 和 `data/funding.csv`，2023 至 2026 年。
 
 ## 客户买的是什么
 

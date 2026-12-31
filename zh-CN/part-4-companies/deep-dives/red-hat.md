@@ -31,7 +31,7 @@ ChatGPT 终结了那个计划。大语言模型需要 GPU。首席执行官 Bria
 
 ![图 1. 从用于处理器的闭源引擎，到照料一个开源引擎。](../../../docs/assets/svg/redhat-timeline.svg)
 
-**图 1. 从用于处理器的闭源引擎，到照料一个开源引擎。** 来源：`data/milestones.csv`和`data/deals.csv`，2018 至 2026 年。
+**图 1. 从用于处理器的闭源引擎，到照料一个开源引擎。** 来源：`data/milestones.csv` 和 `data/deals.csv`，2018 至 2026 年。
 
 ## 客户买的是什么
 

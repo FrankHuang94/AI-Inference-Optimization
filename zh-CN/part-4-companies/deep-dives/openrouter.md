@@ -35,7 +35,7 @@ Alex Atallah 曾参与创办数字藏品市场 OpenSea。2023 年 3 月 18 日�
 
 ![图 1. 三年增长，和一个考验信任的秋天。](../../../docs/assets/svg/openrouter-timeline.svg)
 
-**图 1. 三年增长，和一个考验信任的秋天。** 来源：`data/milestones.csv`，`data/funding.csv`和`data/deals.csv`，2023 至 2026 年。
+**图 1. 三年增长，和一个考验信任的秋天。** 来源：`data/milestones.csv`、`data/funding.csv` 和 `data/deals.csv`，2023 至 2026 年。
 
 ## 客户买的是什么
 

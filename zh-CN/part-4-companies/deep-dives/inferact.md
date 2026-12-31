@@ -31,7 +31,7 @@ vLLM 出自伯克利的一个实验室。公司由它的四位制作者经营：
 
 ![图 1. 在公司出现之前，引擎已经免费了两年半。](../../../docs/assets/svg/inferact-timeline.svg)
 
-**图 1. 在公司出现之前，引擎已经免费了两年半。** 来源：`data/milestones.csv`和`data/funding.csv`，2023 至 2026 年。
+**图 1. 在公司出现之前，引擎已经免费了两年半。** 来源：`data/milestones.csv` 和 `data/funding.csv`，2023 至 2026 年。
 
 ## 客户买的是什么
 

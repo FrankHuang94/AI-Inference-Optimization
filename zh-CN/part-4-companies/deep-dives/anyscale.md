@@ -29,7 +29,7 @@ Robert Nishihara 和 Philipp Moritz 曾是伯克利的博士生。他们想研�
 
 ![图 1. 两次成为词元卖家，一次差点被出售。](../../../docs/assets/svg/anyscale-timeline.svg)
 
-**图 1. 两次成为词元卖家，一次差点被出售。** 来源：`data/milestones.csv`，`data/funding.csv`和`data/deals.csv`，2016 至 2026 年。
+**图 1. 两次成为词元卖家，一次差点被出售。** 来源：`data/milestones.csv`、`data/funding.csv` 和 `data/deals.csv`，2016 至 2026 年。
 
 **失败的出售。** 英国数据中心建造商 Nscale 在 2026 年 7 月 28 日签约。Bloomberg 给出的价格是 16.5 亿美元的股票（等级 E）。收购取决于 [Nscale 的上市](https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm)，而上市推迟到了 2027 年。12 月 9 日，即签约 134 天后，双方终止了交易。Bloomberg [写道](https://news.bgov.com/mergers-and-acquisitions/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch)，Nscale 为缓解现金紧张而放弃收购（等级 E）。Nscale 说这是[双方共同的决定](https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement)。Anyscale 写的是：[“我们决定离开”](https://www.anyscale.com/blog/building-a-multi-cloud-full-stack-ai-platform)。
 

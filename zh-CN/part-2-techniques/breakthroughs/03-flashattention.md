@@ -78,7 +78,7 @@ OpenAI 在 2025 年 8 月关于其开放模型的报告中点了它的名。
 
 ![图 6. 代码免费，身边仍有一家公司。](../../../docs/assets/svg/flash-money.svg)
 
-**图 6. 代码免费，身边仍有一家公司。** 来源：公司博文和`data/funding.csv`，2023 至 2026 年。
+**图 6. 代码免费，身边仍有一家公司。** 来源：公司博文和 `data/funding.csv`，2023 至 2026 年。
 
 代码是免费的。AI 模型云 **Together AI** 的创始人中有 Christopher Ré。第 2 版发布当天，Dao 加入该公司任首席科学家。公司称这篇论文是其[内核团队](https://together.ai/blog/inside-the-together-ai-kernels-team)的基石，但从未把收入数字与它挂钩。Dao 还列出 15 家自己担任顾问或投资人的公司，并请读者默认其中存在经济利益。
 

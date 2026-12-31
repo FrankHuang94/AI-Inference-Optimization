@@ -29,7 +29,7 @@
 
 ![图 1. 两年里，从相机用的盒子到摆满晶圆的机房。](../../../docs/assets/svg/gimlet-timeline.svg)
 
-**图 1. 两年里，从相机用的盒子到摆满晶圆的机房。** 来源：`data/milestones.csv`，`data/funding.csv`和`data/deals.csv`，2020 至 2026 年。
+**图 1. 两年里，从相机用的盒子到摆满晶圆的机房。** 来源：`data/milestones.csv`、`data/funding.csv` 和 `data/deals.csv`，2020 至 2026 年。
 
 ## 客户买的是什么
 

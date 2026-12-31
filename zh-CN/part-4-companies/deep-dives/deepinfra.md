@@ -29,7 +29,7 @@ Nikola Borisov、Georgios Papoutsis 和 Yessenzhar Kanapin 曾为[即时通讯�
 
 ![图 1. 三轮融资，一个想法。](../../../docs/assets/svg/deepinfra-timeline.svg)
 
-**图 1. 三轮融资，一个想法。** 来源：`data/milestones.csv`和`data/funding.csv`，2022 至 2026 年。
+**图 1. 三轮融资，一个想法。** 来源：`data/milestones.csv` 和 `data/funding.csv`，2022 至 2026 年。
 
 ## 客户买的是什么
 

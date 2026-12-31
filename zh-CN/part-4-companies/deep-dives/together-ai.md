@@ -29,7 +29,7 @@
 
 ![图 1. 想法在第一年改变了；研究团队留了下来。](../../../docs/assets/svg/together-timeline.svg)
 
-**图 1. 想法在第一年改变了；研究团队留了下来。** 来源：`data/milestones.csv`和`data/funding.csv`，2022 至 2026 年。
+**图 1. 想法在第一年改变了；研究团队留了下来。** 来源：`data/milestones.csv` 和 `data/funding.csv`，2022 至 2026 年。
 
 ![图 2. 估值在 28 个月里增长到 6.6 倍。](../../../docs/assets/charts/together-value.svg)
 

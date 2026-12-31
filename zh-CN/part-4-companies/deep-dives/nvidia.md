@@ -33,7 +33,7 @@
 
 ![图 1. 十年里可卖的越来越多，两年里送出的越来越多。](../../../docs/assets/svg/nvidia-timeline.svg)
 
-**图 1. 十年里可卖的越来越多，两年里送出的越来越多。** 来源：`data/milestones.csv`和`data/deals.csv`，2006 至 2026 年。
+**图 1. 十年里可卖的越来越多，两年里送出的越来越多。** 来源：`data/milestones.csv` 和 `data/deals.csv`，2006 至 2026 年。
 
 ## 客户买的是什么
 

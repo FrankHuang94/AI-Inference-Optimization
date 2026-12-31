@@ -31,7 +31,7 @@ Erik Bernhardsson 在 Spotify 建立了最早的音乐推荐，并在一家抵�
 
 ![图 1. 十三个月里，它的估值从 11 亿美元升到 157.5 亿美元。](../../../docs/assets/svg/modal-timeline.svg)
 
-**图 1. 十三个月里，它的估值从 11 亿美元升到 157.5 亿美元。** 来源：`data/milestones.csv`和`data/funding.csv`，2023 至 2026 年。
+**图 1. 十三个月里，它的估值从 11 亿美元升到 157.5 亿美元。** 来源：`data/milestones.csv` 和 `data/funding.csv`，2023 至 2026 年。
 
 ## 客户买的是什么
 

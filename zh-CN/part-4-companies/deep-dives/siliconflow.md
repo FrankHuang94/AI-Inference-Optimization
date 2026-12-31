@@ -34,7 +34,7 @@
 
 ![图 1. 同一批人创业两次。第二家公司在第四个月有了首笔销售。](../../../docs/assets/svg/siliconflow-timeline.svg)
 
-**图 1. 同一批人创业两次。第二家公司在第四个月有了首笔销售。** 来源：`data/milestones.csv`和`data/funding.csv`，2017 至 2026 年。
+**图 1. 同一批人创业两次。第二家公司在第四个月有了首笔销售。** 来源：`data/milestones.csv` 和 `data/funding.csv`，2017 至 2026 年。
 
 ## 客户买的是什么
 

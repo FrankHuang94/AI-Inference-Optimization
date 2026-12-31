@@ -35,7 +35,7 @@ Chris Lattner 开创了 LLVM（大多数编译器所用的工具套件），并�
 
 ![图 1. 从第一行代码到出售，四年半。](../../../docs/assets/svg/modular-timeline.svg)
 
-**图 1. 从第一行代码到出售，四年半。** 来源：`data/milestones.csv`，`data/funding.csv`和`data/deals.csv`，2022 至 2026 年。
+**图 1. 从第一行代码到出售，四年半。** 来源：`data/milestones.csv`、`data/funding.csv` 和 `data/deals.csv`，2022 至 2026 年。
 
 ## 客户买的是什么
 

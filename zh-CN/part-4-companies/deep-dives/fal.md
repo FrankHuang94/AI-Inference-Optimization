@@ -33,7 +33,7 @@ Burkay Gur 曾在 Coinbase 从事机器学习，Gorkem Yurtseven 曾是 Amazon �
 
 ![图 1. 五年，三门生意。](../../../docs/assets/svg/fal-timeline.svg)
 
-**图 1. 五年，三门生意。** 来源：`data/milestones.csv`和`data/funding.csv`，2021 至 2026 年。
+**图 1. 五年，三门生意。** 来源：`data/milestones.csv` 和 `data/funding.csv`，2021 至 2026 年。
 
 ## 客户买的是什么
 
