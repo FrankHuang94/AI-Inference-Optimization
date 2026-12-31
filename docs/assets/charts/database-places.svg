@@ -1607,7 +1607,7 @@ z
    </g>
   </g>
   <g id="text_23">
-   <!-- Source: data/companies.csv, 30 December 2026. We read mostly English pages, so firms from China, Japan and Korea are certainly underrated. -->
+   <!-- Source: data/companies.csv, 30 December 2026. We read mostly English pages, so firms from China, Japan and Korea are certainly under-counted. -->
    <g style="fill: #8a8a8a" transform="translate(20.736 321.3835) scale(0.08 -0.08)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794
@@ -1855,6 +1855,13 @@ Q 628 -281 628 325
 L 628 4666
 z
 " transform="scale(0.015625)"/>
+     <path id="DejaVuSans-10" d="M 313 2009
+L 1997 2009
+L 1997 1497
+L 313 1497
+L 313 2009
+z
+" transform="scale(0.015625)"/>
     </defs>
     <use xlink:href="#DejaVuSans-36"/>
     <use xlink:href="#DejaVuSans-52" transform="translate(63.484375 0)"/>
@@ -1987,12 +1994,15 @@ z
     <use xlink:href="#DejaVuSans-47" transform="translate(6746.859375 0)"/>
     <use xlink:href="#DejaVuSans-48" transform="translate(6810.34375 0)"/>
     <use xlink:href="#DejaVuSans-55" transform="translate(6871.875 0)"/>
-    <use xlink:href="#DejaVuSans-55" transform="translate(6911.234375 0)"/>
-    <use xlink:href="#DejaVuSans-44" transform="translate(6952.34375 0)"/>
-    <use xlink:href="#DejaVuSans-57" transform="translate(7013.625 0)"/>
-    <use xlink:href="#DejaVuSans-48" transform="translate(7052.828125 0)"/>
-    <use xlink:href="#DejaVuSans-47" transform="translate(7114.359375 0)"/>
-    <use xlink:href="#DejaVuSans-11" transform="translate(7177.84375 0)"/>
+    <use xlink:href="#DejaVuSans-10" transform="translate(6906.59375 0)"/>
+    <use xlink:href="#DejaVuSans-46" transform="translate(6942.671875 0)"/>
+    <use xlink:href="#DejaVuSans-52" transform="translate(6997.65625 0)"/>
+    <use xlink:href="#DejaVuSans-58" transform="translate(7058.84375 0)"/>
+    <use xlink:href="#DejaVuSans-51" transform="translate(7122.21875 0)"/>
+    <use xlink:href="#DejaVuSans-57" transform="translate(7185.59375 0)"/>
+    <use xlink:href="#DejaVuSans-48" transform="translate(7224.796875 0)"/>
+    <use xlink:href="#DejaVuSans-47" transform="translate(7286.328125 0)"/>
+    <use xlink:href="#DejaVuSans-11" transform="translate(7349.8125 0)"/>
    </g>
   </g>
  </g>

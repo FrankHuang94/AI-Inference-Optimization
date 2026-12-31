@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 436" width="960" height="436" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 452" width="960" height="452" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
 <title id="t">Twelve years, eighteen events</title>
 <desc id="d">Timeline of the inference industry from August 2014 to December 2026.</desc>
 <defs></defs>
-<rect width="960" height="436" fill="#ffffff"/>
+<rect width="960" height="452" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Twelve years, eighteen events</text>
 <text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Blue: a new kind of business. Orange: money and price. Violet: a sale. Red: an end.</text>
-<path d="M34.0,92.0 L34.0,345.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
+<path d="M34.0,92.0 L34.0,361.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
 <circle cx="34.0" cy="91.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="50.0" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >18 Aug 2014</text>
 <text x="50.0" y="113.0" font-size="12.5" fill="#555555" text-anchor="start" >Algorithmia opens a shop for algorithms</text>
@@ -21,10 +21,12 @@
 <text x="50.0" y="269.0" font-size="12.5" fill="#555555" text-anchor="start" >Stable Diffusion fills rented GPUs</text>
 <circle cx="34.0" cy="293.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="50.0" y="298.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >14 Jul 2023</text>
-<text x="50.0" y="315.5" font-size="12.5" fill="#555555" text-anchor="start" >Together sells answers of open models</text>
-<circle cx="34.0" cy="340.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
-<text x="50.0" y="345.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >18 Sep 2023</text>
-<text x="50.0" y="362.0" font-size="12.5" fill="#555555" text-anchor="start" >Llama 2 for $1 a million tokens</text>
+<text x="50.0" y="315.5" font-size="12.5" fill="#555555" text-anchor="start" >Together opens an interface to open</text>
+<text x="50.0" y="332.0" font-size="12.5" fill="#555555" text-anchor="start" >models</text>
+<circle cx="34.0" cy="356.5" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
+<text x="50.0" y="361.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >28 Aug 2023</text>
+<text x="50.0" y="378.5" font-size="12.5" fill="#555555" text-anchor="start" >DeepInfra asks $1 for a million tokens of</text>
+<text x="50.0" y="395.0" font-size="12.5" fill="#555555" text-anchor="start" >Llama 2</text>
 <path d="M335.3,92.0 L335.3,361.5" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
 <circle cx="335.3" cy="91.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="351.3" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >11 Dec 2023</text>
@@ -37,15 +39,16 @@
 <text x="351.3" y="206.0" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA buys OctoAI, once OctoML</text>
 <circle cx="335.3" cy="230.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="351.3" y="235.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >20 Jan 2025</text>
-<text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >DeepSeek R1: an open model that its</text>
-<text x="351.3" y="269.0" font-size="12.5" fill="#555555" text-anchor="start" >maker cannot serve alone</text>
+<text x="351.3" y="252.5" font-size="12.5" fill="#555555" text-anchor="start" >DeepSeek R1: more demand than its</text>
+<text x="351.3" y="269.0" font-size="12.5" fill="#555555" text-anchor="start" >maker can serve</text>
 <circle cx="335.3" cy="293.5" r="6" fill="#6a4ce2" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="351.3" y="298.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >24 Dec 2025</text>
 <text x="351.3" y="315.5" font-size="12.5" fill="#555555" text-anchor="start" >NVIDIA licenses Groq&#x27;s technology and</text>
 <text x="351.3" y="332.0" font-size="12.5" fill="#555555" text-anchor="start" >hires its heads for $17B</text>
 <circle cx="335.3" cy="356.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="351.3" y="361.5" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >6 Feb 2026</text>
-<text x="351.3" y="378.5" font-size="12.5" fill="#555555" text-anchor="start" >Agents send more tokens than people</text>
+<text x="351.3" y="378.5" font-size="12.5" fill="#555555" text-anchor="start" >On OpenRouter agents send more tokens</text>
+<text x="351.3" y="395.0" font-size="12.5" fill="#555555" text-anchor="start" >than people</text>
 <path d="M636.7,92.0 L636.7,345.0" fill="none" stroke="#e4e6ea" stroke-width="2.5" stroke-linejoin="round" />
 <circle cx="636.7" cy="91.0" r="6" fill="#ec4647" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="652.7" y="96.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >20 Feb 2026</text>
@@ -66,5 +69,5 @@
 <circle cx="636.7" cy="340.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2" ></circle>
 <text x="652.7" y="345.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="700" >17 Dec 2026</text>
 <text x="652.7" y="362.0" font-size="12.5" fill="#555555" text-anchor="start" >Modal rents chips for five years</text>
-<text x="28.0" y="424.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv and data/funding.csv, 2014 to 2026.</text>
+<text x="28.0" y="440.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: data/milestones.csv and data/funding.csv, 2014 to 2026.</text>
 </svg>

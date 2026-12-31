@@ -1,7 +1,8 @@
-date,low,middle,high,against,setting,source_url,evidence
-2023-11-13,,,3,"TGI and vLLM","""up to 3x"", Llama 2",https://www.together.ai/blog/together-inference-engine-v1,D
-2024-07-18,,4,,"vLLM 0.5.1","Llama 3, one user's writing speed",https://www.together.ai/blog/together-inference-engine-2,D
-2025-02-12,2.5,,3,SGLang,"DeepSeek R1, same machines",https://www.together.ai/blog/deploy-deepseek-r1-at-scale-fast-secure-serverless-apis-and-large-scale-together-reasoning-clusters,D
-2025-07-17,1.15,1.24,1.28,"an open engine, not named","DeepSeek R1, 1, 8 and 32 users",https://www.together.ai/blog/fastest-inference-for-deepseek-r1-0528-with-nvidia-hgx-b200,D
-2026-05-19,,1.31,,TensorRT-LLM,"Kimi K2.5, overloaded machine",https://www.together.ai/blog/coding-agent-benchmarks,D
-2026-11-10,1.04,1.24,1.76,"best public result on InferenceX","six pairs, one user",https://arxiv.org/abs/2611.14681,D
+date,low,middle,high,kind,against,setting,source_url,evidence
+2023-11-13,,,3,not stated,TGI and vLLM,"""up to 3x"", Llama 2",https://www.together.ai/blog/together-inference-engine-v1,D
+2024-07-18,,4,,speed for each user,vLLM 0.5.1,"Llama 3, one user's writing speed",https://www.together.ai/blog/together-inference-engine-2,D
+2025-02-12,2.5,,3,not stated,SGLang,"DeepSeek R1, same machines",https://www.together.ai/blog/deploy-deepseek-r1-at-scale-fast-secure-serverless-apis-and-large-scale-together-reasoning-clusters,D
+2025-07-17,1.15,1.24,1.28,speed for each user,"an open engine, not named","DeepSeek R1, 1, 8 and 32 users",https://www.together.ai/blog/fastest-inference-for-deepseek-r1-0528-with-nvidia-hgx-b200,D
+2026-05-19,,1.31,,work of the machine,TensorRT-LLM,"Kimi K2.5, overloaded machine, the same four B200 for both",https://www.together.ai/blog/coding-agent-benchmarks,D
+2026-11-10,1.04,1.24,1.76,speed for each user,best public result on InferenceX,"six pairs, one user; in the highest one Together used eight chips and the other side four",https://arxiv.org/abs/2611.14681,D
+2026-11-10,1.3,,3,work of the machine,best open engines,"many users, at equal speed for each; its product page. The paper says up to 2.6 times",https://www.together.ai/polymorphic-inference,D

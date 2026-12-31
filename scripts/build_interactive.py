@@ -83,10 +83,13 @@ def companies():
                  w=c["software_or_services"] == "yes", e=c["ended"], u=c["source_url"], gr=c["evidence"], d=c["as_of"], r=round(sum(num(x["amount_usd_m"]) for x in f if new_money(x)), 1) or None, v=val[-1] if val else None,
                  pg="https://github.com/FrankHuang94/AI-Inference-Optimization/blob/main/" + page[i] if i in page else "",
                  rs=[dict(d=x["date"], n=x["round"], a=num(x["amount_usd_m"]), v=num(x["valuation_usd_m"]), vb=x["valuation_basis"], l=x["lead_investors"], s=x["status"], u=x["source_url"], g=x["evidence"]) for x in f],
-                 re=[dict(a=num(x["figure_usd_m"]), q=x["qualifier"], t=x["type"], p=x["period"], w=x["said_by"], u=x["source_url"], g=x["evidence"]) for x in sorted(rev.get(i, []), key=lambda x: x["as_of"])],
+                 re=[dict(a=num(x["figure_usd_m"]), q=x["qualifier"], t=x["type"], p=x["period"], w=x["said_by"], u=x["source_url"], g=x["evidence"], **({"o": 1} if re.search(r"\bonly\b", x["period"] + x["qualifier"] + x["notes"][:60]) else {})) for x in sorted(rev.get(i, []), key=lambda x: x["as_of"])],
                  ds=[dict(d=x["date"], b=x["buyer"], t=x["target"], k=x["structure"], a=num(x["price_usd_m"]), s=x["status"], u=x["source_url"], g=x["evidence"]) for x in sorted(mine, key=lambda x: x["date"])])
         trace = [int(d[:4]) for d in [x["date"] for x in f] + [x["date"] for x in mine] + [c["ended"]] if d]
-        r["y0"] = int(c["founded"][:4]) if c["founded"] else 2014 if KINDS[i].startswith("large") else min(trace + [2026])      # first year on the map; without a year of founding the first trace in our files
+        r["y0"] = int(c["founded"][:4]) if c["founded"] else min(trace + [2026])      # first year on the map; without a year of founding the first trace in our files, and the page marks it
+        sale = [d for d in sorted(mine, key=lambda x: x["date"]) if any(d["target"].startswith(w) for w in words) and d["structure"] in ("acquisition", "asset_purchase", "license_and_hire", "merger") and d["status"] in ("completed", "announced")]
+        if sale and c["status"] in ("acquired", "license_and_hire", "acquisition_pending"):
+            r["sb"] = dict(b=sale[-1]["buyer"], d=sale[-1]["date"], k=sale[-1]["structure"])
         r["x"] = " ".join([r["n"], r["p"], r["c"], r["b"], r["cu"], r["q"], c["group"].replace("_", " ")]).lower()
         out.append(r)
     return out

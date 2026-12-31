@@ -14,7 +14,7 @@ N, M, X, B, G = C.COMPUTE, C.MONEY, C.NETWORK, C.BAD, C.GOOD
 
 
 def timeline():
-    column_timeline("svg/fireworks-timeline.svg", "Three years of growth, then two break-ins found in one month", "Blue: product. Orange: money. Violet: purchase or partner. Green: adoption. Red: something went wrong.",
+    column_timeline("svg/fireworks-timeline.svg", "Four years of growth, then two break-ins found in one month", "Blue: product. Orange: money. Violet: purchase or partner. Green: adoption. Red: something went wrong.",
                     "Timeline of Fireworks AI from September 2022 to December 2026.",
                     [("fw8-ms-founded22", "Founded by seven people from Meta and Google", C.INK2), ("fw8-ms-platform23", "First product: an interface that runs and tunes open models", N), ("c21-ms-fireattention24", "FireAttention, its own closed kernels", N),
                      ("fund_fireworks_ai_2024-07-11_01", "Series B, $52M at $552M", M), ("fw8-ms-fireoptimizer24", "A guesser trained on each customer's text", N), ("fw8-ms-amd24", "Kernels for AMD's MI300", N), ("fw8-ms-rft25", "Training by reward, as a service", N),
@@ -77,20 +77,20 @@ def stack():
 
 
 def ranks():
-    Q.ranks("charts/fireworks-ranks.svg", ME, "Fireworks AI", "Paying more buys speed; standard tiers are mostly cheap and slow", "Fireworks' place among all measured sellers of each model, 30 December 2026. Left is best.")
+    Q.ranks("charts/fireworks-ranks.svg", ME, "Fireworks AI", "Paying more buys speed; standard tiers are mostly cheap and slow", "Fireworks' place among all measured offers of each model, 30 December 2026. Left is best.")
 
 
 def breakins():
     near_misses("svg/fireworks-breakins.svg", "Two break-ins, and what the customers did", "All dates 2026. Each line is told by the party that it names.",
-                "Table of seven events from August to December 2026: two break-ins at Fireworks, a wider second bulletin, a stolen key used against Cursor, Notion and Cursor leaving, and lawsuits.",
-                [("3 Aug to 7 Oct", "First break-in", "Stolen staff credentials and a hole in one service. Secrets, model files and data sets of a small number of customers", "Fireworks, bulletin of 17 November"),
+                "Table of seven events from August to November 2026: two break-ins at Fireworks, a first bulletin that later ones widened, stolen data used against Cursor, Notion and Cursor leaving, and lawsuits against Uber and Fireworks.",
+                [("3 Aug to 7 Oct", "First break-in", "Stolen internal credentials and a hole in one service. Secrets, model files and data sets of a small number of customers. At Uber, a customer, data of 149,346 people", "Fireworks, bulletin of 17 November; Uber's report to Oregon (The Register)"),
                  ("9 Oct", "First bulletin", "No sign that models, data sets or personal data were touched", "Two later bulletins had to widen this"),
                  ("23 to 30 Oct", "Second break-in", "Through a hacked cloud provider. Billing data of all accounts; data sets, models or secrets of a small number", "Fireworks, bulletin of 17 November"),
-                 ("29 Oct", "Cursor", "A key that it had given to Fireworks opens data, and the attacker plants a false copy of a plug-in with Cursor", "Cursor, 13 November"),
+                 ("To 29 Oct", "Cursor", "A key that it had given to Fireworks opens stored data (day not given). With another stolen credential the attacker plants a false copy of Anthropic's Claude Code plug-in in Cursor's store. Anthropic's product was not at fault", "Cursor, 13 November"),
                  ("3 Nov", "Notion", "Cuts the connection, deletes its data the next day. Under 1% of its workspaces were touched", "Notion's advisory"),
                  ("13 Nov", "Cursor", "Has moved all its traffic away from Fireworks", "Cursor, 13 November"),
-                 ("17 Nov on", "Uber's drivers", "Lawsuits over stolen personal data. Nothing is decided", "Press, grade E")],
-                "Source: Fireworks AI security bulletins, Cursor and Notion, October and November 2026; The Register, 17 November 2026.", heads=("When", "Who", "What happened", "Who says so"), cols=(118, 150, 350, 286), last=False)
+                 ("17 Nov", "Uber's drivers", "Sue Uber and Fireworks over the stolen data. We found no ruling", "Complaint, federal court in San Francisco")],
+                "Source: Fireworks AI security bulletins, Cursor and Notion, October and November 2026; The Register and court file 3:26-cv-13917, 17 November 2026.", heads=("When", "Who", "What happened", "Who says so"), cols=(118, 150, 350, 286), last=False)
 
 
 def faros():

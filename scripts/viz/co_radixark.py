@@ -39,40 +39,40 @@ def stack():
 
 def opposite():
     near_misses("svg/radixark-opposite.svg", "Two companies, two opposite answers", "What each keeps private and how each means to earn", "Table comparing Inferact and RadixArk on five questions.",
-                [("The free engine", "vLLM; a foundation owns the name", "SGLang; a charity owns it"), ("A private engine?", "Yes: customers receive engine parts as a binary", "No: \"no private fork\", says the chief executive"), ("What is private", "Control layer, engine build, search for settings", "Software for training"),
-                 ("Sells tokens in public", "Yes, since November 2026, with a price list", "No"), ("Seats in the project", "16 of 62; 5 of 11 leads", "9 of 18")],
+                [("The free engine", "vLLM; a foundation owns the name", "SGLang; a charity owns it"), ("A private engine?", "Not said: the contract does not tell how the installed engine differs from the free one", "No private copy, says the chief executive"), ("What is private", "Control layer, agents that search for settings", "Software for training"),
+                 ("Sells tokens in public", "Yes, since November 2026, with a price list", "No"), ("Seats in the project", "16 of 62; 5 of 11 leads; 3 of the 5 that decide a dispute", "9 of the 18 who drive merges")],
                 "Source: Inferact contract and price page, November and December 2026; interview with Ying Sheng, 36Kr, 5 August 2026; lists of maintainers, 30 December 2026.", heads=("", "Inferact", "RadixArk"), cols=(200, 352, 352), last=False)
 
 
 def owner():
     s = SVG(960, 372, "Who owns SGLang", "SGLang belongs to the charity LMSYS, which had an income of 0.9 million dollars in 2025. Its officers include both founders of RadixArk, which raised 100 million, and Lianmin Zheng, who works at Meta. Nine companies form a consortium that advises on the roadmap.")
-    s.heading("The engine belongs to a charity with a hundredth of the company's money", "Who owns SGLang, who decides, and who pays")
+    s.heading("The engine belongs to a charity that took in $0.9 million in 2025", "Who owns SGLang, who decides, and who pays. The numbers at the arrows: officers of the charity")
     s.box(380, 84, 200, 58, "SGLang", "free to use, Apache license", N, size=16)
     s.box(330, 196, 300, 74, "LMSYS, a charity", "owns SGLang; income of 2025: $0.9 million", G, size=15)
     s.line(480, 194, 480, 146, C.INK2, 2, arrow=True); s.text(492, 174, "owns", 12.5, C.INK2)
-    s.box(28, 196, 220, 74, "RadixArk", "raised $100 million; 9 of 18 people who may merge", M, size=15)
-    s.line(250, 233, 326, 233, C.INK2, 2, arrow=True); s.text(288, 222, "2 officers", 12, C.INK2, anchor="middle")
-    s.box(712, 196, 220, 74, "Meta", "employs the co-lead; 4 of 18 who may merge", C.INK2, size=15)
-    s.line(710, 233, 634, 233, C.INK2, 2, arrow=True); s.text(672, 222, "1 officer", 12, C.INK2, anchor="middle")
-    s.box(240, 300, 480, 34, "Consortium of nine companies: advises, does not decide", "", X, size=13.5)
+    s.box(28, 196, 220, 74, "RadixArk", "raised $100 million; 9 of 18 people who drive merges", M, size=15)
+    s.line(250, 233, 326, 233, C.INK2, 2, arrow=True); s.text(288, 222, "2 of 8", 12, C.INK2, anchor="middle")
+    s.box(712, 196, 220, 74, "Meta", "employs the co-lead; 4 of 18 who drive merges", C.INK2, size=15)
+    s.line(710, 233, 634, 233, C.INK2, 2, arrow=True); s.text(672, 222, "1 of 8", 12, C.INK2, anchor="middle")
+    s.box(200, 300, 560, 34, "Consortium of nine companies, RadixArk among them: gives advice", "", X, size=13.5)
     s.source("Source: LMSYS, about page and tax data for 2025 (ProPublica); SGLang's list of maintainers, 30 December 2026; consortium post, 12 November 2026.")
     s.save("svg/radixark-owner.svg")
 
 
 def seats():
-    Q.seats("charts/radixark-seats.svg", "SGLang", "RadixArk", "Half of the people who may merge work at RadixArk", "People who may merge code into SGLang, by employer. 18 people.",
-            "Source: SGLang's list of maintainers, 30 December 2026; employers from commit addresses, posts and profiles, data/calc/maintainers_by_employer.csv.")
+    Q.seats("charts/radixark-seats.svg", "SGLang", "RadixArk", "Half of the 18 people who drive merges work at RadixArk", "People who may accept changes into SGLang and skip the checks (merge oncalls), by employer",
+            "Source: SGLang's list of maintainers, 30 December 2026; employers from commit addresses, posts and profiles, data/calc/maintainers_by_employer.csv. Others with write access may merge after the checks; their number is not public.")
 
 
 def training():
     fig, axs = K.plt.subplots(1, 3, figsize=(9.6, 3.9)); fig.subplots_adjust(top=.66, bottom=.18, left=.05, right=.97, wspace=.3)
     fig.text(.03, 1 - .32 / 3.9, "Where RadixArk hopes to earn: training that wastes less of the chip", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, 1 - .62 / 3.9, "Training of Qwen3.8-27B on 144 H200, open software against its own private one", fontsize=10.5, color=C.INK2, va="center")
-    for ax, (t, a, b, f, c) in zip(axs, [("Share of the chip's peak", 16, 37, "{}%", N), ("Tokens a second, whole loop", 8300, 16800, "{:,}", N), ("GPU time (open = 100)", 100, round(1600 / 37), "{}", M)]):
+    for ax, (t, a, b, f, c) in zip(axs, [("Share of the chip's peak", 16, 37, "{}%", N), ("Tokens a second, whole loop", 8300, 16800, "{:,}", N), ("GPU time, open = 100", 100, round(100 * 8300 / 16800), "{}", M)]):
         ax.bar([0], [a], width=.52, color=C.WAIT); ax.bar([1], [b], width=.52, color=c); ax.set_title(t, loc="left", fontsize=11, fontweight="bold")
         for i, v in enumerate((a, b)):
             ax.text(i, v + max(a, b) * .03, f.format(v), ha="center", fontweight="bold")
         ax.set_xticks([0, 1], ["Open", "Private"]); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False); ax.set_ylim(0, max(a, b) * 1.18); ax.set_xlim(-.6, 1.6)
-    K.save(fig, "charts/radixark-training.svg", "Source: RadixArk, 18 November 2026, grade D: comparable runs, not identical ones. GPU time is our division of the two shares.", "Open and private training software", "Share of the chip's peak 16 against 37 percent; tokens a second 8,300 against 16,800; GPU time 100 against 43.")
+    K.save(fig, "charts/radixark-training.svg", "Source: RadixArk, 18 November 2026, grade D: comparable runs, not identical ones. GPU time is our division of the two token counts.", "Open and private training software", "Share of the chip's peak 16 against 37 percent; tokens a second 8,300 against 16,800; GPU time 100 against 49.")
 
 
 def advantage():

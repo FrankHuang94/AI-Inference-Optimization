@@ -21,7 +21,7 @@ tbody tr.co:hover{background:var(--panel)}
 <h1>Company database: who does what in AI inference</h1>
 <p class="sub" id="lead"></p>
 <div class="controls">
-<label>Search <input id="s" type="search" placeholder="cache, Cursor, 2.7, Berlin" style="width:100%;margin-top:4px"></label>
+<label>Search <input id="s" type="search" placeholder="cache, Cursor, 2.7, France" style="width:100%;margin-top:4px"></label>
 <label>Category <select id="g"></select></label>
 <label>Status <select id="t"></select></label>
 <label>Owns or rents chips <select id="o"></select></label>
@@ -56,7 +56,7 @@ const src=(u,g,d)=>`<a href="${esc(u)}">source</a>, grade ${g}${d?', '+when(d):'
 function more(c){const p=[];const add=(a,b)=>b&&p.push(`<dt>${a}</dt><dd>${b}</dd>`);
 add('Based in',esc(c.c));add('How it earns',esc(c.b));add('Chips',O[c.o]);add('Techniques it documents',c.q&&c.q.split(';').map(k=>`${k.trim()} ${Q[k.trim()]||''}`).join('; '));add('Named customers',c.cu&&esc(c.cu));add('Staff',c.h&&fmt(+c.h));add('Ended',c.e&&when(c.e));
 add('Funding',c.rs.length&&'<ul>'+c.rs.map(r=>`<li>${when(r.d)}: ${esc(r.n)}${r.a?', '+usd(r.a):''}${r.v?` at ${usd(r.v)}${r.vb==='post'?' after the money':r.vb==='pre'?' before the money':''}`:''}${r.s==='reported'?' (reported, not announced)':''}${r.l?', led by '+esc(r.l):''}; ${src(r.u,r.g)}</li>`).join('')+'</ul>');
-add('Revenue figures',c.re.length&&'<ul>'+c.re.map(r=>`<li>${esc(r.p)}: ${r.a?esc(r.q)+' '+usd(r.a):esc(r.q)}, ${({recognized:'recognized revenue',run_rate:'run rate',bookings:'bookings',forecast:'forecast'})[r.t]}, said by ${esc(r.w)}; ${src(r.u,r.g)}</li>`).join('')+'</ul>');
+add('Revenue figures',c.re.length&&'<ul>'+c.re.map(r=>`<li>${esc(r.p)}: ${r.a?esc(r.q)+' '+usd(r.a):esc(r.q)}, ${({recognized:'recognized revenue',run_rate:'run rate',bookings:'bookings',forecast:'forecast',not_stated:'kind not stated'})[r.t]}, said by ${esc(r.w)}; ${src(r.u,r.g)}</li>`).join('')+'</ul>');
 add('Deals',c.ds.length&&'<ul>'+c.ds.map(r=>`<li>${when(r.d)}: ${esc(r.b)} and ${esc(r.t)}, ${esc(r.k.replace(/_/g,' '))}, ${esc(r.s)}${r.a?', '+usd(r.a):''}; ${src(r.u,r.g)}</li>`).join('')+'</ul>');
 add('Code',c.l&&`<a href="${esc(c.l)}">${esc(c.l.replace('https://',''))}</a>`);add('Our page',c.pg&&`<a href="${esc(c.pg)}">Deep dive</a>`);add('Row from',src(c.u,c.gr,c.d));return `<tr class="more"><td colspan="7"><dl>${p.join('')}</dl></td></tr>`}
 $('b').addEventListener('click',v=>{const b=v.target.closest('.nm');if(!b)return;const o=b.getAttribute('aria-expanded')==='true',r=b.closest('tr');b.setAttribute('aria-expanded',!o);if(o){r.nextElementSibling.remove();return}r.insertAdjacentHTML('afterend',more(CO.find(c=>c.i===b.dataset.i)))});

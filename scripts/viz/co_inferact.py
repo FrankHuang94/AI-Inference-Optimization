@@ -16,9 +16,9 @@ day = D.date.fromisoformat
 def timeline():
     column_timeline("svg/inferact-timeline.svg", "From a university project to a seller of tokens in three years", "Blue: product or software. Orange: money. Violet: partner. Green: adoption.",
                     "Timeline from June 2023, when vLLM was published, to December 2026.",
-                    [("vllm-m04", "vLLM appears as open code from Berkeley", N), ("vllm-m10", "The university gives it to the Linux Foundation", G), ("vllm-m19", "PyTorch Foundation takes vLLM as a hosted project", G), ("en8-ms-skylsvp25", "Lightspeed gives the Berkeley lab $500,000", M),
+                    [("vllm-m04", "First package of vLLM, from Berkeley", N), ("vllm-m10", "The university gives it to the Linux Foundation", G), ("vllm-m19", "PyTorch Foundation takes vLLM as a hosted project", G), ("en8-ms-skylsvp25", "Lightspeed gives the Berkeley lab $500,000", M),
                      ("fund_inferact_2026-01-22_21", "Inferact starts: $150M at $800M", M), ("en8-ms-kvv26", "Its platform passes Moonshot's test for Kimi K3", G), ("en8-ms-googletpu26", "One plan with Google for vLLM on TPU", X), ("en8-ms-amdinf26", "Work with AMD", X),
-                     ("en8-ms-minimax26", "Runs part of MiniMax's production", G), ("en8-ms-msa26", "Contract: the engine comes as a binary", N), ("en8-ms-hy4inf26", "Runs Tencent's Hy4", G), ("en8-ms-orinf26", "Starts to sell tokens on a marketplace", N), ("en8-ms-orpeak26", "2.8 trillion tokens there in one day", G)],
+                     ("en8-ms-minimax26", "Runs part of MiniMax's production", G), ("en8-ms-moonshot26", "Prepares Kimi models with Moonshot", X), ("en8-ms-hy4inf26", "Runs Tencent's Hy4", G), ("en8-ms-orinf26", "Starts to sell tokens on a marketplace", N), ("en8-ms-orpeak26", "2.8 trillion tokens there in one day", G)],
                     "Source: data/milestones.csv and data/funding.csv; company and foundation posts, 2023 to 2026.")
 
 
@@ -30,17 +30,17 @@ def doors():
 
 
 def stack():
-    Q.stack("svg/inferact-stack.svg", "The engine is free. What customers install is a binary", "Only parts that Inferact has documented", "Customers and users: MiniMax, Tencent, Prime Intellect and others",
-            [("Private", "own code", C.COMPUTE, [("Control layer", "runs and watches the servers"), ("Engine components", "delivered as a binary, by contract"), ("Agent V", "AI agents that search for better settings")]),
+    Q.stack("svg/inferact-stack.svg", "The engine is free. What surrounds it is sold", "Only parts that Inferact has documented", "Customers and users: MiniMax, Tencent, Prime Intellect and others",
+            [("Private", "own code", C.COMPUTE, [("Control layer", "runs and watches the servers"), ("Engine components", "installed at customers; how they differ from vLLM is not said"), ("Agent V", "AI agents that search for better settings")]),
              ("Open source", "anyone can use it", C.INK2, [("vLLM", "owned by a foundation; five of eleven leads work here"), ("TPU and AMD kernels", "opened by Inferact in 2026"), ("Guessers, 4-bit models", "37 files on Hugging Face")]),
              ("Rented", "paid to others", C.MONEY, [("GPUs by NVIDIA and AMD", "suppliers not named"), ("Google TPUs", "through a partnership")])],
             "Source: Inferact contract of 3 November 2026, documentation and posts; Hugging Face and GitHub, December 2026.",
-            "Private: control layer, engine components as a binary, Agent V. Open source: vLLM, TPU and AMD kernels, guessers. Rented: NVIDIA and AMD GPUs, Google TPUs.")
+            "Private: control layer, engine components installed at customers, Agent V. Open source: vLLM, TPU and AMD kernels, guessers. Rented: NVIDIA and AMD GPUs, Google TPUs.")
 
 
 def seats():
-    Q.seats("charts/inferact-seats.svg", "vLLM", "Inferact", "Inferact has the most seats in vLLM, and no majority", "People who may merge code into vLLM, by employer, and lead seats below them. 62 people, 11 leads.",
-            "Source: vLLM's list of committers, 30 December 2026; employers from commit addresses, posts and profiles, data/calc/maintainers_by_employer.csv. IBM owns Red Hat.", lead=True)
+    Q.seats("charts/inferact-seats.svg", "vLLM", "Inferact", "A quarter of the seats, and three of the five that decide a dispute", "People who may merge code into vLLM, by employer, and lead seats below them. 62 people, 11 leads.",
+            "Source: vLLM's list of committers and governance rules, 30 December 2026; employers from commit addresses, posts and profiles, data/calc/maintainers_by_employer.csv. IBM owns Red Hat. Above the 11 stand five lead maintainers, three of whom run Inferact.", lead=True)
 
 
 def agent():
@@ -56,25 +56,27 @@ def agent():
 
 
 def market():
-    r = Q.calc("inferact_openrouter_daily.csv"); x = [day(q["date"]) for q in r]; y = [int(q["tokens_total"]) / 1e12 for q in r]
-    fig, ax = K.figure("One new model brought the volume, and took it away again", "Tokens a day that Inferact sold on the marketplace OpenRouter, trillions", h=4.4, bottom=.17)
-    ax.bar(x, y, width=.8, color=[N if q["largest_model"].startswith("deepseek/deepseek-v4.1-flash-20261214") else C.WAIT for q in r])
-    top = max(y); i = y.index(top); ax.text(x[i], top + .06, f"{top:.1f}", ha="center", fontweight="bold")
-    ax.annotate("15 December: first day of\nDeepSeek V4.1 Flash 1214", (D.date(2026, 12, 14), 1.3), xytext=(D.date(2026, 12, 9), 1.9), ha="right", fontsize=10, arrowprops=dict(arrowstyle="-", color=C.INK2, lw=1))
-    ax.annotate(f"{y[-1]:.2f}", (x[-1], y[-1]), xytext=(0, 8), textcoords="offset points", ha="center", fontweight="bold")
-    ax.set_ylim(0, 3.1); ax.set_yticks([0, 1, 2, 3], ["0", "1T", "2T", "3T"]); ax.grid(axis="x", visible=False); ax.set_xticks([D.date(2026, 11, 15), D.date(2026, 12, 1), D.date(2026, 12, 15), D.date(2026, 12, 30)], ["15 Nov", "1 Dec", "15 Dec", "30 Dec"])
-    fig.legend(handles=[K.plt.Rectangle((0, 0), 1, 1, color=N), K.plt.Rectangle((0, 0), 1, 1, color=C.WAIT)], labels=["days on which this DeepSeek model was its largest", "other days"], loc="upper left", bbox_to_anchor=(.08, .8), fontsize=10)
-    K.save(fig, "charts/inferact-market.svg", "Source: OpenRouter's public counts for the seller Inferact, 13 November to 30 December 2026; data/calc/inferact_openrouter_daily.csv. Its other customers are not in this count.",
-           "Inferact's tokens a day on OpenRouter", f"Under 0.2 trillion until 14 December, {top:.1f} trillion on {x[i]}, {y[-1]:.2f} trillion on 30 December.")
+    r = Q.calc("flash1214_daily.csv"); x = [day(q["date"]) for q in r]; names = [k for k in r[0] if k != "date"]
+    fig, ax = K.figure("Quick with a new model, never alone, and gone again", "Tokens of DeepSeek V4.1 Flash 1214 sold each day on the marketplace OpenRouter, trillions, December 2026", h=4.9, bottom=.16)
+    for n in names:
+        y = [float(q[n]) for q in r]; me = n == "Inferact"
+        ax.plot(x, y, color=N if me else C.INK2 if "maker" in n else M if n in ("Together AI", "Morph") else C.WAIT, lw=3.2 if me else 1.8, ls=(0, (5, 3)) if "maker" in n else "-", zorder=5 if me else 2)
+        if me:
+            i = y.index(max(y)); ax.scatter([x[i]], [y[i]], s=60, color=N, edgecolors="white", zorder=6)
+    for d, v, s, b in ((D.date(2026, 12, 16), 9.95, "DeepSeek, the maker", False), (D.date(2026, 12, 17), 5.05, "Together", False), (D.date(2026, 12, 26), 4.3, "Morph", False), (D.date(2026, 12, 18), 3.35, "Inferact, best day: 2.6", True), (D.date(2026, 12, 28), .32, "Inferact", True)):
+        ax.text(d, v, s, ha="center" if v != 3.35 else "left", va="bottom", fontsize=10, fontweight="bold" if b else "normal", zorder=7, bbox=dict(fc="white", ec="none", pad=.8, alpha=.85))
+    ax.set_ylim(0, 11); ax.set_yticks([0, 2, 4, 6, 8, 10], ["0", "2T", "4T", "6T", "8T", "10T"]); ax.set_xlim(D.date(2026, 12, 14), D.date(2026, 12, 30)); ax.set_xticks([D.date(2026, 12, k) for k in (14, 17, 20, 23, 26, 30)], ["14 Dec", "17", "20", "23", "26", "30 Dec"]); ax.grid(axis="x", visible=False)
+    K.save(fig, "charts/inferact-market.svg", "Source: OpenRouter's public counts for eight sellers of this model, 14 to 30 December 2026; data/calc/flash1214_daily.csv. Gray: Fireworks, DeepInfra, ModelRun and InferenceNet. Other sellers, and customers outside the marketplace, are not shown.",
+           "Tokens of one new model by seller", "; ".join(f"{n}: best day {max(float(q[n]) for q in r):.2f}, last day {float(r[-1][n]):.2f} trillion" for n in names))
 
 
 def pipeline():
     r = Q.calc("inferact_pipeline.csv"); lab = [f"{q['first_word_limit_s']} s" if q["first_word_limit_s"] != "full" else "no limit" for q in r]
-    fig, ax = K.figure("The headline is one column of seven", "Requests a second for each chip while half of all users get the first word within the limit", h=4.6, bottom=.2)
+    fig, ax = K.figure("The headline is one column of seven", "Requests a second for each chip while half of all users get the first word within the limit. Pale: left out by the makers", h=4.6, bottom=.2)
     for k, n, c, ls, m in (("weights_split", "weights split", C.INK2, "-", "s"), ("experts_split", "experts split", C.WAIT, "-", "^"), ("pipeline", "pipeline, the new layout", N, "-", "o")):
         p = [(i, float(q[k])) for i, q in enumerate(r) if q[k]]; ax.plot(*zip(*p), color=c, ls=ls, marker=m, ms=8, lw=2.2, mec="white", label=n)
     ax.axvspan(1.6, 2.4, color=C.TINT[N], zorder=0); ax.text(2, 3.86, "the headline:\n17% and 23% more", ha="center", va="bottom", fontsize=9.5)
-    ax.text(0, 2.02, "here it loses", ha="center", va="top", fontsize=9.5); ax.text(6, 3.7, "here it ties", ha="center", fontsize=9.5)
+    ax.text(0, 2.02, "here it loses", ha="center", va="top", fontsize=9.5); ax.text(6, 3.7, "here it ties", ha="center", fontsize=9.5); ax.axvspan(3.6, 5.4, color="white", alpha=.72, zorder=3); ax.text(4.5, 3.86, "beyond saturation,\nnot compared", ha="center", va="bottom", fontsize=9.5, zorder=5)
     ax.set_xticks(range(len(r)), lab); ax.set_ylim(1.8, 4.3); ax.set_yticks([2, 2.5, 3, 3.5]); ax.set_xlabel("limit for the first word"); ax.grid(axis="x", visible=False); ax.legend(loc="lower right", fontsize=10)
     K.save(fig, "charts/inferact-pipeline.svg", "Source: Inferact, November 2026, grade C: MiniMax M3.1 Flash on two B300, vLLM nightly build, 100,000 cached and 7,500 to 12,500 new tokens, random text. The scale starts at 1.8.",
            "Three ways to read prompts on two chips", "; ".join(f"limit {a}: weights {q['weights_split']}, experts {q['experts_split'] or 'not reached'}, pipeline {q['pipeline']}" for a, q in zip(lab, r)))

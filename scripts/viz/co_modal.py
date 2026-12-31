@@ -52,7 +52,7 @@ def rectangles():
 def kimi():
     q = Q.calc("modal_kimi_k26.csv"); f = lambda k: [float(r[k]) for r in q]; u = [r["users_at_once"] for r in q]
     bx, ax_, by, ay = f("before_tokens_per_s_per_user"), f("after_tokens_per_s_per_user"), f("before_million_tokens_per_min_per_gpu"), f("after_million_tokens_per_min_per_gpu")
-    fig, ax = K.figure("At equal load the gain is about two times, not 5.6", "Kimi K2.6 on four B200. The numbers in the circles are the users at once.", h=5.0, bottom=.17, right=.95)
+    fig, ax = K.figure("At equal load: twice the work, and almost three times the speed for each user", "Kimi K2.6 on four B200. The numbers in the circles are the users at once.", h=5.0, bottom=.17, right=.95)
     for x, y, c, t, dx, dy in ((bx, by, C.WAIT, "before", 6, -.17), (ax_, ay, N, "after", 8, .1)):
         ax.plot(x, y, color=c, lw=2.4, zorder=2); ax.scatter(x, y, s=250, color=c, edgecolors="white", linewidths=1.5, zorder=4)
         for a, b, k in zip(x, y, u):
@@ -67,7 +67,7 @@ def kimi():
 
 
 def ranks():
-    Q.ranks("charts/modal-ranks.svg", ME, "Modal", "Very fast on one model, slow on another", "Modal's place among all measured sellers of each model, 30 December 2026. Left is best.")
+    Q.ranks("charts/modal-ranks.svg", ME, "Modal", "Very fast on one model, slow on another", "Modal's place among all measured offers of each model, 30 December 2026. Left is best.")
 
 
 def machine():

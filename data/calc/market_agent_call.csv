@@ -1,0 +1,16 @@
+model,seller,offer,cents_per_call,cheaper_offers,offers_on_the_marketplace
+DeepSeek V4.1 Flash 1214,Wafer,wafer/us,0.151,29,72
+DeepSeek V4.1 Flash 1214,Wafer,wafer/mxfp4,0.161,31,72
+DeepSeek V4.1 Flash 1214,DeepInfra,deepinfra/fp8,0.137,20,72
+DeepSeek V4.1 Flash 1017,Wafer,wafer/us,0.159,17,54
+DeepSeek V4.1 Flash 1017,Wafer,wafer/mxfp4,0.161,19,54
+DeepSeek V4.1 Flash 1017,DeepInfra,deepinfra/fp8/flex,0.11,10,54
+DeepSeek V4.1 Flash 1017,DeepInfra,deepinfra/fp8,0.137,13,54
+DeepSeek V4.1 Flash (first version),Wafer,wafer/us,0.272,11,30
+DeepSeek V4.1 Flash (first version),DeepInfra,deepinfra/fp8/flex,0.157,1,30
+DeepSeek V4.1 Flash (first version),DeepInfra,deepinfra/fp8,0.196,5,30
+DeepSeek V4.1 Flash (first version),Wafer,wafer/mxfp4,0.328,17,30
+DeepSeek V4.1 Flash (first version),DeepInfra,deepinfra/fp8/priority,0.295,13,30
+DeepSeek V4.1 Flash (first version),"Luminal, own list",slow (about 40 tokens a second),0.085,0,30
+DeepSeek V4.1 Flash (first version),"Luminal, own list",normal,0.202,6,30
+DeepSeek V4.1 Flash (first version),"Luminal, own list",fast (about 350 tokens a second),0.607,25,30

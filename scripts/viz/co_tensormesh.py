@@ -29,7 +29,7 @@ def doors():
 
 def stack():
     Q.stack("svg/tensormesh-stack.svg", "A paid shell around a free core", "Parts named in the manual of version 1.1", "Runs beside the customer's model servers",
-            [("Private", "sold", C.COMPUTE, [("Operator and console", "installs, watches, sets limits"), ("CacheBlend", "its part inside the engine"), ("Routing add-on", "for llm-d")]),
+            [("Private", "sold", C.COMPUTE, [("Operator and console", "installs, watches, sets limits"), ("CacheBlend", "the method that finds text again anywhere; its part inside the engine"), ("Routing add-on", "for llm-d")]),
              ("Open, led by it", "free", C.MEMORY, [("LMCache", "stores a model's notes and finds them again: chip, memory, drive, neighbor")]),
              ("Open, by others", "free", C.INK2, [("vLLM", "first choice"), ("SGLang", "since version 1.1"), ("Dynamo, llm-d", "send requests where notes lie")]),
              ("The customer's", "", C.INK, [("Chips, memory, drives, network", "tested on NVIDIA; for AMD the customer tests")])],
@@ -39,32 +39,38 @@ def stack():
 
 def limits():
     q = {r["limit_s"]: r for r in Q.calc("tensormesh_swarm_limits.csv")}; k = ["0.5", "2", "5", "10", "all"]; lab = ["half a second", "2 seconds", "5 seconds", "10 seconds", "whenever"]
-    fig, ax = K.figure("The same test: 4.5 times better, or 1.1 times", "Answers that start in time, new method against plain prefix caching. Below: how long a user is willing to wait.", h=4.6, bottom=.2)
+    fig, ax = K.figure("4.5 times for the impatient. For the patient the test hits its ceiling", "Answers that start in time, new method against plain prefix caching. Below: how long a user is willing to wait.", h=4.7, bottom=.2)
+    full = float(q["all"]["D-rdma"])
     for i, (a, t) in enumerate(zip(k, lab)):
-        v = float(q[a]["D_over_C_fast_network"]); ax.bar(i, v, width=.52, color=N if a == "2" else C.WAIT); ax.text(i, v + .1, f"{v:.1f} times" if a != "all" else f"{v:.2f} times", ha="center", fontweight="bold", fontsize=11.5)
+        v = float(q[a]["D_over_C_fast_network"]); cap = float(q[a]["D-rdma"]) > .98 * full; ax.bar(i, v, width=.52, color=C.TINT[N] if cap else N, edgecolor=N, lw=1.3); ax.text(i, v + .1, ("at least " if cap else "") + (f"{v:.1f} times" if a != "all" else f"{v:.2f} times"), ha="center", fontweight="bold", fontsize=11.5)
     ax.axhline(1, color=C.INK, lw=1.3)
     ax.set_xticks(range(5), [t + ("\n(limit in the post)" if a == "2" else "") for a, t in zip(k, lab)], fontsize=11); ax.set_ylim(0, 5.3); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
-    K.save(fig, "charts/tensormesh-limits.svg", "Source: Momento and Tensormesh, 23 November 2026, raw records counted again by us (data/calc/tensormesh_swarm_limits.csv), grade C. 300 coding agents, Qwen3-Coder-30B on four RTX PRO 6000, shared store on a fast network. Line at 1: no gain.",
+    K.save(fig, "charts/tensormesh-limits.svg", "Source: Momento and Tensormesh, 23 November 2026, raw records counted again by us (data/calc/tensormesh_swarm_limits.csv), grade C. 900 recorded requests of 300 coding agents, replayed at ten times the real speed; Qwen3-Coder-30B on four RTX PRO 6000. Pale: the new method had answered all that the schedule sent, so the test cannot show more. Line at 1: no gain.",
            "Gain from CacheBlend by allowed waiting time", "; ".join(f"{t}: {float(q[a]['D_over_C_fast_network']):.2f} times" for a, t in zip(k, lab)))
 
 
 def move():
-    fig, axs = K.plt.subplots(1, 2, figsize=(9.6, 4.2)); fig.subplots_adjust(top=.68, bottom=.2, left=.04, right=.98, wspace=.12)
-    fig.text(.03, .94, "A shared store helps the user who moves, not the one who stays", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, .87, "Two servers with one GPU each, a prompt of 128,000 tokens. Seconds; less is better.", fontsize=10.5, color=C.INK2, va="center")
-    for ax, t, a, b, top in ((axs[0], "Moves to the other server: first word", 31.7, .6, 40), (axs[1], "Stays on its server: six turns together", 40.6, 40.5, 51)):
-        for i, (v, c, n) in enumerate(((a, C.WAIT, "without"), (b, C.MEMORY, "with a shared store"))):
-            ax.bar(i, v, width=.5, color=c); ax.text(i, v + top * .025, f"{v:g} s", ha="center", fontweight="bold", fontsize=12)
-        ax.set_title(t, fontsize=11.5, loc="left", fontweight="bold", pad=10); ax.set_xticks([0, 1], ["without", "with a shared store"], fontsize=10.5); ax.set_ylim(0, top); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
-    K.save(fig, "charts/tensormesh-move.svg", "Source: Frank Li, UNSW Sydney, 14 September 2026 (arXiv 2609.15021), grade B. Qwen3.8-27B, vLLM 0.28.0, LMCache 0.5.4 after two repairs. The two panels measure different things and have different scales.", "Shared store with and without a change of server", "User moves: first word 31.7 seconds without and 0.6 with the store. User stays: six turns took 40.6 and 40.5 seconds.")
+    b = {r["benchmark_id"]: r for r in K.rows("benchmarks.csv")}; without = lambda i: float(b[i]["baseline"].split("(")[1].split(" s")[0]); w = [("Switches server at every turn", "tm8-bm-unsw-alternate"), ("Stays on one server", "tm8-bm-unsw-stay")]
+    fig, axs = K.plt.subplots(1, 2, figsize=(9.6, 4.2), sharey=True); fig.subplots_adjust(top=.70, bottom=.17, left=.04, right=.98, wspace=.12); alt = []
+    fig.text(.03, .94, "A shared store helps the user who moves, not the one who stays", fontsize=14.5, fontweight="bold", va="center"); fig.text(.03, .87, "Seconds for a talk of six turns that begins with 128,000 tokens; two servers with one GPU each. Less is better.", fontsize=10.5, color=C.INK2, va="center")
+    for ax, (t, i) in zip(axs, w):
+        v = [without(i), float(b[i]["throughput"])]; alt.append(f"{t}: {v[0]:.1f} seconds without, {v[1]:.1f} with the store")
+        for x, (y, c) in enumerate(zip(v, (C.WAIT, C.MEMORY))):
+            ax.bar(x, y, width=.5, color=c); ax.text(x, y + 2, f"{y:.1f} s", ha="center", fontweight="bold", fontsize=12)
+        ax.set_title(t, fontsize=11.5, loc="left", fontweight="bold", pad=10); ax.set_xticks([0, 1], ["without", "with a shared store"], fontsize=10.5); ax.set_ylim(0, 86); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
+    K.save(fig, "charts/tensormesh-move.svg", "Source: Frank Li, UNSW Sydney, 14 September 2026 (arXiv 2609.15021), grade B. Qwen3.8-27B, vLLM 0.28.0, LMCache 0.5.4 after two repairs.", "Shared store with and without a change of server", "; ".join(alt))
 
 
 def gift():
-    new, cached, out = 5000, 45000, 500; p, o = .15, .60; base = (new * p + out * o) / 1e6; t = [("free\n(Tensormesh)", 0, C.MEMORY), ("2% of the price\n(DeepSeek, December 2026)", .02, C.WAIT), ("10%", .10, C.WAIT), ("20% of the price\n(DeepSeek, April 2026)", .20, C.WAIT)]
-    fig, ax = K.figure("A big gift in April, a small one in December", "Cost of the same call if cached text costs a share of the price of new text. Free = 1.", h=4.4, bottom=.2)
+    P = {r["price_id"]: r for r in K.rows("prices.csv")}; share = lambda i: float(P[i]["cached_input_usd_per_mtok"]) / float(P[i]["input_usd_per_mtok"]); day = "2026-12-30"
+    new, cached, out = 5000, 45000, 500; p, o = .15, .60; base = (new * p + out * o) / 1e6; dec = sorted(float(r["cached_input_usd_per_mtok"]) / float(r["input_usd_per_mtok"]) for r in P.values() if r["as_of"] >= "2026-12" and r["cached_input_usd_per_mtok"] and float(r["input_usd_per_mtok"] or 0) > 0); mid = dec[len(dec) // 2]
+    q = [r for r in Q.calc("fixed_model_gpt_oss_120b.csv") if r[day + " input"]]; none = sum(not r[day + " cached"] or float(r[day + " cached"]) >= float(r[day + " input"]) for r in q); apr = share("c22-pr-v4f")
+    t = [("free\n(Tensormesh)", 0, C.MEMORY), ("2%: DeepSeek's\nsmall model, Dec.", .02, C.WAIT), (f"{mid:.0%}: middle of\n{len(dec)} prices, Dec.", mid, C.WAIT), (f"{apr:.0%}: DeepSeek's\nsmall model, April", apr, C.WAIT), (f"100%: {none} of {len(q)} sellers\nof this very model", 1, C.WAIT)]
+    fig, ax = K.figure("How much the gift is worth depends on the rival", "Cost of the same call if cached text costs a share of the price of new text. Free = 1.", h=4.5, bottom=.21)
     for i, (n, s, c) in enumerate(t):
-        v = (base + cached * p * s / 1e6) / base; ax.bar(i, v, width=.52, color=c); ax.text(i, v + .05, f"{v:.2f}" if s else "1", ha="center", fontweight="bold", fontsize=12)
-    ax.set_xticks(range(4), [q[0] for q in t], fontsize=10.5); ax.set_ylim(0, 2.7); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
-    K.save(fig, "charts/tensormesh-gift.svg", "Source: our calculation with Tensormesh's prices for gpt-oss-120b (data/prices.csv): 50,000 tokens in, 90% of them cached, 500 out. The shares of DeepSeek are its list prices for V4-Flash (24 April 2026) and V4.1-Flash-1214 (29 December 2026).", "Relative cost of one call by price of cached text", "Free: 1. Two percent: 1.13. Ten percent: 1.64. Twenty percent: 2.29.")
+        v = (base + cached * p * s / 1e6) / base; ax.bar(i, v, width=.52, color=c); ax.text(i, v + .1, f"{v:.2f}" if s else "1", ha="center", fontweight="bold", fontsize=12)
+    ax.set_xticks(range(5), [q[0] for q in t], fontsize=10); ax.set_ylim(0, 8.4); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
+    K.save(fig, "charts/tensormesh-gift.svg", "Source: our calculation with Tensormesh's prices for gpt-oss-120b: 50,000 tokens in, 90% of them cached, 500 out. Shares: data/prices.csv (DeepSeek V4 Flash, 24 April 2026; V4.1 Flash 1214 and all other prices, December 2026) and data/calc/fixed_model_gpt_oss_120b.csv.", "Relative cost of one call by price of cached text", "; ".join(f"{n.split(chr(10))[0]}: {(base + cached * p * s / 1e6) / base:.2f}" for n, s, _ in t))
 
 
 def runs():

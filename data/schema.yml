@@ -49,7 +49,7 @@ files:
       company_id: {req: true, fk: companies.csv.company_id}
       figure_usd_m: {type: num}        # empty when only a multiple was given; then `qualifier` says what
       qualifier: {}
-      type: {req: true, enum: [recognized, run_rate, bookings, forecast]}
+      type: {req: true, enum: [recognized, run_rate, bookings, forecast, not_stated]}   # not_stated: the source gives a growth or retention rate and not its kind
       period: {req: true}
       said_by: {req: true}
   deals.csv:

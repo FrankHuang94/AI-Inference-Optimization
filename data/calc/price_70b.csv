@@ -1,7 +1,10 @@
 date,seller,model,usd_per_million_tokens,source_url,evidence,notes
-2023-08-11,Together AI,models of 40 to 70 billion weights (Llama 2 70B among them),3.0,https://www.together.ai/blog/august-2023-pricing-update,D,"One price for input and output, as in all lines."
-2023-09-18,Anyscale,Llama 2 70B,1.0,https://www.anyscale.com/press/anyscale-launches-new-service-anyscale-endpoints-10x-more-cost-effective-for-most-popular-open-source-llms,D,
-2023-11-09,DeepInfra,"its price at launch, model not named in the article",1.0,https://venturebeat.com/data-infrastructure/deepinfra-emerges-from-stealth-with-8m-to-make-running-ai-inferences-more-affordable,E,Use with care: the article does not tie the price to one model.
+2023-08-11,Together AI,models of 40 to 70 billion weights (Llama 2 70B among them),3.0,https://www.together.ai/blog/august-2023-pricing-update,D,One price for input and output.
+2023-08-28,DeepInfra,"Llama 2, all sizes",1.0,https://deepinfra.com/blog/openai-api,C,"""Priced on token output"". Row di8-pr-own-llama2."
+2023-09-18,Anyscale,Llama 2 70B,1.0,https://www.anyscale.com/press/anyscale-launches-new-service-anyscale-endpoints-10x-more-cost-effective-for-most-popular-open-source-llms,D,One price for input and output.
+2023-10-20,MosaicML,Llama 2 70B Chat,2.0,https://arjunbansal.substack.com/p/which-llama-2-inference-api-should-i-use,E,Price comparison by a third party; the service began on 24 August 2023.
+2023-10-20,Together AI,Llama 2 70B Chat,1.0,https://arjunbansal.substack.com/p/which-llama-2-inference-api-should-i-use,E,Price comparison by a third party; the day of the cut from $3.00 is not known.
+2023-10-30,DeepInfra,Llama 2 70B Chat,0.95,https://raw.githubusercontent.com/BerriAI/litellm/78ea8e6c419c4dbab8e0daacfd4450457f8a7490/model_prices_and_context_window.json,D,Written tokens; read tokens $0.70. Row di8-pr-lit-01.
 2023-11-13,Together AI,Llama 2 70B,0.9,https://www.together.ai/blog/together-inference-engine-v1,D,Row b05-pr-together-70b.
 2024-07-18,Together AI,Llama 3 70B Turbo,0.88,https://www.together.ai/blog/together-inference-engine-2,B,Row tg8-pr-h2; 8-bit weights.
 2024-08-27,Cerebras,Llama 3.1 70B,0.6,https://www.cerebras.ai/press-release/cerebras-launches-the-worlds-fastest-ai-inference,D,"16-bit weights, by its own statement."

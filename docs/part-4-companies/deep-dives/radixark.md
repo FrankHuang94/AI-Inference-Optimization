@@ -6,20 +6,20 @@
 
 | | |
 |---|---|
-| What it does | Pays the people behind the free engine SGLang, and builds a paid platform for serving and training models on top of it |
+| What it does | Pays about half of the people who steer the free engine SGLang, and builds a paid platform for serving and training models on top of it |
 | Founded | Announced in August 2025, Palo Alto (press, grade E) |
 | Latest round | Seed, $100M at $400M after the new money, [May 2026](https://www.radixark.com/blog/radixark-launches-100m-seed) (grade D) |
 | Revenue | We found no figure |
 | Chips | Rented |
 | Verdict | **Unproven.** Leads one of the two main engines. No public price, and no customer who says that it pays |
 
-(Conflict note: Anthropic made the author of this page. Spark Capital led one of Anthropic's rounds, and [a partner joined its board](https://www.anthropic.com/news/anthropic-series-c). Spark, Accel and NVIDIA own parts of both companies.)
+(Conflict note: Anthropic made the author of this page. Spark Capital led one of Anthropic's rounds, and [a partner joined its board](https://www.anthropic.com/news/anthropic-series-c). Spark, [Accel and NVIDIA](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation) and [AMD](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) own parts of both companies. And 49% of the changes that came from RadixArk's addresses to SGLang since July 2026 name Claude as co-author, most often Claude Opus 5.5 or 5.)
 
 This page is about the company. The engine has [its own page](../../part-3-frameworks/deep-dives/3.02-sglang.md) and [its own history](../../part-3-frameworks/case-studies/02-sglang-history.md).
 
 ## Founding story
 
-Ying Sheng wrote the first line of SGLang in October 2023, with other students and researchers. At night and on weekends they kept it alive. By 2025 it ran on very large fleets, and spare time was no longer enough. Sheng told the story in a [long interview](https://eu.36kr.com/zh/p/3926152549029761): the project could only grow up if it became somebody's full-time job. Sheng then led inference at xAI, together with a colleague, and left after ten months to start the company.
+Ying Sheng wrote the first line of SGLang in October 2023, with other students and researchers. At night and on weekends they kept it alive. By 2025 it ran on very large fleets, and spare time was no longer enough. Sheng told the story in a [long interview](https://eu.36kr.com/zh/p/3926152549029761): the project could only grow up if it became somebody's full-time job. From October 2024 Sheng led inference at xAI, together with a colleague, and left after ten months to start the company.
 
 The co-founder, Banghua Zhu, had started Nexusflow, which NVIDIA bought in 2025. One name is missing here, too. Lianmin Zheng, first author of the [SGLang paper](../../part-2-techniques/breakthroughs/07-radixattention.md) and still a leader of the project, [works at Meta](https://lmzheng.net/).
 
@@ -47,60 +47,60 @@ One of its three open jobs asks for somebody to build billing, limits and the co
 
 The new work is about training, not serving. When a model learns from trial and error, it spends most of the time answering, so a fast engine helps there as well. Its open tool for this is [Miles](https://github.com/radixark/miles).
 
-![Three pairs of bars, open against private training software: 16% against 37% of the chip's peak, 8,300 against 16,800 tokens a second, 100 against 43 in GPU time.](../../assets/charts/radixark-training.svg)
+![Three pairs of bars, open against private training software: 16% against 37% of the chip's peak, 8,300 against 16,800 tokens a second, 100 against 49 in GPU time for the whole loop.](../../assets/charts/radixark-training.svg)
 
 **Figure 4. Its own numbers say that the private training software halves the bill.** Source: [RadixArk](https://www.radixark.com/blog/daisyrose-27b), November 2026, grade D.
 
-**Checking the arithmetic.** 16 ÷ 37 is 0.43, so the same work takes 57% less GPU time, as stated. 144 chips for 18 days are 62,208 GPU-hours; the post says 63,000. The runs were "comparable", not identical. The trained model solved 12% of a hard test, against 5.6% before.
+**Checking the arithmetic.** 16 ÷ 37 is 0.43, so the same work takes 57% less GPU time, as stated. That is the learning step, which ran on 16 of the 144 chips. For the whole loop, 8,300 ÷ 16,800 gives 51% less. 144 chips for 18 days are 62,208 GPU-hours; the post says 63,000. The runs were "comparable", not identical. The trained model solved 12% of a hard test, against 5.6% before.
 
 | Technique | What it says it does | Evidence | Grade |
 |---|---|---|---|
 | [2.3 Prefix caching](../../part-2-techniques/cards/2.03-prefix-caching.md) | SGLang's founding idea, open to all | [Page 3.2](../../part-3-frameworks/deep-dives/3.02-sglang.md) has tests of the engine | B |
-| [2.6 Quantization](../../part-2-techniques/cards/2.06-quantization.md), [2.7 Speculative decoding](../../part-2-techniques/cards/2.07-speculative-decoding.md) | Publishes 4-bit models and guessers | [37 models](https://huggingface.co/RadixArk) on Hugging Face; the most popular was downloaded about 500,000 times in a month | A |
+| [2.6 Quantization](../../part-2-techniques/cards/2.06-quantization.md), [2.7 Speculative decoding](../../part-2-techniques/cards/2.07-speculative-decoding.md) | Publishes 4-bit models and guessers, small models that write a draft for the large one to check | [37 models](https://huggingface.co/RadixArk) on Hugging Face; the most popular was downloaded about 500,000 times in a month | A |
 
 ## The insight behind the company
 
-**Keep the engine free, and earn elsewhere.** Asked about rivals, Sheng said that the company keeps no private copy of SGLang, and that its lifeline does not lie there. (The interview is in Chinese.) Inference is only a starting point. What the end point is, Sheng would not say.
+**Keep the engine free, and earn elsewhere.** Asked about rivals, the chief executive said that the company keeps no private copy of SGLang, and that its lifeline does not lie there. (The interview is in Chinese.) Inference is only a starting point. What the end point is, the chief executive would not say.
 
-![Table of five questions. Inferact has a private engine build, a price list and 16 of 62 seats. RadixArk has no private engine, no price list and 9 of 18 seats; it keeps its training software private.](../../assets/svg/radixark-opposite.svg)
+![Table of five questions. Inferact does not say how its installed engine differs from the free one, has a price list and 16 of 62 seats. RadixArk says that it has no private engine, has no price list and 9 of the 18 people who drive merges; it keeps its training software private.](../../assets/svg/radixark-opposite.svg)
 
-**Figure 5. The makers of vLLM and of SGLang bet on opposite things.** Source: contracts, price pages and an interview, August to December 2026.
+**Figure 5. The makers of vLLM and of SGLang bet on different things.** Source: contracts, price pages and an interview, August to December 2026.
 
 ## Contributions to open source
 
-![Diagram. The charity LMSYS owns SGLang. Two of its officers founded RadixArk, one works at Meta. RadixArk raised $100 million; the charity had an income of $0.9 million in 2025.](../../assets/svg/radixark-owner.svg)
+![Diagram. The charity LMSYS owns SGLang. Two of its eight officers founded RadixArk, one works at Meta. RadixArk raised $100 million; the charity had an income of $0.9 million in 2025.](../../assets/svg/radixark-owner.svg)
 
 **Figure 6. SGLang does not belong to RadixArk.** Source: [LMSYS](https://www.lmsys.org/about), tax data for 2025 and the [consortium post](https://www.lmsys.org/blog/2026-11-12-sglang-consortium), November 2026.
 
-![Bar chart of who may merge code into SGLang: RadixArk 9, Meta 4, others 5.](../../assets/charts/radixark-seats.svg)
+![Bar chart of the 18 people who drive merges in SGLang: RadixArk 9, Meta 4, others 5.](../../assets/charts/radixark-seats.svg)
 
-**Figure 7. RadixArk has half of the votes.** Source: SGLang's list of maintainers, December 2026; `data/calc/maintainers_by_employer.csv`.
+**Figure 7. Nine of 18, and there are no votes.** Source: SGLang's [list of maintainers](https://github.com/sgl-project/sglang/blob/48602b700b00aab999a28a1925c8012bec4c604a/.github/MAINTAINER.md), December 2026; `data/calc/maintainers_by_employer.csv`. These 18 may accept changes and skip the checks. Others with write access may accept them after the checks; how many is not public.
 
 **It has happened before.** LMSYS began in 2023 as a group from several universities. Its other famous project, Chatbot Arena, left to become a company. In January 2026 that company was [worth $1.7 billion](https://siliconangle.com/2026/01/06/ai-evaluation-startup-lmarena-raises-150m-1-7b-valuation/) (grade E). LMSYS calls such a project "graduated". SGLang has stayed with the charity, and the company grew beside it.
 
-**How much of the code does it write?** The answer depends on the rule. From July to December 2026, 3% of SGLang's changes came from its addresses, 23% from the people who have used one, and 34% with others whose job is known from posts. Four people alone wrote 23%.
+**How much of the code does it write?** The answer depends on the rule. From July to December 2026, 2% of SGLang's changes had an address of RadixArk as author, 275 of 11,923. Count every change by a person who has ever used such an address, and it is 23%. Add people whose job is known only from posts, and it is 34%. Four of these people alone wrote 23%.
 
-vLLM's rules say that seats belong to people and not to companies. SGLang has no such text. Since November 2026 a consortium of nine companies gives advice, with two meetings a year on the plan. By its own words the maintainers ["keep responsibility"](https://www.lmsys.org/blog/2026-11-12-sglang-consortium) for technical decisions.
+vLLM's rules say that seats belong to people and not to companies. SGLang has no such text. Since November 2026 a consortium of nine companies, RadixArk among them, gives advice, with two meetings a year on the plan. By its own words the maintainers ["keep responsibility"](https://www.lmsys.org/blog/2026-11-12-sglang-consortium) for technical decisions.
 
 ## Independent performance evidence
 
 We found no outside speed test of its service, because there is no public service to test. Moonshot, which checks everybody who serves its Kimi models, names RadixArk as the [reference for SGLang](https://github.com/MoonshotAI/Kimi-Vendor-Verifier) on Kimi K3. Its answers match the maker's (grade C). For the newer Kimi K3.1 Pro it is not on the list.
 
-The one speed figure comes from a supplier. DigitalOcean prints [more than 3,500 tokens a second](https://www.digitalocean.com/customers/radixark) for each AMD chip with DeepSeek V4. The speed for each user is not given, so the figure cannot be compared with anything (grade D).
+The one speed figure comes from a supplier. DigitalOcean prints [more than 3,500 tokens a second](https://www.digitalocean.com/customers/radixark) for each AMD chip with DeepSeek V4. The figure is from the public benchmark [InferenceX](https://inferencex.semianalysis.com/), June 2026. At that load each user got about 4 tokens a second there, slower than most people read. It measures SGLang on an AMD chip, not RadixArk's service (grade C).
 
 ## Customer case study
 
-**Periodic Labs, August 2026.** The laboratory trains very large models for science on "thousands of GPUs" with Miles. A [joint post](https://www.radixark.com/blog/announcing-miles-v0-1) says that its test runs became 3 times faster, the copying of weights 10 times and their conversion 30 times.
+**Periodic Labs, August 2026.** The laboratory trains very large models for science on "thousands of GPUs" with Miles. RadixArk [writes](https://www.radixark.com/blog/announcing-miles-v0-1), in its own post, that the model's practice runs became 3 times faster, the copying of weights 10 times and their conversion 30 times. Periodic Labs itself gives praise and no number (grade D).
 
 **Checking the arithmetic.** It cannot be done. The baseline, the chips, the model and the cost are missing. Three factors for three steps are no factor for the whole.
 
-**The other lesson.** The person quoted for Periodic Labs also has the right to merge code into SGLang. This is a story among colleagues about a free tool. It is the best case that we found, and it shows how early the company is.
+**The other lesson.** The person quoted for Periodic Labs also has the right to merge code into SGLang. And a co-founder of Periodic Labs is an [investor in RadixArk](https://theaiinsider.tech/2026/05/06/radixark-launches-with-100m-in-seed-funding-led-by-accel-to-grow-sglang-and-democratize-frontier-ai-infrastructure/). This is a story among friends about a free tool. It is the best case that we found, and it shows how early the company is.
 
 ## Customers
 
 | Evidence level | Who |
 |---|---|
-| Says that it pays | Nobody that we found |
+| Says that it pays | Nobody that we found. The chief executive [says](https://eu.36kr.com/zh/p/3926152549029761) that AI companies which train or serve their own models are customers, without a name (grade C) |
 | Quoted by name on its site | Cognition, Reflection AI, AWS Kiro, Modal, Nebius, Cerebras, Periodic Labs, Palo Alto Networks |
 | Named by RadixArk as users of the free engine | Google, Microsoft, NVIDIA, AMD, LinkedIn and others |
 
@@ -129,7 +129,7 @@ RadixArk rents. DigitalOcean [names it](https://www.digitalocean.com/customers/r
 | NVIDIA | Support for a published fee, for both main engines | Not tied to one chip maker |
 | Fireworks, Thinking Machines Lab | Training that can be bought now | Open tools without lock-in |
 
-**A rival from its own ranks.** One day after RadixArk's launch another group of SGLang authors showed the engine [TokenSpeed](https://lightseek.org/blog/). It calls itself neutral, because no company stands behind it. Yineng Zhang, its best-known name, had written more of SGLang than anybody except Zheng until August 2025. That TokenSpeed answers RadixArk is our reading.
+**A rival that its own shareholders helped to build.** One day after RadixArk's launch a rival engine appeared, [TokenSpeed](https://lightseek.org/blog/lightseek-tokenspeed). It calls itself neutral, because a charity owns it. Six of its twelve named creators work at NVIDIA and AMD, two shareholders of RadixArk. One of the twelve, Yineng Zhang, now at Together AI, had written more of SGLang than anybody except Zheng until August 2025. That TokenSpeed answers RadixArk is our reading.
 
 **Security came late.** SGLang had [no policy](../../part-3-frameworks/deep-dives/3.02-sglang.md) for reporting weaknesses until 15 December 2026. RadixArk was still looking for its first security engineer two weeks later.
 
@@ -141,25 +141,25 @@ RadixArk rents. DigitalOcean [names it](https://www.digitalocean.com/customers/r
 
 | Factor | Score | What set the score |
 |---|---|---|
-| Speed or cost lead | 1 | No service that outsiders can test |
-| Workflow lock-in | 1 | Free tools; the platform is young |
-| Influence over open source | 4 | Half of the votes in SGLang |
+| Speed or cost lead | 1 | No service that outsiders can test. Good results of the free engine are open to every rival |
+| Workflow lock-in | 1 | Free tools; what the paid platform adds is not described in public |
+| Influence over open source | 4 | Half of the people who drive merges in SGLang |
 | Access to chips | 2 | Rents from two clouds that say so |
-| Customer relationships | 2 | Praise by name, no payer |
+| Customer relationships | 2 | Praise by name, no payer; its one case has only its own numbers |
 | Proprietary workload data | 1 | Little traffic of its own |
-| Talent | 4 | The people who write SGLang today |
+| Talent | 4 | Four of the most active authors of SGLang |
 | Neutrality | 4 | Chips of five makers |
 | Access to capital | 2 | One round of $100M |
 
 **Could a well-funded rival copy this in 12 months?** Not the position in SGLang. The paid part, probably: large labs write training software of their own.
 
-**Verdict: unproven.** The company leads a project that half the industry uses. It has not shown in public how it means to live from it.
+**Verdict: unproven.** The company leads one of the two main open engines. It has not shown in public how it means to live from it.
 
 ## Bull case, bear case
 
 **Bull.** Companies begin to train open models on their own work. RadixArk holds the whole chain for that and does not have to win the price war for tokens.
 
-**Bear.** Its users pay nothing. Its engine belongs to a small charity whose officers work for two companies. Its investors sell the chips between which it should be neutral: NVIDIA, AMD and MediaTek, and the heads of Intel and Broadcom.
+**Bear.** Most of its users pay nothing. Its engine belongs to a small charity. Two of its eight officers founded RadixArk and one works at Meta; for the other five we found no employer. Its investors sell the chips between which it should be neutral: NVIDIA, AMD and MediaTek, and the heads of Intel and Broadcom.
 
 **The fact that would settle it:** a public price list, or a named customer who pays for the platform.
 

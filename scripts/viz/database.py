@@ -12,7 +12,7 @@ N, M, X, B, G = C.COMPUTE, C.MONEY, C.NETWORK, C.BAD, C.GOOD
 
 def groups():
     t = counts(); g = sorted(GROUPS, key=lambda q: t[q[0]]["all"]); n = sum(t[k]["all"] for k, _ in g)
-    fig, ax = K.figure(f"{n} companies in twelve categories", "Green: stands alone today. Gray: sold, closed, or part of a larger firm.", h=5.4, left=.24, bottom=.09)
+    fig, ax = K.figure(f"{n} companies in twelve categories", "Green: stands alone today. Gray: sold, closed, part of a larger firm, or sale agreed.", h=5.4, left=.24, bottom=.09)
     for i, (k, name) in enumerate(g):
         a, b = t[k]["alone"], t[k]["all"]; ax.barh(i, a, height=.64, color=G); ax.barh(i, b - a, left=a, height=.64, color=C.WAIT); ax.text(b + .5, i, str(b), va="center", fontweight="bold")
     ax.set_yticks(range(len(g)), [name.split(". ")[1] for _, name in g]); ax.set_xticks([]); ax.set_xlim(0, 47); ax.grid(False); ax.spines["bottom"].set_visible(False)
@@ -38,8 +38,8 @@ def grades():
 
 def gaps():
     q = K.rows("companies.csv"); n = len(q); f = {r["company_id"] for r in K.rows("funding.csv")}; v = {r["company_id"] for r in K.rows("revenue.csv")}
-    items = [("Country", sum(bool(r["country"]) for r in q)), ("How it earns", sum(bool(r["business_model"]) for r in q)), ("Year of founding", sum(bool(r["founded"]) for r in q)), ("A technique that it documents", sum(bool(r["techniques"]) for r in q)), ("At least one funding round", len(f)), ("Owns or rents its chips", sum(r["compute_ownership"] not in ("", "not_disclosed") for r in q)), ("A named customer", sum(bool(r["customers"]) for r in q)), ("A revenue figure of any kind", len(v)), ("Number of staff", sum(bool(r["headcount"]) for r in q))]
-    fig, ax = K.figure("What firms do not say", f"Of {n} companies, how many rows have ...", h=4.7, left=.29, bottom=.11)
+    items = [("Country", sum(bool(r["country"]) for r in q)), ("How it earns", sum(bool(r["business_model"]) for r in q)), ("Year of founding", sum(bool(r["founded"]) for r in q)), ("A technique that it documents", sum(bool(r["techniques"]) for r in q)), ("At least one funding round", len(f)), ("Whose chips it uses", sum(r["compute_ownership"] not in ("", "not_disclosed") for r in q)), ("A named customer", sum(bool(r["customers"]) for r in q)), ("A revenue figure of any kind", len(v)), ("Number of staff", sum(bool(r["headcount"]) for r in q))]
+    items.sort(key=lambda q: -q[1]); fig, ax = K.figure("What firms do not say", f"Of {n} companies, how many rows have ...", h=4.7, left=.29, bottom=.11)
     for i, (t, k) in enumerate(reversed(items)):
         ax.barh(i, n, height=.55, color=C.PANEL); ax.barh(i, k, height=.55, color=C.INK2); ax.text(n + 3, i, f"{k}", va="center", fontweight="bold")
     ax.set_yticks(range(len(items)), [t for t, _ in reversed(items)]); ax.set_xticks([]); ax.set_xlim(0, n * 1.09); ax.grid(False); [z.set_visible(False) for z in ax.spines.values()]
@@ -52,7 +52,7 @@ def places():
     for i, (k, v) in enumerate(reversed(items)):
         ax.barh(i, v, height=.6, color=C.INK2 if k not in ("Others", "Not found") else C.WAIT); ax.text(v + 1.5, i, str(v), va="center", fontweight="bold")
     ax.set_yticks(range(len(items)), [k for k, _ in reversed(items)]); ax.set_xticks([]); ax.set_xlim(0, max(v for _, v in items) * 1.08); ax.grid(False); ax.spines["bottom"].set_visible(False)
-    K.save(fig, "charts/database-places.svg", "Source: data/companies.csv, 30 December 2026. We read mostly English pages, so firms from China, Japan and Korea are certainly underrated.", "Companies by country", "; ".join(f"{k} {v}" for k, v in items))
+    K.save(fig, "charts/database-places.svg", "Source: data/companies.csv, 30 December 2026. We read mostly English pages, so firms from China, Japan and Korea are certainly under-counted.", "Companies by country", "; ".join(f"{k} {v}" for k, v in items))
 
 
 if __name__ == "__main__":

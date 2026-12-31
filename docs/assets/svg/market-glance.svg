@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 636" width="960" height="636" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
 <title id="t">What each kind sells, and how easily it is replaced</title>
-<desc id="d">1. Inference clouds: Answers of open models, paid by Token, or GPU-hour, held by Speed, tuning, contracts, risk high; 2. Serverless platforms: A place for one&#x27;s own code, paid by Second, held by Code written around it, risk high; 3. Media inference: Pictures, clips, sound, paid by Piece or second, held by New models first, risk high; 4. Engine companies: Care for a free engine, paid by Contract, GPU-year, held by The people who write it, risk middle; 5. Cache and memory: A shelf for a model&#x27;s notes, paid by Quote; terabyte, held by Correct answers from a shared store, risk middle; 6. Compilers: Speed on a given chip, paid by Contract, tokens, held by Chips without good software, risk middle; 7. Routing: One door to many sellers, paid by 5% of spending, or seats, held by Records and rules, risk high; 8. Compression: Smaller models, paid by License, GPU-hour, tokens, held by Odd chips, defense, cars, risk high; 9. Large clouds: The same, on the old bill, paid by Token, held by Contract, data, region, risk low; 10. AI labs: Their own models, paid by Token, subscription, held by The model itself, risk low; 11. Local software: Mostly nothing, paid by Free; a cloud behind it, held by Privacy, habit, risk high; 12. Chip makers: Chips; software is a gift, paid by Chip, rack, tokens, held by Software that others build on, risk low</desc>
+<desc id="d">1. Inference clouds: Answers of open models, paid by Token, or GPU-hour, held by Speed, tuning, contracts, risk high; 2. Serverless platforms: A place for one&#x27;s own code, paid by Second, held by Code written around it, risk high; 3. Media inference: Pictures, clips, sound, paid by Piece or second, held by New models first, risk high; 4. Engine companies: Care for a free engine, paid by Contract, GPU-year, held by The people who write it, risk middle; 5. Cache and memory: A shelf for a model&#x27;s notes, paid by Quote; terabyte, held by Correct answers from a shared store, risk middle; 6. Compilers: Speed on a given chip, paid by Contract, tokens, held by Chips without good software, risk middle; 7. Routing: One door to many sellers, paid by 5.5% of spending, or seats, held by Records and rules, risk high; 8. Compression: Smaller models, paid by License, GPU-hour, tokens, held by Odd chips, defense, cars, risk high; 9. Large clouds: The same, on the old bill, paid by Token, held by Contract, data, region, risk low; 10. AI labs: Their own models, paid by Token, subscription, held by The model, if it is closed, risk low to high; 11. Local software: Mostly nothing, paid by Free; a cloud behind it, held by Privacy, habit, risk high; 12. Chip makers: Chips; software is a gift, paid by Chip, rack, tokens, held by Software that others build on, risk low to high</desc>
 <defs></defs>
 <rect width="960" height="636" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >What each kind sells, and how easily it is replaced</text>
-<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Dots: risk that the product becomes the same from every seller. 1 low, 2 middle, 3 high. Our reading.</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Dots: risk that the product becomes the same from every seller. 1 low, 2 middle, 3 high. Pale: it depends on the firm. Our reading.</text>
 <text x="40.0" y="100.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Category</text>
 <text x="232.0" y="100.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >What customers buy</text>
 <text x="438.0" y="100.0" font-size="12.5" fill="#555555" text-anchor="start" font-weight="700" >Unit of price</text>
@@ -15,90 +15,90 @@
 <text x="232.0" y="135.0" font-size="12.5" fill="#191919" text-anchor="start" >Answers of open models</text>
 <text x="438.0" y="135.0" font-size="12.5" fill="#191919" text-anchor="start" >Token, or GPU-hour</text>
 <text x="632.0" y="135.0" font-size="12.5" fill="#191919" text-anchor="start" >Speed, tuning, contracts</text>
-<circle cx="878.0" cy="130.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="895.0" cy="130.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="912.0" cy="130.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="878.0" cy="130.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="895.0" cy="130.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="912.0" cy="130.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
 <text x="40.0" y="175.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >2. Serverless platforms</text>
 <text x="232.0" y="175.0" font-size="12.5" fill="#191919" text-anchor="start" >A place for one&#x27;s own code</text>
 <text x="438.0" y="175.0" font-size="12.5" fill="#191919" text-anchor="start" >Second</text>
 <text x="632.0" y="175.0" font-size="12.5" fill="#191919" text-anchor="start" >Code written around it</text>
-<circle cx="878.0" cy="170.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="895.0" cy="170.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="912.0" cy="170.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="878.0" cy="170.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="895.0" cy="170.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="912.0" cy="170.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
 <rect x="28.0" y="190.0" width="904.0" height="40.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
 <text x="40.0" y="215.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >3. Media inference</text>
 <text x="232.0" y="215.0" font-size="12.5" fill="#191919" text-anchor="start" >Pictures, clips, sound</text>
 <text x="438.0" y="215.0" font-size="12.5" fill="#191919" text-anchor="start" >Piece or second</text>
 <text x="632.0" y="215.0" font-size="12.5" fill="#191919" text-anchor="start" >New models first</text>
-<circle cx="878.0" cy="210.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="895.0" cy="210.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="912.0" cy="210.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="878.0" cy="210.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="895.0" cy="210.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="912.0" cy="210.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
 <text x="40.0" y="255.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >4. Engine companies</text>
 <text x="232.0" y="255.0" font-size="12.5" fill="#191919" text-anchor="start" >Care for a free engine</text>
 <text x="438.0" y="255.0" font-size="12.5" fill="#191919" text-anchor="start" >Contract, GPU-year</text>
 <text x="632.0" y="255.0" font-size="12.5" fill="#191919" text-anchor="start" >The people who write it</text>
-<circle cx="878.0" cy="250.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="895.0" cy="250.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="912.0" cy="250.0" r="5.5" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="878.0" cy="250.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="895.0" cy="250.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="912.0" cy="250.0" r="5.5" fill="#e4e6ea" stroke="none" stroke-width="1.2" ></circle>
 <rect x="28.0" y="270.0" width="904.0" height="40.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
 <text x="40.0" y="295.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >5. Cache and memory</text>
 <text x="232.0" y="295.0" font-size="12.5" fill="#191919" text-anchor="start" >A shelf for a model&#x27;s notes</text>
 <text x="438.0" y="295.0" font-size="12.5" fill="#191919" text-anchor="start" >Quote; terabyte</text>
 <text x="632.0" y="295.0" font-size="12.5" fill="#191919" text-anchor="start" >Correct answers from a shared store</text>
-<circle cx="878.0" cy="290.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="895.0" cy="290.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="912.0" cy="290.0" r="5.5" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="878.0" cy="290.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="895.0" cy="290.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="912.0" cy="290.0" r="5.5" fill="#e4e6ea" stroke="none" stroke-width="1.2" ></circle>
 <text x="40.0" y="335.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >6. Compilers</text>
 <text x="232.0" y="335.0" font-size="12.5" fill="#191919" text-anchor="start" >Speed on a given chip</text>
 <text x="438.0" y="335.0" font-size="12.5" fill="#191919" text-anchor="start" >Contract, tokens</text>
 <text x="632.0" y="335.0" font-size="12.5" fill="#191919" text-anchor="start" >Chips without good software</text>
-<circle cx="878.0" cy="330.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="895.0" cy="330.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="912.0" cy="330.0" r="5.5" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="878.0" cy="330.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="895.0" cy="330.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="912.0" cy="330.0" r="5.5" fill="#e4e6ea" stroke="none" stroke-width="1.2" ></circle>
 <rect x="28.0" y="350.0" width="904.0" height="40.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
 <text x="40.0" y="375.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >7. Routing</text>
 <text x="232.0" y="375.0" font-size="12.5" fill="#191919" text-anchor="start" >One door to many sellers</text>
-<text x="438.0" y="375.0" font-size="12.5" fill="#191919" text-anchor="start" >5% of spending, or seats</text>
+<text x="438.0" y="375.0" font-size="12.5" fill="#191919" text-anchor="start" >5.5% of spending, or seats</text>
 <text x="632.0" y="375.0" font-size="12.5" fill="#191919" text-anchor="start" >Records and rules</text>
-<circle cx="878.0" cy="370.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="895.0" cy="370.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="912.0" cy="370.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="878.0" cy="370.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="895.0" cy="370.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="912.0" cy="370.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
 <text x="40.0" y="415.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >8. Compression</text>
 <text x="232.0" y="415.0" font-size="12.5" fill="#191919" text-anchor="start" >Smaller models</text>
 <text x="438.0" y="415.0" font-size="12.5" fill="#191919" text-anchor="start" >License, GPU-hour, tokens</text>
 <text x="632.0" y="415.0" font-size="12.5" fill="#191919" text-anchor="start" >Odd chips, defense, cars</text>
-<circle cx="878.0" cy="410.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="895.0" cy="410.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="912.0" cy="410.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="878.0" cy="410.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="895.0" cy="410.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="912.0" cy="410.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
 <rect x="28.0" y="430.0" width="904.0" height="40.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
 <text x="40.0" y="455.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >9. Large clouds</text>
 <text x="232.0" y="455.0" font-size="12.5" fill="#191919" text-anchor="start" >The same, on the old bill</text>
 <text x="438.0" y="455.0" font-size="12.5" fill="#191919" text-anchor="start" >Token</text>
 <text x="632.0" y="455.0" font-size="12.5" fill="#191919" text-anchor="start" >Contract, data, region</text>
-<circle cx="878.0" cy="450.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="895.0" cy="450.0" r="5.5" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="912.0" cy="450.0" r="5.5" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="878.0" cy="450.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="895.0" cy="450.0" r="5.5" fill="#e4e6ea" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="912.0" cy="450.0" r="5.5" fill="#e4e6ea" stroke="none" stroke-width="1.2" ></circle>
 <text x="40.0" y="495.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >10. AI labs</text>
 <text x="232.0" y="495.0" font-size="12.5" fill="#191919" text-anchor="start" >Their own models</text>
 <text x="438.0" y="495.0" font-size="12.5" fill="#191919" text-anchor="start" >Token, subscription</text>
-<text x="632.0" y="495.0" font-size="12.5" fill="#191919" text-anchor="start" >The model itself</text>
-<circle cx="878.0" cy="490.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="895.0" cy="490.0" r="5.5" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="912.0" cy="490.0" r="5.5" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></circle>
+<text x="632.0" y="495.0" font-size="12.5" fill="#191919" text-anchor="start" >The model, if it is closed</text>
+<circle cx="878.0" cy="490.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="895.0" cy="490.0" r="5.5" fill="#fce1e1" stroke="#ec4647" stroke-width="1.2" ></circle>
+<circle cx="912.0" cy="490.0" r="5.5" fill="#fce1e1" stroke="#ec4647" stroke-width="1.2" ></circle>
 <rect x="28.0" y="510.0" width="904.0" height="40.0" rx="4" fill="#f5f6f8" stroke="none" stroke-width="1.5" ></rect>
 <text x="40.0" y="535.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >11. Local software</text>
 <text x="232.0" y="535.0" font-size="12.5" fill="#191919" text-anchor="start" >Mostly nothing</text>
 <text x="438.0" y="535.0" font-size="12.5" fill="#191919" text-anchor="start" >Free; a cloud behind it</text>
 <text x="632.0" y="535.0" font-size="12.5" fill="#191919" text-anchor="start" >Privacy, habit</text>
-<circle cx="878.0" cy="530.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="895.0" cy="530.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="912.0" cy="530.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="878.0" cy="530.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="895.0" cy="530.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="912.0" cy="530.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
 <text x="40.0" y="575.0" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >12. Chip makers</text>
 <text x="232.0" y="575.0" font-size="12.5" fill="#191919" text-anchor="start" >Chips; software is a gift</text>
 <text x="438.0" y="575.0" font-size="12.5" fill="#191919" text-anchor="start" >Chip, rack, tokens</text>
 <text x="632.0" y="575.0" font-size="12.5" fill="#191919" text-anchor="start" >Software that others build on</text>
-<circle cx="878.0" cy="570.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="895.0" cy="570.0" r="5.5" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></circle>
-<circle cx="912.0" cy="570.0" r="5.5" fill="#e4e6ea" stroke="none" stroke-width="1.5" ></circle>
+<circle cx="878.0" cy="570.0" r="5.5" fill="#ec4647" stroke="none" stroke-width="1.2" ></circle>
+<circle cx="895.0" cy="570.0" r="5.5" fill="#fce1e1" stroke="#ec4647" stroke-width="1.2" ></circle>
+<circle cx="912.0" cy="570.0" r="5.5" fill="#fce1e1" stroke="#ec4647" stroke-width="1.2" ></circle>
 <text x="28.0" y="624.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: the twelve briefs on this page and data/companies.csv, December 2026; the last column is this repo&#x27;s judgment.</text>
 </svg>

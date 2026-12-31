@@ -37,7 +37,7 @@ def stack():
 
 
 def ranks():
-    Q.ranks("charts/deepinfra-ranks.svg", ME, "DeepInfra", "Cheap on DeepSeek, not on Kimi; seldom fast", "DeepInfra's place among all measured sellers of each model, 30 December 2026. Left is best.")
+    Q.ranks("charts/deepinfra-ranks.svg", ME, "DeepInfra", "Cheap on DeepSeek, not on Kimi; seldom fast", "DeepInfra's place among all measured offers of each model, 30 December 2026. Left is best.")
 
 
 def place():
@@ -55,15 +55,15 @@ def place():
 
 
 def latitude():
-    v = [("a dense model\non H200, 8 bits", 100), ("a model of experts,\nsame chip and bits", 20), ("the same\non B200", 10), ("the same\nin 4 bits", 5)]; why = ["", "5 times:\nanother model", "2 times:\nanother chip", "2 times:\nfewer bits"]
+    v = [("a dense model\non H200, format not stated", 100), ("a model of experts\non H200, 8 bits", 20), ("the same\non B200", 10), ("the same\nin 4 bits", 5)]; why = ["", "5 times:\nanother model,\nperhaps other bits", "2 times:\nanother chip", "2 times:\nfewer bits"]
     fig, ax = K.figure("The famous 20 times has three parts. The largest is another model", "US cents for a million tokens, as published by DeepInfra and NVIDIA, February 2026", h=4.5, bottom=.2)
     for i, (t, c) in enumerate(v):
         ax.bar(i, c, width=.5, color=C.MONEY); ax.text(i, c + 2, f"{c}¢", ha="center", fontweight="bold", fontsize=12)
         if i:
             ax.text(i, c + 14, why[i], ha="center", va="bottom", fontsize=10.5)
     ax.set_xticks(range(4), [q[0] for q in v], fontsize=10); ax.set_ylim(0, 112); ax.set_yticks([]); ax.grid(False); ax.spines["left"].set_visible(False)
-    K.save(fig, "charts/deepinfra-latitude.svg", "Source: DeepInfra and NVIDIA, 12 February 2026, grade D. The dense model has 405 billion weights; the model of experts has 400 billion, of which 17 billion work on each token. Load, lengths and what the cost contains are not stated.",
-           "Cost of a million tokens in four steps", "100 cents for a dense model on H200, 20 for an expert model on the same chip, 10 on B200, 5 in 4 bits.")
+    K.save(fig, "charts/deepinfra-latitude.svg", "Source: DeepInfra and NVIDIA, 12 February 2026, grade D. The dense model has 405 billion weights; the model of experts has 400 billion, of which 17 billion work on each token. The number format of the dense model, load, lengths and what the cost contains are not stated.",
+           "Cost of a million tokens in four steps", "100 cents for a dense model on H200 with an unstated number format, 20 for an expert model on H200 in 8 bits, 10 on B200, 5 in 4 bits.")
 
 
 def bill():
@@ -92,14 +92,13 @@ def history():
 
 
 def own():
-    g = [r for r in K.rows("gpu_prices.csv") if "B300" in r["gpu"].split() and not any(k in r["terms"].lower() for k in ("old price", "taken back", "reserved", "spot"))]
-    one = lambda p: next(float(r["usd_per_gpu_hour"]) for r in g if r["provider"] == p and "cluster" not in r["terms"].lower())
-    items = [("Owner of a cluster, all costs, five years", 2.80, C.TINT[M]), ("DeepInfra, list price", one("DeepInfra"), M), ("Nebius, bare machine", one("Nebius"), C.WAIT), ("Together AI, behind a model", one("Together AI"), C.WAIT), ("Baseten and Fireworks, behind a model", one("Baseten"), C.WAIT)]
-    fig, ax = K.figure("Owning shows in the price of a chip", "US dollars for one hour of a B300. Light: what an owner pays in all, by DeepInfra's offer. Others: list price.", h=4.1, left=.36, bottom=.13)
+    q = Q.calc("b300_own_or_rent.csv"); mine = next(float(r["usd_per_gpu_hour"]) for r in K.rows("gpu_prices.csv") if r["provider"] == "DeepInfra" and "B300" in r["gpu"].split() and not any(k in r["terms"].lower() for k in ("old price", "taken back", "reserved", "spot", "cluster")))
+    items = [(r["what"], float(r["usd_per_b300_hour"]), C.TINT[M] if r["kind"] == "owner" else C.WAIT) for r in q]; items.insert(4, ("Tenant by the minute at DeepInfra", mine, M))
+    fig, ax = K.figure("Over the same three years owning costs 18% less", "US dollars for one hour of a B300. Light: all costs of an owner. Gray and orange: rent.", h=4.6, left=.44, bottom=.13)
     for i, (t, v, c) in enumerate(reversed(items)):
-        ax.barh(i, v, height=.55, color=c, edgecolor=M if c == C.TINT[M] else "none", lw=1.4); ax.text(v + .15, i, f"\\${v:.2f}", va="center", fontweight="bold")
-    ax.set_yticks(range(5), [q[0] for q in reversed(items)]); ax.set_xlim(0, 17); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
-    K.save(fig, "charts/deepinfra-own.svg", "Source: DeepInfra, 28 December 2026 (a sales page, grade C), and data/gpu_prices.csv. The $2.80 assumes that the chip runs for five years. The higher prices include serving software and idle time.", "One hour of a B300", "; ".join(f"{t} {v:.2f} dollars" for t, v, _ in items))
+        ax.barh(i, v, height=.58, color=c, edgecolor=M if c == C.TINT[M] else "none", lw=1.4); ax.text(v + .2, i, f"\\${v:.2f}", va="center", fontweight="bold")
+    ax.set_yticks(range(len(items)), [q[0] for q in reversed(items)], fontsize=10); ax.set_xlim(0, 21); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
+    K.save(fig, "charts/deepinfra-own.svg", "Source: DeepInfra, 28 December 2026 (a sales page, grade C), with rents from American Compute, 1 December 2026; data/calc/b300_own_or_rent.csv and gpu_prices.csv. The \\$2.80 needs a chip that stays useful and busy for five years.", "One hour of a B300, owned and rented", "; ".join(f"{t} {v:.2f} dollars" for t, v, _ in items))
 
 
 def advantage():

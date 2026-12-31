@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 464" width="960" height="464" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
-<title id="t">The engine is free. What customers install is a binary</title>
-<desc id="d">Private: control layer, engine components as a binary, Agent V. Open source: vLLM, TPU and AMD kernels, guessers. Rented: NVIDIA and AMD GPUs, Google TPUs.</desc>
+<title id="t">The engine is free. What surrounds it is sold</title>
+<desc id="d">Private: control layer, engine components installed at customers, Agent V. Open source: vLLM, TPU and AMD kernels, guessers. Rented: NVIDIA and AMD GPUs, Google TPUs.</desc>
 <defs></defs>
 <rect width="960" height="464" fill="#ffffff"/>
-<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The engine is free. What customers install is a binary</text>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >The engine is free. What surrounds it is sold</text>
 <text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Only parts that Inferact has documented</text>
 <rect x="28.0" y="80.0" width="904.0" height="40.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
 <text x="480.0" y="104.5" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >Customers and users: MiniMax, Tencent, Prime Intellect and others</text>
@@ -14,8 +14,9 @@
 <text x="302.7" y="170.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Control layer</text>
 <text x="302.7" y="189.7" font-size="12" fill="#555555" text-anchor="middle" >runs and watches the servers</text>
 <rect x="432.3" y="144.0" width="241.3" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
-<text x="553.0" y="170.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Engine components</text>
-<text x="553.0" y="189.7" font-size="12" fill="#555555" text-anchor="middle" >delivered as a binary, by contract</text>
+<text x="553.0" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Engine components</text>
+<text x="553.0" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >installed at customers; how they differ</text>
+<text x="553.0" y="197.6" font-size="12" fill="#555555" text-anchor="middle" >from vLLM is not said</text>
 <rect x="682.7" y="144.0" width="241.3" height="64.1" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
 <text x="803.3" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Agent V</text>
 <text x="803.3" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >AI agents that search for better</text>

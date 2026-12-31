@@ -1,6 +1,6 @@
 # Modal
 
-**Type:** company deep dive 4.3.4 · **Checked:** 2026-12-30 · **Group:** serverless and developer platform · **Sources:** company posts and prices, two interviews with the chief executive, filings of Modal and of a supplier, customers' own pages, one independent benchmark · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.4 · **Checked:** 2026-12-30 · **Group:** serverless and developer platform · **Sources:** company posts and prices, two interviews with the chief executive, filings of Modal and of a supplier, customers' own pages, four outside tests · **Reading time:** 9 minutes
 
 ## Snapshot
 
@@ -10,10 +10,10 @@
 | Founded | 2021, New York |
 | Latest round | Series D, $750M at $15.75B, [October 2026](https://modal.com/blog/1-billion-annualized-run-rate-series-d) (grade D). A filing shows $602M of it as sold six days later |
 | Revenue | Above $1B a year, run rate, October 2026, by its own word (grade D) |
-| Chips | All rented, from 22 companies |
-| Verdict | **Temporary advantage.** The best-known way to run code on borrowed chips. Rivals copy its prices and its offers, and its customers buy from them as well |
+| Chips | All rented. Its legal list names 22 companies; the chief executive speaks of almost 25 |
+| Verdict | **Temporary advantage.** The best-known way to run code on borrowed chips. Rivals offer the same at similar prices, and its customers buy from them as well |
 
-(Conflict note: Anthropic made the author of this page. Modal supplies closed rooms to users of Anthropic's Claude Managed Agents. General Catalyst and Menlo Ventures own parts of both companies.)
+(Conflict note: Anthropic made the author of this page. Accel, which led Modal's latest round, General Catalyst and Menlo Ventures have invested [in both](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation). Work of Anthropic's Claude Managed Agents runs in Modal's *sandboxes*, closed rooms in which an agent may run code without doing harm.)
 
 ## Founding story
 
@@ -21,7 +21,7 @@ Erik Bernhardsson built the first music recommendations at Spotify and ran techn
 
 They soon saw that the real obstacle lay lower. Starting a program in the cloud took minutes. To fix it, ["we would have to build almost all of it ourselves"](https://modal.com/blog/general-availability-and-series-a): the file system, the container, the scheduler.
 
-After a year and a half there was no revenue. Then came the picture model Stable Diffusion. Sales went from about $100 a month in autumn 2022 to $30,000 in January 2023, as the chief executive [tells it](https://www.generalcatalyst.com/stories/ai-infra-obsessed-with-the-developer-experience).
+After a year and a half there was hardly any revenue. Then came the picture model Stable Diffusion. Sales went from about $100 a month in autumn 2022 to $30,000 in January 2023, as the chief executive [tells it](https://www.generalcatalyst.com/stories/ai-infra-obsessed-with-the-developer-experience).
 
 ## Timeline
 
@@ -35,7 +35,7 @@ After a year and a half there was no revenue. Then came the picture model Stable
 
 **Figure 2. The customer brings the code, Modal brings the machine.** Source: modal.com/pricing, December 2026.
 
-The rooms for agents were nearly given up. In an [interview](https://www.latent.space/p/modal-d) the chief executive recalls that the team asked itself whether to shut them down. Then AI learned to write code, and somebody had to run it.
+The sandboxes, rooms for agents, were nearly given up. In an [interview](https://www.latent.space/p/modal-d) the chief executive recalls that the team asked itself whether to shut them down. Then AI learned to write code, and somebody had to run it.
 
 ## Software stack
 
@@ -48,16 +48,14 @@ The rooms for agents were nearly given up. In an [interview](https://www.latent.
 | Technique | What it says it does | Its own number and what is missing | Grade |
 |---|---|---|---|
 | [3.11 Fast starts](../../part-3-frameworks/layers/3.11-orchestration-routing.md) | Loads files only when they are read. Wakes a program from a copy of its memory | Average start of a small model with vLLM: 96 s down to 14 s, more than 10,000 starts. [Chip and versions missing](https://modal.com/blog/truly-serverless-gpus) | D |
-| [2.7 Speculative decoding](../../part-2-techniques/cards/2.07-speculative-decoding.md) | Trains guessers on the customer's own requests | For Sakana AI: accepted words up from 3.5 to 5.0. Speed without guesser missing | D |
+| [2.7 Speculative decoding](../../part-2-techniques/cards/2.07-speculative-decoding.md) | Trains guessers, small models that draft the next words, on the customer's own requests | For [Sakana AI](https://modal.com/customers/sakana-case-study): accepted words up from 3.5 with its first guesser to 5.0. Speed without a guesser missing | D |
 | [2.8 Prefill and decode split](../../part-2-techniques/cards/2.08-prefill-decode-split.md) | Tested it for coding agents and **did not** use it | Chips that only read did no better than chips that do both | C |
 
-The last row is rare. Few sellers print what did not work.
-
-![Line chart of speed for each user against work for each GPU, before and after. With four users the new system does 2.2 times the work of the old one.](../../assets/charts/modal-kimi.svg)
+![Line chart of speed for each user against work for each GPU, before and after. With four users the new system does 2.2 times the work of the old one, at 2.8 times the speed for each user.](../../assets/charts/modal-kimi.svg)
 
 **Figure 4. Compare points with the same number of users.** Source: [Modal](https://modal.com/blog/trillion-tokens-trillion-parameters), 2026, read from its chart, grade D.
 
-Modal prints "2.8x per user and 5.6x across users". The second figure compares six users on the new system with one on the old. At equal load the gain is 2.0 to 2.2 times. That is still a lot for software alone.
+Modal prints "2.8x per user and 5.6x across users". At equal load each chip does 2.0 to 2.2 times the work, and each user gets 2.7 to 2.8 times the speed. We read the 5.6 as six users after against one before; Modal does not explain it. The gain at equal load is a lot for software alone.
 
 ## The insight behind the company
 
@@ -74,7 +72,7 @@ Modal writes that reserved chips cost [two to five times less](https://modal.com
 The platform is closed. Around it Modal gives more than most:
 
 - It is one of three companies that promised to join the maintainers of [gVisor](https://modal.com/blog/modal-gvisor-maintainer), the wall that separates one customer's code from another's. Google gave the project to a foundation in November 2026. 155 of its changes in 2026 came from Modal addresses (our count).
-- Its engineers wrote the support for DFlash guessers in SGLang. About 45 changes in SGLang in 2026 are theirs, or 0.25%.
+- Its engineers wrote the support for DFlash guessers in SGLang. 21 changes in SGLang in 2026 came from Modal addresses, 0.1%, by the same rule as for the other companies here. With private addresses of its staff it is about 45.
 - It explains its tricks in long posts. ["Secrecy is a bad moat"](https://modal.com/blog/truly-serverless-gpus), it writes.
 
 ## Independent performance evidence
@@ -83,9 +81,17 @@ The platform is closed. Around it Modal gives more than most:
 
 **Figure 6. Second for speed on one model, 26th on another.** Source: [Artificial Analysis](https://artificialanalysis.ai/leaderboards/providers), 30 December 2026; ranks are our count, grade B.
 
-From 3 to 30 December Modal carried [40% of the tokens](https://openrouter.ai/provider/modal) of GLM-5.4 on the marketplace OpenRouter, more than any of its 22 rivals (our count). In all models together it is small there, with about a seventh of DeepInfra's volume.
+Three more outside tests cover several sellers. The pages on Baseten, Fireworks, Together, Modal and DeepInfra print the same ones (`data/calc/outside_tests.csv`).
 
-We found no outside test of its main promise, the fast start of a GPU.
+| Test | Modal | The other four |
+|---|---|---|
+| [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also works for sellers) | 0.57 seconds for the typical answer, second of ten; 99.3% right, none failed | 0.33 to 1.95 seconds; 95.5% to 99.5% right, up to 4% failed |
+| Epoch AI, December 2025, and Moonshot, November 2025 | Not in them | See the other pages |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: orders to tools, and coding tasks (C) | 100%, and 76.4%, the best of twelve | 98.0% to 99.8%, and 73.5% to 75.4% |
+
+From 3 to 30 December Modal carried [40% of the tokens](https://openrouter.ai/provider/modal) of GLM-5.4 on the marketplace OpenRouter (our count, `data/calc/glm54_openrouter_share.csv`), much of it on three days. On 31 December it was 21%. In all models together it is small there, with about a seventh of DeepInfra's volume.
+
+**We found no outside test of its main promise, the fast start of a GPU.**
 
 **Reliability.** Modal posted 18 notices of trouble from October to December 2026, five of them major by its own rating (`data/calc/status_pages.csv`).
 
@@ -93,7 +99,7 @@ We found no outside test of its main promise, the fast start of a GPU.
 
 **Ramp, twice.** The card company Ramp used Modal in 2024 to clean documents, and by January 2026 as the home of its own coding agent.
 
-*2024.* Private data had to leave 25,000 invoices. [Modal's page](https://modal.com/customers/ramp-case-study) gives all inputs:
+*2024.* Private data had to leave 25,000 invoices. [Modal's page](https://modal.com/customers/ramp-case-study) gives the main inputs. The three days are an estimate for a run that never happened:
 
 | | One computer | Modal |
 |---|---|---|
@@ -101,7 +107,7 @@ We found no outside test of its main promise, the fast start of a GPU.
 | Workers | 1 | 256 |
 | Cost | not stated | $100 |
 
-**Checking the arithmetic.** 72 hours ÷ ⅓ hour is 216 times. With 256 workers the best possible is 256 times, so 84% of the ideal was reached. One invoice cost 0.4 cents. The sum works out, and nothing about it is magic: work that splits well finishes sooner on more machines at the same price.
+**Checking the arithmetic.** 72 hours ÷ ⅓ hour is 216 times. With 256 workers the best possible is 256 times, so 84% of the ideal was reached, if the estimate holds. One invoice cost 0.4 cents. The sum works out, and nothing about it is magic: work that splits well finishes sooner on more machines at the same price.
 
 *2026.* Ramp's engineers [describe](https://builders.ramp.com/post/why-we-built-our-background-agent) an agent that writes about 30% of the merged changes in two of its code bases. ["Each session runs in a sandboxed VM on Modal"](https://builders.ramp.com/post/why-we-built-our-background-agent), they write. Later pages by Modal speak of half, and then of 70% (grade D). The number of sessions, their cost and the way the share is counted are missing.
 
@@ -124,7 +130,7 @@ We found no outside test of its main promise, the fast start of a GPU.
 
 **Figure 8. By the GPU alone Modal looks 34% cheaper than Baseten. For the whole machine it is 14%.** Source: five price pages, 30 December 2026.
 
-An hour of an H100 cost $7.65 in February 2024, $3.95 in 2025 and $4.29 now. On 2 December 2026 Modal raised its newest chips by 9 to 27%. Two trackers of price pages noticed. We found no announcement.
+An hour of an H100 cost $7.65 in February 2024, $3.95 in 2025 and $4.29 now. On 2 December 2026 Modal raised its H100, H200, B200 and B300 by 9 to 27%, and some older chips as well. The small A10, L4 and T4 became 7 to 10% cheaper. Two [trackers of price pages](https://pricingsaas.com/news/article/modal-raised-rates-on-its-top-tier-gpus) noticed. We found no announcement.
 
 ## Revenue
 
@@ -136,16 +142,16 @@ Press reports of February 2026 spoke of $50M, less than the chief executive's ow
 
 ## Compute
 
-Modal owns no data center. Until 2025 it rented mostly by the hour. Now chips are scarce, and sellers want years. A [filing](https://www.sec.gov/Archives/edgar/data/0001854368/000121390026132452/ea0316074-8k_digi.htm) shows what that means: 576 Rubin GPUs in Buffalo, New York, for 60 months and $171.6M, a quarter of it ahead, to be paid whether Modal uses them or not. That is $6.80 for each GPU-hour (our division).
+Modal owns no data center. Until the end of 2025 most of its chips were rented by the hour or for [one year](https://www.latent.space/p/modal-d). Now chips are scarce, and sellers want three years and more. A [filing](https://www.sec.gov/Archives/edgar/data/0001854368/000121390026132452/ea0316074-8k_digi.htm) shows what that means: 576 Rubin GPUs in Buffalo, New York, for 60 months and $171.6M, a quarter of it ahead, to be paid whether Modal uses them or not. That is $6.80 for each GPU-hour (our division).
 
-The company that turned rectangles into seconds has begun to collect rectangles. If chip prices fell, the chief executive [says](https://www.latent.space/p/modal-d), it "would be a quite bad thing" for many in the market.
+The company that turned rectangles into seconds now collects larger ones. If chip prices collapsed, the chief executive [says](https://www.latent.space/p/modal-d), it "would be a quite bad thing" for many in the market. The chief executive does not expect that soon.
 
 ## Competitors
 
 | Rival | Why a customer might choose it | Why a customer might choose Modal |
 |---|---|---|
 | [Baseten](baseten.md) | Can run in the customer's own cloud account | Any code, not only models; no contract |
-| [Fireworks](fireworks-ai.md), [Together](together-ai.md) | Tuning and serving from one hand. Fireworks asks less for DeepSeek V4.1 Flash | The customer sees and changes the code |
+| [Fireworks](fireworks-ai.md), [Together](together-ai.md) | Tuning and serving from one hand. Fireworks asks less for the newest DeepSeek V4.1 Flash (1214), Modal less for the one before | The customer sees and changes the code |
 | E2B, Daytona | Cheaper rooms for agents | GPUs and rooms in one place |
 | NVIDIA's tool for fast starts | Free, and works with several GPUs | Nothing to run oneself |
 
@@ -157,7 +163,7 @@ We found no named customer who left.
 
 ![Bar chart of nine scores from 0 to 5. Customer relationships score 4. Lock-in, chips, talent, neutrality and capital score 3. Speed, open source and data score 2.](../../assets/charts/modal-advantage.svg)
 
-**Figure 10. Good at nearly everything, alone in nothing.** Source: this repo's judgment, December 2026, by [one written rule](../../reference/evidence-rules.md#the-advantage-test-on-company-pages); evidence in `data/calc/advantage_scores.csv`.
+**Figure 10. Solid in most things, alone in nothing.** Source: this repo's judgment, December 2026, by [one written rule](../../reference/evidence-rules.md#the-advantage-test-on-company-pages); evidence in `data/calc/advantage_scores.csv`.
 
 | Factor | Score | What set the score |
 |---|---|---|
@@ -165,15 +171,15 @@ We found no named customer who left.
 | Workflow lock-in | 3 | Code is written around its library |
 | Influence over open source | 2 | Helps to run gVisor; small in the engines |
 | Access to chips | 3 | Many landlords, one contract over five years |
-| Customer relationships | 4 | Customers speak for themselves; engineers inside them |
+| Customer relationships | 4 | Customers speak for themselves; about 24 [engineers](https://www.latent.space/p/modal-d) tune models together with them |
 | Proprietary workload data | 2 | Learns for one customer at a time |
 | Talent | 3 | Strong on containers, young in research |
 | Neutrality | 3 | Any model, many clouds, NVIDIA only |
 | Access to capital | 3 | $1.06B sold, by its filings |
 
-**Could a well-funded rival copy this in 12 months?** Most of it has been copied. Five rivals print guides for moving away from Modal. The pool of thousands of customers is harder to copy than the software.
+**Could a well-funded rival copy this in 12 months?** Most of it is on offer elsewhere. Five rivals print guides for moving away from Modal, among them [Runpod](https://docs.runpod.io/migrate/modal) and [Vercel](https://vercel.com/kb/guide/migrate-from-modal-sandboxes-to-vercel-sandbox). The pool of thousands of customers is harder to copy than the software.
 
-**Verdict: temporary.** Growth is exceptional. Nothing on this page keeps the next customer from choosing three sellers at once.
+**Verdict: temporary.** The fast start has no outside test. But customers pay more than $1 billion a year for the service as a whole (its own figure), so it works. What it does not have is something that rivals lack. Nothing on this page keeps the next customer from choosing three sellers at once.
 
 ## Bull case, bear case
 

@@ -1,0 +1,5 @@
+what,usd_per_h100_hour,kind,source_url,note
+Support by Red Hat,0.05,support,https://aws.amazon.com/marketplace/pp/prodview-vc3qboqpcobr6,"$0.40 an hour for a server with eight H100, for its Linux with its version of vLLM inside"
+Support by NVIDIA,0.51,support,https://docs.nvidia.com/ai-enterprise/planning-resource/licensing-guide/latest/pricing.html,"$4,500 a year for each chip, spread over 8,760 hours"
+Rent of the chip at DeepInfra,2.90,rent,,Row in data/gpu_prices.csv
+Rent of the chip at CoreWeave,8.07,rent,,Row in data/gpu_prices.csv

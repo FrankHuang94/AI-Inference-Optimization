@@ -1,6 +1,6 @@
 # fal
 
-**Type:** company deep dive 4.3.5 · **Checked:** 2026-12-30 · **Group:** media inference · **Sources:** company posts and prices, four interviews with the founders (most of them on the channels of investors), makers' price pages, press on money · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.5 · **Checked:** 2026-12-30 · **Group:** media inference · **Sources:** company posts and prices, four interviews with the founders (most of them on the channels of investors), makers' price pages, one outside test, press on money · **Reading time:** 9 minutes
 
 ## Snapshot
 
@@ -8,12 +8,12 @@
 |---|---|
 | What it does | Runs other people's models for pictures, clips and sound, and charges by the output |
 | Founded | 2021, San Francisco |
-| Latest round | Series F, $1.3B at $16B, [November 2026](https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/) (press, grade E). fal itself gives only [$1.65B for two rounds together](https://fal.ai/blog/series-e-f) |
-| Revenue | Above $800M a year, run rate, from an unnamed person to the press (grade E) |
+| Latest round | Series F, $1.3B at $16B, [November 2026](https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/) (press, grade E). [fal's own post](https://fal.ai/blog/series-e-f) gives no sum; the same article quotes the company with $1.65B for two rounds together |
+| Revenue | Above $800M a year, run rate (one month times twelve), passed at some time in 2026, from an unnamed person to the press (grade E) |
 | Chips | Rented. Since autumn 2026 fal also buys some |
 | Verdict | **Temporary advantage.** Every new model at once, behind one interface. For closed models it is a shop at or above the maker's price |
 
-(Conflict note: Anthropic made the author of this page. Bessemer, Sequoia, Salesforce Ventures, T. Rowe Price and NVIDIA own parts of both companies. fal also resells Claude through a router.)
+(Conflict note: Anthropic made the author of this page. Bessemer, Sequoia and NVIDIA have invested [in both](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation), and so have [Salesforce Ventures, Sound Ventures](https://www.anthropic.com/news/anthropic-series-c), [T. Rowe Price](https://www.anthropic.com/news/series-h) and Google, through a [fund for startups](https://blog.fal.ai/series-c/). fal also resells Claude through a router.)
 
 ## Founding story
 
@@ -21,7 +21,7 @@ Burkay Gur had worked on machine learning at Coinbase, Gorkem Yurtseven was a de
 
 In 2023 fal also ran Python functions on rented machines. The founders saw that customer after customer used it for the same thing: Stable Diffusion, each in a slow version of their own. So fal ran one fast copy for all.
 
-For some months it sold both products. An investor [asked](https://review.firstround.com/podcast/the-pivot-that-paid-off-how-fal-found-explosive-growth-in-generative-media-gorkem-yurtseven-co-founder-and-ceo/) which would reach $1 million first, and which $10 million. The data tool was faster to one, the pictures faster to ten. In April 2024 the first product ended.
+For some months it sold both products. An investor [asked](https://review.firstround.com/podcast/the-pivot-that-paid-off-how-fal-found-explosive-growth-in-generative-media-gorkem-yurtseven-co-founder-and-ceo/) which would reach $1 million first, and which $10 million. They guessed the data tool for one and the pictures for ten. In the end the pictures were first to both. In April 2024 the first product ended.
 
 They also turned down text. ["Hosting language models is not a good business"](https://www.latent.space/p/fal), Yurtseven said later, for the rivals there would have been OpenAI and Anthropic.
 
@@ -49,7 +49,7 @@ Some models are not run by fal at all. Its documents call them "Partner API" and
 
 | Technique | What it says it does | Its own number and what is missing | Grade |
 |---|---|---|---|
-| [2.13 Shorter models](../../part-2-techniques/cards/2.13-pruning-sparsity-distillation.md) | Trains an open model further until it needs few steps | H3 Max: a 5-second clip in [under 3 seconds](https://blog.fal.ai/introducing-h3-max-by-fal/), time in the model alone | D |
+| [2.13 Shorter models](../../part-2-techniques/cards/2.13-pruning-sparsity-distillation.md) | Trains an open model further until it needs few steps | H3 Max: a 5-second clip in [under 3 seconds](https://blog.fal.ai/introducing-h3-max-by-fal/), time on a machine that is already running, without the queue | D |
 | [2.6 Quantization](../../part-2-techniques/cards/2.06-quantization.md) | Serves a picture model in 4 bits | Ideogram V4: 2.75 s down to 0.44. [Four changes at once](https://blog.fal.ai/serving-sub-second-ideogram-v4-without-quality-loss/), chip missing | D |
 | [2.10 Several GPUs](../../part-2-techniques/cards/2.10-parallelism-rack-scale.md) | Computes while chips exchange data | The exchange gets a quarter shorter, [the whole step 3%](https://blog.fal.ai/ulysses-unbound-experiments-in-communication-computation-overlap/) | C |
 
@@ -61,9 +61,9 @@ The last row is honest engineering. A quarter off one part is 3% off the whole. 
 
 **Figure 4. Pictures and clips are bought singly, because each one is heavy.** Source: [Gorkem Yurtseven](https://sequoiacap.com/podcast/the-rise-of-generative-media-fals-bet-on-video-infrastructure-and-speed), December 2025, orders of magnitude.
 
-**Models for pictures and clips do not last.** In 2025 fal counted that a model stayed in its top five for about 30 days (half-life). Whoever builds a service around one model must rebuild it each month. So fal sells the change itself: new models, often on the day of their release, behind the same interface.
+**Models for pictures and clips do not last.** In the middle of 2025 fal counted that half of the models in its top five were gone after about 30 days. Whoever builds a service around one model must rebuild it every few weeks. So fal sells the change itself: new models, often on the day of their release, behind the same interface.
 
-The company knows the limit. Its lead lasts ["three months, six months ahead at most"](https://sequoiacap.com/podcast/the-rise-of-generative-media-fals-bet-on-video-infrastructure-and-speed), the head of engineering says.
+The company knows the limit. The lead of its engine lasts ["three months, six months ahead at most"](https://sequoiacap.com/podcast/the-rise-of-generative-media-fals-bet-on-video-infrastructure-and-speed), the head of engineering says.
 
 Since August 2026 fal goes one step further. It trains other makers' models and sells versions of its own. In January 2027 it retires 42 offers of Alibaba's Wan, and 31 of them point customers to H3 Max.
 
@@ -73,15 +73,24 @@ fal gives away [FlashPack](https://github.com/fal-ai/flashpack), a fast loader f
 
 ## Independent performance evidence
 
-We found no neutral test of its speed besides Artificial Analysis.
+The best neutral test that we found is by [Artificial Analysis](https://artificialanalysis.ai/video/models). It measures fal on five open models (31 December 2026, our count, grade B):
 
-![Bar chart of seconds for a clip of 5 seconds of MiniMax H3. H3 Max: under 3 by fal's own figure, 23.5 through Runware. Plain H3: 111 at its maker, 183 at fal. Shortened versions at Nunchux and MachGen: 4.](../../assets/charts/fal-clip.svg)
+| Model | fal's place for speed | Offers measured |
+|---|---|---|
+| Wan 2.2 | 1st, 2nd and 4th, with three versions | 6 |
+| Vidu Q3 Pro | 2nd | 4 |
+| LTX-2.3 Fast and LTX-2.3 Pro | 4th and 4th | 5 and 5 |
+| MiniMax H3 | Last | 9 |
 
-**Figure 5. Two of the four fastest offers come from companies far smaller than fal.** Source: [Artificial Analysis](https://artificialanalysis.ai/video/models), December 2026, grade B; Runware's example run and fal's own figure, grade D.
+![Bar chart of seconds for a clip of 5 seconds of MiniMax H3. H3 Max: under 3 by fal's own figure, 23.5 through Runware. H3 as published: 111 at its maker, 4 at MachGen. Listed as shortened: 4 at Nunchux, 183 at fal.](../../assets/charts/fal-clip.svg)
+
+**Figure 5. On its weakest model fal is last, and two far smaller companies are first.** Source: Artificial Analysis, 30 December 2026, grade B; Runware's example run and fal's own figure, grade D. The site lists fal's own H3 as a shortened version, and it was still the slowest of nine offers.
+
+**Quality of H3 Max.** fal wrote in August 2026 that it ranked first in two outside votes. On the site's newer list of December it is 13th, level with the original within the error (grade B).
 
 Lumenfall, a router that sends work to several sellers, [prints](https://lumenfall.ai/models/black-forest-labs/flux.1-schnell/providers) what its customers saw in 30 days. For one simple picture model fal took 3.7 seconds, Replicate 3.8 and Runware 4.5. All 1,031 requests to fal succeeded (grade C, not a controlled test).
 
-**Reliability.** fal posted 17 notices of trouble in 2026, all before October. The longest outage took more than four hours, on 8 April. The same page shows 100% for its main service in that month (`data/calc/status_pages.csv`).
+**Reliability.** fal posted 18 notices of trouble in 2026, only one of them after September. The longest outage took more than four hours, on 8 April. The same page shows 100% for its main service in that month (`data/calc/status_pages.csv`).
 
 ## Customer case study
 
@@ -89,9 +98,9 @@ Lumenfall, a router that sends work to several sellers, [prints](https://lumenfa
 
 ![Pairs of bars for four features before and after. Object removal 1.00 to 0.91 seconds, skin 0.78 to 0.70, hair color 1.81 to 1.30, lighting 2.88 to 1.76.](../../assets/charts/fal-facetune.svg)
 
-**Figure 6. Useful gains, with a third part unknown.** Source: [fal](https://fal.ai/case-studies/facetune), read 30 December 2026, grade D.
+**Figure 6. Useful gains, but the conditions are missing.** Source: [fal](https://fal.ai/case-studies/facetune), read 30 December 2026, grade D.
 
-**Checking the arithmetic.** The four times add up to 6.47 seconds before and 4.67 after, or 28% less. The page prints 9%, 10%, 28% and 39%, and that is right. Missing are the chips on both sides, the load, the price and the other 66 features. A newer chip alone could explain the gain.
+**Checking the arithmetic.** The four times add up to 6.47 seconds before and 4.67 after, or 28% less. The page prints 9%, 10%, 28% and 39%, and that is right as time saved. Missing are the chips on both sides, the load, the price and the other 66 features. A newer chip alone could explain the gain.
 
 **Two details that a sales page seldom tells.** Right after the move some features became slower. And Facetune's owner, Lightricks, sells its own video model LTX on fal. So the customer is a supplier as well.
 
@@ -103,15 +112,15 @@ Lumenfall, a router that sends work to several sellers, [prints](https://lumenfa
 | Joint case with numbers | Facetune, Dream Labs, Kotoba, Layer |
 | Quoted by fal | Canva, Quora, Genspark, Perplexity (its chief executive has invested in fal) |
 
-One quote shows why this order matters. In 2025 fal printed that it made [40% of the pictures and clips](https://blog.fal.ai/fal-raises-49m-series-b-to-power-the-future-of-ai-video/) for Quora's Poe, signed by Quora's chief executive. The [case page](https://fal.ai/case-studies/quora) now has the same sentence with 50% and another name.
+One quote shows why this order matters. In 2025 fal printed that it ran [40% of the official picture and video bots](https://blog.fal.ai/fal-raises-49m-series-b-to-power-the-future-of-ai-video/) on Quora's Poe, signed by Quora's chief executive. The [case page](https://fal.ai/case-studies/quora) now has the same sentence with 50% and another name.
 
 ## Pricing
 
 ![Dot chart of fal's list price divided by the maker's. Eleven closed models lie above 1, up to 2.4; nine at 1. MiniMax H3 is at 0.75 and Z-Image Turbo at 0.33.](../../assets/charts/fal-ratio.svg)
 
-**Figure 7. For closed models convenience costs extra, or nothing. It never saves money.** Source: price pages, 30 December 2026, `data/calc/fal_price_ratio.csv`. What large customers pay is not public.
+**Figure 7. For closed models convenience costs extra, or nothing.** Source: list prices, 30 December 2026, `data/calc/fal_price_ratio.csv`. At list price fal was cheaper on none of the 20 closed models that we compared. Short offers, by fal or by the maker, can change that for weeks. What large customers pay is not public.
 
-**A strange shelf.** MiniMax sells fal's H3 Max on [its own price page](https://platform.minimax.io/docs/guides/pricing-paygo), at fal's price of 8 cents a second, marked "Provider: fal". The maker of the model has become a shop for a faster version of it.
+**A strange shelf.** MiniMax, the maker of H3, sells versions of its own model by four outside firms on [its price page](https://platform.minimax.io/docs/guides/pricing-paygo). For a small picture (768 lines) fal's H3 Max costs 8 cents a second there and its Turbo version 4, MachGen's version 4 and Nunchux's 3. The maker has become a shop for faster versions of its own model.
 
 ## Revenue
 
@@ -120,7 +129,7 @@ One quote shows why this order matters. In 2025 fal printed that it made [40% of
 | About $2M | Run rate | August 2024 | Yurtseven, a year later | D |
 | Above $100M | Run rate | October 2025 | Yurtseven | D |
 | $200M | Run rate | October 2025 | Bloomberg, relayed | E |
-| Above $800M | Run rate | November 2026 | Unnamed person to Bloomberg, relayed | E |
+| Above $800M | Run rate | Earlier in 2026; reported on 3 November | Unnamed person to Bloomberg, relayed | E |
 
 For a resold model the whole price may count as revenue, while most of it goes on to the maker. Nobody says how fal books it. Margin is not disclosed.
 
@@ -143,39 +152,39 @@ fal rents. In late 2025 it worked with [about 35 data centers](https://sequoiaca
 
 **One rival leaves.** Together AI ends all its picture and video models on 4 January 2027.
 
-**Risks of the trade.** Film studios have sued MiniMax, the maker of H3. H3 Max is built on that model. We found no suit that names fal. In December 2026 researchers found [files made to attack](https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/) the way a media host loads its users' add-ons. They think that fal was the target. No break-in is reported.
+**Risks of the trade.** In September 2025 three film studios [sued](https://storage.courtlistener.com/recap/gov.uscourts.cacd.987146/gov.uscourts.cacd.987146.60.0.pdf) the companies behind MiniMax's video tool Hailuo. By the defense's paper of June 2026 the case is open against two of them. It is older than H3, on which fal builds its H3 Max. We found no suit that names fal. In December 2026 researchers found [files made to attack](https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/) the way a media host loads its users' add-ons. They think that fal was the target. No break-in is reported.
 
 ## Advantage test
 
-![Bar chart of nine scores from 0 to 5. Capital, neutrality, talent, customers and chips score 3. Data, open source, lock-in and speed score 2.](../../assets/charts/fal-advantage.svg)
+![Bar chart of nine scores from 0 to 5. Capital, neutrality, talent, customers and chips score 3. Open source, lock-in and speed score 2. Data scores 1.](../../assets/charts/fal-advantage.svg)
 
 **Figure 9. Good marks, no top mark.** Source: this repo's judgment, December 2026, by [one written rule](../../reference/evidence-rules.md#the-advantage-test-on-company-pages); evidence in `data/calc/advantage_scores.csv`.
 
 | Factor | Score | What set the score |
 |---|---|---|
-| Speed or cost lead | 2 | First-rate on models it has tuned, slow on others |
+| Speed or cost lead | 2 | First on one open model of five, last on another |
 | Workflow lock-in | 2 | Wide range, easy to swap |
 | Influence over open source | 2 | One useful tool |
 | Access to chips | 3 | Many landlords, first chips of its own |
 | Customer relationships | 3 | Cases with numbers, few independent voices |
-| Proprietary workload data | 2 | Knows what sells |
+| Proprietary workload data | 1 | Knows what sells; does not learn from the content of requests |
 | Talent | 3 | A small, strong kernel team |
 | Neutrality | 3 | Sells almost everybody, on NVIDIA only |
 | Access to capital | 3 | $1.65B raised in 2026 |
 
-**Could a well-funded rival copy this in 12 months?** The interface and the list of models, yes. The habit of thousands of developers of looking at fal first, more slowly.
+**Could a well-funded rival copy this in 12 months?** The interface and the list of models, yes. To change the habit of developers who look at fal first would take longer.
 
-**Verdict: temporary.** The company says so itself: three to six months.
+**Verdict: temporary.** Of its technical lead the head of engineering says so: three to six months. The range of models and the habit of developers may last longer.
 
 ## Bull case, bear case
 
-**Bull.** Clips need a hundred times the work of pictures, and demand grows faster than chips. fal has the widest list, and with its own versions a product that even a maker resells.
+**Bull.** Clips need a hundred times the work of pictures, and demand grows faster than chips. fal has one of the widest lists, and with its own versions a product that even a maker resells.
 
 **Bear.** Makers open shops of their own. On open models small rivals ask less within weeks. And the next great model may not be open at all, so that nothing is left to tune.
 
 **The fact that would settle it:** how much of the revenue comes from models that fal runs itself.
 
-The nearest semiconductor comparison is a catalog distributor, which has every maker's parts in stock and ships today. Engineers pay a little more for it. The comparison breaks where fal changes the parts. No distributor etches a faster version of a supplier's chip and sells it back to the supplier.
+The nearest semiconductor comparison is a catalog distributor, which has every maker's parts in stock and ships today. Engineers pay a little more for it. The comparison breaks where fal changes the parts. No distributor makes a faster version of a supplier's chip and then finds it on the supplier's own price list.
 
 ## Related pages
 

@@ -82,7 +82,7 @@ def rounds(rel, company, title, sub, source, desc, skip=(), low=None, short=None
 
 
 def ranks(rel, company, name, title, sub, note=""):
-    """Place among all sellers of a model, for speed and for cost, counted from one table on one day (data/calc/seller_ranks.csv)."""
+    """Place among all measured offers of a model, for speed and for cost, counted from one table on one day (data/calc/seller_ranks.csv). One seller can have several offers."""
     q = [r for r in calc("seller_ranks.csv") if r["company_id"] == company]
     quick = [r for r in q if r["tier"] != "Standard"]; std = [r for r in q if r["tier"] == "Standard"]
     order = lambda r: (-int(r["endpoints"]), r["model"]); quick.sort(key=order); std.sort(key=order)
@@ -102,7 +102,7 @@ def ranks(rel, company, name, title, sub, note=""):
     ax.set_yticks([n - 1 - i for i, r in enumerate(items) if r], [lab(r) for r in items if r]); ax.set_xticks([1, 10, 20, far], ["1st", "10th", "20th", f"{far}th"]); ax.grid(False); ax.set_ylim(-.65, n - .35); ax.set_xlim(-.2, far + 2.6); ax.spines["left"].set_visible(False)
     H = 2.0 + .52 * n
     fig.legend(handles=[K.plt.Line2D([], [], marker="o", color=C.COMPUTE, ls="", ms=9, label="Speed rank (minutes per task)"), K.plt.Line2D([], [], marker="D", color=C.MONEY, ls="", ms=8, label="Cost rank (dollars per task)")], loc="upper left", bbox_to_anchor=(.02, 1 - .74 / H), ncols=2, fontsize=10)
-    K.save(fig, rel, "Source: Artificial Analysis, provider table, 30 December 2026; ranks are our count. Shown: every open model with at least eight measured endpoints that the company sells. Chips and number formats mostly not disclosed." + (" " + note if note else ""),
+    K.save(fig, rel, "Source: Artificial Analysis, provider table, 30 December 2026; ranks are our count. Shown: every open model with at least eight measured offers that the company sells; one seller can have several offers. Chips and number formats mostly not disclosed." + (" " + note if note else ""),
            f"{name}: speed and cost rank by model on an independent benchmark", "; ".join(alts))
 
 
