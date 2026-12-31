@@ -20,15 +20,15 @@
 
 **Figure 1. NVIDIA alone took three of the fourteen.** Source: `data/calc/price_war_sellers.csv`, from three lists of October 2023 to January 2024.
 
-The three that remain raised $3.1 billion after that week. Fireworks added training, Together clusters of chips, DeepInfra machines of its own. The goods of 2023 are gone. Nobody sells the two models on the marketplace OpenRouter any more.
+The three that remain raised $3.1 billion after that week. Fireworks added training, Together clusters of chips, DeepInfra machines of its own. Nobody sells the two models of 2023 on the marketplace OpenRouter any more.
 
-**Round two, China, May 2024.** On 6 May the maker DeepSeek asked 1 yuan for a million tokens read, about 14 cents. Within sixteen days Zhipu cut a price by 80%, Alibaba Cloud one by 97%, and Baidu gave small models away ([press](https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray), grade E). One firm refused at first. 01.AI stayed at 20 yuan in May. In October it asked [0.99 yuan](https://www.bjnews.com.cn/detail/1729084422168236.html) for its new top model (press, grade E).
+**Round two, China, May 2024.** On 6 May the maker DeepSeek asked 1 yuan for a million tokens read, about 14 cents. Within sixteen days Zhipu cut a price by 80%, Alibaba Cloud one by 97%, and Baidu gave small models away ([press](https://kr-asia.com/llm-prices-hit-rock-bottom-in-china-as-alibaba-cloud-enters-the-fray), grade E). One firm refused at first: 01.AI stayed at 20 yuan in May. In October it asked [0.99](https://www.bjnews.com.cn/detail/1729084422168236.html) for its new top model (grade E).
 
 ![Bar chart of the gross margin of Zhipu's interface business: 76.1% in 2022, 31.0% in 2023, 28.6% in the first half of 2024, minus 11.7% in the second half, minus 0.4% in the first half of 2025, 22.4% in the second half and 24.6% in the first half of 2026.](../../assets/charts/pricewar-margin.svg)
 
 **Figure 2. The margin came back above zero, not to where it was.** Source: [prospectus](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000017.pdf) and [annual results](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033101549.pdf) of Zhipu, today Z.ai, 2025 and 2026, grade A.
 
-The company names the reason itself, for 2023 as for 2024: competition and its own price cuts. It ["continued to lower service prices strategically"](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000017.pdf). For the way back it names better software for running the models, larger scale, and higher prices.
+The company [names the reason itself](https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000017.pdf): competition and its own price cuts. For the way back it names better software, larger scale, and higher prices.
 
 **Three other sets of books tell other stories.** Gross margin is what is left of 100 of sales after the direct costs (`data/calc/market_margins.csv`):
 
@@ -39,7 +39,7 @@ The company names the reason itself, for 2023 as for 2024: competition and its o
 | SiliconFlow, public cloud | Those of others | Minus 271.6 in 2024 | Minus 119.0 in 2025 | A |
 | PPIO, cloud on idle chips | Those of others | Not given | Minus 10.7 in 2025 | E |
 
-The two that sell models of others, as this page is about, paid more for computing than they took in. The two makers kept a part, before research and staff. As whole firms [Zhipu](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101539.pdf) and [MiniMax](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf) lost 2.2 and 3.1 times their sales in the first half of 2026.
+The two that sell models of others, as this page is about, paid more for computing than they took in. The two makers kept a part, before research and staff. MiniMax's newer report gives only the whole firm: 17.9 in the first half of 2026. As whole firms [Zhipu](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101539.pdf) and [MiniMax](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf) lost 2.2 and 3.1 times their sales in the first half of 2026.
 
 **Round three, December 2026.** On 14 December DeepSeek published a new version of its small model, V4.1 Flash 1214. Seventeen days later 48 sellers offered it. To compare them we price one call of a coding agent: 94,000 tokens read, 91% of them already stored, and 1,000 written.
 
@@ -70,6 +70,8 @@ Half of all requests go to offers at 0.14 cents a call or less. The dearest quar
 
 **Figure 5. At the same price and the same speed of writing the newer chip earns twelve times as much.** Source: our calculation, `scripts/calc/price_war.py`, December 2026.
 
+Six days later other free programs did a little more on the same B200 ([page 5.1](../../part-5-economics/5.1-cost-per-token.md)).
+
 | One hour of one chip. Nine of ten users get about 150 tokens a second or more | B200 | H200 |
 |---|---|---|
 | Test | 8 chips, a test build of vLLM, 17 December | 8 chips, vLLM 0.35.0, 12 December |
@@ -87,7 +89,7 @@ Both chips are priced with one text, the mix of the B200 test. (The older one wa
 ## What was not disclosed
 
 - The cost of a token at any American seller. None has published one.
-- Why Anyscale stopped in August 2024 and Perplexity between May 2024 and August 2025, and why both came back in 2026. Neither named the price.
+- Why Anyscale stopped in August 2024 and Perplexity between May 2024 and August 2025, and why both came back in 2026.
 - How long the discounts run.
 
 ## The lesson

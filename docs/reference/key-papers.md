@@ -132,4 +132,4 @@
 
 ## Related pages
 
-- [How inference got fast: a history](../part-2-techniques/2.00-history.md) · [How inference software developed](../part-3-frameworks/3.00-history.md) · [Master timeline](master-timeline.md)
+- [How inference got fast: a history](../part-2-techniques/2.00-history.md) · [How inference software developed](../part-3-frameworks/3.00-history.md) · [Master timeline](master-timeline.md) · [Fast path](fast-path.md)

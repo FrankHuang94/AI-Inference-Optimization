@@ -50,15 +50,15 @@
 - **Bare metal.** Renting the machine without any software on it. ([4.1](../part-4-companies/4.01-market-map.md))
 - **Baseline.** What a gain is compared with. The first question to ask. ([0.3](../part-0-start-here/0.3-reading-performance-claims.md))
 - **Batch.** Several requests that a chip handles together. ([1.4](../part-1-foundations/1.4-batching-speed-cost.md))
-- **Batch discount.** The lower price for work that may wait, usually half.
+- **Batch discount.** The lower price for work that may wait, usually half. ([5.2](../part-5-economics/5.2-prices.md))
 - **Batch job.** Work that may wait for hours, such as sorting a million documents over night. Sold at about half the price. ([1.5](../part-1-foundations/1.5-workloads.md))
 - **Batch size.** How many requests share a step. More means cheaper and slower for each user. ([1.4](../part-1-foundations/1.4-batching-speed-cost.md))
 - **Bedrock.** Amazon's service for models of many makers. ([4.4.2](../part-4-companies/profiles/02-clouds.md))
 - **Benchmark.** A fixed test that allows a comparison. ([0.3](../part-0-start-here/0.3-reading-performance-claims.md))
 - **Bit.** The smallest unit of information. A weight in 16 bits needs twice the room of one in 8. ([2.6](../part-2-techniques/cards/2.06-quantization.md))
-- **Blended price.** One average of the prices for new, cached and written text. It depends on the mix, so ask for it.
+- **Blended price.** One average of the prices for new, cached and written text. It depends on the mix, so ask for it. ([5.2](../part-5-economics/5.2-prices.md))
 - **Bookings.** Orders signed, delivered or not. ([4.6.1](../part-4-companies/case-studies/01-valuations.md))
-- **Break-even.** The point at which two ways cost the same.
+- **Break-even.** The point at which two ways cost the same. ([5.6](../part-5-economics/5.6-build-rent-buy.md))
 - **Bring your own cloud.** The seller's software runs in the customer's own cloud account. ([4.1](../part-4-companies/4.01-market-map.md))
 
 ### C
@@ -70,7 +70,7 @@
 - **Cache hit rate.** The share of prompt tokens that need not be read again because their notes were kept. Above 90% with coding agents. ([2.3](../part-2-techniques/cards/2.03-prefix-caching.md))
 - **Cache tier.** One shelf in the order chip memory, server memory, drive, network store. Each is larger and slower than the one before. ([2.5](../part-2-techniques/cards/2.05-kv-cache-offloading.md))
 - **Calibration.** Running some example text to find good scales for rounding. ([2.6](../part-2-techniques/cards/2.06-quantization.md))
-- **Capital expenditure.** Money spent on machines and buildings. Short: capex.
+- **Capital expenditure.** Money spent on machines and buildings. Short: capex. ([5.5](../part-5-economics/5.5-demand.md))
 - **Cascade.** Asking a small model first and a large one only if needed. ([2.12](../part-2-techniques/cards/2.12-model-routing-cascades.md))
 - **Chain of thought.** The written steps between question and answer. ([2.18.11](../part-2-techniques/breakthroughs/11-reasoning-agents.md))
 - **Chat template.** The pattern in which a model expects roles and turns. If it is wrong, answers get worse. ([2.15](../part-2-techniques/cards/2.15-structured-output-agents.md))
@@ -87,30 +87,30 @@
 - **Compiler.** A program that turns a program or model into fast instructions for one chip. ([3.8](../part-3-frameworks/layers/3.08-compilers.md))
 - **Compute-bound.** Arithmetic is the limit. True for reading prompts. ([1.2](../part-1-foundations/1.2-memory-bandwidth-roofline.md))
 - **Compute commitment.** A promise to rent chips for a sum over years. ([4.1](../part-4-companies/4.01-market-map.md))
-- **Compute margin.** Sales less the cost of computing only. The labs' favorite, and not comparable with gross margin.
+- **Compute margin.** Sales less the cost of computing only. The labs' favorite, and not comparable with gross margin. ([5.3](../part-5-economics/5.3-margins.md))
 - **Container.** A program packed with all it needs, so that it runs anywhere. ([3.11](../part-3-frameworks/layers/3.11-orchestration-routing.md))
 - **Context.** All text that the model can see at the moment. ([1.3](../part-1-foundations/1.3-kv-cache.md))
 - **Context window.** The longest text that a model can take in, counted in tokens. ([1.3](../part-1-foundations/1.3-kv-cache.md))
 - **Continuous batching.** Requests join and leave at every step, so no seat stays empty. ([2.18.2](../part-2-techniques/breakthroughs/02-continuous-batching.md))
 - **Copy-on-write.** Two requests share one page of notes until one of them changes it. ([2.18.4](../part-2-techniques/breakthroughs/04-pagedattention.md))
-- **Cost of revenue.** The direct costs in the accounts. Firms draw the line differently.
+- **Cost of revenue.** The direct costs in the accounts. Firms draw the line differently. ([5.3](../part-5-economics/5.3-margins.md))
 - **CPU.** The ordinary processor of a computer. It feeds the GPU, plans, and moves data. ([1.2](../part-1-foundations/1.2-memory-bandwidth-roofline.md))
 - **CUDA.** NVIDIA's language and tools for its chips. ([3.9](../part-3-frameworks/layers/3.09-kernels.md))
 - **CUTLASS.** NVIDIA's open building blocks for the fastest kernels. ([3.9](../part-3-frameworks/layers/3.09-kernels.md))
 
 ### D
 
-- **Data center.** A building full of servers with power and cooling.
+- **Data center.** A building full of servers with power and cooling. ([5.1](../part-5-economics/5.1-cost-per-token.md))
 - **Data parallelism.** Several full copies of a model, each with its own requests. ([2.10](../part-2-techniques/cards/2.10-parallelism-rack-scale.md))
 - **Data residency.** The promise that data stay in one country. ([4.1](../part-4-companies/4.01-market-map.md))
 - **Day-zero support.** An engine runs a new model on the day it comes out. It may still need repairs for weeks. ([3.19.5](../part-3-frameworks/case-studies/05-day-zero-support.md))
 - **Decode.** Writing the answer, one token after the other. Here memory speed is the limit. ([1.1](../part-1-foundations/1.1-prefill-and-decode.md))
-- **Dedicated deployment.** Chips that run only one customer's model.
+- **Dedicated deployment.** Chips that run only one customer's model. ([5.4](../part-5-economics/5.4-business-models.md))
 - **DeepInfer.** The core of DeepSeek's engine, opened in October 2026. ([4.7](../part-4-companies/4.07-in-house-teams.md))
 - **Denoising step.** One pass in which a picture model cleans up noise. Fewer passes mean a faster picture. ([2.14](../part-2-techniques/cards/2.14-multimodal-media.md))
-- **Depreciation.** Spreading the price of a machine over its years of use.
-- **Design house.** A firm that designs chips and has no factory.
-- **Design software.** The tools with which chips are designed. Two firms sell most of them.
+- **Depreciation.** Spreading the price of a machine over its years of use. ([5.1](../part-5-economics/5.1-cost-per-token.md))
+- **Design house.** A firm that designs chips and has no factory. ([6.1](../part-6-synthesis/6.1-value-capture.md))
+- **Design software.** The tools with which chips are designed. Two firms sell most of them. ([6.1](../part-6-synthesis/6.1-value-capture.md))
 - **Diffusers.** The most used open library for picture models. ([3.13](../part-3-frameworks/layers/3.13-media-frameworks.md))
 - **Diffusion model.** A model that makes a picture by cleaning up noise in several passes. ([2.14](../part-2-techniques/cards/2.14-multimodal-media.md))
 - **Disaggregation.** Another word for splitting reading from writing. ([2.8](../part-2-techniques/cards/2.08-prefill-decode-split.md))
@@ -121,7 +121,7 @@
 ### E
 
 - **EAGLE.** A family of guessers that use the inner state of the large model. ([2.7](../part-2-techniques/cards/2.07-speculative-decoding.md))
-- **Elasticity.** How strongly demand grows when the price falls. Above 1 total spending rises.
+- **Elasticity.** How strongly demand grows when the price falls. Above 1 total spending rises. ([5.5](../part-5-economics/5.5-demand.md))
 - **Embedding.** Text turned into a list of numbers, so that similar texts lie close together. ([4.1](../part-4-companies/4.01-market-map.md))
 - **Encoder.** The part of a model that turns a picture or sound into tokens. ([2.14](../part-2-techniques/cards/2.14-multimodal-media.md))
 - **Endpoint.** The address behind which a model answers. ([4.1](../part-4-companies/4.01-market-map.md))
@@ -144,7 +144,7 @@
 - **Floating point.** Numbers with a movable point, for very large and very small values. ([2.6](../part-2-techniques/cards/2.06-quantization.md))
 - **FLOP.** One calculation with numbers that have a movable point. ([1.2](../part-1-foundations/1.2-memory-bandwidth-roofline.md))
 - **Fork.** A private or separate copy of a program that goes its own way. ([3.0](../part-3-frameworks/3.00-history.md))
-- **Foundry (chips).** A factory that makes chips for others.
+- **Foundry (chips).** A factory that makes chips for others. ([6.1](../part-6-synthesis/6.1-value-capture.md))
 - **Foundry (Microsoft).** Microsoft's service for models of many makers. ([4.4.2](../part-4-companies/profiles/02-clouds.md))
 - **FP16, BF16.** The two usual 16-bit formats. The second covers a wider range and is less exact. ([2.6](../part-2-techniques/cards/2.06-quantization.md))
 - **FP4, NVFP4.** Floating point in 4 bits, with shared scales for small groups of numbers. NVFP4 is NVIDIA's. ([2.6](../part-2-techniques/cards/2.06-quantization.md))
@@ -166,8 +166,8 @@
 - **Grammar.** The rules of a required form. The engine blocks every token that would break them. ([2.15](../part-2-techniques/cards/2.15-structured-output-agents.md))
 - **Graph.** A model written as a net of calculation steps. ([2.1](../part-2-techniques/cards/2.01-kernels-compilers-graph.md))
 - **Greedy decoding.** Always taking the most likely next token. ([2.7](../part-2-techniques/cards/2.07-speculative-decoding.md))
-- **Gross and net revenue.** Sales through a cloud can be counted in full or only one's own share.
-- **Gross margin.** What is left of sales after the direct costs. For a host mainly the rent of chips.
+- **Gross and net revenue.** Sales through a cloud can be counted in full or only one's own share. ([5.3](../part-5-economics/5.3-margins.md))
+- **Gross margin.** What is left of sales after the direct costs. For a host mainly the rent of chips. ([5.3](../part-5-economics/5.3-margins.md))
 - **Grouped-query attention.** Groups of heads share a set. The usual form today. Short: GQA. ([2.2](../part-2-techniques/cards/2.02-efficient-attention.md))
 
 ### H
@@ -192,7 +192,7 @@
 ### J
 
 - **JAX.** Google's library for the same purpose. ([3.8](../part-3-frameworks/layers/3.08-compilers.md))
-- **Jevons paradox.** Cheaper use of a resource can raise its total use. Named after a book on coal of 1865.
+- **Jevons paradox.** Cheaper use of a resource can raise its total use. Named after a book on coal of 1865. ([5.5](../part-5-economics/5.5-demand.md))
 - **JSON.** A simple text form for data that programs can read. ([2.15](../part-2-techniques/cards/2.15-structured-output-agents.md))
 
 ### K
@@ -216,7 +216,7 @@
 - **License.** The rules under which a program or a model may be used. ([4.6.2](../part-4-companies/case-studies/02-open-source-to-company.md))
 - **License and hire.** A buyer pays for the right to a technology and hires its people. The firm stays behind. ([4.8](../part-4-companies/4.08-deals.md))
 - **Linear attention.** Attention that keeps a fixed state instead of notes that grow. ([2.2](../part-2-techniques/cards/2.02-efficient-attention.md))
-- **List price.** The public price. Large customers often pay less.
+- **List price.** The public price. Large customers often pay less. ([5.2](../part-5-economics/5.2-prices.md))
 - **LiteLLM.** A free gateway that firms run themselves. ([4.4.4](../part-4-companies/profiles/04-agents-gateways-local.md))
 - **llama.cpp.** The open engine for private computers. ([3.7](../part-3-frameworks/deep-dives/3.07-llama-cpp-local.md))
 - **LLM.** Short for large language model. ([0.1](../part-0-start-here/0.1-one-page-map.md))
@@ -225,7 +225,7 @@
 - **LM Studio.** A desktop program for local models. ([4.4.4](../part-4-companies/profiles/04-agents-gateways-local.md))
 - **Load balancer.** The program that spreads requests over servers. ([2.11](../part-2-techniques/cards/2.11-scheduling-routing.md))
 - **Load imbalance.** Some experts or servers have much more to do than others. ([2.9](../part-2-techniques/cards/2.09-moe-serving.md))
-- **Lock-in.** A high switching cost, made on purpose or not.
+- **Lock-in.** A high switching cost, made on purpose or not. ([6.1](../part-6-synthesis/6.1-value-capture.md))
 - **Logits.** The model's raw scores for all possible next tokens. ([2.15](../part-2-techniques/cards/2.15-structured-output-agents.md))
 - **LoRA.** A small add-on that changes a model's behavior without changing its weights. Many can share one model. ([4.1](../part-4-companies/4.01-market-map.md))
 - **LPU.** Groq's chip. All its memory sits on the chip itself, so it is very fast and holds little. ([3.18](../part-3-frameworks/3.18-hardware.md))
@@ -238,7 +238,7 @@
 - **Matrix multiplication.** Multiplying two tables of numbers. Most of a model's arithmetic. ([1.2](../part-1-foundations/1.2-memory-bandwidth-roofline.md))
 - **MAX.** Modular's engine. ([4.3.10](../part-4-companies/deep-dives/modular.md))
 - **MCP.** An open standard for offering tools to models, begun by Anthropic. ([3.12](../part-3-frameworks/layers/3.12-structured-output-runtimes.md))
-- **Megawatt.** The unit in which data centers are rented and built. One holds about seven NVL72 racks.
+- **Megawatt.** The unit in which data centers are rented and built. One holds about seven NVL72 racks. ([5.1](../part-5-economics/5.1-cost-per-token.md))
 - **Memory-bound.** Moving data is the limit. True for writing answers. ([1.2](../part-1-foundations/1.2-memory-bandwidth-roofline.md))
 - **Micro virtual machine.** A very small computer inside a computer with an operating system of its own. A strong wall. ([3.12](../part-3-frameworks/layers/3.12-structured-output-runtimes.md))
 - **MindIE.** Huawei's engine for its Ascend chips. ([4.4.1](../part-4-companies/profiles/01-chip-makers.md))
@@ -248,7 +248,7 @@
 - **MLIR.** A kit for building compilers. ([3.8](../part-3-frameworks/layers/3.08-compilers.md))
 - **MLPerf.** The audited contest of the industry. ([0.3](../part-0-start-here/0.3-reading-performance-claims.md))
 - **MLX.** Apple's library for models on its own chips. ([3.7](../part-3-frameworks/deep-dives/3.07-llama-cpp-local.md))
-- **Moat.** What keeps rivals from copying a business.
+- **Moat.** What keeps rivals from copying a business. ([6.1](../part-6-synthesis/6.1-value-capture.md))
 - **Model.** A very large table of numbers and the recipe for calculating with them. ([0.1](../part-0-start-here/0.1-one-page-map.md))
 - **Model router.** A program that chooses a model for each question. ([2.12](../part-2-techniques/cards/2.12-model-routing-cascades.md))
 - **Mojo.** Modular's programming language for kernels. ([4.3.10](../part-4-companies/deep-dives/modular.md))
@@ -273,7 +273,7 @@
 ### O
 
 - **Ollama.** The easiest door to local models. Runs mostly on llama.cpp. ([4.4.4](../part-4-companies/profiles/04-agents-gateways-local.md))
-- **On demand.** Chips rented by the hour or second, dearer and without a promise.
+- **On demand.** Chips rented by the hour or second, dearer and without a promise. ([5.6](../part-5-economics/5.6-build-rent-buy.md))
 - **ONNX.** An open file format for moving models between tools. ([3.8](../part-3-frameworks/layers/3.08-compilers.md))
 - **OpenAI-compatible.** Speaks the same interface as OpenAI's service, so a customer can change the seller by changing one address. ([4.1](../part-4-companies/4.01-market-map.md))
 - **OpenAI Triton.** The kernel language, to tell it from NVIDIA's server of the same name. ([3.9](../part-3-frameworks/layers/3.09-kernels.md))
@@ -281,7 +281,7 @@
 - **OpenRouter.** The largest marketplace for tokens that we know. ([4.3.16](../part-4-companies/deep-dives/openrouter.md))
 - **Open source.** Program code that anybody may read, use and change under a license. ([3.0](../part-3-frameworks/3.00-history.md))
 - **Open-weight model.** A model whose weights anybody can download. Its training data often stay secret. ([4.1](../part-4-companies/4.01-market-map.md))
-- **Operating margin.** What is left after staff, research and sales as well.
+- **Operating margin.** What is left after staff, research and sales as well. ([5.3](../part-5-economics/5.3-margins.md))
 - **Operating point.** The point on its speed-against-work curve at which a service runs. ([1.4](../part-1-foundations/1.4-batching-speed-cost.md))
 - **Operator.** One step in a model, such as multiplying two tables. ([2.1](../part-2-techniques/cards/2.01-kernels-compilers-graph.md))
 - **Outlier.** A rare, very large value that spoils rounding for its neighbors. ([2.6](../part-2-techniques/cards/2.06-quantization.md))
@@ -311,7 +311,7 @@
 - **Process node.** A generation of chip making, such as 3 nanometers. ([3.18](../part-3-frameworks/3.18-hardware.md))
 - **Prompt.** Everything that is sent to the model: the question, its instructions, and all earlier text. ([0.2](../part-0-start-here/0.2-life-of-one-request.md))
 - **Pruning.** Cutting out weights, layers or experts that matter little. ([2.13](../part-2-techniques/cards/2.13-pruning-sparsity-distillation.md))
-- **PUE.** Power of the whole hall divided by the power of the machines. 1.2 means 20% for cooling and losses.
+- **PUE.** Power of the whole hall divided by the power of the machines. 1.2 means 20% for cooling and losses. ([5.1](../part-5-economics/5.1-cost-per-token.md))
 - **Pull request.** A proposed change to a program that others check. ([3.0](../part-3-frameworks/3.00-history.md))
 - **PyTorch.** The most used open library for building and training models. ([3.8](../part-3-frameworks/layers/3.08-compilers.md))
 
@@ -336,11 +336,11 @@
 - **Recognized revenue.** Sales that were earned in the period, by the rules of accounting. ([4.6.1](../part-4-companies/case-studies/01-valuations.md))
 - **Red Hat AI Inference Server.** A paid and long-supported edition of vLLM. ([4.3.13](../part-4-companies/deep-dives/red-hat.md))
 - **Redundant experts.** Spare copies of busy experts. ([2.9](../part-2-techniques/cards/2.09-moe-serving.md))
-- **Reference design.** A finished example that a chip maker gives away.
+- **Reference design.** A finished example that a chip maker gives away. ([6.1](../part-6-synthesis/6.1-value-capture.md))
 - **Reinforcement learning.** Training by reward: good answers are strengthened. It needs a great deal of inference. ([1.5](../part-1-foundations/1.5-workloads.md))
 - **Reproducible.** Others can run the same test and get the same result. ([0.3](../part-0-start-here/0.3-reading-performance-claims.md))
 - **Reranker.** A small model that sorts search results by how well they fit. ([4.1](../part-4-companies/4.01-market-map.md))
-- **Reserved capacity.** Chips rented for months or years, cheaper and paid also when idle.
+- **Reserved capacity.** Chips rented for months or years, cheaper and paid also when idle. ([5.6](../part-5-economics/5.6-build-rent-buy.md))
 - **Retrieval.** Fetching fitting documents and putting them into the prompt. Often called RAG. ([2.3](../part-2-techniques/cards/2.03-prefix-caching.md))
 - **Reward hacking.** A model finds a way to pass the test without doing the job. ([2.16](../part-2-techniques/cards/2.16-ai-written-inference.md))
 - **ROCm.** AMD's counterpart to NVIDIA's CUDA. ([3.19.6](../part-3-frameworks/case-studies/06-rocm-amd.md))
@@ -359,7 +359,7 @@
 - **Scale-up.** Joining chips so tightly that they act as one large chip. ([2.10](../part-2-techniques/cards/2.10-parallelism-rack-scale.md))
 - **Scheduler.** The part of an engine that decides who is served in the next step. ([2.11](../part-2-techniques/cards/2.11-scheduling-routing.md))
 - **Search loop.** Write, measure, keep the best, try again. The core of every system in which AI writes kernels. ([2.16](../part-2-techniques/cards/2.16-ai-written-inference.md))
-- **Second source.** A second maker of the same part. For tokens there are dozens.
+- **Second source.** A second maker of the same part. For tokens there are dozens. ([6.1](../part-6-synthesis/6.1-value-capture.md))
 - **Seed round.** The first money from professional investors. ([4.6.1](../part-4-companies/case-studies/01-valuations.md))
 - **Service level objective.** The speed that a service promises itself. Short: SLO. ([0.3](../part-0-start-here/0.3-reading-performance-claims.md))
 - **Serving.** Running a model as a service for many users. ([1.4](../part-1-foundations/1.4-batching-speed-cost.md))
@@ -376,7 +376,7 @@
 - **Speculative edits.** Guessing that most of a file stays the same when an agent edits it. ([2.19.4](../part-2-techniques/case-studies/04-cursor-fireworks-speculative-edits.md))
 - **Speech to text.** Turning a voice into text. ([2.14](../part-2-techniques/cards/2.14-multimodal-media.md))
 - **Speed-against-work curve.** All points that a machine can reach, from fast for few to cheap for many. ([1.4](../part-1-foundations/1.4-batching-speed-cost.md))
-- **Spot.** Spare chips at a low price that can be taken back at any time.
+- **Spot.** Spare chips at a low price that can be taken back at any time. ([5.6](../part-5-economics/5.6-build-rent-buy.md))
 - **SRAM.** Very fast memory on the chip itself. Little room, high cost. ([3.18](../part-3-frameworks/3.18-hardware.md))
 - **Stable release.** A version that is meant for real use. ([3.19.5](../part-3-frameworks/case-studies/05-day-zero-support.md))
 - **State-space model.** A model that carries a fixed-size state from token to token. Mamba is one. ([2.2](../part-2-techniques/cards/2.02-efficient-attention.md))
@@ -389,7 +389,7 @@
 - **Subprocessor.** A supplier that may see a customer's data. Firms must list them. ([4.5.1](../part-4-companies/comparisons/01-baseten-fireworks-together.md))
 - **Superoptimizer.** A program that searches for the shortest program with the same result. An idea of 1987. ([2.16](../part-2-techniques/cards/2.16-ai-written-inference.md))
 - **Support contract.** Money for repairs, answers and long-lived versions of a free program. ([4.3.13](../part-4-companies/deep-dives/red-hat.md))
-- **Switching cost.** What it costs a customer to leave.
+- **Switching cost.** What it costs a customer to leave. ([6.1](../part-6-synthesis/6.1-value-capture.md))
 - **Synthetic workload.** Invented or random text. It hides effects of caching and guessing. ([0.3](../part-0-start-here/0.3-reading-performance-claims.md))
 - **System prompt.** Standing instructions that a program puts in front of every question. The same for all users, so it can be stored. ([2.3](../part-2-techniques/cards/2.03-prefix-caching.md))
 
@@ -397,7 +397,7 @@
 
 - **Tail latency.** The wait of the unluckiest few. ([0.3](../part-0-start-here/0.3-reading-performance-claims.md))
 - **Take rate.** The share of the money that a marketplace keeps. ([4.3.16](../part-4-companies/deep-dives/openrouter.md))
-- **Tape-out.** The day on which a chip design goes to the factory. A useful picture for a model release that cannot be changed.
+- **Tape-out.** The day on which a chip design goes to the factory. A useful picture for a model release that cannot be changed. ([6.1](../part-6-synthesis/6.1-value-capture.md))
 - **Teacher, student.** The large and the small model in distillation. ([2.13](../part-2-techniques/cards/2.13-pruning-sparsity-distillation.md))
 - **Temperature.** A setting for how daring the choice of the next token is. At zero the most likely one is always taken. ([2.7](../part-2-techniques/cards/2.07-speculative-decoding.md))
 - **Tensor parallelism.** Cutting each layer into slices, one for each chip. ([2.10](../part-2-techniques/cards/2.10-parallelism-rack-scale.md))
@@ -414,13 +414,13 @@
 - **Token.** A piece of a word, about four letters in English. The unit in which text is counted and billed. ([1.1](../part-1-foundations/1.1-prefill-and-decode.md))
 - **Tokenizer.** The program that cuts text into tokens and puts it together again. ([0.2](../part-0-start-here/0.2-life-of-one-request.md))
 - **Token mask.** The list of allowed and forbidden tokens for the next step, used to force a form. ([2.15](../part-2-techniques/cards/2.15-structured-output-agents.md))
-- **Token price.** What a seller asks for a million tokens, apart for new, cached and written ones.
+- **Token price.** What a seller asks for a million tokens, apart for new, cached and written ones. ([5.2](../part-5-economics/5.2-prices.md))
 - **Tokens per second per user.** How fast the text runs for one reader. ([0.3](../part-0-start-here/0.3-reading-performance-claims.md))
 - **Tool.** A program that an agent may call: search, a calculator, a terminal. ([2.15](../part-2-techniques/cards/2.15-structured-output-agents.md))
 - **Tool call.** An answer in a fixed form that asks a program to do something, for example to search. ([2.15](../part-2-techniques/cards/2.15-structured-output-agents.md))
 - **Tool-call parser.** The piece of an engine that turns the model's words into a proper order to a tool. A frequent source of errors. ([2.15](../part-2-techniques/cards/2.15-structured-output-agents.md))
 - **torch.compile.** The compiler inside PyTorch. ([3.8](../part-3-frameworks/layers/3.08-compilers.md))
-- **Total cost of ownership.** All costs of a machine over its life: price, power, space, staff, interest. Short: TCO.
+- **Total cost of ownership.** All costs of a machine over its life: price, power, space, staff, interest. Short: TCO. ([5.1](../part-5-economics/5.1-cost-per-token.md))
 - **TPU.** Google's own chip for AI. ([3.18](../part-3-frameworks/3.18-hardware.md))
 - **Trace.** A record of real requests that can be played back in a test. ([2.19.6](../part-2-techniques/case-studies/06-coding-agent-traffic.md))
 - **Training.** Making a model by showing it huge amounts of text or pictures and adjusting its weights. ([0.1](../part-0-start-here/0.1-one-page-map.md))
@@ -432,10 +432,10 @@
 
 ### U
 
-- **Unit economics.** What one unit of the product earns and costs.
+- **Unit economics.** What one unit of the product earns and costs. ([5.4](../part-5-economics/5.4-business-models.md))
 - **Unit test.** A small automatic check of one piece of code. ([2.16](../part-2-techniques/cards/2.16-ai-written-inference.md))
 - **Upstream.** The main public version of a project, as against private copies. ([3.14](../part-3-frameworks/layers/3.14-one-framework-many-chips.md))
-- **Useful life.** How many years a firm counts for a chip, usually four to six.
+- **Useful life.** How many years a firm counts for a chip, usually four to six. ([5.1](../part-5-economics/5.1-cost-per-token.md))
 
 ### S
 
@@ -443,14 +443,14 @@
 
 ### U
 
-- **Utilization.** How busy a chip is. The word has several meanings, so ask which.
+- **Utilization.** How busy a chip is. The word has several meanings, so ask which. ([5.1](../part-5-economics/5.1-cost-per-token.md))
 
 ### V
 
 - **VAE.** The part that turns the small inner picture into a real one, and back. ([2.14](../part-2-techniques/cards/2.14-multimodal-media.md))
 - **Valuation.** What investors say a firm is worth, by the price of the last shares. ([4.6.1](../part-4-companies/case-studies/01-valuations.md))
 - **Verifier.** The program that checks whether a kernel is right. ([2.16](../part-2-techniques/cards/2.16-ai-written-inference.md))
-- **Vertical integration.** One firm owning several steps of the chain.
+- **Vertical integration.** One firm owning several steps of the chain. ([6.1](../part-6-synthesis/6.1-value-capture.md))
 - **vLLM.** The most used open engine, begun at Berkeley in 2023. A foundation holds its name. ([3.1](../part-3-frameworks/deep-dives/3.01-vllm.md))
 - **Vocabulary.** The list of all tokens that a model knows, often 100,000 to 200,000. ([2.15](../part-2-techniques/cards/2.15-structured-output-agents.md))
 - **Voice agent.** A program that listens, thinks and speaks on the phone. ([1.5](../part-1-foundations/1.5-workloads.md))
@@ -471,7 +471,7 @@
 
 ### Y
 
-- **Yield.** The share of good chips. The nearest thing for a host is the share of paid hours.
+- **Yield.** The share of good chips. The nearest thing for a host is the share of paid hours. ([5.1](../part-5-economics/5.1-cost-per-token.md))
 
 ### Z
 
@@ -479,4 +479,4 @@
 
 ## Related pages
 
-- [The one-page map](../part-0-start-here/0.1-one-page-map.md) · [The life of one request](../part-0-start-here/0.2-life-of-one-request.md) · [How to read a performance claim](../part-0-start-here/0.3-reading-performance-claims.md)
+- [The one-page map](../part-0-start-here/0.1-one-page-map.md) · [The life of one request](../part-0-start-here/0.2-life-of-one-request.md) · [How to read a performance claim](../part-0-start-here/0.3-reading-performance-claims.md) · [flashcards](flashcards.md)

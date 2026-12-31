@@ -33,7 +33,7 @@ All five founders had worked together before. Their firm Pixie watched running p
 
 **Figure 2. Everything on request, nothing with a price.** Source: company release, March 2026; The Information, May 2026 (grade E); The Register, December 2026.
 
-There is no sign-up, and the documentation needs a password. The newest service, NVIDIA racks together with Cerebras wafers, is in [private preview](https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845). General sale is planned for early 2027.
+There is no sign-up, and the documentation needs a password. The newest service, NVIDIA racks together with Cerebras wafers, was in [private preview](https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845) at the end of 2026. The firm planned general sale for early 2027.
 
 ## Software stack
 

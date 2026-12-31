@@ -171,9 +171,9 @@ Revenue always states its type, date and speaker. Reported deals are not called 
 | 2 | Optimization techniques ★ | 40 of 40 | 81,700 |
 | 3 | Frameworks and software systems ★ | 25 of 25 | 60,000 |
 | 4 | Company landscape ★ | 41 of 41 | 66,700 |
-| 5 | Economics | 0 of 6 | 7,800 |
-| 6 | Synthesis | 0 of 5 | 7,000 |
-| Reference | Glossary, papers, timeline, conversation guide | 0 of 6 | |
+| 5 | Economics | 6 of 6 | 7,800 |
+| 6 | Synthesis | 5 of 5 | 7,000 |
+| Reference | Glossary, papers, timeline, conversation guide | 6 of 6 | |
 <!-- nav:end -->
 
 ★ marks the three priority parts, about 87% of all words.

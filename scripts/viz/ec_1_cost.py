@@ -24,7 +24,7 @@ Z.grid("svg/cost-use.svg", "\"Use\" has five meanings, and the one that counts i
 
 # a million tokens
 M = {r["way"]: r for r in calc("cost_for_a_million.csv")}; keys = (("written", "Written text"), ("new", "New text"), ("stored", "Stored text")); W = [("by machine time, always full", C.MEMORY, "o"), ("by machine time, 50% use", C.MONEY, "s"), ("DeepSeek's price, cheap hours", C.INK, "D")]
-Z.dots("charts/cost-million.svg", "At half use the cost is a tenth to a half of the maker's price", "Dollars for a million tokens of DeepSeek V4.1 Flash. Each step to the right is ten times as much", [(n, [(float(M[w][k]), c, m, ("_" if m == "s" else "") + (f"${float(M[w][k]):.2f}" if k != "stored" else f"${float(M[w][k]):.4f}")) for w, c, m in W]) for k, n in keys],
+Z.dots("charts/cost-million.svg", "At half use the cost is a twelfth to just over half of the maker's price", "Dollars for a million tokens of DeepSeek V4.1 Flash. Each step to the right is ten times as much", [(n, [(float(M[w][k]), c, m, ("_" if m == "s" else "") + (f"${float(M[w][k]):.2f}" if k != "stored" else f"${float(M[w][k]):.2g}")) for w, c, m in W]) for k, n in keys],
        "Source: our calculation from InferenceX, 17 December 2026, scripts/calc/token_cost.py; price list of DeepSeek, December 2026.", "Dot chart on a multiplying scale. " + "; ".join(f"{n}: cost ${float(M[W[0][0]][k]):.4f} always full, ${float(M[W[1][0]][k]):.4f} at half use, price ${float(M[W[2][0]][k]):g}" for k, n in keys) + ".",
        left=.15, log=True, ticks=[.0001, .001, .01, .1, 1], fmt=lambda v: f"${v:g}", legend=[(C.MEMORY, "o", "cost, always full"), (C.MONEY, "s", "cost, half of the time in use"), (C.INK, "D", "maker's price in cheap hours")])
 

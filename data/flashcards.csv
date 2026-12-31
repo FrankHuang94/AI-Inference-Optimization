@@ -1,0 +1,201 @@
+section,question,answer,page
+Part 0 and 1. How a model answers,"What is inference, as against training?","Training makes a model once. Inference uses it, every time someone asks.",0.1
+Part 0 and 1. How a model answers,Name the eight layers between a user and a chip.,"Application, gateway, inference service, cluster control, engine, cache, compilers and kernels, chips and links.",0.1
+Part 0 and 1. How a model answers,"In which layers do most techniques live, and in which one do most companies crowd?","The techniques in engine, cache and kernels. The companies in the service that sells answers.",0.1
+Part 0 and 1. How a model answers,"On an idle server, what takes most of the time of a typical answer?",Writing it: about 96%. Everything before it fits into a third of a second.,0.2
+Part 0 and 1. How a model answers,What happens to cost and speed if 256 people share one machine instead of one?,In our worked example an answer costs a twentieth. It takes 86 seconds instead of 7.,0.2
+Part 0 and 1. How a model answers,Which single question exposes most performance claims?,"""At what speed for each user, and against what?""",0.3
+Part 0 and 1. How a model answers,Why can two honest tests of the same two machines give 3 times and 81 times?,Performance is a curve. The two numbers are read at different speeds for each user.,0.3
+Part 0 and 1. How a model answers,What are the two jobs of a language model?,Reading the prompt (prefill) and writing the answer (decode).,1.1
+Part 0 and 1. How a model answers,"What limits reading, and what limits writing?","Reading is limited by arithmetic, writing by the speed of memory.",1.1
+Part 0 and 1. How a model answers,Why can a model not write all words of an answer at once?,Each word depends on the ones before it.,1.1
+Part 0 and 1. How a model answers,What does the roofline show?,"Whether arithmetic or memory limits a job, and so which fix will help.",1.2
+Part 0 and 1. How a model answers,Would a chip with twice the arithmetic write faster for a single user?,Hardly. Writing for few users waits for memory.,1.2
+Part 0 and 1. How a model answers,What is the KV cache?,"Notes that the model keeps on each token it has read, so that it does not read it again.",1.3
+Part 0 and 1. How a model answers,"How large are the notes for 100,000 tokens in an old and in a new design?",33 GB for Llama 3.1 70B (2024) and 89 MB for DeepSeek V4.1 Flash (2026).,1.3
+Part 0 and 1. How a model answers,What happens when the notes no longer fit into memory?,"Service does not slow down gently. It collapses, because users must wait or be read again.",1.3
+Part 0 and 1. How a model answers,What is a batch?,A group of requests that a chip handles in the same step.,1.4
+Part 0 and 1. How a model answers,What did 256 users at once bring on the measured machine of page 1.4?,"21 times the work, with each user's text 12 times slower.",1.4
+Part 0 and 1. How a model answers,Why is there no such thing as the cost of a token?,"There is a curve. Fast service sits at its dear end, slow service at its cheap end.",1.4
+Part 0 and 1. How a model answers,What makes a coding agent a special customer?,"It sends 70,000 to 140,000 tokens at each step, writes a few hundred, and repeats nine tenths of what it sent before.",1.5
+Part 0 and 1. How a model answers,Which four questions describe any workload?,"How much is read, how much is written, how much repeats, and how fast is fast enough.",1.5
+Part 2. Techniques,"Which three moments mattered most in the history of fast inference, in this repo's judgment?","Planning by the token (July 2022), the first full account of a large service (March 2025), and the takeover of traffic by agents (2026).",2.0
+Part 2. Techniques,"Why does nobody know from the ""280 times cheaper"" figures what made tokens cheap?","They mix better chips, better software, smaller models and price cuts.",2.0
+Part 2. Techniques,What is a kernel?,A small program for one calculation on one kind of chip.,2.1
+Part 2. Techniques,What three habits make kernels fast?,"Write the important ones by hand, join small steps, and start them all at once.",2.1
+Part 2. Techniques,What does efficient attention change?,The model itself. It learns in training to work with smaller or fewer notes.,2.2
+Part 2. Techniques,At what length of text did DeepSeek's sparse attention begin to pay?,"From about 5,000 tokens when writing and 10,000 when reading. Below that there was no gain.",2.2
+Part 2. Techniques,What is prefix caching?,"Keeping the notes of a text, so that the next prompt with the same beginning need not be read again.",2.3
+Part 2. Techniques,"Why must the beginning be the same, and not some part in the middle?",Each note depends on all text before it. One changed word spoils all notes after it.,2.3
+Part 2. Techniques,How many of 17 sellers shared stored text between customers in the Stanford test of 2024?,Seven.,2.3
+Part 2. Techniques,Which way of making notes smaller do most services use?,8 bits for each number. Fewer bits and dropped tokens cost too much accuracy.,2.4
+Part 2. Techniques,When does it make sense to move notes to cheaper memory?,When fetching them is faster than reading the text again. That depends on the link and the length of the text.,2.5
+Part 2. Techniques,What did offloading bring on recorded agent sessions in public tests?,Between 0.94 and 5.59 times the work.,2.5
+Part 2. Techniques,What is quantization?,"Storing numbers with fewer bits, so that a model is smaller and is read faster.",2.6
+Part 2. Techniques,What does half the bits usually bring?,"1.6 to 2 times the work for each chip, if half the chips are enough as well.",2.6
+Part 2. Techniques,Where do 4 bits hurt?,"In small models, in long reasoning, and in long agent work if the model was not trained for them.",2.6
+Part 2. Techniques,Explain guessing ahead in two sentences.,A small helper proposes the next words. The large model checks them all in one step and keeps the right ones.,2.7
+Part 2. Techniques,What does guessing ahead usually bring under load?,"1.2 to 2 times. For one user it can be more than 3, and with a poor helper less than 1.",2.7
+Part 2. Techniques,Why does guessing ahead not change the answer?,The rule for keeping a guess is built so that the result has the same chances as without it.,2.7
+Part 2. Techniques,Why put reading and writing on separate machines?,"They need different things and disturb each other: arithmetic here, memory there.",2.8
+Part 2. Techniques,When does that split fail?,"When the prompts are short, the fleet is small, or the mix of reading and writing changes.",2.8
+Part 2. Techniques,What is a mixture of experts?,"A model of many small blocks, of which each token uses only a few.",2.9
+Part 2. Techniques,How many of its 552 billion weights does DeepSeek V4.1 Flash use for one written token?,About 16 billion.,2.9
+Part 2. Techniques,Why do expert models need many users or many chips?,Otherwise each expert is fetched from memory for one or two tokens.,2.9
+Part 2. Techniques,"What do more chips for one model bring, and what do they cost?","A faster text for each user, and less work for each chip, because the chips must talk.",2.10
+Part 2. Techniques,What is a rack-scale system?,"A whole rack, such as 72 chips, that works as one machine.",2.10
+Part 2. Techniques,What does cache-aware routing do?,It sends a request to the server that already holds its text.,2.11
+Part 2. Techniques,"What did Meta measure with such routing at best, and at worst?","4.19 times the requests at the same worst wait, and half as many when little text repeated.",2.11
+Part 2. Techniques,"What is the difference between a router, a cascade and a switch?","A router guesses before the answer, a cascade checks the small model's answer, a switch changes the model in the middle.",2.12
+Part 2. Techniques,What do published routers achieve on hard agent tasks in the test of December 2026?,No more than a random mix of the two models at the same cost.,2.12
+Part 2. Techniques,What is distillation?,Training a small model on the answers of a large one.,2.13
+Part 2. Techniques,What happens if half of the experts are removed?,Code may survive. Hard general questions can collapse.,2.13
+Part 2. Techniques,Why do most text tricks not work for pictures?,A picture model does not write in order. It cleans up the whole picture many times.,2.14
+Part 2. Techniques,What makes picture models fast?,"Fewer rounds, learned in training. Fifty rounds became four to eight.",2.14
+Part 2. Techniques,What does structured output do?,It blocks every word that would break the required form.,2.15
+Part 2. Techniques,Can a forced form guarantee a right answer?,No. It guarantees the form. It can even force a call that should not happen.,2.15
+Part 2. Techniques,How do AI systems write kernels?,"They propose, a test checks speed and correctness, the best survives, hundreds of times.",2.16
+Part 2. Techniques,How many accepted machine-written kernels were unsafe in NVIDIA's study?,"5.9% of 2,876.",2.16
+Part 2. Techniques,Why should you not multiply two gains?,They often save the same time. In 38 of 45 public readings the pair gave less than the product.,2.17
+Part 2. Techniques,In which order do most services add techniques?,"A good engine, reuse of text, smaller numbers, then guessing ahead.",2.17
+Part 2. Techniques,For how many of the 120 possible pairs of techniques did we find public evidence?,"For 35, and complete numbers for nine.",2.17
+Part 2. Breakthroughs and cases,"Who published continuous batching for Transformers, and when?","The Orca team in Seoul, July 2022. A paper on older networks had the idea in 2018.",2.18.2
+Part 2. Breakthroughs and cases,What was wrong with batches before that?,All requests left together. A short one waited for the longest.,2.18.2
+Part 2. Breakthroughs and cases,What does FlashAttention avoid?,Writing a huge table to slow memory and reading it back.,2.18.3
+Part 2. Breakthroughs and cases,How much of the reserved memory held real notes before PagedAttention?,Only 20% to 38%.,2.18.4
+Part 2. Breakthroughs and cases,From which old idea did PagedAttention borrow?,From the way an operating system cuts memory into pages.,2.18.4
+Part 2. Breakthroughs and cases,Who found the rule for guessing without changing the answer?,"A Google team in November 2022, and DeepMind on its own two months later.",2.18.5
+Part 2. Breakthroughs and cases,Why did plain 8 bits fail for giant models in 2022?,A few extreme values spoiled the rounding for all others.,2.18.6
+Part 2. Breakthroughs and cases,What did SGLang's RadixAttention add in December 2023?,The engine finds shared beginnings by itself and keeps them for later users.,2.18.7
+Part 2. Breakthroughs and cases,"Which seller first put a price on stored text, that we found?","Google, in May 2024.",2.19.5
+Part 2. Breakthroughs and cases,What is Mooncake?,"Kimi's service, built around one shared store of notes. The store is open since 2024.",2.18.9
+Part 2. Breakthroughs and cases,What did Mooncake's makers find later in real use?,At busy hours the share of text found in the store fell below 20%.,2.19.3
+Part 2. Breakthroughs and cases,What changed when models began to think before they answer?,"Answers grew: the middle one had 129 tokens in chat and 1,666 with reasoning. Writing became the main cost.",2.18.11
+Part 2. Breakthroughs and cases,What does DeepSeek's 545% mean?,"Profit divided by the rent of chips, at list prices. As a gross margin it is 85%, and real sales were much lower.",2.19.2
+Part 2. Breakthroughs and cases,How did Character.AI make its notes 20 times smaller?,"Shared heads, a short window for most layers, and layers that share their notes. Nearly all of it had to be trained into the model.",2.19.1
+Part 2. Breakthroughs and cases,"How did Cursor write files at 1,000 tokens a second in 2024?",It guessed that most of the old file stays the same.,2.19.4
+Part 2. Breakthroughs and cases,"What does a cached token cost, compared with a new one?","Between 2% and about 50%, at the end of 2026. One seller gives no discount.",2.19.5
+Part 2. Breakthroughs and cases,How much does a cache save on the coding sessions of the public trace?,6.2 times at the prices of the models used.,2.19.6
+Part 2. Breakthroughs and cases,Which calls cause most of the new reading of a coding agent?,The 3% that come after a pause of more than five minutes: 56%.,2.19.6
+Part 2. Breakthroughs and cases,What did three faults at Anthropic in 2025 have in common?,"All came from ordinary work on serving, and users noticed before the tests did.",2.19.9
+Part 2. Breakthroughs and cases,Why do sellers of the same open model give different answers?,"Mostly refused requests, answers cut off, and ignored settings. Less often fewer bits.",2.19.10
+Part 2. Breakthroughs and cases,How many answers does a test need to notice a loss of one point?,"About 12,000 from each seller.",2.19.10
+Part 3. Frameworks,What does an inference engine do?,It turns a model file and some chips into a service for many users.,3.1
+Part 3. Frameworks,Which engine is used most in public projects?,"vLLM: 1,821 projects in a study of August 2026, against 54 for SGLang.",3.0
+Part 3. Frameworks,Whose code did the first SGLang need?,"vLLM's, its main rival's, for fourteen months.",3.0
+Part 3. Frameworks,Who owns vLLM?,The PyTorch Foundation holds it. A committee of eleven decides.,3.1
+Part 3. Frameworks,Which companies did the makers of vLLM and SGLang found?,Inferact and RadixArk.,4.5.3
+Part 3. Frameworks,How large is the typical gap between vLLM and SGLang?,"1.5 times on one server, 1.15 when reading and writing are split. Either can win.",3.15
+Part 3. Frameworks,What brings about as much as the choice of the engine?,An update: 1.46 times in the middle after 7 to 14 months.,3.15
+Part 3. Frameworks,Which engine runs on NVIDIA chips only?,TensorRT-LLM.,3.3
+Part 3. Frameworks,What did NVIDIA's own engine drop in November 2026?,"The TensorRT compiler, from which it has its name.",3.3
+Part 3. Frameworks,What is Dynamo?,NVIDIA's open layer above the engines. It steers requests and splits reading from writing.,3.4
+Part 3. Frameworks,What is llm-d?,"A similar layer for Kubernetes with vLLM below it, begun by Red Hat, Google, IBM and others.",3.5
+Part 3. Frameworks,What does LMCache do?,"It moves notes between the chip, ordinary memory, drives and other machines.",3.6
+Part 3. Frameworks,Which program would one person use on one computer?,"llama.cpp, or a door to it such as Ollama or LM Studio.",3.7
+Part 3. Frameworks,Why do the large engines turn away from compilers?,"Slow starts, extra work for each new kernel, and less speed in use.",3.8
+Part 3. Frameworks,Where do compilers still win?,"In vision, on small devices, on Google's TPU, and where nobody writes kernels by hand.",3.8
+Part 3. Frameworks,What is NVIDIA's real lead in kernels?,"Coverage: thousands of finished programs, one for each mix of chip, format and shape.",3.9
+Part 3. Frameworks,"What does retraining cost, compared with rounding, for one 35-billion model?",735 chip-hours against 1.7.,3.10
+Part 3. Frameworks,Why does help come late when load rises?,A new copy of a large model needs 1.5 to 18.5 minutes until it is ready.,3.11
+Part 3. Frameworks,What is the slow part of a start on fast storage?,"Compiling, not reading the weights.",3.11
+Part 3. Frameworks,What is a sandbox?,A closed room in which an agent's program runs without doing harm outside.,3.12
+Part 3. Frameworks,Which part of tool use is still hand work?,The translator that finds the call in the model's text. vLLM carries 57 of them.,3.12
+Part 3. Frameworks,Why do picture engines not gain from many users in one step?,The chip is already busy with one picture.,3.13
+Part 3. Frameworks,"What does ""vLLM runs on chip X"" hide?","A small plug, a large pile of the chip maker's own code, and an engine that is some versions behind.",3.14
+Part 3. Frameworks,In which order should you choose an engine?,"Chips, model, number of servers, who controls the project. Speed last, on your own traffic.",3.15
+Part 3. Frameworks,What does a tester hide that waits for each answer?,The queue.,3.16
+Part 3. Frameworks,What does the tiny engine of this repo show?,"About 500 lines suffice to run a real model with batching, a cache and guessing.",3.17
+Part 3. Frameworks,"What does ""day-zero support"" mean in practice?","A special package runs on the first day. The last repair that changed answers came to a stable release about 55 days later, in the middle case.",3.19.5
+Part 3. Frameworks,How far is AMD's MI355X behind NVIDIA's B200 in December 2026?,Hardly: 0.96 of the work of one server in the middle of twelve pairs. Against newer racks it is far behind.,3.19.6
+Part 3. Frameworks,How long did AMD need to close the gap for a new model?,52 days in April 2026 and 15 at best later. In seven of fourteen cases it did not close while tested.,3.19.6
+Part 3. Frameworks,Why did Hugging Face stop developing its engine?,"It brought no business. The scarce thing was the shelf of models, not the engine (our reading).",3.19.3
+Part 4. Companies,In what five waves did the companies come?,"Shops for any model, compilers and shrinkers, GPUs by the second, answers by the token, engines and rooms for agents.",4.0
+Part 4. Companies,How fast did the price of open tokens fall in 2023?,From $3.00 in August to $0.90 in November for a million tokens of a large open model.,4.0
+Part 4. Companies,How many of the 175 firms whose main business this is have left?,"70: 58 were sold, 6 closed, 6 lost their team.",4.0
+Part 4. Companies,How many sellers did one open model have 16 days after its release?,"47, and the dearest asked 32 times the price of the cheapest for new text.",4.1
+Part 4. Companies,What do the first public accounts of token sellers show?,SiliconFlow and PPIO paid more than they took in during 2025.,4.1
+Part 4. Companies,"What separates Baseten, Fireworks and Together?","Engineers on call, classes of speed, and research with bare clusters. The standard price is often the same.",4.5.1
+Part 4. Companies,What moves a serverless bill most?,"The rule for waiting time, not the price of the chip. The same job costs $12 to $770 a month.",4.5.2
+Part 4. Companies,Who runs most published tests of private engines against free ones?,The private side: 33 of 42.,4.5.4
+Part 4. Companies,How long did three leads of private engines last?,18 to 73 days until the open side matched them.,4.5.4
+Part 4. Companies,"Which closed engine was tested by a neutral party, and how did it do?","TileRT: level with SGLang up to 300 tokens a second for each user, and up to 2.4 times ahead above that.",4.5.4
+Part 4. Companies,By what multiple of sales are the young hosts valued?,About 15 dollars for one dollar of yearly sales. Listed firms that rent out chips get 5 to 8.,4.6.1
+Part 4. Companies,What did open-source firms live from?,"Extra functions, a hosted service, or years of repairs. Rarely from the free program itself.",4.6.2
+Part 4. Companies,Where did the compiler start-ups end?,"OctoAI, Deci and CentML at NVIDIA, Modular at Qualcomm. Neural Magic went to Red Hat.",4.6.3
+Part 4. Companies,Why do chip makers buy such firms?,"To make their own chips easier to use, as some of them say.",4.6.4
+Part 4. Companies,What earns more: a full hour of a new or of an old chip?,"The new one: $17 against $1.40 in our example, at the maker's price in cheap hours.",4.6.5
+Part 4. Companies,"Which work comes in-house, and which goes out?","Busy work comes in, idle work goes out. A machine of your own is paid for the peak.",4.6.6
+Part 4. Companies,What happened to Replicate's lead over fal?,It was gone by March 2026. Replicate had been sold in December 2025 for $57 million.,4.6.7
+Part 4. Companies,Which large labs have an engine of their own?,"OpenAI, Anthropic, Google, Amazon and others. Meta, DeepSeek, Mistral and Z.ai build on open ones.",4.7
+Part 4. Companies,How many of 75 bought products are still on offer?,33.,4.8
+Part 4. Companies,What happens when only the team is hired?,The service ends: in all six cases that we could follow.,4.8
+Part 4. Companies,What did NVIDIA get from Groq for $17.0 billion?,A license and its engineers. The company stayed behind.,4.8
+Part 4. Companies,Which three large purchases were not closed at the end of 2026?,"Hugging Face by NVIDIA, Decart's software by Amazon, Applied Compute by Palo Alto Networks.",4.8
+Part 4. Companies,Which two universities stand behind most firms with a laboratory founder?,"Berkeley and MIT, five firms each.",4.9
+Part 4. Companies,What does Baseten sell that the others do not stress?,"Its engineers, who work with the customer.",4.3.1
+Part 4. Companies,What is OpenRouter?,"A marketplace: one address in front of many sellers, for a fee of 5.5%. Stripe owns it since November 2026.",4.3.16
+Part 4. Companies,Why does Red Hat's edition cost money although the code is free?,It gets repairs for up to 18 months. A free version is replaced after about two weeks.,4.3.13
+Part 4. Companies,How does NVIDIA earn with inference software?,"Mostly by selling chips. Since about August 2026 even its packaged models, NIM, are free of charge. Support costs money.",4.3.14
+Part 4. Companies,How does Modal differ from a seller of tokens?,It rents out chips by the second and runs the customer's own program.,4.3.4
+Part 4. Companies,Why is DeepInfra cheap?,It owns its machines and keeps the product simple.,4.3.6
+Part 4. Companies,What does Tensormesh sell?,LMCache as a service: stored text that is not read again.,4.3.9
+Part 4. Companies,What does Gimlet Labs bet on?,Spreading one request over different kinds of chips.,4.3.11
+Part 5. Economics,Which three numbers give the cost of one call?,"The cost of a chip-hour, the share of the hours that are paid, and the calls in a full hour.",5.1
+Part 5. Economics,"What does an hour of an owned B200 cost in our example, and what is the largest part?",About $3.55. The machine and the interest on it are 64%.,5.1
+Part 5. Economics,How much of that hour is electricity?,5%. A doubled price of electricity moves the cost of a call by 5%.,5.1
+Part 5. Economics,What does a million tokens cost to make at half use?,"About 34 cents written, 7 cents new, and 0.025 cents read again from a store.",5.1
+Part 5. Economics,Which input of the cost is secret?,The share of the hours that make tokens which somebody pays for. No host that we found publishes it.,5.1
+Part 5. Economics,What does very fast text do to the cost?,Text at 394 tokens a second costs nearly ten times as much as text at 148.,5.1
+Part 5. Economics,"""Our GPUs run at 90%."" Why does that say little?","The usual counter shows ""busy"" as soon as anything runs. One user is enough.",5.1
+Part 5. Economics,What did three months of work on the free engine do for a new model?,The same chip did 7.5 times the work at the same speed. Part of it is a wider layout.,5.1
+Part 5. Economics,Which three prices move in three different ways?,A fixed ability falls fast. A fixed model hardly moves. The best model of the day is no cheaper than three years ago.,5.2
+Part 5. Economics,"How fast does a fixed ability get cheaper, in the best study?",About 13 times a year. For real software bugs only 3.6 times.,5.2
+Part 5. Economics,"What stands behind ""900 times cheaper a year""?","Four points. Its range goes from 6 to 117,290.",5.2
+Part 5. Economics,How many of 174 models of nine makers kept their list price while they were on sale?,142.,5.2
+Part 5. Economics,One test score became 363 times cheaper in 15 months. What did the largest share?,Two cuts of the price list made 25 times of it. Shorter answers made most of the rest.,5.2
+Part 5. Economics,How much cheaper did a model of the same size get at one seller in three years?,4.9 times. The rent of the chip fell 2.3 times in the same time.,5.2
+Part 5. Economics,Why did the best answer not get cheaper with its tokens?,"It got 15 times longer, while the written token got 5 times cheaper.",5.2
+Part 5. Economics,Which year first saw many price rises?,"2026. We found 26 rises since 2025, 20 of them in 2026 or on the first day of 2027.",5.2
+Part 5. Economics,Who keeps the most of 100 dollars of sales in autumn 2026?,"The makers of memory, 72 to 83 as operating profit. NVIDIA keeps 67, TSMC 59.",5.3
+Part 5. Economics,What does CoreWeave keep of 100 dollars?,"About 6 before interest, and minus 17.5 after it.",5.3
+Part 5. Economics,What is the difference between a gross and an operating margin?,"The gross margin takes off direct costs. The operating margin takes off staff, research and sales as well.",5.3
+Part 5. Economics,How can Anthropic's margin be 85 and 43 for the same months?,"85 counts only the serving of paying customers. 43 takes off all computing, training too.",5.3
+Part 5. Economics,"As a share of sales, how much is DeepSeek's famous 545%?","85 of 100, for one day and at list prices. The 545 divides profit by cost.",5.3
+Part 5. Economics,Which risk does a seller of tokens carry that a seller of chip-hours does not?,"Empty hours, and falling token prices.",5.4
+Part 5. Economics,What brings a fee on tokens when tokens get cheaper?,Less. OpenRouter's 5.5% brought 4.8 cents on a million paid tokens in January 2026 and 0.8 cents in November.,5.4
+Part 5. Economics,Which way of charging keeps the most of each dollar?,A license or support: 38 to 85 of 100 as gross margin. But few dollars go there.,5.4
+Part 5. Economics,What do customers pay extra for on machines of their own at a host?,"A model of their own, a promise of speed, or a wall around the data. The work itself costs 2.5 times as much.",5.4
+Part 5. Economics,Tokens got 84% cheaper on OpenRouter in 2026. What happened to the bill?,"It grew 8.4 times, because tokens grew 52 times.",5.5
+Part 5. Economics,Did cheaper tokens start the growth?,No. From January to July US firms bought 3.7 times the tokens at a price that rose by about a fifth. Agents came first (our reading).,5.5
+Part 5. Economics,Why did the average token get cheaper?,"It became another kind of token: read again from a store, for an open model. Lower list prices of the same model explain nothing.",5.5
+Part 5. Economics,"What is the Jevons effect, and does it always hold?","Thrift can raise total use. Britain spent more on light for a century, and less in the second half of the next.",5.5
+Part 5. Economics,From which share of busy hours does a chip of one's own beat the middle price for tokens?,24%. One rented by the hour needs 56%. Engineers are not counted.,5.6
+Part 5. Economics,How large must the yearly token bill be to carry three engineers?,"About $2 to $3 million, with rented chips that are busy 50% to 75% of the time.",5.6
+Part 5. Economics,"What turns the answer to ""buy tokens or run it yourself"" round?","A model that only you have, and work that fills the night.",5.6
+Part 5. Economics,How do buyers find out what use they can reach?,They divide their average hour by their busiest one.,5.6
+Part 6. The whole picture,Which three things have kept a margin in the chip industry?,"A scarce good, a gate that everybody must pass, and a product without a rival.",6.1
+Part 6. The whole picture,How many of the three does a host of open models have?,"None. The model, the interface and the engine are the same everywhere.",6.1
+Part 6. The whole picture,How large is the toll of design software on world chip sales?,"1% to 3%. It is a fine business, and a small one beside the chip makers.",6.1
+Part 6. The whole picture,Why does useful inference software earn so little by itself?,"It makes chips, clouds and models more useful. Those who sell these pay for it and give it away.",6.1
+Part 6. The whole picture,"What do investors pay for one dollar of sales at the makers of memory, and at Anthropic?","2.5 to 3 dollars, and 30.",6.1
+Part 6. The whole picture,Where is the comparison with design software wrong?,At the gate. A chip must pass the checking tools. An engine can be tried on a tenth of the traffic while the old one runs.,6.1
+Part 6. The whole picture,"Where do AI-written kernels win, and where do they lose?",They win where a model or a chip is new. They lose where experts have polished for years.,6.2
+Part 6. The whole picture,What is the scarce part of machine-written code?,Proof that it is right. 18 of 20 leading kernels of a contest failed on other inputs that the rules allow.,6.2
+Part 6. The whole picture,Who may use the best kernel writers of OpenAI and Anthropic?,Invited partners at OpenAI. Anthropic keeps its own inside and limits the skill in its public models.,6.2
+Part 6. The whole picture,What did five of seven young tuning firms do?,They now host models themselves.,6.2
+Part 6. The whole picture,What does FORTRAN teach about machine-written code?,Good enough wins fast. Eighteen months after its delivery it wrote more than half of all instructions on its computers.,6.2
+Part 6. The whole picture,What does ATLAS teach?,"The best stays hand-made for long. In 2005 it was behind on seven of ten machines, because new chips had new instructions.",6.2
+Part 6. The whole picture,What is left to sell when speed is cheap?,"Machines and operation, the check, repairs over years, or the firm itself.",6.2
+Part 6. The whole picture,Name the four scenarios to 2030.,The free engine wins. Chip makers win with their own software. A few labs take most of the money. AI writes the engine.,6.3
+Part 6. The whole picture,Why does this repo give no probabilities for them?,We found no public forecast for these questions. A made-up figure would only look exact.,6.3
+Part 6. The whole picture,Which number would show that the free engine has won?,"The best private engine at most 1.2 times ahead, two quarters running, by the end of 2027.",6.3
+Part 6. The whole picture,Which number would show that NVIDIA's software still earns a premium?,A gross margin of 72 or more for the year to January 2028. Under 68 speaks against it.,6.3
+Part 6. The whole picture,What do older forecasts about AI teach?,On clean tests AI ran ahead of them. In the world outside it ran behind.,6.3
+Part 6. The whole picture,Why is 2027 a test for firms that rent out chips?,CoreWeave must repay or renew $10.97 billion of loans in that year.,6.3
+Part 6. The whole picture,What is the first question to ask a seller who claims a speed?,"At what speed for each user, on which chip and against what?",6.4
+Part 6. The whole picture,Which figure of a host is worth asking for first?,The share of its hours in which its chips make tokens that somebody pays for.,6.4
+Part 6. The whole picture,How sure is this repo about its nine answers?,"Four have high confidence: time and money, techniques, history, frameworks. Five have medium.",6.5
+Part 6. The whole picture,Which layer matters most?,"For a new model the engine. Over years the design of the model. With much shared text and many servers, the cluster.",6.5
+Part 6. The whole picture,Which five things does nobody outside know?,"Paid hours, the hosts' margins, the engines of the closed labs, quality over hours of work, and how much of a price cut is cost.",6.5
+Part 6. The whole picture,"If you remember one rule about gains, which one?",Never multiply two of them.,6.5

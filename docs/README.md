@@ -158,39 +158,39 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 5. Economics
 
-0 of 6 pages written.
+6 of 6 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
-| 5.1 | Cost per token from first principles | planned | 10 |
-| 5.2 | Prices over time | planned | 10 |
-| 5.3 | Where the margin goes | planned | 10 |
-| 5.4 | Business models | planned | 10 |
-| 5.5 | Demand | planned | 10 |
-| 5.6 | Build, rent or buy an API | planned | 10 |
+| 5.1 | [Cost per token from first principles](../docs/part-5-economics/5.1-cost-per-token.md) | draft | 10 |
+| 5.2 | [Prices over time](../docs/part-5-economics/5.2-prices.md) | draft | 10 |
+| 5.3 | [Where the margin goes](../docs/part-5-economics/5.3-margins.md) | draft | 10 |
+| 5.4 | [Business models](../docs/part-5-economics/5.4-business-models.md) | draft | 10 |
+| 5.5 | [Demand](../docs/part-5-economics/5.5-demand.md) | draft | 10 |
+| 5.6 | [Build, rent or buy an API](../docs/part-5-economics/5.6-build-rent-buy.md) | draft | 10 |
 
 ### Part 6. Synthesis
 
-0 of 5 pages written.
+5 of 5 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
-| 6.1 | Which layer captures value? | planned | 10 |
-| 6.2 | What AI-written optimization changes | planned | 10 |
-| 6.3 | Scenarios to 2030 | planned | 10 |
-| 6.4 | One hundred diligence questions | planned | 10 |
-| 6.5 | The nine answers on one page | planned | 10 |
+| 6.1 | [Which layer captures value?](../docs/part-6-synthesis/6.1-value-capture.md) | draft | 10 |
+| 6.2 | [What AI-written optimization changes](../docs/part-6-synthesis/6.2-ai-written-optimization.md) | draft | 10 |
+| 6.3 | [Scenarios to 2030](../docs/part-6-synthesis/6.3-scenarios.md) | draft | 10 |
+| 6.4 | [One hundred diligence questions](../docs/part-6-synthesis/6.4-diligence-questions.md) | draft | 10 |
+| 6.5 | [The nine answers on one page](../docs/part-6-synthesis/6.5-nine-answers.md) | draft | 10 |
 
 ### Reference
 
-0 of 6 pages written.
+6 of 6 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
-| R.1 | Glossary | planned | 10 |
-| R.2 | Sixty key papers | planned | 10 |
-| R.3 | Master timeline | planned | 10 |
-| R.4 | Conversation guide | planned | 10 |
-| R.5 | Fast path | planned | 10 |
-| R.6 | Flashcards | planned | 10 |
+| R.1 | [Glossary](../docs/reference/glossary.md) | draft | 10 |
+| R.2 | [Sixty key papers](../docs/reference/key-papers.md) | draft | 10 |
+| R.3 | [Master timeline](../docs/reference/master-timeline.md) | draft | 10 |
+| R.4 | [Conversation guide](../docs/reference/conversation-guide.md) | draft | 10 |
+| R.5 | [Fast path](../docs/reference/fast-path.md) | draft | 10 |
+| R.6 | [Flashcards](../docs/reference/flashcards.md) | draft | 10 |
 <!-- nav:end -->

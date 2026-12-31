@@ -21,7 +21,7 @@ The larger firms of the same trades have their own pages: [Modal](../deep-dives/
 
 **Offer and price.** A small computer for each session of an agent, by the second. With two processors and four gigabytes of memory it costs [$0.166 an hour](https://docs.e2b.dev/faq/calculate-sandbox-price.md). Sleeping rooms are free. There are no GPUs. A developer writes one call after a one-line installation.
 
-**Software.** Every room is a virtual machine with an operating system of its own, made with Amazon's open program Firecracker. The code is open. But since September 2026 the ready-made free version works on [one machine only](https://raw.githubusercontent.com/e2b-dev/runtime/main/self-host.md). For more there is a contract, or a team that builds the setup itself.
+**Software.** Every room is a virtual machine with an operating system of its own, made with Amazon's open program Firecracker. The code is open. But since September 2026 the ready-made free version works on [one machine only](https://raw.githubusercontent.com/e2b-dev/runtime/8ee0df39650f13925b7c083310c1f463324c3602/self-host.md). For more there is a contract, or a team that builds the setup itself.
 
 ![Three bars: months for each billion rooms started. The first billion took 39 months, the second about 4.5, the third 1.](../../assets/charts/tools-e2b.svg)
 

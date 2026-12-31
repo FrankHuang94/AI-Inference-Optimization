@@ -1,4 +1,4 @@
-"""Comparison 4.5.4: what 40 published comparisons of a private engine with an open one say. Data: data/calc/engine_comparisons.csv, engine_leads.csv."""
+"""Comparison 4.5.4: what 42 published comparisons of a private engine with an open one say. Data: data/calc/engine_comparisons.csv, engine_leads.csv."""
 import csv
 from pathlib import Path
 from statistics import median

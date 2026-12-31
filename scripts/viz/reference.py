@@ -68,19 +68,19 @@ Z.flow("svg/flashcards-boxes.svg", "A right answer moves the card on, a wrong on
        "Source: this repo, after the box method of Sebastian Leitner (1972), December 2026. The intervals are our suggestion.", note="Wrong in any box: back to Box 1. That is the whole method.")
 
 # conversation guide: three drawings for a napkin
-s = SVG(960, 372, "Three drawings that carry most conversations", "Three drawings side by side. First a falling curve: the more users share a chip, the slower the text for each and the cheaper each answer. Second two boxes, reading and writing, with notes between them. Third four steps that a dollar passes: application, host, cloud, chip maker.")
+s = SVG(960, 372, "Three drawings that carry most conversations", "Three drawings side by side. First a falling curve: the more users share a chip, the slower the text for each and the cheaper each answer. Second two boxes, reading and writing, with notes between them. Third five sellers in a chain and what is left to each of 100 dollars of its own sales: application from a loss to 58, host not published, cloud 6, chip maker 67, memory maker 72 to 83.")
 s.heading("Three drawings that carry most conversations", "They fit on a napkin")
-for i, (head, foot) in enumerate([("1. Speed against cost", "Every seller picks a point on this curve."), ("2. Two jobs and the notes between them", "Most tricks spare a job or shrink the notes."), ("3. The way of a dollar", "Ask which costs are in each margin.")]):
+for i, (head, foot) in enumerate([("1. Speed against cost", "Every seller picks a point on this curve."), ("2. Two jobs and the notes between them", "Most tricks spare a job or shrink the notes."), ("3. What is left of 100 dollars of sales", "Ask which costs are in each margin.")]):
     a = 28 + i * 306; s.rect(a, 80, 292, 236, C.SURFACE, C.GRID, 1.4); s.text(a + 14, 104, head, 13.5, bold=True); s.text(a + 14, 303, foot, 11.8, C.INK2, maxw=268)
 s.line(58, 268, 300, 268, C.INK2, 1.6, arrow=True); s.line(58, 268, 58, 122, C.INK2, 1.6, arrow=True); s.path("M70,136 C92,214 150,246 286,254", C.MONEY, 3.2)
 s.text(66, 128, "text for each user", 11.5, C.INK2); s.text(296, 284, "users on one chip", 11.5, C.INK2, anchor="end"); s.circle(80, 164, 5.5, C.MONEY); s.text(92, 168, "fast, for few, dear", 12, bold=True); s.circle(240, 251, 5.5, C.MONEY); s.text(296, 218, "slow, for many, cheap", 12, bold=True, anchor="end")
 s.box(350, 128, 116, 62, "Reading", "needs arithmetic", C.COMPUTE, size=13, body_size=11.5); s.box(494, 128, 116, 62, "Writing", "needs memory", C.MEMORY, size=13, body_size=11.5); s.box(398, 226, 164, 48, "Notes on all text", "", C.MEMORY, size=13)
 s.line(408, 192, 440, 223, C.INK2, 1.8, arrow=True); s.line(520, 223, 552, 192, C.INK2, 1.8, arrow=True); s.line(468, 159, 491, 159, C.INK2, 1.8, arrow=True)
-for j, (nm, bd) in enumerate([("Application", "sells work or a seat"), ("Host", "sells tokens"), ("Cloud", "rents out hours"), ("Chip maker", "sells machines, keeps most")]):
-    yy = 114 + j * 44; s.box(664, yy, 100, 33, nm, "", C.MONEY, size=12); s.text(774, yy + 21, bd, 11.8, C.INK2)
-    if j < 3:
-        s.line(714, yy + 34, 714, yy + 43, C.INK2, 1.6)
-s.source("Source: this repo, after pages 1.1, 1.4 and 5.3, December 2026. The curve is a sketch, not a measurement."); s.save("svg/talk-napkin.svg")
+for j, (nm, bd) in enumerate([("Application", "work: from loss to 58"), ("Host", "tokens: not published"), ("Cloud", "chip-hours: 6"), ("Chip maker", "chips: 67"), ("Memory maker", "memory: 72 to 83")]):
+    yy = 112 + j * 36; s.box(664, yy, 116, 28, nm, "", C.MONEY, size=11.5); s.text(788, yy + 18, bd, 11.5, C.INK2)
+    if j < 4:
+        s.line(718, yy + 29, 718, yy + 35, C.INK2, 1.6)
+s.source("Source: this repo, after pages 1.1, 1.4 and 5.3, December 2026. The curve is a sketch. Third drawing: operating margins of autumn 2026, the application by its own count."); s.save("svg/talk-napkin.svg")
 
 Z.grid("svg/talk-people.svg", "The same subject, five different openings", "What to open with, what to listen for, and what should worry you",
        "Grid with five rows. Engineer: open with the traffic, listen for a trade-off, worry if only one number comes. Founder: what would customers use instead, listen for what a free engine could copy, worry if the answer is a benchmark. Seller of machines: which hours are paid, listen for the length of contracts, worry if use is not defined. Buyer: what went wrong last time, listen for who noticed, worry if nobody checks the answers. Investor: which costs are in the margin, listen for a definition, worry if a run rate stands alone.",

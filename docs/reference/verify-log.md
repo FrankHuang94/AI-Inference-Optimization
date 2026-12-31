@@ -26,7 +26,7 @@ Covers the last seven company pages (4.3.10 to 4.3.16), thirty-five short profil
 | 4.4.2 | Days until a model reaches Bedrock | Our count from AWS notices and first listings elsewhere | `data/calc/bedrock_days.csv` |
 | 4.5.2 | A monthly bill at ten sellers | The job is ours, 60 seconds of loading are assumed equal for all | Said in the caption and in the script |
 | 4.5.2 | Real start times | Single runs by two outsiders; models and chips differ | "Models and chips differ" |
-| 4.5.4 | Forty comparisons | Our collection by one rule; gains of different kinds | Rule on the page; two lost pages are named |
+| 4.5.4 | 42 comparisons | Our collection by one rule; gains of different kinds | Rule on the page; two lost pages are named |
 | 4.5.4 | How long a lead lasted | Only leads with two dates | "Quick catches may be overrepresented" |
 | 4.6.1 | Value for a dollar of sales | Only five pairs rest on two statements of the company for the same month | Said below the table |
 | 4.6.2 | Share of the code by person | People without a company address are missing | "At least that large" |

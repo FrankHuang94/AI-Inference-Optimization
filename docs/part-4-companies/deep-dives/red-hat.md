@@ -87,7 +87,7 @@ Its developer page still calls Red Hat the ["largest corporate contributor"](htt
 
 ![Dots for four comparisons with NVIDIA's engine on the same card in MLPerf: 1.08 and 0.82 on the B200, 1.20 and 1.01 on the GB200.](../../assets/charts/redhat-duels.svg)
 
-**Figure 7. Ahead when all questions lie ready, behind or level when people wait.** Source: MLPerf Inference [6.0](https://raw.githubusercontent.com/mlcommons/inference_results_v6.0/main/summary_results.json) and [6.1](https://raw.githubusercontent.com/mlcommons/inference_results_v6.1/main/summary.csv), 2026, gpt-oss-120b, for each chip, our division, grade A. The number formats differ. Four more pairs with other models lie between 0.99 and 1.02, all against vLLM or an unnamed engine.
+**Figure 7. Ahead when all questions lie ready, behind or level when people wait.** Source: MLPerf Inference [6.0](https://raw.githubusercontent.com/mlcommons/inference_results_v6.0/main/summary_results.json) and [6.1](https://raw.githubusercontent.com/mlcommons/inference_results_v6.1/6623c6c8bac460c46a8768ac261bc0889c9c7f13/summary.csv), 2026, gpt-oss-120b, for each chip, our division, grade A. The number formats differ. Four more pairs with other models lie between 0.99 and 1.02, all against vLLM or an unnamed engine.
 
 Its [own post](https://www.redhat.com/en/blog/red-hat-ai-tops-mlperf-inference-v60-vllm-qwen3-vl-whisper-and-gpt-oss-120b) prints the test behind the 0.82 as "a strong result" and does not say that a rival did 22% more. The [product page](https://www.redhat.com/en/products/ai/inference) still promises "24x higher throughput compared to competitors". The footnote leads to vLLM's first post of June 2023.
 

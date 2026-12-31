@@ -91,3 +91,7 @@ profiles:                      # several short profiles on one page, one picture
   visuals: 5
   words: [1300, 3100]
   headings: ["How to read these profiles", "Related pages", "Sources"]
+reference:
+  visuals: 1
+  words: [150, 9000]
+  headings: ["The short version", "Related pages"]

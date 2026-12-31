@@ -77,7 +77,7 @@
 
 Thirteen of the 35 sell answers of open models and stand in at least one of these tests. (Cloudflare, Tenstorrent, Huawei and Ollama sell tokens, too, and stand in none.) The first three are about right answers, the last about speed.
 
-| Seller | [Math test](https://simonwillison.net/2025/Aug/15/inconsistent-performance/), August 2025: right answers with gpt-oss-120b | [Hard questions](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: points behind the best seller | Orders to tools in the right form, [2025](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md) and [late 2026](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md) | Places by time, December 2026 |
+| Seller | [Math test](https://simonwillison.net/2025/Aug/15/inconsistent-performance/), August 2025: right answers with gpt-oss-120b | [Hard questions](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: points behind the best seller | Orders to tools in the right form, [2025](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/0bc5061be1a7b5667c2ec71a546a6b1c9ff5af9a/README.md) and [late 2026](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/28399351e21dfb5ed94d509c7fb1874b1fea7d20/README.md) | Places by time, December 2026 |
 |---|---|---|---|---|
 | Groq | 26 of 30 | 2.6 to 3.2 (3 results) | 100% in 2025, right moment only 70 points | other models, see its page |
 | Cerebras | 28 of 30 | 1.8 to 26.4 (2 results) | not in it | other models, see its page |

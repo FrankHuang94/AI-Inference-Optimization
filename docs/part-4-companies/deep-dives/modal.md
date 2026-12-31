@@ -87,7 +87,7 @@ Four more outside tests, printed alike on the pages of all five hosts (`data/cal
 |---|---|---|
 | [Openbenchmarks](https://openbenchmarks.com/inference), September 2026: 600 easy questions to ten sellers of GLM-5.3-Flash (B; the site also sells its tests to vendors) | 0.57 seconds for the typical answer and 3.3 for the slowest 1%, second of ten in both; 99.3% right, none failed | 0.33 to 1.95 and 3.2 to 17 seconds; 95.5% to 99.5% right, up to 4% failed |
 | Epoch AI, December 2025, and Moonshot, November 2025 | Not in them | See the other pages |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 100%, and 76.4% | 98.0% to 99.8%, and 73.5% to 75.4%; DeepInfra not in it |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/28399351e21dfb5ed94d509c7fb1874b1fea7d20/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 100%, and 76.4% | 98.0% to 99.8%, and 73.5% to 75.4%; DeepInfra not in it |
 
 Moonshot makes these models. It gave [Baseten](https://www.baseten.co/blog/how-to-build-a-day-zero-api-for-kimi-k3/) the weights of Kimi K3 early, and [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal) call themselves its partners. In its coding test all eleven results lie within about three tasks, so their order means little.
 

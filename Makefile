@@ -1,15 +1,15 @@
 SHELL := /bin/bash
 .SHELLFLAGS := -o pipefail -c
 PY ?= python3
-VIZ := $(filter-out scripts/viz/svgkit.py scripts/viz/chartkit.py scripts/viz/palette.py scripts/viz/timeline.py scripts/viz/story_kit.py scripts/viz/engine_kit.py scripts/viz/company_kit.py,$(wildcard scripts/viz/*.py))
+VIZ := $(filter-out scripts/viz/svgkit.py scripts/viz/chartkit.py scripts/viz/palette.py scripts/viz/timeline.py scripts/viz/story_kit.py scripts/viz/engine_kit.py scripts/viz/company_kit.py scripts/viz/mini_kit.py,$(wildcard scripts/viz/*.py))
 
-.PHONY: setup check data pages links nav-check audit audit-check interactive-check offline mermaid tests visuals-check visuals interactive calc nav labs check-external
+.PHONY: setup check data pages links nav-check audit audit-check reference reference-check interactive-check offline mermaid tests visuals-check visuals interactive calc nav labs check-external
 
 setup:            ## install what the checks need
 	$(PY) -m pip install -r requirements.txt
 	npm install --no-audit --no-fund
 
-check: data pages links nav-check audit-check interactive-check tests visuals-check offline mermaid   ## everything that must pass before a push
+check: data pages links nav-check audit-check reference-check interactive-check tests visuals-check offline mermaid   ## everything that must pass before a push
 	@echo "All checks passed."
 
 data:             ## CSV files against data/schema.yml
@@ -22,6 +22,10 @@ audit:            ## rebuild the audit tables from data/audit_*.csv
 	@$(PY) scripts/build_audit.py
 audit-check:
 	@$(PY) scripts/build_audit.py --check
+reference:        ## rebuild the reference lists and page 6.4 from data/
+	@$(PY) scripts/build_reference.py
+reference-check:
+	@$(PY) scripts/build_reference.py --check
 nav-check:
 	@$(PY) scripts/build_nav.py --check
 interactive-check:
@@ -43,6 +47,8 @@ interactive:      ## rebuild the offline pages from scripts/interactive and data
 calc:             ## rebuild offline calculations
 	@$(PY) scripts/calc/deepseek_day.py > /dev/null
 	@$(PY) scripts/calc/speculation_cost.py > /dev/null
+	@$(PY) scripts/calc/token_cost.py > /dev/null
+	@$(PY) scripts/calc/one_dollar.py > /dev/null
 nav:              ## rebuild contents tables
 	@$(PY) scripts/build_nav.py
 labs:

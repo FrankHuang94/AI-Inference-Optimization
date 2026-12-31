@@ -9,7 +9,7 @@ iso = lambda s: date(*(list(map(int, s.split("-"))) + [7, 1])[:3]) if s.count("-
 
 # 1 five prices from one start
 X = calc("price_index.csv"); L = [("best model of the day, chat mix", "Best model, a token", C.INK, (8, 0)), ("rent of an H100, mostly without contract", "Rent of the chip", C.MONEY, (8, 5)), ("best model of the day, one call of an agent", "Best model, a call of an agent", C.NETWORK, (8, -2)), ("same size: dense model of 70 billion weights at DeepInfra", "Same size of model", C.COMPUTE, (8, -6)), ("same ability: MMLU of about 69% at DeepInfra", "Same ability", C.MEMORY, (8, 0))]
-fig, ax = K.figure("Five prices from the same start, five directions", "End of 2023 = 100, on a scale that multiplies", h=5.2, left=.08, right=.70, bottom=.11, top=.84)
+fig, ax = K.figure("Five prices from the same start, five directions", "End of 2023 = 100, on a scale that multiplies", h=5.2, left=.08, right=.67, bottom=.11, top=.84)
 for key, n, c, off in L:
     v = [(int(r["date"][:4]), float(r["index_first_100"])) for r in X if r["line"] == key]; assert len(v) == 4, key
     ax.plot(*zip(*v), color=c, marker="o", ms=6); ax.annotate(f"{n}: {v[-1][1]:.0f}" if v[-1][1] >= 10 else f"{n}: {v[-1][1]:.1f}", v[-1], xytext=off, textcoords="offset points", va="center", fontweight="bold", fontsize=10.8)

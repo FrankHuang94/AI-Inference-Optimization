@@ -52,7 +52,7 @@ For a small maker the sum looks different. Ampere, Nordic or d-Matrix sell far l
 
 **Figure 4. Four of seven tools lost the chips of other makers, one limited them, two kept them so far.** Source: code, documentation and releases, 2024 to 2026, grades A to E.
 
-- **Ended.** Codeplay let programs for Intel's tools run on NVIDIA and AMD chips. Intel bought it in 2022. In December 2026 an Intel project wrote: ["The plugins are no longer supported"](https://github.com/IntelPython/dpctl/commit/4a5c43e5892b40fc8f4c97cd30218e9e2c0fccde). Nexa AI promised speed "on any hardware" in January 2026. Under Qualcomm its engine ["runs only on Qualcomm Snapdragon"](https://raw.githubusercontent.com/qualcomm/GenieX/main/README.md).
+- **Ended.** Codeplay let programs for Intel's tools run on NVIDIA and AMD chips. Intel bought it in 2022. In December 2026 an Intel project wrote: ["The plugins are no longer supported"](https://github.com/IntelPython/dpctl/commit/4a5c43e5892b40fc8f4c97cd30218e9e2c0fccde). Nexa AI promised speed "on any hardware" in January 2026. Under Qualcomm its engine ["runs only on Qualcomm Snapdragon"](https://raw.githubusercontent.com/qualcomm/GenieX/d4369e786bb2a33d193b93ecca639ec48c69ee9f/README.md).
 - **Kept so far.** [Edge Impulse](https://docs.edgeimpulse.com/hardware), also bought by Qualcomm, still lists boards of a dozen makers, and Modular still serves NVIDIA and AMD. Outside these eight the planner Slurm got a new plug-in for AMD chips from NVIDIA's own people.
 
 ## Other ways to the same goal
@@ -87,5 +87,5 @@ The nearest semiconductor comparison is a chip factory that buys a design-softwa
 - [A] Filings of NVIDIA, Qualcomm and Astera Labs, 2026. Rows in `data/deals.csv`.
 - [A] Intel, project dpctl (2026-12-04). <https://github.com/IntelPython/dpctl/commit/4a5c43e5892b40fc8f4c97cd30218e9e2c0fccde>
 - [A] Huawei, CANN license. <https://raw.gitcode.com/cann/ops-nn/raw/master/LICENSE>
-- [B] Qualcomm, GenieX. <https://raw.githubusercontent.com/qualcomm/GenieX/main/README.md>
+- [B] Qualcomm, GenieX. <https://raw.githubusercontent.com/qualcomm/GenieX/d4369e786bb2a33d193b93ecca639ec48c69ee9f/README.md>
 - [E] The Next Platform (2021-08-03). Ampere and OnSpecta. <https://www.nextplatform.com/ai/2021/08/03/ampere-computing-buys-an-ai-inference-performance-leap/1640774>

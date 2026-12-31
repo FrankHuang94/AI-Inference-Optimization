@@ -91,7 +91,7 @@ Shortened from [`rocm_aiter_mla.py`](https://github.com/vllm-project/vllm/blob/c
 | The same | 16 pairs | B300: **0.70** (0.29 to 1.96) | B |
 | The same, best public setup of each | 16 models and formats | GB300 rack of 2025: **0.46** (0.08 to 1.08) | B |
 | The same | 9 models and formats. A preview; NVIDIA's software is public for two of them | Rubin rack of 2026: **0.07** (0.04 to 0.21). For those two 0.16 and 0.21 | B |
-| [MLPerf 6.1](https://raw.githubusercontent.com/mlcommons/inference_results_v6.1/main/summary.csv), September 2026 | gpt-oss-120b, AMD's own entry against the best eight-chip entry for NVIDIA's chips, no time limit | B300: 1.06. GB300: 0.92 | B |
+| [MLPerf 6.1](https://raw.githubusercontent.com/mlcommons/inference_results_v6.1/6623c6c8bac460c46a8768ac261bc0889c9c7f13/summary.csv), September 2026 | gpt-oss-120b, AMD's own entry against the best eight-chip entry for NVIDIA's chips, no time limit | B300: 1.06. GB300: 0.92 | B |
 
 ![Five rows of dots. Against a server with B200 the middle is 0.96, with B300 0.70. Against a rack with GB200 it is 0.94, with GB300 0.46, with Rubin 0.07.](../../assets/charts/amdgap-december.svg)
 

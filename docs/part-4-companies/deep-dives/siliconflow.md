@@ -2,7 +2,7 @@
 
 **Type:** company deep dive 4.3.15 · **Checked:** 2026-12-31 · **Group:** inference cloud, China · **Sources:** its draft prospectus with audited accounts, price pages and release notes, a paper with Huawei, a state institute's test, interviews · **Reading time:** 10 minutes
 
-**Why this company?** We wanted one Chinese provider among the sixteen firms, chosen on evidence. SiliconFlow is the only one of the five that we compared whose audited accounts can be opened today. The other four are PPIO, Infinigence AI, Novita AI and Approaching.AI. PPIO filed twice for the stock exchange, and both filings have lapsed. For no American seller that lives mainly from the tokens of open models did we find such a document.
+**Why this company?** We wanted one Chinese provider among the sixteen firms. SiliconFlow is the only one of the five that we compared whose audited accounts could be opened at the end of 2026. The other four are PPIO, Infinigence AI, Novita AI and Approaching.AI. PPIO filed twice for the stock exchange, and both filings have lapsed. For no American seller that lives mainly from the tokens of open models did we find such a document.
 
 ## Snapshot
 
@@ -91,7 +91,7 @@ In its worst month only 85% of the calls to one Qwen model worked. The filing pr
 |---|---|---|
 | [Artificial Analysis](https://artificialanalysis.ai/leaderboards/providers), 30 December 2026, four models; ranks are our count | Speed: 24th of 29, 21st of 22, 21st of 21, 21st of 22. Cost: **1st of 29**, 18th, 17th, 20th | B |
 | [Epoch AI](https://huggingface.co/datasets/xeophon/epoch-benchmark-sweep), December 2025: hard questions, four models, through a marketplace | 6.8 to 20.1 points behind the best seller. Some answers stopped at a length limit | B |
-| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form | 99.8% and 99.0%, near the maker | C |
+| [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/0bc5061be1a7b5667c2ec71a546a6b1c9ff5af9a/README.md), November 2025: orders to tools in the right form | 99.8% and 99.0%, near the maker | C |
 | Broken orders to tools, [.txt](https://providers.dottxt.ai/providers/siliconflow.json), 24 to 31 December 2026 | Thirteen models: from 1st of 4 and 3rd of 9 to 50th of 56, 39th of 40, last of 8 and last of 6. In the last case, a small model, 69% of the orders were broken | B |
 | [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), half an hour on 31 December 2026, DeepSeek V4.1 Flash | 10th of 71 by price, 70th by speed | B, the price A |
 | [Openbenchmarks](https://openbenchmarks.com/inference), September 2026 | Not in it | |
@@ -159,7 +159,7 @@ It owns no chips. Five suppliers took 71% of its purchases in 2025, among them A
 
 By a study that SiliconFlow paid for, three clouds served 87% of China's token market in 2025. It was fourth with 1.5%.
 
-**The attack.** On 10 December 2026 SiliconFlow [told of an attack](https://api-docs.siliconflow.cn/docs/release-notes/overview) on its Chinese site. The day of the attack is not given. Keys of some customers may have been stolen. The hole was closed on 9 December. It refunds accounts on which strange use is proven, and all older keys stop working on 1 January 2027. The international site was not touched, it says.
+**The attack.** On 10 December 2026 SiliconFlow [told of an attack](https://api-docs.siliconflow.cn/docs/release-notes/overview) on its Chinese site. The day of the attack is not given. Keys of some customers may have been stolen. The hole was closed on 9 December. It refunds accounts on which strange use is proven, and all older keys end on 1 January 2027. The international site was not touched, it says.
 
 ## Advantage test
 

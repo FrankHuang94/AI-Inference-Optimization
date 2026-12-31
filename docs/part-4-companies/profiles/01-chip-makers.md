@@ -156,7 +156,7 @@ This page covers Groq, Cerebras, SambaNova, Etched, AMD, Tenstorrent, d-Matrix a
 
 **Figure 9. The plug-in for a foreign engine gets more work than Huawei's own engine.** Source: main branches on GitHub, January to December 2026, our count, grade A. MindIE's home is another site, so its count may be too low.
 
-**Outside evidence.** None that is neutral. Engineers of JD.com got [1.2 to 1.7 times](https://arxiv.org/abs/2510.14686) MindIE's work from the same chips with their own engine (grade B, old versions). DeepSeek [writes](https://raw.githubusercontent.com/deepseek-ai/DeepInfer/main/doc/inference_deployment_qa.md) that at its night price one Ascend 950DT earns $17.6 an hour and one NVIDIA SM100 $47.5 (grade C).
+**Outside evidence.** None that is neutral. Engineers of JD.com got [1.2 to 1.7 times](https://arxiv.org/abs/2510.14686) MindIE's work from the same chips with their own engine (grade B, old versions). DeepSeek [writes](https://raw.githubusercontent.com/deepseek-ai/DeepInfer/cdd32f0ce5827ccdb817745d961d27c5353ec61e/doc/inference_deployment_qa.md) that at its night price one Ascend 950DT earns $17.6 an hour and one NVIDIA SM100 $47.5 (grade C).
 
 **Trouble.** By [American guidance of May 2025](https://www.bis.gov/media/1575) the use of the Ascend 910B, 910C and 910D may break export rules (grade A). Its list is open and meant for all Chinese chips of this class. The newer 950, which DeepSeek uses, is not named. vLLM's own [test job for Ascend](https://github.com/vllm-project/vllm/blob/770a0d5eab903ce8c34f7fd24334cb190dabae94/.buildkite/hardware_tests/ascend_npu.yaml) was switched off for a time. On 31 December it ran again, and it may fail without stopping a release.
 

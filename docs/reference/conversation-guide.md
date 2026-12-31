@@ -21,7 +21,7 @@ This is the whole field, short enough to say aloud.
 >
 > So the technique alone is rarely the business. The business is running it well for customers, or owning the chip, the model or the customer.
 
-![Three drawings for a napkin. One, a falling curve: fast for few on the left, cheap for many on the right. Two, reading and writing as two boxes with notes between them. Three, a dollar passing from application to host to cloud to chip maker, with the largest kept share at the chip maker.](../assets/svg/talk-napkin.svg)
+![Three drawings for a napkin. One, a falling curve: fast for few on the left, cheap for many on the right. Two, reading and writing as two boxes with notes between them. Three, a chain of five sellers with what is left of 100 dollars of their own sales: application from a loss to 58, host not published, cloud 6, chip maker 67, memory maker 72 to 83.](../assets/svg/talk-napkin.svg)
 
 **Figure 1. Three drawings that carry most conversations.** Source: this repo, after pages 1.1, 1.4 and 5.3, December 2026.
 
@@ -29,7 +29,7 @@ This is the whole field, short enough to say aloud.
 
 | Someone says | What it means | Ask back | More |
 |---|---|---|---|
-| "We are three times faster." | At one point of a curve, against something | "At what speed for each user? Which version of the other side, and on how many chips?" | [0.3](../part-0-start-here/0.3-reading-performance-claims.md) |
+| "We are three times faster." | At one point of a curve, against something | "At what speed for each user? Against which version, on how many chips?" | [0.3](../part-0-start-here/0.3-reading-performance-claims.md) |
 | "Up to ten times cheaper." | The best of many tests, often where the old side breaks down | "What is the middle result? What does my kind of traffic get?" | [3.15](../part-3-frameworks/3.15-comparison-guide.md) |
 | "Our cache hit rate is 95%." | Most text had been read before. Agents make that easy | "Counted by requests or by tokens? What do the misses cost?" | [2.19.6](../part-2-techniques/case-studies/06-coding-agent-traffic.md) |
 | "We run in 4 bits without loss." | The short tests did not notice | "Which long tests? Was the model trained for 4 bits?" | [2.6](../part-2-techniques/cards/2.06-quantization.md) |

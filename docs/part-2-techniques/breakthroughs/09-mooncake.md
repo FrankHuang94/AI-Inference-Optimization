@@ -54,7 +54,7 @@ The next large service to do something similar took another way. Six weeks after
 
 The code came in two pieces, the transfer software in November 2024 and the store itself in March 2025. In between, the paper won the best paper award at FAST, a conference on *storage*. SGLang could use a shared store after 14 months, vLLM for good after 23. NVIDIA's cluster software, Dynamo, names Mooncake among the work that informed it.
 
-The developers changed, too. In November 2026 the project [listed four maintainers](https://raw.githubusercontent.com/kvcache-ai/Mooncake/main/MAINTAINERS.md): two from Alibaba Cloud, one author of the paper, and one from Approaching.AI, a company described below. None was from Moonshot.
+The developers changed, too. In November 2026 the project [listed four maintainers](https://raw.githubusercontent.com/kvcache-ai/Mooncake/db57dc1e89ef45dda2dc1dc7791e4f6f9d95cf6a/MAINTAINERS.md): two from Alibaba Cloud, one author of the paper, and one from Approaching.AI, a company described below. None was from Moonshot.
 
 ## What it made obsolete
 

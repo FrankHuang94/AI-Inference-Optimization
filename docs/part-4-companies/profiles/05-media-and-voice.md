@@ -38,7 +38,7 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 
 **Offer and price.** More than a thousand models for pictures, clips, sound and text by one interface, with prepaid credit. It rents all its chips. The founder calls buying them "extremely dangerous" for a young firm.
 
-**Software.** The engine is closed. Its best-known idea is free. *First Block Cache* asks whether the first part of a model hardly changed since the last step. If so, it skips the rest. The founder [published it](https://raw.githubusercontent.com/chengzeyi/ParaAttention/main/README.md) in January 2025, before the firm. Since August 2025 it is part of Diffusers, the most used open library for picture models. One picture on a small chip took 26.4 seconds without it and 13.8 with its boldest setting (own test, grade C).
+**Software.** The engine is closed. Its best-known idea is free. *First Block Cache* asks whether the first part of a model hardly changed since the last step. If so, it skips the rest. The founder [published it](https://raw.githubusercontent.com/chengzeyi/ParaAttention/ab771b46e6fa25cbdb7654437533650608b093c4/README.md) in January 2025, before the firm. Since August 2025 it is part of Diffusers, the most used open library for picture models. One picture on a small chip took 26.4 seconds without it and 13.8 with its boldest setting (own test, grade C).
 
 ![Bar chart of the price of one second of MiniMax H3 at WaveSpeedAI: 10 cents through the maker, 8 cents on its own engine, 4 cents on sale.](../../assets/charts/voice-wavespeed.svg)
 
@@ -114,6 +114,6 @@ This page covers Runware, WaveSpeedAI, Decart, Deepgram and ElevenLabs. The firs
 - [B] Artificial Analysis, pictures, video and speech, 31 December 2026; places are our count. <https://artificialanalysis.ai/image/models>
 - [B] Price pages of the five firms, 31 December 2026. A link for each price stands in `data/media_prices.csv`.
 - [C] Meduzzen (2026-04-13). A phone agent and its bill. <https://meduzzen.com/blog/build-ai-voice-agent-backend/>
-- [C] WaveSpeedAI's founder, ParaAttention. <https://raw.githubusercontent.com/chengzeyi/ParaAttention/main/README.md>
+- [C] WaveSpeedAI's founder, ParaAttention. <https://raw.githubusercontent.com/chengzeyi/ParaAttention/ab771b46e6fa25cbdb7654437533650608b093c4/README.md>
 - [D] Amazon (2026-11-23). Agreement with Decart. <https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization>
 - [D] Runware (2026-10-30). Factory for containers. <https://runware.ai/blog/runware-factory-sonic-pods-nvidia-dsx-pod>

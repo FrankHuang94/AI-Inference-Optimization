@@ -65,7 +65,7 @@ The date is set by the maker, and the design may change until the last moment.
 | Speed later against day 0 | [InferenceX](https://inferencex.semianalysis.com), DeepSeek V4 Pro on B200, SGLang, 8,192 tokens in and 1,024 out, no guessing ahead, 10 to 30 tokens a second for each user | **3.2 to 5.8 times the output** after 68 days. Measured from day 2, 2.1 to 3.7 times | B |
 | The same with vLLM | From day 3 to day 132 | 2.0 to 2.6 times | B |
 | Quality on day 0 | [vLLM's post](https://vllm.ai/blog/2026-07-27-k3), Kimi K3 | Four scores, without the maker's values beside them | C |
-| Quality later, version not stated | [Moonshot's own list](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), read on 30 December | vLLM and SGLang within 0.02 of the maker's service in four tests | C |
+| Quality later, version not stated | [Moonshot's own list](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/28399351e21dfb5ed94d509c7fb1874b1fea7d20/README.md), read on 30 December | vLLM and SGLang within 0.02 of the maker's service in four tests | C |
 
 ## Checking the arithmetic
 
@@ -132,4 +132,4 @@ The nearest semiconductor comparison is a new product at a foundry. If it uses c
 - [C] vLLM (2026-07-22). Kimi K3 preview. <https://vllm.ai/blog/2026-07-22-kimi-k3-preview>
 - [B] DeepSeek (2025-11-17). Note in the model card of V3.2-Exp. <https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp/blob/main/README.md>
 - [A] InferenceX, results for DeepSeek V4 Pro (2026). <https://inferencex.semianalysis.com>
-- [B] Moonshot AI (2026). Kimi Vendor Verifier. <https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md>
+- [B] Moonshot AI (2026). Kimi Vendor Verifier. <https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/28399351e21dfb5ed94d509c7fb1874b1fea7d20/README.md>
