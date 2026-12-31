@@ -13,7 +13,7 @@
 - **“位”** 指模型中每个数字的大小。位数越少，文件越小，模型也越不精确（[卡片 2.6](../../part-2-techniques/cards/2.06-quantization.md)）。
 - 价格中的 **“读取”和“写出”**，指问题和答案的每百万词元。*内核*是在一种芯片上完成一项计算的小程序。
 - **“笔记”** 是模型对读过的文字所保留的内容，即它的 KV 缓存。更大的架子可以省去重读同样的文字（[卡片 2.5](../../part-2-techniques/cards/2.05-kv-cache-offloading.md)）。
-- **一条适用于全部五家的规则：** 要问提升是与什么相比。在本页上，同一产品的提升可以是 1.5 倍或 76 倍，取决于与什么相比。六项比较中没有一项是与竞争产品相比。
+- **一条适用于全部五家的规则：** 要问提升是与什么相比。在本页上，同一产品可以是对方的 1.5 倍，也可以是 76 倍，取决于与什么相比。六项比较中没有一项是与竞争产品相比。
 
 （利益冲突说明：Anthropic 是本页作者的开发者。Lightspeed 投资了 Unsloth 和 [Anthropic](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation)，NVIDIA 投资了 WEKA、VAST Data 和 Anthropic，Fidelity 投资了 VAST Data 和 Anthropic。AMD 持有 Wafer 和 Anthropic 的股份。WEKA 的测试数据有一部分录制自 Claude Code。图 1 背后那项研究的五位作者之一，目前[从原单位休假、在 Anthropic 工作](../4.09-people-origins.md)。）
 
@@ -89,9 +89,9 @@
 
 **软件。** 闭源。用于免费缓存程序 LMCache 的插件如今已算过时。WEKA 免费提供[一个回放工具](https://www.weka.io/article/meet-weka-kvlab)用于测试，附有录制的智能体会话。
 
-![图 4. 同样的架子，提升 1.5 倍或 76 倍，取决于与什么相比。](../../../docs/assets/charts/small-weka.svg)
+![图 4. 同样的架子，是对方的 1.5 倍或 76 倍，取决于与什么相比。](../../../docs/assets/charts/small-weka.svg)
 
-**图 4. 同样的架子，提升 1.5 倍或 76 倍，取决于与什么相比。** 有些提升是等待时间，另一些是工作量。来源：WEKA 及其合作伙伴，2025 和 2026 年，自己的测试，等级 C 和 D。
+**图 4. 同样的架子，是对方的 1.5 倍或 76 倍，取决于与什么相比。** 有些提升是等待时间，另一些是工作量。来源：WEKA 及其合作伙伴，2025 和 2026 年，自己的测试，等级 C 和 D。
 
 **外部证据。** 自 2026 年 9 月起有了一项官方测试 [MLPerf Storage 3.0](https://github.com/mlcommons/storage_results_v3.0)。它测量存储交出笔记有多快，而不是用户得到什么。一家云提交了使用 WEKA 的系统。按每秒读取的数据量，在三种设置下，它在八家卖家的共享存储中排第三、第四和最后，占用的空间也多于大多数（我们的统计，`data/calc/mlperf_storage_kv.csv`，等级 A）。
 
