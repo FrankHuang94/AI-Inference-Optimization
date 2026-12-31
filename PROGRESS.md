@@ -336,7 +336,7 @@ The list of section 9 of the build spec, item by item, on 31 December 2026.
 | Every case study recalculated, with undisclosed facts listed | Yes, all 40 rows of `data/case_studies.csv`; the sums are in `scripts/calc/` |
 | Every performance claim with conditions and a grade | Yes, as far as the sources give conditions; gaps are marked "not stated" |
 | Every revenue, funding and deal figure with type, date and source | Yes, checked by `make data` |
-| 480 pictures, 24 animations, 14 offline pages, 8 labs, all viewed or run | Yes: 886 with animations and offline pages, 24, 14 and 10 |
+| 480 pictures, 24 animations, 14 offline pages, 8 labs, all viewed or run | Yes: 872 with animations, 24, 14 and 10 |
 | `make check` passes | Yes |
 | Errors in the earlier repos documented | Yes, 445 findings in the [audit](docs/reference/audit-of-earlier-repos.md) |
 | No personal information about the reader, no non-public information | In the pages, yes. Three older points are open, see "Decisions for the owner" |

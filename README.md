@@ -2,7 +2,7 @@
 
 **How AI inference is made faster and cheaper, which companies do it, and who keeps the profit.**
 
-*Inference* is running a finished AI model to get an answer. It happens every time somebody asks. This is a visual, sourced book about it: 131 pages, 886 pictures, 14 pages to play with, and the tables behind them. Software comes first. Chips appear where they change the software.
+*Inference* is running a finished AI model to get an answer. It happens every time somebody asks. This is a visual, sourced book about it: 131 pages, 872 pictures, 14 pages to play with, and the tables behind them. Software comes first. Chips appear where they change the software.
 
 **For whom:** you know business, finance or chips, and you do not write software. Code is explained in plain English first and shown second.
 

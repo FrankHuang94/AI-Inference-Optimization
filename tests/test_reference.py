@@ -71,7 +71,8 @@ class Reference(unittest.TestCase):
     def test_front_door(self):
         """The counts in README.md are those of the files."""
         s = (ROOT / "README.md").read_text(encoding="utf-8"); n = {k: len(rows(f"{k}.csv")) for k in ("companies", "funding", "revenue", "deals", "benchmarks", "prices", "milestones", "frameworks", "visuals")}
-        self.assertIn(f"{len(PAGE)} pages, {n['visuals']} pictures, 14 pages to play with", s)
+        play = sum(r["kind"] == "interactive" for r in rows("visuals.csv"))
+        self.assertIn(f"{len(PAGE)} pages, {n['visuals'] - play} pictures, {play} pages to play with", s)
         self.assertIn(f"{n['companies']} companies, {n['funding']} funding rounds, {n['revenue']} revenue figures, {n['deals']} deals, {n['benchmarks']:,} measurements, {n['prices']} token prices, {n['milestones']:,} dated events and {n['frameworks']} programs", s)
 
     def test_framework_rules(self):
