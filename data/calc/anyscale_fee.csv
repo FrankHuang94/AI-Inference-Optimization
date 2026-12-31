@@ -1,0 +1,10 @@
+machine,chip,aws_list_usd,anyscale_hosted_usd,fee_in_own_cloud_usd,hosted_to_list,fee_to_list,source_url
+g4dn.xlarge,1 T4,0.526,0.66,0.13,1.26,0.252,https://www.anyscale.com/pricing-detail
+g6.xlarge,1 L4,0.8048,1.01,0.2,1.25,0.25,https://www.anyscale.com/pricing-detail
+g5.xlarge,1 A10G,1.006,1.26,0.25,1.255,0.251,https://www.anyscale.com/pricing-detail
+g6e.xlarge,1 L40S,1.861,2.33,0.47,1.25,0.25,https://www.anyscale.com/pricing-detail
+p5.4xlarge,1 H100,6.88,8.6,1.72,1.25,0.25,https://www.anyscale.com/pricing-detail
+p4d.24xlarge,8 A100,21.957642,27.45,5.49,1.25,0.25,https://www.anyscale.com/pricing-detail
+p5.48xlarge,8 H100,55.04,68.8,13.76,1.25,0.25,https://www.anyscale.com/pricing-detail
+p5en.48xlarge,8 H200,63.296,79.12,15.82,1.25,0.25,https://www.anyscale.com/pricing-detail
+p6-b200.48xlarge,8 B200,113.9328,142.42,28.48,1.25,0.25,https://www.anyscale.com/pricing-detail

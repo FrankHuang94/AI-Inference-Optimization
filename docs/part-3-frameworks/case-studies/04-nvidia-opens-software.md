@@ -46,13 +46,13 @@ The source code of the planner came on 11 March, in one large change without a w
 
 **Figure 2. From guests to regulars.** Source: git histories, 30 December 2026, a lower limit.
 
-**March 2026: drop the own engine from the product.** NIM is a container that customers rent with support, for $4,500 for each chip and year. vLLM had been in it since the first version.
+**March 2026: drop the own engine from the product.** NIM is NVIDIA's container for language models. At the time its use in production cost $4,500 for each chip and year, with support. Since about August 2026 the container is [free](https://docs.nvidia.com/nim/large-language-models/2.1.8/about-nim-llm/nim-offerings), and NVIDIA charges for support and for a slower, steadier edition. vLLM had been in it since the first version.
 
 ![Table of versions and engines. Until version 1.15 the container holds TensorRT-LLM and vLLM, from 1.7 also SGLang. Version 2.0 of 30 March 2026 holds vLLM only. Version 2.1 comes with vLLM or SGLang.](../../assets/svg/gift-nim.svg)
 
 **Figure 3. The bundle stayed, and its engine changed.** Source: release notes of NIM, 2024 to 2026.
 
-The notes of version 2.0.1 name a design rule, "one-container, one-backend". They do not say why the one was vLLM. An older note is telling. For one model NVIDIA wrote in 2024 that its own tuned engine was slower than the open vLLM. For another model it was the other way round.
+The notes of version 2.0.1 name a design rule, "one-container, one-backend". They do not say why the one was vLLM. The notes of the last release before it come close. For models of 49 billion parameters and more NVIDIA [recommended vLLM](https://archive.docs.nvidia.com/nim/large-language-models/1.15.0/release-notes.html) "for optimal performance". It listed 36 set-ups in which its own engine did less work than the free one, by 19.5% in the middle (our count). Such a list shows losses only.
 
 ## Techniques used
 
@@ -99,7 +99,7 @@ The filing is modest about the other path. As a risk it names that NVIDIA "may f
 
 **Figure 5. Keep the three columns apart.** Source: NVIDIA's releases, posts, annual report and calls, 2025 and 2026; the grouping is ours.
 
-The clearest public sentence about the logic concerns models and not engines. In May 2025 Jensen Huang, then chief executive, told investors that popular models tuned on US platforms bring use, feedback and improvement. The annual report describes the opposite case as a danger: open models that run best on competitors' chips could reduce demand.
+The clearest public sentence about the logic concerns models and not engines. In May 2025 Jensen Huang, the chief executive, told investors that popular models tuned on US platforms bring use, feedback and improvement. The annual report describes the opposite case as a danger: open models that run best on competitors' chips could reduce demand.
 
 ## What others could and could not copy
 

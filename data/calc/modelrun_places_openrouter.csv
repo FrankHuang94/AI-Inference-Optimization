@@ -1,0 +1,8 @@
+model,read_at,offers_in_use,sellers,modelrun_cents_per_call,price_place,cheapest_cents,middle_cents,modelrun_tokens_per_s,speed_place,offers_with_speed,fastest_tokens_per_s,middle_tokens_per_s,modelrun_first_word_s,first_word_place,offers_with_first_word,middle_first_word_s,modelrun_requests_30min,request_place,source_url,evidence
+DeepSeek V4.1 Flash 1214,2026-12-31 03:37 UTC,71,48,0.0602,2,0.0425,0.1771,114.0,65,71,791.0,171.0,0.668,47,71,0.5,197096,9,https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214,A
+DeepSeek V4.1 Flash 1017,2026-12-31 03:41 UTC,52,34,0.0873,3,0.0845,0.2499,130,40,52,650,172.0,0.555,34,52,0.4685,77069,5,https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017,A
+GLM-5.3-Flash,2026-12-31 03:42 UTC,49,37,0.4335,31,0.1084,0.3724,152,13,49,336,111,0.422,14,49,0.7185,6263,25,https://openrouter.ai/z-ai/glm-5.3-flash,A
+Qwen3.8 27B,2026-12-31 04:08 UTC,25,23,0.6991,14,0.3228,0.6948,157,9,25,704,130,0.295,6,25,0.438,4644,6,https://openrouter.ai/qwen/qwen3.8-27b,A
+Gemma 4 31B,2026-12-31 04:08 UTC,21,18,0.7813,5,0.5704,1.0581,165,4,21,218,75,0.276,4,21,0.448,48689,3,https://openrouter.ai/google/gemma-4-31b-it,A
+MiniMax M3.1 Flash,2026-12-31 04:08 UTC,11,10,0.1853,1,0.1853,0.3152,155,4,11,269,129,0.882,9,11,0.684,833,7,https://openrouter.ai/minimax/minimax-m3.1-flash,A
+GLM-5.3,2026-12-31 04:08 UTC,47,29,1.543,13,0.5807,2.2176,104,19,47,243,99,0.7865,37,47,0.45,2876,15,https://openrouter.ai/z-ai/glm-5.3,A

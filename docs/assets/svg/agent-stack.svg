@@ -39,12 +39,12 @@
 <text x="42.0" y="386.6" font-size="12" fill="#555555" text-anchor="start" >wants</text>
 <rect x="206.0" y="335.7" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#008a17" stroke-width="1.6" ></rect>
 <text x="321.0" y="358.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Small virtual machine</text>
-<text x="321.0" y="378.0" font-size="12" fill="#555555" text-anchor="middle" >E2B, Vercel, Cloudflare</text>
+<text x="321.0" y="378.0" font-size="12" fill="#555555" text-anchor="middle" >E2B, Vercel, Cloudflare, Daytona</text>
 <rect x="448.0" y="335.7" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#008a17" stroke-width="1.6" ></rect>
 <text x="563.0" y="358.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >gVisor</text>
-<text x="563.0" y="378.0" font-size="12" fill="#555555" text-anchor="middle" >Modal, Google</text>
+<text x="563.0" y="378.0" font-size="12" fill="#555555" text-anchor="middle" >Modal, Google, OpenAI, Anthropic</text>
 <rect x="690.0" y="335.7" width="230.0" height="56.8" rx="8" fill="#ffffff" stroke="#008a17" stroke-width="1.6" ></rect>
 <text x="805.0" y="358.6" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Container</text>
-<text x="805.0" y="378.0" font-size="12" fill="#555555" text-anchor="middle" >Daytona, by default</text>
+<text x="805.0" y="378.0" font-size="12" fill="#555555" text-anchor="middle" >Daytona&#x27;s older platform</text>
 <text x="28.0" y="438.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: source code of vLLM 0.36.0, SGLang 1.0.1 and TensorRT-LLM 1.3.0; documentation of the makers, December 2026.</text>
 </svg>

@@ -1,0 +1,10 @@
+company,period,revenue_usd_m,self_managed_with_support_pct,license_part_pct,hosted_pct,training_consulting_pct,evidence,source_url,note
+Elastic,fiscal year to April 2018,159.9,61,16,16,7,A,https://www.stifel.com/prospectusfiles/PD_3793.pdf,"Self-managed subscriptions in two parts: license 16, the rest 61. ""We do not sell support separately."""
+Elastic,fiscal year to April 2026,1739,,,48,6,A,https://s206.q4cdn.com/471820867/files/doc_events/2026/Oct/15/Elastic-N-V-Annual-Report-2026.pdf,"Subscriptions 94% in all; hosted 48 (46 and 43 in the two years before). The rest, 46, is self-managed."
+Confluent,2019,149.8,77,,10,13,A,https://www.sec.gov/Archives/edgar/data/1699838/000119312521178773/d63025ds1.htm,"Confluent Platform $115.8 million, Cloud $14.4 million; shares are our division"
+Confluent,2020,236.6,75,,13,12,A,https://www.sec.gov/Archives/edgar/data/1699838/000119312521178773/d63025ds1.htm,"Platform $177.2 million, Cloud $31.4 million; shares are our division"
+Confluent,2025,1166.7,42,,54,4,A,https://www.sec.gov/Archives/edgar/data/1699838/000169983826000006/cflt-20251231.htm,"Subscriptions $1,119.7 million, services $47.0 million; Cloud 54% by the filing; 42 is what remains"
+HashiCorp,fiscal year to January 2019,53.9,80.7,10.4,1.8,7.1,A,https://www.sec.gov/Archives/edgar/data/1720671/000119312521319849/d205906ds1.htm,"""Support"" here is the paid self-managed subscription, not a repair service alone"
+HashiCorp,fiscal year to January 2021,211.9,78.2,17.1,1.9,2.8,A,https://www.sec.gov/Archives/edgar/data/1720671/000119312521319849/d205906ds1.htm,same
+HashiCorp,fiscal year to January 2024,583.1,72,12,13,3,A,https://sec.gov/Archives/edgar/data/1720671/000162828024012350/hcp-20240131.htm,same; net loss $190.7 million
+Red Hat,fiscal year to February 2019,3400,88,,not given,12,A,https://www.redhat.com/en/about/press-releases/red-hat-reports-fourth-quarter-and-fiscal-year-2019-results,"Subscriptions $2.9 billion, training and services $413 million. The form 10-K says $3.36 billion in all"

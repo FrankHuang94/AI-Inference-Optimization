@@ -119,14 +119,36 @@ def cloud():
 
 
 def labs():
-    q = calc("lab_engines.csv"); g = [("Built on an open engine", G, lambda r: r["base"].startswith(("Built", "Partly"))), ("Left an open base for their own", X, lambda r: r["base"].startswith("Own, ")), ("No open base named", C.INK, lambda r: r["base"].startswith(("Own;", "Nothing")))]
-    t0 = f"{sum(g[0][2](r) or g[1][2](r) for r in q)} of {len(q)} labs name an open engine as a base, today or earlier".replace("7 of 13", "Seven of thirteen")
-    h = 62; most = max(sum(f(r) for r in q) for *_, f in g); s = SVG(960, 118 + most * (h + 8) + 34, t0, "; ".join(f"{t}: " + ", ".join(f"{r['lab']} ({r['engine']}, {r['base']})" for r in q if f(r)) for t, _, f in g)); s.heading(t0, "Name of the engine and its origin, as far as the labs say so in public")
-    for k, (t, c, f) in enumerate(g):
-        x = 28 + k * 306; s.text(x + 146, 102, t, 13.5, bold=True, anchor="middle")
-        for i, r in enumerate([z for z in q if f(z)]):
-            y = 114 + i * (h + 8); s.box(x, y, 292, h, r["lab"], r["engine"] if r["base"].startswith(("Own; no", "Nothing")) else f"{r['engine']}. {r['base']}", c, size=13, body_size=11.5, fill=C.TINT.get(c, C.PANEL))
+    q = calc("lab_engines.csv"); kind = lambda r: "unknown" if r["base"].startswith("Not stated") else "none" if r["base"].startswith("Own;") else "left" if r["base"].startswith("Own") else "open"
+    g = [("On an open engine today", G, "open"), ("Own, after an open one", X, "left"), ("Own, no open base named", N, "none"), ("Not stated today", C.INK2, "unknown")]; n = sum(kind(r) in ("open", "left") for r in q) + sum(r["lab"] == "Moonshot" for r in q)
+    t0 = f"{n} of {len(q)} labs name an open engine as a base, today or earlier".replace("8 of 15", "Eight of fifteen")
+    h = 74; most = max(sum(kind(r) == k for r in q) for *_, k in g); s = SVG(960, 118 + most * (h + 8) + 34, t0, "; ".join(f"{t}: " + ", ".join(f"{r['lab']} ({r['engine']}, {r['base']})" for r in q if kind(r) == k) for t, _, k in g)); s.heading(t0, "Name of the engine and its origin, as far as the labs say so in public")
+    for c, (t, col, k) in enumerate(g):
+        x = 28 + c * 229; s.text(x + 108, 102, t, 13.5, bold=True, anchor="middle")
+        for i, r in enumerate([z for z in q if kind(z) == k]):
+            s.box(x, 114 + i * (h + 8), 217, h, r["lab"], r["engine"] if k == "none" else r["base"] if k == "unknown" else f"{r['engine']}. {r['base']}", col, size=13, body_size=11.5, fill=C.TINT.get(col, C.PANEL))
     s.source("Source: papers, filings, code and job advertisements of the labs, 2023 to 2026; data/calc/lab_engines.csv with a link for each. DeepSeek published the core of its engine in October 2026."); s.save("svg/market-labs.svg")
+
+
+VERDICT = {"Temporary": "anyscale baseten deepinfra fal fireworks_ai modal nvidia openrouter red_hat siliconflow together_ai", "Unproven": "gimlet_labs inferact modular radixark tensormesh"}
+
+
+def scores():
+    """The nine scores of all sixteen company pages side by side, by verdict and then by name."""
+    import matplotlib.colors as mc
+    q = calc("advantage_scores.csv"); F = list(dict.fromkeys(r["factor"] for r in q)); head = ["Speed\nor cost", "Lock-in", "Open\nsource", "Chips", "Cus-\ntomers", "Data", "Talent", "Neutral-\nity", "Capital"]; v = {(r["company_id"], r["factor"]): int(r["score"]) for r in q}; name = {r["company_id"]: r["name"] for r in K.rows("companies.csv")}
+    order = [(k, c) for k, z in VERDICT.items() for c in z.split()]; assert {c for _, c in order} == {r["company_id"] for r in q}; n = len(order); H = 7.6; ramp = mc.LinearSegmentedColormap.from_list("g", ["#f4f5f7", "#3f3f3f"])
+    fig, ax = K.figure("Eleven temporary leads, five unproven, none durable", "Sixteen companies by one rule, 0 to 5 for nine factors. Our judgment; not meant to be added up", h=H, left=.17, right=.985, top=.88, bottom=.075); y = 0; alt = []; last = None
+    for k, c in order:
+        if k != last:
+            y += .6 if last else 0; ax.text(-.1, y - .72, k, fontsize=10.5, fontweight="bold", color=C.INK, va="center", ha="right"); last = k; y += .2
+        for i, f in enumerate(F):
+            s = v[c, f]; ax.add_patch(K.plt.Rectangle((i + .03, y - .44), .94, .84, color=ramp(s / 5), linewidth=0)); ax.text(i + .5, y - .02, str(s), ha="center", va="center", fontsize=10.5, color="white" if s >= 3 else C.INK, fontweight="bold")
+        ax.text(-.1, y - .02, name.get(c, c), ha="right", va="center", fontsize=10.4); alt.append(f"{name.get(c, c)}, {k.lower()}: " + ", ".join(str(v[c, f]) for f in F)); y += 1
+    for i, t in enumerate(head):
+        ax.text(i + .5, -1.15, t, ha="center", va="center", fontsize=9.8, color=C.INK2)
+    ax.set_xlim(-1.65, 9.02); ax.set_ylim(y - .3, -1.7); ax.set_xticks([]); ax.set_yticks([]); ax.axis("off")
+    K.save(fig, "charts/market-scores.svg", "Source: this repo's judgment by one written rule, docs/reference/evidence-rules.md; evidence for each score in data/calc/advantage_scores.csv, 31 December 2026.", "Nine scores for sixteen companies", "Order of the factors: " + ", ".join(F) + ". " + "; ".join(alt))
 
 
 def chips():
@@ -140,13 +162,17 @@ def chips():
 
 
 def support():
-    v = [(r["what"], float(r["usd_per_h100_hour"]), r["kind"]) for r in calc("market_support.csv")]
-    fig, ax = K.figure("Support for a free engine is cheap beside the chip", "US dollars for one H100 and one hour", h=3.7, left=.31, bottom=.17, top=.76)
+    price = {}
+    for r in calc("support_prices.csv"):                 # the first row of each offer and way is the usual one; longer terms follow
+        if r["usd_per_chip_hour"]: price.setdefault((r["offer"].split(",")[0].split(" (")[0], r["way"]), float(r["usd_per_chip_hour"]))
+    rent = [(r["what"], float(r["usd_per_h100_hour"]), "rent") for r in calc("market_support.csv") if r["kind"] == "rent"]
+    v = [("Red Hat's Linux with the engine, by the hour", price["RHEL AI", "by the hour"], "support"), ("Red Hat's engine, by the year", price["Red Hat AI Inference", "by the year"], "support"), ("Red Hat's full platform, by the hour", price["Red Hat AI Enterprise", "by the hour"], "support"), ("NVIDIA, by the year", price["NVIDIA AI Enterprise", "by the year"], "support"), ("NVIDIA, by the hour", price["NVIDIA AI Enterprise", "by the hour"], "support")] + rent
+    fig, ax = K.figure("Support for a free engine is cheap beside the chip", "US dollars for one H100 and one hour", h=4.6, left=.4, bottom=.14, top=.81)
     for i, (n, p, k) in enumerate(reversed(v)):
         ax.barh(i, p, height=.55, color=M if k == "support" else C.WAIT); ax.text(p + .1, i, f"\\${p:.2f}", va="center", fontweight="bold")
-    ax.set_yticks(range(4), [q[0] for q in reversed(v)]); ax.set_xlim(0, 9); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
-    K.save(fig, "charts/market-support.svg", "Source: AWS Marketplace, December 2026 (\\$0.40 an hour for a server with eight H100: Red Hat's Linux for AI, vLLM inside); NVIDIA, \\$4,500 a year for each chip, spread over all hours; rents: list prices on demand, data/gpu_prices.csv. data/calc/market_support.csv.", "Price of engine support against chip rent", "; ".join(f"{n} {p:.2f} dollars" for n, p, _ in v))
+    ax.set_yticks(range(len(v)), [q[0] for q in reversed(v)]); ax.set_xlim(0, 9); ax.set_xticks([]); ax.grid(False); ax.spines["bottom"].set_visible(False)
+    K.save(fig, "charts/market-support.svg", "Source: AWS Marketplace, CDW and NVIDIA's list, December 2026, a year counted as 8,760 hours, data/calc/support_prices.csv; rents: list prices on demand, data/gpu_prices.csv.", "Price of engine support against chip rent", "; ".join(f"{n} {p:.2f} dollars" for n, p, _ in v))
 
 
 if __name__ == "__main__":
-    market_map(); glance(); spread(); margins(); fates(); fee(); cloud(); labs(); chips(); support()
+    market_map(); glance(); spread(); margins(); fates(); fee(); cloud(); labs(); chips(); support(); scores()

@@ -1,0 +1,22 @@
+platform,told_by,what_started,seconds_low,seconds_high,model,chip,conditions,date,source_url,evidence
+Modal,itself,container,1,1,none,,"""Containers boot in about one second""",2026-12-31,https://modal.com/docs/guide/cold-start,D
+Modal,itself,"model, woken from a copy of memory",13.8,13.8,Qwen3 0.6B,not stated,"vLLM, mean of more than 10,000 starts; 95.7 without the copy; chip and versions missing; copy of GPU memory is a test feature",2026-05-12,https://modal.com/blog/truly-serverless-gpus,D
+Runpod,itself,"paused program, still in GPU memory",0.2,1,Qwen2.5 7B,RTX 4090,works only if the host has kept it: 3 of 8 requests after 7 quiet minutes,2026-11-24,https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu,C
+Runpod,itself,"model, full start",68,98,Qwen2.5 7B,RTX 4090,"vLLM 0.33.0; median of 10; 68 with weights on a network disk, 98 with a download",2026-11-24,https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu,C
+Runpod,itself,"model, full start",91,324,Qwen3 32B FP8,2 H200,"vLLM 0.27.0; 324 with usual settings (3 runs), 91 with four changes (2 runs)",2026-08-20,https://www.runpod.io/blog/cut-vllm-cold-starts-runpod-serverless,C
+Runpod,itself,"model, first start of a new endpoint",110,591,Qwen2.5 7B,"RTX 4090, L40S, H100","110, 176, 187 on RTX 4090; 450 on L40S; 591 on H100; seen by the client",2026-11-24,https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu,C
+Runpod,rival Beam,model,6,12,not named,not named,100 requests for each seller over several days,2026-12-26,https://www.beam.cloud/blog/top-serverless-gpu-providers,D
+Beam,itself,model,2,3,not named,not named,"its own ranking, which it wins; Modal is not in it",2026-12-26,https://www.beam.cloud/blog/top-serverless-gpu-providers,D
+Beam,itself,"first command, image of 9.7 GB",3.7,3.7,none,none,"new machine; but loading vLLM from that image took 61 s, on a machine that knew it 6.1 s",2026-10-11,https://www.beam.cloud/benchmarks,C
+Cerebrium,itself,container,2,4,none,,"""2-4s Cold Starts"" on its first page, no conditions; copies of memory cut starts by 71% on average (its own blog)",2026-12-31,https://cerebrium.ai/,D
+Replicate,itself,model,,,,,"""can take several minutes""",2026-12-31,https://replicate.com/docs/reference/how-does-replicate-work,C
+Replicate,rival Beam,own model of a customer,60,,not named,not named,more than 60,2026-12-26,https://www.beam.cloud/blog/top-serverless-gpu-providers,D
+Northflank,itself,room for an agent,0.8,0.8,none,none,"""Ready in 0.8 seconds"" with a stored image; an outside test measured 6.61 (AIMultiple, December 2026). GPU: not public",2026-12-31,https://northflank.com/product/sandboxes,D
+Koyeb,"itself, read by others",container,1,5,none,,"from its documents of May 2026, retold by Fastero; 0.2 with a snapshot, processors only. GPU: not public",2026-12-22,https://fastero.com/blog/koyeb-free-tier,E
+Google Cloud Run,itself,machine with GPU driver,5,5,none,"L4, RTX PRO 6000","""about 5 seconds""",2026-12-31,https://docs.cloud.google.com/run/docs/configuring/services/gpu,D
+Google Cloud Run,itself,"model, to the first word",19,19,Gemma 3 4B,L4,"Ollama, model inside the image",2025-06-02,https://cloud.google.com/blog/products/serverless/cloud-run-gpus-are-now-generally-available,D
+Google Cloud Run,outside developer (Google Developer Expert),"model, first answer",191,452,"Gemma 4, four sizes",RTX PRO 6000,"vLLM; single runs; 20 vCPU and 80 GiB; 245 to 251 for 2B, 4B and 31B in the best setup, 191 for 26B",2026-04-04,https://dev.to/gde/deploy-gemma-4-on-cloud-run-pay-only-when-you-actually-use-it-9ln,C
+AWS Lambda,itself,model,,,,,"""typically"" a few minutes from zero; requests are refused meanwhile",2026-12-31,https://docs.aws.amazon.com/lambda/latest/dg/lambda-managed-instances-scaling.html,B
+AWS Lambda,"volunteer expert of AWS, retold by InfoQ",from publishing to ready,484,484,"Gemma 4 E2B, 4-bit",L4,image of 9 GB with the weights inside; one run,2026-11-22,https://infoq.com/news/2026/11/aws-lambda-gpu-managed-instances,E
+Azure Container Apps,,model,,,,,not public; no figure in its documents and no outside test found,2026-12-31,https://learn.microsoft.com/en-us/azure/container-apps/cold-start,
+"(own H100, for comparison)",rival DigitalOcean,model,52.9,156.8,Qwen3 8B,H100,"vLLM 0.26.0; nothing ready 156.8, everything ready 52.9; 200 starts in all",2026-12-21,https://www.digitalocean.com/community/conceptual-articles/cold-start-latency-on-serverless-inference,C

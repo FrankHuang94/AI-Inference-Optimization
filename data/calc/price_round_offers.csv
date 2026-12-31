@@ -1,0 +1,72 @@
+seller,offer,shown_as,number_format,input,cached,output,discount,cents_per_call,tokens_per_s,first_word_s,requests_30min,zdr,provisional
+Baidu,baidu,Baidu Qianfan,unknown,0.03,0.0006,0.12,0.8,0.0425,120.0,1.42,301356,False,False
+ModelRun,modelrun/fp4,ModelRun [by Modular],fp4,0.035,0.001,0.22,0,0.0602,114.0,0.668,197096,True,False
+Fireworks,fireworks/spot/flex,Fireworks Spot,unknown,0.0375,0.0,0.3,0,0.0617,138.0,0.848,193390,True,False
+Pareto Inference,pareto-inference/fp8,Pareto Inference,fp8,0.0549,0.001098,0.2196,0,0.0778,119.0,0.786,147515,True,False
+Sail Research,sail-research/fp4/us,Sail Research,fp4,0.0684,0.00171,0.228,0,0.0953,176.0,0.682,144640,True,False
+Sail Research,sail-research/fp4,Sail Research,fp4,0.0684,0.00171,0.228,0,0.0953,173.0,0.784,75384,True,False
+Pearl Research,pearl-research/fp4,Pearl Research,fp4,0.05,0.003,0.3,0,0.098,160.0,0.736,58079,True,False
+Hyperbolic,hyperbolic/fp4,Hyperbolic,fp4,0.069878,0.001398,0.27951,0,0.099,164.0,0.626,32409,False,False
+DekaLLM,dekallm,DekaLLM,unknown,0.036,0.005,0.3,0,0.1032,113.0,0.586,11707,True,False
+SiliconFlow,siliconflow/fp8,SiliconFlow,fp8,0.075,0.0015,0.3,0,0.1063,83.0,0.81,11011,False,True
+Together,together/spot,Together Spot,unknown,0.075,0.0015,0.3,0,0.1063,266.0,0.283,569278,True,False
+StepFun,stepfun/fp8,StepFun,fp8,0.075,0.0015,0.3,0.75,0.1063,180.0,0.828,21059,False,False
+Parasail,parasail/fp8,Parasail,fp8,0.075,0.0015,0.3,0.5,0.1063,183.0,0.642,250443,True,False
+Nex AGI,nex-agi,Nex AGI,unknown,0.0825,0.00165,0.33,0.45,0.1169,159.0,1.058,7456,False,True
+Fireworks,fireworks/flex,Fireworks,unknown,0.075,0.0,0.6,0,0.1235,116.0,1.046,8495,True,False
+Doubleword,doubleword/fp8/us,Doubleword,fp8,0.08,0.0024,0.38,0,0.1262,196.0,0.42,60464,True,False
+Alchemy,alchemy/fp8,Alchemy,fp8,0.09,0.0018,0.36,0.7,0.1275,235.0,0.346,59882,False,True
+Fireworks,fireworks/us/spot,Fireworks Spot,unknown,0.09375,0.001875,0.375,0,0.1329,185.0,0.5,72611,True,False
+DeepInfra,deepinfra/fp8,DeepInfra,fp8,0.098,0.0029,0.294,0,0.1371,157.0,0.494,408302,True,False
+Relace,relace/fp8/us,Relace,fp8,0.1,0.002,0.4,0,0.1417,121.0,0.637,8436,True,False
+Relace,relace/fp8,Relace,fp8,0.1,0.002,0.4,0,0.1417,137.0,0.832,6714,True,False
+Cohere,cohere/fp8,Cohere,fp8,0.1,0.0025,0.375,0,0.1435,196.0,0.467,127136,True,False
+Perplexity,perplexity,Perplexity,unknown,0.105,0.0021,0.42,0,0.1488,198.0,0.415,42485,True,False
+Inworld,inworld/us,Inworld,unknown,0.105,0.0021,0.42,0.65,0.1488,166.0,0.568,50594,True,False
+Reka,reka,Reka AI,unknown,0.1,0.003,0.4,0,0.1503,206.0,0.299,45489,True,False
+Makora,makora/fp8,Makora,fp8,0.1,0.003,0.4,0,0.1503,133.0,0.187,16256,True,False
+Wafer,wafer/us,Wafer,mxfp4,0.036,0.01,0.35,0,0.151,155.0,0.189,63278,True,False
+Inceptron,inceptron/fp4,Inceptron,fp4,0.1,0.003,0.5,0,0.1603,136.0,0.351,3781,True,False
+Wafer,wafer/mxfp4,Wafer,mxfp4,0.066,0.0065,0.5,0,0.1614,171.0,0.177,15905,True,False
+Tenstorrent,tenstorrent/fp8,Tenstorrent,fp8,0.05,0.005,0.8,0,0.1651,224.0,0.645,3048,True,False
+Anyscale,anyscale,Anyscale,unknown,0.135,0.0027,0.3168,0.5,0.169,192.0,0.455,100082,True,False
+StreamLake,streamlake/fp8,StreamLake,fp8,0.12,0.0024,0.48,0.6,0.17,116.5,1.681,298,False,True
+River,river,River,unknown,0.12,0.0024,0.48,0,0.17,179.0,0.544,15170,True,False
+PrimeIntellect,primeintellect,Prime Intellect,unknown,0.12,0.0024,0.48,0,0.17,231.0,0.472,70892,True,False
+Cloudflare,cloudflare/fp8,Cloudflare,fp8,0.15,0.0038,0.12,0,0.1714,114.0,0.701,222071,True,False
+Modal,modal,Modal,unknown,0.125,0.0025,0.5,0.5,0.1771,95.0,0.599,35998,True,False
+Featherless,featherless/fp8,Featherless,fp8,0.1,0.004,0.6,0,0.1788,163.0,0.793,316,True,False
+Particle AI,particle-ai/us,Particle AI,fp8,0.12,0.006,0.3,0,0.1828,231.0,0.171,214488,True,False
+Venice,venice/fp8,Venice,fp8,0.1125,0.005625,0.45,0.25,0.1883,144.5,0.566,2903,True,False
+Ionstream,ionstream,Ionstream,unknown,0.11,0.01,0.1,0,0.1886,144.0,0.296,212626,True,False
+PrimaLabs,primalabs/mxfp4,PrimaLabs,mxfp4,0.028,0.018,0.15,0,0.1927,118.0,1.131,160267,True,False
+InferenceNet,inference-net/fp8/us,inference.net,fp8,0.147,0.007,0.161,0,0.2003,147.0,1.255,76765,True,False
+InferenceNet,inference-net/fp8,inference.net,fp8,0.147,0.007,0.161,0,0.2003,152.0,0.916,36383,True,False
+DigitalOcean,digitalocean,DigitalOcean,unknown,0.15,0.003,0.6,0,0.2126,160.0,0.9,11641,True,False
+CoreWeave,coreweave/fp8,CoreWeave,fp8,0.15,0.003,0.6,0,0.2126,234.0,0.583,84161,True,False
+Fireworks,fireworks,Fireworks,unknown,0.15,0.003,0.6,0,0.2126,160.0,0.816,26500,True,False
+Doubleword,doubleword/fp8,Doubleword,fp8,0.12,0.012,0.12,0,0.2162,164.0,0.303,172356,True,False
+Morph,morph/fp8,Morph,fp8,0.16,0.01,0.08,0,0.2289,206.5,0.401,481862,True,False
+Doubleword,doubleword/fp8/eu,Doubleword,fp8,0.18,0.0036,0.72,0,0.2551,214.0,0.484,3026,True,False
+Fireworks,fireworks/us,Fireworks,unknown,0.1875,0.00375,0.75,0,0.2657,187.0,0.465,7066,True,False
+Friendli,friendli,Friendli,unknown,0.2,0.004,0.8,0.2,0.2834,334.0,0.317,8848,True,False
+Confidential AI,confidential-ai/fp8,Confidential AI,fp8,0.21,0.0021,1.1,0,0.3056,83.0,1.139,106,True,False
+Crusoe,crusoe/fp8,Crusoe,fp8,0.2117,0.00511,0.876,0.27,0.3104,408.0,0.391,20459,True,False
+Together,together,Together,unknown,0.24,0.0048,0.96,0,0.3401,204.0,0.397,358,True,False
+Modal,modal/fast,Modal,unknown,0.25,0.005,1.0,0.5,0.3543,401.5,0.291,42336,True,False
+Together,together/us,Together,unknown,0.3,0.006,1.2,0,0.4251,297.0,0.229,3856,True,False
+DeepSeek,deepseek,DeepSeek,unknown,0.3,0.006,1.2,0,0.4251,149.0,0.773,80104,False,False
+BaseTen,baseten/us,Baseten,unknown,0.325,0.0065,1.3,0,0.4606,210.0,0.407,758,True,False
+BaseTen,baseten,Baseten,unknown,0.325,0.0065,1.3,0,0.4606,153.0,1.145,188,True,False
+Alibaba,alibaba,Alibaba Cloud Int.,unknown,0.33,0.0066,1.32,0,0.4676,148.0,0.79,1091,False,False
+Fireworks,fireworks/ultrafast,Fireworks,unknown,0.375,0.0075,1.5,0,0.5314,519.0,0.396,10009,True,False
+Together,together/fast,Together,unknown,0.48,0.0096,1.92,0,0.6802,164.0,0.448,450,True,False
+BaseTen,baseten/fast,Baseten,unknown,0.5,0.01,2.0,0,0.7085,307.0,0.308,1082,True,False
+Chutes,chutes/fp8,Chutes,fp8,0.65,0.0065,3.35,0,0.9405,93.0,1.056,39,False,False
+Doubleword,doubleword/us/fast,Doubleword,fp8,0.7,0.028,2.8,0,1.1117,426.0,0.376,1244,True,False
+Doubleword,doubleword/fast,Doubleword,fp8,0.7,0.028,2.8,0,1.1117,386.0,0.319,194,True,False
+Morph,morph/fast,Morph,fp8,0.585,0.045,2.365,0,1.1163,585.0,0.094,30719,True,False
+InferenceNet,inference-net/us/fast,inference.net,fp8,0.588,0.053,2.315,0,1.1823,481.5,0.222,1055,True,False
+InferenceNet,inference-net/fast,inference.net,fp8,0.588,0.053,2.315,0,1.1823,398.0,0.212,55,True,False
+Particle AI,particle-ai/us/fast,Particle AI,fp8,0.65,0.065,1.95,0,1.3009,482.0,0.251,5882,True,False
+Inferact vLLM,inferact-vllm/fast,Inferact vLLM,unknown,0.9,0.085,3.65,0,1.8535,791.0,0.238,2567,True,False

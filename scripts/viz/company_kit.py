@@ -114,7 +114,7 @@ def advantage(rel, company, name, title):
         v = float(r["score"]); ax.barh(i, v, height=.5, color=C.INK2 if v >= 3 else C.WAIT); ax.text(v + .07, i, f"{v:g}", va="center", fontweight="bold")
     ax.axvline(3, color=C.INK2, lw=1.5, ls=(0, (6, 4))); ax.text(3.06, -.72, "3 = clear, but copyable", fontsize=9.5, color=C.INK2, va="center")
     ax.set_yticks(range(len(a)), [r["factor"] for r in a]); ax.set_xlim(0, 5); ax.set_ylim(-1, len(a) - .4); ax.grid(axis="y", visible=False)
-    K.save(fig, rel, "Source: this repo's judgment from public evidence, data/calc/advantage_scores.csv, 30 December 2026. The rule for each score is in docs/reference/evidence-rules.md.", f"Advantage scores for {name}", "; ".join(f"{r['factor']} {r['score']}" for r in reversed(a)))
+    K.save(fig, rel, "Source: this repo's judgment from public evidence, data/calc/advantage_scores.csv, 31 December 2026. The rule for each score is in docs/reference/evidence-rules.md.", f"Advantage scores for {name}", "; ".join(f"{r['factor']} {r['score']}" for r in reversed(a)))
 
 
 def gpu_list(rel, company, title, sub, provs, gpus, source, desc, fair=""):

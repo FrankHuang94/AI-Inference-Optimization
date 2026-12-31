@@ -5,7 +5,8 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGES = {"baseten": "baseten", "fireworks_ai": "fireworks-ai", "together_ai": "together-ai", "modal": "modal", "fal": "fal", "deepinfra": "deepinfra", "inferact": "inferact", "radixark": "radixark", "tensormesh": "tensormesh"}
+PAGES = {"baseten": "baseten", "fireworks_ai": "fireworks-ai", "together_ai": "together-ai", "modal": "modal", "fal": "fal", "deepinfra": "deepinfra", "inferact": "inferact", "radixark": "radixark", "tensormesh": "tensormesh",
+         "openrouter": "openrouter", "siliconflow": "siliconflow", "nvidia": "nvidia", "modular": "modular", "gimlet_labs": "gimlet-labs", "anyscale": "anyscale", "red_hat": "red-hat"}
 ROW = re.compile(r"^\| (Speed or cost lead|Workflow lock-in|Influence over open source|Access to chips|Customer relationships|Proprietary workload data|Talent|Neutrality|Access to capital) \| (\d) \|", re.M)
 
 
@@ -41,7 +42,7 @@ class Companies(unittest.TestCase):
     def test_every_table_behind_a_page_is_named_somewhere(self):
         text = "\n".join(p.read_text(encoding="utf-8") for d in ("docs", "scripts", "tests", "labs") for p in (ROOT / d).rglob("*") if p.suffix in (".md", ".py", ".html") and "interactive" not in p.parts[-2:])
         for p in sorted((ROOT / "data/calc").glob("*.csv")):
-            self.assertIn(p.name, text, f"{p.name} is named by no page and no script")
+            self.assertTrue(p.name in text, f"{p.name} is named by no page and no script")
 
     def test_counts_on_the_pages_are_those_of_the_tables(self):
         page = lambda n: (ROOT / f"docs/part-4-companies/{n}").read_text(encoding="utf-8")
@@ -55,7 +56,9 @@ class Companies(unittest.TestCase):
         self.assertIn(f"{b['of_firms_counted_as_left']} of these {b['purchases']} deals", h)
         self.assertIn(f"The {b['of_others']} remaining deals", h)
         self.assertIn(f"took {yc['2023']} firms of this field in 2023, {yc['2024']} in 2024, {yc['2025']} in 2025 and {yc['2026']} in 2026", h)
-        self.assertIn(f"{year['2023']['founded']} of the 172 were founded in 2023, and {int(year['2026']['sold']) + int(year['2026']['closed']) + int(year['2026']['team_hired_away'])} left in 2026", h)
+        n_ours = sum(r["kind"] == "inference software or service" for r in rows("calc/company_life.csv"))
+        self.assertIn(f"We know {n_ours} companies", h)
+        self.assertIn(f"{year['2023']['founded']} of the {n_ours} were founded in 2023, and {int(year['2026']['sold']) + int(year['2026']['closed']) + int(year['2026']['team_hired_away'])} left in 2026", h)
         left = sum(int(r[k]) for r in year.values() for k in ("sold", "closed", "team_hired_away"))
         self.assertIn(f"among the {left} leavers", h)
 

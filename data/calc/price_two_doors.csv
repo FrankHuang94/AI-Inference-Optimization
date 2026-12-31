@@ -1,0 +1,6 @@
+seller,own_input,own_cached,own_output,own_cents_per_call,own_source_url,openrouter_input,openrouter_cached,openrouter_output,openrouter_cents_per_call,openrouter_to_own,date
+Perplexity,0.3,0.006,1.2,0.425,https://docs.perplexity.ai/docs/orchestrator/models.md,0.105,0.0021,0.42,0.149,0.35,2026-12-31
+Cloudflare,0.3,0.006,1.2,0.425,https://developers.cloudflare.com/workers-ai/platform/pricing/,0.15,0.0038,0.12,0.171,0.4,2026-12-31
+Together AI,0.24,0.0048,0.96,0.34,https://docs.together.ai/docs/serverless-models,0.24,0.0048,0.96,0.34,1.0,2026-12-31
+"Together AI, spare capacity",0.075,0.0015,0.3,0.106,https://docs.together.ai/docs/serverless-models,0.075,0.0015,0.3,0.106,1.0,2026-12-31
+DeepInfra,0.098,0.0029,0.294,0.137,https://deepinfra.com/deepseek-ai/DeepSeek-V4.1-Flash-1214,0.098,0.0029,0.294,0.137,1.0,2026-12-31

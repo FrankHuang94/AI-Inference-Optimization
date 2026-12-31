@@ -1,0 +1,12 @@
+seller,usd_per_hour_2vcpu_4gib,note,wall,source_url
+Koyeb,0.029,"machine eco-large (2 vCPU, 4 GB)","small virtual machine or container, not stated for rooms",https://app.koyeb.com/v1/catalog/instances
+"Beam, shared",0.044,two threads shared with others,"containers, own kernel on request",https://www.beam.cloud/pricing.md
+Northflank,0.067,,small virtual machine (Cloud Hypervisor); gVisor with a GPU,https://northflank.com/pricing
+"Beam, performance (default)",0.14,,"containers, own kernel on request",https://www.beam.cloud/pricing.md
+Google Cloud Run,0.158,room runs inside a machine that is already paid for; price of that share,preview,https://cloud.google.com/run/pricing
+Azure Container Apps,0.216,same price as other programs; storage of stopped rooms on top,small virtual machine,https://azure.microsoft.com/en-us/pricing/details/container-apps/
+Modal,0.238,"bills the larger of request and use, so a waiting agent costs less",gVisor,https://modal.com/pricing
+AWS Lambda MicroVMs,0.252,ARM processors; reading and writing of snapshots on top,small virtual machine (Firecracker),https://aws.amazon.com/lambda/pricing/
+Runpod,,"counted in its account limits, but we found no page or price",not public,https://docs.runpod.io/accounts-billing/usage-tiers
+Cerebrium,,none found,,https://cerebrium.ai/docs/llms.txt
+Replicate,,none; the parent Cloudflare sells rooms ($0.18),,https://replicate.com/docs/topics/deployments

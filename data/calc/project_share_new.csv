@@ -1,0 +1,10 @@
+project,company,period,commits,by_address,by_address_pct,by_person,by_person_pct,people
+vllm,Inferact,2025,8620,0,0.0,864,10.0,12
+vllm,Inferact,2026,16231,828,5.1,2294,14.1,32
+vllm,Inferact,2026 H2,10560,663,6.3,1706,16.2,31
+sglang,RadixArk,2025,6746,0,0.0,715,10.6,10
+sglang,RadixArk,2026,17699,497,2.8,4092,23.1,23
+sglang,RadixArk,2026 H2,11474,375,3.3,2894,25.2,22
+LMCache,Tensormesh,2025,875,3,0.3,206,23.5,3
+LMCache,Tensormesh,2026,2233,200,9.0,513,23.0,8
+LMCache,Tensormesh,2026 H2,1436,135,9.4,338,23.5,8

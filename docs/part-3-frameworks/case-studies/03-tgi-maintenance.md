@@ -61,6 +61,8 @@ Under the license between nobody and nine outsiders a month worked on TGI. After
 
 **Figure 3. The own engine is no longer on offer for new models.** Source: catalog of Inference Endpoints, 30 December 2026, our count.
 
+The rest of the year continued the pattern. The router went to OpenRouter in November 2026, and NVIDIA has agreed to buy the firm ([Hugging Face in short](../../part-4-companies/profiles/03-platforms.md)).
+
 | Test | Conditions | Result for TGI | Grade |
 |---|---|---|---|
 | [Hugging Face, TGI 3](https://github.com/huggingface/text-generation-inference/blob/v3.0.0/docs/source/conceptual/chunking.md) | Twelve pairs, Llama 3.1, L4 and H100; version of vLLM not stated | 0.97 to 13.75 times faster than vLLM, **1.12 in the middle** | D |

@@ -1,6 +1,6 @@
 # Together AI
 
-**Type:** company deep dive 4.3.3 · **Checked:** 2026-12-30 · **Group:** inference cloud · **Sources:** company posts and documentation, filings of suppliers, six outside tests, two customers' own accounts · **Reading time:** 10 minutes
+**Type:** company deep dive 4.3.3 · **Checked:** 2026-12-31 · **Group:** inference cloud · **Sources:** company posts and documentation, filings of suppliers, six outside tests, two customers' own accounts · **Reading time:** 10 minutes
 
 ## Snapshot
 
@@ -37,7 +37,7 @@ The first idea was to pool idle GPUs "around the internet". In November 2022 a [
 
 **Figure 3. Unlike Baseten and Fireworks, Together also rents out bare clusters.** Source: Together price page and documentation, December 2026.
 
-The shelf changes fast. We counted 231 models that left the shared service since August 2024. Pictures and video [leave in January 2027](https://docs.together.ai/docs/deprecations). Many of them were resold from a specialist, [Runware](https://www.together.ai/blog/40-new-image-and-video-models), all along.
+The shelf changes fast. We counted 231 models that left the shared service since August 2024. Pictures and video [end on 4 January 2027](https://docs.together.ai/docs/deprecations). On 31 December 2026 the shop offered none any more. Many of them were resold from a specialist, [Runware](https://www.together.ai/blog/40-new-image-and-video-models), all along.
 
 ## Software stack
 
@@ -89,7 +89,9 @@ Four more outside tests, printed alike on the pages of all five hosts (`data/cal
 | [Moonshot](https://raw.githubusercontent.com/MoonshotAI/K2-Vendor-Verifier/main/README.md), November 2025: orders to tools in the right form, two Kimi models (C; the free engines SGLang and vLLM as downloaded: 73% and 76% on the older model, 96% and 87% on the newer) | 72% and 85%, through a marketplace | 72% to 100%; Modal not in it |
 | [Moonshot](https://raw.githubusercontent.com/MoonshotAI/Kimi-Vendor-Verifier/main/README.md), late 2026, Kimi K3.1 Pro: tools, and 113 coding tasks (C; the maker itself: 97.2% and 75.5%) | 99.8%, and 73.5% | 98.0% to 100%, and 74.6% to 76.4%; DeepInfra not in it |
 
-Moonshot makes these models. It gave [Baseten](https://www.baseten.co/blog/how-to-build-a-day-zero-api-for-kimi-k3/) the weights of Kimi K3 early, and [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal) call themselves its partners. In its coding test all eleven results lie within about three tasks, so their order means little. Its two tests are not the same, so they do not prove that Together repaired anything.
+**Rooms for agents.** With 100 rooms opened at once, CodeSandbox, which Together owns, needed 10.3 seconds, 51st of 55 ([ComputeSDK](https://www.computesdk.com/benchmarks/sandboxes/burst-tti), 25 December 2026; C, for the tester sells a router). Together's documentation calls this kit its older one. We found no test of the new one.
+
+Moonshot makes the Kimi models. It gave [Baseten](https://www.baseten.co/blog/how-to-build-a-day-zero-api-for-kimi-k3/) the weights of Kimi K3 early, and [Fireworks](https://fireworks.ai/models/kimi.md), [Together](https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models) and [Modal](https://modal.com/blog/kimi-k3-by-moonshot-now-available-on-modal) call themselves its partners. In its coding test all eleven results lie within about three tasks, so their order means little. Its two tests are not the same, so they do not prove that Together repaired anything.
 
 **Clusters.** SemiAnalysis rents and tests GPU clusters. It rated Together Gold in March 2025, Silver in November, and [Bronze](https://newsletter.semianalysis.com/p/clustermax-30-the-industry-standard) in September 2026, mainly for reliability (grade B). It adds that clusters are not Together's main source of revenue.
 

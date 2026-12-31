@@ -22,9 +22,9 @@ def timeline():
 
 def doors():
     Q.doors("svg/fal-doors.svg", "Pay for the picture, not for the chip", "List prices of 30 December 2026",
-            [("Models", "1,503 ways to make a picture, a clip or a sound, behind one interface", "Pay per picture or second", "MiniMax H3: $0.06 a second. Nano Banana 3: $0.04 a picture"), ("Serverless", "The customer's own model on fal's machines", "Pay per GPU-second", "H100 at $4.50 an hour, from $2.49 with a commitment"),
+            [("Models", "1,457 ways to make a picture, a clip or a sound, behind one interface", "Pay per picture or second", "MiniMax H3: $0.06 a second. Nano Banana 3: $0.04 a picture"), ("Serverless", "The customer's own model on fal's machines", "Pay per GPU-second", "H100 at $4.50 an hour, from $2.49 with a commitment"),
              ("Compute", "Whole clusters for training", "By contract", "Usually 16 machines or more"), ("Shop window", "A maker shows its model at fal and is paid for each use", "The maker sets the price with fal", "50 names besides fal's own")],
-            "Source: fal.ai and its public list of models, opened 30 December 2026.")
+            "Source: fal.ai, 30 December 2026; count from its public list of models, 31 December 2026.")
 
 
 def stack():
@@ -69,7 +69,7 @@ def rounds():
 
 
 def clip():
-    b = lambda i: float(K.bench(i)); t = [("H3 Max, fal's own figure", 3.0, C.TINT[M], "under 3"), ("H3 at Nunchux, listed as shortened", b("c214-bm-aa-h3-nunchux-turbo"), C.WAIT, None), ("H3 at MachGen, listed as published", b("c214-bm-aa-h3-machgen"), C.WAIT, None), ("H3 Max bought through Runware", b("fal8-bm-runware-h3max"), M, None), ("H3 at its maker", b("c214-bm-aa-h3-minimax"), C.WAIT, None), ("H3 at fal, run by a partner", b("c214-bm-aa-h3-fal"), M, None)]
+    b = lambda i: float(K.bench(i)); t = [("H3 Max, fal's own figure", 3.0, C.TINT[M], "under 3"), ("H3 at Nunchux, labeled as modified", b("c214-bm-aa-h3-nunchux-turbo"), C.WAIT, None), ("H3 at MachGen, as published", b("c214-bm-aa-h3-machgen"), C.WAIT, None), ("H3 Max bought through Runware", b("fal8-bm-runware-h3max"), M, None), ("H3 at its maker", b("c214-bm-aa-h3-minimax"), C.WAIT, None), ("H3 at fal, run by a partner", b("c214-bm-aa-h3-fal"), M, None)]
     fig, ax = K.figure("One model, 4 seconds or 3 minutes: it depends on the seller", "Seconds of waiting for a clip of 5 seconds of MiniMax H3, 2026. Orange: sold by fal.", h=4.4, left=.36, bottom=.14)
     for i, (n, v, c, s) in enumerate(reversed(t)):
         ax.barh(i, v, height=.56, color=c, edgecolor=M if c == C.TINT[M] else "none", lw=1.4); ax.text(v + 2, i, s or (f"{v:.0f}" if v % 1 != .5 else f"{v:.1f}"), va="center", fontweight="bold")

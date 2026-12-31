@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 516" width="960" height="516" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">A closed version of its own free program, on engines of others</title>
+<desc id="d">Own and closed: Anyscale Runtime. Own and open: Ray, Ray Serve. Open by others: vLLM, SGLang, HAProxy, Dynamo&#x27;s index. Suppliers: clouds, and first rentals of its own.</desc>
+<defs></defs>
+<rect width="960" height="516" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >A closed version of its own free program, on engines of others</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Only parts that Anyscale has documented</text>
+<rect x="28.0" y="80.0" width="904.0" height="40.0" rx="8" fill="#eceef1" stroke="#191919" stroke-width="1.6" ></rect>
+<text x="480.0" y="104.5" font-size="14" fill="#191919" text-anchor="middle" font-weight="700" >The customer&#x27;s programs in Python</text>
+<rect x="28.0" y="132.0" width="904.0" height="72.2" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.5" ></rect>
+<text x="44.0" y="164.1" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Own, closed</text>
+<text x="44.0" y="182.1" font-size="12" fill="#555555" text-anchor="start" >sold</text>
+<rect x="182.0" y="144.0" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="302.7" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Anyscale Runtime</text>
+<text x="302.7" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >faster version of Ray</text>
+<rect x="432.3" y="144.0" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="553.0" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Control</text>
+<text x="553.0" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >machines, users, bills</text>
+<rect x="682.7" y="144.0" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="803.3" y="162.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Workspaces, jobs</text>
+<text x="803.3" y="181.7" font-size="12" fill="#555555" text-anchor="middle" >tools for teams</text>
+<rect x="28.0" y="216.2" width="904.0" height="72.2" rx="8" fill="#dcf0df" stroke="#008a17" stroke-width="1.5" ></rect>
+<text x="44.0" y="248.3" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Own, open</text>
+<text x="44.0" y="266.3" font-size="12" fill="#555555" text-anchor="start" >led by Anyscale</text>
+<rect x="182.0" y="228.2" width="366.5" height="48.2" rx="8" fill="#ffffff" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="365.2" y="246.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Ray</text>
+<text x="365.2" y="265.9" font-size="12" fill="#555555" text-anchor="middle" >spreads work over machines</text>
+<rect x="557.5" y="228.2" width="366.5" height="48.2" rx="8" fill="#ffffff" stroke="#008a17" stroke-width="1.6" ></rect>
+<text x="740.8" y="246.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Ray Serve</text>
+<text x="740.8" y="265.9" font-size="12" fill="#555555" text-anchor="middle" >copies, places, routes engines</text>
+<rect x="28.0" y="300.4" width="904.0" height="72.2" rx="8" fill="#f5f6f8" stroke="#555555" stroke-width="1.5" ></rect>
+<text x="44.0" y="332.5" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Open, by others</text>
+<text x="44.0" y="350.5" font-size="12" fill="#555555" text-anchor="start" >used inside</text>
+<rect x="182.0" y="312.4" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="302.7" y="330.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >vLLM, SGLang</text>
+<text x="302.7" y="350.1" font-size="12" fill="#555555" text-anchor="middle" >compute the answers</text>
+<rect x="432.3" y="312.4" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="553.0" y="330.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >HAProxy</text>
+<text x="553.0" y="350.1" font-size="12" fill="#555555" text-anchor="middle" >front door</text>
+<rect x="682.7" y="312.4" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#555555" stroke-width="1.6" ></rect>
+<text x="803.3" y="330.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Dynamo&#x27;s index</text>
+<text x="803.3" y="350.1" font-size="12" fill="#555555" text-anchor="middle" >who knows which text</text>
+<rect x="28.0" y="384.6" width="904.0" height="72.2" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.5" ></rect>
+<text x="44.0" y="416.7" font-size="15.5" fill="#191919" text-anchor="start" font-weight="700" >Suppliers</text>
+<text x="44.0" y="434.7" font-size="12" fill="#555555" text-anchor="start" >machines</text>
+<rect x="182.0" y="396.6" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="302.7" y="415.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >The customer&#x27;s cloud</text>
+<text x="302.7" y="434.3" font-size="12" fill="#555555" text-anchor="middle" >or its own hall</text>
+<rect x="432.3" y="396.6" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="553.0" y="415.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >AWS, Google, Microsoft</text>
+<text x="553.0" y="434.3" font-size="12" fill="#555555" text-anchor="middle" >for the hosted version</text>
+<rect x="682.7" y="396.6" width="241.3" height="48.2" rx="8" fill="#ffffff" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="803.3" y="415.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >First own rentals</text>
+<text x="803.3" y="434.3" font-size="12" fill="#555555" text-anchor="middle" >December 2026</text>
+<text x="28.0" y="504.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: Anyscale documentation; Ray at commit de9edcc, 30 December 2026.</text>
+</svg>

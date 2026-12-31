@@ -1,10 +1,10 @@
 # Progress
 
-**Last session:** 8 (30 and 31 December 2026) · **State:** Parts 0 to 3 and the audit are finished; Part 4 has 12 of its 35 pages · **Data refreshed:** 30 and 31 December 2026
+**Last session:** 9 (31 December 2026) · **State:** Parts 0 to 4 and the audit are finished · **Data refreshed:** 30 and 31 December 2026
 
 ## Exact next step
 
-**Merge the Session 8 pull request into `main`, then start Session 9:** the last seven deep dives (4.3.10 to 4.3.16), thirty-five short profiles (4.4), five comparisons (4.5), seven business cases (4.6), in-house teams (4.7), deals (4.8), people (4.9), and a review of all of Part 4. Read "Ready for Session 9" below first.
+**Merge the Session 9 pull request into `main`, then start Session 10:** Parts 5 and 6, the reference pages, the fast path, a fresh-reader test, a refresh of old facts and the final checks. Read "Ready for Session 10" below first.
 
 ## Session log
 
@@ -17,8 +17,8 @@
 | **5** | Breakthrough stories; remaining 2.19 cases; review Part 2 | Done; merged on 30 December 2026 |
 | **6** | 3.0; 3.2 to 3.7; 3.17 tiny engine | Done; merged on 30 December 2026 |
 | **7** | 3.8 to 3.16; 3.18; 3.19; review Part 3 | Done; merged on 30 December 2026 |
-| **8** | Company database; 4.0; 4.1; first eight deep dives | Done; pull request to merge |
-| 9 | Remaining deep dives; 4.4 to 4.9; review Part 4 | Not started |
+| **8** | Company database; 4.0; 4.1; first eight deep dives | Done; merged on 31 December 2026 |
+| **9** | Remaining deep dives; 4.4 to 4.9; review Part 4 | Done; pull request to merge |
 | 10 | Parts 5 and 6; reference; fast path; final checks | Not started |
 
 ## Pages against target
@@ -27,7 +27,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 
 | Page | Words | Target | Pictures | Minimum |
 |---|---|---|---|---|
-| 0.1 One-page map | 1,315 | 1,500 | 4 | 4 |
+| 0.1 One-page map | 1,300 | 1,500 | 4 | 4 |
 | 0.2 Life of one request | 1,579 | 2,000 | 4 | 4 |
 | 0.3 Reading a performance claim | 1,772 | 2,000 | 5 | 4 |
 | 1.1 Prefill and decode | 1,639 | 1,900 | 5 | 4 |
@@ -35,31 +35,31 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 1.3 KV cache | 1,534 | 1,900 | 6 | 4 |
 | 1.4 Batching | 1,464 | 1,900 | 5 | 4 |
 | 1.5 Workloads | 1,472 | 1,900 | 5 | 4 |
-| 2.0 History | 4,365 | 4,500 | 8 | 8 |
+| 2.0 History | 4,364 | 4,500 | 8 | 8 |
 | 2.1 Kernels and compilers | 2,660 | 2,800 | 11 | 8 |
 | 2.2 Efficient attention | 2,489 | 2,800 | 12 | 8 |
 | 2.3 Prefix caching | 2,694 | 2,800 | 10 | 8 |
 | 2.4 KV cache compression | 2,508 | 2,800 | 12 | 8 |
-| 2.5 KV cache offloading | 2,737 | 2,800 | 9 | 8 |
+| 2.5 KV cache offloading | 2,750 | 2,800 | 9 | 8 |
 | 2.6 Quantization | 2,542 | 2,800 | 12 | 8 |
 | 2.7 Speculative decoding | 2,715 | 2,800 | 13 | 8 |
-| 2.8 Splitting prefill from decode | 2,873 | 2,800 | 10 | 8 |
+| 2.8 Splitting prefill from decode | 2,892 | 2,800 | 10 | 8 |
 | 2.9 Serving expert models | 2,634 | 2,800 | 12 | 8 |
-| 2.10 Parallelism and racks | 2,645 | 2,800 | 13 | 8 |
-| 2.11 Scheduling and cache-aware routing | 2,703 | 2,800 | 11 | 8 |
+| 2.10 Parallelism and racks | 2,679 | 2,800 | 13 | 8 |
+| 2.11 Scheduling and cache-aware routing | 2,718 | 2,800 | 11 | 8 |
 | 2.12 Model routing and cascades | 2,596 | 2,800 | 12 | 8 |
 | 2.13 Pruning and distillation | 2,604 | 2,800 | 13 | 8 |
-| 2.14 Pictures, video and voice | 2,723 | 2,800 | 12 | 8 |
+| 2.14 Pictures, video and voice | 2,762 | 2,800 | 12 | 8 |
 | 2.15 Structured output and agents | 2,718 | 2,800 | 11 | 8 |
-| 2.16 AI-written inference code | 2,724 | 2,800 | 12 | 8 |
+| 2.16 AI-written inference code | 2,868 | 2,800 | 12 | 8 |
 | 2.17 How techniques combine | 2,917 | 3,000 | 6 | 6 |
-| 2.18.1 Shrinking attention memory | 1,115 | 1,200 | 5 | 5 |
+| 2.18.1 Shrinking attention memory | 1,135 | 1,200 | 5 | 5 |
 | 2.18.2 Continuous batching | 1,085 | 1,200 | 6 | 5 |
 | 2.18.3 FlashAttention | 1,109 | 1,200 | 6 | 5 |
 | 2.18.4 PagedAttention and vLLM | 1,097 | 1,200 | 5 | 5 |
 | 2.18.5 Speculative decoding | 1,033 | 1,200 | 5 | 5 |
 | 2.18.6 Low-precision inference | 996 | 1,200 | 6 | 5 |
-| 2.18.7 RadixAttention and cached prices | 1,048 | 1,200 | 5 | 5 |
+| 2.18.7 RadixAttention and cached prices | 1,051 | 1,200 | 5 | 5 |
 | 2.18.8 Splitting prefill from decode | 1,045 | 1,200 | 5 | 5 |
 | 2.18.9 The cache as the center | 1,124 | 1,200 | 5 | 5 |
 | 2.18.10 Giant expert models on a rack | 1,106 | 1,200 | 6 | 5 |
@@ -73,51 +73,95 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.19.6 Coding-agent traffic | 1,437 | 1,500 | 6 | 5 |
 | 2.19.7 vLLM and SGLang on a rack | 1,534 | 1,500 | 6 | 5 |
 | 2.19.8 Moving to another engine | 1,465 | 1,500 | 5 | 5 |
-| 2.19.9 When optimization goes wrong | 1,579 | 1,500 | 6 | 5 |
+| 2.19.9 When optimization goes wrong | 1,583 | 1,500 | 6 | 5 |
 | 2.19.10 Same model, different answers | 1,445 | 1,500 | 6 | 5 |
-| 3.0 History of the engines | 3,866 | 4,000 | 10 | 8 |
-| 3.1 vLLM | 2,954 | 3,000 | 14 | 8 |
-| 3.2 SGLang | 2,860 | 3,000 | 11 | 8 |
-| 3.3 TensorRT-LLM | 2,921 | 3,000 | 10 | 8 |
+| 3.0 History of the engines | 3,865 | 4,000 | 10 | 8 |
+| 3.1 vLLM | 2,991 | 3,000 | 14 | 8 |
+| 3.2 SGLang | 2,878 | 3,000 | 11 | 8 |
+| 3.3 TensorRT-LLM | 2,985 | 3,000 | 10 | 8 |
 | 3.4 NVIDIA Dynamo | 3,041 | 3,000 | 10 | 8 |
-| 3.5 llm-d and Kubernetes | 2,724 | 3,000 | 10 | 8 |
+| 3.5 llm-d and Kubernetes | 2,744 | 3,000 | 10 | 8 |
 | 3.6 The cache layer | 2,818 | 3,000 | 9 | 8 |
 | 3.7 llama.cpp and the local stack | 2,643 | 3,000 | 11 | 8 |
-| 3.8 Compilers | 1,977 | 2,000 | 5 | 5 |
-| 3.9 Kernels and kernel languages | 1,965 | 2,000 | 5 | 5 |
+| 3.8 Compilers | 2,008 | 2,000 | 5 | 5 |
+| 3.9 Kernels and kernel languages | 1,971 | 2,000 | 5 | 5 |
 | 3.10 Optimization toolkits | 1,903 | 2,000 | 6 | 5 |
-| 3.11 Orchestration and routing | 1,904 | 2,000 | 5 | 5 |
-| 3.12 Structured output and agent runtimes | 1,862 | 2,000 | 6 | 5 |
+| 3.11 Orchestration and routing | 1,914 | 2,000 | 5 | 5 |
+| 3.12 Structured output and agent runtimes | 1,895 | 2,000 | 6 | 5 |
 | 3.13 Media frameworks | 1,721 | 2,000 | 6 | 5 |
-| 3.14 One framework, many chips | 1,854 | 2,000 | 5 | 5 |
+| 3.14 One framework, many chips | 1,873 | 2,000 | 5 | 5 |
 | 3.15 Framework comparison | 2,000 | 2,000 | 5 | 4 |
 | 3.16 Measuring performance | 1,799 | 2,000 | 6 | 4 |
 | 3.17 The tiny engine | 2,359 | 3,000 | 6 | 4 |
-| 3.18 Hardware | 3,700 | 4,000 | 7 | 6 |
+| 3.18 Hardware | 3,828 | 4,000 | 7 | 6 |
 | 3.19.1 vLLM's redesign | 1,450 | 1,500 | 5 | 5 |
 | 3.19.2 SGLang's language | 1,305 | 1,500 | 5 | 5 |
-| 3.19.3 The end of TGI | 1,345 | 1,500 | 5 | 5 |
-| 3.19.4 NVIDIA opens its software | 1,361 | 1,500 | 5 | 5 |
+| 3.19.3 The end of TGI | 1,373 | 1,500 | 5 | 5 |
+| 3.19.4 NVIDIA opens its software | 1,408 | 1,500 | 5 | 5 |
 | 3.19.5 A new model on release day | 1,294 | 1,500 | 6 | 5 |
 | 3.19.6 AMD's software gap | 1,715 | 1,500 | 6 | 5 |
-| 4.0 How the industry formed | 4,208 | 4,000 | 10 | 8 |
-| 4.1 Market map and twelve briefs | 6,077 | 6,000 | 10 | 8 |
-| 4.2 The database | 589 | | 4 | 4 |
+| 4.0 How the industry formed | 4,308 | 4,000 | 10 | 8 |
+| 4.1 Market map and twelve briefs | 6,449 | 6,000 | 11 | 8 |
+| 4.2 The database | 589 |  | 4 | 4 |
 | 4.3.1 Baseten | 2,298 | 1,800 | 8 | 5 |
-| 4.3.2 Fireworks AI | 2,234 | 1,800 | 10 | 5 |
-| 4.3.3 Together AI | 2,063 | 1,800 | 9 | 5 |
-| 4.3.4 Modal | 1,963 | 1,800 | 10 | 5 |
-| 4.3.5 fal | 1,873 | 1,800 | 9 | 5 |
-| 4.3.6 DeepInfra | 2,121 | 1,800 | 10 | 5 |
-| 4.3.7 Inferact | 1,913 | 1,800 | 8 | 5 |
-| 4.3.8 RadixArk | 1,782 | 1,800 | 8 | 5 |
-| 4.3.9 Tensormesh | 1,791 | 1,800 | 8 | 5 |
+| 4.3.2 Fireworks AI | 2,262 | 1,800 | 10 | 5 |
+| 4.3.3 Together AI | 2,121 | 1,800 | 9 | 5 |
+| 4.3.4 Modal | 2,028 | 1,800 | 10 | 5 |
+| 4.3.5 fal | 2,007 | 1,800 | 9 | 5 |
+| 4.3.6 DeepInfra | 2,122 | 1,800 | 10 | 5 |
+| 4.3.7 Inferact | 1,963 | 1,800 | 8 | 5 |
+| 4.3.8 RadixArk | 1,786 | 1,800 | 8 | 5 |
+| 4.3.9 Tensormesh | 1,863 | 1,800 | 8 | 5 |
+| 4.3.10 Modular | 2,211 | 1,800 | 7 | 5 |
+| 4.3.11 Gimlet Labs | 1,683 | 1,800 | 7 | 5 |
+| 4.3.12 Anyscale (Ray) | 2,112 | 1,800 | 7 | 5 |
+| 4.3.13 Red Hat inference (Neural Magic, llm-d) | 1,797 | 1,800 | 9 | 5 |
+| 4.3.14 NVIDIA's inference software business | 2,251 | 1,800 | 7 | 5 |
+| 4.3.15 SiliconFlow | 2,300 | 1,800 | 9 | 5 |
+| 4.3.16 OpenRouter (the wild card) | 2,298 | 1,800 | 8 | 5 |
+| 4.4 Thirty-five short profiles | 1,700 | 600 | 4 | 4 |
+| 4.4.1 Chip makers judged by their software | 2,124 | 2,400 | 9 | 5 |
+| 4.4.2 Large clouds and GPU clouds | 2,200 | 1,800 | 7 | 5 |
+| 4.4.3 Token sellers and platforms | 1,743 | 1,800 | 6 | 5 |
+| 4.4.4 Agents, gateways and local programs | 1,622 | 1,500 | 5 | 5 |
+| 4.4.5 Pictures, video and voice | 1,459 | 1,500 | 5 | 5 |
+| 4.4.6 Smaller models, faster kernels, shelves for notes | 1,556 | 1,500 | 5 | 5 |
+| 4.5.1 Baseten, Fireworks and Together | 1,249 | 900 | 4 | 4 |
+| 4.5.2 Modal and other serverless platforms | 1,100 | 900 | 4 | 4 |
+| 4.5.3 vLLM with Inferact, and SGLang with RadixArk | 1,026 | 900 | 4 | 4 |
+| 4.5.4 Private engines against open-source engines | 1,299 | 900 | 4 | 4 |
+| 4.5.5 fal and other media-inference providers | 1,139 | 900 | 4 | 4 |
+| 4.6.1 How inference clouds reached very high valuations | 1,289 | 900 | 6 | 5 |
+| 4.6.2 Turning an open-source engine into a company | 1,041 | 900 | 5 | 5 |
+| 4.6.3 The compiler startups | 1,268 | 900 | 5 | 5 |
+| 4.6.4 Why chip makers buy inference software companies | 917 | 900 | 5 | 5 |
+| 4.6.5 A price war | 1,400 | 900 | 5 | 5 |
+| 4.6.6 One customer moved in-house, one moved out | 1,135 | 900 | 5 | 5 |
+| 4.6.7 A lost lead | 957 | 900 | 5 | 5 |
+| 4.7 In-house teams | 1,588 | 2,000 | 4 | 4 |
+| 4.8 Deals | 1,799 | 2,000 | 6 | 4 |
+| 4.9 People and origins | 1,432 | 1,500 | 7 | 4 |
 
-Most pages of Parts 0 to 3 run a tenth to a fifth below their targets. The pages of Part 4 run up to a quarter above them, because the reviews added tests and conditions. Session 9 should shorten them when it reviews Part 4 as a whole.
+Most pages of Parts 0 to 3 run a tenth to a fifth below their targets. The company pages of Sessions 8 and 9 run up to a quarter above them, because the reviews added tests and conditions. 4.7 to 4.9 stay below the target.
 
 Also done: 10 interactive pages of 14 and the offline company database, 24 animations of 24, and 10 labs, two more than planned.
 
 ## Independent reviews
+
+**Session 9, the new pages and Part 4 as a whole.** Six reviewers who had not seen the drafting notes worked on 31 December 2026: one on the seven deep dives, one on the short profiles, one on the comparisons, one on the business cases, one on in-house teams, deals and people, and one on Part 4 as one book. They reported 257 material and 206 minor points, some of them more than once. The largest changes:
+
+- **Verdicts:** OpenRouter was the only firm called durable. One rival gave up, but another keeps growing, so it is temporary now. No firm of the sixteen has a durable lead. All scores stand side by side in Figure 11 of page 4.1.
+- **Short profiles:** each had told the test that suited it. One table now shows the same tests for all thirteen sellers of tokens, also the half that Groq, Nebius and Novita missed.
+- **Security:** 19 of the 35 firms had a case in 2026, not 13. Each has a link in `data/calc/short_profiles.csv`.
+- **SiliconFlow:** a customer had been quoted the wrong way round.
+- **NVIDIA:** it is or was a shareholder of eight of the sixteen firms. The page says so now.
+- **4.8, deals:** purchases, licenses with hiring, and hires without a license are counted apart, only completed purchases count, and a dead site counts as an end. 32 of 74 products are still on offer. Where only people were hired, all six services ended.
+- **4.5.4, private engines:** in the neutral test the closed engine ran on the writing chips only, and part of the comparison had rested on a straight line between two runs. It now uses the benchmark's own calculator between speeds at which both sides were tested, and finds the two level at normal speeds.
+- **4.6.5, price war:** one hour of a newer chip earns twelve times as much as one of an older chip, not sixteen. The first sum had priced the two with different texts.
+
+**The corrections were checked again.** Four fresh checkers judged them 285 times (some points touch the pages of two checkers): 219 were right, 44 incomplete, 21 had brought a new error, and one had rightly been refused. They found 28 new material points. All were corrected, each at its source.
+
+**A last check.** Two fresh readers read only the 299 lines changed after that. They found 14 material and 46 minor points. The largest: at equal speed the closed engine TileRT is level with SGLang at normal speeds, not ahead; a general hole in Linux had counted against one firm and not against another; two large clouds had been charged with fewer holes than the public database lists; and a rule for the list of deals did not fit its members. All were corrected at the source. Nobody has checked these last corrections.
 
 **Session 8, the new pages and Part 4 as a whole.** Five reviewers who had not seen the drafting notes worked on 30 and 31 December 2026. They reported 209 material points, some of them more than once: 37 on 4.0 and 4.2, 55 on 4.1, 41 on Fireworks, Together, Modal and fal, 39 on DeepInfra, Inferact, RadixArk and Tensormesh, and 37 on Part 4 as one book, with Baseten. The largest changes:
 
@@ -231,44 +275,42 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 
 | File | Rows | Final target | Note |
 |---|---|---|---|
-| companies.csv | 273 | 140 | Target passed. 91% software or services. 91 no longer stand alone, five more have agreed to a sale; `calc/company_life.csv` has the kind of each firm and the source of its founding year |
-| funding.csv | 370 | 200 | Target passed. Some rows are parts of others; `notes` says "do not sum" |
-| revenue.csv | 161 | 40 | Target passed. 85 are run rates, 53 are recognized revenue |
-| deals.csv | 140 | 50 | Target passed |
-| benchmarks.csv | 1,774 | 200 | Target passed |
-| milestones.csv | 1,258 | 120 | Target passed. 1,090 of them stand on the timeline page |
+| companies.csv | 278 | 140 | Target passed. 92% software or services. 92 no longer stand alone, five more have agreed to a sale; `calc/company_life.csv` has the kind of each firm and the source of its founding year |
+| funding.csv | 381 | 200 | Target passed. Some rows are parts of others; `notes` says "do not sum" |
+| revenue.csv | 203 | 40 | Target passed. 100 are run rates, 69 are recognized revenue |
+| deals.csv | 186 | 50 | Target passed |
+| benchmarks.csv | 1,981 | 200 | Target passed |
+| milestones.csv | 1,472 | 120 | Target passed. 1,304 of them stand on the timeline page |
 | curves.csv | 1,008 | | Measured speed-against-throughput points, mostly InferenceX. Output is divided by all GPUs, also in split runs |
 | workloads.csv | 268 | | Traffic shapes with population and period |
 | models.csv | 11 | | Configurations and cache sizes of open models |
 | attention_designs.csv, attention_quality.csv | 23, 34 | | New. Attention design of the most used open models; matched quality tests |
 | precision_labels.csv | 12 | | New. What providers say about the number format they serve |
 | technique_pairs.csv | 35 | | New. Every pair of techniques with public evidence, for page 2.17 |
-| media_prices.csv | 134 | | Price and wait of picture, video and voice services |
+| media_prices.csv | 201 | | Price and wait of picture, video and voice services |
 | model_teachers.csv | 20 | | New. What the makers of the most used open models say about teachers and pruning |
 | hardware_generations.csv | 27 | 20 | One chip for each row, dense figures |
 | frameworks.csv | 109 | 40 | One pinned commit for each |
 | framework_features.csv | 490 | 250 | Target passed. All sixteen techniques for the four main engines, and others where relevant |
-| prices.csv, gpu_prices.csv | 342, 135 | 200 | Target passed |
-| techniques.csv, case_studies.csv | 16, 18 | 16, 38 | Added as pages are written |
+| prices.csv, gpu_prices.csv | 452, 208 | 200 | Target passed |
+| techniques.csv, case_studies.csv | 16, 40 | 16, 38 | Target passed |
 | seller_quality.csv | 111 | | New. Epoch AI's test of one model at many sellers, counted again from the raw logs |
 | native_formats.csv | 20 | | New. Number format in which the most used open models are published |
 | citations.csv | 8 | | New. How often the 2018 paper on guessing ahead was cited, by year |
 | audit_pages.csv, audit_findings.csv | 147, 445 | | Source of the audit page |
 
-## Ready for Session 9
+## Ready for Session 10
 
-- **The pattern for company pages:** `scripts/viz/company_kit.py` draws doors, stack, rounds, ranks, advantage, price lists and merge rights by one rule. Scores go into `data/calc/advantage_scores.csv`, nine rows for each company, by the rule in `docs/reference/evidence-rules.md`.
-- **4.3.10 Modular** belongs to Qualcomm since 28 July 2026 ($3.1 billion in shares). Decide whether the page follows Modular inside Qualcomm or another firm. **4.3.12 Anyscale** is independent again since 9 December 2026 and begins to sell chips with its software. **4.3.15** has a candidate on evidence: SiliconFlow, whose prospectus shows the first full accounts of a token seller.
-- **Wild card (4.3.16), candidates from Session 8:** OpenRouter with Stripe (its fee and its rules), E2B or Daytona (rooms for agents), Decart (software for owners of chips, sale to Amazon not closed), SiliconFlow if it is not 4.3.15.
-- **4.4 profiles:** `data/companies.csv` has a row with source, money and state for every candidate.
-- **4.5 comparisons:** the pages 4.3.1 to 4.3.9 hold the scores, `data/calc/seller_ranks.csv` the ranks of five sellers on one day, `data/calc/modal_same_machine.csv` prices for the same machine, `data/calc/fal_price_ratio.csv` prices against the maker.
-- **4.6 cases:** the raw material is on page 4.0 (compilers, price war, what a sale meant for customers) and in `data/calc/raised_vs_sold.csv`, `mixtral_prices.csv` and `shakeout.csv`. Cursor and Notion moved away from Fireworks (page 4.3.2).
-- **4.7 in-house teams:** `data/calc/lab_engines.csv`, twelve labs with a source for each.
-- **4.8 deals:** 140 rows in `data/deals.csv`. NVIDIA and Hugging Face, Amazon and Decart, and Palo Alto Networks and Applied Compute had not closed on 30 December 2026.
-- **Three questions for the owner,** open since Session 1 or found by a reviewer: early commits show a private email address; `BUILD_SPEC_inference.md` (line 53) and `CLAUDE.md` (the reader line) describe the reader's profession in a public repository; `CLAUDE.md` in `data_tech_db_claude` names an employer. We changed nothing, because these are the owner's files.
-- **Company pages are tied to tables by tests:** `tests/test_companies.py` compares scores, counts and conflict notes. New companies must be added to its list and to `calc/outside_tests.csv` if they sell tokens.
-- **Check first:** whether those deals have closed, Anthropic's first quarterly report as a listed company, results of Cerebras, whether SiliconFlow is listed, and Modal's price list.
-- **Name Anthropic's ties** with a source on every page, in the short note under the snapshot.
+- **Scope:** Part 5 (six pages on economics), Part 6 (five pages of synthesis), the reference pages, the fast path, a fresh-reader test, a refresh of facts older than 30 days, final checks and the final report.
+- **5.1 and 5.3, cost and margin:** `data/calc/market_margins.csv` (18 public margins), `scripts/calc/price_war.py` (what a million tokens costs a seller), `scripts/calc/valuations.py`, `data/calc/valuation_listed.csv` (listed clouds and software firms), the accounts of SiliconFlow (page 4.3.15).
+- **5.2, prices over time:** `data/prices.csv` (452 rows), `data/calc/price_weekly.csv`, `price_70b.csv`, `mixtral_prices.csv`.
+- **5.4, business models:** the comparisons 4.5.1 and 4.5.2, support prices in `data/calc/support_prices.csv`, `data/calc/serverless_bill.csv`.
+- **5.5, demand:** Vercel's and OpenRouter's shares by month (pages 4.4.3 and 4.3.16).
+- **5.6, build, rent or buy:** case 4.6.6 gives two break-even sums (`scripts/calc/inhouse_cases.py`), page 4.3.12 a third (`scripts/calc/anyscale_case.py`).
+- **6.1 and 6.3:** the sixteen score tables (`data/calc/advantage_scores.csv`), the deals (`data/calc/deal_results.csv`), the engine leads (`data/calc/engine_leads.csv`).
+- **6.2, AI-written optimization:** card 2.16, µSmith on page 4.5.4, AMD's agents on 4.4.1, Gimlet on 4.3.11.
+- **Check first:** whether the European Commission has decided on Hugging Face, whether Decart, Applied Compute and Koyeb have closed, whether Anthropic has reported as a listed company, and new releases of vLLM, SGLang and Dynamo since the pinned ones.
+- **Decisions for the owner:** what to do with numbers from Artificial Analysis (see the [verification log](docs/reference/verify-log.md), "Terms of a source"). Open since Session 1: early commits show a private email address; `BUILD_SPEC_inference.md` and `CLAUDE.md` describe the reader's profession; `CLAUDE.md` in `data_tech_db_claude` names an employer. We changed nothing, because these are the owner's files.
 
 ## Findings that affect later sessions
 
@@ -326,6 +368,9 @@ See the [verification log](docs/reference/verify-log.md) for every caution, conf
 18. **Case 3.19.6 rests on one benchmark.** The mix of models and chips changed during the year, so "the gap" is a range and not a line.
 19. One claim on 3.8, vLLM without its compiler, is marked `[VERIFY]`.
 20. Results previewed on 21 December for AI-written kernels cannot be repeated by outsiders yet.
-21. **Part 4 rests largely on the companies' own words.** 45% of the revenue figures and 44% of the funding rounds are grade E, and no host has published a margin or a profit. Filings on sec.gov refused automated reading in this session, so facts from them rest on rows read earlier.
+21. **Part 4 rests largely on the companies' own words.** 40% of the revenue figures and 43% of the funding rounds are grade E, and no American host has published a margin or a profit. Filings on sec.gov refused automated reading in this session, so facts from them rest on rows read earlier.
 22. **The advantage scores are judgments by one rule.** Firms with a public price list are measured more often than others, and a private deployment is measured by nobody. The scores should not be added up.
 23. **Nearly half of the founding years** on page 4.0 come from directories or the press and may be off by one.
+24. **The short profiles are short.** For most of the 35 firms two or three outside facts carry the judgment. The index sorts them by our reading.
+25. **Small numbers.** What becomes of a product after a sale (74 purchases, 6 licenses with hiring, 6 hires), how long an engine's lead lasts (7) and what an origin in a laboratory is worth (41 firms) are patterns, not proofs.
+26. **Case 4.6.6 has no bill after the move.** The saving is our arithmetic from the customer's own study.

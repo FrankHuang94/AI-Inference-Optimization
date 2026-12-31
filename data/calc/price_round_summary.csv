@@ -1,0 +1,30 @@
+measure,value
+offers with a price,71
+sellers,48
+requests in 30 minutes,5159970
+"cheapest, cents a call",0.0425
+lower quarter,0.135
+middle,0.177
+upper quarter,0.325
+dearest,1.8535
+dearest / cheapest,43.6
+"middle half, dearest / cheapest",2.41
+dearest below 300 tokens a second,0.9405
+that / cheapest,22.1
+maker now,0.4251
+offers cheaper than the maker now,55
+offers cheaper than the maker off-peak (0.213),43
+"half of all requests went to offers at or below, cents",0.1371
+"share of requests, cheapest quarter of offers %",43.1
+"share of requests, dearest quarter %",3.5
+share of requests at 300+ tokens a second %,2.4
+offers with a discount,13
+their share of requests %,17.5
+format fp4: offers,6
+format fp4: share of requests %,9.9
+format fp8: offers,32
+format fp8: share of requests %,48.0
+format mxfp4: offers,3
+format mxfp4: share of requests %,4.6
+format unknown: offers,30
+format unknown: share of requests %,37.5

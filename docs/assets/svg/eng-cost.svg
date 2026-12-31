@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 221" width="960" height="221" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">An engine for one model on one chip, written by agents</title>
+<desc id="d">Claude Code writes, measures and corrects. 655 to 7,971 chip hours, 4 to 22 days for each model.</desc>
+<defs><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<rect width="960" height="221" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >An engine for one model on one chip, written by agents</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >What the authors of µSmith report for building it</text>
+<rect x="28.0" y="80.0" width="206.5" height="74.6" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="131.2" y="103.8" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Agents write</text>
+<text x="131.2" y="123.3" font-size="12" fill="#555555" text-anchor="middle" >Claude Code with Claude Opus</text>
+<text x="131.2" y="139.1" font-size="12" fill="#555555" text-anchor="middle" >5.5</text>
+<path d="M237.5,117.3 L257.5,117.3" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="260.5" y="80.0" width="206.5" height="74.6" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="363.8" y="103.8" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >The chips test</text>
+<text x="363.8" y="123.3" font-size="12" fill="#555555" text-anchor="middle" >655 to 7,971 chip hours for</text>
+<text x="363.8" y="139.1" font-size="12" fill="#555555" text-anchor="middle" >each of six models</text>
+<path d="M470.0,117.3 L490.0,117.3" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="493.0" y="80.0" width="206.5" height="74.6" rx="8" fill="#eeeeee" stroke="#a9a9a9" stroke-width="1.6" ></rect>
+<text x="596.2" y="111.7" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Time</text>
+<text x="596.2" y="131.2" font-size="12" fill="#555555" text-anchor="middle" >4 to 22 days for each model</text>
+<path d="M702.5,117.3 L722.5,117.3" fill="none" stroke="#555555" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a555555)" />
+<rect x="725.5" y="80.0" width="206.5" height="74.6" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="828.8" y="103.8" font-size="13.5" fill="#191919" text-anchor="middle" font-weight="700" >Price of the chips</text>
+<text x="828.8" y="123.3" font-size="12" fill="#555555" text-anchor="middle" >$40K to $64K at most, at $5 to</text>
+<text x="828.8" y="139.1" font-size="12" fill="#555555" text-anchor="middle" >$8 an hour (our assumption)</text>
+<text x="28.0" y="178.6" font-size="12.5" fill="#555555" text-anchor="start" >Not given: what the agents themselves cost. No code is public. Another engine is needed for the next model and the next chip.</text>
+<text x="28.0" y="209.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: µSmith, arXiv 2612.02898, 1 December 2026, NVIDIA and University of Toronto, grade C.</text>
+</svg>

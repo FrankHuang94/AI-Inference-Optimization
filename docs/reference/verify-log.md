@@ -2,6 +2,85 @@
 
 What we could not confirm, what conflicts, and what could not be opened. Newest session first.
 
+## Session 9, 31 December 2026
+
+Covers the last seven company pages (4.3.10 to 4.3.16), thirty-five short profiles (4.4), five comparisons (4.5), seven business cases (4.6), in-house teams (4.7), deals (4.8) and people (4.9).
+
+### Claims used on a page with a caution
+
+| Page | Claim | Problem | How the page handles it |
+|---|---|---|---|
+| 4.3.10 | Price of Modular | $3.9B agreed, $3.1B on closing day, $2.7B two days later, $2.6B in the books | All four stand on the page, each with its date |
+| 4.3.11 | "Up to 1,600 tokens a second", "up to 6 times" | From a joint laboratory; chips, lengths, users and price are not published | Grade D; "the bars are not alike" in the caption |
+| 4.3.11 | OpenAI is a customer | One report behind a paywall | Grade E; no case study |
+| 4.3.12 | $5.50 for a B200, and what its own list price does to the sum | The second sum is ours | Said on the page and in the picture; `scripts/calc/anyscale_case.py` |
+| 4.3.12 | Share of Ray's changes | 43% by address, 59% by person | Both printed, with the rule |
+| 4.3.13 | Share of vLLM's changes by person | A person counts for the last company address; one name was moved by hand after a post of the project | Rule in the caption; `data/calc/vllm_by_company.csv` |
+| 4.3.13 | Days until a security hole is repaired | Our count from two databases of Red Hat | Grade A for the dates, "our count" |
+| 4.3.13 | 7 billion tokens a day at one customer | Customer's words in the seller's release; no chips, models or cache share | "Is it plausible?" on the page |
+| 4.3.14 | What NVIDIA earns with software | Last figure of February 2025 | The date stands beside it |
+| 4.3.15 | Sales of SiliconFlow | A draft prospectus, converted by the yearly average rate | "Draft" and the rate in the note of each row |
+| 4.4.1 to 4.4.6 | Places by speed and cost | Our count of places at Artificial Analysis on 30 and 31 December; the site's terms forbid automated reading (see "Terms of a source") | Only places and a few derived ratios are printed |
+| 4.4.1 | Groq's free plan before the cut | The limits page proves 100 requests a day today (grade B); the 1,000 of before stand only in a blog | Grade E for the old number |
+| 4.4.1 | Tenstorrent's marks | Its own list and its own meaning of the words | Said in the caption |
+| 4.4.2 | Days until a model reaches Bedrock | Our count from AWS notices and first listings elsewhere | `data/calc/bedrock_days.csv` |
+| 4.5.2 | A monthly bill at ten sellers | The job is ours, 60 seconds of loading are assumed equal for all | Said in the caption and in the script |
+| 4.5.2 | Real start times | Single runs by two outsiders; models and chips differ | "Models and chips differ" |
+| 4.5.4 | Forty comparisons | Our collection by one rule; gains of different kinds | Rule on the page; two lost pages are named |
+| 4.5.4 | How long a lead lasted | Only leads with two dates | "Quick catches may be overrepresented" |
+| 4.6.1 | Value for a dollar of sales | Only five pairs rest on two statements of the company for the same month | Said below the table |
+| 4.6.2 | Share of the code by person | People without a company address are missing | "At least that large" |
+| 4.6.5 | What a token costs a seller | Our model | Script and inputs named |
+| 4.6.6 | Fin's bill after the move | Not public; our arithmetic from its own study | "Our arithmetic" in the text and the picture |
+| 4.6.7 | Why fal overtook Replicate | Nobody says it; the founders name neither fal nor money | "Our reading", with what speaks against it |
+| 4.7 | Changes by company address | Two thirds of all changes show no company | "A zero is no proof" |
+| 4.8 | What became of 86 products (74 purchases, 6 licenses with hiring, 6 hires) | Our look at sites and notices on one day; dead sites count as ended | Rule and links in `data/calc/deal_results.csv` |
+| 4.9 | Founders from a laboratory | A written rule; four weak cases | Counts without and with the weak cases |
+
+### `[VERIFY]` later
+
+- The day on which Groq became a limited liability company (22 June 2026 by search results only), and for which plan its limits page speaks.
+- Whether the sales of Koyeb, SqueezeBits, Daily and of Character.AI's platform have closed.
+- The final price and closing day of Taalas in a filing.
+- Which chips serve three of Tenstorrent's five models on OpenRouter.
+- Whether the rooms of E2B, Daytona and Vercel were open to the three holes that Amazon closed in Firecracker in 2026. One search for each found no word. Cloudflare builds on Firecracker, too, and was not searched for this.
+- Which model inside Amazon's coding agent Kiro wrote the engine Mantle. Kiro offers Claude among others.
+
+### Conflicts between sources
+
+- **Groq:** $17.0 billion for the license (filing), $20 billion with shares for the engineers (lawsuit, by the press).
+- **Who ended the sale of Anyscale:** three versions, as in Session 8.
+- **Runpod's quick start:** 6 to 12 seconds (a rival), 68 to 98 seconds (its own test).
+- **Runpod's H100 on demand:** $5.89 on its price page, $4.18 in its documentation.
+- **OneFlow:** sold in 2023 (press), under the control of SiliconFlow's founder in 2023 to 2025 (prospectus). The row keeps the first and names the second.
+- **Largest company in vLLM:** Red Hat by its own page of October 2026, fourth by our count since July.
+- **Perplexity's own models:** served by its engine ROSE (its job ad) or through Crusoe (Crusoe's release).
+- **Fireworks and fal by the press:** several sums for the same month; the rows keep them apart.
+- **Cerebras' wafers:** 1.5 to 2.5 years (a short seller), 3 to 5 (its books), ten (its supplier's test, by its own word).
+- **SambaNova with NVIDIA, for each watt:** half of a rack by InferenceX, 0.78 by Artificial Analysis at nearly the same speed.
+- **Red Hat's tokens a week:** "a trillion in 3 days" and "every week" in one post.
+- **OpenRouter's revenue:** $140 million a year in July 2026 (an outside estimate); at most about $100 million by its own report on the week with the highest spending (our sum).
+- **E2B's run rate:** $120 million in the headline of its release, $100 million in the text.
+- **LiteLLM, the poisoned version of March 2026:** online for about 40 minutes (LiteLLM) or about three hours (Snyk).
+- **SiliconFlow's money raised:** 3.4 billion yuan by its own count, about 2.8 billion by Caixin. Its own statement on the B round was higher than its filing.
+- **Bing's saving with TensorRT-LLM:** 57% by its own word, 36% by its own figures.
+
+### Terms of a source
+
+The terms of Artificial Analysis (section 3.3) forbid scripts that query the site and the republishing of its tables. We read this during Session 9. Until then several helpers had opened pages of the site by script, as in earlier sessions. After that no request was sent. The new pages print only places, counts and a few ratios of ours. Older pages quote single results with a link. The owner has to decide whether to keep them or to ask for permission.
+
+### Could not open
+
+Bloomberg, The Information, the Financial Times, Forbes, Axios, Business Wire and GlobeNewswire (read through others, graded E, or not used); docs.redhat.com; koyeb.com; etched.com; HashiCorp's blog; Netflix's engineering blog; the full prospectuses of Anthropic and Nscale; the sites of BentoML, Clarifai, CentML and Predibase, which no longer answer. Some sites refused the command line and opened with the page reader (sec.gov, ftc.gov, d-matrix.ai, TechCrunch). A few helpers had sent a browser's name in their requests. They reported it, tested their links again under the tool's own name, and dropped pages that had opened only under the other name.
+
+### Not found
+
+A margin of any American host. Any revenue figure of Inferact, RadixArk, Tensormesh, Anyscale (as an amount), Groq, SambaNova, Etched, Tenstorrent or d-Matrix. Sales, customers or staff of Red Hat's AI business. A customer of Gimlet Labs in its own words. The number of people who work on the engine at any large lab. An outside repeat of any seller's engine comparison. A neutral test of fast starts of GPUs. A firm that left Replicate and says so by name. A price for 62 of the 96 deals on page 4.8. What any school earned from vLLM, SGLang or LMCache.
+
+### Links
+
+As in Session 8, `make check-external` was not run. The links were opened one by one while facts were checked.
+
 ## Session 8, 30 and 31 December 2026
 
 Covers the history of the industry (4.0), the market map (4.1), the database (4.2) and eight company pages (4.3.2 to 4.3.9).

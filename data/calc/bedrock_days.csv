@@ -1,0 +1,10 @@
+model,first_listed,on_bedrock,days,state,source_url
+DeepSeek V3.2,2025-12-01,2026-02-10,71,on Bedrock,https://aws.amazon.com/about-aws/whats-new/2026/02/amazon-bedrock-adds-support-six-open-weights-models/
+Kimi K2.5,2026-01-27,2026-02-10,14,on Bedrock,https://aws.amazon.com/about-aws/whats-new/2026/02/amazon-bedrock-adds-support-six-open-weights-models/
+GLM 5,2026-02-11,2026-03-18,35,on Bedrock,https://aws.amazon.com/about-aws/whats-new/2026/03/amazon-bedrock-minimax-glm/
+DeepSeek V4,2026-04-24,,251,not there on 2026-12-31,https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html
+Kimi K3,2026-07-16,2026-09-18,64,on Bedrock,https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3.html
+GLM 5.3,2026-08-18,2026-10-05,48,on Bedrock,https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-bedrock-glm-5-3/
+DeepSeek V4.1 Flash,2026-09-10,,112,not there on 2026-12-31,https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html
+Kimi K3.1 Pro (fast version only),2026-10-23,2026-11-04,12,on Bedrock,https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3-1-highspeed.html
+GLM 5.4,2026-12-02,2026-12-04,2,on Bedrock,https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4.html

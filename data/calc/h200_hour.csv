@@ -1,0 +1,10 @@
+seller,usd_per_h200_hour,row,evidence,note
+DigitalOcean,4.47,cl9-gpu-do-h200,B,
+Hugging Face (on AWS),5.00,md8-gpu-hf-h200,B,
+Nebius Token Factory,5.60,cl9-gpu-nb-tf-h200,E,press
+FriendliAI,7.00,cl9-gpu-fr-h200,B,
+CoreWeave,8.14,cl9-gpu-cw-h200,B,
+AWS SageMaker,9.10,cl9-gpu-aws-sm-h200,B,
+Microsoft Foundry,9.10,cl9-gpu-ms-mc-h200,A,
+Google Gemini platform,12.00,cl9-gpu-go-h200,B,
+Cloudflare,,,B,sells no model server by the hour

@@ -1,0 +1,11 @@
+product_version,image_date,vllm_inside,vllm_date,age_days,newest_free_that_day,minor_versions_behind,mapping_source
+3.0.0,2025-05-16,0.8.4,2025-04-15,31,0.8.0,0,Hugging Face cards: RHAIIS 3.0 = vLLM 0.8.4
+3.2.1,2025-08-27,0.10.0,2025-07-25,33,0.10.0,0,Hugging Face cards
+3.2.2,2025-09-25,0.10.1.1,2025-08-20,36,0.10.0,0,Hugging Face cards
+3.2.5,2025-12-15,0.11.2,2025-11-20,25,0.12.0,1,Hugging Face cards
+3.3.0,2026-02-24,0.13.0,2025-12-19,67,0.15.0,2,Hugging Face cards
+3.4.0,2026-05-13,0.18.0,2026-03-20,54,0.20.0,2,Hugging Face cards
+3.5.0,2026-08-13,0.24.0,2026-06-30,44,0.27.0,3,Hugging Face cards; Q3 2026 slides
+3.6.0-fast.2,2026-10-08,0.28.0,2026-08-26,43,0.31.0,3,Hugging Face cards
+3.6.0,2026-11-24,0.31.0,2026-10-05,50,0.34.0,3,image label com.redhat.aiplatform.vllm.version
+3.7.0-fast.1,2026-12-10,0.33.0,2026-11-02,38,0.35.0,2,image label

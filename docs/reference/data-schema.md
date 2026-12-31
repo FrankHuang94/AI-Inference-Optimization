@@ -46,6 +46,15 @@ Dates are ISO: `2026-12-29`, or `2026-12` or `2026` when the source gives no mor
 | `visuals.csv` | a picture | `viewed` is the date someone looked at the rendered result |
 | `calc/advantage_scores.csv` | one factor for one company | nine rows for each company deep dive; the score printed on the page is this one; the rule is in [evidence rules](evidence-rules.md#the-advantage-test-on-company-pages) |
 | `calc/outside_tests.csv`, `calc/seller_ranks.csv`, `calc/status_pages.csv`, `calc/company_commits.csv` | one seller in one outside test; one offer of a model; one status page; one company in one project | counted by one rule for all companies, so that the company pages can be compared |
+| `calc/profile_facts.csv` | one fact of one company behind a small picture | `key` groups the rows of one picture; every row has its own link, date and grade |
+| `calc/short_profiles.csv` | one of the 35 firms with a short profile | how the index sorts them: engine, outside test, security case in 2026 with a link |
+| `calc/short_tests.csv` | one of the 13 of them that sell tokens | the same outside tests for all, made by `scripts/calc/short_tests.py` |
+| `calc/hosts_trust.csv` | one of three hosts | what happened to keys and customers' data in 2026, page 4.5.1 |
+| `calc/deal_results.csv`, `calc/deal_accounts.csv` | what became of one product after a sale; how a listed buyer booked one price | the rule for "kept", "folded in" and "closed" stands in `scripts/calc/deal_results.py` |
+| `calc/people_origins.csv`, `calc/company_origins.csv`, `calc/origin_edges.csv`, `calc/breakthrough_people.csv`, `calc/steering_seats.csv` | one public role of one person; one firm with its origin; one line of the network; one inventor then and now; one seat in a project | names and public roles only; the rules stand in `scripts/calc/origins.py` |
+| `calc/engine_comparisons.csv`, `calc/engine_leads.csv` | one published comparison of a private with an open engine; one lead with two dates | `tester` says who ran it |
+| `calc/support_prices.csv`, `calc/vllm_by_company.csv`, `calc/lab_commits.csv`, `calc/project_share_by_year.csv` | one offer of paid care; one company in one half-year of vLLM; one firm in one project; one firm in one older project and year | by address and by person are two rules: a person counts for the last company address used |
+| `calc/serverless_*.csv`, `calc/host_security.csv` | one seller of machines on demand | the bill is recalculated by `scripts/calc/serverless_bill.py` |
 | `calc/*.csv` | one count or reading behind a single page, for example lines counted in source code or points of a public benchmark | no common columns; the page, or the source line of its picture, names the file and says how it was made |
 | `calc/*.json` | output of a calculation script | rebuilt by `make calc`, never edited by hand |
 | `outline.yml` | the page list | `status` drives the navigation and the checks |

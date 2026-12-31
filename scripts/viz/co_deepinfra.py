@@ -31,9 +31,9 @@ def stack():
     Q.stack("svg/deepinfra-stack.svg", "Other people's engines on its own machines", "Only parts that DeepInfra or its public code shows", "Customers: Latitude, LiveKit, Venice AI; many through the marketplace OpenRouter",
             [("Private", "own code", C.COMPUTE, [("About 900 changes", "to copies of the open engines; visible, but not sent back"), ("Router and price classes", "Priority, Flex and Batch")]),
              ("Open source", "anyone can use it", C.INK2, [("vLLM, TensorRT-LLM, SGLang", "it names each as an engine"), ("NVIDIA Dynamo", "spreads work over machines"), ("ModelOpt", "packs weights into 4 bits")]),
-             ("Owned", "in rented halls", C.INK, [("NVIDIA chips only", "from A100 to B300; number not published"), ("Eight sites in the US, one in Canada", "buildings belong to operators")])],
+             ("Owned", "in rented halls", C.INK, [("NVIDIA chips only", "from A100 to B300; number not published"), ("Eight sites in the US", "a ninth, in Canada, is announced")])],
             "Source: DeepInfra posts of June and December 2026; git history of its public copies, 30 December 2026.",
-            "Private: about 900 different changes to copies of open engines, router and price classes. Open source: vLLM, TensorRT-LLM, SGLang, Dynamo, ModelOpt. Owned: NVIDIA chips in nine rented halls.")
+            "Private: about 900 different changes to copies of open engines, router and price classes. Open source: vLLM, TensorRT-LLM, SGLang, Dynamo, ModelOpt. Owned: NVIDIA chips in eight rented halls in the United States; a ninth, in Canada, is announced.")
 
 
 def ranks():

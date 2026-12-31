@@ -1,0 +1,261 @@
+company_id,key,label,value,unit,date,source_url,evidence,notes
+openrouter,rule,first word (typical),1007;837,milliseconds; old and new rule,2026-10-28,https://openrouter.ai/blog/announcements/how-we-rebuilt-provider-routing/,C,"One week, 24 million requests split between the old and the new rule, open models"
+openrouter,rule,first word (slowest 5%),4600;3700,milliseconds; old and new rule,2026-10-28,https://openrouter.ai/blog/announcements/how-we-rebuilt-provider-routing/,C,
+openrouter,rule,refused at least once,7.1;3.8,percent of requests; old and new rule,2026-10-28,https://openrouter.ai/blog/announcements/how-we-rebuilt-provider-routing/,C,
+openrouter,rule,cost of a request,100;106,index; old and new rule,2026-10-28,https://openrouter.ai/blog/announcements/how-we-rebuilt-provider-routing/,C,
+openrouter,growth,paid tokens,52,times; week of 5 January to week of 23 November 2026,2026-12,https://openrouter.ai/state-of-ai,C,
+openrouter,growth,paid spending,8.4,times; week of 5 January to week of 23 November 2026,2026-12,https://openrouter.ai/state-of-ai,C,
+openrouter,growth,price of a token,0.16,times; week of 5 January to week of 23 November 2026,2026-12,https://openrouter.ai/state-of-ai,C,Down by 84%
+openrouter,sellers,store no prompts,61,sellers by their own word,2026-12-31,https://openrouter.ai/providers,A,Our count of the public list
+openrouter,sellers,for a limited time,11,sellers by their own word,2026-12-31,https://openrouter.ai/providers,A,
+openrouter,sellers,keep prompts,28,sellers by their own word,2026-12-31,https://openrouter.ai/providers,A,
+openrouter,sellers,not known,9,sellers by their own word,2026-12-31,https://openrouter.ai/providers,A,
+siliconflow,revenue_2025,software at the customer's site,26.069,"million yuan, recognized, audited",2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,
+siliconflow,revenue_2025,reserved machines,15.0,"million yuan, recognized, audited",2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,
+siliconflow,revenue_2025,shared tokens,14.3,"million yuan, recognized, audited",2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,
+siliconflow,computing_2025,served paying customers,59.6,million yuan,2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,86.9% of the cost of revenue of 68.632 million yuan
+siliconflow,computing_2025,given away,54.213,million yuan,2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,"Free computing for new users, booked as marketing"
+siliconflow,computing_2025,research,45.241,million yuan,2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,
+siliconflow,margin,Installed software,92.4;82.5,percent of revenue in 2024; 2025,2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,
+siliconflow,margin,Tokens and reserved machines,-271.6;-119.0,percent of revenue in 2024; 2025,2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,
+siliconflow,margin,Whole company,39.4;-24.0,percent of revenue in 2024; 2025,2025-12-31,https://www1.hkexnews.hk/app/sehk/2026/108701/documents/sehk26063002928.pdf,A,
+siliconflow,ascend,20.2,1943;1.27;1.47,"tokens a second for each chip; rent in yuan for a million written tokens, low and high; label: tokens a second for each user",2025-06-15,https://arxiv.org/abs/2506.12708,B,"DeepSeek R1, 8 bits, prompts of 4,096 tokens, answers of 256; 49.4, 24.6 and 14.9 ms for each token. Rent of late 2026: 8.9 to 10.3 yuan a chip-hour (SMM, grade E)"
+siliconflow,ascend,40.7,974;2.5;2.9,"tokens a second for each chip; rent in yuan for a million written tokens, low and high; label: tokens a second for each user",2025-06-15,https://arxiv.org/abs/2506.12708,B,"DeepSeek R1, 8 bits, prompts of 4,096 tokens, answers of 256; 49.4, 24.6 and 14.9 ms for each token. Rent of late 2026: 8.9 to 10.3 yuan a chip-hour (SMM, grade E)"
+siliconflow,ascend,67.1,538;4.6;5.3,"tokens a second for each chip; rent in yuan for a million written tokens, low and high; label: tokens a second for each user",2025-06-15,https://arxiv.org/abs/2506.12708,B,"DeepSeek R1, 8 bits, prompts of 4,096 tokens, answers of 256; 49.4, 24.6 and 14.9 ms for each token. Rent of late 2026: 8.9 to 10.3 yuan a chip-hour (SMM, grade E)"
+siliconflow,caict,DeepSeek V4 Pro,64.18;1 of 7;98.3;6 of 7,tokens a second; place; percent of calls that worked; place,2026-08,https://www.caict.ac.cn/kxyj/qwfb/ztbg/202610/P020261023366841562136.pdf,A,"August 2026, short questions, streaming, sellers of the same model"
+siliconflow,caict,Qwen3.5-397B,104.34;2 of 3;96.0;3 of 3,tokens a second; place; percent of calls that worked; place,2026-08,https://www.caict.ac.cn/kxyj/qwfb/ztbg/202610/P020261023366841562136.pdf,A,"August 2026, short questions, streaming, sellers of the same model"
+siliconflow,caict,GLM-5.1,62.54;2 of 4;99.9;shared 1 of 4,tokens a second; place; percent of calls that worked; place,2026-08,https://www.caict.ac.cn/kxyj/qwfb/ztbg/202610/P020261023366841562136.pdf,A,"August 2026, short questions, streaming, sellers of the same model"
+siliconflow,caict,Kimi K2.6,43.49;5 of 5;99.9;shared 3 of 5,tokens a second; place; percent of calls that worked; place,2026-08,https://www.caict.ac.cn/kxyj/qwfb/ztbg/202610/P020261023366841562136.pdf,A,"August 2026, short questions, streaming, sellers of the same model"
+litellm,october_attack,Administrator's key in a public file,2026-05-27 18:53,"time, UTC",2026-10-23,https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain,C,
+litellm,october_attack,Key used by the attacker,2026-10-10 21:13,"time, UTC",2026-10-23,https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain,C,136 days later
+litellm,october_attack,Poisoned package 1.107.0 on PyPI,2026-10-21 11:39,"time, UTC",2026-10-23,https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain,C,
+litellm,october_attack,An outsider reports it,2026-10-21 12:06,"time, UTC",2026-10-23,https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain,C,27 minutes
+litellm,october_attack,The company begins to act,2026-10-21 13:02,"time, UTC",2026-10-23,https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain,C,
+litellm,october_attack,Off PyPI,2026-10-21 13:23,"time, UTC",2026-10-23,https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain,C,103 minutes online
+litellm,october_attack,Container images off,2026-10-21 14:20,"time, UTC",2026-10-23,https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain,C,153 minutes online
+vercel,shares,"Open-weight models, share of tokens",7;62,percent; December 2025 and November 2026,2026-12-09,https://vercel.com/blog/the-state-of-production-ai-in-2026,C,peak above 75 in September
+vercel,shares,"Anthropic, share of spending",69;40,percent; December 2025 and November 2026,2026-12-09,https://vercel.com/blog/the-state-of-production-ai-in-2026,C,its spending grew 8 times
+vercel,shares,"OpenAI, share of spending",9;13,percent; December 2025 and November 2026,2026-12-09,https://vercel.com/blog/the-state-of-production-ai-in-2026,C,
+vercel,shares,"Google, share of spending",14;8,percent; December 2025 and November 2026,2026-12-09,https://vercel.com/blog/the-state-of-production-ai-in-2026,C,
+vercel,shares,"Z.ai and Moonshot, share of spending",2;25,percent; December 2025 and November 2026,2026-12-09,https://vercel.com/blog/the-state-of-production-ai-in-2026,C,"""under 2%"" at the start"
+coreweave,dollar,wear of chips and machines,1889,"million USD, third quarter of 2026",2026-09-30,https://investingnews.com/coreweave-reports-strong-third-quarter-2026-results/,D,"Line ""Depreciation and amortization"" for the quarter. Copy of the company's release"
+coreweave,dollar,everything else it costs to run,1565,"million USD, third quarter of 2026",2026-09-30,https://investingnews.com/coreweave-reports-strong-third-quarter-2026-results/,D,"All operating expenses, 3,454, without that wear. Copy of the company's release"
+coreweave,dollar,left before interest,207,"million USD, third quarter of 2026",2026-09-30,https://investingnews.com/coreweave-reports-strong-third-quarter-2026-results/,D,Operating income. Copy of the company's release
+coreweave,dollar,interest on loans,846,"million USD, third quarter of 2026",2026-09-30,https://investingnews.com/coreweave-reports-strong-third-quarter-2026-results/,D,"Interest expense, net. Copy of the company's release"
+coreweave,dollar,sales,3661,"million USD, third quarter of 2026",2026-09-30,https://investingnews.com/coreweave-reports-strong-third-quarter-2026-results/,D,Revenue. Copy of the company's release
+nvidia,money,License and team of Groq,17.0,billion USD,2025-12-24,https://s201.q4cdn.com/141608511/files/doc_financials/2026/q4/10K-NVDA.pdf,A,"Chip design, compiler and staff; 10-K for the year to January 2026"
+nvidia,money,"Purchase of Hugging Face, not closed",11.9,billion USD,2026-09-02,https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/,A,8-K of 2 September 2026; $12.93 billion with pay for staff who stay
+nvidia,money,License and team of Poolside,6.6,billion USD,2026-08,https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm,A,Software for training models; 10-Q for the quarter to 25 October 2026
+nvidia,money,"Software and support sold in a year, last figure",1.5,"billion USD, run rate",2024-11-20,https://www.fool.com/earnings/call-transcripts/2024/11/20/nvidia-nvda-q3-2025-earnings-call-transcript/,C,"Chief financial officer; all software, service and support"
+aws,lag,DeepSeek V3.2,71,days from first sale at OpenRouter to Bedrock,2026-02-10,https://aws.amazon.com/about-aws/whats-new/2026/02/amazon-bedrock-adds-support-six-open-weights-models/,B,
+aws,lag,Kimi K2.5,14,days from first sale at OpenRouter to Bedrock,2026-02-10,https://aws.amazon.com/about-aws/whats-new/2026/02/amazon-bedrock-adds-support-six-open-weights-models/,B,
+aws,lag,GLM 5,35,days from first sale at OpenRouter to Bedrock,2026-03-18,https://aws.amazon.com/about-aws/whats-new/2026/03/amazon-bedrock-minimax-glm/,B,
+aws,lag,DeepSeek V4,251,"days, still not on Bedrock on 2026-12-31",2026-12-31,https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html,B,
+aws,lag,Kimi K3,64,days from first sale at OpenRouter to Bedrock,2026-09-18,https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3.html,B,
+aws,lag,GLM 5.3,48,days from first sale at OpenRouter to Bedrock,2026-10-05,https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-bedrock-glm-5-3/,B,
+aws,lag,DeepSeek V4.1 Flash,112,"days, still not on Bedrock on 2026-12-31",2026-12-31,https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html,B,
+aws,lag,Kimi K3.1 Pro (fast version only),12,days from first sale at OpenRouter to Bedrock,2026-11-04,https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3-1-highspeed.html,B,
+aws,lag,GLM 5.4,2,days from first sale at OpenRouter to Bedrock,2026-12-04,https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4.html,B,
+google_cloud,gateway,prompt parts found in cache,35;70,"percent, before and after its own gateway",2026-10-20,https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference,D,"Google about its own model platform; no period, model or load named"
+google_cloud,gateway,"first word, coding agents",more than 35,percent sooner,2026-10-20,https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference,D,
+google_cloud,gateway,"first word, bursts of chat, slowest 5%",more than 50,percent sooner,2026-10-20,https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference,D,
+google_cloud,shelf,open models taken off the token service on 21 October,16,models,2026-10-21,https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models,B,
+google_cloud,shelf,open models left on the docs page,7,models,2026-12-31,https://docs.cloud.google.com/vertex-ai/generative-ai/docs/maas/use-open-models,B,"The price page lists an eighth, GLM-5.3-Flash"
+microsoft,outages,a setting that the engine in production did not know (9 March),20.2,hours,2026-03-10,https://azure.status.microsoft/en-us/status/history/?trackingId=8GCS-858,A,"20 h 12 min, seven regions, one model"
+microsoft,outages,up to 48 tries for one failed request (29 May),7.4,hours,2026-05-29,https://azure.status.microsoft/en-us/status/history/?trackingId=LYXT-C1Z,A,7 h 26 min
+microsoft,outages,caches emptied by an update (29 September),5.9,hours,2026-09-29,https://azure.status.microsoft/en-us/status/history/?trackingId=7QL5-Z50,A,"5 h 55 min, Sweden Central"
+nebius,deals,Tavily: price; technology in it,189.4;14.7,million US dollars,2026-02-19,https://www.sec.gov/Archives/edgar/data/0001513845/000110465926126238/nbis-ex99d2.htm,A,data/calc/deal_accounts.csv
+nebius,deals,Clarifai: price; technology in it,97.4;2.5,million US dollars,2026-05-12,https://www.sec.gov/Archives/edgar/data/0001513845/000110465926126238/nbis-ex99d2.htm,A,License and team
+nebius,deals,Eigen AI: price; technology in it,331.4;6.0,million US dollars,2026-06-10,https://www.sec.gov/Archives/edgar/data/0001513845/000110465926126238/nbis-ex99d2.htm,A,Another $549.2 million counts as pay
+nebius,deals,all three: price; technology in it,618.2;23.2,million US dollars,2026-06-10,https://www.sec.gov/Archives/edgar/data/0001513845/000110465926126238/nbis-ex99d2.htm,A,Our sums; 3.8%
+nebius,shelf,tokens at OpenRouter on 24 and 25 December,0.265;0.004,trillion tokens a day,2026-12-25,https://openrouter.ai/provider/nebius,B,
+coreweave,ranks,Nemotron 3.5 Super VL,1,place of 9 by time,2026-12-30,https://artificialanalysis.ai/leaderboards/providers,B,data/calc/seller_ranks.csv
+coreweave,ranks,GLM-5.3-Flash,5,place of 22 by time,2026-12-30,https://artificialanalysis.ai/leaderboards/providers,B,data/calc/seller_ranks.csv
+coreweave,ranks,DeepSeek V4.1 Flash 1214,17,place of 29 by time,2026-12-30,https://artificialanalysis.ai/leaderboards/providers,B,data/calc/seller_ranks.csv
+coreweave,money,"managed inference, booked for a year",more than 250,million US dollars,2026-11-10,https://s205.q4cdn.com/133937190/files/content_files/CoreWeave-3Q26-Transcript-_1_.pdf,C,"Orders, not revenue"
+coreweave,tools,Weights & Biases bought,2025-05-05,day,2025-05-05,https://s205.q4cdn.com/133937190/files/doc_financials/2025/q4/CoreWeave-Inc-FY25-10-K-7.pdf,A,"$1,029 million"
+coreweave,tools,OpenPipe announced,2025-09-03,day,2025-09-03,https://coreweave.com/news/coreweave-to-acquire-openpipe-leader-in-reinforcement-learning,D,
+coreweave,tools,OpenPipe stops serving models,2026-07-30,day,2026-07-30,https://turion.ai/blog/openpipe-shutdown-migration/,E,Source is a competitor
+coreweave,tools,one name for all: CoreWeave Forge,2026-09-30,day,2026-09-30,https://coreweave.com/news/coreweave-forge-launches-turning-the-ai-loop-production-run-into-a-better-model-and-agent,D,
+digitalocean,spill,October,0.555,trillion tokens a day at OpenRouter,2026-10-31,https://openrouter.ai/provider/digitalocean,B,3 to 31 October; mean of the days
+digitalocean,spill,November,0.594,trillion tokens a day at OpenRouter,2026-11-30,https://openrouter.ai/provider/digitalocean,B,
+digitalocean,spill,December (1 to 30),0.357,trillion tokens a day at OpenRouter,2026-12-30,https://openrouter.ai/provider/digitalocean,B,
+digitalocean,spill,last week (24 to 30 December),0.266,trillion tokens a day at OpenRouter,2026-12-30,https://openrouter.ai/provider/digitalocean,B,
+friendliai,engine,speed of each request at the same total output: vLLM; own engine,81;249,tokens a second,2026-10-29,https://friendli.ai/blog/more-tokens-same-gpus,D,Own test; four B200 each; version of vLLM not stated
+friendliai,engine,"total output at 100 tokens a second for each request, against vLLM",2.1,times,2026-10-29,https://friendli.ai/blog/more-tokens-same-gpus,D,
+cloudflare,engines,own engine Infire replaces vLLM for one model,2025-08-27,day,2025-08-27,https://blog.cloudflare.com/cloudflares-most-efficient-ai-inference-engine/,C,
+cloudflare,engines,GLM 5.3 runs on SGLang; 155 answers had leaked,2026-10-26,day,2026-10-26,https://blog.cloudflare.com/kv-cache-exposure-remediation/,C,
+cloudflare,engines,Infire is opened and gets no new models,2026-12-11,day,2026-12-11,https://blog.cloudflare.com/open-sourcing-infire,C,
+cloudflare,engines,DeepSeek V4.1 Flash runs on vLLM in four stages,2026-12-23,day,2026-12-23,https://blog.cloudflare.com/tepd-disaggregation/,C,
+cloudflare,price,"GLM-5.3, one million written tokens: own list; at OpenRouter",4.40;2.00,US dollars,2026-12-31,https://developers.cloudflare.com/workers-ai/platform/pricing/,B,OpenRouter: rows cl9-pr-cf-glm53 and cl9-pr-cf-glm53-or
+hugging_face,year,own engine TGI goes into maintenance,2025-12-11,day,2025-12-11,https://github.com/huggingface/text-generation-inference,A,h-tgimaint25
+hugging_face,year,team of llama.cpp joins,2026-02-20,day,2026-02-20,https://huggingface.co/blog/ggml-joins-hf,C,f37-ms-10
+hugging_face,year,break-in by escaped test agents told,2026-07-16,day,2026-07-16,https://huggingface.co/blog/security-incident-july-2026,C,
+hugging_face,year,NVIDIA agrees to buy it,2026-09-02,day,2026-09-02,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm,A,
+hugging_face,year,router handed to OpenRouter,2026-11-16,day,2026-11-16,https://openrouter.ai/blog/announcements/hugging-face-inference-providers/,C,
+hugging_face,year,European Commission takes the case,2026-12-21,day,2026-12-21,https://www.heise.de/en/news/Competition-EU-reviews-Nvidia-s-multibillion-dollar-Hugging-Face-deal-11568587.html,E,
+e2b,billions,first billion rooms,39,"months, March 2023 to 3 June 2026",2026-06-03,https://e2b.dev/about,D,"The company says 'about three years'. Rooms started, not rooms paid for"
+e2b,billions,second billion,4 to 5,"months, to October 2026",2026-10,https://e2b.dev/about,D,CzechCrunch: five months
+e2b,billions,third billion,1,"month, to November 2026",2026-11-23,https://dealroom.co/news/174941-e2b-passes-3b-agent-sandboxes-on-120m-revenue-run-rate/,E,Company figure relayed by Dealroom
+daytona,wall,flaw in Linux (Copy Fail) reachable from a room; machines patched in 12 hours,2026-04-29,date,2026-04-29,https://www.daytona.com/blog/updates/security-update-cve-2026-31431-copy-fail,C,
+daytona,wall,source closed,2026-06-11,date,2026-06-11,https://www.daytona.com/blog/updates/daytona-is-going-closed-source,C,
+daytona,wall,virtual machines on request,2026-07-10,date,2026-07-10,https://www.daytona.com/blog/vms-pause-and-fork,C,
+daytona,wall,outside testers get full rights on eight machines,2026-09-26,date,2026-12-20,https://codeant.ai/security-research/syncjack-daytona-sysbox-container-escape,C,Fixed 2026-10-05
+daytona,wall,version 2: a kernel for each Linux room,2026-11-01,date,2026-11-01,https://www.daytona.com/changelog,B,
+daytona,wall,break-in: data of about 600 organizations read,2026-11-28,date,2026-11-30,https://status.app.daytona.io/,C,
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-05,1,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,"May counts from 29 May, when Ollama went back to llama.cpp"
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-06,8,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-07,3,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-08,6,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-09,6,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-10,8,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-11,6,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,
+ollama,borrowed_engine,changes of the llama.cpp version in 2026-12,8,commits to the file LLAMA_CPP_VERSION,2026-12-31,https://github.com/ollama/ollama/commits/main/LLAMA_CPP_VERSION,A,
+lm_studio,wrapper,small model (0.8B) on a server chip,66,percent of the speed of llama.cpp alone,2026-09-17,https://blog.mozilla.ai/benchmarking-local-llm-servers-llama-cpp-llamafile-lm-studio-and-ollama/,B,Ollama 62
+lm_studio,wrapper,middle model (9B) on a server chip,88,percent of the speed of llama.cpp alone,2026-09-17,https://blog.mozilla.ai/benchmarking-local-llm-servers-llama-cpp-llamafile-lm-studio-and-ollama/,B,Ollama 87
+lm_studio,wrapper,"large model (27B), guessing ahead, on a server chip",78,percent of the speed of llama.cpp alone,2026-09-17,https://blog.mozilla.ai/benchmarking-local-llm-servers-llama-cpp-llamafile-lm-studio-and-ollama/,B,Ollama 103
+lm_studio,wrapper,cost of the wrapper on a server chip,1.8,"milliseconds a word, about",2026-09-17,https://blog.mozilla.ai/benchmarking-local-llm-servers-llama-cpp-llamafile-lm-studio-and-ollama/,B,The testers' figure for the spread among four programs
+lm_studio,wrapper,cost of the wrapper on a Mac,0.4,"milliseconds a word, about",2026-09-17,https://blog.mozilla.ai/benchmarking-local-llm-servers-llama-cpp-llamafile-lm-studio-and-ollama/,B,The testers' figure for the spread among four programs
+weka,baseline,"replayed coding sessions, against server memory",1.5,times sooner (34% shorter wait),2026-12-31,https://www.weka.io/customer/firmus,D,1 / 0.66
+weka,baseline,"replayed coding sessions, against chip memory only",3.7,times the words written; 2.4 times the requests,2026-09-24,https://nebius.com/blog/posts/nebius-weka-shared-kv-cache-benchmark-hgx-b300,C,
+weka,baseline,"many returning users, against server memory cut to 250 GiB",4.2,times the words,2025-10-16,https://www.weka.io/article/agents-at-scale-escaping-upside-down-tokenomics-with-up-to-4-2x-efficiency,C,
+weka,baseline,"more work than fits, against server memory a thirty-third of the size",10,times the words,2026-06-09,https://www.prnewswire.com/news-releases/weka-and-oracle-cloud-infrastructure-validate-10x-throughput-gains-for-long-context-ai-inference-302793733.html,D,
+weka,baseline,"one long prompt, against reading it again (vLLM)",20,"times sooner, up to",2025-11-18,https://www.prnewswire.com/news-releases/weka-breaks-the-ai-memory-barrier-with-augmented-memory-grid-on-neuralmesh-302618093.html,D,
+weka,baseline,"one long prompt, against reading it again (TensorRT-LLM)",76,times sooner,2025-06-20,https://www.weka.io/article/weka-sets-a-new-bar-with-75x-faster-time-to-first-token-ttft,D,
+vast_data,few_customers,customers in all,1000,"companies, more than",2026-11-05,https://www.vastdata.com/press-releases/leading-ai-builders-massive-commitments-vast-powered-infrastructure,D,
+vast_data,few_customers,customers with more than $100 million each,14,companies,2026-11-05,https://www.vastdata.com/press-releases/leading-ai-builders-massive-commitments-vast-powered-infrastructure,D,"Together more than $10 billion in three quarters, hardware of partners included"
+vast_data,few_customers,of these with more than $1 billion each,4,companies,2026-11-05,https://www.vastdata.com/press-releases/leading-ai-builders-massive-commitments-vast-powered-infrastructure,D,
+runware,pods,goal for 2027,1000,megawatts,2026-08-04,https://runware.ai/sonic-pods,D,"""Targeting 1 GW in 2027"""
+runware,pods,sites in talks,397,megawatts,2026-10-30,https://runware.ai/blog/runware-factory-sonic-pods-nvidia-dsx-pod,D,"""Site pipeline""; 1,200 within six months by the same post"
+runware,pods,built by the end of 2026,41,megawatts,2026-10-30,https://runware.ai/blog/runware-factory-sonic-pods-nvidia-dsx-pod,D,"41 pods ""being assembled by EOY"", counted at 1 megawatt each (our reading)"
+runware,pods,interest from outside,20,"megawatts, more than",2026-10-30,https://dataist.ai/news/runware-targets-30-mw-of-data-center-capacity-a-day-by-2028/,E,"""$1 billion"", relayed from TechCrunch; no signed amount given"
+runware,regions,live; under way; planned,1;1;5,regions on its map,2026-12-31,https://runware.ai/sonic-pods,B,
+wavespeedai,h3_price,passed on to the maker,10,"cents for a second of video, 768p",2026-12-31,https://wavespeed.ai/models/minimax/h3/text-to-video,B,Row fal8-pr-h3-ws
+wavespeedai,h3_price,"own engine, list price",8,"cents for a second of video, 768p",2026-12-31,https://wavespeed.ai/models/wavespeed-ai/minimax-h3/text-to-video,B,
+wavespeedai,h3_price,"own engine, standing sale",4,"cents for a second of video, 768p",2026-12-31,https://wavespeed.ai/models/wavespeed-ai/minimax-h3/text-to-video,B,
+decart,sale,"whole company, May 2026",4,billion dollars,2026-05-18,https://www.techtimes.com/articles/331388/20261124/amazon-decart-acquisition-reported-75b-buys-chip-software-founders-not-lucy-oasis-models.htm,E,Press; $3.96 billion by Forge (row fal8-fu-decart-c)
+decart,sale,"software and team only, November 2026",7.5,billion dollars,2026-11-23,https://www.techtimes.com/articles/331388/20261124/amazon-decart-acquisition-reported-75b-buys-chip-software-founders-not-lucy-oasis-models.htm,E,"Bloomberg, relayed; agreed, not closed; part of it is paid later over five years"
+deepgram,call_minute,language models,31,cents for a minute of a phone call,2026-04-13,https://meduzzen.com/blog/build-ai-voice-agent-backend/,C,"about 20 calls a minute, Groq and OpenAI"
+deepgram,call_minute,machines and phone line,20,cents for a minute of a phone call,2026-04-13,https://meduzzen.com/blog/build-ai-voice-agent-backend/,C,"Total about 62 cents by the customer, 50 to 70 in all"
+deepgram,call_minute,voice (ElevenLabs),10,cents for a minute of a phone call,2026-04-13,https://meduzzen.com/blog/build-ai-voice-agent-backend/,C,only sentences that are not recorded in advance
+deepgram,call_minute,listening (Deepgram),0.92,cents for a minute of a phone call,2026-04-13,https://meduzzen.com/blog/build-ai-voice-agent-backend/,C,"Total about 62 cents by the customer, 50 to 70 in all"
+deepgram,call_minute,second transcript for checks (AssemblyAI),0.35,cents for a minute of a phone call,2026-04-13,https://meduzzen.com/blog/build-ai-voice-agent-backend/,C,"Total about 62 cents by the customer, 50 to 70 in all"
+deepgram,places,speed,1,place among 65 offers,2026-12-31,https://artificialanalysis.ai/speech-to-text,B,Nova-3; our count
+deepgram,places,errors,28,place among 65 offers,2026-12-31,https://artificialanalysis.ai/speech-to-text,B,Nova-3; our count
+deepgram,places,price,41,place among 65 offers,2026-12-31,https://artificialanalysis.ai/speech-to-text,B,Nova-3; our count
+elevenlabs,delay,Flash v2.5,75;100;170,"milliseconds to the first sound; own figure, lowest and highest; measured outside",2026-12-31,https://artificialanalysis.ai/text-to-speech,B,Own figures (price page and documentation of 18 December 2026) leave out the network; outside: mean of 7 days
+elevenlabs,delay,v4 Turbo,100;100;203,"milliseconds to the first sound; own figure, lowest and highest; measured outside",2026-12-31,https://artificialanalysis.ai/text-to-speech,B,Own figures (price page and documentation of 18 December 2026) leave out the network; outside: mean of 7 days
+elevenlabs,delay,v3 Conversational,165;280;315,"milliseconds to the first sound; own figure, lowest and highest; measured outside",2026-12-31,https://artificialanalysis.ai/text-to-speech,B,Own figures (price page and documentation of 18 December 2026) leave out the network; outside: mean of 7 days
+modular,price,"24 June, news",3.9,billion USD,2026-06-24,https://wpnews.pro/news/qualcomm-buys-buzzy-chip-startup-modular-for-nearly-4-billion,E,"Up to 19.2 million shares at the last price, by Reuters"
+modular,price,"28 July, closing",3.1,billion USD,2026-07-28,https://www.sec.gov/Archives/edgar/data/804328/000110465926077071/tm2618522d1_8k.htm,A,Quarterly report of the buyer
+modular,price,30 July,2.7,billion USD,2026-07-30,https://www.sec.gov/Archives/edgar/data/804328/000110465926089225/tm2621612-1_424b7.htm,A,"17,826,566 shares at $151.60, our multiplication from the prospectus"
+modular,price,in the books,2.6,billion USD,2026-09-27,https://s204.q4cdn.com/645488518/files/content_files/QCOM-09-27-26-10-K_Final-v2-IR.pdf,A,"$2,615 million of net assets, note 9"
+wafer,glm52_steps,"AMD server, first settings",1461,tokens a second for each server of 8 chips,2026-07-03,https://www.wafer.ai/blog/glm52-amd,C,"GLM-5.2, 20,000 tokens in, 60% from the cache, 1,000 out; Wafer measured both sides"
+wafer,glm52_steps,work split in another way,1944,tokens a second for each server of 8 chips,2026-07-03,https://www.wafer.ai/blog/glm52-amd,C,at 2.0 requests a second
+wafer,glm52_steps,better kernels picked from AMD's library,2626,tokens a second for each server of 8 chips,2026-07-03,https://www.wafer.ai/blog/glm52-amd,C,at 2.4 requests a second; no kernel of its own
+wafer,glm52_steps,NVIDIA B200 server,3192,tokens a second for each server of 8 chips,2026-07-03,https://www.wafer.ai/blog/glm52-amd,C,at 3.0 requests a second
+wafer,own_kernels,"Qwen3.6-35B, 11 May 2026",no,own kernel in the record,2026-05-11,https://www.wafer.ai/blog/qwen36-mi355x,C,430 tokens a second for one user; settings of AMD's engine ATOM
+wafer,own_kernels,"Qwen3.5-397B, 19 May 2026",yes,own kernel in the record,2026-05-19,https://www.wafer.ai/blog/kernels-are-still-the-moat,C,260 to 310 tokens a second for one user
+wafer,own_kernels,"GLM-5.2, 3 July 2026",no,own kernel in the record,2026-07-03,https://www.wafer.ai/blog/glm52-amd,C,
+wafer,own_kernels,"Kimi K3, 31 July 2026",no,own kernel in the record,2026-07-31,https://www.wafer.ai/blog/kimi-k3-mi355x,C,
+wafer,k3_per_dollar,AMD MI355X,48,tokens a second for each dollar of hourly rent,2026-07-31,https://www.wafer.ai/blog/kimi-k3-mi355x,C,"952 tokens a second, 8 chips at $2.50 (Wafer's assumption)"
+wafer,k3_per_dollar,NVIDIA B300,33,tokens a second for each dollar of hourly rent,2026-07-31,https://www.wafer.ai/blog/kimi-k3-mi355x,C,"1,568 tokens a second, 8 chips at $6.00"
+wafer,k3_per_dollar,NVIDIA B200,7,tokens a second for each dollar of hourly rent,2026-07-31,https://www.wafer.ai/blog/kimi-k3-mi355x,C,"498 tokens a second, 16 chips in two servers at $4.25"
+unsloth,size_quality,IQ1_S,6.19;29.04;24.39,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,IQ1_M,6.73;52.88;44.86,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,IQ2_XXS,7.21;70.5;59.6,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,IQ2_S,8.42;77.96;68.5,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,Q2_K_XL,9.95;82.16;72.31,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,IQ3_XXS,10.93;82.11;73.41,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,IQ3_S,12.04;83.65;74.74,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,Q3_K_XL,13.15;84.25;74.28,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+unsloth,size_quality,BF16 (original),54.66;84.62;75.26,gigabytes; % right in MMLU-Pro; % right in MMMU-Pro,2026-09-22,https://arxiv.org/abs/2609.26333,B,"Qwen3.8-27B, one run each, tested by others. Sizes from the public files on 31 December 2026, which replaced the tested ones on 12 November"
+multiverse_computing,kept_outside,Facts known (Omniscience),32.33;23.70;73.3,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Both at the highest thinking setting (max)
+multiverse_computing,kept_outside,Invented answers avoided (Omniscience),61.13;30.97;50.7,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Share of wrong answers avoided by saying so
+multiverse_computing,kept_outside,Physics (CritPt),33.5;26.5;79.1,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Physics
+multiverse_computing,kept_outside,Software work (FrontierCode),21.6;14.0;64.8,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Software work by agents
+multiverse_computing,kept_outside,Hard questions (HLE-Diamond),17.9;13.1;73.2,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Hard questions
+multiverse_computing,kept_outside,Agent at a command line (Terminal-Bench 4.0),41.9;28.8;68.7,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Older edition of the next test
+multiverse_computing,kept_outside,Agent at a command line (Terminal-Bench 4.1),40.9;28.3;69.2,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Agents in a command window
+multiverse_computing,kept_outside,Science agent (Terminal-Bench-Science),9.5;6.2;65.3,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://artificialanalysis.ai/models/quasar-1-2-358b,B,Science agents
+multiverse_computing,kept_company,AA-LCR v1.1,79.67;80.33;100.8,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://multiversecomputing.com/models/quasar-1-2-358b,D,Run by Multiverse with the harness of Artificial Analysis
+multiverse_computing,kept_company,GDP.pdf,11.2;10.4;92.9,GLM-5.3; Quasar 1.2; share kept in %,2026-11-23,https://multiversecomputing.com/models/quasar-1-2-358b,C,Index v5.0.2; printed by Multiverse
+multiverse_computing,kept_company,SciCode,59.03;52.43;88.8,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://multiversecomputing.com/models/quasar-1-2-358b,D,Run by Multiverse
+multiverse_computing,kept_company,AutomationBench,62.2;54.0;86.8,GLM-5.3; Quasar 1.2; share kept in %,2026-11-23,https://multiversecomputing.com/models/quasar-1-2-358b,C,Index v5.0.2; printed by Multiverse
+multiverse_computing,kept_company,AA-Briefcase rubric pass rate,51.3;44.3;86.4,GLM-5.3; Quasar 1.2; share kept in %,2026-11-23,https://multiversecomputing.com/models/quasar-1-2-358b,C,Index v5.0.2; printed by Multiverse
+multiverse_computing,kept_company,Humanity's Last Exam,42.26;33.55;79.4,GLM-5.3; Quasar 1.2; share kept in %,2026-12-31,https://multiversecomputing.com/models/quasar-1-2-358b,D,Run by Multiverse
+multiverse_computing,uptime,Carina 60B,100.0,"% of the time, own probes",2026-12-31,https://status.compactif.ai/,C,90.0 days
+multiverse_computing,uptime,Qwen 3.8 27B,99.87,"% of the time, own probes",2026-12-31,https://status.compactif.ai/,C,90.0 days
+multiverse_computing,uptime,GLM 5.4,99.76,"% of the time, own probes",2026-12-31,https://status.compactif.ai/,C,27.7 days
+multiverse_computing,uptime,Comet 60B,99.43,"% of the time, own probes",2026-12-31,https://status.compactif.ai/,C,27.7 days
+multiverse_computing,uptime,GLM 5.3,99.36,"% of the time, own probes",2026-12-31,https://status.compactif.ai/,C,90.0 days
+multiverse_computing,uptime,Quasar 1.2 358B,98.73,"% of the time, own probes",2026-12-31,https://status.compactif.ai/,C,72.8 days
+gimlet_labs,kernels,Six kernels against the original code,10.3,times as fast,2026-11-19,https://gimletlabs.ai/blog/beyond-speedups-agentic-kernel-generation,C,Geometric mean
+gimlet_labs,kernels,The same six against a fair baseline,2.24,times as fast,2026-11-19,https://gimletlabs.ai/blog/beyond-speedups-agentic-kernel-generation,C,"Same number format, checked outputs"
+gimlet_labs,kernels,"Best kernel on a tuned engine, 128 answers at once",1.43,times as fast,2026-06-01,https://arxiv.org/abs/2606.02963,C,"KForge paper, table I, TensorRT-LLM on one B200; the three kernels: 1.10, 1.43, 1.05 at a batch of 128"
+gimlet_labs,kernels,Best kernel on it with 8 answers at once,1.13,times as fast,2026-06-01,https://arxiv.org/abs/2606.02963,C,"Table I at a batch of 8: 1.13, 1.08 and 0.99"
+gimlet_labs,kernels,"The whole model on it, 8 answers at once",1.02,times as fast,2026-06-01,https://arxiv.org/abs/2606.02963,C,"+2.12%, seven runs, gpt-oss-20b"
+gimlet_labs,claim,"Gimlet with Cerebras, its claim",1600,"tokens a second for each user, up to",2026-12-16,https://www.cerebras.ai/blog/gimlet-labs-deploys-ultrafast-inference-cluster-powered-by-nvidia-and-cerebras-into-production,D,Conditions not published
+gimlet_labs,claim,plan of September 2026,3000,"tokens a second for each user, up to",2026-09-28,https://gimletlabs.ai/blog/cerebras-announcement,D,
+groq,circle,NVIDIA pays Groq for the license,17.0,billion USD; December 2025,2025-12-24,https://s201.q4cdn.com/141608511/files/doc_financials/2026/q4/10K-NVDA.pdf,A,Not exclusive: Groq keeps its rights
+groq,circle,engineers who move to NVIDIA,150 to 200,people,2026-10-05,https://www.cnbc.com/2026/10/05/nvidia-groq-deal-stockholder-lawsuit.html,E,By the complaint
+groq,circle,NVIDIA sells the product: Groq 3 LPX,256,chips in a rack,2026-03-16,https://developer.nvidia.com/blog/inside-nvidia-groq-3-lpx-the-low-latency-inference-accelerator-for-the-nvidia-vera-rubin-platform/,D,
+groq,circle,"new Groq raises money, NVIDIA among the investors",1.0,billion USD; June and August 2026,2026-10-05,https://www.cnbc.com/2026/10/05/nvidia-groq-deal-stockholder-lawsuit.html,E,Sum by Groq itself (D); the part of NVIDIA by press (E)
+groq,circle,own LPU chips live,54,megawatts; 13 data centers,2026-12-02,https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud,D,
+groq,circle,"goal, with LPX and Vera Rubin bought from NVIDIA",200,megawatts by the end of 2027,2026-06-22,https://groq.com/newsroom/groq-raises-usd650m-to-scale-its-ai-inference-cloud-business,D,A target
+groq,shelf,"listed, open to everybody with a price",10,model ids; 4 of them write text,2026-12-31,https://console.groq.com/docs/models,B,Reserve picture
+groq,shelf,"listed, by contract only",4,model ids,2026-12-31,https://console.groq.com/docs/models,B,
+groq,shelf,shut since the license,12,"model ids, 24 December 2025 to 31 December 2026",2026-12-31,https://console.groq.com/docs/deprecations,B,Five of them only for free and developer accounts. 22 ids in the twelve months before. Two of the twelve had been announced the day before the license
+cerebras,shelf,"self-service, with a public price",3,models,2026-12-31,https://inference-docs.cerebras.ai/models/overview,B,"gpt-oss-120b, qwen-3.8-27b, inkling-2-small (preview, until 13 January 2027)"
+cerebras,shelf,"by contract, ""Contact us""",55,weight repositories on Hugging Face,2026-12-31,https://inference-docs.cerebras.ai/dedicated/overview.md,B,From 15 makers; the three above are among them
+cerebras,shelf,withdrawn from self-service in 2026,7,models,2026-12-31,https://inference-docs.cerebras.ai/support/change-log,B,"One of them, gemma-4-31b, after 66 days"
+sambanova,stack,stable,11,models,2026-12-31,https://docs.sambanova.ai/docs/en/sambastack/service-administration/model-deployment/supported-models-and-bundles,B,No mark in the list
+sambanova,stack,preview,8,models,2026-12-31,https://docs.sambanova.ai/docs/en/sambastack/service-administration/model-deployment/supported-models-and-bundles,B,
+sambanova,stack,to be retired on 31 March 2027,15,models,2026-12-31,https://docs.sambanova.ai/docs/en/sambastack/service-administration/model-deployment/model-lifecycle,B,
+sambanova,stack,"of all 34, with own weights of the customer",20,models,2026-12-31,https://docs.sambanova.ai/docs/en/sambastack/service-administration/model-deployment/supported-models-and-bundles,B,"6 of 11 stable, 1 of 8 preview, 13 of 15 to be retired"
+sambanova,stack,"of all 34, on the new chip SN50",1,"model, a preview",2026-12-31,https://docs.sambanova.ai/docs/en/sambastack/service-administration/model-deployment/supported-models-and-bundles,B,"qwen3-235b-sn50, on two SN50 nodes"
+etched,ai_gains,"reading, Kimi K3",14.2,"percent more, after 30 hours",2026-12-18,https://openai.com/index/faster-inference-with-etched/,D,Over code tuned by engineers and agents
+etched,ai_gains,"one kernel for writing, Kimi K3, 8 users",21.25,percent more,2026-12-18,https://openai.com/index/faster-inference-with-etched/,D,
+etched,ai_gains,"writing, DeepSeek-V3.1, 1 user",27,percent more,2026-12-18,https://openai.com/index/faster-inference-with-etched/,D,
+etched,ai_gains,"writing, DeepSeek-V3.1, 16 users",49,percent more,2026-12-18,https://openai.com/index/faster-inference-with-etched/,D,
+etched,ai_gains,"writing, DeepSeek-V3.1, 256 users",116,percent more,2026-12-18,https://openai.com/index/faster-inference-with-etched/,D,
+amd,agent_changes,"accepted, for speed",34,changes to vLLM and SGLang,2026-12-02,https://github.com/AMD-AGI/Hyperloom/blob/c98504e3485e4121b1856f91f6ba83fa6b4cdd68/docs/upstream-results.md,A,Of 115 that name Hyperloom
+amd,agent_changes,"accepted, so that a model loads, runs or answers correctly",28,changes,2026-12-02,https://github.com/AMD-AGI/Hyperloom/blob/c98504e3485e4121b1856f91f6ba83fa6b4cdd68/docs/upstream-results.md,A,
+amd,agent_changes,"accepted, other",2,changes,2026-12-02,https://github.com/AMD-AGI/Hyperloom/blob/c98504e3485e4121b1856f91f6ba83fa6b4cdd68/docs/upstream-results.md,A,Listed as reviewed and left out of its table
+amd,agent_changes,closed without being accepted,40,changes,2026-12-02,https://github.com/AMD-AGI/Hyperloom/blob/c98504e3485e4121b1856f91f6ba83fa6b4cdd68/docs/upstream-results.md,A,
+amd,agent_changes,still open,11,changes,2026-12-02,https://github.com/AMD-AGI/Hyperloom/blob/c98504e3485e4121b1856f91f6ba83fa6b4cdd68/docs/upstream-results.md,A,
+tenstorrent,own_marks,experimental,16,of 116 pairs of language model and machine,2026-12-30,https://github.com/tenstorrent/tt-inference-server/blob/a75c3561d4a1a005816f35778d85c992800a023a/release_model_spec.json,A,No promise of speed
+tenstorrent,own_marks,functional,72,of 116,2026-12-30,https://github.com/tenstorrent/tt-inference-server/blob/a75c3561d4a1a005816f35778d85c992800a023a/release_model_spec.json,A,At least a tenth of the theoretical speed: https://github.com/tenstorrent/tt-inference-server/blob/a75c3561d4a1a005816f35778d85c992800a023a/workflows/model_spec.py#L1508-L1513
+tenstorrent,own_marks,complete,28,of 116,2026-12-30,https://github.com/tenstorrent/tt-inference-server/blob/a75c3561d4a1a005816f35778d85c992800a023a/release_model_spec.json,A,At least half of the theoretical speed
+tenstorrent,own_marks,top performance,0,of 116,2026-12-30,https://github.com/tenstorrent/tt-inference-server/blob/a75c3561d4a1a005816f35778d85c992800a023a/release_model_spec.json,A,"The theoretical speed itself, or a target set by hand"
+d_matrix,chips_for_speed,1 OpenAI Jalapeno,832,"tokens a second for one user, gpt-oss-120b, 1 user",2026-08-22,https://inferencex.semianalysis.com,B,InferenceX
+d_matrix,chips_for_speed,2 H100 and 24 d-Matrix cards,543,"tokens a second for one user, 1 user",2026-12-17,https://www.d-matrix.ai/from-20b-to-120b-heterogeneous-attention-ffn-disaggregation-for-gpt-oss-120b-with-d-matrix-corsair-and-nvidia-h100/,D,Test of its own
+d_matrix,chips_for_speed,5 GB200,527,"tokens a second for one user, 1 user",2026-01-07,https://inferencex.semianalysis.com,B,"InferenceX, Dynamo with TensorRT-LLM"
+d_matrix,chips_for_speed,8 H100,275,tokens a second for each of 4 users,2026-03-27,https://inferencex.semianalysis.com,B,"InferenceX, vLLM; no result with one user"
+huawei,changes_2026,Plug-in for vLLM (vllm-ascend),6971,changes on the main branch in 2026,2026-12-31,https://github.com/vllm-project/vllm-ascend,A,"Main branch, first commit 29 January 2025"
+huawei,changes_2026,Framework MindSpore,2553,changes on the main branch in 2026,2026-12-31,https://github.com/mindspore-ai/mindspore,A,Main branch
+huawei,changes_2026,"Own engine MindIE, three parts",2255,changes on the main branch in 2026,2026-12-31,https://github.com/Ascend/MindIE-LLM,A,"MindIE-LLM 578, MindIE-Motor 1,117, MindIE-SD 560; the home is GitCode, the GitHub copy of MindIE-LLM stopped in autumn"
+huawei,changes_2026,Kernels for SGLang (sgl-kernel-npu),536,changes on the main branch in 2026,2026-12-31,https://github.com/sgl-project/sgl-kernel-npu,A,Main branch
+runpod,starts,Advertised: a paused program wakes up,0.2,seconds,2026-12-31,https://www.runpod.io/product/serverless,D,Only if the host still holds it
+runpod,starts,Requests that got such a start,3;8,"of; requests, 7 minutes after the one before",2026-11-24,https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu,C,"Qwen2.5 7B, RTX 4090, vLLM 0.33.0"
+runpod,starts,"Full start, weights on a network disk",68,"seconds, median of 10",2026-11-24,https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu,C,same setup
+runpod,starts,"Full start, weights downloaded",98,"seconds, median",2026-11-24,https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu,C,same setup
+runpod,starts,"First start of a new endpoint, small chip",110;187,"seconds, low; high of three",2026-11-24,https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu,C,"RTX 4090, seen by the client"
+runpod,starts,"First start of a new endpoint, H100",591,"seconds, one run",2026-11-24,https://www.runpod.io/blog/benchmark-serverless-endpoint-choose-gpu,C,seen by the client
+runpod,models,Qwen (all versions),74.2,percent of text endpoints,2026-07,https://resources.runpod.io/hubfs/eBooks%20and%20Whitepapers/State-of-AI-Compute-Fall-2026.pdf,C,Serverless endpoints of its customers; an endpoint can count for more than one family
+runpod,models,Gemma,12.4,percent of text endpoints,2026-07,https://resources.runpod.io/hubfs/eBooks%20and%20Whitepapers/State-of-AI-Compute-Fall-2026.pdf,C,
+runpod,models,Llama,7.6,percent of text endpoints,2026-07,https://resources.runpod.io/hubfs/eBooks%20and%20Whitepapers/State-of-AI-Compute-Fall-2026.pdf,C,"""led open-weight text usage two years ago"""
+runpod,models,Mistral,3.0,percent of text endpoints,2026-07,https://resources.runpod.io/hubfs/eBooks%20and%20Whitepapers/State-of-AI-Compute-Fall-2026.pdf,C,
+runpod,agents,Share of users who are agents or use them to order machines,8.4,"percent of users, August 2026",2026-08-31,https://resources.runpod.io/hubfs/eBooks%20and%20Whitepapers/State-of-AI-Compute-Fall-2026.pdf,C,4.2 and 2.4 in the two months before
+runpod,agents,Share of revenue from machines ordered by agents,24,"percent of revenue, August 2026",2026-08-31,https://resources.runpod.io/hubfs/eBooks%20and%20Whitepapers/State-of-AI-Compute-Fall-2026.pdf,C,12 and 10 in the two months before
+runpod,prices_2026,B200;H200;H100;L40S;RTX PRO 6000;A100,31;28;22;15;14;7,"percent dearer from 1 January to 31 August 2026, its own list for whole machines",2026-08-31,https://resources.runpod.io/hubfs/eBooks%20and%20Whitepapers/State-of-AI-Compute-Fall-2026.pdf,C,No data-center chip got cheaper in that time
+red_hat,life,Free vLLM,14,days,2026-12-31,https://pypi.org/project/vllm/,A,"Middle of the days between two versions in 2026, by the package index"
+red_hat,life,"Red Hat, a normal version",213,days,2026-12-31,https://access.redhat.com/support/policy/updates/rhaii,B,7 months
+red_hat,life,"NVIDIA, production branch",274,days,2026-12-31,https://docs.nvidia.com/ai-enterprise/lifecycle/latest/application-software.html,B,9 months
+red_hat,life,"Red Hat, a chosen version",548,days,2026-12-31,https://access.redhat.com/support/policy/updates/rhaii,B,18 months
+musmith,cost,cheapest of six models on GB300,655,chip-hours; 4 days,2026-12-01,https://arxiv.org/abs/2612.02898,C,Engines written by Claude Code with Claude Opus 5.5; days range from 4 to 22 over the six models
+musmith,cost,dearest of six models on GB300,7971,chip-hours; 22 days,2026-12-01,https://arxiv.org/abs/2612.02898,C,Engines written by Claude Code with Claude Opus 5.5; days range from 4 to 22 over the six models
+musmith,cost,one small model on an A100,138,chip-hours,2026-12-01,https://arxiv.org/abs/2612.02898,C,Engines written by Claude Code with Claude Opus 5.5; days range from 4 to 22 over the six models
+replicate,sale,last value,350,million US dollars,2023-12-05,https://latent.space/wiki/companies/replicate/,E,Press; the company gave no value
+replicate,sale,money put in,57.8,million US dollars,2023-12-05,https://www.sec.gov/Archives/edgar/data/1984806/000198480623000001/xslFormDX01/primary_doc.xml,E,"5.3 + 12.5 + 40.0; the last by Form D (A), the first two by press (E)"
+replicate,sale,price of the sale,57.4,million US dollars,2025-12-01,https://d18rn0p25nwr6d.cloudfront.net/CIK-0001477333/21022618-435a-4199-bb2f-ae4ff7bd8f78.html,A,"44.4 at closing, 9.5 held back, 3.5 of unpaid bills"

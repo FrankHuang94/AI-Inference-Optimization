@@ -1,0 +1,7 @@
+host,model,prefill_usd_per_mtok,cached_prefill_usd_per_mtok,sample_usd_per_mtok,train_usd_per_mtok,discount_pct,source_url,as_of,evidence,notes
+Baseten,DeepSeek V4.1 Flash 1017,0.48,0.10,2.88,3.98,20,https://www.baseten.co/pricing/,2026-12-31,B,"Prices after a discount of 20% for a limited time"
+Baseten,Qwen3.6 35B-A3B,0.36,0.07,1.07,1.71,20,https://www.baseten.co/pricing/,2026-12-31,B,"Prices after a discount of 20% for a limited time"
+Baseten,GLM-5.3-Flash,0.67,0.13,1.69,4.46,20,https://www.baseten.co/pricing/,2026-12-31,B,"Prices after a discount of 20% for a limited time"
+Fireworks AI,DeepSeek V4.1 Flash 1017,0.60,0.12,3.60,4.98,0,https://fireworks.ai/pricing,2026-12-31,B,
+Fireworks AI,Qwen3.6 35B-A3B,0.45,0.09,1.335,2.14,0,https://fireworks.ai/pricing,2026-12-31,B,
+Fireworks AI,GLM-5.3-Flash,2.96,0.593,7.41,8.89,0,https://fireworks.ai/pricing,2026-12-31,B,"List price; free until 7 January 2027"

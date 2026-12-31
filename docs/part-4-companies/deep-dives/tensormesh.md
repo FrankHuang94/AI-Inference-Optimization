@@ -1,6 +1,6 @@
 # Tensormesh (LMCache)
 
-**Type:** company deep dive 4.3.9 · **Checked:** 2026-12-30 · **Group:** cache and memory software · **Sources:** company posts, manual and price list, a podcast with the chief executive, raw records of one test that we counted again, three university tests · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.9 · **Checked:** 2026-12-31 · **Group:** cache and memory software · **Sources:** company posts, manual and price list, a podcast with the chief executive, raw records of one test that we counted again, three university tests · **Reading time:** 9 minutes
 
 ## Snapshot
 
@@ -89,13 +89,13 @@ We found no outside test of the paid software.
 
 **We found no customer case.** The nearest thing is a test of November 2026 by Tensormesh and Momento, which sells the fast store under it. They replayed 900 recorded requests of 300 coding agents on one shared code base, at ten times the real speed, so that four chips were overloaded. They published the [raw records](https://github.com/Tensormesh-Collaboration/momento-cacheblend), and we could count again.
 
-![Bar chart of the gain by allowed waiting time: 4.5 times for half a second, 3.7 for 2 seconds, at least 2.2 for 5, at least 1.4 for 10, and at least 1.10 if waiting does not matter.](../../assets/charts/tensormesh-limits.svg)
+![Bar chart of the gain over a fast network by allowed waiting time: 4.5 times for half a second, 3.7 for 2 seconds, at least 2.2 for 5, at least 1.4 for 10, and at least 1.10 if waiting does not matter.](../../assets/charts/tensormesh-limits.svg)
 
-**Figure 6. The gain depends on how long a user may wait.** Source: records of Momento and Tensormesh, November 2026, our count, grade C.
+**Figure 6. The gain depends on how long a user may wait, and it holds only over a fast network.** Source: records of Momento and Tensormesh, November 2026, our count, grade C.
 
 **Checking the arithmetic.** The [post](https://tensormesh.ai/blog/cacheblend-valkey-agent-swarms/) says 3.4 times. That is one round of five, and it is right. Over all rounds (`data/calc/tensormesh_swarm_rounds.csv`) the middle is 3.7. Both hold for answers that start within 2 seconds. For patient users the gain is at least 1.10. The test cannot show more: the requests came by a fixed schedule, and the new method had none left to answer.
 
-| | Plain prefix caching | CacheBlend |
+| Shared store over a fast network | Plain prefix caching | CacheBlend |
 |---|---|---|
 | Text found again | 70% | 82% |
 | First word, middle | 5.0 s | 0.8 s |
@@ -103,13 +103,15 @@ We found no outside test of the paid software.
 
 The post speaks of "roughly 70% less spend" for each request that is served within two seconds, and that is right.
 
-**Three conditions stand in the records but not in the post.** The chip's own cache was switched off in all runs. The comparison ran with settings that CacheBlend needs. Nobody checked whether the answers were as good.
+**The post names one condition itself: the store pays off only over a fast network.** Over an ordinary one the first word came *later* than with each server's own memory alone: after 61 seconds against 33, and with CacheBlend after 48 against 20. There the store also ran out of memory and dropped texts.
+
+**Three more stand in the [records](https://raw.githubusercontent.com/Tensormesh-Collaboration/momento-cacheblend/8005d2c0d52b9d8af4703379c49f9577cc5bcb8c/README.md) but not in the post.** The chip's own cache was switched off in all runs. The comparison ran with settings that CacheBlend needs. Nobody checked whether the answers were as good.
 
 ## Customers
 
 | Evidence level | Who |
 |---|---|
-| Customer's own words | [GMI Cloud](https://www.gmicloud.ai/en/blog/dedicated-inference-replies-that-start-at-once-and-stay-fast-a-look-inside-the-engine): "a dedicated KV cache layer from Tensormesh". No number there. A [joint test](https://www.gmicloud.ai/en/blog/gmi-cloud-achieves-4x-llm-performance-boost-with-tensormesh) of December 2025 with artificial chats gives a first word 4 times sooner with drives and 1.4 times with memory only (grade D) |
+| Customer's own words | [GMI Cloud](https://www.gmicloud.ai/en/blog/dedicated-inference-replies-that-start-at-once-and-stay-fast-a-look-inside-the-engine): "a dedicated KV cache layer from Tensormesh". No number there. (GMI Cloud reported a break-in in November 2026 and [vanished from OpenRouter](../4.01-market-map.md#1-inference-clouds).) A [joint test](https://www.gmicloud.ai/en/blog/gmi-cloud-achieves-4x-llm-performance-boost-with-tensormesh) of December 2025 with artificial chats gives a first word 4 times sooner with drives and 1.4 times with memory only (grade D) |
 | Joint tests, partners | IBM, Momento, AMD, Red Hat, SUSE, Datadog |
 | Users of the free LMCache in their own words | Cohere, Amazon, Google, VAST Data |
 
@@ -148,7 +150,7 @@ Tensormesh owns no chips that we know of. Who supplied the token service was nev
 
 ![Bar chart of nine scores from 0 to 5. Neutrality, talent and influence over open source score 3. Customers and lock-in score 2. Speed, capital, data and chips score 1.](../../assets/charts/tensormesh-advantage.svg)
 
-**Figure 8. The company with the least money of the nine, in a crowded place.** Source: this repo's judgment, December 2026, by [one written rule](../../reference/evidence-rules.md#the-advantage-test-on-company-pages); evidence in `data/calc/advantage_scores.csv`.
+**Figure 8. The company with the least money of the sixteen, in a crowded place.** Source: this repo's judgment, December 2026, by [one written rule](../../reference/evidence-rules.md#the-advantage-test-on-company-pages); evidence in `data/calc/advantage_scores.csv`.
 
 | Factor | Score | What set the score |
 |---|---|---|

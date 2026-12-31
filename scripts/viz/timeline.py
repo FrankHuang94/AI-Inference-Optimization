@@ -15,12 +15,12 @@ def when(d):
 
 
 def column_timeline(rel, title, sub, desc, items, source, cols=3, w=960):
-    """items: (id of a milestone, funding round or deal, short label, color). Reading order is top to bottom, then next column, so labels never collide."""
-    ms = {r["milestone_id"]: r for r in rows("milestones.csv")} | {r["funding_id"]: r for r in rows("funding.csv")} | {r["deal_id"]: r for r in rows("deals.csv")}
+    """items: (id of a milestone, funding round, deal or revenue figure, short label, color). A revenue figure stands at the day on which it was said. Reading order is top to bottom, then next column, so labels never collide."""
+    ms = {r["milestone_id"]: r for r in rows("milestones.csv")} | {r["funding_id"]: r for r in rows("funding.csv")} | {r["deal_id"]: r for r in rows("deals.csv")} | {r["revenue_id"]: dict(date=r["as_of"]) for r in rows("revenue.csv")}
     data = []
     for mid, label, color in items:
         if mid not in ms:
-            raise SystemExit(f"{rel}: milestone {mid} is not in milestones.csv, funding.csv or deals.csv")
+            raise SystemExit(f"{rel}: milestone {mid} is not in milestones.csv, funding.csv, deals.csv or revenue.csv")
         data.append((ms[mid]["date"], label, color))
     data.sort(key=lambda t: t[0])
     n = -(-len(data) // cols)

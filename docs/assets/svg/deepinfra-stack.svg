@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 432" width="960" height="432" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
 <title id="t">Other people&#x27;s engines on its own machines</title>
-<desc id="d">Private: about 900 different changes to copies of open engines, router and price classes. Open source: vLLM, TensorRT-LLM, SGLang, Dynamo, ModelOpt. Owned: NVIDIA chips in nine rented halls.</desc>
+<desc id="d">Private: about 900 different changes to copies of open engines, router and price classes. Open source: vLLM, TensorRT-LLM, SGLang, Dynamo, ModelOpt. Owned: NVIDIA chips in eight rented halls in the United States; a ninth, in Canada, is announced.</desc>
 <defs></defs>
 <rect width="960" height="432" fill="#ffffff"/>
 <text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >Other people&#x27;s engines on its own machines</text>
@@ -35,7 +35,7 @@
 <text x="365.2" y="330.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >NVIDIA chips only</text>
 <text x="365.2" y="350.1" font-size="12" fill="#555555" text-anchor="middle" >from A100 to B300; number not published</text>
 <rect x="557.5" y="312.4" width="366.5" height="48.2" rx="8" fill="#ffffff" stroke="#191919" stroke-width="1.6" ></rect>
-<text x="740.8" y="330.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Eight sites in the US, one in Canada</text>
-<text x="740.8" y="350.1" font-size="12" fill="#555555" text-anchor="middle" >buildings belong to operators</text>
+<text x="740.8" y="330.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Eight sites in the US</text>
+<text x="740.8" y="350.1" font-size="12" fill="#555555" text-anchor="middle" >a ninth, in Canada, is announced</text>
 <text x="28.0" y="420.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: DeepInfra posts of June and December 2026; git history of its public copies, 30 December 2026.</text>
 </svg>

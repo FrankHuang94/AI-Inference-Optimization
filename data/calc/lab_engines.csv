@@ -2,13 +2,15 @@ lab,engine,base,open,evidence,source_url
 DeepSeek,DeepInfer,Built from vLLM,yes,A,https://raw.githubusercontent.com/deepseek-ai/DeepInfer/main/README.md
 Z.ai,No name given,Built on SGLang,no,A,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101539.pdf
 Mistral,No name given,Built on vLLM,no,D,https://jobs.ashbyhq.com/mistral.ai/8d384b55-6341-40a7-ba37-6ab362e9b303
-Meta,Several,Partly vLLM and SGLang,partly,C,https://pytorch.org/blog/disaggregated-inference-at-scale-with-pytorch-vllm/
-Moonshot,Mooncake platform,Own; no open base named,partly,B,https://arxiv.org/abs/2407.00079
+Meta,SGLang,After an engine of its own and vLLM,yes,D,https://www.lmsys.org/blog/2026-11-17-sglang-summit-recap
+Moonshot,Mooncake platform,Not stated today; vLLM of its own in a paper of April 2026,partly,B,https://arxiv.org/abs/2604.15039
 Alibaba,RTP-LLM,"Own, from NVIDIA's old FasterTransformer",yes by its paper,B,https://arxiv.org/abs/2611.00967
-SpaceXSI (once xAI),New engine since November 2026,"Own, after SGLang",no,E,https://boards.greenhouse.io/spacex/jobs/8946228002
-OpenAI,No name given,Own; no open base named,no,D,https://jobs.ashbyhq.com/openai/9d48e2e6-41a9-4a90-8b3b-6cc960e95c2f
-Anthropic,No name given,Own; no open base named,no,A,https://www.sec.gov/Archives/edgar/data/2130357/000162828026072952/anthropicpbc-fwpukmaterials.htm
-Google DeepMind,No description found,Nothing said in public that we found,no,,https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/
+SpaceXSI (once xAI),New engine since November 2026,"Own, after SGLang",no,E,https://asksurf.ai/pulse/en/xai-scraps-jax-sglang-for-hand-written-c-cpp-rl-inference-stack-grok-4-8
+OpenAI,No name given; Teacup for its own chip,Own; no open base named,no,C,https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency/
+Anthropic,No name given,Own; no open base named,no,D,https://job-boards.greenhouse.io/anthropic/jobs/5453262008
+Google DeepMind,No name given,"Own; XLA, Pallas and Pathways named",no,B,https://arxiv.org/abs/2508.15734
 ByteDance,xLLM,Own; no open base named,no,B,https://docs.byteplus.com/es/docs/mlp/MLPxLLM
-Perplexity,ROSE,"Own, after NVIDIA's TensorRT-LLM",no,C,https://www.perplexity.ai/hub/blog/introducing-pplx-api
-MiniMax,No name given,Own; no open base named,no,A,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf
+Perplexity,ROSE,Own since 2025; NVIDIA's TensorRT-LLM in 2023,no,C,https://www.perplexity.ai/hub/blog/gpt-oss-on-day-0
+MiniMax,No name given,Not stated,no,A,https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf
+Amazon (Bedrock),Mantle,Own; no open base named,no,B,https://docs.aws.amazon.com/bedrock/latest/userguide/endpoints.html
+Thinking Machines,"Served by Crusoe, engine not named",Not stated; contributes to SGLang,,D,https://www.crusoe.ai/resources/newsroom/crusoe-thinking-machines-lab-inference-partnership

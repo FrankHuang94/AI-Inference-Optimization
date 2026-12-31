@@ -1,0 +1,53 @@
+cve,public,red_hat_severity,score,what,free_version_with_repair,free_date,red_hat_first_repair,days_public_to_red_hat,repairs_by_version,state_today_nvidia_build
+CVE-2026-151508,2026-12-14,important,7.5,Denial of service via improper handling of speculative tokens,,,,,,Affected
+CVE-2026-130686,2026-11-18,important,7.5,Denial of Service via unconstrained media processing in multi-image requests,,,2026-12-17,29,3.5 2026-12-17,
+CVE-2026-130685,2026-11-18,important,7.5,Denial of Service via out-of-range prompt token identifiers,,,,,,Affected
+CVE-2026-126397,2026-11-13,important,7.5,Denial of Service via unbounded max_patches parameter,,,,,,Affected
+CVE-2026-115915,2026-10-26,important,8.1,Arbitrary code execution via unrestricted image format parsing,0.32.0,2026-10-18,2026-11-03,8,3.4 2026-11-12; 3.5 2026-11-03,
+CVE-2026-115912,2026-10-26,important,7.5,Arbitrary code execution via forged shared-memory handles,0.32.0,2026-10-18,2026-12-17,52,3.5 2026-12-17,
+CVE-2026-116179,2026-10-25,important,7.5,Denial of Service via video frame limit bypass,,,2026-11-03,9,3.4 2026-11-12; 3.5 2026-11-03,
+CVE-2026-116177,2026-10-25,important,7.5,Denial of Service via unconstrained image decompression,0.25.0,2026-07-11,2026-11-03,9,3.4 2026-11-12; 3.5 2026-11-03,
+CVE-2026-116176,2026-10-25,important,8.2,Information disclosure via SSRF in X-Request-Id header,0.24.0,2026-06-30,2026-11-03,9,3.5 2026-11-03,
+CVE-2026-114055,2026-10-21,important,7.5,Denial of Service via unvalidated multimodal processor arguments,0.31.0,2026-10-05,2026-11-12,22,3.4 2026-11-12,Will not fix
+CVE-2026-114053,2026-10-21,important,8.1,vLLM 0.7.3 before 0.31.0 RCE via mm_processor_kwargs.code_revision,0.31.0,2026-10-05,2026-11-03,13,3.5 2026-11-03,
+CVE-2026-114052,2026-10-21,important,7.5,Denial of Service via unbounded processor caching in MOSS-Audio,0.31.0,2026-10-05,,,,"Will not fix, Affected"
+CVE-2026-114051,2026-10-21,important,7.5,Denial of Service via improper token parameter validation,,,2026-11-12,22,3.4 2026-11-12,Will not fix
+CVE-2026-114050,2026-10-21,important,7.5,Denial of Service via multimodal cache desynchronization,0.31.0,2026-10-05,2026-11-12,22,3.4 2026-11-12,Will not fix
+CVE-2026-105922,2026-10-06,important,7.5,Denial of Service via crafted inference request with prompt embeddings,0.32.0,2026-10-18,,,,"Not affected, Will not fix"
+CVE-2026-103241,2026-09-30,important,,Denial of Service via crafted input to Gemma4UnifiedParser,0.27.0,2026-08-10,,,,Affected
+CVE-2026-100652,2026-09-26,important,7.5,Denial of Service via out-of-bounds stop token IDs,0.24.0,2026-06-30,2026-11-24,59,3.5 2026-11-24,Will not fix
+CVE-2026-100650,2026-09-26,important,7.5,Denial of Service via unbounded media ingestion,0.30.0,2026-09-22,2026-10-14,18,3.4 2026-10-14; 3.5 2026-11-03,Will not fix
+CVE-2026-94627,2026-09-21,important,7.5,Denial of Service via GPU memory exhaustion,,,2026-11-24,64,3.5 2026-11-24,Will not fix
+CVE-2026-94626,2026-09-21,important,7.5,Denial of Service via unvalidated memory allocation parameter,0.30.0,2026-09-22,2026-11-24,64,3.5 2026-11-24,Will not fix
+CVE-2026-94625,2026-09-21,important,7.5,Resource exhaustion via rejected prefill requests,0.30.0,2026-09-22,2026-11-24,64,3.5 2026-11-24,Will not fix
+CVE-2026-94624,2026-09-21,important,7.5,Denial of Service via unbounded P2P KV offloading sessions,0.30.0,2026-09-22,2026-11-03,43,3.5 2026-11-03,Will not fix
+CVE-2026-94623,2026-09-21,important,7.5,Denial of Service via NIXL multi-prompt assertion failure,0.30.0,2026-09-22,2026-11-24,64,3.5 2026-11-24,Will not fix
+CVE-2026-94622,2026-09-21,important,7.5,Denial of Service via Incomplete NIXL KV Transfer Metadata,0.30.0,2026-09-22,2026-11-24,64,3.5 2026-11-24,Will not fix
+CVE-2026-93592,2026-09-18,important,7.5,Denial of Service via negative token ID input,0.28.0,2026-08-26,2026-10-14,26,3.2 2026-11-09; 3.4 2026-10-14; 3.5 2026-11-03,
+CVE-2026-93436,2026-09-17,important,7.5,Denial of Service via memory exhaustion from rejected requests,0.30.0,2026-09-22,2026-11-24,68,3.5 2026-11-24,Will not fix
+CVE-2026-92365,2026-09-16,important,7.5,Denial of Service via algorithmic complexity vulnerability,,,2026-11-24,69,3.5 2026-11-24,Will not fix
+CVE-2026-92220,2026-09-16,important,7.5,Resource consumption via argument manipulation in MoRIIO Acknowledgement Handler,,,2026-11-24,69,3.5 2026-11-24,Will not fix
+CVE-2026-90553,2026-09-12,important,7.8,Remote Code Execution via LlavaOnevision2 processor ignoring trust_remote_code,0.28.0,2026-08-26,2026-11-24,73,3.5 2026-11-24,Will not fix
+CVE-2026-37237,2026-08-28,important,7.5,Denial of Service via memory exhaustion from oversized media files,,,2026-09-30,33,3.2 2026-09-30; 3.4 2026-10-14; 3.5 2026-11-24,
+CVE-2026-73556,2026-08-13,important,7.5,Denial of Service via Regular Expression processing,0.26.0,2026-07-25,2026-09-17,35,3.3 2026-09-17; 3.4 2026-09-21; 3.5 2026-10-13,
+CVE-2026-55574,2026-07-06,important,7.5,Denial of Service via adversarial regular expression in structured outputs API,0.24.0,2026-06-30,2026-08-31,56,3.2 2026-08-31; 3.4 2026-09-21,
+CVE-2026-54234,2026-07-06,important,7.5,Denial of Service via malformed speculative decoding workload,0.24.0,2026-06-30,2026-08-31,56,3.2 2026-08-31; 3.4 2026-09-21,
+CVE-2026-41523,2026-06-22,important,7.5,Arbitrary code execution via malicious HuggingFace model,0.22.0,2026-05-29,2026-07-06,14,3.2 2026-07-06; 3.3 2026-08-24; 3.4 2026-08-20,
+CVE-2026-48746,2026-06-22,important,9.1,starlette: vLLM: Critical authentication bypass allows unauthorized API access,0.22.0,2026-05-29,2026-06-25,3,3.2 2026-07-06; 3.3 2026-06-25; 3.4 2026-09-21,
+CVE-2026-56340,2026-06-20,important,8.8,Denial of service and potential arbitrary code execution via malformed multimodal embeddin,0.13.0,2025-12-19,,,,"Not affected, Not affected"
+CVE-2026-5497,2026-06-11,important,7.5,Denial of Service via unbounded video frame processing,0.19.0,2026-04-03,2026-09-21,102,3.4 2026-09-21,Affected
+CVE-2026-4944,2026-05-28,important,8.8,Remote Code Execution via malicious HuggingFace model repositories,,,,,,"Affected, Not affected"
+CVE-2026-44223,2026-05-12,important,7.5,Denial of Service via malformed tensor shape in speculative decoding,0.20.0,2026-04-27,2026-08-20,100,3.4 2026-08-20,Affected
+CVE-2026-44222,2026-05-12,important,7.5,Denial of Service via malformed multimodal input or token injection,0.20.0,2026-04-27,2026-08-31,111,3.2 2026-08-31,
+CVE-2026-34756,2026-04-06,important,6.5,Denial of Service via excessively large 'n' parameter in OpenAI-compatible API,0.19.0,2026-04-03,2026-07-06,91,3.2 2026-07-06; 3.4 2026-08-20,
+CVE-2026-34755,2026-04-06,important,6.5,Denial of Service due to excessive video frame processing,0.19.0,2026-04-03,2026-07-06,91,3.2 2026-07-06; 3.4 2026-08-20,
+CVE-2026-27893,2026-03-26,important,8.8,Remote code execution due to hardcoded trust_remote_code setting,0.18.0,2026-03-20,2026-04-17,22,3.2 2026-05-20; 3.3 2026-04-17,Not affected
+CVE-2026-25960,2026-03-09,important,7.1,Server-Side Request Forgery bypass via inconsistent URL parsing,0.17.0,2026-03-07,,,,Affected
+CVE-2026-22778,2026-02-02,critical,9.8,Remote code execution via invalid image processing in the multimodal endpoint.,0.14.1,2026-01-24,2026-02-27,25,3.2 2026-02-27; 3.3 2026-06-25,
+CVE-2026-24779,2026-01-27,important,7.1,Server-Side Request Forgery allows internal network access,0.14.1,2026-01-24,2026-02-27,31,3.2 2026-02-27; 3.3 2026-06-25,
+CVE-2026-22807,2026-01-21,important,8.8,Arbitrary code execution via untrusted model loading,0.14.0,2026-01-20,2026-02-27,37,3.2 2026-02-27; 3.3 2026-06-25,
+CVE-2025-66448,2025-12-01,important,7.5,Remote Code Execution via malicious model configuration,0.11.1,2025-11-19,2025-12-10,9,3.2 2025-12-10,
+CVE-2025-62164,2025-11-21,important,8.8,VLLM deserialization vulnerability leading to DoS and potential RCE,0.11.1,2025-11-19,2025-12-15,24,3.2 2025-12-15,
+CVE-2025-6242,2025-10-07,important,7.1,Server Side request forgery (SSRF) in MediaConnector,0.11.0,2025-10-04,2025-12-10,64,3.2 2025-12-10,
+CVE-2025-59425,2025-10-07,important,7.5,Timing Attack in vLLM API Token Verification Leading to Authentication Bypass,0.11.0,2025-10-04,2025-12-10,64,3.2 2025-12-10,
+CVE-2025-48956,2025-08-26,important,7.5,HTTP header size limit not enforced allows Denial of Service from Unauthenticated requests,0.10.1.1,2025-08-20,,,,Affected

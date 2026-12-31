@@ -1,0 +1,11 @@
+hardware,configuration,framework,run_date,chips,sessions,precision,guessing,median_tokens_s_user,p90_rule_tokens_s_user,median_first_word_s,tokens_s_per_chip,result_id,source_url,read,evidence
+vr200,Vera Rubin NVL72 (Dynamo TRTLLM),dynamo-trt,2026-12-19,8,1,fp4,dflash,1149.4,1087.0,0.14,4221.0,449970,https://inferencex.semianalysis.com/api/v1/benchmarks?model=Muse-Spark-Open,2026-12-31,A
+jalapeno,OpenAI Jalapeño (Teacup),teacup,2026-12-14,16,1,fp4,dflash,1087.0,980.4,0.06,2115.0,449600,https://inferencex.semianalysis.com/api/v1/benchmarks?model=Muse-Spark-Open,2026-12-31,A
+gb300,GB300 NVL72 (Dynamo SGLang),dynamo-sglang,2026-12-18,16,4,fp4,dflash,862.1,813.0,0.13,2594.0,449828,https://inferencex.semianalysis.com/api/v1/benchmarks?model=Muse-Spark-Open,2026-12-31,A
+mi355x,MI355X (SGLang),sglang,2026-12-24,8,4,fp4,dflash,724.6,694.4,0.33,4822.0,450634,https://inferencex.semianalysis.com/api/v1/benchmarks?model=Muse-Spark-Open,2026-12-31,A
+tpuv7,TPU7x (SGLang),sglang,2026-12-02,4,1,fp4,,602.4,534.8,0.91,6888.0,448776,https://inferencex.semianalysis.com/api/v1/benchmarks?model=Muse-Spark-Open,2026-12-31,A
+b200,B200 (SGLang),sglang,2026-12-24,8,4,fp4,dflash,561.8,476.2,0.36,4722.0,450623,https://inferencex.semianalysis.com/api/v1/benchmarks?model=Muse-Spark-Open,2026-12-31,A
+b300,B300 (SGLang),sglang,2026-12-24,8,4,fp4,dflash,543.5,515.5,0.41,4277.0,450656,https://inferencex.semianalysis.com/api/v1/benchmarks?model=Muse-Spark-Open,2026-12-31,A
+gb200,GB200 NVL72 (SGLang),sglang,2026-12-23,4,1,fp4,dflash,434.8,414.9,0.8,5944.0,450559,https://inferencex.semianalysis.com/api/v1/benchmarks?model=Muse-Spark-Open,2026-12-31,A
+h200,H200 (SGLang),sglang,2026-12-24,8,1,fp4,dflash,386.1,352.1,0.89,2821.0,450566,https://inferencex.semianalysis.com/api/v1/benchmarks?model=Muse-Spark-Open,2026-12-31,A
+rtx6000pro,RTX PRO 6000 (SGLang),sglang,2026-12-24,8,2,fp4,dflash,84.1,58.3,0.91,1154.0,450638,https://inferencex.semianalysis.com/api/v1/benchmarks?model=Muse-Spark-Open,2026-12-31,A

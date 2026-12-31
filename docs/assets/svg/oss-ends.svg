@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 296" width="960" height="296" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<title id="t">IBM owns three of the five</title>
+<desc id="d">IBM: Red Hat 34 billion dollars in 2019, HashiCorp 6.4 in 2025, Confluent 11 in 2026. Stock market: Elastic. Private: Databricks. Open: Inferact, RadixArk, Tensormesh.</desc>
+<defs></defs>
+<rect width="960" height="296" fill="#ffffff"/>
+<text x="28.0" y="36.0" font-size="19" fill="#191919" text-anchor="start" font-weight="700" >IBM owns three of the five</text>
+<text x="28.0" y="58.0" font-size="13.5" fill="#555555" text-anchor="start" >Where the firms stand on 31 December 2026</text>
+<text x="28.0" y="112.1" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Bought by IBM</text>
+<rect x="198.0" y="80.0" width="238.7" height="54.2" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="317.3" y="101.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Red Hat</text>
+<text x="317.3" y="120.7" font-size="12" fill="#555555" text-anchor="middle" >$34 billion, July 2019</text>
+<rect x="445.7" y="80.0" width="238.7" height="54.2" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="565.0" y="101.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >HashiCorp</text>
+<text x="565.0" y="120.7" font-size="12" fill="#555555" text-anchor="middle" >$6.4 billion, February 2025</text>
+<rect x="693.3" y="80.0" width="238.7" height="54.2" rx="8" fill="#fdeadf" stroke="#f47230" stroke-width="1.6" ></rect>
+<text x="812.7" y="101.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Confluent</text>
+<text x="812.7" y="120.7" font-size="12" fill="#555555" text-anchor="middle" >$11 billion, March 2026</text>
+<text x="28.0" y="174.3" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Independent</text>
+<rect x="198.0" y="142.2" width="362.5" height="54.2" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="379.2" y="163.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Elastic</text>
+<text x="379.2" y="182.9" font-size="12" fill="#555555" text-anchor="middle" >listed since 2018</text>
+<rect x="569.5" y="142.2" width="362.5" height="54.2" rx="8" fill="#e3effc" stroke="#257de0" stroke-width="1.6" ></rect>
+<text x="750.8" y="163.6" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Databricks</text>
+<text x="750.8" y="182.9" font-size="12" fill="#555555" text-anchor="middle" >private, $236 billion by its last round</text>
+<text x="28.0" y="236.5" font-size="13" fill="#191919" text-anchor="start" font-weight="700" >Still open</text>
+<rect x="198.0" y="204.4" width="238.7" height="54.2" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="317.3" y="225.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Inferact</text>
+<text x="317.3" y="245.1" font-size="12" fill="#555555" text-anchor="middle" >vLLM, no revenue known</text>
+<rect x="445.7" y="204.4" width="238.7" height="54.2" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="565.0" y="225.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >RadixArk</text>
+<text x="565.0" y="245.1" font-size="12" fill="#555555" text-anchor="middle" >SGLang, no revenue known</text>
+<rect x="693.3" y="204.4" width="238.7" height="54.2" rx="8" fill="#e9e4fb" stroke="#6a4ce2" stroke-width="1.6" ></rect>
+<text x="812.7" y="225.8" font-size="13" fill="#191919" text-anchor="middle" font-weight="700" >Tensormesh</text>
+<text x="812.7" y="245.1" font-size="12" fill="#555555" text-anchor="middle" >LMCache, no revenue known</text>
+<text x="28.0" y="284.0" font-size="11" fill="#8a8a8a" text-anchor="start" >Source: company releases and filings, 2019 to 2026, rows in data/deals.csv and data/funding.csv. Prices of the last two purchases: enterprise value.</text>
+</svg>

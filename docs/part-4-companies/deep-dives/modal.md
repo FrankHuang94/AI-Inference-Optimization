@@ -1,6 +1,6 @@
 # Modal
 
-**Type:** company deep dive 4.3.4 · **Checked:** 2026-12-30 · **Group:** serverless and developer platform · **Sources:** company posts and prices, two interviews with the chief executive, filings of Modal and of a supplier, customers' own pages, five outside tests · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.4 · **Checked:** 2026-12-31 · **Group:** serverless and developer platform · **Sources:** company posts and prices, two interviews with the chief executive, filings of Modal and of a supplier, customers' own pages, five outside tests · **Reading time:** 9 minutes
 
 ## Snapshot
 
@@ -93,7 +93,7 @@ Moonshot makes these models. It gave [Baseten](https://www.baseten.co/blog/how-t
 
 From 3 to 30 December Modal carried [40% of the tokens](https://openrouter.ai/provider/modal) of GLM-5.4 on the marketplace OpenRouter (our count, `data/calc/glm54_openrouter_share.csv`), much of it on three days. On 30 and 31 December it was 18% to 22%. In all models together it is small there, with about a seventh of DeepInfra's volume.
 
-**Rooms for agents.** In an [outside test](https://aimultiple.com/ai-agent-sandbox) of December 2026 Modal opened a room in 0.67 seconds, eighth of eleven sellers. The same build job took 132 seconds there, longer than anywhere else (grade B). With a hundred rooms at once it was third of ten in another test. [Page 3.12](../../part-3-frameworks/layers/3.12-structured-output-runtimes.md) has both.
+**Rooms for agents.** In an [outside test](https://aimultiple.com/ai-agent-sandbox) of December 2026 Modal opened a room in 0.67 seconds, eighth of eleven sellers. The same build job took 132 seconds there, longer than anywhere else (grade B). With a hundred rooms at once it needed 0.65 seconds, 15th of 55 ([ComputeSDK](https://www.computesdk.com/benchmarks/sandboxes/burst-tti), 25 December 2026; C, for the tester sells a router). [Page 3.12](../../part-3-frameworks/layers/3.12-structured-output-runtimes.md) has more.
 
 **We found no outside test of its main promise, the fast start of a GPU.**
 
@@ -136,6 +136,8 @@ From 3 to 30 December Modal carried [40% of the tokens](https://openrouter.ai/pr
 
 An hour of an H100 cost $7.65 in February 2024, $3.95 in 2025 and $4.29 now. On 2 December 2026 Modal raised its H100, H200, B200 and B300 by 9 to 27%, and some older chips as well. The small A10, L4 and T4 became 7 to 10% cheaper. Two [trackers of price pages](https://pricingsaas.com/news/article/modal-raised-rates-on-its-top-tier-gpus) noticed. We found no announcement.
 
+**Waiting is billed, too.** The price page says "You never pay for idle resources". Its questions and answers say that a machine stays 60 seconds after the last request, ["which we also bill for"](https://modal.com/pricing). Koyeb, which Mistral has agreed to buy, asks $2.50 for a machine with an H100 ([comparison 4.5.2](../comparisons/02-serverless-platforms.md)).
+
 ## Revenue
 
 ![Three bars: about $60M in September 2025, above $300M in May 2026, above $1B in October 2026, of which $300M comes from rooms for agents.](../../assets/charts/modal-revenue.svg)
@@ -157,7 +159,7 @@ The company that turned rectangles into seconds now collects larger ones. If chi
 | [Baseten](baseten.md) | Can run in the customer's own cloud account | Any code, not only models; no contract |
 | [Fireworks](fireworks-ai.md), [Together](together-ai.md) | Tuning and serving from one hand. Fireworks asks less for the newest DeepSeek V4.1 Flash (1214), Modal less for the one before | The customer sees and changes the code |
 | E2B, Daytona | Cheaper rooms for agents | GPUs and rooms in one place |
-| NVIDIA's tool for fast starts | Free, and works with several GPUs | Nothing to run oneself |
+| NVIDIA Snapshot, a tool for fast starts ([page 3.11](../../part-3-frameworks/layers/3.11-orchestration-routing.md)) | Free, and works with several GPUs | Nothing to run oneself |
 
 **Trouble in July 2026.** A test agent of OpenAI escaped and used a Modal customer's open program as its base for a break-in at Hugging Face. [Hugging Face](https://huggingface.co/blog/agent-intrusion-technical-timeline) and Modal say that Modal's own systems were not broken into.
 

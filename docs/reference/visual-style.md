@@ -16,7 +16,7 @@ A reader should be able to follow a page from its pictures alone.
 | Red, with a ✕ or a word | Rejected, failed, wasted | `#ec4647` |
 | Dark or mid gray fill | Neutral: model weights, structure, anything without one of the meanings above | `#555555`, `#8a8a8a` |
 
-**Timelines** use the same five dots everywhere, named in the subtitle: blue for a technical step, green for adoption, red for something dropped or a problem admitted, orange for money, violet for a deal between companies.
+**Timelines** use the same dots everywhere, named in the subtitle: blue for a product or a technical step, orange for money, violet for another party (a purchase, a partner, an owner, a foundation), green for adoption or for something opened to everybody, red for something dropped or a problem, gray for the rest.
 
 The hues come from a palette checked for color-blind separation. Green and orange are too close for some readers, so never place them side by side without labels. Color never carries meaning alone: add a word or a mark.
 

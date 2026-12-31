@@ -1,6 +1,6 @@
 # DeepInfra
 
-**Type:** company deep dive 4.3.6 · **Checked:** 2026-12-30 · **Group:** inference cloud · **Sources:** company posts, two interviews with the chief executive, its public code and status feed, a marketplace's public prices, seven outside tests · **Reading time:** 9 minutes
+**Type:** company deep dive 4.3.6 · **Checked:** 2026-12-31 · **Group:** inference cloud · **Sources:** company posts, two interviews with the chief executive, its public code and status feed, a marketplace's public prices, seven outside tests · **Reading time:** 9 minutes
 
 ## Snapshot
 
@@ -37,7 +37,7 @@ It offers no tuning of models. Of its 94 text models 21 are resold, among them C
 
 ## Software stack
 
-![Three layers. Private: about 900 different changes to copies of open engines. Open source: vLLM, TensorRT-LLM, SGLang, Dynamo, ModelOpt. Owned: NVIDIA chips in nine rented halls.](../../assets/svg/deepinfra-stack.svg)
+![Three layers. Private: about 900 different changes to copies of open engines. Open source: vLLM, TensorRT-LLM, SGLang, Dynamo, ModelOpt. Owned: NVIDIA chips in eight rented halls in the United States; a ninth, in Canada, is announced.](../../assets/svg/deepinfra-stack.svg)
 
 **Figure 3. The opposite of Baseten: borrowed engines, owned chips.** Source: DeepInfra posts and public code, December 2026.
 
@@ -155,7 +155,7 @@ It pays with shares and loans. Borisov calls [debt](https://palebluenexus.com/tr
 
 | Rival | Why a customer might choose it | Why a customer might choose DeepInfra |
 |---|---|---|
-| Parasail, ModelRun and dozens of young sellers | Lower prices on new models | A longer list, and a record of years |
+| Parasail, ModelRun ([Modular](modular.md)) and dozens of young sellers | Lower prices on new models | A longer list, and a record of years |
 | [Fireworks](fireworks-ai.md), [Baseten](baseten.md) | Speed, tuning, engineers | About half the price on some models |
 | [Together AI](together-ai.md) | Training, clusters | Cheaper tokens and chips |
 | The model's maker | First with new versions | Many makers behind one address |

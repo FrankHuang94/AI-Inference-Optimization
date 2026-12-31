@@ -12,7 +12,7 @@ The most telling sentence stands in the PagedAttention paper of September 2023, 
 
 ## Who solved it
 
-**Lianmin Zheng**, **Liangsheng Yin**, **Ying Sheng** and nine colleagues at Stanford, Berkeley and Shanghai Jiao Tong University. Their engine is SGLang. The [paper](https://arxiv.org/abs/2312.07104) is of 12 December 2023. Five of the authors had also signed the vLLM paper three months before.
+**Lianmin Zheng**, **Liangsheng Yin**, **Ying Sheng** and nine colleagues, most of them at Stanford, Berkeley and Shanghai Jiao Tong University. Their engine is SGLang. The [paper](https://arxiv.org/abs/2312.07104) is of 12 December 2023. Five of the authors had also signed the vLLM paper three months before.
 
 Sheng came from another field, the checking of programs by proof. In early 2023 Sheng had led FlexGen, which ran a giant model on a single small chip by moving its parts to ordinary memory and disk. In a 2026 [interview](https://www.36kr.com/p/3926152549029761) Sheng calls FlexGen the first study and SGLang a kind of closing work (our translation).
 

@@ -1,6 +1,6 @@
 # Inferact (vLLM)
 
-**Type:** company deep dive 4.3.7 · **Checked:** 2026-12-30 · **Group:** engine company · **Sources:** company posts, its contract and documentation, vLLM's governance files and git history, a marketplace's public counts · **Reading time:** 10 minutes
+**Type:** company deep dive 4.3.7 · **Checked:** 2026-12-31 · **Group:** engine company · **Sources:** company posts, its contract and documentation, vLLM's governance files and git history, a marketplace's public counts · **Reading time:** 10 minutes
 
 ## Snapshot
 
@@ -62,7 +62,7 @@ Inferact publishes more detail than most. Its [post on splitting by layers](http
 
 **Run the traffic, learn from it, and give the engine changes away.** In Mo's words, "Every performance improvement we find [goes upstream](https://inferact.ai/news/building-autonomous-inference-system) to vLLM." Inferact sells the running, not the program. The same essay admits the weak point. The loop is "still narrow", because Inferact sees only its own servers and what others choose to share.
 
-**Why not sell support?** Our reading: it pays little. On AWS Red Hat's Linux for AI, with its version of vLLM inside, costs [$0.40 an hour](https://aws.amazon.com/marketplace/pp/prodview-vc3qboqpcobr6) on a server with eight H100. That is $0.05 for each chip, about 1% of the chip's rent.
+**Why not sell support?** Our reading: it pays little. On AWS Red Hat's Linux for AI, with its version of vLLM inside, costs [$0.40 an hour](https://aws.amazon.com/marketplace/pp/prodview-vc3qboqpcobr6) on a server with eight H100. That is $0.05 for each chip, 1% to 2% of the chip's rent. By the year its engine alone costs about $0.29, its full platform by the hour $0.74 ([page 4.3.13](red-hat.md)).
 
 ## Contributions to open source
 
@@ -84,7 +84,7 @@ The name vLLM is a [registered trademark](https://lfprojects.org/policies/tradem
 
 - **Answers.** Moonshot tests who serves its Kimi models correctly. On Kimi K3.1 Pro, Inferact is [within two points of the maker, or above it](https://github.com/MoonshotAI/Kimi-Vendor-Verifier), on all five tests, like nearly all of the eleven outside sellers (grade C). The two are [partners](https://inferact.ai/news/moonshot-partnership): Inferact helped to prepare the model before its release. So this is a check by the maker and no outside test.
 - **Tool calls.** [.txt](https://providers.dottxt.ai/providers/inferact-vllm.json) counted broken tool calls on a marketplace from 23 to 29 December 2026. With eight models Inferact ranged from first place to 55th of 56 (grade B; .txt sells a cure for broken calls).
-- **Speed.** We found no outside test of its service. Its results on [InferenceX](../../part-3-frameworks/layers/3.14-one-framework-many-chips.md) are public, and it submitted them itself.
+- **Speed.** One reading only. On 31 December 2026 its fast version of DeepSeek V4.1 Flash was the fastest of 71 offers on [OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214), 791 tokens a second, and the dearest (grade B, the price A). The free engine's results on [InferenceX](../../part-3-frameworks/layers/3.14-one-framework-many-chips.md) are public, and it submitted them itself.
 
 ## Customer case study
 
@@ -136,13 +136,13 @@ Inferact rents GPUs, runs AMD chips for customers and uses Google's TPUs. In Nov
 
 ## Advantage test
 
-![Bar chart of nine scores from 0 to 5. Neutrality, talent and influence over open source score 4. Speed scores 1. The other five score 2.](../../assets/charts/inferact-advantage.svg)
+![Bar chart of nine scores from 0 to 5. Neutrality, talent and influence over open source score 4. The other six score 2.](../../assets/charts/inferact-advantage.svg)
 
 **Figure 8. Strong around the engine, weak around the money.** Source: this repo's judgment, December 2026, by [one written rule](../../reference/evidence-rules.md#the-advantage-test-on-company-pages); evidence in `data/calc/advantage_scores.csv`.
 
 | Factor | Score | What set the score |
 |---|---|---|
-| Speed or cost lead | 1 | No outside test of its speed or cost. Good results of the free engine are open to every rival |
+| Speed or cost lead | 2 | Fastest and dearest of 71 with one model on a marketplace. Good results of the free engine are open to every rival |
 | Workflow lock-in | 2 | An installed platform behind a standard interface |
 | Influence over open source | 4 | Three of the five deciding seats in vLLM, without owning the name |
 | Access to chips | 2 | Rents; three chip makers help |
