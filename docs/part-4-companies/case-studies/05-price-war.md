@@ -80,7 +80,7 @@ Half of all requests go to offers at 0.14 cents a call or less. The dearest quar
 | Rent | $4.89 | $3.49 |
 | Share of the hour in which the chip must be busy, cheap hours | 28% | More than 100% |
 
-Both chips are priced with the same text, the mix of the B200 test. (The older one was tested with a little more stored text. With that it would bring $1.07.) The newer chip costs 1.4 times as much to rent and does 12 times the work. It can calculate with 4-bit numbers, and the older one cannot. The gap depends on the speed. If a third less speed is enough, 104 tokens a second (on 4 chips), the older chip does nearly twice as much and brings $2.61 and $5.22. Then it covers its rent in the dear hours.
+Both chips are priced with one text, the mix of the B200 test. (The older one was tested with a little more stored text. With that it would bring $1.07.) The newer chip costs 1.4 times as much to rent and does 12 times the work. It can calculate with 4-bit numbers, and the older one cannot. The gap depends on the speed. If a third less speed is enough, 104 tokens a second (on 4 chips), the older chip does nearly twice as much and brings $2.61 and $5.22. Then it covers its rent in the dear hours.
 
 **What the sum leaves out:** idle hours, staff, network, failed requests, discounts and the fee of the marketplace. The test keeps the chip full and has more cached text than real traffic. And the older chip was probably tuned less. So $17 is no profit. But a seller with full new chips can earn at prices that ruin a seller with old or idle ones.
 

@@ -122,7 +122,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.4 Thirty-five short profiles | 1,700 | 600 | 4 | 4 |
 | 4.4.1 Chip makers judged by their software | 2,124 | 2,400 | 9 | 5 |
 | 4.4.2 Large clouds and GPU clouds | 2,200 | 1,800 | 7 | 5 |
-| 4.4.3 Token sellers and platforms | 1,732 | 1,800 | 6 | 5 |
+| 4.4.3 Token sellers and platforms | 1,743 | 1,800 | 6 | 5 |
 | 4.4.4 Agents, gateways and local programs | 1,622 | 1,500 | 5 | 5 |
 | 4.4.5 Pictures, video and voice | 1,459 | 1,500 | 5 | 5 |
 | 4.4.6 Smaller models, faster kernels, shelves for notes | 1,556 | 1,500 | 5 | 5 |
@@ -135,7 +135,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 4.6.2 Turning an open-source engine into a company | 1,041 | 900 | 5 | 5 |
 | 4.6.3 The compiler startups | 1,268 | 900 | 5 | 5 |
 | 4.6.4 Why chip makers buy inference software companies | 917 | 900 | 5 | 5 |
-| 4.6.5 A price war | 1,398 | 900 | 5 | 5 |
+| 4.6.5 A price war | 1,400 | 900 | 5 | 5 |
 | 4.6.6 One customer moved in-house, one moved out | 1,135 | 900 | 5 | 5 |
 | 4.6.7 A lost lead | 957 | 900 | 5 | 5 |
 | 4.7 In-house teams | 1,588 | 2,000 | 4 | 4 |
