@@ -15,7 +15,7 @@ def stack():
     EK.bands("svg/agent-stack.svg", "Three pieces stand between a model's text and an action", "Read from top to bottom. Each piece can fail on its own", "Four rows. The model writes. The form allows only fitting words: XGrammar, llguidance, Outlines. The translator turns text into a call: 57 programs in vLLM, 48 in SGLang, 14 in TensorRT-LLM. The safe room runs it: E2B, Modal, Daytona, Cloudflare.",
              [("The form", "allows only words that fit", C.COMPUTE, [("XGrammar", "first choice in vLLM and SGLang"), ("llguidance", "second choice in vLLM"), ("Outlines", "third choice in vLLM")], "text in the right shape"),
               ("The translator", "turns text into a call", C.NETWORK, [("vLLM", "63 names, 57 programs"), ("SGLang", "52 names, 48 programs"), ("TensorRT-LLM", "14")], "a name and values"),
-              ("The safe room", "runs what the model wants", C.GOOD, [("Small virtual machine", "E2B, Vercel, Cloudflare"), ("gVisor", "Modal, Google"), ("Container", "Daytona, by default")], "")],
+              ("The safe room", "runs what the model wants", C.GOOD, [("Small virtual machine", "E2B, Vercel, Cloudflare, Daytona"), ("gVisor", "Modal, Google, OpenAI, Anthropic"), ("Container", "Daytona's older platform")], "")],
              "Source: source code of vLLM 0.36.0, SGLang 1.0.1 and TensorRT-LLM 1.3.0; documentation of the makers, December 2026.")
 
 

@@ -136,6 +136,8 @@ From 3 to 30 December Modal carried [40% of the tokens](https://openrouter.ai/pr
 
 An hour of an H100 cost $7.65 in February 2024, $3.95 in 2025 and $4.29 now. On 2 December 2026 Modal raised its H100, H200, B200 and B300 by 9 to 27%, and some older chips as well. The small A10, L4 and T4 became 7 to 10% cheaper. Two [trackers of price pages](https://pricingsaas.com/news/article/modal-raised-rates-on-its-top-tier-gpus) noticed. We found no announcement.
 
+**Waiting is billed, too.** The price page says "You never pay for idle resources". Its questions and answers say that a machine stays 60 seconds after the last request, ["which we also bill for"](https://modal.com/pricing). Koyeb, which Mistral has agreed to buy, asks $2.50 for a machine with an H100 ([comparison 4.5.2](../comparisons/02-serverless-platforms.md)).
+
 ## Revenue
 
 ![Three bars: about $60M in September 2025, above $300M in May 2026, above $1B in October 2026, of which $300M comes from rooms for agents.](../../assets/charts/modal-revenue.svg)

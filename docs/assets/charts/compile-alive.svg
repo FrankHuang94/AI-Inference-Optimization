@@ -3,7 +3,7 @@
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="360pt" viewBox="0 0 691.2 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
 <title>Changes by project</title>
-<desc>Mojo and MAX: 22121 changes, last in 2026-12; XLA: 12103 changes, last in 2026-12; OpenVINO: 3824 changes, last in 2026-12; ONNX Runtime: 2606 changes, last in 2026-12; IREE: 1948 changes, last in 2026-12; TVM: 1230 changes, last in 2026-12; Torch-TensorRT: 955 changes, last in 2026-12; nvFuser: 259 changes, last in 2026-04; PyTorch/XLA: 5 changes, last in 2026-10; Hidet: 0 changes, last in 2025-09; Glow: 0 changes, last in 2024-05; PlaidML: 0 changes, last in 2023-07; nGraph: 0 changes, last in 2020-10</desc>
+<desc>Mojo and MAX: 20457 changes, last in 2026-12; XLA: 12103 changes, last in 2026-12; OpenVINO: 3824 changes, last in 2026-12; ONNX Runtime: 2606 changes, last in 2026-12; IREE: 1948 changes, last in 2026-12; TVM: 1230 changes, last in 2026-12; Torch-TensorRT: 955 changes, last in 2026-12; nvFuser: 259 changes, last in 2026-04; PyTorch/XLA: 5 changes, last in 2026-10; Hidet: 0 changes, last in 2025-09; Glow: 0 changes, last in 2024-05; PlaidML: 0 changes, last in 2023-07; nGraph: 0 changes, last in 2020-10</desc>
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -999,8 +999,8 @@ z
    </g>
    <g id="patch_15">
     <path d="M 124.416 85.855929
-L 586.115102 85.855929
-L 586.115102 73.636364
+L 551.384877 85.855929
+L 551.384877 73.636364
 L 124.416 73.636364
 z
 " clip-path="url(#p522dcae609)" style="fill: #257de0"/>
@@ -1894,14 +1894,26 @@ z
     </g>
    </g>
    <g id="text_26">
-    <!-- 22,121 -->
-    <g style="fill: #191919" transform="translate(590.289408 82.473685) scale(0.105 -0.105)">
+    <!-- 20,457 -->
+    <g style="fill: #191919" transform="translate(555.559183 82.473685) scale(0.105 -0.105)">
+     <defs>
+      <path id="DejaVuSans-Bold-1a" d="M 428 4666
+L 3944 4666
+L 3944 3988
+L 2125 0
+L 953 0
+L 2675 3781
+L 428 3781
+L 428 4666
+z
+" transform="scale(0.015625)"/>
+     </defs>
      <use xlink:href="#DejaVuSans-Bold-15"/>
-     <use xlink:href="#DejaVuSans-Bold-15" transform="translate(69.578125 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-13" transform="translate(69.578125 0)"/>
      <use xlink:href="#DejaVuSans-Bold-f" transform="translate(139.15625 0)"/>
-     <use xlink:href="#DejaVuSans-Bold-14" transform="translate(177.140625 0)"/>
-     <use xlink:href="#DejaVuSans-Bold-15" transform="translate(246.71875 0)"/>
-     <use xlink:href="#DejaVuSans-Bold-14" transform="translate(316.296875 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-17" transform="translate(177.140625 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-18" transform="translate(246.71875 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-1a" transform="translate(316.296875 0)"/>
     </g>
    </g>
   </g>

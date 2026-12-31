@@ -110,7 +110,7 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 
 ### Part 4. Company landscape
 
-14 of 41 pages written.
+41 of 41 pages written.
 
 | Page | Title | Status | Session |
 |---|---|---|---|
@@ -126,35 +126,35 @@ All planned pages, with status. Built from `data/outline.yml` by `make nav`.
 | 4.3.7 | [Inferact (vLLM)](../docs/part-4-companies/deep-dives/inferact.md) | finished | 8 |
 | 4.3.8 | [RadixArk (SGLang)](../docs/part-4-companies/deep-dives/radixark.md) | finished | 8 |
 | 4.3.9 | [Tensormesh (LMCache)](../docs/part-4-companies/deep-dives/tensormesh.md) | finished | 8 |
-| 4.3.10 | Modular | planned | 9 |
-| 4.3.11 | Gimlet Labs | planned | 9 |
-| 4.3.12 | Anyscale (Ray) | planned | 9 |
-| 4.3.13 | Red Hat inference (Neural Magic, llm-d) | planned | 9 |
-| 4.3.14 | NVIDIA's inference software business | planned | 9 |
-| 4.3.15 | SiliconFlow | planned | 9 |
-| 4.3.16 | OpenRouter (the wild card) | planned | 9 |
-| 4.4 | Thirty-five short profiles | planned | 9 |
-| 4.4.1 | Chip makers judged by their software | planned | 9 |
-| 4.4.2 | Large clouds and GPU clouds | planned | 9 |
-| 4.4.3 | Token sellers and platforms | planned | 9 |
-| 4.4.4 | Agents, gateways and local programs | planned | 9 |
-| 4.4.5 | Pictures, video and voice | planned | 9 |
-| 4.4.6 | Smaller models, faster kernels, shelves for notes | planned | 9 |
+| 4.3.10 | [Modular](../docs/part-4-companies/deep-dives/modular.md) | draft | 9 |
+| 4.3.11 | [Gimlet Labs](../docs/part-4-companies/deep-dives/gimlet-labs.md) | draft | 9 |
+| 4.3.12 | [Anyscale (Ray)](../docs/part-4-companies/deep-dives/anyscale.md) | draft | 9 |
+| 4.3.13 | [Red Hat inference (Neural Magic, llm-d)](../docs/part-4-companies/deep-dives/red-hat.md) | draft | 9 |
+| 4.3.14 | [NVIDIA's inference software business](../docs/part-4-companies/deep-dives/nvidia.md) | draft | 9 |
+| 4.3.15 | [SiliconFlow](../docs/part-4-companies/deep-dives/siliconflow.md) | draft | 9 |
+| 4.3.16 | [OpenRouter (the wild card)](../docs/part-4-companies/deep-dives/openrouter.md) | draft | 9 |
+| 4.4 | [Thirty-five short profiles](../docs/part-4-companies/profiles/README.md) | draft | 9 |
+| 4.4.1 | [Chip makers judged by their software](../docs/part-4-companies/profiles/01-chip-makers.md) | draft | 9 |
+| 4.4.2 | [Large clouds and GPU clouds](../docs/part-4-companies/profiles/02-clouds.md) | draft | 9 |
+| 4.4.3 | [Token sellers and platforms](../docs/part-4-companies/profiles/03-platforms.md) | draft | 9 |
+| 4.4.4 | [Agents, gateways and local programs](../docs/part-4-companies/profiles/04-agents-gateways-local.md) | draft | 9 |
+| 4.4.5 | [Pictures, video and voice](../docs/part-4-companies/profiles/05-media-and-voice.md) | draft | 9 |
+| 4.4.6 | [Smaller models, faster kernels, shelves for notes](../docs/part-4-companies/profiles/06-optimizers-and-stores.md) | draft | 9 |
 | 4.5.1 | [Baseten, Fireworks and Together](../docs/part-4-companies/comparisons/01-baseten-fireworks-together.md) | draft | 9 |
-| 4.5.2 | Modal and other serverless platforms | planned | 9 |
+| 4.5.2 | [Modal and other serverless platforms](../docs/part-4-companies/comparisons/02-serverless-platforms.md) | draft | 9 |
 | 4.5.3 | [vLLM with Inferact, and SGLang with RadixArk](../docs/part-4-companies/comparisons/03-inferact-radixark.md) | draft | 9 |
-| 4.5.4 | Private engines against open-source engines | planned | 9 |
-| 4.5.5 | fal and other media-inference providers | planned | 9 |
-| 4.6.1 | How inference clouds reached very high valuations | planned | 9 |
-| 4.6.2 | Turning an open-source engine into a company | planned | 9 |
-| 4.6.3 | The compiler startups | planned | 9 |
-| 4.6.4 | Why chip makers buy inference software companies | planned | 9 |
-| 4.6.5 | A price war | planned | 9 |
-| 4.6.6 | One customer moved in-house, one moved out | planned | 9 |
-| 4.6.7 | A lost lead | planned | 9 |
-| 4.7 | In-house teams | planned | 9 |
-| 4.8 | Deals | planned | 9 |
-| 4.9 | People and origins | planned | 9 |
+| 4.5.4 | [Private engines against open-source engines](../docs/part-4-companies/comparisons/04-private-vs-open-engines.md) | draft | 9 |
+| 4.5.5 | [fal and other media-inference providers](../docs/part-4-companies/comparisons/05-media-inference.md) | draft | 9 |
+| 4.6.1 | [How inference clouds reached very high valuations](../docs/part-4-companies/case-studies/01-valuations.md) | draft | 9 |
+| 4.6.2 | [Turning an open-source engine into a company](../docs/part-4-companies/case-studies/02-open-source-to-company.md) | draft | 9 |
+| 4.6.3 | [The compiler startups](../docs/part-4-companies/case-studies/03-compiler-startups.md) | draft | 9 |
+| 4.6.4 | [Why chip makers buy inference software companies](../docs/part-4-companies/case-studies/04-chip-makers-buy-software.md) | draft | 9 |
+| 4.6.5 | [A price war](../docs/part-4-companies/case-studies/05-price-war.md) | draft | 9 |
+| 4.6.6 | [One customer moved in-house, one moved out](../docs/part-4-companies/case-studies/06-in-house-and-out.md) | draft | 9 |
+| 4.6.7 | [A lost lead](../docs/part-4-companies/case-studies/07-lost-lead.md) | draft | 9 |
+| 4.7 | [In-house teams](../docs/part-4-companies/4.07-in-house-teams.md) | draft | 9 |
+| 4.8 | [Deals](../docs/part-4-companies/4.08-deals.md) | draft | 9 |
+| 4.9 | [People and origins](../docs/part-4-companies/4.09-people-origins.md) | draft | 9 |
 
 ### Part 5. Economics
 

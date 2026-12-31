@@ -27,7 +27,7 @@ Words are visible prose and tables, without code, captions or the Sources list (
 
 | Page | Words | Target | Pictures | Minimum |
 |---|---|---|---|---|
-| 0.1 One-page map | 1,315 | 1,500 | 4 | 4 |
+| 0.1 One-page map | 1,300 | 1,500 | 4 | 4 |
 | 0.2 Life of one request | 1,579 | 2,000 | 4 | 4 |
 | 0.3 Reading a performance claim | 1,772 | 2,000 | 5 | 4 |
 | 1.1 Prefill and decode | 1,639 | 1,900 | 5 | 4 |
@@ -35,31 +35,31 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 1.3 KV cache | 1,534 | 1,900 | 6 | 4 |
 | 1.4 Batching | 1,464 | 1,900 | 5 | 4 |
 | 1.5 Workloads | 1,472 | 1,900 | 5 | 4 |
-| 2.0 History | 4,365 | 4,500 | 8 | 8 |
+| 2.0 History | 4,364 | 4,500 | 8 | 8 |
 | 2.1 Kernels and compilers | 2,660 | 2,800 | 11 | 8 |
 | 2.2 Efficient attention | 2,489 | 2,800 | 12 | 8 |
 | 2.3 Prefix caching | 2,694 | 2,800 | 10 | 8 |
 | 2.4 KV cache compression | 2,508 | 2,800 | 12 | 8 |
-| 2.5 KV cache offloading | 2,737 | 2,800 | 9 | 8 |
+| 2.5 KV cache offloading | 2,750 | 2,800 | 9 | 8 |
 | 2.6 Quantization | 2,542 | 2,800 | 12 | 8 |
 | 2.7 Speculative decoding | 2,715 | 2,800 | 13 | 8 |
-| 2.8 Splitting prefill from decode | 2,873 | 2,800 | 10 | 8 |
+| 2.8 Splitting prefill from decode | 2,892 | 2,800 | 10 | 8 |
 | 2.9 Serving expert models | 2,634 | 2,800 | 12 | 8 |
-| 2.10 Parallelism and racks | 2,645 | 2,800 | 13 | 8 |
-| 2.11 Scheduling and cache-aware routing | 2,703 | 2,800 | 11 | 8 |
+| 2.10 Parallelism and racks | 2,679 | 2,800 | 13 | 8 |
+| 2.11 Scheduling and cache-aware routing | 2,718 | 2,800 | 11 | 8 |
 | 2.12 Model routing and cascades | 2,596 | 2,800 | 12 | 8 |
 | 2.13 Pruning and distillation | 2,604 | 2,800 | 13 | 8 |
-| 2.14 Pictures, video and voice | 2,723 | 2,800 | 12 | 8 |
+| 2.14 Pictures, video and voice | 2,762 | 2,800 | 12 | 8 |
 | 2.15 Structured output and agents | 2,718 | 2,800 | 11 | 8 |
-| 2.16 AI-written inference code | 2,724 | 2,800 | 12 | 8 |
+| 2.16 AI-written inference code | 2,865 | 2,800 | 12 | 8 |
 | 2.17 How techniques combine | 2,917 | 3,000 | 6 | 6 |
-| 2.18.1 Shrinking attention memory | 1,115 | 1,200 | 5 | 5 |
+| 2.18.1 Shrinking attention memory | 1,135 | 1,200 | 5 | 5 |
 | 2.18.2 Continuous batching | 1,085 | 1,200 | 6 | 5 |
 | 2.18.3 FlashAttention | 1,109 | 1,200 | 6 | 5 |
 | 2.18.4 PagedAttention and vLLM | 1,097 | 1,200 | 5 | 5 |
 | 2.18.5 Speculative decoding | 1,033 | 1,200 | 5 | 5 |
 | 2.18.6 Low-precision inference | 996 | 1,200 | 6 | 5 |
-| 2.18.7 RadixAttention and cached prices | 1,048 | 1,200 | 5 | 5 |
+| 2.18.7 RadixAttention and cached prices | 1,051 | 1,200 | 5 | 5 |
 | 2.18.8 Splitting prefill from decode | 1,045 | 1,200 | 5 | 5 |
 | 2.18.9 The cache as the center | 1,124 | 1,200 | 5 | 5 |
 | 2.18.10 Giant expert models on a rack | 1,106 | 1,200 | 6 | 5 |
@@ -73,43 +73,43 @@ Words are visible prose and tables, without code, captions or the Sources list (
 | 2.19.6 Coding-agent traffic | 1,437 | 1,500 | 6 | 5 |
 | 2.19.7 vLLM and SGLang on a rack | 1,534 | 1,500 | 6 | 5 |
 | 2.19.8 Moving to another engine | 1,465 | 1,500 | 5 | 5 |
-| 2.19.9 When optimization goes wrong | 1,579 | 1,500 | 6 | 5 |
+| 2.19.9 When optimization goes wrong | 1,583 | 1,500 | 6 | 5 |
 | 2.19.10 Same model, different answers | 1,445 | 1,500 | 6 | 5 |
-| 3.0 History of the engines | 3,866 | 4,000 | 10 | 8 |
-| 3.1 vLLM | 2,954 | 3,000 | 14 | 8 |
+| 3.0 History of the engines | 3,865 | 4,000 | 10 | 8 |
+| 3.1 vLLM | 2,991 | 3,000 | 14 | 8 |
 | 3.2 SGLang | 2,860 | 3,000 | 11 | 8 |
-| 3.3 TensorRT-LLM | 2,921 | 3,000 | 10 | 8 |
+| 3.3 TensorRT-LLM | 2,985 | 3,000 | 10 | 8 |
 | 3.4 NVIDIA Dynamo | 3,041 | 3,000 | 10 | 8 |
-| 3.5 llm-d and Kubernetes | 2,724 | 3,000 | 10 | 8 |
+| 3.5 llm-d and Kubernetes | 2,744 | 3,000 | 10 | 8 |
 | 3.6 The cache layer | 2,818 | 3,000 | 9 | 8 |
 | 3.7 llama.cpp and the local stack | 2,643 | 3,000 | 11 | 8 |
-| 3.8 Compilers | 1,977 | 2,000 | 5 | 5 |
-| 3.9 Kernels and kernel languages | 1,965 | 2,000 | 5 | 5 |
+| 3.8 Compilers | 2,008 | 2,000 | 5 | 5 |
+| 3.9 Kernels and kernel languages | 1,971 | 2,000 | 5 | 5 |
 | 3.10 Optimization toolkits | 1,903 | 2,000 | 6 | 5 |
-| 3.11 Orchestration and routing | 1,904 | 2,000 | 5 | 5 |
-| 3.12 Structured output and agent runtimes | 1,862 | 2,000 | 6 | 5 |
+| 3.11 Orchestration and routing | 1,914 | 2,000 | 5 | 5 |
+| 3.12 Structured output and agent runtimes | 1,895 | 2,000 | 6 | 5 |
 | 3.13 Media frameworks | 1,721 | 2,000 | 6 | 5 |
 | 3.14 One framework, many chips | 1,854 | 2,000 | 5 | 5 |
 | 3.15 Framework comparison | 2,000 | 2,000 | 5 | 4 |
 | 3.16 Measuring performance | 1,799 | 2,000 | 6 | 4 |
 | 3.17 The tiny engine | 2,359 | 3,000 | 6 | 4 |
-| 3.18 Hardware | 3,700 | 4,000 | 7 | 6 |
+| 3.18 Hardware | 3,828 | 4,000 | 7 | 6 |
 | 3.19.1 vLLM's redesign | 1,450 | 1,500 | 5 | 5 |
 | 3.19.2 SGLang's language | 1,305 | 1,500 | 5 | 5 |
-| 3.19.3 The end of TGI | 1,345 | 1,500 | 5 | 5 |
-| 3.19.4 NVIDIA opens its software | 1,361 | 1,500 | 5 | 5 |
+| 3.19.3 The end of TGI | 1,373 | 1,500 | 5 | 5 |
+| 3.19.4 NVIDIA opens its software | 1,408 | 1,500 | 5 | 5 |
 | 3.19.5 A new model on release day | 1,294 | 1,500 | 6 | 5 |
 | 3.19.6 AMD's software gap | 1,715 | 1,500 | 6 | 5 |
-| 4.0 How the industry formed | 4,208 | 4,000 | 10 | 8 |
-| 4.1 Market map and twelve briefs | 6,077 | 6,000 | 10 | 8 |
+| 4.0 How the industry formed | 4,213 | 4,000 | 10 | 8 |
+| 4.1 Market map and twelve briefs | 6,208 | 6,000 | 10 | 8 |
 | 4.2 The database | 589 | | 4 | 4 |
-| 4.3.1 Baseten | 2,302 | 1,800 | 8 | 5 |
+| 4.3.1 Baseten | 2,297 | 1,800 | 8 | 5 |
 | 4.3.2 Fireworks AI | 2,234 | 1,800 | 10 | 5 |
 | 4.3.3 Together AI | 2,063 | 1,800 | 9 | 5 |
-| 4.3.4 Modal | 1,963 | 1,800 | 10 | 5 |
-| 4.3.5 fal | 1,873 | 1,800 | 9 | 5 |
-| 4.3.6 DeepInfra | 2,121 | 1,800 | 10 | 5 |
-| 4.3.7 Inferact | 1,913 | 1,800 | 8 | 5 |
+| 4.3.4 Modal | 2,014 | 1,800 | 10 | 5 |
+| 4.3.5 fal | 2,007 | 1,800 | 9 | 5 |
+| 4.3.6 DeepInfra | 2,122 | 1,800 | 10 | 5 |
+| 4.3.7 Inferact | 1,932 | 1,800 | 8 | 5 |
 | 4.3.8 RadixArk | 1,782 | 1,800 | 8 | 5 |
 | 4.3.9 Tensormesh | 1,791 | 1,800 | 8 | 5 |
 
@@ -231,24 +231,24 @@ The fixes themselves were checked by the author and by `make check`, not by a se
 
 | File | Rows | Final target | Note |
 |---|---|---|---|
-| companies.csv | 273 | 140 | Target passed. 91% software or services. 91 no longer stand alone, five more have agreed to a sale; `calc/company_life.csv` has the kind of each firm and the source of its founding year |
-| funding.csv | 370 | 200 | Target passed. Some rows are parts of others; `notes` says "do not sum" |
-| revenue.csv | 161 | 40 | Target passed. 85 are run rates, 53 are recognized revenue |
-| deals.csv | 140 | 50 | Target passed |
-| benchmarks.csv | 1,774 | 200 | Target passed |
-| milestones.csv | 1,259 | 120 | Target passed. 1,090 of them stand on the timeline page |
+| companies.csv | 278 | 140 | Target passed. 91% software or services. 91 no longer stand alone, five more have agreed to a sale; `calc/company_life.csv` has the kind of each firm and the source of its founding year |
+| funding.csv | 381 | 200 | Target passed. Some rows are parts of others; `notes` says "do not sum" |
+| revenue.csv | 203 | 40 | Target passed. 85 are run rates, 53 are recognized revenue |
+| deals.csv | 182 | 50 | Target passed |
+| benchmarks.csv | 1,979 | 200 | Target passed |
+| milestones.csv | 1,470 | 120 | Target passed. 1,090 of them stand on the timeline page |
 | curves.csv | 1,008 | | Measured speed-against-throughput points, mostly InferenceX. Output is divided by all GPUs, also in split runs |
 | workloads.csv | 268 | | Traffic shapes with population and period |
 | models.csv | 11 | | Configurations and cache sizes of open models |
 | attention_designs.csv, attention_quality.csv | 23, 34 | | New. Attention design of the most used open models; matched quality tests |
 | precision_labels.csv | 12 | | New. What providers say about the number format they serve |
 | technique_pairs.csv | 35 | | New. Every pair of techniques with public evidence, for page 2.17 |
-| media_prices.csv | 134 | | Price and wait of picture, video and voice services |
+| media_prices.csv | 201 | | Price and wait of picture, video and voice services |
 | model_teachers.csv | 20 | | New. What the makers of the most used open models say about teachers and pruning |
 | hardware_generations.csv | 27 | 20 | One chip for each row, dense figures |
 | frameworks.csv | 109 | 40 | One pinned commit for each |
 | framework_features.csv | 490 | 250 | Target passed. All sixteen techniques for the four main engines, and others where relevant |
-| prices.csv, gpu_prices.csv | 342, 135 | 200 | Target passed |
+| prices.csv, gpu_prices.csv | 450, 208 | 200 | Target passed |
 | techniques.csv, case_studies.csv | 16, 18 | 16, 38 | Added as pages are written |
 | seller_quality.csv | 111 | | New. Epoch AI's test of one model at many sellers, counted again from the raw logs |
 | native_formats.csv | 20 | | New. Number format in which the most used open models are published |

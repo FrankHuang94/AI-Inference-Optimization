@@ -14,7 +14,7 @@
 
 ## The organization and its workload
 
-Anthropic serves Claude through its own service, Amazon Bedrock and Google Vertex AI. It uses three families of chip: Amazon's Trainium, NVIDIA's GPUs and Google's TPUs. A large model is spread over ["tens of chips or more"](https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues), its review says.
+Anthropic serves Claude through its own service, Amazon Bedrock and Google's cloud platform (then called Vertex AI). It uses three families of chip: Amazon's Trainium, NVIDIA's GPUs and Google's TPUs. A large model is spread over ["tens of chips or more"](https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues), its review says.
 
 Changes for speed were routine. A note on its status page in July 2025 says that it often makes changes to improve [efficiency and throughput](https://status.claude.com/incidents/4q9qw2g0nlcb).
 

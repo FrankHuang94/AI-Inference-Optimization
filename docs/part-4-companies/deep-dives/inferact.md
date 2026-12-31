@@ -62,7 +62,7 @@ Inferact publishes more detail than most. Its [post on splitting by layers](http
 
 **Run the traffic, learn from it, and give the engine changes away.** In Mo's words, "Every performance improvement we find [goes upstream](https://inferact.ai/news/building-autonomous-inference-system) to vLLM." Inferact sells the running, not the program. The same essay admits the weak point. The loop is "still narrow", because Inferact sees only its own servers and what others choose to share.
 
-**Why not sell support?** Our reading: it pays little. On AWS Red Hat's Linux for AI, with its version of vLLM inside, costs [$0.40 an hour](https://aws.amazon.com/marketplace/pp/prodview-vc3qboqpcobr6) on a server with eight H100. That is $0.05 for each chip, about 1% of the chip's rent.
+**Why not sell support?** Our reading: it pays little. On AWS Red Hat's Linux for AI, with its version of vLLM inside, costs [$0.40 an hour](https://aws.amazon.com/marketplace/pp/prodview-vc3qboqpcobr6) on a server with eight H100. That is $0.05 for each chip, 1% to 2% of the chip's rent. By the year its engine alone costs about $0.29, its full platform by the hour $0.74 ([page 4.3.13](red-hat.md)).
 
 ## Contributions to open source
 

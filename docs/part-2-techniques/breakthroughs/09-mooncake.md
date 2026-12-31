@@ -68,7 +68,7 @@ It did not remove the habit everywhere. Moonshot's own newest system ties each s
 
 **Figure 4. The idea earned money through a company that two of its authors helped to start.** Source: company statements, 2025 and 2026, grade D.
 
-Moonshot gained requests, and from 1 July 2024 it sold cached text to its own customers. We found no license fees. The clearest business is **Approaching.AI** in Beijing. Two of the authors, Mingxing Zhang and Yongwei Wu, [helped to start it](https://www.qbitai.com/2025/02/259227.html). A third, Weimin Zheng, advises it. It runs large open models for other companies, and said in [July 2026](https://www.qbitai.com/2026/07/448820.html) that it had raised over 1 billion yuan in six months (company statement, grade D).
+Moonshot gained requests, and from 1 July 2024 it sold cached text to its own customers. We found no license fees. The clearest business is **Approaching.AI** in Beijing. Two of the authors, Mingxing Zhang and Yongwei Wu, [helped to start it](https://www.qbitai.com/2026/07/448820.html). A third, Weimin Zheng, advises it. It runs large open models for other companies, and said in [July 2026](https://www.qbitai.com/2026/07/448820.html) that it had raised over 1 billion yuan in six months (company statement, grade D).
 
 **Tensormesh** grew out of a parallel project in Chicago, LMCache, not out of Mooncake. We found no company that sells Mooncake itself.
 

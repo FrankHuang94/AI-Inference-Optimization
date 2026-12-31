@@ -34,7 +34,7 @@
 
 ![Bar charts of the share of changes in 2026 by company address. vLLM: AMD 11.3%, Intel 4.6%, Red Hat 3.8%, Inferact 3.5%, NVIDIA 2.9%, Meta 0.9%. SGLang: AMD 6.1%, NVIDIA 3.0%, Intel 2.5%, RadixArk 2.0%, Meta 0.5%.](../../assets/charts/engines-authors.svg)
 
-**Figure 2. Chip makers do a large part of the work on both.** Source: git histories, 2026, `data/calc/company_commits.csv`. Most changes carry a private address. Counted by their people, the two companies stand behind much more, as the picture says.
+**Figure 2. Chip makers do a large part of the work on both.** Source: git histories, 2026, `data/calc/company_commits.csv`. Most changes carry a private address. Counted by person, whatever the address, it is 14.1% for Inferact, 13.5% for AMD and 8.1% for Red Hat in vLLM, and 23.1% for RadixArk in SGLang (`data/calc/vllm_by_company.csv`, `project_share_new.csv`).
 
 ## What the tests say
 
@@ -61,7 +61,7 @@ These tests measure the free engines. **Neither company's own service has an out
 | The job | Our reading |
 |---|---|
 | You run the engine yourself | Choose by a test on your own traffic ([page 3.15](../../part-3-frameworks/3.15-comparison-guide.md)). The company does not matter |
-| You want a contract for support | Neither company publishes a price for it. Red Hat sells vLLM inside its Linux for about $0.05 a chip-hour, and NVIDIA both engines for about $0.51 |
+| You want a contract for support | Neither company publishes a price for it. By the year Red Hat asks about $0.29 a chip-hour for vLLM, and NVIDIA $0.51 for both engines. By the hour it is $0.05 to $0.74 and $1.00 ([page 4.3.13](../deep-dives/red-hat.md)) |
 | Somebody else shall run it, today | Inferact has a price list. But so do the [older hosts](01-baseten-fireworks-together.md), with years of practice |
 | You train models by trial and error, with the engine in the loop | SGLang and RadixArk's free tool Miles |
 | Your chip is not from NVIDIA | Both engines run on several makers' chips. Look at the [plug-in's age](../../part-3-frameworks/layers/3.14-one-framework-many-chips.md) first |

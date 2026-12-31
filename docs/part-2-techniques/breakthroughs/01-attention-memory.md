@@ -84,7 +84,7 @@ DeepSeek-V2 went on sale in May 2024 at 1 yuan for a million tokens in and 2 yua
 
 **The clean link came in August 2024.** DeepSeek cut the price of text it had seen before from $0.14 to $0.014. Its [page](https://api-docs.deepseek.com/news/news0802/) gives the reason by name: ["the MLA architecture in DeepSeek V2"](https://api-docs.deepseek.com/news/news0802/). Small notes can be kept on cheap disks.
 
-Shazeer's path crossed large sums, but not because of this paper. The company that Shazeer co-founded, Character.AI, licensed its technology to Google in 2024 for ["approximately $2.7 billion"](../case-studies/01-character-ai.md).
+Shazeer's path crossed large sums, but not because of this paper. The company that Shazeer co-founded, Character.AI, licensed its technology to Google in 2024 for ["approximately $2.7 billion"](../case-studies/01-character-ai.md), and Shazeer went back to Google. In June 2026 Shazeer [said](https://www.thestar.com.my/tech/tech-news/2026/06/18/google-gemini-co-lead-noam-shazeer-to-join-ipo-bound-openai) that the next employer is OpenAI (press, grade E).
 
 ## What replaced or improved it
 
