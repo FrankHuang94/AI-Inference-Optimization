@@ -94,7 +94,7 @@ Both chips are priced with one text, the mix of the B200 test. (The older one wa
 
 ## The lesson
 
-**Those who lasted had something beside the token.** That is our reading of Figure 1. Fireworks trains models, Together rents out clusters, DeepInfra owns its machines. Groq had chips of its own and was emptied all the same.
+**Those who lasted had something beside the token.** (Our reading.) Fireworks trains models, Together rents out clusters, DeepInfra owns its machines. Groq had chips of its own and was emptied all the same.
 
 The second lesson is about time (our reading). In 2023 price alone did not decide who lasted. A seller needs the newest chip, a good engine and a full house, and must win all three again with each new generation.
 
